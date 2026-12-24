@@ -1136,7 +1136,7 @@ rows: [
 companion: 'Manual How to Refuel topic: <b>your fuel tank is not equipped with a fuel filler cap; the tank seals itself again when you pull out the nozzle</b>. Minimum add <b>1.3 US gal (5 L)</b> if not filling full, repeated smaller fills may light the malfunction lamp; smaller siphon tubes can damage the filler opening. Specifications: <b>unleaded 87 octane or higher, 14 US gal (53 L)</b> — a dealer page claiming 91 recommended contradicts Honda. A catalog gas cap is a wrong part; filler/door hardware HELD. Grey rows.'
 }
 ], [13493,13520]);
-RPF_REGISTER("g|1573", [
+RPF_REGISTER("g|1572", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: 'Corolla', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Toyota Corolla (2.0L: DENSO FC20HR-Q8, Gap 0.032 in — Type Verified in the 2026 Owner Manual, Toyota Number 90919-01297 Carried)',
@@ -1158,7 +1158,7 @@ rows: [
 companion: 'Set of 4. The plug TYPE and GAP are <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM0A034U, Ignition system p.443, read first-hand this run) prints <b>make DENSO FC20HR-Q8, gap 0.031 in. (0.8 mm)</b>, iridium-tipped — do not adjust the gap. The Toyota-box number <b>90919-01297</b> is <b>carried</b> from this catalog\'s live 2022-2025 Corolla Cross entry (Toyota\'s spark-plug chart there) and labelled carried for 2026. <b>Big trap:</b> most listings push 90919-01289 / FC16HR-Q8 for \'Corolla Cross\' — that is the HYBRID (M20A-FXS) plug and is WRONG for the gas car. No NGK row — no NGK primary-catalog pairing to this plug was verified. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
 ], [18009,18570]);
-RPF_REGISTER("g|1655", [
+RPF_REGISTER("g|1654", [
 // Batch 933: Ford F-250 Super Duty 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -1182,7 +1182,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ford Media\'s 2026 F-Series Super Duty Pickup Technical Specifications (fromtheroad.ford.com, 02/27/26 V 1.0, read first-hand this run) print the same four engines for the whole Super Duty pickup line — <b>6.8L PFI gas V8 405 hp @ 5,000 / 445 lb-ft @ 4,000; 7.3L PFI gas V8 430 hp @ 5,500 / 485 lb-ft @ 4,000; 6.7L Power Stroke V8 turbo diesel 475 hp @ 2,600 / 1,050 lb-ft @ 1,600; High-Output 6.7L Power Stroke 500 hp @ 2,600 / 1,200 lb-ft @ 1,600</b>. Displacements 6.8/415, 7.3/445, 6.7/406 cu in; bore x stroke 4.22 x 3.68 (6.8L), 4.22 x 3.98 (7.3L), 3.90 x 4.25 (6.7L); compression 10.8:1 / 10.5:1 / 15.2:1. The genuine 2026 owner\'s manual (Super Duty TFH, Canada/United States enUSA, Edition 202506, read first-hand this run) prints the same architecture (printed pp.488-490): diesel firing order 1-3-7-2-6-5-4-8, gas firing order 1-5-4-8-6-3-7-2, 6.8L coil-on-plug, 7.3L coil-near-plug with plug wires. <b>F-350-SPECIFIC capability, from the same media sheet\'s F-350 payload tables (NOT the F-250 tables): F-350 SRW GVWR runs to 12,400 lb (Crew Cab 175.9-in, 18-in all-terrain table, diesel) with maximum SRW payload 5,137 lb; F-350 DRW GVWR is 14,000 lb across the table with maximum DRW payload 7,774 lb (4x2 Regular Cab 6.8L, requires the F-350 Gas Heavy-Duty Payload Package) and 6,952 lb for the DRW diesel.</b> The F-250\'s ceilings (11,400 lb GVWR / 4,246 lb payload) are the smaller truck\'s and are NOT claimed here. Trims XL / XLT / Lariat / King Ranch / Platinum. Grey rows.'
 }
 ], [19682,19724]);
-RPF_REGISTER("g|1676", [
+RPF_REGISTER("g|1675", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Ford F-250 Super Duty (Under-Hood, Interior and Battery Fuse Boxes — Carried Types, Gas/Diesel Ratings Differ, Confirm in the 2026 Book)',
@@ -1214,7 +1214,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the fuse-type set is carried from this catalog\'s verified 2024 Super Duty layer (Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case across the under-hood and interior boxes, with diesel-only circuits such as the DEF heater and glow plugs live on this all-diesel truck). The genuine 2026 owner\'s manual keeps a full Fuses chapter and adds a <b>Battery Fuse Box</b> section the 2024 layer did not headline — but its rating tables were not read line-by-line this run, so individual 2026 ratings are NOT headlined here: match the rating printed in YOUR truck\'s box and in the 2026 book, never fit a higher amperage, and disconnect the batteries (this diesel carries two) before servicing high-current fuses. Relay numbers HELD. Grey rows.'
 }
 ], [19714,19756,19922]);
-RPF_REGISTER("g|1849", [
+RPF_REGISTER("g|1848", [
 {
 partId: 'engine-oil', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 BMW 530i (2026 Approval And Capacity HELD — See Companion)',
@@ -1256,7 +1256,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 oil approval, viscosity grade or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live F48 layer reports <b>BMW Longlife-17 FE+ at SAE 0W-20, 5.25 litres with filter</b> for the earlier B46 car — F48 figures, carried only; the U11 approval and capacity must be confirmed in the 2026 book for your VIN before buying. <b>Generation trap:</b> the live earlier layer is the F48 (2016-2022) — the 2026 car is the U11 generation (in the US since 2023), a different car; no F48 number is headlined here and every F48 figure below is labelled CARRIED context only, confirm by VIN before buying for a 2026 car. Grey rows.'
 }
 ], [23002,23003,23004,23160]);
-RPF_REGISTER("g|1901", [
+RPF_REGISTER("g|1900", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
 title: 'Oil Filter — 2024 Mercedes-Benz GLC (Spec-Compliant Filter Only) — HELD',
@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2024: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022, 2023 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2024 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24485,24826]);
-RPF_REGISTER("g|1958", [
+RPF_REGISTER("g|1957", [
 {
 partId: 'turbo-feed-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Banjo Washer (12 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1350,7 +1350,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo oil feed banjo washers are fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25990,28443,28845,30214,30628,31382,31603]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1961", [
 {
 partId: 'breather-flange-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Breather Tube Flange Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

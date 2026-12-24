@@ -595,7 +595,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): p.366 — <b>Recommended gas quality: BMW recommends AKI 91; M Performance model: BMW recommends AKI 93. Minimum fuel grade: BMW recommends AKI 87</b>, with knocking possible at that minimum at high outside temperatures and no effect on engine life; p.365 — <b>fuels with a maximum ethanol content of 10%, i.e. E10, may be used</b>, the power and consumption specifications refer to operating with <b>RON 98 E10</b> fuel, fuels marked as containing metal must not be used, and leaded gasoline and metallic additives are prohibited; p.396 (Filling capacities) — <b>fuel tank approx 21.9 US gal / 83.0 liters</b> for the X6 range, confirmed independently by EPA fueleconomy.gov for both 2025 cars (read this run). Buy from Top Tier retailers per the book\'s recommendation (p.365). Grey rows.'
 }
 ], [15487,15708]);
-RPF_REGISTER("g|1539", [
+RPF_REGISTER("g|1538", [
 {
 partId: 'drive-belt', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Drive Belt — 2026 Subaru Outback 2.5L (Number HELD)',
@@ -667,7 +667,7 @@ rows: [
 companion: '<b>Verified for 2026:</b> the 2026 owner\'s manual prints the <b>Engine Drive Belt Routing diagram for the 1.5L L4 Engine (LSD) at p.291</b>, read first-hand this run — the routing exists in the book, but a diagram does not prove belt length, rib count or tensioner/idler interchange. <b>Held honestly:</b> belt, tensioner and idler numbers for the 2026 car are HELD by VIN — the same hold as this catalog\'s live 2025 entry — and interchange with 2023-2024 LSD cars or between FWD and AWD is NEEDS CONFIRMATION, never assumed. Grey rows are placeholders only.'
 }
 ], [17143,17154,17188,17227,17410,17834,17917]);
-RPF_REGISTER("g|1548", [
+RPF_REGISTER("g|1547", [
 {
 partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Highlander', y0: 2026, y1: 2026,
 title: 'Exterior Light Bulbs — 2026 Toyota Highlander, Both Powertrains (Front Turn / Parking 7444NA — Chart Verified for 2026)',

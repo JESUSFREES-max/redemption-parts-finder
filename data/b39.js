@@ -1404,7 +1404,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run ties a belt number to the 2026 G60, so none is printed — the same hold as the 2025 layer. Routing and length follow the engine (B48 four and B58 six are two different front-end layouts). Carried G60 context from the 2025 layer: timing is by chain on these engines — there is no timing belt on this car. Order by VIN and engine, and compare the new belt\'s length and rib count against the belt removed before fitting. Grey rows.'
 }
 ], [15878,22996,23035]);
-RPF_REGISTER("g|1673", [
+RPF_REGISTER("g|1672", [
 {
 partId: 'fuel-filler-cap', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 Ford F-250 Super Duty (Conventional Screw Cap Verified in the 2026 Owner\'s Manual; Gasoline Lifetime In-Tank Fuel Filter; Number HELD)',
@@ -1436,7 +1436,7 @@ rows: [
 companion: 'Filler fact <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Refueling procedure is written around a removable <b>fuel filler cap — turn it to remove, turn it clockwise until it clicks to replace</b> — a conventional tethered screw cap, not a capless filler. This diesel truck\'s cap seals a DIESEL tank (ULSD/B20 — see the fuel entry); the DEF filler is a separate, smaller filler and takes DEF only. Cap and tether part numbers HELD by VIN. Grey rows.'
 }
 ], [19710,19752,19918]);
-RPF_REGISTER("g|1836", [
+RPF_REGISTER("g|1835", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Audi Q3 (Set of 4; 2026 Number and Gap HELD)',
@@ -1458,7 +1458,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run names a plug, gap or interval for the 2026 car, so none is headlined. This catalog held even the 2019-2020 A3 plugs for lack of an A3-by-name primary source — that hold continues. CARRIED CONTEXT (labelled, not 2026 verification): the live 2015-2018 A3 layer verifies NGK PLFER7A8EG for the 8V cars only. Job quantity <b>set of 4</b>, never a single headline. Order by VIN and match a plug removed. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [22844,23182]);
-RPF_REGISTER("g|1877", [
+RPF_REGISTER("g|1876", [
 {
 partId: 'cabin-air-filter', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Honda Civic Si (Number HELD For 2026, Order By VIN)',
@@ -1500,7 +1500,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The live 2025 entry is held on the same discipline and is named here only as context: the 2025 GMC Savana owner manual (GMNA-18528035) mentions a passenger compartment air filter only in its inspection list as <b>if equipped</b> and prints no part number, and no live Savana entry in this catalog names one for this van — so no number is headlined and no absence is asserted as fact. Dealer service pages that speak generically of a cabin filter if equipped are template copy, not a GMC fitment. Confirm by VIN whether the actual van is fitted before ordering anything. Grey rows are placeholders only.'
 }
 ], [23454,23524,23534,23544]);
-RPF_REGISTER("g|1908", [
+RPF_REGISTER("g|1907", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Oil Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, Order By VIN — See Companion)',

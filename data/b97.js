@@ -327,7 +327,7 @@ rows: [
 companion: 'Verified-negative entry: the Model Y headlights are <b>sealed LED assemblies</b> — Tesla\'s service information services the headlight as an assembly (Headlight - LH Remove and Replace, followed by a headlight adjustment procedure), and there is <b>no replaceable bulb and no bulb size</b> for this car, so any listing selling a headlight bulb for a 2025 Model Y by bulb size is guessing. A failed lamp is an assembly diagnosis, ordered by side and VIN. <b>2025 split:</b> pre-refresh and refreshed (Juniper) 2025 cars carry different lamp designs (the Juniper car\'s light-bar styling is recorded in the exterior-light-bulbs entry) — never order one design\'s lamp for the other on model year alone. Assembly numbers are HELD: no Tesla catalog page read this run publishes them. Grey rows by design.'
 }
 ], [15426,25485]);
-RPF_REGISTER("g|1568", [
+RPF_REGISTER("g|1567", [
 {
 partId: 'complete-transmission', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Hybrid Transmission (Direct Drive Unit) — 2026 Honda Accord Hybrid (2.0L Hybrid: HEVF-Type 1 — Assembly Number HELD)',
@@ -349,7 +349,7 @@ rows: [
 companion: '<b>Held honestly:</b> no assembly number for the 2026 hybrid drive unit was verified this run, so none is printed. <b>Verified context for 2026:</b> Honda Newsroom states the two-motor system makes 200 hp total with no traditional transmission or CVT — so a listing selling a belt-CVT for this car is a wrong part on its face. Its fluid is HEVF-Type 1 (own entry, verified for 2026), dealer-serviced on Minder sub item 3. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17811,17980]);
-RPF_REGISTER("g|1628", [
+RPF_REGISTER("g|1627", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Chevrolet Silverado 2500HD 6.6L Gas (5W-30 dexos1 Full Synthetic, 8.0 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -381,7 +381,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (pp.373-374) requires <b>engine oil meeting the dexos1 specification</b> (ACDelco dexos1 full synthetic recommended), its Engine Oil section specifies SAE 5W-30 (0W-30 below -29 C), and its Capacities table (p.377) prints <b>Engine Oil with Filter 7.6 L / 8.0 qt</b>. Change on the Oil Life System, at least once a year. No additives or flushes. <b>Trap:</b> the Duramax takes 15W-40 CK-4/CJ-4 diesel oil — a different oil entirely (own entry). Grey rows.'
 }
 ], [19600,19768,19809]);
-RPF_REGISTER("g|1685", [
+RPF_REGISTER("g|1684", [
 {
 partId: 'spark-plugs', make: 'Buick', model: 'Enclave', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Buick Enclave (Gap 0.026-0.030 in Verified for 2026 in the 2026 Owner\'s Manual; Plug Number HELD)',
@@ -403,7 +403,7 @@ rows: [
 companion: 'Gap <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Engine Specifications, printed p.313): <b>0.65-0.75 mm (0.026-0.030 in.)</b> for the 2.5L L4 Turbo (LK0), and <b>spark plug gaps are preset by the manufacturer — re-gapping is not recommended and can damage the plug</b>. <b>Held honestly: the manual read this run prints no spark plug part number, so none is printed — do not borrow an Enclave or Traverse plug number without a GMC primary source.</b> Grey rows.'
 }
 ], [20104,20146]);
-RPF_REGISTER("g|1737", [
+RPF_REGISTER("g|1736", [
 {
 partId: 'coolant-reservoir', make: 'Ford', model: 'Expedition', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Ford Expedition — HELD (No Number Verified for 2026)',
@@ -425,7 +425,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir tank number was verified for 2026 this run. Order by VIN and match the tank removed; fill only with G12evo coolant at the specified mix (live coolant entry). Grey rows are placeholders only.'
 }
 ], [20903,20999]);
-RPF_REGISTER("g|1755", [
+RPF_REGISTER("g|1754", [
 {
 partId: 'fuses-relays', make: 'Nissan', model: 'Murano', y0: 2026, y1: 2026,
 title: 'Fuses and Relays — 2026 Nissan Murano (HELD — Ratings Not Read in a Nissan Primary Source)',
@@ -457,7 +457,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no fuse rating, box layout or relay number for the 2026 Tacoma was read in a Toyota primary source this run, so none is printed. Ratings live on the fuse-box cover diagram of the actual truck and in Toyota service information — read the cover before replacing anything, and never up-rate a fuse. Grey rows are placeholders only.'
 }
 ], [21877,21932,22038]);
-RPF_REGISTER("g|1820", [
+RPF_REGISTER("g|1819", [
 {
 partId: 'fuel-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Volkswagen Golf GTI — HELD (No Serviceable Filter Verified in Sources Read)',
@@ -489,7 +489,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no source read this run lists a fuel filter as a service item for the 2026 XC40 or prints a filter part number — the fuel sources reached cover grade, tank volume and refuelling only. No in-line filter number is printed rather than borrowed from an older Volvo or a universal listing; on cars of this design filtration typically lives with the in-tank fuel delivery module, so treat any screw-on filter sold for this car with suspicion and confirm the fuel-system layout by VIN before ordering anything. Grey rows are placeholders only.'
 }
 ], [22672,22713,22752]);
-RPF_REGISTER("g|1844", [
+RPF_REGISTER("g|1843", [
 {
 partId: 'key-fob-battery', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 BMW X7 (2026 Cell HELD)',
@@ -521,7 +521,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared fob-battery entry — no 2026 cell was primary-verified this run. Keyless Access with Push-Button Start is standard on the 2026 Sport (Subaru U.S. Media Center (media.subaru.com) 2026 Subaru Impreza press release, read first-hand this run; subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run), so the access-key fob is fitted line-wide. This catalog carries <b>CR2032 (access key)</b> at the <b>2024–2025</b> scope only, pointed at and not stretched — open the fob and match the cell fitted. Grey rows are placeholders only.'
 }
 ], [22909,22932,22950]);
-RPF_REGISTER("g|1880", [
+RPF_REGISTER("g|1879", [
 {
 partId: 'oil-filter', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Toyota Crown (Number HELD For 2026, Order By VIN — One Spin-On Serves Both Powertrains In The Live Layer)',
@@ -553,7 +553,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Toyota primary source read this run prints a 2026 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>90915-YZZN1</b> is a SPIN-ON filter verified in this catalog for the Crown Hybrid MAX at 2023-2025 — the SAME filter as the 2.5L Hybrid, unlike the air filter and plugs, which split — with WIX WL10332 recorded there as the correct cross. It is not asserted for 2026 until a 2026 Toyota source is read. <b>Warnings carried from the live layer:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. Oil for this car is SAE 0W-20, 5.6 qt with filter (own entry, carried). Match the filter removed or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
 }
 ], [23579,23609,24265]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'wheel-hub-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Wheel Bearing & Hub Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -755,7 +755,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel hub assemblies on this car are bolt-on bearing/hub units, differing front to rear and by drive (FWD rear differs from AWD rear); a hub is condemned on roughness or growl that changes with load in turns, play at the wheel, or an ABS tone-ring/sensor fault traced to the hub - state the corner and the evidence (noise, play, or ABS) before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26589,26780,27024,27241,27450,27657,27870,28098,28300,28500,28692,28894,29091,30044,30264,30485,30669,30869,31431,31745]);
-RPF_REGISTER("g|2074", [
+RPF_REGISTER("g|2073", [
 {
 partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Differential Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -777,7 +777,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29647,30095]);
-RPF_REGISTER("g|2107", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'intercooler-coolant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Coolant - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

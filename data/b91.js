@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Toyota source read this run pins a TPMS sensor number to the 2026 GR86, and no number is borrowed from another Toyota or a universal-sensor listing — confirm by VIN. A Tire Pressure Monitor System is standard on all 2026 grades (Toyota pressroom). Cold pressure is 35 psi front and rear for both tire sizes (2026 manual, pp.388-389). A replacement sensor may need a relearn before the warning clears. Grey rows are placeholders only.'
 }
 ], [16206,16372,16763]);
-RPF_REGISTER("g|1587", [
+RPF_REGISTER("g|1586", [
 {
 partId: 'brake-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 GMC Yukon (DOT 4, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -792,7 +792,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual specifies <b>GM approved DOT 4 Hydraulic Brake Fluid</b>, replacement <b>every five years</b> on its schedule, from a clean sealed container only. <b>Trap:</b> DOT 3 is not a substitute spec for this truck, and a falling level is a leak check first, not a top-up. Grey rows are placeholders only.'
 }
 ], [19099,19239,19276,19615,19783,20295,21247]);
-RPF_REGISTER("g|1619", [
+RPF_REGISTER("g|1618", [
 {
 partId: 'headlight-bulb', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ram 2500 (None — All Headlamps Are LED Assemblies for 2026, Verified in the 2026 Owner\'s Manual)',
@@ -814,7 +814,7 @@ rows: [
 companion: 'Spec entry — <b>verified NONE for 2026</b>: the genuine 2026 manual\'s bulb chart (p.320) lists <b>Low & High Beam: LED</b> with the note to see an authorized dealer for LED replacement, and its exterior-bulb section (p.321) states \'This vehicle is equipped with LED lamps.\' There is <b>no H11LL or 9005LL fitment at 2026 scope</b> — those halogen numbers belong to this catalog\'s 2019-2025 Ram layers only. Assembly numbers HELD by VIN and trim. Grey rows are placeholders only.'
 }
 ], [19535,19578]);
-RPF_REGISTER("g|1675", [
+RPF_REGISTER("g|1674", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 Ford F-250 Super Duty Single Rear Wheel (Valve Stem Outward Front and Rear — Carried From the Verified 2024 Layer; Size HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the spare-handling rule is carried from this catalog\'s verified 2024 F-350 layer — the 2024 book\'s Changing a Road Wheel section (esp. its F-350 pages) places the spare valve stem <b>facing outward in both the front and rear single-rear-wheel positions; on dual-rear-wheel trucks the stem faces OUTWARD when replacing the inner dual and INWARD when replacing the outboard dual</b>, winch stowed with a minimum of three clicks and the tire flat against the frame. That DRW flip is an F-350 (and F-450) rule — the F-250 layer\'s SRW-only wording does not cover a dually. The 2026 book keeps its Changing a Road Wheel chapter, but that section was not read page-by-page this run, so the fact stays labelled carried for 2026. Tire and wheel size, load rating and TPMS fitment HELD to the door label and VIN — Ford Media\'s 2026 tire table (see the tires entry) gives the road fitments, never assume the spare matches them. Grey rows.'
 }
 ], [19713,19755]);
-RPF_REGISTER("g|1677", [
+RPF_REGISTER("g|1676", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Ford F-250 Super Duty (R-134a Carried From the Verified 2024 Layer; Charge HELD — the 2026 Book Prints No Charge)',
@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Carried, charge held:</b> the refrigerant TYPE is carried from this catalog\'s verified 2024 Super Duty layer — the 2024 book printed R-134a (YN-19) for this truck line, and no 2026 primary source read this run prints a refrigerant change: the genuine 2026 owner\'s manual\'s climate chapter states only that an under-hood label identifies the refrigerant fitted and that only qualified personnel should service the system. <b>Charge quantity HELD:</b> no 2026 source read this run prints a charge weight (the 2024 figure is NOT carried across generations of the book) — charge by the under-hood label on the individual truck. Never assume the F-150\'s refrigerant or charge applies to a Super Duty. Grey rows.'
 }
 ], [19717,19759,19925]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1972", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Mounting Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1060,7 +1060,7 @@ rows: [
 companion: '<b>Held honestly:</b> the high-pressure fuel pump mounting seal is a one-time-use seal - replace it new every time the pump is removed, never reuse the old seal, and torque the pump down evenly per the procedure for the engine fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,27261,27470,27693,27904,28520,28922,29330,29673,29780,30076,30297,30516,30701,30893,31106,31287,31462,31777]);
-RPF_REGISTER("g|1980", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1280,5 +1280,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the spare tire and the jack / tool kit for this truck are covered together here and in the spare-tire entry; no kit number was verified in this build, so none is printed - kit contents follow the form fitted, and the equipment on the actual truck is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Spare Tire & Jack Kit - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on gasoline forms the kit is the T155/90D17 temporary spare on its 17x4T steel wheel with the jack and tools under the cargo floor (see the Spare Tire entry); on Hybrid forms there is NO spare and NO jack kit for one - Honda fits the Tire Repair Kit instead (see the Tire Mobility Kit entry), because the hybrid battery unit occupies the space. No kit part number was verified in a Honda catalog in this build, so no number is printed; a missing gasoline-car kit is replaced by size (T155/90D17), not by a universal kit. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26037,26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29006,29203,29392,29513,29954,30174,30395,30403,30787,31561]);
+], [26037,26669,26907,27124,27337,27547,27760,27986,28198,28401,28605,28801,29006,29203,29392,29513,29954,30174,30395,30403,30787,31561,31869]);

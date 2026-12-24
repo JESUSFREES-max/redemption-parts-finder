@@ -1060,8 +1060,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> spark plugs ARE fitted on every gasoline/hybrid engine in this range (the Lightning EV form has none); per-engine numbers are covered in the engine-scoped entries for this truck family (for example SP-578 for the 3.5L EcoBoost in its scoped entry) - no additional blanket 2021-2024 number was verified in this build, so none is printed here; the engine fitted to the actual truck and its scoped entry are the referee, and a plug is condemned on proven wear / fouling evidence, gapped and torqued to the scoped specification. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', y0: 2021, y1: 2022,
+title: 'Spark Plugs - 2021-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Spark Plugs - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry covers the 2021-2022 gap in this car\'s spark plug coverage: the 2017-2020 1.5L turbo plug is verified and stocked on its own entry, but no primary Honda source read in this build confirms the plug number carries unchanged into 2021-2022, so no number is printed here rather than extending the earlier entry by assumption. Confirm by VIN before ordering - a turbo direct-injection plug is heat-range and gap specific, and the wrong plug costs an engine, not a re-order. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11894,27771,27950,29314,30280]);
+], [11894,27771,27950,29314,30280,31873]);
 RPF_REGISTER("g|1316", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
@@ -1186,7 +1196,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14369,14455,14488,14521,14576,14648,14816,17621,22190,25669]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1953", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Adjuster Magnet Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

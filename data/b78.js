@@ -433,7 +433,7 @@ rows: [
 companion: '<b>HELD honestly — NEEDS CONFIRMATION:</b> no BMW primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted — the same hold as the 2025 layer. The <b>underhood refrigerant label on YOUR car</b> states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
 }
 ], [15875,22992,23032]);
-RPF_REGISTER("g|1664", [
+RPF_REGISTER("g|1663", [
 {
 partId: 'power-steering-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Ford F-250 Super Duty (Motorcraft High Temperature PSF XL-22 Now Primary for 2026; MERCON LV Compatible, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -465,7 +465,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, with a change</b>: the genuine 2026 owner\'s manual\'s Steering section now recommends <b>Motorcraft High Temperature Power Steering Fluid XL-22, WSS-M2C184-A1</b> to fill or top off the hydraulic system, fill as required, and states <b>MERCON LV ATF is also compatible</b> with it. The 2024 book headlined MERCON LV itself — at 2026 scope HT PSF leads and LV is the compatible alternative, the reverse of the older layer\'s order. Steering is hydraulic power-assisted with a recirculating-ball gear per Ford Media\'s 2026 sheet — there IS a reservoir and fluid on this truck. Pump, gear and hose numbers HELD. Grey rows.'
 }
 ], [19693,19735,19903]);
-RPF_REGISTER("g|1930", [
+RPF_REGISTER("g|1929", [
 {
 partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Rear Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',

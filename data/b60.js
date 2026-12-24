@@ -773,7 +773,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 manual Recommended Fluids table (p.309): <b>DEXRON-VI Automatic Transmission Fluid</b> for the Hydra-Matic 9T50 nine-speed (Cadillac Pressroom 2025). This matches this catalog live 2019-2024 XT4 transmission entry exactly. <b>Trap, carried:</b> DEXRON ULV (GM 10-speed and Ford co-developed 8-speed logic) does not transfer here. Severe-service change every 45,000 miles per the live schedule record. <b>Capacity HELD</b> — no drain or total capacity was verified in GM primary data for 2025; set the level by the service procedure, do not buy by a chart guess. Grey rows.'
 }
 ], [12878,16191]);
-RPF_REGISTER("g|1562", [
+RPF_REGISTER("g|1561", [
 {
 partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Honda Accord Hybrid (2.0L Hybrid: HFO-1234yf, 15.3–17.1 oz — Oil ND-OIL 11, Verified in the 2026 Owner Manual)',
@@ -795,7 +795,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications, Air Conditioning (Honda TechInfo, read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s ND-OIL 14 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
 }
 ], [17783,17951]);
-RPF_REGISTER("g|1648", [
+RPF_REGISTER("g|1647", [
 {
 partId: 'intercooler-coolant', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Low-Temperature Cooling Circuit Coolant — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 2.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -817,7 +817,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement (pp.53-54) explains this second circuit — it <b>maintains the correct working temperature for the diesel fuel and the diesel exhaust fluid (DEF) injector</b> — is filled with the same <b>DEX-COOL 50/50 mixture</b>, and its Capacities table (p.64) prints <b>Low Temperature Cooling Circuit 1.9 L / 2.0 qt</b>. It is a SEPARATE circuit from the 29.0 qt engine system — do not lump the two capacities together. Grey rows.'
 }
 ], [19647,19825]);
-RPF_REGISTER("g|1732", [
+RPF_REGISTER("g|1731", [
 {
 partId: 'cv-axle', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'CV Axles — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -839,7 +839,7 @@ rows: [
 companion: '<b>Held honestly:</b> front CV axles exist only on <b>4WD models</b> — Ford\'s 2026 Order Guide (read first-hand this run) sells the Active in <b>4x2 and 4x4</b>, with 4x4 standard on the upper series; a 4x2 Expedition has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
 }
 ], [20884,20923]);
-RPF_REGISTER("g|1890", [
+RPF_REGISTER("g|1889", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi SQ7 (4M, 4.0L V8 TFSI — VW 511 00, SAE 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',

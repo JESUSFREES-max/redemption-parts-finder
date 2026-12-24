@@ -620,7 +620,7 @@ rows: [
 companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A), Specifications chapter, verifies the cooling system (SUBARU SUPER COOLANT, 11.7 US qt) but prints no cap pressure rating in the pages read, so none is claimed. Match the rating printed on the original cap and confirm by VIN. Number HELD. Grey rows.'
 }
 ], [14368,14487]);
-RPF_REGISTER("g|1561", [
+RPF_REGISTER("g|1560", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Honda Accord Hybrid (2.0L Hybrid: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
@@ -652,7 +652,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
 }
 ], [17777,17944,17945]);
-RPF_REGISTER("g|1777", [
+RPF_REGISTER("g|1776", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',

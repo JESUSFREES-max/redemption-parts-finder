@@ -709,7 +709,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Owner Checks in the 2026 book (p.392) print <b>replace Air Conditioning Desiccant every seven years</b> — a complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Grey rows.'
 }
 ], [12976,13308,13442,14310,19419]);
-RPF_REGISTER("g|1639", [
+RPF_REGISTER("g|1638", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Chevrolet Silverado 2500HD (CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -731,7 +731,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
 ], [19618,19786]);
-RPF_REGISTER("g|1966", [
+RPF_REGISTER("g|1965", [
 {
 partId: 'pump-union-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Union O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -983,7 +983,7 @@ rows: [
 companion: '<b>Held honestly:</b> this O-ring seals a coolant union joint at the water pump area; its size and section differ by engine form, it is a single-use seal replaced whenever the joint is opened, and the joint faces must be clean and undamaged before it can seal. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28869,29072,29283,29695,29821,30021,30241,30469,30849,31063,31197,31408,31793]);
-RPF_REGISTER("g|2020", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

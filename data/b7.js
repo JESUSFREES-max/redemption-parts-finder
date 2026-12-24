@@ -556,7 +556,7 @@ rows: [
 companion: 'Held entry: no coil part number was verified for 2026, so none is printed. What is verified is the plug they fire — <b>Motorcraft SP-596, set of 6</b> (2026 Motorcraft Parts table; see spark-plugs entry). Price coils as a set of 6 when a verified number lands; counterfeit floor on any hunt. Grey rows are placeholders only.'
 }
 ], [15086,21525]);
-RPF_REGISTER("g|1544", [
+RPF_REGISTER("g|1543", [
 {
 partId: 'alternator', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2026, y1: 2026,
 title: 'Alternator — 2026 Honda Pilot 3.5L V6 J35Y8 (Number HELD)',
@@ -578,7 +578,7 @@ rows: [
 companion: '<b>Held honestly:</b> no alternator output, mounting or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. Context verified for 2026: the engine has automatic stop/start (Chevrolet pressroom) and the 2026 manual prints the LSD belt routing at p.291, so charging demand is stop/start duty — diagnose battery (AGM, own entry), cables and grounds before condemning the alternator, and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17229,17932]);
-RPF_REGISTER("g|1746", [
+RPF_REGISTER("g|1745", [
 {
 partId: 'rear-shock-absorber', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Kia EV9 — HELD (No Numbers Verified for 2026)',
@@ -600,7 +600,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Confirm by VIN/trim and replace in pairs. Grey rows are placeholders only.'
 }
 ], [21064,21235]);
-RPF_REGISTER("g|1808", [
+RPF_REGISTER("g|1807", [
 {
 partId: 'wiper-blades', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Ford Mustang Mach-E (Rain-sensing; sizes HELD for 2026)',
@@ -642,7 +642,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 wiper blade lengths or numbers, and the live 2025 entries hold their lengths too (front pair and rear blade are separate entries at 2025 scope). Match the blades fitted to the car rather than borrowing a G01 size — the G45 glass and arms are a new generation. Grey rows are placeholders only.'
 }
 ], [22515,22555,22595,22637]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1839", [
 {
 partId: 'key-fob-battery', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Audi Q3 (2026 Cell Type HELD)',
@@ -664,7 +664,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 key battery type, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer records that Audi printed no CR number for the 8V key either — read the cell fitted in the actual key before buying a replacement. Grey rows are placeholders only.'
 }
 ], [22859,23197]);
-RPF_REGISTER("g|1858", [
+RPF_REGISTER("g|1857", [
 {
 partId: 'cabin-air-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Lexus NX 350 (Number HELD For 2026, See Companion)',

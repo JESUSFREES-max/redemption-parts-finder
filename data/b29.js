@@ -518,7 +518,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>recommended Honda Genuine Motor Oil 0W-20, or API service SN or higher grade 0W-20</b>; capacity <b>change 5.4 US qt (5.1 L)</b>, <b>change including filter 5.7 US qt (5.4 L)</b>. The oil-change procedure (printed pp.479-480) repeats 5.7 US qt including filter. Maintenance Minder main item A is oil only, B is oil and filter; if no message appears within 12 months, change the oil every year. Grey rows.'
 }
 ], [15135,15171]);
-RPF_REGISTER("g|1534", [
+RPF_REGISTER("g|1533", [
 {
 partId: 'wiper-blades-rear', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Hyundai Santa Fe (Rear Wiper With Washer Standard — Size HELD)',
@@ -540,7 +540,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear-blade sources for the 2026 car conflict — one fitment family lists a 14 in rear blade for a set it extends to 2026, while the 2020-2025 car\'s rear blade in this catalog\'s sources is 16 in — and no Subaru primary source settles the seventh-generation size, so none is printed. Measure the blade coming off YOUR liftgate before ordering. Grey rows are placeholders only.'
 }
 ], [17130,17170]);
-RPF_REGISTER("g|1911", [
+RPF_REGISTER("g|1910", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
 title: 'Engine Air Filter — 2023 Mercedes-Benz S-Class (Number HELD For 2023, By Engine/VIN — See Companion)',

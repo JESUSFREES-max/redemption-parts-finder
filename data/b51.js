@@ -444,7 +444,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2026 manual Light bulbs table (p.389): the only serviceable exterior bulb listed is the <b>back-up light, W16W 16W wedge base</b> — there is NO headlight bulb in the table because the headlamps are LED assemblies. Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN and trim (Premium and Yuzu cars add adaptive front lighting). Grey rows.'
 }
 ], [16361,16401,16477,16751]);
-RPF_REGISTER("g|1554", [
+RPF_REGISTER("g|1553", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Silverado 1500 (EPB Verified for 2026; Actuator Number HELD)',
@@ -496,7 +496,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 parking-brake actuator number; the existing catalog entry is scoped to <b>2025</b> only. Rear brake work on this car starts with the parking-brake service procedure for the actual car, never with force. Numbers HELD by VIN. Grey rows.'
 }
 ], [17512,22417,22497,22537,22577]);
-RPF_REGISTER("g|1569", [
+RPF_REGISTER("g|1568", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'TPMS — 2026 Honda Accord (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
@@ -518,7 +518,7 @@ rows: [
 companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
 }
 ], [17815,17971]);
-RPF_REGISTER("g|1823", [
+RPF_REGISTER("g|1822", [
 {
 partId: 'serpentine-belt', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Serpentine / Auxiliary Belt — 2026 Volvo XC40 B4 / B5 — HELD (No 2026 Belt Data Primary-Verified)',
@@ -560,7 +560,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt number is printed for the 2026 LGX in any source read this run. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints a <b>separate Engine Drive Belt Routing diagram for the 3.6L V6 Engine (LGX)</b> — the V6 routing is its own diagram and is never copied from the 2.0L page. Confirm by VIN, compare rib count and length against the belt removed, and inspect the tensioner. Grey rows are placeholders only.'
 }
 ], [22751,22787,22827,22828]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'oil-pan-sealant', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Oil Pan Sealant (Spec) - 2016-2021 Honda Civic (HELD)',

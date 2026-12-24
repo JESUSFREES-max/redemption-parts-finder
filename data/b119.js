@@ -685,7 +685,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines drive their accessories with a single ribbed belt with automatic tensioning, and routing and length follow the engine and its equipment (carried context from the 2025 layer). Order by VIN and compare the new belt\'s length and rib count against the belt removed before fitting. Timing is by chain on both engines — there is no timing belt on this car (carried context). Grey rows are placeholders only.'
 }
 ], [14425,17294,18272,23108]);
-RPF_REGISTER("g|1750", [
+RPF_REGISTER("g|1749", [
 {
 partId: 'windshield', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Windshield — 2026 Lexus RZ (HELD — No Glass Number Verified for 2026)',
@@ -707,7 +707,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 windshield glass number. Glass HELD by VIN; camera/sensor brackets behind the glass make driver-assistance equipment matter — plan camera calibration with a glass job, and note the AWD Pro S Plus panoramic roof cars are a different roof/glass buy from a Pro. Grey rows.'
 }
 ], [21675,22594]);
-RPF_REGISTER("g|1819", [
+RPF_REGISTER("g|1818", [
 {
 partId: 'wiper-blades-rear', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Volkswagen Golf GTI — HELD (No 2026 Blade Number or Size Primary-Verified)',
@@ -729,7 +729,7 @@ rows: [
 companion: '<b>HELD honestly:</b> as at the 2025 scope, the car\'s book confirms the rear blade exists and is owner-replaceable (including reconnecting the blade\'s washer hose) but prints no rear blade length or part number, and no maker line naming the 2026 XC40 was verified this run. The rear size and number stay HELD. Measure the blade fitted before ordering. Grey rows are placeholders only.'
 }
 ], [22663,22742]);
-RPF_REGISTER("g|1859", [
+RPF_REGISTER("g|1858", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Volkswagen Jetta 1.5T — Number HELD For 2026, See Companion',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 3.0L layer verifies cartridge <b>06M115561H</b> (MANN HU 7049 z) for the earlier V6 — the 2026 engine is a new-generation application, so confirm by VIN and match the element removed before ordering; do not assume the carried number fits. <b>Trap:</b> 06L115562B is the earlier 2.0L car\'s filter and never fitted the V6. Grey rows are placeholders only.'
 }
 ], [23200,23252]);
-RPF_REGISTER("g|1926", [
+RPF_REGISTER("g|1925", [
 {
 partId: 'fuel-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Fuel Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and states the split that governs it — the gas L8T runs a gasoline fuel system, while the Duramax supplement covers <b>diesel fuel, biodiesel limits, water-in-fuel and a replaceable fuel filter on a Fuel Filter Life system</b>, so a high-pressure diesel injection supply is not a gasoline in-tank pump application — and the live 2025 layer\'s fuel-tank entry records tank sizes splitting by cab, bed and engine; both carried as context only, never as a 2025 pump source. Pump fitment follows engine, tank and VIN; never cross L8T and L5P fuel parts. Grey rows are placeholders only.'
 }
 ], [25782,25800]);
-RPF_REGISTER("g|1945", [
+RPF_REGISTER("g|1944", [
 {
 partId: 'power-steering-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Power Steering Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -865,7 +865,7 @@ rows: [
 companion: '<b>Held honestly:</b> a hydraulic power steering pump IS fitted on both engines in this range (form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven pressure / flow evidence after fluid, belt and hose causes are ruled out, never on noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25918,27663,27876,28104,28306,28698,28900,29457,31232]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',

@@ -659,7 +659,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) pp.10-64/10-65: coolant is <b>FL-22 type</b>; the 2.5T takes <b>7.9 L (8.3 US qt) for the engine</b>, plus a separately listed water-cooled charge-air cooler quantity (own entry) — do not quote 8.3 US qt as the whole job if both circuits are drained. Circuit and bleed procedure is HELD for Mazda service data. Interval p.9-7: first <b>120,000 mi/120 months, then 60,000 mi/60 months</b>. No bottle number is printed, so none is stated. Grey rows.'
 }
 ], [12496,12837,18115]);
-RPF_REGISTER("g|1617", [
+RPF_REGISTER("g|1616", [
 {
 partId: 'brake-fluid', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Ram 2500 (Mopar DOT 3 SAE J1703, Verified for 2026 in Both Chassis Tables of the 2026 Owner\'s Manual)',
@@ -681,7 +681,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: BOTH chassis tables of the genuine 2026 manual (6.4L p.352, 6.7L p.353) recommend <b>Mopar DOT 3 SAE J1703</b> for the brake master cylinder, so this entry is unscoped, following the live 2025 convention. Not DOT 4 and not DOT 5. Bottle number is this catalog\'s older HD line and is not headlined at 2026 scope. Grey rows.'
 }
 ], [19531,19573]);
-RPF_REGISTER("g|1793", [
+RPF_REGISTER("g|1792", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake Actuators — 2026 Genesis GV70 (Number HELD)',
@@ -703,7 +703,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an EPB actuator number for the 2026 N car. Rear brake service on this car is done in the EPB service mode for the actual car — never force a piston back. Actuator numbers HELD by side and VIN; a standard-car actuator is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [22374,22452]);
-RPF_REGISTER("g|1852", [
+RPF_REGISTER("g|1851", [
 {
 partId: 'brake-fluid', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 BMW 5 Series (2026 Grade HELD — See Companion)',
@@ -725,7 +725,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 brake-fluid grade or bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records <b>DOT 4 LV (low-viscosity DOT 4, ISO 4925 Class 6), bottle BMW 83132405977</b> at BMW-product level — carried only; confirm by VIN before buying. <b>Traps:</b> plain non-LV DOT 4 is not the carried spec for this DSC generation, and silicone DOT 5 is never acceptable. Only new fluid from a sealed container. Grey rows.'
 }
 ], [23012,23166]);
-RPF_REGISTER("g|1857", [
+RPF_REGISTER("g|1856", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lexus NX 350 (Spin-On — Number HELD For 2026, See Companion)',

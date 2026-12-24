@@ -864,7 +864,7 @@ rows: [
 companion: 'Spec entry — US specification data for the 2025 car, read this run, lists <b>electric power-assist speed-sensing steering</b>: this car has <b>no hydraulic power-steering pump, no reservoir and no power-steering fluid to buy or top up</b>. Heavy steering or a steering warning on a 2025 Cayenne is an electrical/sensor diagnosis, not a fluid top-up — do not add hydraulic fluid anywhere on the strength of an older car\'s layout. Grey rows.'
 }
 ], [15461,15539]);
-RPF_REGISTER("g|1666", [
+RPF_REGISTER("g|1665", [
 {
 partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Exterior Light Bulbs — 2026 Ford F-250 Super Duty Pickup (Series Split Chart Verified for 2026 in the 2026 Owner\'s Manual Bulb Chart)',
@@ -896,7 +896,7 @@ rows: [
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
 ], [19698,19740,19908]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2009", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

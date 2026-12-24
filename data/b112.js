@@ -586,7 +586,7 @@ rows: [
 companion: 'BOTH 2025 books read first-hand this run prescribe the NEW spec: mild hybrid book printed p.385 and plug-in hybrid book printed p.408 both read <b>fully synthetic engine oil, at least 0W-20 C6 (API SP), must be used — Volvo recommends VCC C6SP SAE 0W-20</b> (Castrol Edge Professional V 0W-20 is the named grade). <b>Volume splits by powertrain:</b> mild book <b>approx 6.1 litre incl filter</b>; plug-in book <b>approx 5.6 litre incl filter</b>. <b>Traps:</b> VCC C6SP replaced VCC RBS0-2AE for 2025 — the live 2018-2024 oil entry\'s spec does not carry forward; and a T8 filled to the B-car 6.1 L is overfilled by half a litre. No dipstick — the level is checked in the centre display (mild book section 13.5.2.1). No oil additives. Grey rows.'
 }
 ], [15356,15541]);
-RPF_REGISTER("g|1555", [
+RPF_REGISTER("g|1554", [
 {
 partId: 'blower-motor', make: 'Hyundai', model: 'Palisade', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Hyundai Palisade, Both Powertrains (Number HELD — Confirm By VIN)',
@@ -708,7 +708,7 @@ rows: [
 companion: '<b>Held honestly:</b> no blower motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Separate a control/resistor complaint from the motor itself before ordering, check the cabin air filter first on a weak-airflow complaint, and confirm by VIN and HVAC configuration (single-zone vs dual-zone). Grey rows are placeholders only.'
 }
 ], [17627,20768,21944,22022,22070,22114,22146,22223,22307,22342,25704,25745]);
-RPF_REGISTER("g|1780", [
+RPF_REGISTER("g|1779", [
 {
 partId: 'coolant-reservoir', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -730,7 +730,7 @@ rows: [
 companion: 'The manual\'s motor-compartment list (read this run via the manual mirror) names <b>two reservoirs — heater coolant reservoir and power control unit coolant reservoir</b> — checked between their MAX and MIN lines with the EV system cold. The two reservoirs serve different coolant classes and are not interchangeable by shape. Reservoir and cap numbers HELD by VIN and circuit.'
 }
 ], [22074,22111]);
-RPF_REGISTER("g|1989", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

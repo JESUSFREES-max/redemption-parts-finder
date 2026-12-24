@@ -756,7 +756,7 @@ rows: [
 companion: 'Held honestly: no Tesla page read this run prints the desiccant bag\'s own part number for the Model Y, in any year. <b>Verified 2025 service context (Tesla Model Y Service Manual procedures, read first-hand):</b> the bag lives in the <b>accumulator</b>, is removed and replaced as its own Desiccant (Remove and Replace) procedure, and a <b>new desiccant is installed as part of compressor replacement and of an A/C system flush for unknown oil quantity</b> — treat a compressor failure or an opened/contaminated system as a bag job too, not a compressor-only job. Weigh the old bag per Tesla procedure to account for trapped oil. No replacement interval is headlined here: no 2025 Model Y primary page read this run prints one, and the Model 3 interval is not imported across models. Order by VIN. Grey rows.'
 }
 ], [15425,25479]);
-RPF_REGISTER("g|1622", [
+RPF_REGISTER("g|1621", [
 {
 partId: 'cabin-air-filter', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Ram 2500 (Replace Every 12,000 Miles, Behind the Glove Box — Number HELD, Interval Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -778,7 +778,7 @@ rows: [
 companion: 'Service fact <b>verified for 2026, number held</b>: BOTH Maintenance Plans of the genuine 2026 manual (gas p.289, diesel p.293 area) carry <b>\'Replace the cabin air filter — to be replaced every 12,000 miles (19,000 km)\'</b>, and the replacement procedure (pp.302-303) places it <b>behind the glove compartment</b>, arrow pointing toward the floor, never removed with the blower running. The 2026 book prints <b>no cabin-filter part number</b>, so the 2019-2024 number in this catalog (68406048AA) is NOT carried into 2026 scope — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19538,19581]);
-RPF_REGISTER("g|1649", [
+RPF_REGISTER("g|1648", [
 {
 partId: 'fuel-filler-cap', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF Fillers — 2026 GMC Sierra 2500HD Duramax (Capped Diesel Filler, Blue DEF Cap Behind the Fuel/DEF Door — Verified for 2026 in the 2026 Duramax Supplement)',
@@ -800,7 +800,7 @@ rows: [
 companion: '<b>Verified for 2026</b>: the genuine 2026 Duramax supplement\'s DEF section (p.15) states <b>the blue DEF cap is behind the fuel/DEF door</b> and warns <b>do not remove the fuel and DEF caps at the same time</b> — the diesel truck HAS caps, and putting DEF in the fuel tank or diesel in the DEF tank is a costly error the shared door invites. <b>Split against the gasoline truck:</b> the L8T pickup is capless (own entry); chassis-cab and box-delete diesel trucks follow the supplement together with the manual\'s chassis-cab filling section. Cap numbers HELD by VIN. Grey rows.'
 }
 ], [19653,19827]);
-RPF_REGISTER("g|1822", [
+RPF_REGISTER("g|1821", [
 {
 partId: 'radiator', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 Volvo XC40 B4 / B5 — HELD (No Primary Number Verified)',
@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22749,22798]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -884,7 +884,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric inverter water pump IS fitted on the 2020-2022 Hybrid forms only in this range; the gasoline forms have no inverter and no such pump; no pump number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26502,29273,29588,30006,30226,31614]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1084,5 +1084,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a buyable part: torque, capacity and clearance figures follow the exact engine fitted; no Ford specification table was verified first-hand in this build, so no figure is printed as settled - the factory service information for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Engine Specifications - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry: the headline specifications of each engine on this range (2.4L 2017-2019 LX, 1.5L turbo, 2.0L hybrid system) are read from the Honda owner\'s manual Specifications section for the exact engine fitted - no specification figure is printed on this entry until that manual page for the engine fitted is the one being read, because figures differ by engine and a figure for the wrong engine is worse than none. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26645,26848,27002,27219,27428,27668,27881,28346,28524,28742,28945,29344,29532,29903,30114,30335,30735,31123,31313,31501]);
+], [26645,26848,27002,27219,27428,27668,27881,28346,28524,28742,28945,29344,29532,29903,30114,30335,30735,31123,31313,31501,31846]);

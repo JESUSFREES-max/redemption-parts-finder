@@ -163,7 +163,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual (pp.234-237) puts the <b>engine compartment fuse block on the driver side</b>, with the fuse puller in the block; replace a blown fuse only with one of the <b>identical size and rating</b> meeting GM specifications — oversized fuses can cause fire, and a borrowed same-amperage fuse from an unused feature is the book\'s roadside procedure. The 2026 chart read this run lists positions including <b>F01 STRTR MTR (starter motor)</b> and <b>F06 FTZM (fuel tank zone module)</b>, but equipment varies and amperage values are <b>HELD to the fuse block cover</b>, never guessed. Grey rows.'
 }
 ], [12248,13278,20468]);
-RPF_REGISTER("g|1612", [
+RPF_REGISTER("g|1611", [
 {
 partId: 'fuel-tank', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF Tanks — 2026 Ram 2500 6.7L Cummins (Diesel 28 / 31 / 32 / 50 gal by Cab and Bed, DEF 7.5 gal, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -185,7 +185,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 in the 2026 manual\'s diesel specifications</b> (p.354): fuel rows <b>28 gal (Standard Cab Longbed), 31 gal (Crew/Mega Cab Shortbed), 32 gal (Crew Cab Longbed), 50 gal (Crew Cab Longbed — If Equipped)</b> and <b>Diesel Exhaust Fluid Tank 7.5 gal (28.4 L)</b>. Configuration governs — read the truck\'s own build, never the trim badge. Tank and DEF pump/sender numbers HELD by VIN. Grey rows.'
 }
 ], [19522,19564]);
-RPF_REGISTER("g|1917", [
+RPF_REGISTER("g|1916", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Brake Lines and Hoses — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By Position And VIN)',

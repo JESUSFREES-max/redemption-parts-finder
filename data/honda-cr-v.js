@@ -7049,5 +7049,285 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the side mirror assembly differs by side, trim and equipment (turn-signal repeater, blind-spot and camera forms on this range) and by painted cap finish; the exact assembly is confirmed by side and equipment before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Engine Specifications - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this is a specification entry: the headline specifications of each engine on this range (2.4L 2017-2019 LX, 1.5L turbo, 2.0L hybrid system) are read from the Honda owner\'s manual Specifications section for the exact engine fitted - no specification figure is printed on this entry until that manual page for the engine fitted is the one being read, because figures differ by engine and a figure for the wrong engine is worse than none. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Windshield Washer Fluid - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: 'Commercial windshield washer fluid ONLY - Honda owner\'s manual: never engine antifreeze, never vinegar/water',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Commercial windshield washer fluid ONLY - Honda owner\'s manual: never engine antifreeze, never vinegar/water', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Commercial windshield washer fluid ONLY - Honda owner\'s manual: never engine antifreeze, never vinegar/water', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified in the US 2017 CR-V owner\'s manual (Refilling Window Washer Fluid): use only commercially available windshield washer fluid - do NOT use engine antifreeze (it damages paint) or a vinegar/water solution (it damages the washer pump). The US reservoir capacity figure was NOT verified in a US manual in this build (figures circulating online are from non-US manuals) and is not printed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Exterior Light Bulbs - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> per the US 2017 CR-V owner\'s manual bulb table (manual transcription read in this build): the serviceable halogen bulbs where fitted are high beam 60 W HB3, low beam 55 W H11 and fog 35 W H8, and the back-up light is 16 W; LED-type positions (LED headlamps on LED trims, DRL/position, front and mirror turn signals, brake/tail, rear turn and side markers) are lamp-assembly service, not bulb service. Non-US manual transcriptions circulating online give different wattages and are NOT used here. The exact bulb for the lamp fitted is confirmed before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED upgrade owed: this bulb entry carries the standing LED-everything standard - a verified LED upgrade row presented as De\'s Pick leads this entry once a verified, best-value-gated LED listing for the verified bulb size is hunted; the stock bulb stays listed below it. No LED listing is printed until that hunt verifies one. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Key Fob / Smart Key - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> there is no single key fob number for this range: the transmitter splits by Driver 1 / Driver 2 memory positions, by trim, and by gasoline vs Hybrid forms, and a replacement must match the vehicle\'s FCC ID (the KR5V2X family is the cross-reference family for this range in secondary sources) and be programmed to the car; the fob battery is CR2032 per the owner\'s manual. No single transmitter number is printed until the exact form is matched by VIN and FCC ID. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'ICCU (Integrated Charging Control Unit) - 2017-2022 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on 2017-2022 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> ICCU is Hyundai/Kia terminology and hardware - Honda fits no part by that name or function on this car. The CR-V Hybrid\'s power electronics live in the Intelligent Power Unit (IPU) under the cargo floor; charging/power-conversion faults on the Hybrid are diagnosed in the IPU and its components, and gasoline forms have no hybrid power unit at all. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Verified negative for the 2017-2022 Honda CR-V range catalogued here (the 2026-12-23 closing research for batches 1943-1946, Honda sources as noted in the note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Battery Terminal Ends - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Honda catalogues battery cable assemblies rather than bare terminal ends on this range, and the negative clamp carries the battery current (IBS) sensor as an assembly - a corroded or loose end is therefore serviced as the cable/clamp assembly for the exact engine and year fitted, never as a universal clamp cut onto the cable. No standalone terminal-end number is printed until the assembly for the vehicle fitted is verified in a Honda catalog. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Battery Charger / Maintainer - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: 'Universal 12V accessory - no Honda CR-V-specific OE part or specification exists (verified negative in Honda CR-V sources)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Universal 12V accessory - no Honda CR-V-specific OE part or specification exists (verified negative in Honda CR-V sources)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Universal 12V accessory - no Honda CR-V-specific OE part or specification exists (verified negative in Honda CR-V sources)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: no Honda source for this range specifies a charger or maintainer, so any charger row is a general 12V accessory pick, not a CR-V part. A maintainer is the right tool for a CR-V that sits (the 12V battery is small and the car\'s parasitic draw is real); charge a removed or deeply discharged battery off the car where possible, and never jump-charge through the hybrid system on Hybrid forms. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Honda', model: 'CR-V', y0: 2020, y1: 2022,
+title: 'Hybrid Battery Pack - 2020-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: 'Lithium-ion hybrid battery, 1.4 kWh, in the Intelligent Power Unit (IPU) under the cargo floor - Hybrid forms 2020-2022 only (Honda News / Honda warranty parts list)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Lithium-ion hybrid battery, 1.4 kWh, in the Intelligent Power Unit (IPU) under the cargo floor - Hybrid forms 2020-2022 only (Honda News / Honda warranty parts list)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Lithium-ion hybrid battery, 1.4 kWh, in the Intelligent Power Unit (IPU) under the cargo floor - Hybrid forms 2020-2022 only (Honda News / Honda warranty parts list)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified from Honda sources read in this build: the 2020-2022 CR-V Hybrid pack is lithium-ion, 1.4 kWh, packaged in the Intelligent Power Unit under the cargo floor (which is why Hybrid forms carry no spare tire), in a two-motor system rated 212 hp total system output; Honda\'s emissions-warranty parts list covers the Hybrid Battery Module 8 years/100,000 miles (10 years/150,000 miles in CARB states). Gasoline forms have no hybrid pack. Pack service is dealer-level high-voltage work - this entry carries no buy rows. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Honda', model: 'CR-V', y0: 2020, y1: 2022,
+title: 'Hybrid Battery Cooling Fan - 2020-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> verified as an existing named component - Honda\'s 2022 CR-V Hybrid emissions-warranty parts list names the Intelligent Power Unit Module Fan and the IPU air ducts - but no Honda part number for the fan was read in a Honda catalog in this build, so no number is printed. The owner\'s manual\'s instruction is to keep the IPU air intake clear: a covered intake overheats the battery and limits output, which is the first check on a Hybrid power-limit complaint before any fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Honda', model: 'CR-V', y0: 2020, y1: 2022,
+title: 'Hybrid Battery Fan Filter - 2020-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hybrid Battery Fan Filter - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> held, not marked not equipped: the IPU module fan on the 2020-2022 CR-V Hybrid is verified to exist, but no Honda source read in this build lists a serviceable battery-fan filter part, replacement item or service interval for this car (unlike Toyota hybrids, which do carry serviceable fan filters). No filter number is printed until a Honda catalog shows one; the service action Honda does publish is keeping the IPU air intake clear of obstruction. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'A/C Compressor - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: '38810-5AA-A03 (1.5L turbo) - verified, Honda Service Bulletin 23-040; supersession 38810-5AA-A06 reported current (secondary)',
+rows: [
+{ brand: 'Honda (OEM)', part: '38810-5AA-A03 (1.5L turbo) - verified, Honda Service Bulletin 23-040; supersession 38810-5AA-A06 reported current (secondary)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '38810-5AA-A03 (1.5L turbo) - verified, Honda Service Bulletin 23-040; supersession 38810-5AA-A06 reported current (secondary)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified for the 1.5L turbo from American Honda Service Bulletin 23-040 (read in this build, NHTSA-hosted): 38810-5AA-A03 is the 2017-2022 CR-V 1.5T compressor (the bulletin lists it as the failed part number for the shaft-seal repair); a later supersession 38810-5AA-A06 is reported current by a Honda parts retailer summary (secondary, not read on a Honda page). The 2.4L LX compressor number and the Hybrid\'s electrically-driven compressor number were NOT primary-verified in this build and are not printed - the Hybrid compressor is a different, electric part and the gasoline numbers never substitute for it. A compressor is condemned on proven clutch/shaft-seal/internal evidence, never on a warm-air complaint alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'A/C Condenser - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the condenser form is specific to this range and its receiver-drier desiccant arrangement; a candidate number circulating in aftermarket guides was NOT read on a Honda or manufacturer catalog page in this build and is not printed. A condenser is condemned on proven leakage (dye/pressure evidence) or frontal-damage evidence, and the desiccant is renewed whenever the system is opened to air. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'A/C Desiccant / Receiver-Drier - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no standalone Honda desiccant number was read in a Honda source in this build: on this platform the desiccant is expected to be a serviceable bag at the condenser side tank / supplied with the condenser, but that arrangement was not verified for the US 2017-2022 CR-V in a Honda source here, so no number and no arrangement claim is printed as fact. The desiccant is renewed whenever the refrigerant circuit is opened to air, regardless of which component is being replaced. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Blower Motor - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a candidate number for this range (a TLA model-code number) appears in aftermarket technical summaries read in this build, but it was not read on a Honda dealer catalog page, so it is treated as discovery only and is NOT printed. A blower motor is condemned on proven electrical evidence at the motor (power, ground and speed signal verified, resistor/power-transistor ruled out) before it is replaced, never on a no-blow complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Heater Core - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a Honda OEM catalog page for a CR-V heater core was opened in this build, but its year/market fitment for the US 2017-2022 range was not stated on the page, so that number cannot be assigned to this range and is not printed. A heater core is condemned on proven coolant leakage into the cabin or proven internal blockage (temperature split across the core with flow verified), never on a no-heat complaint alone - air locks, blend doors and low coolant are ruled out first. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Blend Door Actuator - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no blend door (air-mix) actuator number for this range was read in a Honda catalog source in this build; numbers from earlier CR-V generations found in the same search do NOT apply to this car and are not printed. An actuator is condemned on proven evidence (scan-tool position feedback or direct observation of the door shaft while commanding the actuator), never on a temperature complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'A/C Refrigerant - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: 'HFO-1234yf (R-1234yf) - ALL engines, verified, Honda owner\'s manual Specifications',
+rows: [
+{ brand: 'Honda (OEM)', part: 'HFO-1234yf (R-1234yf) - ALL engines, verified, Honda owner\'s manual Specifications', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'HFO-1234yf (R-1234yf) - ALL engines, verified, Honda owner\'s manual Specifications', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified in the Honda owner\'s manual Specifications section (2017-2020 gas and 2020 Hybrid manuals read in this build): every engine on this range - 2.4L, 1.5L turbo and 2.0L Hybrid - uses HFO-1234yf (R-1234yf), NOT R-134a (aftermarket listings claiming R-134a for this generation are wrong). Charge quantity by engine: 2.4L 14.6-16.4 oz (415-465 g); 1.5L turbo 15.3-17.1 oz (435-485 g); 2.0L Hybrid 14.6-16.4 oz (415-465 g). Charge by weight to the manual figure for the engine fitted, never by pressure alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'A/C Compressor Oil - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: 'POE oil, type by engine - verified, Honda owner\'s manual Specifications (2.4L: RB100EV-01; 1.5T: RL85HM POE; Hybrid: ND-OIL 11 POE)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'POE oil, type by engine - verified, Honda owner\'s manual Specifications (2.4L: RB100EV-01; 1.5T: RL85HM POE; Hybrid: ND-OIL 11 POE)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'POE oil, type by engine - verified, Honda owner\'s manual Specifications (2.4L: RB100EV-01; 1.5T: RL85HM POE; Hybrid: ND-OIL 11 POE)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified in the Honda owner\'s manual Specifications section read in this build - the oil type differs by engine and the types are NOT interchangeable: 2.4L (2017-2019 LX) RB100EV-01, system quantity 5.80-6.53 cu-in (95-107 cc); 1.5L turbo RL85HM (POE), 4.70-6.28 cu-in (77-103 cc); 2.0L Hybrid ND-OIL 11 (POE), 7.32-8.24 cu-in (120-135 cc). Honda TSB 23-040 also lists 1.5T service oils 38899-RLV-A01 (POE, being phased out) and 38899-64A-A02 (RB100EV). The Hybrid\'s electric compressor requires its POE oil - PAG oil in a Hybrid compressor is an insulation failure, not a shortcut. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'A/C O-Ring (by Size) - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: '80871-SN7-003 (suction hose, 5/8 in) + 80872-SN7-003 (discharge hose, 1/2 in) - compressor hose O-rings, 1.5T, verified, Honda Service Bulletin 23-040',
+rows: [
+{ brand: 'Honda (OEM)', part: '80871-SN7-003 (suction hose, 5/8 in) + 80872-SN7-003 (discharge hose, 1/2 in) - compressor hose O-rings, 1.5T, verified, Honda Service Bulletin 23-040', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '80871-SN7-003 (suction hose, 5/8 in) + 80872-SN7-003 (discharge hose, 1/2 in) - compressor hose O-rings, 1.5T, verified, Honda Service Bulletin 23-040', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified from American Honda Service Bulletin 23-040 (read in this build): for the 2017-2022 CR-V 1.5L turbo, the compressor suction-hose O-ring is 80871-SN7-003 (5/8 in) and the discharge-hose O-ring is 80872-SN7-003 (1/2 in). Those two joints are what is verified here - a full-system O-ring set for every other joint was not verified in a Honda source in this build and no set number is printed. A/C O-rings are single-use: every joint opened gets new O-rings, lubricated with the compressor oil specified for the engine fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Tire - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: '235/65R17 104H (LX) / 235/60R18 103H (EX, EX-L) / 235/55R19 101H (Touring 2020-2022) - verified, Honda News specification tables',
+rows: [
+{ brand: 'Honda (OEM)', part: '235/65R17 104H (LX) / 235/60R18 103H (EX, EX-L) / 235/55R19 101H (Touring 2020-2022) - verified, Honda News specification tables', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '235/65R17 104H (LX) / 235/60R18 103H (EX, EX-L) / 235/55R19 101H (Touring 2020-2022) - verified, Honda News specification tables', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified from Honda News specification tables read in this build: 2017-2019 - LX 235/65R17 104H, EX/EX-L/Touring 235/60R18 103H (no 19-inch tire was offered); 2020-2022 gasoline - LX 235/65R17, EX/EX-L 235/60R18, Touring 235/55R19 101H (the Touring moved to 19-inch for 2020), SE (2021-2022) on the 17-inch fitment; 2020-2022 Hybrid - EX/EX-L 235/60R18, Touring 235/55R19. The tire on the car and the door-jamb placard are the referees - match the size fitted, and replace in axle pairs at minimum with the same size and load index. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Wheel / Rim - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: '17x7.5 / 18x7.5 / 19x7.5 by trim (spare wheel 17x4T) - verified, Honda News / owner\'s manual Specifications',
+rows: [
+{ brand: 'Honda (OEM)', part: '17x7.5 / 18x7.5 / 19x7.5 by trim (spare wheel 17x4T) - verified, Honda News / owner\'s manual Specifications', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: '17x7.5 / 18x7.5 / 19x7.5 by trim (spare wheel 17x4T) - verified, Honda News / owner\'s manual Specifications', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified from Honda sources read in this build: wheel sizes follow the tire fitment - 17x7.5 with the 235/65R17, 18x7.5 with the 235/60R18, 19x7.5 with the 235/55R19 (2020+ Touring), and the compact-spare wheel is 17x4T. Bolt pattern and centre bore were NOT stated in a Honda source retrieved in this build and are not printed here - confirm them against the wheel fitted before ordering a replacement. A rim is condemned on proven bend, crack or bead-seat corrosion evidence, checked with the tire off where the damage is hidden. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Lug Nuts - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> lug thread and seat form were NOT stated in a Honda source retrieved in this build (independent wheel references agree unanimously on the pattern for this car, but that is not a Honda citation, so no thread size is printed as Honda-verified here). The owner\'s-manual torque figure reported for this range is 80 lbf-ft (108 N-m) in a star pattern - re-torque after 50-100 miles on any wheel that has been off. OE nuts are ball-seat: never substitute conical-seat tuner nuts on OE wheels, whatever the thread. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'TPMS Sensor - 2017-2022 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM)', oemPart: 'TPMS Sensor - NOT EQUIPPED on 2017-2022 Honda CR-V',
+rows: [
+{ brand: 'Honda (OEM)', part: 'TPMS Sensor - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'TPMS Sensor - NOT EQUIPPED on 2017-2022 Honda CR-V', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> verified in Honda\'s own material read in this build (Honda News 2017 CR-V chassis release and the Honda Owner\'s Guide): this car\'s TPMS is INDIRECT - it compares rolling radius through the existing ABS wheel-speed sensors and fits NO pressure sensor in any wheel. There is no sensor to replace, no relearn tool applies, and a TPMS light after a tire service is handled by the TPMS Calibration procedure in the vehicle settings (about 30 minutes of cumulative driving at 30-65 mph), not by buying a sensor. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Verified negative for the 2017-2022 Honda CR-V range catalogued here (the 2026-12-23 closing research for batches 1943-1946, Honda sources as noted in the note): no such part is fitted, so no number exists to print and no buy rows are owed for it. Confirm by VIN before ordering.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Spare Tire & Jack Kit - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on gasoline forms the kit is the T155/90D17 temporary spare on its 17x4T steel wheel with the jack and tools under the cargo floor (see the Spare Tire entry); on Hybrid forms there is NO spare and NO jack kit for one - Honda fits the Tire Repair Kit instead (see the Tire Mobility Kit entry), because the hybrid battery unit occupies the space. No kit part number was verified in a Honda catalog in this build, so no number is printed; a missing gasoline-car kit is replaced by size (T155/90D17), not by a universal kit. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Spare Tire - 2017-2022 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: 'T155/90D17 112M temporary spare, 60 psi - gasoline forms, verified, Honda News specification tables; Hybrid forms NOT EQUIPPED (tire repair kit instead)',
+rows: [
+{ brand: 'Honda (OEM)', part: 'T155/90D17 112M temporary spare, 60 psi - gasoline forms, verified, Honda News specification tables; Hybrid forms NOT EQUIPPED (tire repair kit instead)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'T155/90D17 112M temporary spare, 60 psi - gasoline forms, verified, Honda News specification tables; Hybrid forms NOT EQUIPPED (tire repair kit instead)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified specification:</b> verified from Honda News specification tables read in this build: every gasoline trim carries the T155/90D17 112M compact spare (17x4T steel wheel) at 60 psi. Hybrid forms (2020-2022) are verified NOT EQUIPPED with a spare - their specification is the Tire Repair Kit with 24-hour assistance, and the hybrid manual\'s flat-tire procedure is repair-kit only (small tread punctures only; a puncture over 3/16 in or any sidewall damage means a tow). A temporary spare is a get-to-a-shop tire: 50 mph maximum, shortest distance, and its age counts even unused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Tire Repair Kit - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the tire repair kit is the flat-tire provision on Hybrid forms (2020-2022) in place of a spare (verified, Honda sources - see the Spare Tire entry): sealant and a 12V compressor for small tread punctures only. No Honda kit part number was verified in a Honda catalog in this build, so no number is printed. Sealant has an expiry date - check the bottle on any Hybrid before relying on it, and a sealant-repaired tire still needs a proper internal repair or replacement at a tire shop. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Tire Mobility Kit - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry is the same provision as the Tire Repair Kit entry under its other common name - the sealant-plus-compressor mobility kit fitted to Hybrid forms (2020-2022) instead of a spare tire (verified, Honda sources). No separate Honda mobility-kit number was verified in a Honda catalog in this build, so no second number is printed and no second kit exists to buy: order against the Tire Repair Kit entry. Gasoline forms carry a real spare and no mobility kit. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'Honda', model: 'CR-V', y0: 2021, y1: 2022,
+title: 'Spark Plugs - 2021-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Spark Plugs - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this entry covers the 2021-2022 gap in this car\'s spark plug coverage: the 2017-2020 1.5L turbo plug is verified and stocked on its own entry, but no primary Honda source read in this build confirms the plug number carries unchanged into 2021-2022, so no number is printed here rather than extending the earlier entry by assumption. Confirm by VIN before ordering - a turbo direct-injection plug is heat-range and gap specific, and the wrong plug costs an engine, not a re-order. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29,30,44,46,141,424,425,426,427,4114,4115,4116,4117,4118,4119,4120,4121,4122,4123,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,4350,5502,5503,5504,5505,5506,5507,5508,5509,5510,5511,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,6831,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7450,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,7920,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,13552,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,17095,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460,26461,26462,26463,26464,26465,26466,26467,26468,26469,26470,26471,26472,26473,26474,26475,26476,26477,26478,26479,26480,26481,26482,26483,31565,31566,31567,31568,31569,31570,31571,31572,31573,31574,31575,31576,31577,31578,31579,31580,31581,31582,31583,31584,31585,31586,31587,31588,31589,31590,31591,31592,31593,31594,31595,31596,31597,31598,31599,31600,31601,31602,31603,31604,31605,31606,31607,31608,31609,31610,31611,31612,31613,31614,31615,31616,31617,31618,31619,31620,31621,31622,31623,31624,31625,31626,31627,31628,31629,31630,31631,31632,31633,31634,31635,31636,31637,31638,31639,31640,31641,31642,31643,31644,31645,31646,31647,31648,31649,31650,31651,31652,31653,31654,31655,31656,31657,31658,31659,31660,31661,31662,31663,31664,31665,31666,31667,31668,31669,31670,31671,31672,31673,31674,31675,31676,31677,31678,31679,31680,31681,31682,31683,31684,31685,31686,31687,31688,31689,31690,31691,31692,31693,31694,31695,31696,31697,31698,31699,31700,31701,31702,31703,31704,31705,31706,31707,31708,31709,31710,31711,31712,31713,31714,31715,31716,31717,31718,31719,31720,31721,31722,31723,31724,31725,31726,31727,31728,31729,31730,31731,31732,31733,31734,31735,31736,31737,31738,31739,31740,31741,31742,31743,31744,31745,31746,31747,31748,31749,31750,31751,31752,31753,31754,31755,31756,31757,31758,31759,31760,31761,31762,31763,31764,31765,31766,31767,31768,31769,31770,31771,31772,31773,31774,31775,31776,31777,31778,31779,31780,31781,31782,31783,31784,31785,31786,31787,31788,31789,31790,31791,31792,31793,31794,31795,31796,31797,31798,31799,31800,31801,31802,31803,31804,31805,31806,31807,31808,31809,31810,31811,31812,31813,31814,31815,31816,31817,31818,31819,31820,31821,31822,31823,31824,31825,31826,31827,31828,31829,31830,31831,31832,31833,31834,31835,31836,31837,31838,31839,31840,31841,31842,31843,31844,31845]);
+], [29,30,44,46,141,424,425,426,427,4114,4115,4116,4117,4118,4119,4120,4121,4122,4123,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,4350,5502,5503,5504,5505,5506,5507,5508,5509,5510,5511,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,6831,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7450,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,7920,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,13552,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,17095,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460,26461,26462,26463,26464,26465,26466,26467,26468,26469,26470,26471,26472,26473,26474,26475,26476,26477,26478,26479,26480,26481,26482,26483,31565,31566,31567,31568,31569,31570,31571,31572,31573,31574,31575,31576,31577,31578,31579,31580,31581,31582,31583,31584,31585,31586,31587,31588,31589,31590,31591,31592,31593,31594,31595,31596,31597,31598,31599,31600,31601,31602,31603,31604,31605,31606,31607,31608,31609,31610,31611,31612,31613,31614,31615,31616,31617,31618,31619,31620,31621,31622,31623,31624,31625,31626,31627,31628,31629,31630,31631,31632,31633,31634,31635,31636,31637,31638,31639,31640,31641,31642,31643,31644,31645,31646,31647,31648,31649,31650,31651,31652,31653,31654,31655,31656,31657,31658,31659,31660,31661,31662,31663,31664,31665,31666,31667,31668,31669,31670,31671,31672,31673,31674,31675,31676,31677,31678,31679,31680,31681,31682,31683,31684,31685,31686,31687,31688,31689,31690,31691,31692,31693,31694,31695,31696,31697,31698,31699,31700,31701,31702,31703,31704,31705,31706,31707,31708,31709,31710,31711,31712,31713,31714,31715,31716,31717,31718,31719,31720,31721,31722,31723,31724,31725,31726,31727,31728,31729,31730,31731,31732,31733,31734,31735,31736,31737,31738,31739,31740,31741,31742,31743,31744,31745,31746,31747,31748,31749,31750,31751,31752,31753,31754,31755,31756,31757,31758,31759,31760,31761,31762,31763,31764,31765,31766,31767,31768,31769,31770,31771,31772,31773,31774,31775,31776,31777,31778,31779,31780,31781,31782,31783,31784,31785,31786,31787,31788,31789,31790,31791,31792,31793,31794,31795,31796,31797,31798,31799,31800,31801,31802,31803,31804,31805,31806,31807,31808,31809,31810,31811,31812,31813,31814,31815,31816,31817,31818,31819,31820,31821,31822,31823,31824,31825,31826,31827,31828,31829,31830,31831,31832,31833,31834,31835,31836,31837,31838,31839,31840,31841,31842,31843,31844,31845,31846,31847,31848,31849,31850,31851,31852,31853,31854,31855,31856,31857,31858,31859,31860,31861,31862,31863,31864,31865,31866,31867,31868,31869,31870,31871,31872,31873]);

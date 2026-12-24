@@ -769,7 +769,7 @@ rows: [
 companion: 'The 2025 UX 300h Owner Manual pages read in this run print <b>no front wiper blade lengths or numbers</b> — HELD for 2025 (the wiper replacement pages were not among the pages verified first-hand before the read window closed; see the research notes). No length is borrowed from the UX 200/250h books or from retailer fitment charts — measure both blades on the exact car. Grey rows.'
 }
 ], [14620,14772]);
-RPF_REGISTER("g|1658", [
+RPF_REGISTER("g|1657", [
 {
 partId: 'fuel-tank', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Ford F-250 Super Duty (Gas 34 gal / 48 gal at 176-in Wheelbase; Diesel 29 / 34 / 48 gal by Wheelbase, Verified for 2026 in the 2026 Owner\'s Manual and Ford Media Specifications)',
@@ -791,7 +791,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 for the F-350</b>: the genuine 2026 owner\'s manual (Fuel Tank Capacity - Gasoline / - Diesel, printed pp.216-217), complete-vehicle lines only: <b>gas 34.0 gal for every wheelbase except 176-in, which takes 48.0 gal; diesel 29.0 gal (142/148-in wheelbase), 34.0 gal (160/164-in), 48.0 gal (176-in)</b>. Ford Media\'s 2026 Technical Specifications print the same ladder by cab and do NOT split it by model — the F-350 (SRW or DRW) takes these same complete-vehicle tanks; that sameness was read in both sources this run, not assumed from the F-250 layer. The incomplete-vehicle and aft-axle tank lines in the shared Super Duty book are chassis-cab figures and are NOT claimed for an F-350 pickup. Confirm your wheelbase before ordering; tank, pump module and sender numbers HELD by VIN. Grey rows.'
 }
 ], [19685,19727]);
-RPF_REGISTER("g|2002", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'half-shaft-drive-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Half Shaft / Drive Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

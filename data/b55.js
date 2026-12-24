@@ -1014,7 +1014,7 @@ rows: [
 companion: '<b>Held honestly:</b> no high-pressure fuel pump part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> this engine family uses direct injection with a cam-driven high-pressure pump alongside the in-tank module (the live 2025 fuel-pump entry, batch 1311, carries the tank split 23.6 gal Base / 27.8 gal MAX, manual p.188); confirm by VIN — no F-150 pump number is borrowed. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14224,17637,17638,20764,20872,20911,21004,22033,25608,25677]);
-RPF_REGISTER("g|1632", [
+RPF_REGISTER("g|1631", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Chevrolet Silverado 2500HD Duramax (22,500 Miles / 2 Years / DIC Message — Number HELD, Interval Verified for 2026 in the 2026 Duramax Supplement)',
@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19607,19775]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'ev-system-coolant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EV System Coolant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1098,7 +1098,7 @@ rows: [
 companion: '<b>Held honestly:</b> an EV-system coolant circuit exists only on the Hybrid forms, where the power electronics carry their own coolant loop and specification; gasoline forms have no such circuit. No coolant number is printed until the Hybrid loop specification is verified in a primary Honda source. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26646,29154,29345,30116,30337,31815]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -1180,7 +1180,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: these trucks steer with electric power assist (EPAS) - there is no hydraulic power steering pump and no power steering fluid service of the conventional kind (see the power-steering-pump entry, NOT EQUIPPED). This general view exists so the item is findable under either tree name; steering complaints on this range are diagnosed electrically and mechanically, never by topping up a reservoir that is not there. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27676,27889,28147,28355,28951,29349,29533,30344]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Turbo Outlet O-Ring - 2016-2021 Honda Civic (HELD)',

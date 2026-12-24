@@ -609,7 +609,7 @@ rows: [
 companion: 'FY CAR. Carried forward from this catalog\'s live Q5 verification with disclosure: Audi\'s own 2021 service / fluid-capacity data for the Q5 (FY) lists the 2.0L at <b>VW 508 00 (0W-20), 5.2 L (5.5 qt) with filter</b>, and the live 2021-2025 Q5 entry already scopes that spec to 2025 — the facelift B-cycle engine is built around this oil, and the <b>55 TFSI e plug-in hybrid uses the same 2.0L and the same spec</b>. The 2025 sources read this run confirm the FY powertrains carry over unchanged. <b>Traps:</b> do NOT substitute the pre-facelift VW 502 00 5W-40; a generic 0W-20 without the VW 508 00 approval is NOT this oil; one secondary guide prints 5.9 qt — Audi\'s table says 5.2 L and the table governs. The underhood approval sticker is the final word. Grey rows.'
 }
 ], [15320,15581]);
-RPF_REGISTER("g|1521", [
+RPF_REGISTER("g|1520", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Kia Sorento 2.5L (8-Speed Automatic — ATF SP4M-1, 6.5 L — Verified in the 2026 Owner\'s Manual)',
@@ -631,7 +631,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 8-speed automatic’s fluid — <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1, 6.87 US qt (6.5 L)</b> total fill — is carried from this catalog’s live 2023–2025 Sportage entry (NQ5 manual table; the same fluid family and 6.5 L appear in Kia’s NQ5 webhelp table read this run). The printed figure is a total fill, not a drain amount. The book warns a non-specified fluid, even one marked compatible, can cause shift deterioration and transmission failure. SP-IV fluid from the older Sportage is a different spec. Grey rows.'
 }
 ], [16936,17020]);
-RPF_REGISTER("g|1773", [
+RPF_REGISTER("g|1772", [
 {
 partId: 'brake-caliper', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Calipers — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -743,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22047,22098,22131,22210,22293,22410,22496,22536,25705,25747,25767]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'control-arm', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Control Arm — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

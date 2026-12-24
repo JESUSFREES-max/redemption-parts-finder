@@ -442,7 +442,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), Lights and bulbs, p.381</b> — <b>all headlights and other lights use at least LED technology</b>, and in the event of a fault the manufacturer recommends having the work performed by an authorized or qualified service partner — there is <b>no replaceable bulb</b> to order for this car. The same section covers the headlight glass: the inside can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held (see the headlight-assembly entry), order by VIN. Grey rows are placeholders only.'
 }
 ], [15500,15721,16599,25116]);
-RPF_REGISTER("g|1558", [
+RPF_REGISTER("g|1557", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Honda Pilot (Number HELD)',
@@ -464,7 +464,7 @@ rows: [
 companion: 'Held honestly: the live 2025 CX-5 entry held the TPMS sensor number and this run verified none for the 2026 car, so none is printed. One sensor per wheel; stems, seals and nuts are serviced with the sensor, and a sensor swap is finished with the car\'s relearn procedure. A light that flashes at start-up before staying on is a system/sensor fault, not low pressure. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17720,17899]);
-RPF_REGISTER("g|1758", [
+RPF_REGISTER("g|1757", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Toyota Tacoma 2.4L Turbo (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -566,7 +566,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
 }
 ], [22004,22050,22088,22132,22175,22250,22294,22321,25748,25768]);
-RPF_REGISTER("g|1934", [
+RPF_REGISTER("g|1933", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

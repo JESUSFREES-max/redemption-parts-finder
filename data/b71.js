@@ -589,7 +589,7 @@ rows: [
 companion: 'V8 cars only. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, which verified for those cars by name: <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong. The same underhood-sticker rule from the 2025 manual applies: the sticker on your car is the final word. Grey rows.'
 }
 ], [15619,15729,15730]);
-RPF_REGISTER("g|1768", [
+RPF_REGISTER("g|1767", [
 {
 partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Wheel Hub / Bearing Assemblies — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
@@ -681,7 +681,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a hub or bearing number for the 2026 N car, which carries 400 mm front brakes and 275-section tires — loads no standard hub listing was verified against. Numbers HELD by corner and VIN. Grey rows are placeholders only.'
 }
 ], [22026,22059,22103,22183,22218,22257,22301,22336,22478]);
-RPF_REGISTER("g|1770", [
+RPF_REGISTER("g|1769", [
 {
 partId: 'side-mirror', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Feature Splits by Trim)',
@@ -803,7 +803,7 @@ rows: [
 companion: 'Volkswagen Newsroom 2026-lineup release (read this run): <b>S Plus models receive a factory-installed HomeLink mirror</b> — that is the INTERIOR rearview mirror, not a door mirror, and it is verified here only so the two are never confused on a parts order. <b>HELD:</b> no VW primary source read this run prints a 2026 door-mirror number; mirrors on this car can carry signal, camera and folding equipment, so they are bought by side, trim and VIN. Grey rows.'
 }
 ], [22037,22065,22116,22158,22278,22292,22320,22377,22407,22513,22553,22593]);
-RPF_REGISTER("g|1789", [
+RPF_REGISTER("g|1788", [
 {
 partId: 'key-fob', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a smart-key or transmitter part number for the 2026 N car. Key numbers HELD by VIN; a new key is a programming job, not just a part sale. (The key-fob BATTERY is its own entry in this batch.) Grey rows are placeholders only.'
 }
 ], [22288,22466]);
-RPF_REGISTER("g|1855", [
+RPF_REGISTER("g|1854", [
 {
 partId: 'headlight-assembly', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 BMW 5 Series (Each Side By VIN — Number HELD)',

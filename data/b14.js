@@ -629,7 +629,7 @@ rows: [
 companion: 'Rear pads to <b>FMSI D1724</b> — the fitment already verified for the 2017-2025 Ridgeline in this catalog\'s depth build (Honda 43022-TG7-A00 / 43022-TZ5-A00 family). Service trigger from the 2025 book: inspect front and rear brakes and check parking brake adjustment at every <b>B service</b> (read first-hand); the book prints no pad number (disclosed). This truck has an electric parking brake — follow the service procedure for the rear calipers rather than forcing the pistons back. Grey rows.'
 }
 ], [15162,15195]);
-RPF_REGISTER("g|1605", [
+RPF_REGISTER("g|1604", [
 // Batch 929: Ram 2500 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
@@ -653,7 +653,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>6.4L HEMI V8 at 405 maximum horsepower and 429 lb-ft</b>, with <b>maximum gas towing 18,150 lb and maximum gas payload 7,590 lb, properly equipped</b>. The genuine 2026 Owner\'s Manual (E5, vehicleinfo.mopar.com, read first-hand this run) carries full 6.4L gasoline sections — fuel (p.345), fluids (pp.348-349), capacities (p.353) and its own Maintenance Plan (p.288). <b>Two engines only for 2026</b> — this HEMI and the High-Output 6.7L Cummins (own entry). <b>2500 fence:</b> the Ram 2500\'s maximum gas payload is 3,930 lb — that is the smaller truck\'s figure, never this one-ton\'s. <b>Trap:</b> Ram 1500 HEMI figures (395 hp) and Ram 3500 Chassis Cab figures are different trucks and are NOT used here. Grey rows.'
 }
 ], [19514,19556]);
-RPF_REGISTER("g|1651", [
+RPF_REGISTER("g|1650", [
 {
 partId: 'serpentine-belt', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Drive Belts — 2026 GMC Sierra 2500HD Duramax (Engine Belt Routing Single/Dual Generator Plus Separate Fan Drive Belt, Verified for 2026 — Belt Numbers HELD)',
@@ -675,7 +675,7 @@ rows: [
 companion: '<b>Routing verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement\'s Engine Drive Belt Routing page (p.65) prints <b>single-generator and dual-generator routings plus a separate Fan Drive Belt Routing</b> — this diesel runs TWO belts, and which engine belt a truck takes depends on its generator fitment. No belt part number is printed in the supplement or the owner\'s manual, so none is headlined. Match generator count and belt length off YOUR truck and confirm by VIN. Grey rows.'
 }
 ], [19656,19829]);
-RPF_REGISTER("g|1741", [
+RPF_REGISTER("g|1740", [
 {
 partId: 'front-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Kia EV9 (14.2 in Vented Disc — Rotor Number HELD)',

@@ -553,7 +553,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — suspension mounting bolts are a named ch.8 inspection item in the 2025 book (p.8-13); bar, link design and numbers are <b>not printed</b> in that owner book — carried across to the 2024 car of the same generation and labelled carried. The 2024 book read this run likewise names only the generic <b>suspension mounting bolts</b> check (check the suspension connections for looseness or damage; retighten to the specified torque) and prints no link design or number — so no 2024-specific link fact is promoted here. Front and rear link sameness is <b>NEEDS CONFIRMATION</b>, never assumed; replace links in axle pairs and check joint play with the suspension loaded. <b>Overlap disclosed:</b> a wide engine-less 2023-2024 sway-bar-link HELD entry already exists in this catalog — it also holds the number; nothing conflicts. Numbers HELD by corner and VIN. Grey rows.'
 }
 ], [14179,14201,25586]);
-RPF_REGISTER("g|1592", [
+RPF_REGISTER("g|1591", [
 {
 partId: 'wheel-rim', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Wheels — 2026 GMC Yukon (20-in Standard, 22-in Available, 24-in Denali Ultimate — Verified for 2026 in GMC Pressroom Specifications)',
@@ -575,7 +575,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>20-in aluminum standard, 22-in aluminum available, 24-in standard on Denali Ultimate</b>. No GM wheel part number or offset was verified for 2026, so none is printed — confirm by VIN and match the size stamped on the wheel coming off. Grey rows are placeholders only.'
 }
 ], [19111,21254]);
-RPF_REGISTER("g|1680", [
+RPF_REGISTER("g|1679", [
 {
 partId: 'complete-transmission', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Complete Transmission — 2026 Toyota Sequoia (10-Speed Automatic With Bell-Housing Motor Generator, Verified for 2026 in Toyota Pressroom; Assembly Number HELD)',
@@ -597,7 +597,7 @@ rows: [
 companion: 'Unit <b>verified for 2026, number held</b>: Toyota\'s 2026 Tundra release material (read in search extract this run) describes the i-FORCE MAX hybrid\'s <b>10-speed automatic with the motor generator within the bell housing between the twin-turbo engine and the transmission</b> — a conventional automatic, not an e-CVT; the genuine 2026 hybrid manual (OM0C085U) verifies its fluid as Toyota Genuine ATF WS, 12.4 qt. reference (printed p.572) — the hybrid figure, not the gas book\'s 11.7 qt. <b>Held honestly: no primary source read this run printed a complete-transmission assembly number for the 2026 hybrid Tundra, so none is printed — a complete unit is priced by VIN.</b> The gas truck\'s complete transmission has its own live entry. Grey rows.'
 }
 ], [19866,19978]);
-RPF_REGISTER("g|1764", [
+RPF_REGISTER("g|1763", [
 {
 partId: 'inverter-radiator', make: 'Toyota', model: 'Tacoma', motor: 'Hybrid', engine: '2.4L Hybrid', y0: 2026, y1: 2026,
 title: 'Inverter / Power Control Unit Radiator — 2026 Toyota Tacoma Hybrid i-FORCE MAX (Separate PCU Circuit — Number HELD) (CARRIED — Verified for 2026 in Batch 886, Same Generation)',
@@ -619,7 +619,7 @@ rows: [
 companion: 'The PCU cooling circuit rejects its heat through its own low-temperature radiator, distinct from the heater-circuit radiator — but the 2026 car sits on a <b>new platform</b> (Subaru U.S. Media Center 2026 Solterra press kit (read first-hand this run)) and no PCU radiator number was verified from a Subaru catalog line this run: HELD by VIN. Hoses and seals in the audit with any listing.'
 }
 ], [22017,22091]);
-RPF_REGISTER("g|1919", [
+RPF_REGISTER("g|1918", [
 {
 partId: 'washer-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Windshield Washer Pump — 2010–2015 Toyota Prius (Number HELD)',
@@ -651,7 +651,7 @@ rows: [
 companion: '<b>Held honestly:</b> the washer pump is a single reservoir-mounted pump on most forms of this range (front/rear switching by polarity/valve arrangement); it is condemned on proven electrical evidence at the pump and a confirmed-clear nozzle and hose path, never on a no-spray complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25438,26466,31843]);
-RPF_REGISTER("g|1983", [
+RPF_REGISTER("g|1982", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oil Filter Housing Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

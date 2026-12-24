@@ -637,7 +637,7 @@ rows: [
 companion: '<b>HELD honestly:</b> this catalog held the refrigerant type and charge at the 2025 scope — <b>NEEDS CONFIRMATION from the underhood label</b> — and no 2026 BMW source read this run prints either, so neither is asserted here and no refrigerant type is headlined on inference from other BMW cars. Charge by weight from the label on the actual car, never by pressure alone. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
 ], [16036,16154,22650,22825,22912]);
-RPF_REGISTER("g|1535", [
+RPF_REGISTER("g|1534", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Hyundai Santa Fe — HELD',
@@ -679,7 +679,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru catalog line pinning a front pad number to this generation was verified for the 2025 car in this catalog, and none was verified for 2026, so none is printed — a pad number circulating in secondary roundups for this generation traces to other Subaru applications and is fenced out. Verified context for 2026 (Subaru USA): 4-wheel ventilated disc brakes, <b>12.4 in front / 11.8 in rear rotors</b> on the standard car and <b>12.6 in front</b> on the heavier-duty trims — pad shapes follow the caliper fitted, so compare pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car and confirm by VIN. The system runs DOT 3 / DOT 4 fluid — see the brake-fluid entry. Grey rows are placeholders only.'
 }
 ], [17131,17172,17257,17407]);
-RPF_REGISTER("g|1567", [
+RPF_REGISTER("g|1566", [
 {
 partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Honda Accord (Pair, EPB — Numbers HELD)',
@@ -721,7 +721,7 @@ rows: [
 companion: '<b>Held honestly:</b> same basis as the front entry, with the electric parking brake at the rear — sizes, minimum thickness and numbers held by VIN. Rotors are a <b>pair</b>. Grey rows are placeholders only.'
 }
 ], [17808,17978,18022,18108]);
-RPF_REGISTER("g|1740", [
+RPF_REGISTER("g|1739", [
 {
 partId: 'iccu', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'ICCU — Integrated Charging Control Unit — 2026 Kia EV9 — HELD (No Number Verified for 2026)',
@@ -743,7 +743,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an ICCU part number for the 2026 Ioniq 5. Charging context verified this run is the port/charge-time side only (native NACS, CCS adapter times — Hyundai USA and the catalog\'s 2026 battery-charger entry). The ICCU is a high-voltage charging unit: diagnose charging faults with Hyundai service data, never swap in an EV6/Ioniq 6/GV60 unit on E-GMP similarity, and never guess a number from recall-era coverage of earlier cars. Grey rows are placeholders only.'
 }
 ], [21041,22076]);
-RPF_REGISTER("g|1747", [
+RPF_REGISTER("g|1746", [
 {
 partId: 'ignition-coils', make: 'Acura', model: 'ADX', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Acura ADX — HELD (No Number Verified in Any Year)',
@@ -997,7 +997,7 @@ rows: [
 companion: '<b>Held honestly:</b> this range uses coil-on-plug ignition with one coil per cylinder (four coils), and coil forms differ between the 2.4L, 1.5L turbo and 2.0L hybrid engines - match the coil to the engine fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [21360,26152,26321,26627,26796,27065,27341,27558,27772,27951,28114,28315,28569,28708,28910,29315,29634,29859,30060,30281,30685,30901,31274,31454,31761]);
-RPF_REGISTER("g|1878", [
+RPF_REGISTER("g|1877", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Hyundai Venue 1.6L — HELD (No Plug Type Verified For 2026; Job Quantity Is A Set Of 4)',
@@ -1019,7 +1019,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 Niro plug type, so none is headlined. This catalog\'s Niro research HELD the plugs for BOTH generations on the same evidence gap, and nothing read this run settles it: no Kia dealer-catalog or NGK-catalog application naming the Niro has been retrieved. <b>Lead, aggregator-tier only (disclosed, NOT headlined):</b> DENSO cross data lists the 18846-11070 plug family (= NGK SILZKR7B11 family) among Niro/Ioniq fitments, but 18846-11070 is a generic Hyundai/Kia number shared across many engines, and the twin Ioniq Hybrid\'s plugs were held on exactly this evidence. The job quantity is a <b>set of 4</b> — a single plug is never the job. CARRIED CONTEXT (labelled): the SG2 replacement interval recorded in the live research is 96,000 mi (the DE car\'s is 105,000 mi) — intervals carried, the plug number still owed a Kia dealer VIN-catalog or NGK Part Finder read. Buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [23486,23506]);
-RPF_REGISTER("g|1949", [
+RPF_REGISTER("g|1948", [
 {
 partId: 'rear-cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Cabin Air Filter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (NOT EQUIPPED)',
@@ -1051,7 +1051,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range has a single front cabin air filter behind the glove box - there is no separate rear cabin air filter fitted on this range to buy; the front filter is listed under its own cabin-air-filter entry. Confirm by VIN before ordering.'
 }
 ], [25965,31126,31312]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1153,7 +1153,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: coolant type and capacity follow the engine fitted, and the coolant colour/spec changed inside this range by model year; no Ford specification line was verified first-hand in this build, so no spec or colour is printed as settled - the owner manual and the coolant reservoir label on the actual vehicle are the referees. Never mix coolant types. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26849,27003,27220,27429,28347,29689,29904,30115,30336,31502]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

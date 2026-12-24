@@ -826,7 +826,7 @@ rows: [
 companion: 'Spec entry — <b>held honestly:</b> the 45 TFSI is a different tune of the same engine, and a plug verified for an early car or for the 40 tune is not asserted for this tune in 2025. This catalog held the 2022-2024 US Q3 plugs for lack of a Q3-by-name primary source, nothing read this run supplies one for 2025, and the 2025 Owner\'s Manual prints no plug number — so <b>no plug number is headlined</b>. Set of 4. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [15626,15773,15774]);
-RPF_REGISTER("g|1583", [
+RPF_REGISTER("g|1582", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Colorado (NONE — Electric Power-Assisted Rack-and-Pinion Steering, Verified for 2026)',
@@ -858,7 +858,7 @@ rows: [
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this truck, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the steering type as <b>electric power-assisted rack-and-pinion</b>. There is no steering reservoir under the hood; heavy steering or a steering warning is an electrical/EPS diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19022,19107,21252]);
-RPF_REGISTER("g|1691", [
+RPF_REGISTER("g|1690", [
 {
 partId: 'radiator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 GMC Sierra 3500HD (DEX-COOL System Verified in the 2026 Owner\'s Manual; Radiator Number HELD)',
@@ -880,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20196,20231]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2005", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',

@@ -617,7 +617,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 plug number or gap, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines BMW <b>12120040551 / 12120041666</b> with NGK SILZKGR8B8S (94201) for the B46 — carried only; the xDrive28i and the higher-output M35i may not share one plug, so order by VIN and trim and match a plug removed. Job quantity <b>set of 4</b>, never a single headline. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [14019,15852,18365,18388,18396,18712,18713,20989,21375,22969,23009,23087,23164]);
-RPF_REGISTER("g|1614", [
+RPF_REGISTER("g|1613", [
 {
 partId: 'coolant-antifreeze', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Ram 2500 6.7L Cummins (Mopar OAT 10-Year MS.90032 — 22 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -639,7 +639,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel fluids table</b> (p.350: same Mopar OAT 10 Year/150,000 Mile recommendation) and capacities (p.354): <b>Cooling System — 6.7L Engine: 22 qt (21 L)</b>. The OAT mixing cautions printed with the diesel table (p.351) match the gas book: a non-OAT emergency fill means drain, flush and refill with OAT conforming to MS.90032. Grey rows.'
 }
 ], [19524,19566]);
-RPF_REGISTER("g|1726", [
+RPF_REGISTER("g|1725", [
 {
 partId: 'idler-pulley', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Idler Pulley — 2026 Toyota Sequoia — HELD (No Number Verified for 2026)',
@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20865,20905,20993]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Strut Assembly (general view) - 2018-2024 Toyota Camry (HELD)',

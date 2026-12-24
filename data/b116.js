@@ -877,7 +877,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the Mk8.5 facelift redesigned the exterior lighting (this catalog\'s 2025 entry), so no bulb type or lamp number is carried from a pre-facelift car, and no bulb table for the 2026 car was read in any source this run. If a lamp is out, identify the unit fitted and order by VIN. Grey rows are placeholders only.'
 }
 ], [16050,16168,22665]);
-RPF_REGISTER("g|1540", [
+RPF_REGISTER("g|1539", [
 {
 partId: 'ac-refrigerant', make: 'Subaru', model: 'Outback', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Subaru Outback (Type and Charge HELD — Underhood Label Governs)',
@@ -899,7 +899,7 @@ rows: [
 companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print the refrigerant type or charge — the same hold as this catalog\'s live entries for the prior cars — and no 2026 primary source stating them was read this run, so neither is printed rather than borrowed from another year. <b>The underhood A/C label on YOUR car is the authority</b> for type and weighed charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
 ], [17174,17413]);
-RPF_REGISTER("g|1738", [
+RPF_REGISTER("g|1737", [
 {
 partId: 'front-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
@@ -1021,7 +1021,7 @@ rows: [
 companion: 'Ford 2026 Technical Specifications: front brakes are <b>power anti-lock discs with 12.1 in outer / 6.5 in inner rotors</b> on the 2026 Transit — the dimensions are verified, the rotor part number is HELD (no Ford source read this run prints one). Measure the disc on the actual van (diameter and thickness) and confirm by VIN before ordering; rotors are replaced in <b>pairs</b>, with pads as an axle set. Grey rows, hunts owed.'
 }
 ], [20967,22045,22096,22129,22171,22208,22408,22494,22534,22574,22676,22716]);
-RPF_REGISTER("g|1833", [
+RPF_REGISTER("g|1832", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi Q3 (2026 Grade and Capacity HELD — Sticker Governs)',
@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
 ], [22840,23178,23251]);
-RPF_REGISTER("g|1972", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Cam Follower — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1226,7 +1226,7 @@ rows: [
 companion: '<b>Held honestly:</b> the high-pressure fuel pump is driven off the camshaft through a follower on the direct-injection forms; a worn follower damages both pump and cam, so inspect the follower face and cam lobe whenever the pump is off. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26009,27259,27468,27691,27902,28518,28920,29328,29671,30074,30295,30514,30699,30891,31285,31460,31775]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1258,7 +1258,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26438,29658,31119]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1380,7 +1380,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear wiper blade IS fitted on this hatchback form; its number was not verified in this build - the blade is condemned on proven streaking or torn rubber evidence, and the rear washer spray is proven with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26688,26880,27097,27765,27964,28589,28787,29172,29364,29525,29931,30146]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',

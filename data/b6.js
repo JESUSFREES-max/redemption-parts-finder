@@ -678,7 +678,7 @@ rows: [
 companion: 'Verified first-hand this run, and it is a CHANGE: the 2025 manual Motorcraft Parts table prints <b>cabin air filter FP-90</b>. This catalog live entries run FP-89 for 2020–2022 and FP-103 for 2023–2024 — <b>do not carry FP-103 forward to 2025</b>; batch 631 research had already flagged FP-90 as the 2025 number, and the 2025 book confirms it. No aftermarket cross was verified by Aviator name for FP-90 this run, so none is published. Confirm by VIN if the car shows a different filter on removal. Grey rows.'
 }
 ], [14726,16226]);
-RPF_REGISTER("g|1653", [
+RPF_REGISTER("g|1652", [
 {
 partId: 'washer-fluid', make: 'GMC', model: 'Sierra 2500HD', y0: 2026, y1: 2026,
 title: 'Windshield Washer Fluid — 2026 GMC Sierra 2500HD (Washer Solvent Meeting Regional Freeze Protection — Capacity HELD)',
@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 sources read first-hand this run (Hyundai USA specifications; the 2026 book\'s lubricants and tire tables) print no washer-fluid specification or reservoir capacity for this car, so none is claimed. Use automotive windshield washer fluid meeting your region\'s freeze protection; never engine coolant, never plain water where it can freeze. Grey rows are placeholders only.'
 }
 ], [19673,19839,20502,20723]);
-RPF_REGISTER("g|1671", [
+RPF_REGISTER("g|1670", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Ford F-250 Super Duty 6.7L Diesel (Motorcraft FA-2031 + Foam Pre-Filter FA-1952, Verified for 2026 in the 2026 Owner\'s Manual Motorcraft Table)',
@@ -752,7 +752,7 @@ rows: [
 companion: 'Numbers <b>verified for 2026</b> in the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual: <b>air filter FA-2031 and foam pre-filter FA-1952</b> — the diesel takes BOTH pieces; the book\'s change procedure adds that on diesel applications the arrow on the new element points toward the front of the vehicle, and the foam block in the air-cleaner tray is not to be removed. The gasoline FA-1950 belongs to gas Super Duty trucks — no F-450 pickup takes it. Grey rows.'
 }
 ], [19708,19750,19916]);
-RPF_REGISTER("g|1690", [
+RPF_REGISTER("g|1689", [
 {
 partId: 'water-pump', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 GMC Sierra 3500HD (Cooling Capacities Verified Split by Engine in the 2026 Manuals; Pump Number HELD)',
@@ -774,7 +774,7 @@ rows: [
 companion: 'System <b>verified for 2026, pump number held</b>: gas cooling capacity is <b>14.6 L / 15.4 qt</b> in the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Capacities, p.372), while the 6.6L Duramax supplement (86595977 C, read first-hand this run) (Capacities, p.64) gives the diesel a completely different <b>27.5 L / 29.0 qt engine cooling system plus a separate 1.9 L / 2.0 qt low-temperature cooling circuit</b>. <b>L8T and L5P cooling hardware is not interchangeable, and no pump number is printed in either book — held by VIN and engine.</b> Coolant in both is 50/50 DEX-COOL meeting GMW3420. Grey rows.'
 }
 ], [20194,20230]);
-RPF_REGISTER("g|1699", [
+RPF_REGISTER("g|1698", [
 {
 partId: 'ignition-coils', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 GMC Sierra 3500HD Gas 6.6L V8 (L8T) Only (Spark Plug Service Verified in the 2026 Owner\'s Manual; Coil Number HELD)',
@@ -796,7 +796,7 @@ rows: [
 companion: 'Gas-only, stated plainly: ignition coils exist on the <b>gas 6.6L V8 (L8T)</b> — the Duramax L5P diesel has <b>no ignition coils and no spark plugs</b> (it uses glow plugs / wait-to-start, supplement p.4), so do not order this partId for a diesel. For the gas truck, the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) verifies the ignition service around the coils: <b>replace spark plugs and inspect plug wires and/or boots every 97,500 mi</b> (Maintenance Schedule, p.365) with plug gap <b>0.95-1.10 mm (0.037-0.043 in), preset, do not re-gap</b> (Engine Specifications, p.373). Coil number is not printed — held by VIN. Grey rows.'
 }
 ], [20222,20239]);
-RPF_REGISTER("g|1776", [
+RPF_REGISTER("g|1775", [
 {
 partId: 'cv-axle', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Shafts / Half Shafts — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -848,7 +848,7 @@ rows: [
 companion: '<b>Verified for 2025:</b> EPA FuelEconomy.gov\'s spec data for the 2025 bZ4X AWD lists <b>80 kW AC Synchronous</b> motors (the dual-motor AWD car; the FWD car is single-motor), and the Toyota USA Newsroom 2026 release presents the <b>silicon carbide (SiC) eAxle upgrade as a 2026 change</b> — so the 2025 car\'s drive units are the pre-SiC generation. Shaft part numbers are not printed in either source: HELD. Buy by position (front / rear AWD only) and VIN; a 2026 SiC-era shaft or a Solterra shaft is <b>NEEDS CONFIRMATION</b> for a 2025 car, never assumed interchangeable in either direction. <b>Carried, labelled:</b> the live 2026 layer\'s SiC/338 hp facts are carried here as contrast only, never as 2025 specifications. Grey rows are placeholders only.'
 }
 ], [22061,22220,22303,22337,25707]);
-RPF_REGISTER("g|1899", [
+RPF_REGISTER("g|1898", [
 {
 partId: 'cabin-air-filter', make: 'Porsche', model: 'Panamera', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Porsche Panamera (Number HELD For 2025, Order By VIN)',
@@ -870,7 +870,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 cabin filter number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2478300800</b> (later Mercedes numbers A2478301702 and A2478307203 are supersessions of the same filter) is the activated-charcoal element verified in this catalog for the GLB (247) at 2020-2024, with MANN CUK 28 013 / FP 28 013 and Hengst E5965LC recorded there as maker crosses. It is not asserted for 2025 until a 2025 Mercedes source is read. The element sits below the glove compartment. <b>Fence:</b> this filter family is shared across the MFA2 platform in the live layer (A-Class / GLA / EQB entries record the same OE family) — that sharing is live-layer context, not a 2025 verification, and no sibling model\'s entry is a substitute for confirming this car by VIN. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24417,24547]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',

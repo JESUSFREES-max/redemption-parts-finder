@@ -590,7 +590,7 @@ rows: [
 companion: '<b>Verified for 2024:</b> Kia\'s own 2024 Sportage book, read first-hand this run, names this joint twice — the Explanation of scheduled maintenance items item is printed as <b>steering gear box, linkage & boots/lower arm ball joint</b> (check the dust boots and ball joints for deterioration, cracks, or damage; replace any damaged parts), and the schedule lists <b>Suspension ball joints</b> as an inspection item (severe use: inspect more frequently). Whether the joint is sold separately or only with the lower control arm on this car is <b>NEEDS CONFIRMATION</b> from Kia service information — do not sell a press-in or bolt-on joint for an arm that only comes complete, and do not import the QL-era joint numbers third-party articles stretch across 2017-2024. Taper, thread and number HELD by side and VIN. Grey rows.'
 }
 ], [14200,22506,22546,22586,25585]);
-RPF_REGISTER("g|1647", [
+RPF_REGISTER("g|1646", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 29.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -612,7 +612,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and its Capacities table (p.64) prints the <b>engine cooling system at 27.5 L / 29.0 qt</b> (read first-hand this run). Drain and fill at <b>150,000 mi or six years</b> (schedule, p.60). <b>2026 change flagged:</b> the 2025 supplement printed 30.1 qt for this system — the 2026 book\'s 29.0 qt governs 2026 trucks. The separate low-temperature circuit has its own entry. <b>Never mix green conventional coolant into DEX-COOL.</b> Grey rows.'
 }
 ], [19646,19824]);
-RPF_REGISTER("g|1756", [
+RPF_REGISTER("g|1755", [
 {
 partId: 'cooling-fan', make: 'Nissan', model: 'Pathfinder', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Cooling Fan — 2026 Nissan Pathfinder 3.5L V6 (CARRIED — Verified for 2025, Same Generation)',
@@ -644,7 +644,7 @@ rows: [
 companion: '2026 Owner Manual (26OPTIQ_enUS_19235780D) Cooling System (p.281): the Single Power Inverter Module, Accessory Power Module and charger module are kept below a maximum temperature by their coolant loop, and <b>if the temperature rises above this temperature, the electric cooling fan will turn on to cool the coolant</b>; the charging section adds that it is normal to hear fans and pumps running while the car is off and charging. Fan, shroud and module numbers are not printed — HELD by VIN. A fan that never runs, or runs constantly, is a loop diagnosis (pump, sensor, module) before it is a fan sale. Grey rows.'
 }
 ], [21929,22110,22141]);
-RPF_REGISTER("g|1809", [
+RPF_REGISTER("g|1808", [
 {
 partId: 'wiper-motor', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Motors — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22516,22556,22596]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

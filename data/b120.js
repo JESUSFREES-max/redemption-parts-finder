@@ -488,7 +488,7 @@ rows: [
 companion: '2025 ES gas Owner Manual p.316 (hybrid book washer tank p.324), read first-hand: add washer fluid when the Windshield Washer Fluid Low message shows or a washer does not work; <b>do not add washer fluid when the engine is hot or running, as washer fluid contains alcohol</b>; <b>do not use soapy water or engine antifreeze instead of washer fluid</b> — antifreeze in the washer tank damages paint and the pump; dilute concentrate with water per the freeze-protection temperatures on the bottle label. No reservoir capacity is printed — none claimed. Grey rows.'
 }
 ], [14771,14877]);
-RPF_REGISTER("g|1645", [
+RPF_REGISTER("g|1644", [
 {
 partId: 'fuel', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF — 2026 GMC Sierra 2500HD Duramax (Ultra Low Sulfur Diesel, B20 Maximum, DEF ISO 22241, DEF Tank 7.0 gal, Verified for 2026 in the 2026 Duramax Supplement)',

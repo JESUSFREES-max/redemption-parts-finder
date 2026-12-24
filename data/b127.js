@@ -922,7 +922,7 @@ url: 'https://www.amazon.com/dp/B09X37ZCDQ?tag=redemptionm06-20' },
 companion: 'CARTRIDGE element — the V8 cars use the SAME element as the V6 car. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, verified for those cars by name there (MAHLE data for the <b>OX 1184D</b> names the SQ8 quattro and the Q8 (4MN) RS Mild Hybrid quattro, OE refs 06M115561E / H, kit 06M198405F, MANN <b>HU 7049 z</b> cross). <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Grey rows.'
 }
 ], [15732,15733]);
-RPF_REGISTER("g|1538", [
+RPF_REGISTER("g|1537", [
 {
 partId: 'engine-air-filter', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Subaru Outback 2.5L (Number HELD — New Generation)',
@@ -954,7 +954,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda primary source read this run and no live catalog entry pins an engine air filter number to the Civic Hybrid\'s airbox, so none is printed. The gas car\'s element (17220-5BA-A00, own entry) is NOT extended to the hybrid — the hybrid airbox is a different part until a Honda catalog line proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17141,17152,17972]);
-RPF_REGISTER("g|1560", [
+RPF_REGISTER("g|1559", [
 {
 partId: 'steering-rack', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
 title: 'Steering Gear / Rack (Electric) — 2026 Nissan Rogue (Number HELD — No Hydraulic Rack or Pump on This Car)',
@@ -1056,7 +1056,7 @@ rows: [
 companion: '<b>Held honestly:</b> no steering gear / rack part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Verified context for 2025:</b> the 2025 Owner Manual specifications, read first-hand this run, give steering <b>free play of less than 1.2 in. (30 mm)</b>, and Toyota USA\'s 2025 release verifies the assist context — <b>Toyota Safety Sense 3.0 Lane Departure Alert with Steering Assist and Lane Tracing Assist act through the steering system</b>, with Lane Change Assist and Traffic Jam Assist added on Limited — so the rack is an electric-assist, driver-support-integrated unit, never a gasoline-Toyota hydraulic rack, and the live 2024 power-steering-fluid entry already records that this car takes no steering fluid (EPS). <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17761,22000,22052,22086,22157,22177,22219,22258,22302,25724]);
-RPF_REGISTER("g|1735", [
+RPF_REGISTER("g|1734", [
 {
 partId: 'sway-bar-bushing', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Sway Bar Bushings — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1118,7 +1118,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a stabilizer-bushing number — and no Tesla page printing a stabilizer-bar diameter — for the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. <b>Verified 2025 service context (Tesla\'s 2025 Model Y Service Manual, read first-hand):</b> the front suspension specification names a <b>stabilizer bar</b> (the rear bar and its links are likewise serviced in the manual — rear bar-to-subframe bolts are check-torqued in its rear-suspension procedure), and the manual\'s general <b>bushing service limits</b> govern these rubber parts: a bushing demonstrating a <b>20% or greater decay in stiffness</b> versus a new part should be replaced, and bushing <b>play is 0 mm</b> (elastic play allowed, no contact with other surfaces) — while rubber folds and non-detrimental cracks alone are NOT a replacement reason. <b>Trap:</b> bushings are sized to the bar, and bar diameters published in secondary/Juniper-era coverage were seen this run but are NOT printed here because no primary Tesla source read this run states one — and the pre-refresh and Juniper 2025 cars cannot be assumed to share a bar. Measure the bar on the car with a caliper and confirm by position and VIN before ordering. Grey rows are placeholders only.'
 }
 ], [20896,20935,21062,21190,21233,25103]);
-RPF_REGISTER("g|1863", [
+RPF_REGISTER("g|1862", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 BMW 7 Series (8-Speed Automatic (S8) Verified For 2026 — Fluid Spec And Capacity HELD)',
@@ -1140,7 +1140,7 @@ rows: [
 companion: 'Verified for 2026: every 2026 X6 in scope runs an <b>Automatic (S8)</b> — an 8-speed automatic (EPA FuelEconomy.gov 2026 listings, read first-hand this run: Automatic (S8) on both the xDrive40i and the M60i). <b>Held honestly:</b> no source read this run prints the 2026 ATF specification, bottle number or capacity, so none is printed — the live 2025 layer held this same scope on the same basis (the 2025 book prints no transmission fluid specification, bottle number or capacity). BMW treats this gearbox fill as a service-data item: fluid, fill quantity and procedure come from BMW service data by VIN. Never substitute a generic multi-vehicle ATF on the strength of a retailer fitment line. Grey rows are placeholders only.'
 }
 ], [23275,23352]);
-RPF_REGISTER("g|1893", [
+RPF_REGISTER("g|1892", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Audi SQ8 (4M, 4.0L V8 TFSI — MANN HU 7049 z — CARRIED From The Live 2025 Entry)',
@@ -1162,7 +1162,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: CARTRIDGE element <b>MANN HU 7049 z</b> (Audi <b>06M115561H</b> family, kit <b>06M198405F</b>), verified FOR THE RS Q8 BY NAME there — MAHLE application data for the <b>OX 1184D</b> names the Q8 (4MN) RS Mild Hybrid quattro, 3996, and gives OE refs 06M115561E / 06M115561H with the HU 7049 z as its cross. <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24135,24165]);
-RPF_REGISTER("g|2004", [
+RPF_REGISTER("g|2003", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1284,7 +1284,7 @@ rows: [
 companion: '<b>Held honestly:</b> wiper blades ARE fitted on every form in this range; no blade size was verified first-hand in this build, so no size is printed as settled - driver and passenger sides can differ, and the owner manual for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26228,26463,26878,27095,27317,27527,28168,28405,29170,29362,30365,31532]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

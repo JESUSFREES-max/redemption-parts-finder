@@ -738,7 +738,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): the 7 Series fastens its wheels with <b>lug bolts</b>, and the wheel-change / lug-bolt-lock section states <b>the tightening torque is 101 lbs ft / 140 Nm</b> (the book also warns to use only a lug wrench, never an impact wrench, on the wheel lock bolt). This matches the live G-chassis BMW figures in this catalog — here verified in the 2025 7 Series book itself. The OE bolt part number is not printed in the book and stays held — order by VIN. Grey rows.'
 }
 ], [15713,16591]);
-RPF_REGISTER("g|1599", [
+RPF_REGISTER("g|1598", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (5.3L V8 L84 — DEX-COOL 50/50, 15.6 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -760,7 +760,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s Recommended Fluids table specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and its capacities table prints <b>5.3L V8 cooling system 15.6 US qt (14.8 L)</b> — by engine, not by wheelbase, so the XL takes the same fill as the short truck with the same engine, verified here rather than assumed. Drain and fill on the manual\'s schedule (six years). <b>Trap:</b> green conventional coolant is not interchangeable with DEX-COOL. Grey rows are placeholders only.'
 }
 ], [19125,21241]);
-RPF_REGISTER("g|1638", [
+RPF_REGISTER("g|1637", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Silverado 2500HD (GM Power Steering Fluid, 2.1 qt, Verified for 2026 in Both 2026 Books)',
@@ -782,7 +782,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) lists the <b>Hydraulic Power Steering System: GM Power Steering Fluid (see your dealer)</b> with a reservoir in the engine compartment (p.291), its Capacities table (p.372) prints <b>2.0 L / 2.1 qt</b>, and the 2026 Duramax supplement repeats the same fluid line and 2.1 qt (pp.61, 64) — both engines verified, so this entry is unscoped, following the Batch 931 convention. This is a hydraulic system, not electric steering. Do not substitute ATF on color alone; the exact GM fluid bottle number is HELD. Grey rows.'
 }
 ], [19616,19784]);
-RPF_REGISTER("g|1644", [
+RPF_REGISTER("g|1643", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Sierra 2500HD Duramax (SAE 15W-40 API CK-4/CJ-4, 10.0 qt With Filter, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -804,7 +804,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Engine Oil section (pp.46-48) specifies <b>SAE 15W-40</b> (SAE 5W-40 may be used to improve cold starting below freezing), its Recommended Fluids table (p.61) requires <b>engine oils with the letters CJ-4 or CK-4</b>, and its Capacities table (p.64) prints <b>Engine Oil with Filter 9.5 L / 10.0 qt</b>. Change on the Oil Life System, at least once a year. <b>Traps:</b> the gasoline L8T takes dexos1 5W-30 — a different oil entirely; dexosD is the 3.0L Duramax\'s specification, not this 6.6L\'s. Grey rows.'
 }
 ], [19641,19819]);
-RPF_REGISTER("g|1842", [
+RPF_REGISTER("g|1841", [
 {
 partId: 'wiper-blades', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22874,22937,22957]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2015", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1007,5 +1007,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exterior bulbs ARE fitted across this range; no bulb sizes were verified first-hand in this build, so none are printed as settled - each position’s size follows the bulb chart for the actual vehicle, which is the referee. LED upgrade rows owed as De’s Pick behind the best-value gate. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Exterior Light Bulbs - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> per the US 2017 CR-V owner\'s manual bulb table (manual transcription read in this build): the serviceable halogen bulbs where fitted are high beam 60 W HB3, low beam 55 W H11 and fog 35 W H8, and the back-up light is 16 W; LED-type positions (LED headlamps on LED trims, DRL/position, front and mirror turn signals, brake/tail, rear turn and side markers) are lamp-assembly service, not bulb service. Non-US manual transcriptions circulating online give different wattages and are NOT used here. The exact bulb for the lamp fitted is confirmed before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED upgrade owed: this bulb entry carries the standing LED-everything standard - a verified LED upgrade row presented as De\'s Pick leads this entry once a verified, best-value-gated LED listing for the verified bulb size is hunted; the stock bulb stays listed below it. No LED listing is printed until that hunt verifies one. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26462,26686,26877,27094,27316,27526,27747,27962,28167,28371,28587,29523,30364,30402,30761,30947,31531]);
+], [26462,26686,26877,27094,27316,27526,27747,27962,28167,28371,28587,29523,30364,30402,30761,30947,31531,31848]);

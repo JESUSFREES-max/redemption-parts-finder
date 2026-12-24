@@ -570,7 +570,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the reservoir capacity — no Porsche primary source read this run prints one for 2026, so none is published; fill to the neck and check for leaks if the level drops repeatedly. Fill the washer reservoir with <b>windshield washer fluid only</b> (a water/washer-fluid mix suited to the season; never engine coolant, never plain water in freezing weather). Headlight-washer cars draw from the same reservoir (carried context from the 2025 layer). Grey rows are placeholders only.'
 }
 ], [15460,15530,23110]);
-RPF_REGISTER("g|1518", [
+RPF_REGISTER("g|1517", [
 {
 partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'S-Class', y0: 2025, y1: 2025,
 title: 'A/C Compressor — 2025 Mercedes-Benz S-Class (By VIN) — HELD',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a part number for this item on the 2026 car. Compressor numbers are HELD by VIN. (Refrigerant spec itself is already catalogued for 2022-2025 and is not repeated or re-dressed here.) Grey rows are placeholders only.'
 }
 ], [16559,22384]);
-RPF_REGISTER("g|1816", [
+RPF_REGISTER("g|1815", [
 {
 partId: 'ignition-coils', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Volkswagen Golf GTI (2026 Number HELD)',

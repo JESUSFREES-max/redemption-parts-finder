@@ -746,7 +746,7 @@ rows: [
 companion: '<b>Held honestly:</b> no source read this run verifies a factory spare tire size for the US 2026 GR86, and the 2026 manual\'s flat-tire procedure works through the emergency tire puncture repair kit rather than a spare swap — so no size is headlined. Check what is actually in the trunk well of your car before ordering anything; if the car carries the repair kit, see the tire-repair-kit entry. Grey rows are placeholders only.'
 }
 ], [16358,16439,16748]);
-RPF_REGISTER("g|1519", [
+RPF_REGISTER("g|1518", [
 {
 partId: 'complete-transmission', make: 'Hyundai', model: 'Palisade', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Transmission — 2026 Hyundai Palisade 3.5L V6 (8-Speed Automatic, Shift-by-Wire — Assembly Number HELD)',
@@ -798,7 +798,7 @@ rows: [
 companion: '<b>Verified:</b> the 2027 gas car routes power through an <b>8-speed automatic</b> to the front wheels or available AWD (Kia America 2027 release, read first-hand; fluid and 7.5 qt capacity in the 2027 owner\'s manual). <b>Held honestly:</b> no assembly number for the new unit was read on a Kia primary page this run, so none is printed. Assembly, converter and calibration are by VIN. Grey rows.'
 }
 ], [16822,17103,17316,17361,17440]);
-RPF_REGISTER("g|1595", [
+RPF_REGISTER("g|1594", [
 {
 partId: 'rear-brake-rotors', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 GMC Yukon (13.6 x 1.0 in / 345 x 20.0 mm, Verified for 2026 in GMC Pressroom — Rotor Number HELD)',
@@ -820,7 +820,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>rear disc at 13.6 x 1.0 in (345 x 20.0 mm), vented Duralife</b>. No GM rotor number was verified for 2026, so none is printed. The rear calipers carry the electric parking brake — put them in service mode before piston work. Grey rows are placeholders only.'
 }
 ], [19114,21256]);
-RPF_REGISTER("g|1806", [
+RPF_REGISTER("g|1805", [
 {
 partId: 'rear-shock-absorber', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Ford Mustang Mach-E (Integral link; numbers HELD)',
@@ -862,7 +862,7 @@ rows: [
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): the rear axle is a <b>five-link axle in lightweight aluminum/steel construction</b> on both models, with M-specific elastokinematics and electronically controlled Adaptive M dampers on the M50. Damper numbers HELD by model, suspension option and VIN — never sell an M50 electronic damper as a 30 part or the reverse. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22503,22543,22583,22626]);
-RPF_REGISTER("g|1869", [
+RPF_REGISTER("g|1868", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X6', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 BMW X6 (Cartridge, By Engine/VIN — Numbers HELD For 2026, Order By VIN)',
@@ -884,7 +884,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cartridge number for any engine in this merged scope, and the V8 / OCTA numbers were HELD in this catalog\'s live 2025 layer too, so no number is headlined here. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium cartridges <b>LR073669</b> for the 2.0L P300 (90/110) and <b>LR133455</b> for the 3.0L I6 (P400 AND the six-cylinder 130 P300) — named here only so the carried context is auditable; neither is asserted for 2026, and neither fits a V8 car. The filter CAP LR133514 is a separate service part, not the filter. <b>Trap:</b> the two Ingenium elements do not interchange — a 130 P300 ordered as a 2.0L car gets the wrong cartridge. Order by VIN and match the number on the element removed. Grey rows are placeholders only.'
 }
 ], [23349,23369]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1006,7 +1006,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: a separate rear cabin filter provision differs by form and market on this range, so no filter call is printed until a primary Honda source for the exact form is read; the front cabin filter is a separate entry. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26643,26846,27000,27666,27879,28141,28523,28741,28944,29153,29343,31814]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2105", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

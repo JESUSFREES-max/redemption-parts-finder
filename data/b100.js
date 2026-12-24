@@ -725,7 +725,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no coil part number is printed for the 2026 car — no Porsche primary source read this run names one. Both 2026 gasoline engines use individual coil-on-plug ignition (4 coils on the 2.0L, 6 on the 2.9L; engine counts verified for 2026 in the engine-specs entries). Porsche has revised these coils repeatedly and a superseded number is a misfire waiting to happen (carried warning from the 2025 layer). Order by VIN and match the number on the coil removed. Grey rows are placeholders only.'
 }
 ], [15439,15512,23089]);
-RPF_REGISTER("g|1593", [
+RPF_REGISTER("g|1592", [
 {
 partId: 'spare-tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 GMC Yukon (Full-Size Spare Provision Verified for 2026 in the 2026 Owner\'s Manual — Spare Size HELD)',
@@ -747,7 +747,7 @@ rows: [
 companion: '<b>Held on the size, stated plainly:</b> no spare size is printed for the 2026 XL — the short Yukon\'s 2025-layer spare figure (P265/70R17) is a SHORT-wheelbase figure and is <b>never used as XL verification</b> in this batch; no 2026 GM source read this run pins the XL\'s spare size. What IS <b>verified for 2026</b>: the 2026 manual\'s full-size spare provision on the under-frame carrier. Read the size on YOUR spare before ordering anything. Grey rows are placeholders only.'
 }
 ], [19112,21277]);
-RPF_REGISTER("g|1679", [
+RPF_REGISTER("g|1678", [
 {
 partId: 'alternator', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Alternator — 2026 Ford F-250 Super Duty (Output Ladder Verified for 2026 in Ford Media Specifications; Part Numbers HELD)',
@@ -779,7 +779,7 @@ rows: [
 companion: '<b>Outputs verified for 2026, numbers held:</b> Ford Media\'s 2026 Technical Specifications print the diesel alternator ladder: <b>250-amp (diesel) optional on XL/XLT and standard on Lariat, King Ranch and Platinum; 410-amp dual alternators (250 + 160) optional across the line</b> — the gasoline 160/190-amp units never apply to this diesel-only truck. The 2026 book\'s belt-routing sections split by single-generator vs dual-generator fitment, so the count fitted changes the belts too. No alternator part number was read in a primary source this run, so none is printed — confirm output and number by VIN. Grey rows are placeholders only.'
 }
 ], [19722,19764,19930]);
-RPF_REGISTER("g|1715", [
+RPF_REGISTER("g|1714", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Trax (EPB Verified for 2026 in the 2026 Manual — Actuator Numbers HELD)',
@@ -801,7 +801,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20570,20818]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'rear-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -973,7 +973,7 @@ rows: [
 companion: '<b>Held honestly:</b> the AWD rear differential fluid specification and capacity are specific to the rear unit fitted, and FWD cars have no rear differential; the fluid is changed on proven service-interval or contamination evidence, and the exact specification is confirmed by VIN before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26536,26837,26991,27641,27854,28484,28936,29424,29653,30101,30322,30535,30725,30918,31304,31487,31805]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1043,5 +1043,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hybrid battery cooling in the hybrid-car form does not apply in this range; the eTorque 48V module uses its own thermal management - no fan number was verified in this build, so none is printed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Honda', model: 'CR-V', y0: 2020, y1: 2022,
+title: 'Hybrid Battery Cooling Fan - 2020-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> verified as an existing named component - Honda\'s 2022 CR-V Hybrid emissions-warranty parts list names the Intelligent Power Unit Module Fan and the IPU air ducts - but no Honda part number for the fan was read in a Honda catalog in this build, so no number is printed. The owner\'s manual\'s instruction is to keep the IPU air intake clear: a covered intake overheats the battery and limits output, which is the first check on a Hybrid power-limit complaint before any fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26662,29183,29374,29733,30158,30379,30773]);
+], [26662,29183,29374,29733,30158,30379,30773,31854]);

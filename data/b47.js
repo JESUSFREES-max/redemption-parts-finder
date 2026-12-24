@@ -455,7 +455,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual (p.313) prints <b>Use SAE 0W-20 viscosity grade engine oil for the 6.2L L87 Engine</b> with full synthetic oils meeting the <b>dexos1</b> specification, and its Capacities table (p.398) prints <b>engine oil with filter 7.6 L / 8.0 qt</b> (one row, both V8s). Check the level every 400 mi; change on the Oil Life System, at least once a year; no additives or flushes. Do not use this dexos1/0W-20 entry for the LT4 — the V takes dexosR 0W-40 (separate entry). Grey rows.'
 }
 ], [13287,14298,14299,19390]);
-RPF_REGISTER("g|1520", [
+RPF_REGISTER("g|1519", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Sorento', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Kia Sorento 2.5L Turbo (Full Synthetic SAE 0W-30, 5.8 L / 6.13 US qt — Verified in the 2026 Owner\'s Manual)',
@@ -497,7 +497,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2027</b> from Kia\'s official 2027 Telluride Hybrid owner\'s manual (LQ2AH) Recommended lubricants and capacities page on ownersmanual.kia.com (read first-hand): <b>Smartstream G2.5 T-GDi HEV, full synthetic SAE 0W-30, API SN PLUS/SP or ILSAC GF-6, 6.13 US qt (5.8 L) drain and refill</b> — identical grade and capacity to the gas car, verified in the Hybrid\'s own book, not assumed from it. Never add oil additives. Confirm the final level on the dipstick. Grey rows.'
 }
 ], [16933,17097,17428,17445]);
-RPF_REGISTER("g|1537", [
+RPF_REGISTER("g|1536", [
 {
 partId: 'engine-oil', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Subaru Outback 2.5L (Full Synthetic SAE 0W-16, 4.7 US qt — Verified in the 2026 Manual; NEW Grade for 2026)',
@@ -529,7 +529,7 @@ rows: [
 companion: '<b>Verified for the 2026 Hybrid:</b> Subaru\'s official 2026 Getting Started Guide — one book covering both cars — prints the single oil specification for the model: <b>only use 0W-16 synthetic engine oil, 4.7 US quarts during an oil and filter change</b>, with 0W-20 conventional allowed for replenishment only; and a Subaru retailer\'s study of the <b>2026 Forester Hybrid owner\'s manual (printed pp.536-539)</b>, read first-hand this run, confirms the Hybrid manual\'s oil entry is <b>identical: 0W-16 synthetic, 4.7 qt with filter, 4.4 qt oil only, 1.1 qt L-to-F</b>. Interval per the 2026 Hybrid booklet: <b>every 6,000 mi or 6 months</b> (3,000 / 3 months severe). The certification marks (GF-6B / GF-6A / API SP Resource Conserving) are the gas manual\'s printed wording (2026 gas book, p.550) — the Hybrid book\'s marks page was not paged, so they are stated as the shared specification, not quoted from the Hybrid book. No verified specific listing yet — grey rows.'
 }
 ], [17137,17387,17419]);
-RPF_REGISTER("g|1541", [
+RPF_REGISTER("g|1540", [
 {
 partId: 'pcv-valve', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2026, y1: 2026,
 title: 'PCV Valve — 2026 Nissan Rogue 1.5L VC-Turbo (Number HELD)',
@@ -601,7 +601,7 @@ rows: [
 companion: '<b>Held honestly:</b> no pcv valve part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> confirm by VIN; no PCV number or service interval is printed in the 2025 owner manual read first-hand in the batch 1311 run. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17194,20875,20914,21007,21106,21957,25681]);
-RPF_REGISTER("g|1586", [
+RPF_REGISTER("g|1585", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '1500', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Ram 1500 (Mopar ZF 8 and 9 Speed ATF Only, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -643,7 +643,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L Chassis Fluids table (p.352) states for the <b>8-Speed Automatic 8HP75: use only Mopar ZF 8 & 9 Speed ATF, or equivalent</b>, warning the wrong fluid may affect function or performance. <b>Not ATF+4 and not ATF 818</b> — the book assigns ATF 818 to the diesel\'s TorqueFlite (own entry). Capacity, pan and filter numbers HELD. Grey rows.'
 }
 ], [19079,19355,19525,19567]);
-RPF_REGISTER("g|1643", [
+RPF_REGISTER("g|1642", [
 // Batch 932: GMC Sierra 2500HD 2026 completion layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -666,7 +666,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Chevrolet/GMC 6.6L Duramax Diesel Engine Supplement (86595977 C, read first-hand this run) prints at p.65: <b>Engine 6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN Code Y, Type V8</b>. Output is not printed in the supplement; GM\'s own Powered Solutions L5P specification and GMC\'s 2026 Sierra HD pages rate this engine <b>470 hp at 2,800 rpm and 975 lb-ft at 1,600 rpm</b>, compression 16.0:1, common-rail direct injection, B20 compatible. <b>3500HD capability (GMC\'s own 3500 HD spec highlights, read first-hand this run):</b> with this engine in a <b>Regular Cab long-bed dual-rear-wheel</b> truck, max available gooseneck/fifth-wheel towing is <b>36,000 lb</b> and max available payload <b>7,290 lb</b>; Crew Cab DRW rates 31,440 lb gooseneck and 6,658 lb payload, Double Cab DRW 31,580 lb and 6,820 lb — configuration decides, and the truck\'s own labels govern. <b>Trap:</b> the same 6.6L displacement as the L8T gasoline V8 — a completely different engine. Grey rows.'
 }
 ], [19640,19818]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1939", [
 {
 partId: 'torque-converter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Torque Converter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
