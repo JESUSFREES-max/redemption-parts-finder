@@ -245,6 +245,14 @@
       .vehicle-fig { margin: 0 0 18px; }
       .vehicle-fig img { display: block; width: 100%; height: auto; border-radius: 7px; border: 1px solid var(--border); }
       .vehicle-fig figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+      .job-fig { margin: 16px 0 4px; }
+      .job-fig img { display: block; width: 100%; height: auto; border-radius: 7px; border: 1px solid var(--border); }
+      .job-fig figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+      .warn-box .job-fig img { border-color: #fca5a5; }
+      .warn-box .job-fig figcaption { color: #7f1d1d; }
+      .sig-wrap { position: relative; }
+      .sig-link { position: absolute; right: 2.5%; bottom: 1.9%; width: 20%; aspect-ratio: 1 / 1; display: block; border-radius: 6px; }
+      .sig-link:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
       footer { max-width: 880px; margin: 0 auto; padding: 4px 20px 34px; }
       .disclosure { font-size: 0.85rem; line-height: 1.55; color: var(--faint); margin: 0; }
       .faith-band {
@@ -413,6 +421,13 @@
           <li><span class="check" aria-hidden="true">✓</span><span><strong>Built May 2018 or later (19MY) → G2050 parts:</strong> LH actuator <strong>86967-G2050</strong> · RH actuator <strong>86968-G2050</strong> · LH flap <strong>86951-G2050</strong> · RH flap <strong>86952-G2050</strong>.</span></li>
         </ul>
         <p style="margin-top:12px;">The car this page was built on was built <strong>October 28, 2017</strong>, and the failed actuator's own label read <strong>86967-G2000</strong> — the build date and the part agreed, two ways. Let yours agree before money moves: jamb plate first, order second.</p>
+        <figure class="job-fig">
+          <div class="sig-wrap">
+            <img src="assets/ioniq-u100800-build-plate-signed.jpg" alt="Door-jamb build plate on the 2018 Hyundai Ioniq Hybrid we diagnosed, showing build date OCT/28/17, paint YT3, trim T9Y" loading="lazy" />
+            <a class="sig-link" href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service crest — back to the homepage" title="Redemption Mobile Service — home"></a>
+          </div>
+          <figcaption><strong>Our own job photo:</strong> the door-jamb build plate on the car we diagnosed — <strong>OCT/28/17</strong>, seven months before the split. This one date picks G2000 over G2050 for every shutter part on the car. (Photo: Redemption Mobile Service, from the job.)</figcaption>
+        </figure>
       </section>
 
       <section class="card" aria-labelledby="scanner-h">
@@ -425,6 +440,20 @@
           <li><strong>In the maker's own published material:</strong> XTOOL's published Hyundai function/system lists and its December coverage newsletter (Hyundai V15.00 additions) name no AAF or grille-shutter PID or actuation test for any Hyundai.</li>
           <li><strong>In the factory manual:</strong> the data exists — in the factory tool. The Ioniq (AE) service manual places the Active Air Flap data in <strong>GDS, under EMS / Engine Control</strong>. The car reports this system; the aftermarket tool simply doesn't carry the window into it.</li>
         </ol>
+        <figure class="job-fig">
+          <div class="sig-wrap">
+            <img src="assets/ioniq-u100800-freeze-frame-signed.jpg" alt="XTOOL D7 freeze frame for code U100800 on the Ioniq we diagnosed: calculated load 0 percent, coolant 57 degrees C, engine speed 0 rpm, vehicle speed 0 km/h, system voltage 13.6V" loading="lazy" />
+            <a class="sig-link" href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service crest — back to the homepage" title="Redemption Mobile Service — home"></a>
+          </div>
+          <figcaption><strong>Our own job photo:</strong> what the scanner <em>did</em> show on this job — the U100800 freeze frame on the XTOOL D7 (Hyundai V15.33): load 0%, engine speed 0 rpm, vehicle speed 0, system at 13.6V. Generic freeze-frame data exists; AAF data does not. (Photo: Redemption Mobile Service, from the job.)</figcaption>
+        </figure>
+        <figure class="job-fig">
+          <div class="sig-wrap">
+            <img src="assets/ioniq-u100800-actuator-tests-signed.jpg" alt="XTOOL D7 Engine Control actuator test list for the Ioniq: injector disable, cooling fan PWM, ETC motor, O2 heaters, fuel pressure regulator, EGR valve — no active air flap test" loading="lazy" />
+            <a class="sig-link" href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service crest — back to the homepage" title="Redemption Mobile Service — home"></a>
+          </div>
+          <figcaption><strong>Our own job photo:</strong> the complete Engine Control actuator-test list on the D7 for this car — injectors, cooling fan, ETC motor, O2 heaters, fuel pressure, EGR. <strong>There is no flap test to run.</strong> (Photo: Redemption Mobile Service, from the job.)</figcaption>
+        </figure>
         <p><strong>What that means in the field:</strong> the meter and the car's own wake-up sweep do this diagnosis. Powers, ground, and bus voltages at the pins; the 60&Omega; termination check; and the sweep test in step 4 — those are the instruments here, and they are enough: this fault was localized to one side of one grille with a multimeter and a pair of eyes.</p>
         <p>And the general lesson, worth more than this one code: <strong>a scanner that shows no PID for a system has a coverage gap — which is not the same as the system being fine.</strong> Absence of data is not data of absence. When the tool goes quiet on a system the car plainly has, check the maker's coverage for that system on that car before you conclude anything — and be ready to diagnose the way this page does, at the connector, in READY.</p>
       </section>
@@ -446,6 +475,13 @@
         <h2 id="found-h">What it was on the Ioniq we diagnosed</h2>
         <div class="h2-rule" aria-hidden="true"></div>
         <p>The car: a 2018 Ioniq Hybrid SEL, built October 28, 2017. The code set at every wake-up with the engine off, and clearing it changed nothing — a hard fault. The wake-up sweep split the car in half: passenger flap sweeping, driver's flap still. Everything shared stood acquitted by the working side, and the fault sat in the driver's-side actuator circuit — actuator, connector, or its branch. The failed unit's own label read <strong>86967-G2000</strong>, the pre-split number its build date predicts.</p>
+        <figure class="job-fig">
+          <div class="sig-wrap">
+            <img src="assets/ioniq-u100800-actuator-label-signed.jpg" alt="Label on the failed left-hand active air flap actuator from the Ioniq we diagnosed, reading AE / 70 degrees / LH, part number 86967-G2000" loading="lazy" />
+            <a class="sig-link" href="https://jesusfrees-max.github.io/?home=1" aria-label="Redemption Mobile Service crest — back to the homepage" title="Redemption Mobile Service — home"></a>
+          </div>
+          <figcaption><strong>Our own job photo:</strong> the failed LH actuator's own label — <strong>86967-G2000</strong>, the pre-split part number, matching the October 2017 build plate above. When the unit is in your hand, the label settles the split question for good. (Photo: Redemption Mobile Service, from the job.)</figcaption>
+        </figure>
         <p>The lesson the job teaches, and why the test order above is written the way it is: on a two-sided system, <strong>the working side is a test instrument</strong>. Before you meter a single pin, watch both sides do their wake-up sweep — the car may hand you the split for free.</p>
       </section>
 
