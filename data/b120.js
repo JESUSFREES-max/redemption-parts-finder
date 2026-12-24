@@ -590,8 +590,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the sunroof motor is fitted only on moonroof cars and drives the panel through cables; a stalled panel is the motor, cables/guides and the switch proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2007). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Sunroof Motor - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the sunroof motor splits by roof form and must be initialised to the roof control after fitting; a dead roof is the switch, fuse and track proven before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2016). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31689,32041,32143,32245,32381,32449,32551,32653]);
+], [31689,32041,32143,32245,32381,32449,32551,32653,32755]);
 RPF_REGISTER("g|2189", [
 // Batch1932 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
@@ -684,5 +694,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> floor mats are an accessory set split by sedan vs coupe floor form and by colour; the mats fitted are matched by body style before ordering. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Floor Mats - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> floor mats for this car are a worthwhile accessory (all-weather and carpet forms); mats are ordered by the exact 2016-2020 Sorento floor form (5- vs 7-seat), and the driver mat must anchor on the factory retention posts. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2019). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31725,31968,32077,32179,32281,32383,32485,32587,32689]);
+], [31725,31968,32077,32179,32281,32383,32485,32587,32689,32791]);

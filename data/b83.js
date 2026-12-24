@@ -962,5 +962,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> pedal pads split by brake/clutch vs accelerator and by CVT (no clutch pedal) vs manual; a worn pad is matched by pedal before ordering. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2009). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Pedal Pads - 2016-2020 Kia Sorento (HELD)',
+oemBrand: 'Kia (OEM)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> pedal pads split by pedal (brake vs accelerator) and by manual-style small brake forms on some builds - a worn pad is replaced, never glued, because a slipping foot is a safety fault. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2017). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31708,31948,32060,32162,32264,32363,32468,32570,32672]);
+], [31708,31948,32060,32162,32264,32363,32468,32570,32672,32774]);
