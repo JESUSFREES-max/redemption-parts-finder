@@ -1087,5 +1087,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat covers for this car are a worthwhile accessory and must be airbag-compatible - the seat side airbags deploy through the seat, so only covers made for airbag seats are fitted. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2019). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Seat Covers - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat covers must be seat-airbag compatible on this car - front seats carry side airbags on this platform, so only covers with airbag tear-seam construction belong on the front seats; a generic cover over a seat airbag is a safety defect. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31726,31969,32078,32180,32282,32486,32588,32690,32792]);
+], [31726,31969,32078,32180,32282,32486,32588,32690,32792,32894]);

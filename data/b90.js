@@ -309,5 +309,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> sun visors split by side and by illuminated-mirror form; the visor fitted is matched by side before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2017). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Sun Visor - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> visors split by side and by illuminated-mirror form; a visor that will not stay up is its detent clip/mount worn, proven at the mount before the visor is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31702,31942,32054,32156,32258,32357,32462,32564,32666,32768]);
+], [31702,31942,32054,32156,32258,32357,32462,32564,32666,32768,32867]);

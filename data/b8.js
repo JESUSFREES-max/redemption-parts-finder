@@ -1337,8 +1337,18 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> body side moldings split by door, side and painted vs textured form; the molding fitted is matched by door before ordering. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2017). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Body Side Molding - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> side moldings split by door/position and body form and are adhesive/clip mounted; they are matched to the trim fitted and renewed with fresh clips/tape. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31709,31952,32061,32163,32265,32364,32469,32571,32673,32775]);
+], [31709,31952,32061,32163,32265,32364,32469,32571,32673,32775,32874]);
 RPF_REGISTER("g|2174", [
 {
 partId: 'window-trim-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1439,5 +1449,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> belt moldings split by door and by chrome vs black form; a wind whistle at speed is the molding and the run channel proven before seals are blamed. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2017). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Window Surround / Belt Molding - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> belt moldings split by door and carry the window seal lip; a wind-noise or water leak at the glass is the belt molding and run channel proven before the regulator is blamed. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31953,32062,32164,32266,32365,32470,32572,32674,32776]);
+], [31710,31953,32062,32164,32266,32365,32470,32572,32674,32776,32875]);

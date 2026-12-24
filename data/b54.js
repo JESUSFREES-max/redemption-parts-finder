@@ -724,8 +724,18 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> roof rails split by sunroof vs solid-roof form, and cross bars are matched to the rail form fitted; the rail form on the car is the referee. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2018). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Roof Rails & Cross Bars - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> roof carrying on this car is by aftermarket cross-bar systems fitted to the roof form (fixed points under the roof ditch moldings on some forms); a rack is matched to the roof fitted and its load rating respected - no factory rails are catalogued for this sedan/coupe. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31714,31957,32066,32168,32270,32369,32474,32576,32678,32780]);
+], [31714,31957,32066,32168,32270,32369,32474,32576,32678,32780,32879]);
 RPF_REGISTER("g|2188", [
 {
 partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -826,5 +836,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the sunroof seal splits by roof form (single-pane vs panoramic) and only sunroof-equipped cars take it; a leak is the drains proven clear before the seal is blamed. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2019). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Sunroof Seal - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> sunroof seals apply only to sunroof-equipped cars; a sunroof leak is the drain tubes (all four corners) cleared and proven before the seal is condemned - most sunroof leaks are drains, not seals. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31724,31967,32076,32178,32280,32379,32484,32586,32688,32790]);
+], [31724,31967,32076,32178,32280,32379,32484,32586,32688,32790,32889]);

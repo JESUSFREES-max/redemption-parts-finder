@@ -1064,5 +1064,15 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> buckles split by seating row and side and carry the buckle switch on most forms; a belt warning with the belt fastened is the buckle switch and its wiring proven before the buckle is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2016). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Seat Belt Buckle - 2013 Hyundai Elantra (HELD)',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> buckles split by seat position and side and carry the belt-warning switch on front forms; a buckle that will not latch or that falsely reports unbuckled is the buckle and its switch wiring proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31692,32044,32146,32248,32347,32452,32554,32656,32758]);
+], [31692,32044,32146,32248,32347,32452,32554,32656,32758,32857]);
