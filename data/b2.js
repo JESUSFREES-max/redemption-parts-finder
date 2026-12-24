@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20605,22504,22544,22584,22627]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2149", [
 {
 partId: 'window-switch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Window Switch - 2017-2022 Honda CR-V (HELD)',
@@ -1013,5 +1013,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the master switch is in the driver door and the single switches split by door; a window dead from both switches is not the switch - a window dead from one switch only usually is. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Power Window Switch - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> switches split by position - the master switch is its own form; a single dead window from both switches is not the switch. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31685,32031,32139,32241]);
+], [31685,32031,32139,32241,32343]);

@@ -212,7 +212,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — engine airbox element, Audi <b>4M0133843D</b> (the <b>D/E/G suffix family; exact suffix by VIN</b>), verified FOR THE RS Q8 BY NAME there — MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DHUB</b>, this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (the plain Q8 car) and does NOT fit the V8. Grey rows.'
 }
 ], [24141,24171]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'hood-latch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Latch - 2017-2022 Honda CR-V (HELD)',
@@ -252,9 +252,19 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the latch and its cable split across this range; a hood that will not catch is the latch alignment or a stretched cable first - the latch is cleaned and lubed before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Hood Latch - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the latch is matched to the release cable and the hood fitted; a hood that will not latch is the latch alignment and cable proven before replacement. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31659,32004,32112,32214]);
-RPF_REGISTER("g|2150", [
+], [31659,32004,32112,32214,32316]);
+RPF_REGISTER("g|2152", [
 {
 partId: 'sunroof-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Glass Panel - 2017-2022 Honda CR-V (HELD)',

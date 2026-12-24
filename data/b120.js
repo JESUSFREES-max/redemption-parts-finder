@@ -510,7 +510,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Fuel for Diesel Engines section (p.20) requires <b>Ultra Low Sulfur Fuel — less than 15 ppm sulfur</b> — and states <b>do not use a diesel blend containing more than 20 percent biodiesel by volume</b>; TOP TIER Approved Diesel is recommended and no other aftermarket diesel additives are approved. DEF (pp.15-18, 61): use only <b>DEF meeting ISO 22241 or displaying the API Diesel Exhaust Fluid Certification Mark</b>; tank capacity <b>26.5 L / 7.0 gal</b> (p.64) — do not overfill. <b>Never put gasoline in this truck.</b> Fuel tank capacities are in the unscoped fuel-tank entry (36.0 gal most; 29.4 Double Cab Diesel; 28.0 Regular Cab Diesel long box; 3500 chassis cab 23.5 front plus 40.0 rear). Grey rows are placeholders only.'
 }
 ], [19642,19820]);
-RPF_REGISTER("g|2151", [
+RPF_REGISTER("g|2153", [
 {
 partId: 'sunroof-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Motor - 2017-2022 Honda CR-V (HELD)',
@@ -552,7 +552,7 @@ rows: [
 companion: '<b>Held honestly:</b> the moonroof motor (where a moonroof is fitted) drives the panel and shade; a dead roof is power and the switch proven at the motor before the motor is condemned, and the roof is re-initialized after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31689,32041,32143,32245]);
-RPF_REGISTER("g|2187", [
+RPF_REGISTER("g|2189", [
 // Batch1932 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {

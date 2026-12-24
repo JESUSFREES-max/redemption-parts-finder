@@ -684,7 +684,7 @@ rows: [
 companion: 'Live wiper-blades entry already covers front+rear together for 2026; this front-specific scope records the same verified facts: <b>Rainsense automatic front wipers and a heated wiper park / Windshield Wiper Deicer</b>, with the manual deferring type/length to the dealer — sizes HELD, measure the blades coming off. Job label <b>pair</b>. <b>Trap:</b> aggregator lengths for this new model are not printed as fact. Grey rows.'
 }
 ], [22066,22227,22345]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2150", [
 {
 partId: 'side-mirror-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Side Mirror Glass - 2017-2022 Honda CR-V (HELD)',
@@ -734,9 +734,19 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> mirror glass splits by side and by heater/auto-dimming equipment; a glass-only replacement keeps a working housing - the glass form fitted is matched before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Side Mirror Glass - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mirror glass splits by side and by heating/blind-spot equipment; glass alone is replaced when the housing and motor are sound. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31686,31923,32032,32140,32242]);
-RPF_REGISTER("g|2191", [
+], [31686,31923,32032,32140,32242,32344]);
+RPF_REGISTER("g|2193", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Portable Jump Starter - 2017-2022 Honda CR-V (HELD)',

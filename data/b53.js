@@ -702,7 +702,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: front axle fluid on this car is covered in the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29891,30099]);
-RPF_REGISTER("g|2152", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'washer-nozzles', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Washer Nozzles - 2017-2022 Honda CR-V (HELD)',
@@ -744,7 +744,7 @@ rows: [
 companion: '<b>Held honestly:</b> the washer nozzles sit on the hood/cowl edge and split by side/form; a weak jet is a clogged nozzle or a split hose first - the nozzle is cleared with air before it is replaced. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31690,32042,32144,32246]);
-RPF_REGISTER("g|2184", [
+RPF_REGISTER("g|2186", [
 {
 partId: 'windshield-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Seal / Weatherstrip - 2017-2022 Honda CR-V (HELD)',

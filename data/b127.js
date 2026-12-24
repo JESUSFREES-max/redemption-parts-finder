@@ -1446,9 +1446,19 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this car rides on coil springs at all four corners (MacPherson struts in front, double-wishbone rear) - F Sport cars carry different spring rates, so the trim fitted is matched before ordering; springs are replaced in axle pairs. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Coil Spring - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> springs split by side, drive (FWD/AWD) and trim/load rating; a spring is replaced in axle pairs when ride height differs side to side. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31641,31878,31990,32096,32198]);
-RPF_REGISTER("g|2121", [
+], [31641,31878,31990,32096,32198,32300]);
+RPF_REGISTER("g|2123", [
 // Batch1926 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1500,9 +1510,19 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the hood is the aluminium panel over the engine bay, splitting by this generation only; a replacement is test-fit and gapped before paint, and the hinges, latch and seal are counted with the job. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Hood - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood panel is matched by the 2024-2026 TX form; panel work counts hinges, latch, struts and the washer nozzles that come off with it. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31657,31894,32002,32110,32212]);
-RPF_REGISTER("g|2161", [
+], [31657,31894,32002,32110,32212,32314]);
+RPF_REGISTER("g|2163", [
 {
 partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Door Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1554,7 +1574,7 @@ rows: [
 companion: '<b>Held honestly:</b> door trim panels split by door and by trim/speaker equipment; a panel is matched by door and trim, and its clips are counted with every removal - broken clips are why a refitted panel rattles. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31699,31939,32051,32153,32255]);
-RPF_REGISTER("g|2196", [
+RPF_REGISTER("g|2198", [
 {
 partId: 'roadside-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Roadside Emergency Kit - 2017-2022 Honda CR-V (HELD)',
@@ -1586,7 +1606,7 @@ rows: [
 companion: '<b>Held honestly:</b> a roadside kit is a worthwhile accessory for this car - warning triangle/reflectors, gloves, a light and basic tools sized to the cargo area; the kit complements, and does not replace, the car\'s own jack and tire kit where fitted. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31734,32188,32290]);
-RPF_REGISTER("g|2200", [
+RPF_REGISTER("g|2202", [
 {
 partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Front Bumper Bracket - 2010-2015 Toyota Prius (HELD)',
@@ -1636,5 +1656,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the cover-to-fender and cover-to-body brackets split by side and position; broken brackets are why a repaired cover never sits flush - they are counted with every cover job. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Front Bumper Bracket - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> brackets split by side and by cover form; a loose cover edge is the bracket and its clips counted before the cover is blamed. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31949,31980,32008,32116,32218]);
+], [31949,31980,32008,32116,32218,32320]);

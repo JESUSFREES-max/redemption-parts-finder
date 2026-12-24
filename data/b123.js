@@ -984,7 +984,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: no hybrid form exists in this 2015-2020 range - there is no traction inverter and no inverter water pump fitted on this range to buy; the hybrid PowerBoost form arrives for 2021 under its own entry. Confirm by VIN before ordering.'
 }
 ], [31050,31249,31393]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2157", [
 {
 partId: 'seat-track', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Seat Track / Adjuster - 2017-2022 Honda CR-V (HELD)',
@@ -1026,7 +1026,7 @@ rows: [
 companion: '<b>Held honestly:</b> the driver seat is power-adjustable and the passenger seat manual on most trims in this range, so tracks split by side and by power/manual form; a seat that rocks is the track bushings or a loose mount proven first. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31693,32045,32147,32249]);
-RPF_REGISTER("g|2160", [
+RPF_REGISTER("g|2162", [
 {
 partId: 'center-console', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Center Console - 2017-2022 Honda CR-V (HELD)',

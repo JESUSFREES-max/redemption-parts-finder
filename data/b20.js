@@ -920,7 +920,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuel specification for this range is unleaded gasoline - regular 87 octane is the specified grade for the gasoline and hybrid forms catalogued here; use the grade on the fuel-filler label on the vehicle fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26594,26800,27032,27249,27681,27892,28318,28508,28759,29535,29661,29863,30064,30285,30689,31765]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'wiper-arm', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Wiper Arm - 2017-2022 Honda CR-V (HELD)',
@@ -970,5 +970,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wiper arms split by position - driver, passenger and the rear hatch arm are three different arms; chatter is the blade or a bent arm, and arm spring tension is checked before an arm is ordered. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Wiper Arm - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> arms split by side and are matched by spline and length; a chattering blade is the arm spring tension checked before the arm is replaced. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31653,31890,32038,32106,32208]);
+], [31653,31890,32038,32106,32208,32309]);

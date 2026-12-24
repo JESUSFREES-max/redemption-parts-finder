@@ -872,7 +872,7 @@ rows: [
 companion: '<b>Held honestly:</b> the serpentine belt length and routing differ by engine and accessory layout on this range; a belt is condemned on proven cracking, glazing, chunking or noise evidence - and the tensioner and idlers are checked before a new belt is blamed for a repeat noise. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25855,26213,26862,27079,27301,27511,27732,27942,28152,28751,28966,29354,29707,29913,30128,30349,30746,31516,31824]);
-RPF_REGISTER("g|2170", [
+RPF_REGISTER("g|2172", [
 {
 partId: 'pedal-pads', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Pedal Pads - 2017-2022 Honda CR-V (HELD)',

@@ -994,7 +994,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: every engine in this range is timing-CHAIN driven - there is no timing belt fitted on this range to buy; the chain and its kit are listed under their own timing-chain entries. Confirm by VIN before ordering.'
 }
 ], [31025,31147,31344]);
-RPF_REGISTER("g|2198", [
+RPF_REGISTER("g|2200", [
 // Batch1933 entries - 2017-2022 Honda CR-V ONLY. CURRENT CAR continuation build. Grey only unless noted.
 
 {

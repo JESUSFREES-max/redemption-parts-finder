@@ -1010,7 +1010,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is a conventional truck with a transfer case on 4WD forms - there is no separate reduction-gear / e-motor sump fitted on this range, so there is no reduction gear fluid to buy; transfer case fluid is listed under its own entry. Confirm by VIN before ordering.'
 }
 ], [31124,31315]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'wheel-center-cap', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Wheel Center Cap - 2017-2022 Honda CR-V (HELD)',
@@ -1060,5 +1060,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> center caps split by wheel - the 16in and 17in alloy forms (and F Sport wheels) take different caps; the wheel fitted is matched by its cap bore before ordering. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Wheel Center Cap - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> caps split by wheel design and diameter for the wheel fitted (20in and 21in forms exist on this car); a cap is matched to the actual wheel, not the trim name alone. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31655,31892,32039,32109,32211]);
+], [31655,31892,32039,32109,32211,32312]);
