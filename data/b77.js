@@ -762,5 +762,15 @@ rows: [
 { brand: 'Lexus (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> airbag parts split by position (driver, passenger, side, curtain, knee) and are VIN-matched safety parts; SRS work follows the factory procedure with the battery disconnected, and a deployed or fault-coded unit is diagnosed at the module/sensors first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Airbag Module - 2024-2026 Lexus TX 350 (HELD)',
+oemBrand: 'Lexus (OEM)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the SRS computer is matched and programmed to this car and is replaced only on a proven fault or after a deployment event per the factory procedure - it is never a parts-cannon guess. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31705,31945,32057,32159,32261]);
+], [31705,31945,32057,32159,32261,32360]);
