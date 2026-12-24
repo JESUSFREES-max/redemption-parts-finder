@@ -251,7 +251,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM0C087U, Transfer (4WD models), printed p.699, read first-hand this run): <b>oil capacity 2.17 qt. (2.05 L), oil type and viscosity Toyota Genuine ATF WS</b> — the same ATF as the transmission, NOT gear oil. 4WD models only (part-time 4WD; standard on 1794, Platinum, TRD Pro and Capstone, available on SR5 and Limited). <b>GENERATION TRAP: the previous-generation Sequoia transfer case took API GL-5 SAE 75W-90 gear oil; that fluid does NOT carry forward — and the differentials on THIS truck still take gear oil (own entries), so do not swap the two by habit.</b> Grey rows.'
 }
 ], [11873,19858]);
-RPF_REGISTER("g|1159", [
+RPF_REGISTER("g|1158", [
 {
 partId: 'engine-air-filter', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Cadillac CT5 (Life System; Housing Location Splits by Engine)',
@@ -273,7 +273,7 @@ rows: [
 companion: 'Manual p.303 filter life system if equipped; p.304 <b>2.0L shown, 2.7L similar: five screws, pull out the air cleaner/filter</b> (single). Similar layout does not prove one element number — HELD by VIN, <b>NEEDS CONFIRMATION</b>, not carried from 2020-2024. Never run with filter off. Grey rows.'
 }
 ], [12442,12592]);
-RPF_REGISTER("g|1226", [
+RPF_REGISTER("g|1225", [
 {
 partId: 'drive-belt', make: 'Ford', model: 'Bronco Sport', engine: '1.5L EcoBoost', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Ford Bronco Sport 1.5L (Routing Printed, Number Held)',
@@ -365,7 +365,7 @@ rows: [
 companion: '<b>Held honestly:</b> The 2026 Fact Sheet prints no belt number, length or routing, and no 2026 manual page was readable this run. Minder sub-code 2 includes a drive-belt inspection. Confirm by VIN and match the belt removed. Grey rows are placeholders only.'
 }
 ], [13182,13901,13935,14035,17313,17573,18442,20790,20791]);
-RPF_REGISTER("g|1271", [
+RPF_REGISTER("g|1270", [
 {
 partId: 'front-suspension-strut', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
 title: 'Front Struts — 2025 Honda CR-V (MacPherson, By Side)',
@@ -537,7 +537,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — suspension design, strut and spring numbers and any trim (LX / EX / SX / X-Line / X-Pro) tuning split are <b>not printed</b> in the 2025 owner book, and suspension mounting bolts are its named ch.8 check (p.8-13) — carried across to the 2024 car of the same generation and labelled carried; the 2024 book read this run likewise prints only the generic suspension-mounting-bolts check and no strut design or number. Bare strut vs complete strut-and-spring assembly serviceability is <b>NEEDS CONFIRMATION</b> by VIN before selling either form. Mounts, bearings, boots and bump stops audited; alignment with the job. Numbers HELD by trim, side and VIN. Grey rows.'
 }
 ], [13527,13575,13714,13813,13882,13917,13951,13985,14008,14053,14154,14175,14203,22502,22582,22625,25588]);
-RPF_REGISTER("g|1354", [
+RPF_REGISTER("g|1353", [
 {
 partId: 'ball-joint', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Ball Joints — 2025 Kia Sportage Gas (Lower Arm, Named In Schedule)',
@@ -590,7 +590,7 @@ rows: [
 companion: '<b>Verified for 2024:</b> Kia\'s own 2024 Sportage book, read first-hand this run, names this joint twice — the Explanation of scheduled maintenance items item is printed as <b>steering gear box, linkage & boots/lower arm ball joint</b> (check the dust boots and ball joints for deterioration, cracks, or damage; replace any damaged parts), and the schedule lists <b>Suspension ball joints</b> as an inspection item (severe use: inspect more frequently). Whether the joint is sold separately or only with the lower control arm on this car is <b>NEEDS CONFIRMATION</b> from Kia service information — do not sell a press-in or bolt-on joint for an arm that only comes complete, and do not import the QL-era joint numbers third-party articles stretch across 2017-2024. Taper, thread and number HELD by side and VIN. Grey rows.'
 }
 ], [14200,22506,22546,22586,25585]);
-RPF_REGISTER("g|1648", [
+RPF_REGISTER("g|1647", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 29.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -612,7 +612,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and its Capacities table (p.64) prints the <b>engine cooling system at 27.5 L / 29.0 qt</b> (read first-hand this run). Drain and fill at <b>150,000 mi or six years</b> (schedule, p.60). <b>2026 change flagged:</b> the 2025 supplement printed 30.1 qt for this system — the 2026 book\'s 29.0 qt governs 2026 trucks. The separate low-temperature circuit has its own entry. <b>Never mix green conventional coolant into DEX-COOL.</b> Grey rows.'
 }
 ], [19646,19824]);
-RPF_REGISTER("g|1757", [
+RPF_REGISTER("g|1756", [
 {
 partId: 'cooling-fan', make: 'Nissan', model: 'Pathfinder', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Cooling Fan — 2026 Nissan Pathfinder 3.5L V6 (CARRIED — Verified for 2025, Same Generation)',
@@ -644,7 +644,7 @@ rows: [
 companion: '2026 Owner Manual (26OPTIQ_enUS_19235780D) Cooling System (p.281): the Single Power Inverter Module, Accessory Power Module and charger module are kept below a maximum temperature by their coolant loop, and <b>if the temperature rises above this temperature, the electric cooling fan will turn on to cool the coolant</b>; the charging section adds that it is normal to hear fans and pumps running while the car is off and charging. Fan, shroud and module numbers are not printed — HELD by VIN. A fan that never runs, or runs constantly, is a loop diagnosis (pump, sensor, module) before it is a fan sale. Grey rows.'
 }
 ], [21929,22110,22141]);
-RPF_REGISTER("g|1810", [
+RPF_REGISTER("g|1809", [
 {
 partId: 'wiper-motor', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Motors — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22516,22556,22596]);
-RPF_REGISTER("g|2101", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

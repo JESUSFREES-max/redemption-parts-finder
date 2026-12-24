@@ -565,7 +565,7 @@ rows: [
 companion: 'Spec entry — verified system context for 2026 (subaru.com 2026 BRZ Compare Specs and the 2026 Getting Started Guide, both read first-hand this run): the windshield washer tank sits in the engine compartment layout, and the wipers are <b>two-speed with variable-intermittent mode and a mist feature</b> across the range. No Subaru bottle number or reservoir capacity was verified in the 2026 sources read this run, so none is claimed. Use automotive windshield washer fluid with freeze protection matched to your region; plain water alone freezes and can split the reservoir and lines. Grey rows.'
 }
 ], [10938,19411,22774]);
-RPF_REGISTER("g|1095", [
+RPF_REGISTER("g|1094", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (2.7L Turbo, 87 Octane, No E85 Sticker Rule)',
@@ -747,7 +747,7 @@ rows: [
 companion: 'Verified for 2024 from primary sources read first-hand this run. The <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel section (p.304) prints, for the <b>2.7L L4 and 5.3L V8: regular unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 87 or greater</b>; TOP TIER Detergent Gasoline recommended; no yellow-sticker E85 route exists for the 2.7L — <b>no E85, max 15% ethanol</b> on a non-FlexFuel truck (pp.304-305). <b>EPA gate:</b> EPA FuelEconomy.gov\'s 2024 Standard Pickup Trucks 2WD class page lists the 2024 GMC Sierra 2WD 2.7L 8-spd at <b>20 MPG combined (18 city / 22 hwy)</b> and a second 2.7L configuration at 19 combined (17/21) — configuration splits exist, so no single MPG is headlined as universal. Tank (manual pp.436-437): <b>24.0 gal standard/short box, 28.3 gal long box</b>. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
 }
 ], [12058,12204,12344,12376,12408,12549,12618,12651,12674,12707,12736,12873,12960,17903,18203,20484,22811,24993]);
-RPF_REGISTER("g|1385", [
+RPF_REGISTER("g|1384", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Volkswagen ID.4 (Same Length And Design Only) — Sizes HELD',
@@ -769,7 +769,7 @@ rows: [
 companion: 'The 2025 UX 300h Owner Manual pages read in this run print <b>no front wiper blade lengths or numbers</b> — HELD for 2025 (the wiper replacement pages were not among the pages verified first-hand before the read window closed; see the research notes). No length is borrowed from the UX 200/250h books or from retailer fitment charts — measure both blades on the exact car. Grey rows.'
 }
 ], [14620,14772]);
-RPF_REGISTER("g|1659", [
+RPF_REGISTER("g|1658", [
 {
 partId: 'fuel-tank', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Ford F-250 Super Duty (Gas 34 gal / 48 gal at 176-in Wheelbase; Diesel 29 / 34 / 48 gal by Wheelbase, Verified for 2026 in the 2026 Owner\'s Manual and Ford Media Specifications)',
@@ -791,7 +791,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 for the F-350</b>: the genuine 2026 owner\'s manual (Fuel Tank Capacity - Gasoline / - Diesel, printed pp.216-217), complete-vehicle lines only: <b>gas 34.0 gal for every wheelbase except 176-in, which takes 48.0 gal; diesel 29.0 gal (142/148-in wheelbase), 34.0 gal (160/164-in), 48.0 gal (176-in)</b>. Ford Media\'s 2026 Technical Specifications print the same ladder by cab and do NOT split it by model — the F-350 (SRW or DRW) takes these same complete-vehicle tanks; that sameness was read in both sources this run, not assumed from the F-250 layer. The incomplete-vehicle and aft-axle tank lines in the shared Super Duty book are chassis-cab figures and are NOT claimed for an F-350 pickup. Confirm your wheelbase before ordering; tank, pump module and sender numbers HELD by VIN. Grey rows.'
 }
 ], [19685,19727]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'half-shaft-drive-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Half Shaft / Drive Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

@@ -200,7 +200,7 @@ rows: [
 companion: 'Manual p.518 Wheel Nuts: sole bolt size printed <b>M14 x 1.5, 150 lb-ft (204 Nm)</b>, threads free of dirt/rust, recommended replacements only. Retighten within <b>100 mi</b> after any wheel disturbance; the extra 500-mi step in the shared book is stated for dual rear wheels and is NOT claimed for the F-250. Nut seat/number HELD by VIN. Grey rows.'
 }
 ], [11716,11764]);
-RPF_REGISTER("g|1164", [
+RPF_REGISTER("g|1163", [
 {
 partId: 'front-brake-rotors', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Cadillac CT5 (J57 Blackwing Carbon Ceramic Are WEIGHED, Not Thickness-Measured)',
@@ -222,7 +222,7 @@ rows: [
 companion: 'Manual p.312: <b>Blackwing with J57 carbon ceramic rotors</b> visually inspected whenever pads replaced and <b>weighed before pads replaced; mass must exceed wear-out mass printed on rotor</b>, reusable above limit, methods in service manual. Burnish procedure on base brakes can damage them. Front <b>pair</b> by option; diameters/fitment/numbers HELD, <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12452,12602]);
-RPF_REGISTER("g|1173", [
+RPF_REGISTER("g|1172", [
 {
 partId: 'radiator-cap', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Coolant Pressure Cap — 2025 Buick Envista (Surge-Tank Cap, Quarter-Turn Vent)',
@@ -244,7 +244,7 @@ rows: [
 companion: 'The engine compartment overview lists the <b>coolant surge tank and pressure cap</b> together p.326 — the pressure cap lives on the surge tank, not on the radiator. This book prints no cap pressure rating, so none is claimed; match the rating on the original cap by VIN. Number HELD. Grey rows.'
 }
 ], [12557,14328]);
-RPF_REGISTER("g|1244", [
+RPF_REGISTER("g|1243", [
 {
 partId: 'turbocharger', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Turbocharger / Intercooler Circuit — 2025 Jeep Grand Cherokee 2.0L (Gas and Hybrid By VIN)',
@@ -266,7 +266,7 @@ rows: [
 companion: '<b>Held honestly:</b> The turbo is what makes this powertrain new: the <b>2.5L turbocharged GDI four makes 258 hp / 260 lb-ft before the hybrid motors lift the system to 329 hp / 339 lb-ft</b> (Hyundai USA specifications, read first-hand this run). Turbo assembly, cartridge and actuator numbers are catalog data not verified this run; oil feed/return seals are renewed with any turbo job. No Hyundai parts-catalog number for this LX3 part was verified from a primary source this run, so the number is HELD by VIN — no 2020–2025 (LX2) number is carried across the generation line. Grey rows are placeholders only.'
 }
 ], [13366,17639]);
-RPF_REGISTER("g|1280", [
+RPF_REGISTER("g|1279", [
 {
 partId: 'fog-light', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Fog Lights — 2025 Toyota RAV4 Gas (If Equipped, LED Dealer)',
@@ -288,7 +288,7 @@ rows: [
 companion: 'P.780 lists fog lights as <b>LED with the not-available-on-all-models mark</b> — equipment by VIN first, and no serviceable fog bulb is printed. Bumper, trim and TrailSport front-end splits HELD; 2023-2024 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13586,13772]);
-RPF_REGISTER("g|1298", [
+RPF_REGISTER("g|1297", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Starter — 2025 Hyundai Tucson 2.5L Gas (ISG Restarts)',
@@ -510,7 +510,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter part number naming the 2025 Expedition was verified in a primary source read first-hand this run, so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 truck\'s only powertrain as the 3.5 L 6-cyl with the Automatic (S10) — cranking complaints are diagnosed against that powertrain and the 12-volt system first (battery, cables, grounds; the live 2025 car-battery-12v entry carries the battery hold and the BMS-reset rule from the 2025 book, p.416). <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same starter on this same basis; carried as corroboration only. No F-150 starter number is carried over on engine-family resemblance. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13698,13732,13799,13900,13934,13969,14034,14168,14375,14464,14492,18191,20584,20798,20799,20827,20971,21315,22019,25556,25617,25652]);
-RPF_REGISTER("g|1365", [
+RPF_REGISTER("g|1364", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'TPMS — 2025 Honda HR-V (2.0L, Calibration In Book) — HELD',
@@ -532,7 +532,7 @@ rows: [
 companion: '2025 Mazda3 Owner Manual (8MS8-EA-24E) p.9-42 warns a wrong-sized wheel can affect the <b>Tire Pressure Monitoring System</b>, and pressures are verified on p.10-70 in the live tire entry. The pages read print no sensor part number or frequency, so none is claimed — HELD by VIN. A genuine Mazda tire valve cap is required per p.9-40. Grey rows.'
 }
 ], [14357,14595]);
-RPF_REGISTER("g|1455", [
+RPF_REGISTER("g|1454", [
 {
 partId: 'tire-mobility-kit', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Tire Mobility Kit — 2025 Porsche Macan (Sealant and Compressor — Kit Number HELD)',
@@ -564,7 +564,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the Porsche kit number — no Porsche primary source read this run prints one for 2026, so none is published. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>tire mobility kit</b> among the car\'s equipment alongside the collapsible spare — sealant and a compressor for a temporary repair to reach a tire shop, not a permanent fix. Check the sealant bottle\'s expiry date whenever the spare is checked, and replace an expired or used bottle by VIN at a Porsche Center. Grey rows are placeholders only.'
 }
 ], [15465,15538,23115]);
-RPF_REGISTER("g|1893", [
+RPF_REGISTER("g|1892", [
 {
 partId: 'brake-fluid', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Brake Fluid (DOT 4 LV) — 2026 Audi SQ7 (4M — B 000750M3 — CARRIED From The Live 2020–2024 Layer)',
@@ -596,7 +596,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
 }
 ], [24129,24139,24169]);
-RPF_REGISTER("g|1978", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'transmission-axle-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Transmission Axle Seal (Front Diff) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -836,9 +836,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> axle seals ARE fitted where the front half-shafts meet the front differential on 4WD forms in this range; no seal number was verified in this build, so none is printed - seal form follows the side fitted, and a seal is condemned on proven leak evidence at that seal after the vent is checked clear. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Transmission Axle Seal (Front Diff) - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front axle seals are handed by side and differ by transmission fitted; they are single-use seals replaced whenever an axle is removed, and a seal is condemned on proven leakage at the seal lip, not on splash or road film. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26015,26198,26533,26842,26996,27213,27422,27646,27859,28073,28264,28489,28727,28941,29130,29266,29898,30106,30327,30539,30729,30922,31308,31492]);
-RPF_REGISTER("g|1980", [
+], [26015,26198,26533,26842,26996,27213,27422,27646,27859,28073,28264,28489,28727,28941,29130,29266,29898,30106,30327,30539,30729,30922,31308,31492,31810]);
+RPF_REGISTER("g|1977", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Clutch Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -920,7 +930,7 @@ rows: [
 companion: '<b>Held honestly:</b> on the manual cars the clutch hydraulics share the brake fluid reservoir system - there is no separate clutch fluid product to buy for this car; fluid condition is judged with the brake fluid, and a clutch release fault is proven in the master/slave cylinders and line before fluid is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26855,27009,27226,27435,28145,29487,29908]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2017", [
 {
 partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'A/C O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -952,7 +962,7 @@ rows: [
 companion: '<b>Held honestly:</b> A/C line O-rings ARE fitted at the refrigerant line joints in this range (sizes follow the joint fitted); no O-ring number / size set was verified in this build, so none is printed - O-rings are renewed whenever a joint is opened, lubricated with the correct refrigerant oil, and a leak is proven by electronic / dye evidence at the joint. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26483,30969,31241]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

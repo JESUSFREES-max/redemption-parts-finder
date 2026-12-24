@@ -424,7 +424,7 @@ rows: [
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.570, read first-hand: <b>fuel type unleaded gasoline only, octane rating 87 AKI (Research Octane Number 91) or higher, fuel tank capacity 17.2 gal (65 L)</b> — the hybrid cars\' tank figure, also carried in this catalog\'s live Hybrid MAX fuel entry. <b>Trap:</b> the gas car\'s tank is 17.8 gal. Grey rows.'
 }
 ], [6513,15274]);
-RPF_REGISTER("g|1256", [
+RPF_REGISTER("g|1255", [
 {
 partId: 'headlight-assembly', make: 'Subaru', model: 'Outback', y0: 2025, y1: 2025,
 title: 'Headlight Assembly — 2025 Subaru Outback (By VIN/Trim)',
@@ -496,7 +496,7 @@ rows: [
 companion: '<b>Held honestly:</b> assembly part numbers, grade variants and left/right splits are not printed in any 2026 source read this run — HELD by VIN and side, and no interchange between variants is assumed. The 2026 car is a carryover body, which is a lead for a parts counter to check, not verification that a 2021-2025 assembly fits a 2026 car. Grey rows are placeholders only.'
 }
 ], [13472,14498,14879,14943,14984,15018,19004]);
-RPF_REGISTER("g|1357", [
+RPF_REGISTER("g|1356", [
 {
 partId: 'chassis-lubrication', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Chassis Lubrication — 2025 GMC Yukon (NLGI #2 LB / GC-LB)',
@@ -548,7 +548,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (p.373) specifies <b>chassis lubricant meeting requirements of NLGI #2, Category LB or GC-LB</b>. Hinges, lock cylinders and linkage take the separate Multi-Purpose Lubricant (Superlube) line in the same table — a different product. Fitting count and locations HELD to service information. Grey rows.'
 }
 ], [14324,18212,19621,19789,19836]);
-RPF_REGISTER("g|1378", [
+RPF_REGISTER("g|1377", [
 {
 partId: 'ignition-coils', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Chevrolet Blazer 3.6L V6 (Set Of 6) — HELD',
@@ -590,7 +590,7 @@ rows: [
 companion: '<b>Held honestly:</b> the genuine 2026 manual covers the ignition system only as far as the plug spec (ILKAR8AB8G at 0.8 mm — own entry); it prints <b>no coil number</b>, so none is printed here. A V6 takes a <b>set of 6</b>. Diagnose a misfire by swapping coils between cylinders before ordering — on a direct-injection turbo engine, injector and carbon faults imitate coil failures. Grey rows.'
 }
 ], [14539,14805,17273,19510]);
-RPF_REGISTER("g|1482", [
+RPF_REGISTER("g|1481", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'Q7', y0: 2025, y1: 2025,
 title: 'Coolant / Antifreeze — 2025 Audi Q7 / SQ7 (G12evo, TL 774 L — Premix Jug G12E0501GRTU)',
@@ -614,7 +614,7 @@ url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
 companion: 'First-hand 2025 confirmation: the <b>2025 Owner\'s Manual Cooling system section (read this run)</b> names the coolant additive for this car — <b>G12evo (TL 774 L)</b>, mixed with distilled water only; the printed mixture table gives <b>min 40 / max 45 percent in warm regions and min 50 / max 55 percent in cold regions</b>, and if G12evo is unavailable in an emergency the book says use distilled water only and add NO other additive. This jug is the genuine G12evo coolant, <b>50/50 premixed</b> (the jug number stands on this catalog\'s live 2019-2024 Q3 verification): pour it in straight, no water to add. Level must sit between the expansion-tank markings with the engine cold; never add coolant to an empty tank. <b>Never</b> orange Dex-Cool and never green universal coolant. Grey rows.'
 }
 ], [15629,15775]);
-RPF_REGISTER("g|1699", [
+RPF_REGISTER("g|1698", [
 {
 partId: 'drive-belt', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Engine Drive Belt — 2026 GMC Sierra 3500HD (Belt Routing Verified for Single and Dual Generator in the 2026 Manuals; Belt Number HELD)',
@@ -636,7 +636,7 @@ rows: [
 companion: 'Routing <b>verified for 2026, belt number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Drive Belt Routing, pp.373-374) prints separate routings for the gas 6.6L with a <b>single generator and with dual generators</b>; the 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.65) prints the <b>L5P single-generator and dual-generator routings plus a separate fan drive belt routing</b>. <b>A gas single-generator belt, a gas dual-generator belt and a diesel belt are different applications.</b> No belt number or length is printed — held by VIN, engine and generator fitment. Grey rows.'
 }
 ], [20219,20238]);
-RPF_REGISTER("g|1780", [
+RPF_REGISTER("g|1779", [
 {
 partId: 'heater-core', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Heater Core — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -658,7 +658,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a heater-core number, and cabin heat on this EV involves separate coolant circuits including 3rd-row heating (live coolant entry context) — <b>do not sell a gas-car heater core for this car</b>. What the car carries is service data by VIN, HELD here. Grey rows.'
 }
 ], [22071,22343]);
-RPF_REGISTER("g|1924", [
+RPF_REGISTER("g|1923", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Engine Cooling Fan — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Fan and Clutch Follow Engine)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; hold by VIN and engine (gas vs Duramax fitments are not assumed to share a fan or clutch). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from both 2026 books, that the truck has a <b>clutched engine cooling fan</b> whose clutch engages under heavy loading, towing or high outside temperatures — carried as corroboration of fan type only, never as a 2025 source or number, and not a basis for an electric-fan conversion. Grey rows are placeholders only.'
 }
 ], [25754,25773]);
-RPF_REGISTER("g|1936", [
+RPF_REGISTER("g|1935", [
 {
 partId: 'serpentine-belt', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Serpentine Belt — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -860,5 +860,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine accessory drive belt IS fitted on every form in this range; no Motorcraft belt number was verified first-hand in this build, so none is printed - belt length/routing follows the engine and options fitted, and the routing diagram under the hood is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Serpentine Belt - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the serpentine belt length and routing differ by engine and accessory layout on this range; a belt is condemned on proven cracking, glazing, chunking or noise evidence - and the tensioner and idlers are checked before a new belt is blamed for a repeat noise. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25855,26213,26862,27079,27301,27511,27732,27942,28152,28751,28966,29354,29707,29913,30128,30349,30746,31516]);
+], [25855,26213,26862,27079,27301,27511,27732,27942,28152,28751,28966,29354,29707,29913,30128,30349,30746,31516,31824]);

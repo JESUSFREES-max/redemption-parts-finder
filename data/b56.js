@@ -278,7 +278,7 @@ rows: [
 companion: '<b>CR2450 is carried</b> from this catalog\'s live Tundra entries — verified there from the 2022-2024 manuals and printed again in the live 2025 entry from the 2025 book (CR2450, plus terminal up); the 2026 key-battery page was not paged first-hand this run, so the cell is labelled carried, confirm against the cell coming out of YOUR key. <b>Trap:</b> not the CR2032 most Toyota fob listings assume — the cells do not interchange. Grey rows.'
 }
 ], [6473,17290,17338,17465,17596]);
-RPF_REGISTER("g|1187", [
+RPF_REGISTER("g|1186", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
 title: 'Power Steering Fluid — 2025 Chevrolet Malibu (NONE: Electric EPS)',
@@ -520,7 +520,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.418: <b>electric power steering</b>, and the capacities table carries no steering fluid at all — a change from the 2015-2024 Murano, whose books specified Genuine NISSAN E-PSF. <b>Do not sell E-PSF for this car.</b> Heavy steering is an electrical diagnosis. Rack/column type and numbers HELD. Grey rows are placeholders only.'
 }
 ], [12726,12756,12796,12823,12888,12921,12980,13038,13137,13176,13196,13242,13310,13336,13475,17297,17340,17357,17467,17511,17550,17906,19421,21868]);
-RPF_REGISTER("g|1498", [
+RPF_REGISTER("g|1497", [
 {
 partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'E-Class', engine: '3.0L I6 (M256)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Mercedes-Benz E 450 4MATIC (Set of 6 — Plug Number HELD, Order by VIN)',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed or gap for the 2026 B58 cars, so neither is printed — the same hold as the 2025 layer, which refused to carry the pre-LCI B58 plug across generations or models. Job quantity <b>set of 6</b>; this entry serves both B58 cars. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [15853,15854,16533,21971,22970,22971,23010]);
-RPF_REGISTER("g|1729", [
+RPF_REGISTER("g|1728", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Valve Cover Gaskets — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -614,7 +614,7 @@ rows: [
 companion: '<b>Held honestly:</b> no valve cover gasket number for either bank of the 2026 Expedition\'s V6 was verified this run. The job quantity is a <b>pair — one gasket per bank</b> — plus plug-tube seals where fitted, all by VIN; a seal audit is owed with the job. Grey rows are placeholders only.'
 }
 ], [20876,20915]);
-RPF_REGISTER("g|1730", [
+RPF_REGISTER("g|1729", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Turbochargers — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -636,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
 ], [20878,20917]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1956", [
 {
 partId: 'oil-pan-sealant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Sealant — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -878,7 +878,7 @@ rows: [
 companion: '<b>Held honestly:</b> the oil pans in this range seal with a liquid sealant rather than a pre-formed gasket; no sealant number was verified in this build, so none is printed - sealant work follows the maker cure-time and surface-prep directions, and a pan reseal is done on proven leak evidence at the rail. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25988,26615,26749,26946,27163,27380,27597,27811,28023,28278,28441,28644,28843,29047,29241,29575,30212,30445,30626,30826,31042,31181,31380,31600]);
-RPF_REGISTER("g|2072", [
+RPF_REGISTER("g|2066", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Crankshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -910,7 +910,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the crankshaft position sensor on this car is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29410,29564,29981]);
-RPF_REGISTER("g|2073", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Camshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',

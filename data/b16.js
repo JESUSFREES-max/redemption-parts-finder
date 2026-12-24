@@ -270,7 +270,7 @@ rows: [
 companion: 'Manual pp.9-13 and 9-16: the fuel filter is <b>maintenance free but periodic inspection is recommended</b>, need depends on fuel quality — <b>fuel flow restriction, surging, loss of power or hard starting means replace it immediately</b> regardless of schedule and consult a Genesis retailer. Separate line, p.9-13: <b>fuel tank air filter inspect every 16,000 miles or 24 months</b> — that is not the fuel filter. Do not sell a routine inline filter by habit. Location/numbers HELD. Grey rows.'
 }
 ], [11678,11796]);
-RPF_REGISTER("g|1210", [
+RPF_REGISTER("g|1209", [
 {
 partId: 'torque-converter', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
 title: 'Torque Converter — 2025 Volkswagen Atlas 8-Speed Automatic',
@@ -432,7 +432,7 @@ rows: [
 companion: '<b>Held honestly:</b> no torque converter part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the one gearbox is the 10-speed automatic (Ford 2025 tech specs, batch 1311 run); converter call is by VIN and calibration — the live complete-transmission entry (batch 1314) carries the same hold. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13032,13390,13691,13758,13826,13867,13927,13961,14027,20578,20846,20899,20936,21936,25644,25693]);
-RPF_REGISTER("g|1248", [
+RPF_REGISTER("g|1247", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Throttle Body — 2025 Hyundai Palisade 3.8L GDI',
@@ -554,7 +554,7 @@ rows: [
 companion: '<b>Held honestly:</b> no throttle body part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 book\'s Motorcraft Parts table (p.416) prints no throttle-body number; confirm by VIN and calibration. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13395,14190,14222,20762,20850,20873,20912,21005,22031,25606,25641,25690]);
-RPF_REGISTER("g|1272", [
+RPF_REGISTER("g|1271", [
 {
 partId: 'brake-hose', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
 title: 'Brake Hoses and Lines — 2025 Honda CR-V',
@@ -586,7 +586,7 @@ rows: [
 companion: '<b>Held honestly:</b> No brake hose number for the 2026 Land Cruiser was verified in a primary source this run. Order by corner and VIN and match each hose removed — front and rear hoses are separate lines. Grey rows are placeholders only.'
 }
 ], [13528,13611,20771]);
-RPF_REGISTER("g|1548", [
+RPF_REGISTER("g|1547", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Highlander', engine: '2.5L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Hybrid Battery Cooling Fan Filter — 2026 Toyota Highlander Hybrid (Clean / Inspect — Number HELD)',
@@ -608,7 +608,7 @@ rows: [
 companion: 'The 2026 Hybrid owner\'s manual (OM0C085U, DIY pages read first-hand this run) gives the full clean-it-yourself procedure for the <b>traction battery cooling intake filter</b> under the rear seat: hold the removed filter to the light, vacuum with plastic brushes if dust or sand will not clear, refit flat and un-deformed, and if the \'Maintenance Required for Traction Battery Cooling Parts\' message was showing, it may take about 20 minutes of running to clear. The 2026 maintenance-guide summaries read this run schedule <b>inspection every 5,000 mi and cleaning every 20,000 mi</b>. No filter part number was verified from a Toyota primary source this run, so none is printed. A clogged intake overheats the pack — clean it on schedule. Grey rows are placeholders only.'
 }
 ], [17328,17587]);
-RPF_REGISTER("g|1690", [
+RPF_REGISTER("g|1689", [
 {
 partId: 'alternator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Alternator (Generator) — 2026 GMC Sierra 3500HD (Single vs Dual Generator Routing Verified in the 2026 Owner\'s Manual; Rating and Number HELD)',
@@ -630,7 +630,7 @@ rows: [
 companion: 'Configuration <b>verified for 2026, number and rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) prints <b>two different gas drive-belt routings — 6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> (Engine Drive Belt Routing, pp.373-374), and the 6.6L Duramax supplement (86595977 C, read first-hand this run) prints <b>single-generator, dual-generator and fan drive belt routings for the L5P diesel</b> (p.65). The manuals print <b>no alternator amp rating or part number</b>, so none is claimed — do not import a rating from a dealer listing or a Sierra page. Held by VIN, engine (L8T gas vs L5P diesel) and single/dual fitment. Grey rows.'
 }
 ], [20192,20229]);
-RPF_REGISTER("g|1844", [
+RPF_REGISTER("g|1843", [
 {
 partId: 'wiper-blades-front', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -652,7 +652,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints 2026 front blade sizes or numbers, so neither is headlined rather than copied from a retailer fitment chart. Blades are a <b>pair</b> — the two sides are not assumed the same length. Match the blades coming off the car or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22875,23189]);
-RPF_REGISTER("g|1886", [
+RPF_REGISTER("g|1885", [
 {
 partId: 'oil-filter', make: 'Nissan', model: 'Leaf', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Unit Oil Filter — 2026 Nissan Leaf (Filter Existence And Number HELD For 2026)',
@@ -694,7 +694,7 @@ rows: [
 companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
 }
 ], [23643,23713,23809,23869]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Temperature Sensor Seal - 2016-2021 Honda Civic (HELD)',
@@ -724,5 +724,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Coolant Temperature Sensor Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant temperature sensor seal (O-ring) IS fitted where the sensor threads / seats into the coolant passage on both engines in this range; no seal number was verified in this build, so none is printed - the seal is renewed whenever the sensor is disturbed, and a weep at the sensor is proven by pressure test after cleaning. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Coolant Temperature Sensor Seal - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Coolant Temperature Sensor Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Coolant Temperature Sensor Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Coolant Temperature Sensor Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the coolant temperature sensor seal is a small single-use O-ring/washer at the sensor\'s threaded or push-in joint; it is replaced whenever the sensor is removed and is never reused to chase a coolant weep. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29819,30847,31195]);
+], [29819,30847,31195,31791]);

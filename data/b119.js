@@ -449,7 +449,7 @@ rows: [
 companion: 'Spec entry — use this entry to confirm WHICH engine an Ascent has before ordering from any other entry. From the 2024 Ascent manual\'s Engine table (identical FA24 figures in the 2025 book): <b>FA24, displacement 146 cu-in (2,387 cc), bore × stroke 3.70 × 3.39 in (94.0 × 86.0 mm), compression ratio 10.6:1, firing order 1-3-2-4</b>, horizontally opposed direct-injection turbo four. The Ascent has only ever been sold with this engine — any listing or guide pairing an Ascent with a 2.5L (FB25) is a copy-over error from the Outback and is wrong for this car. The Electrical System table adds this engine\'s plug type, <b>SILKFR8A6 (NGK)</b> — see the spark-plugs entry at this scope. No part number applies to a specification. No verified specific listing — grey rows.'
 }
 ], [8585,8707]);
-RPF_REGISTER("g|1073", [
+RPF_REGISTER("g|1072", [
 {
 partId: 'washer-fluid', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Subaru WRX (Antifreeze Washer Fluid)',
@@ -501,7 +501,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer reservoir capacity for the 2027 car was verified from a Kia primary source this run, so no figure is printed. Fill to the neck of YOUR reservoir with a washer fluid rated for your climate; freezing weather calls for a winter-rated fluid. Grey rows are placeholders only.'
 }
 ], [11975,13458,17176,17415,17469]);
-RPF_REGISTER("g|1080", [
+RPF_REGISTER("g|1079", [
 {
 partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Ford F-150 (pp.510-516; Type/Capacities HELD)',
@@ -533,7 +533,7 @@ rows: [
 companion: '<b>Conflict disclosed:</b> the Ford 2026 Technical Specifications sheet prints PFDi 15.1 qt and EcoBoost 14.9 / 16.4 qt with auxiliary heater — exactly the 2020-2021 manual figures, while the 2022-2024 manuals in this catalog dropped to 12.26/13.21 and 13.31/14.27 qt. The sheet is demonstrably carrying old capacities forward (the same pattern this catalog caught on the 2025 sheet), so 2026 coolant type, concentration and capacity are <b>HELD</b>, with the auxiliary-heater split to be checked in the 2026 manual, not assumed. <b>Never</b> mix a different coolant chemistry into a Ford yellow system. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12026,12317,22687]);
-RPF_REGISTER("g|1274", [
+RPF_REGISTER("g|1273", [
 {
 partId: 'muffler', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Muffler — 2025 Honda CR-V 1.5L',
@@ -555,7 +555,7 @@ rows: [
 companion: 'No exhaust section drawing or tip/trim split in the owner pages read. Wilderness rear styling and clearance make trim interchange <b>NEEDS CONFIRMATION</b>; hangers and gasket with the job. Grey rows.'
 }
 ], [13543,13910]);
-RPF_REGISTER("g|1292", [
+RPF_REGISTER("g|1291", [
 {
 partId: 'control-arm', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
 title: 'Front Control Arms — 2025 Ford Bronco (By Side/Position)',
@@ -587,7 +587,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Kia catalog line pinning left/right control arm numbers to the 2024 Sportage was verified this run — the numbers stay HELD, exactly as this catalog\'s wider 2023-2024 control-arm entry and the live 2025 entry both hold them; Hyundai Tucson (NX4) platform-mate arm numbers are NOT copied onto the Sportage. <b>Carried context, labelled:</b> the live 2025 Sportage entry records the 2025 owner book\'s scheduled-maintenance items for this same NQ5 platform — <b>steering gear box, linkage and boots / lower arm ball joint and suspension mounting bolts are inspected items</b> — carried across to the 2024 car and labelled as such. Arm design, bushing and ball-joint serviceability (joint serviced with the arm vs separately) are not printed in the owner book — HELD by side and VIN. Alignment with the job, and wheel torque 79~94 lbf-ft (verified for 2024 in the lug-nuts entry). Grey rows are placeholders only.'
 }
 ], [13679,14199,25584]);
-RPF_REGISTER("g|1314", [
+RPF_REGISTER("g|1313", [
 {
 partId: 'ball-joint', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Ball Joints — 2025 Honda Pilot (Arm Integration Held)',
@@ -619,7 +619,7 @@ rows: [
 companion: '<b>Held honestly:</b> no ball joint part number for the 2025 Yukon was verified in a primary source read first-hand this run, and whether a joint is serviced separately or only with its control arm is NOT asserted — the genuine 2025 Owner Manual (GMNA-17942154) prints no ball-joint data, so neither a number nor a serviceability claim is printed. Confirm by corner and VIN in GM catalog data before selling a joint job. <b>VERIFIED for 2025 context:</b> the same book (Capacities, p.411), read first-hand this run, gives the wheel-off figure this work ends with — <b>wheel nut torque 140 lb ft</b>, tightened evenly in sequence. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same joint numbers on exactly this basis; that hold is carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13780,20847,25624]);
-RPF_REGISTER("g|1334", [
+RPF_REGISTER("g|1333", [
 // Batch 785: Mazda CX-5 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -643,7 +643,7 @@ rows: [
 companion: '2025 CX-50 Owner Manual CX-50_8MW6-EA-24B Edition 1 (617 pp.; genuine US book via disclosed manua.ls mirror; capacities also on Mazda USA HTML manual) p.10-62: <b>SKYACTIV-G 2.5 — DOHC-16V in-line 4-cylinder, bore x stroke 89.0 x 100.0 mm (3.50 x 3.94 in), displacement 2,488.5 cc, compression ratio 13.0</b>. The turbo engine on the same page is 10.5:1 — compression follows the engine, never the nameplate. US line-up is all-wheel drive; output figures are not printed in the owner book and are not headlined here. <b>Fence:</b> SKYACTIV-G 2.5T and the 2025 CX-50 Hybrid (a different, Toyota-based powertrain) are different scopes. Grey rows.'
 }
 ], [14093,14229]);
-RPF_REGISTER("g|1372", [
+RPF_REGISTER("g|1371", [
 {
 partId: 'serpentine-belt', make: 'Ford', model: 'Maverick', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Ford Maverick (Inspect 100,000 mi / Replace 150,000 mi; Number HELD)',
@@ -685,7 +685,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines drive their accessories with a single ribbed belt with automatic tensioning, and routing and length follow the engine and its equipment (carried context from the 2025 layer). Order by VIN and compare the new belt\'s length and rib count against the belt removed before fitting. Timing is by chain on both engines — there is no timing belt on this car (carried context). Grey rows are placeholders only.'
 }
 ], [14425,17294,18272,23108]);
-RPF_REGISTER("g|1751", [
+RPF_REGISTER("g|1750", [
 {
 partId: 'windshield', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Windshield — 2026 Lexus RZ (HELD — No Glass Number Verified for 2026)',
@@ -707,7 +707,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 windshield glass number. Glass HELD by VIN; camera/sensor brackets behind the glass make driver-assistance equipment matter — plan camera calibration with a glass job, and note the AWD Pro S Plus panoramic roof cars are a different roof/glass buy from a Pro. Grey rows.'
 }
 ], [21675,22594]);
-RPF_REGISTER("g|1820", [
+RPF_REGISTER("g|1819", [
 {
 partId: 'wiper-blades-rear', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Volkswagen Golf GTI — HELD (No 2026 Blade Number or Size Primary-Verified)',
@@ -729,7 +729,7 @@ rows: [
 companion: '<b>HELD honestly:</b> as at the 2025 scope, the car\'s book confirms the rear blade exists and is owner-replaceable (including reconnecting the blade\'s washer hose) but prints no rear blade length or part number, and no maker line naming the 2026 XC40 was verified this run. The rear size and number stay HELD. Measure the blade fitted before ordering. Grey rows are placeholders only.'
 }
 ], [22663,22742]);
-RPF_REGISTER("g|1860", [
+RPF_REGISTER("g|1859", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Volkswagen Jetta 1.5T — Number HELD For 2026, See Companion',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 3.0L layer verifies cartridge <b>06M115561H</b> (MANN HU 7049 z) for the earlier V6 — the 2026 engine is a new-generation application, so confirm by VIN and match the element removed before ordering; do not assume the carried number fits. <b>Trap:</b> 06L115562B is the earlier 2.0L car\'s filter and never fitted the V6. Grey rows are placeholders only.'
 }
 ], [23200,23252]);
-RPF_REGISTER("g|1927", [
+RPF_REGISTER("g|1926", [
 {
 partId: 'fuel-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Fuel Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and states the split that governs it — the gas L8T runs a gasoline fuel system, while the Duramax supplement covers <b>diesel fuel, biodiesel limits, water-in-fuel and a replaceable fuel filter on a Fuel Filter Life system</b>, so a high-pressure diesel injection supply is not a gasoline in-tank pump application — and the live 2025 layer\'s fuel-tank entry records tank sizes splitting by cab, bed and engine; both carried as context only, never as a 2025 pump source. Pump fitment follows engine, tank and VIN; never cross L8T and L5P fuel parts. Grey rows are placeholders only.'
 }
 ], [25782,25800]);
-RPF_REGISTER("g|1947", [
+RPF_REGISTER("g|1945", [
 {
 partId: 'power-steering-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Power Steering Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -865,7 +865,7 @@ rows: [
 companion: '<b>Held honestly:</b> a hydraulic power steering pump IS fitted on both engines in this range (form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven pressure / flow evidence after fluid, belt and hose causes are ruled out, never on noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25918,27663,27876,28104,28306,28698,28900,29457,31232]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1015,257 +1015,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> universal joints ARE fitted in the propeller shaft(s) in this range (count and form by cab, bed and drive); no joint number was verified in this build, so none is printed - joint size follows the shaft fitted, measured at the joint coming off, and a joint is condemned on proven play, rust-dust or notch evidence at that joint. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Universal Joint (U-Joint) - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Universal Joint (U-Joint) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a U-joint is present only where the AWD propeller shaft runs to the rear differential - FWD cars have no propeller shaft - and its size differs by shaft fitted; it is condemned on proven play, binding or rust-bleed evidence at the joint. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26427,26830,26984,27634,27847,28478,28930,29418,30094,30315,30531,30719,30912,31298,31480]);
-RPF_REGISTER("g|2059", [
-{
-partId: 'brake-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Brake Light Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted in the tail light assemblies (with a center high-mount stop lamp); the bulb sizes for this car were not verified in a primary source read in this build, so no size is printed - match the number on the removed bulb\'s base, and check the high-mount lamp as its own unit before ordering bulbs for it. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Brake Light Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted (bulb type varies by trim/assembly form); the type was not verified in this build - match the bulb off the removed one before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Brake Light Bulb - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their type was not verified in this build - no bulb type is printed here; match the bulb off the removed one, and check the brake-light switch before condemning bulbs on both sides together. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Brake Light Bulb - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb, and prove bulb vs switch/wiring cause before ordering parts. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Brake Light Bulb - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb, and prove bulb vs switch/wiring cause before ordering parts. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Brake Light Bulb - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type was not verified in this build - match the removed bulb exactly, and rule out the brake switch and wiring before blaming a bulb for a total outage. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Brake Light Bulb - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type and number were not verified in this build - the type marked on the bulb removed from this car governs, and a brake-light fault is proven to be the bulb and not the switch or wiring first. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Brake Light Bulb - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a brake light bulb form was not verified in this build - the bulb type is read off the bulb removed from this car before ordering, and a lamp fault is proven by switch and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Brake Light Bulb - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type and number were not verified in this build - a bulb is matched by type to the bulb removed, and a lamp-out fault is proven by circuit testing (switch, grounds) first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Brake Light Bulb - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether the brake light source on this car is a separately serviceable bulb or part of an LED tail assembly was not verified in this build - that form is confirmed on the car before ordering; see also the tail light assembly entry for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Brake Light Bulb - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted; their bulb type was not verified in this build - the bulb type is read from the bulb removed before buying, and the brake switch circuit is proven before bulbs are condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Brake Light Bulb - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the brake light bulb arrangement for this car was not verified in this build - whether the specific position carries a serviceable bulb or an LED unit is confirmed on the car before ordering; the brake switch and circuit are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Brake Light Bulb — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs/LED elements ARE fitted; their service arrangement by position was not verified in this build - the failed unit is matched before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Brake Light Bulb - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'SYLVANIA', part: '1157RLED.BP2 (ZEVO 1157 Red LED, 2-pack)', dePick: true, price: 'See today\'s price', where: 'eBay', url: 'https://www.ebay.com/itm/335736697774?campid=5339257663' },
-],
-companion: '<b>Held honestly:</b> brake/tail bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only. The ZEVO 1157R eBay row is value-flagged in the best-value remediation queue (beaten ~27% by non-tracked stores), so it is not a best-value claim.'
-},
-{
-partId: 'brake-light-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Brake Light Bulb - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs are a bulb-type item: the bulb type is read from the removed bulb or the bulb chart in the owner\'s manual for the actual car - that chart was not read in this build, so no bulb type is printed here. LED-equipped cars have no replaceable bulb for this position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Brake Light Bulb - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted where the trim uses bulb-type lamps (LED trims service the lamp section instead, and the high-mount stop lamp is an LED unit); no bulb form is printed here because the trim split was not verified in this build - the lamp on the actual car is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Brake Light Bulb - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted on the bulb-type lamp forms, with a centre high-mount stop lamp on every form (its form differs by body); no bulb type was verified in this build, so none is printed - the lamp on the actual car is the referee, and a dead brake light is proven at the bulb, socket and brake switch before wiring is blamed. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Brake Light Bulb - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted where the lamp form is bulb-serviceable (some forms are LED - the lamp on the actual car is the referee); no bulb number was verified in this build, so none is printed - a brake-light complaint is proven through the stop switch and the bulb before the assembly is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Brake Light Bulb - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the brake / stop light source for this truck lives in the tail-light-assembly entry - on the LED forms it is serviced with the lamp, and on bulb forms it follows that lamp chart. This general view exists so the bulb is findable under either tree name; no bulb type or number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Brake Light Bulb - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light sources ARE fitted in this range (replaceable-bulb and LED forms differ by trim; the center high-mount stop lamp is a separate sealed unit on applicable forms); no bulb number was verified in this build, so none is printed - an outage is proven at the brake switch, power and ground before a bulb is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Brake Light Bulb - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulb form follows the lamp fitted (incandescent / LED forms differ by trim); no bulb number was verified in this build, so none is printed - socket / wiring causes are ruled out before a bulb is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Brake Light Bulb - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: brake light light sources for this truck ride with the tail-light-assembly entry (and the centre high-mount stop lamp is its own lamp) - order from that entry. This general view exists so the brake light is findable under either tree name; a brake-light fault is proven at the socket before any lamp is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Brake Light Bulb - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake-light bulbs follow the rear lamp form fitted in this range (LED lamp forms have no serviceable bulb); no bulb number was verified in this build, so none is printed - a bulb is condemned on proven filament / power-and-ground evidence at the socket. When assembling any electrical connection, add dielectric grease to prevent corrosion. Per De’s 2026-12-22 LED-everything standard, a verified LED upgrade in the correct bulb size/base is the DE PICK target for this slot and its hunt is owed; the stock bulb stays listed below it once verified. LED caveats for this position (CANbus bulb-out warnings / decoders where they apply) will be stated on the entry when the LED row lands. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Brake Light Bulb - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted at the rear lamps in this range (bulb size follows the lamp fitted); no bulb number / size was verified in this build, so none is printed - a bulb is condemned on proven filament evidence after power and ground at the lamp are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matching this bulb size is the De’s Pick target for this entry - the LED pick leads once a verified tracked listing passes the best-value gate; the stock bulb stays listed below it. Hunt owed. CANbus caveat: an LED swap can trigger a bulb-out warning on monitored circuits - a decoder may be needed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'brake-light-bulb', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Brake Light Bulb - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Brake Light Bulb - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> brake light bulbs ARE fitted on forms in this range (the high-mount stop lamp differs by form); no bulb size was verified first-hand in this build, so no size is printed as settled - the bulb chart for the actual vehicle is the referee. LED upgrade row owed as De’s Pick behind the best-value gate. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26683,26874,27091,27313,27523,27744,27959,28164,28368,28584,28783,28986,29200,29387,29520,29719,29925,30140,30361,30562,30758,30944,31089,31212,31528]);
+], [26427,26830,26984,27634,27847,28478,28930,29418,30094,30315,30531,30719,30912,31298,31480,31799]);

@@ -278,7 +278,7 @@ rows: [
 companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one-digit trap), high LED. Position and series decide. Grey rows.'
 }
 ], [11720,11768]);
-RPF_REGISTER("g|1218", [
+RPF_REGISTER("g|1217", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel Tank Cap — 2025 Toyota 4Runner 2.4L Turbo (Has a Cap — Not Capless)',
@@ -310,7 +310,7 @@ rows: [
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
 ], [13121,14371,14436]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Turbo-to-Catalyst Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

@@ -157,7 +157,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel chassis table</b> (p.353): <b>Mopar BW44-44 Transfer Case Fluid</b>. The diesel Maintenance Plan (pp.292-293) carries inspect and change lines, with change required for police, taxi, fleet or frequent trailer towing. Note the diesel book line names BW44-44 only — do not substitute the gas table\'s 44-44/44-45 lubricant wording across engines. Capacity HELD. Grey rows.'
 }
 ], [11938,19528,19570]);
-RPF_REGISTER("g|1459", [
+RPF_REGISTER("g|1458", [
 {
 partId: 'engine-oil', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 BMW X7 M60i (BMW Longlife-01 FE ONLY — Longlife-22 FE++ NOT Suitable for the 60i, Capacity HELD)',
@@ -189,7 +189,7 @@ rows: [
 companion: '2025 Owner\'s Manual, printed pp.368-369, read first-hand this run (mirror — see batch header): the book\'s top-up list is Longlife-01 FE and Longlife-22 FE++, and it states in the same section <b>the BMW Longlife-22 FE++ oil specification is not suitable for the 60i gasoline engine</b> — the 760i is that 60i car, so for this car the book-supported fill is <b>Longlife-01 FE</b>, full stop. If no suitable oil is available, up to 1 US quart of API SL / SM / SN may be added. As on the six-cylinder cars, the 2025 book prints no viscosity list (grade on the engine-compartment sign) and no capacity — fill by the electronic measurement. <b>Trap:</b> a 0W-12 LL-22 FE++ oil bought for a 740i must never go into the 760i on the strength of the shared book page. Grey rows.'
 }
 ], [15470,15691,16568]);
-RPF_REGISTER("g|1547", [
+RPF_REGISTER("g|1546", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'Explorer', y0: 2026, y1: 2026,
 title: 'Transmission — 2026 Ford Explorer (10-Speed Automatic, MERCON ULV — Assembly Number HELD)',
@@ -211,7 +211,7 @@ rows: [
 companion: '<b>Verified:</b> every 2026 Tundra teams its engine with a <b>10-speed Electronically Controlled Automatic Transmission with intelligence (ECT-i)</b>, sequential shift mode and TOW/HAUL modes (Toyota USA Newsroom, July 22, 2025). <b>Held honestly:</b> no assembly number or ratio set for the 2026 unit was read on a Toyota primary page this run, so none is printed. Assembly, converter and calibration are by VIN. Grey rows.'
 }
 ], [17286,17574]);
-RPF_REGISTER("g|1579", [
+RPF_REGISTER("g|1578", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'Odyssey', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda Odyssey (3.5L V6 — NGK DILZKR7B11G, Set of 6, Verified for 2026 in the Owner Manual)',
@@ -233,7 +233,7 @@ rows: [
 companion: 'Set of 6. The plug TYPE is <b>verified for 2026</b>: <b>NGK DILZKR7B11G</b> is printed for the 2026 Ridgeline in Honda dealer service material reproducing the 2026 Owner\'s Manual (read first-hand this run). The Honda-box number <b>12290-R9P-A01</b> and the factory gap <b>0.044 in</b> are <b>carried</b> from this catalog\'s live 2017-2025 Ridgeline entries (DENSO cross-reference / owner\'s manuals there) and labelled carried for 2026. Maintenance Minder sub item 4, with the timing belt. <b>Trap:</b> 12290-R70-A01 / NGK ILZKR7B11 (7751) is the 2006-2014 first-generation plug — it does not fit. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
 ], [18450,18529]);
-RPF_REGISTER("g|1740", [
+RPF_REGISTER("g|1739", [
 {
 partId: 'rear-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
@@ -355,7 +355,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or minimum-thickness figure naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> regenerative braking does much of the rear braking work on this EV, so rear rotors corrode as often as they wear — inspect before selling — and the rear axle carries the electric parking brake (the live 2023-2026 rear-brake-pads entry records the service-mode rule before the rear pistons are pushed back). <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — a 2026 or Subaru Solterra rear rotor is <b>NEEDS CONFIRMATION</b> for this car, never assumed. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20969,22046,22097,22130,22172,22209,22409,22495,22535,22677,22717,25718]);
-RPF_REGISTER("g|1753", [
+RPF_REGISTER("g|1752", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lexus ES 350h — Number HELD',
@@ -377,7 +377,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> here, however likely they look — the M20A-FXS installation has not been verified against a primary catalog. Confirm by VIN before ordering. Grey rows.'
 }
 ], [21734,23739]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -527,9 +527,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: every form in this range carries a live rear axle with its own fluid specification, and the grade follows the axle fitted; no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual and axle tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Rear Axle Fluid - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear axle on AWD forms is the rear differential, serviced with Honda\'s specified rear differential fluid; FWD cars have no driven rear axle and no fluid to service. The exact fluid call is confirmed against the driveline fitted before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26640,26836,26990,27640,27853,28483,28935,29423,30321,30400,30724,30917,31117,31303,31486]);
-RPF_REGISTER("g|2069", [
+], [26640,26836,26990,27640,27853,28483,28935,29423,30321,30400,30724,30917,31117,31303,31486,31804]);
+RPF_REGISTER("g|2063", [
 {
 partId: 'intercooler-coolant', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Coolant - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -571,7 +581,7 @@ rows: [
 companion: '<b>Held honestly:</b> intercooler coolant applies only to forms with a liquid charge-air cooling circuit in this range; no specification was verified in this build, so none is printed - the circuit on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28452,28854,30456,30836]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2090", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Coolant Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',

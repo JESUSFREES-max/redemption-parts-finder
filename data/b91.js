@@ -460,7 +460,7 @@ rows: [
 companion: 'Manual p.81: air intake vents <b>on each side of the rear seatback</b>; never block with seat/plastic covers or luggage, no water/foreign material. Pp.579-581: inspect periodically, clean <b>immediately</b> on Maintenance Required for Traction Battery Cooling Parts message or malfunction/output restriction may follow; power off first, <b>no water, no air blow gun, no hard/metal brush, do not press vacuum hard, do not break fold, never run without the exclusive filter</b>; damaged filter replaced by dealer. Number HELD. Grey rows.'
 }
 ], [11407,11438,11563,11585,11780]);
-RPF_REGISTER("g|1076", [
+RPF_REGISTER("g|1075", [
 {
 partId: 'fuses-relays', make: 'Honda', model: 'Ridgeline', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Honda Ridgeline (Interior Type A and Type B; Ratings HELD)',
@@ -482,7 +482,7 @@ rows: [
 companion: 'Verified three locations: <b>under hood fuse box p.483, battery fuse box p.488, interior fuse box p.488</b>, identifying fuse types p.492. Charts/amperages not obtained; match the box label and fuse type, never uprate. HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
 }
 ], [12013,12039]);
-RPF_REGISTER("g|1089", [
+RPF_REGISTER("g|1088", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Silverado 1500 (5.3L V8, SAE 0W-20 dexos1, 8.0 qt)',
@@ -564,7 +564,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.349 prints <b>SAE 0W-20 for the 5.3L and 6.2L V8 engines</b> in one line, and its Capacities table (pp.436-437) prints <b>8.0 qt (7.6 L) with filter</b> for the 6.2L. <b>Disclosed difference from the neighbouring layer:</b> this catalog\'s 2023 layer headlines \'read the fill cap\' because the REVISED 2023 book prints no single 6.2L grade — the 2024 book as read here DOES print 0W-20 plainly, so 0W-20 is the 2024 headline; if YOUR truck\'s fill cap says otherwise, the cap on the truck governs that truck. Same grade/capacity as the 5.3L does not prove filter or plug interchange — see those entries. Grey rows are placeholders only.'
 }
 ], [12050,12051,12196,12197,18198,18199,24978,24979]);
-RPF_REGISTER("g|1125", [
+RPF_REGISTER("g|1124", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Trailblazer (1.3L L3 L3T, VIN L, CVT FWD or 9-Speed AWD)',
@@ -586,7 +586,7 @@ rows: [
 companion: 'Manual p.302: <b>1.3L L3 Gas Engine (L3T), VIN code L, automatic</b>, gap 0.65-0.75 mm; p.300 eighth VIN character. Same RPO code as earlier years does <b>not</b> prove 2025 part interchange — <b>NEEDS CONFIRMATION</b> by VIN in GM catalog data. Book lists both a CVT (MRG) and 9-speed automatic (M3F) in schedule p.295 but engine/drivetrain mapping was not read, so none claimed. Output HELD. Grey rows.'
 }
 ], [12253,12399]);
-RPF_REGISTER("g|1143", [
+RPF_REGISTER("g|1142", [
 {
 partId: 'wiper-blades-rear', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Rear Wiper Blade — 2025 Buick Envision (Each, Click-In Assembly)',
@@ -688,7 +688,7 @@ rows: [
 companion: 'Disclosure: the attachment detail here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual p.241: push the blade away from the arm, the <b>blade pin disengages</b>, slide off — a different attachment from the front release-button blades), and no 2026 page read this run prints a rear length or a change — carried, not re-verified for 2026. Length and number HELD. Grey rows.'
 }
 ], [12364,12395,12425,12668,12755,12795,12887,13041,20508,20645]);
-RPF_REGISTER("g|1511", [
+RPF_REGISTER("g|1510", [
 {
 partId: 'tpms-sensor', make: 'Cadillac', model: 'XT4', y0: 2025, y1: 2025,
 title: 'TPMS — 2025 Cadillac XT4 — HELD (Sensor Number Not Verified)',
@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Toyota source read this run pins a TPMS sensor number to the 2026 GR86, and no number is borrowed from another Toyota or a universal-sensor listing — confirm by VIN. A Tire Pressure Monitor System is standard on all 2026 grades (Toyota pressroom). Cold pressure is 35 psi front and rear for both tire sizes (2026 manual, pp.388-389). A replacement sensor may need a relearn before the warning clears. Grey rows are placeholders only.'
 }
 ], [16206,16372,16763]);
-RPF_REGISTER("g|1588", [
+RPF_REGISTER("g|1587", [
 {
 partId: 'brake-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 GMC Yukon (DOT 4, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -792,7 +792,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual specifies <b>GM approved DOT 4 Hydraulic Brake Fluid</b>, replacement <b>every five years</b> on its schedule, from a clean sealed container only. <b>Trap:</b> DOT 3 is not a substitute spec for this truck, and a falling level is a leak check first, not a top-up. Grey rows are placeholders only.'
 }
 ], [19099,19239,19276,19615,19783,20295,21247]);
-RPF_REGISTER("g|1620", [
+RPF_REGISTER("g|1619", [
 {
 partId: 'headlight-bulb', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ram 2500 (None — All Headlamps Are LED Assemblies for 2026, Verified in the 2026 Owner\'s Manual)',
@@ -814,7 +814,7 @@ rows: [
 companion: 'Spec entry — <b>verified NONE for 2026</b>: the genuine 2026 manual\'s bulb chart (p.320) lists <b>Low & High Beam: LED</b> with the note to see an authorized dealer for LED replacement, and its exterior-bulb section (p.321) states \'This vehicle is equipped with LED lamps.\' There is <b>no H11LL or 9005LL fitment at 2026 scope</b> — those halogen numbers belong to this catalog\'s 2019-2025 Ram layers only. Assembly numbers HELD by VIN and trim. Grey rows are placeholders only.'
 }
 ], [19535,19578]);
-RPF_REGISTER("g|1676", [
+RPF_REGISTER("g|1675", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 Ford F-250 Super Duty Single Rear Wheel (Valve Stem Outward Front and Rear — Carried From the Verified 2024 Layer; Size HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the spare-handling rule is carried from this catalog\'s verified 2024 F-350 layer — the 2024 book\'s Changing a Road Wheel section (esp. its F-350 pages) places the spare valve stem <b>facing outward in both the front and rear single-rear-wheel positions; on dual-rear-wheel trucks the stem faces OUTWARD when replacing the inner dual and INWARD when replacing the outboard dual</b>, winch stowed with a minimum of three clicks and the tire flat against the frame. That DRW flip is an F-350 (and F-450) rule — the F-250 layer\'s SRW-only wording does not cover a dually. The 2026 book keeps its Changing a Road Wheel chapter, but that section was not read page-by-page this run, so the fact stays labelled carried for 2026. Tire and wheel size, load rating and TPMS fitment HELD to the door label and VIN — Ford Media\'s 2026 tire table (see the tires entry) gives the road fitments, never assume the spare matches them. Grey rows.'
 }
 ], [19713,19755]);
-RPF_REGISTER("g|1678", [
+RPF_REGISTER("g|1677", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Ford F-250 Super Duty (R-134a Carried From the Verified 2024 Layer; Charge HELD — the 2026 Book Prints No Charge)',
@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Carried, charge held:</b> the refrigerant TYPE is carried from this catalog\'s verified 2024 Super Duty layer — the 2024 book printed R-134a (YN-19) for this truck line, and no 2026 primary source read this run prints a refrigerant change: the genuine 2026 owner\'s manual\'s climate chapter states only that an under-hood label identifies the refrigerant fitted and that only qualified personnel should service the system. <b>Charge quantity HELD:</b> no 2026 source read this run prints a charge weight (the 2024 figure is NOT carried across generations of the book) — charge by the under-hood label on the individual truck. Never assume the F-150\'s refrigerant or charge applies to a Super Duty. Grey rows.'
 }
 ], [19717,19759,19925]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Mounting Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1060,7 +1060,7 @@ rows: [
 companion: '<b>Held honestly:</b> the high-pressure fuel pump mounting seal is a one-time-use seal - replace it new every time the pump is removed, never reuse the old seal, and torque the pump down evenly per the procedure for the engine fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,27261,27470,27693,27904,28520,28922,29330,29673,29780,30076,30297,30516,30701,30893,31106,31287,31462,31777]);
-RPF_REGISTER("g|1984", [
+RPF_REGISTER("g|1980", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

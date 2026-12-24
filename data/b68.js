@@ -470,7 +470,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota-tier glass number was verified first-hand this run, so none is printed. Windshield replacement on this car is <b>professional-install work</b>: the glass is bonded, carries the rain-sensor / antenna equipment where fitted, and a poor bond is a structural and leak problem. Order by VIN and equipment, never by model name alone. Grey rows.'
 }
 ], [11498,25439]);
-RPF_REGISTER("g|1189", [
+RPF_REGISTER("g|1188", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Murano', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Nissan Murano (In-Cabin Microfilter, 11,250-mi Steps)',
@@ -502,7 +502,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.488: in-cabin microfilter within the instrument panel, dealer service recommended, replace early if airflow drops or windows fog; the schedule replaces it at <b>11,250-mi steps</b>. Number HELD rather than carried from the V6 car\'s 27277-3JC1A; <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12808,20964,21850]);
-RPF_REGISTER("g|1276", [
+RPF_REGISTER("g|1275", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Engine Coolant Reservoir and Pressurized Cap — 2025 Toyota RAV4 Gas',
@@ -534,7 +534,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir or cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Never remove the cap with the engine hot. The coolant level is checked between the FULL and LOW lines on the reservoir. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13558,13591,17849]);
-RPF_REGISTER("g|1598", [
+RPF_REGISTER("g|1597", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (5.3L V8 L84 — 355 hp / 383 lb-ft, Verified for 2026 in GMC Pressroom Specifications)',
@@ -557,7 +557,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet (read first-hand this run) lists the <b>5.3L V8 standard on Elevation and AT4</b> at <b>355 hp / 383 lb-ft, bore x stroke 3.78 x 3.62 in (96 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b> — the sheet covers the XL by name, so this is XL verification, not a short-Yukon figure borrowed across. The 2026 owner\'s manual (combined Yukon/Yukon XL book) names this engine <b>L84, VIN code D</b>. XL wheelbase is <b>134.1 in (3,407 mm)</b> against the short truck\'s 120.9 in — the engine is shared, the body is not. Grey rows are placeholders only.'
 }
 ], [19123,21236]);
-RPF_REGISTER("g|1695", [
+RPF_REGISTER("g|1694", [
 {
 partId: 'cooling-fan', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Engine Cooling Fan — 2026 GMC Sierra 3500HD (Clutched Fan Verified in Both 2026 Manuals; Number HELD)',
@@ -579,7 +579,7 @@ rows: [
 companion: 'Type <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Fan) states <b>the vehicle has a clutched engine cooling fan</b> — read first-hand this run at the Engine Fan section (the book\'s line: \'The vehicle has a clutched engine cooling fan\'). The 6.6L Duramax supplement (86595977 C, read first-hand this run) carries its own Engine Fan section for the diesel. Fan and clutch numbers are not printed — held by VIN and engine (L8T vs L5P). Grey rows.'
 }
 ], [20201,20234]);
-RPF_REGISTER("g|1697", [
+RPF_REGISTER("g|1696", [
 {
 partId: 'u-joint', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Universal Joint — 2026 GMC Sierra 3500HD (Driveshaft U-Joints Verified as an Inspection Item in the 2026 Owner\'s Manual; Number HELD)',
@@ -601,7 +601,7 @@ rows: [
 companion: 'Item <b>verified as fitted for 2026, size held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Multi-Point Vehicle Inspection, p.367) lists <b>axle boots or driveshaft and u-joints</b> among the systems a trained technician inspects — confirming this HD truck\'s driveshaft u-joints are a service item, while printing <b>no u-joint size, series or part number</b>. Size differs by shaft position, drive and wheelbase — held by VIN and position, measured on the shaft in hand. Grey rows.'
 }
 ], [20217,20236]);
-RPF_REGISTER("g|1793", [
+RPF_REGISTER("g|1792", [
 {
 partId: 'brake-master-cylinder', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Brake Master Cylinder — 2026 Genesis GV70 (Number HELD)',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22372,22414]);
-RPF_REGISTER("g|2004", [
+RPF_REGISTER("g|2000", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -855,7 +855,7 @@ rows: [
 companion: '<b>Held honestly:</b> the upstream sensor on this car is an air/fuel ratio sensor, not a plain narrowband oxygen sensor, and its form and calibration differ by engine; it is condemned on proven signal evidence (live data, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26172,26816,27071,27276,27707,27919,28133,28334,28537,28732,28958,29145,29334,29476,29677,29874,30080,30301,30705,30897,31291,31466,31781]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'oil-gallery-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
 title: 'Oil Gallery Gasket - 2019-2024 GMC Sierra 1500 (HELD)',

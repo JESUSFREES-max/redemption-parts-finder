@@ -803,7 +803,7 @@ rows: [
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) differential table, p.512: front differential gear oil — factory fill SUBARU Extra MT, API classification GL-5 (75W-90), capacity 1.4 US qt (1.3 L)</b>; the book notes the quantity is a guideline and the level is checked after refilling. On the CVT car the front differential is serviced as its own unit — do not confuse its oil with CVT fluid (own entries). No verified specific listing yet — grey rows.'
 }
 ], [5976,6921,8191,16661]);
-RPF_REGISTER("g|1204", [
+RPF_REGISTER("g|1203", [
 {
 partId: 'rear-brake-rotors', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Buick Enclave (Pair, EPB)',
@@ -945,7 +945,7 @@ rows: [
 companion: 'Held entry — <b>no number printed</b>: same position as the front — no Escalade-specific rear rotor size is printed in the 2026 sources read, and no sibling figure is borrowed. EPB holding check per the book. Front/rear, L87/LT4 and prior-year interchange <b>NEEDS CONFIRMATION</b>. Sizes, minimum thickness and numbers HELD. Grey rows.'
 }
 ], [12970,13134,13136,13238,13304,13373,14308,14333,14378,14549,14578,18143,18928,19415]);
-RPF_REGISTER("g|1413", [
+RPF_REGISTER("g|1412", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lexus GX 550 (DENSO EC22HPR-D7, Gap 0.028 in / 0.7 mm, Iridium)',
@@ -977,7 +977,7 @@ rows: [
 companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1, OM0C085U, read first-hand): <b>DENSO EC22HPR-D7, gap 0.027 in (0.7 mm)</b>, iridium-tipped — use only iridium plugs and do not adjust the gap. The Toyota-box number 90919-01295 is <b>carried</b> from this catalog\'s live 2022-2024 Tundra entry, confirm by VIN. Plugs are due at 40,000-mile intervals per the 2026 maintenance-guide summaries read this run. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [15067,17562,17578]);
-RPF_REGISTER("g|1476", [
+RPF_REGISTER("g|1475", [
 {
 partId: 'alternator', make: 'Porsche', model: 'Cayenne', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Porsche Cayenne (All Gas Engines — Part Number HELD, Order by VIN)',
@@ -999,7 +999,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the alternator part number and output rating for the 2026 car — no Porsche primary source read this run publishes one for this year, so none is printed. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>regenerative alternator</b> working with the AGM battery and its registration requirement. Order by VIN, and test the battery and its registration before condemning the alternator. Grey rows are placeholders only.'
 }
 ], [15536,23113]);
-RPF_REGISTER("g|1516", [
+RPF_REGISTER("g|1515", [
 {
 partId: 'tire-repair-kit', make: 'Audi', model: 'A5', y0: 2025, y1: 2025,
 title: 'Tire Repair Kit — 2025 Audi A5 — HELD (Kit/Canister Number Not Verified)',
@@ -1251,7 +1251,7 @@ rows: [
 companion: '<b>Held honestly:</b> roadside tire repair for this truck starts from the fitted spare (see the spare-tire entry) - a plug / repair kit is an owner accessory, not a fitted part of the truck; no kit is catalogued as a vehicle part here. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [16440,26038,26671,26909,27126,27339,27549,27762,27988,28200,28403,28607,28803,29007,29204,29393,29515,29747,30176,30397,30589,30789,30975,31141,31563]);
-RPF_REGISTER("g|1532", [
+RPF_REGISTER("g|1531", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda CR-V 1.5L Turbo (Set of 4 — NGK DILKAR8P8SY, Honda 12290-6A0-A01 — Verified in the 2026 Owner\'s Manual; Gap HELD)',
@@ -1273,7 +1273,7 @@ rows: [
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Accord owner manual Specifications (read first-hand this run) print <b>NGK DILKAR8P8SY</b>. The Honda number <b>12290-6A0-A01</b> is <b>carried</b> from this catalog\'s live 2023–2025 entry, where it is documented as that NGK type\'s Honda part — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b> (four-cylinder engine; order 4). Replaced on Maintenance Minder sub item 4. <b>Counterfeit caution:</b> iridium plugs are a known counterfeit target — buy from a traceable seller and check the floor was genuine before fitting. Grey rows.'
 }
 ], [17059,17795]);
-RPF_REGISTER("g|1551", [
+RPF_REGISTER("g|1550", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Chevrolet Traverse 2.5L Turbo (Set of 4 — Gap 0.026-0.030 in and 60,000-Mile Interval Verified for 2026; Plug Number HELD)',
@@ -1295,7 +1295,7 @@ rows: [
 companion: 'Set of 4 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the L3B plug gap as <b>0.65-0.75 mm (0.026-0.030 in), preset — re-gapping is not recommended and can damage the plug</b>, and the schedule (p.394) sets <b>replacement every 60,000 mi</b> for the 2.7L L4 Turbo only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a plug number for the 2026 car was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 entry publishes ACDelco 41-106-IP for this engine — carried provenance, not re-verified for 2026, and not headlined. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
 }
 ], [17347,17483]);
-RPF_REGISTER("g|1750", [
+RPF_REGISTER("g|1749", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Lyriq (HELD — No Compressor Number Verified)',
@@ -1317,7 +1317,7 @@ rows: [
 companion: '<b>Held honestly: no A/C compressor part number was verified for the 2026 RZ in any source read this run, so none is printed.</b> This is an electric (high-voltage-driven) BEV compressor, not a belt-driven gas-car unit — no Lexus gas-model compressor number is borrowed, and the refrigerant itself is a hood-label item on this car (see this layer\'s refrigerant entry, which notes the book\'s flammable-refrigerant symbol). Compressor service is registered-technician work per the hood label. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [21594,21661]);
-RPF_REGISTER("g|1846", [
+RPF_REGISTER("g|1845", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 BMW X7 (2026 Sizes and Numbers HELD)',
@@ -1339,259 +1339,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22910,23175]);
-RPF_REGISTER("g|1981", [
-{
-partId: 'chassis-lubrication', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Chassis Lubrication (Spec) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Chassis Lubrication (Spec) — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Chassis Lubrication (Spec) — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Chassis Lubrication (Spec) — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no chassis grease specification was verified on the face of a primary Ford source read in this build, so none is printed rather than a generic grease claim. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Chassis Lubrication (Spec) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is a specification entry, not a buyable part: the chassis lubrication points and intervals for this car are set by its maintenance schedule, and no chassis-lube specification page for the US 2011 RX 450h was read in a primary source in this build, so no grease type or interval is printed rather than copied from a generic chart. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Chassis Lubrication (Spec) - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a chassis-lubrication specification entry: suspension/steering joints on this car are largely sealed-for-life; what (if anything) takes grease, and its spec, was not verified in a primary source read in this build - no grease product is printed. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Chassis Lubrication (Spec) - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a chassis lubrication specification entry: the lubrication points/spec for this car were not verified in this build - no spec is printed here; sealed joints on this platform are not greased on a guess. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Chassis Lubrication (Spec) - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> chassis lubrication points on this car are largely sealed-for-life in general practice; the specified grease/lubrication record was not verified in a primary Honda source read in this build, so no specification is printed as fact here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1461-1465). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Chassis Lubrication (Spec) - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the chassis lubrication specification for this car (sealed joints vs serviceable fittings) was not verified in a primary Honda source read in this build, so no procedure is printed here - inspect the joints on the car before ordering grease or fittings. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1481-1485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Chassis Lubrication (Spec) - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a chassis lubrication specification entry: which points on this car are sealed-for-life versus serviceable was not verified in this build, so no grease specification or point list is printed here - a sealed joint with a torn boot is replaced, not greased. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Chassis Lubrication (Spec) - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether any chassis point on this car takes grease in the form this specification assumes was not verified in this build - most joints on this car are sealed for life; a point is greased only if a fitting is actually fitted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Chassis Lubrication (Spec) - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a chassis lubrication specification was not verified in this build - whether any fitting on this car takes grease is confirmed on the car first, and no grease or fitting number is printed unverified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Chassis Lubrication (Spec) - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the chassis lubrication specification for this car was not verified in this build - which fittings are greasable and the grease specification are confirmed on the car and in its service documentation before any claim is printed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Chassis Lubrication (Spec) - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the chassis lubrication specification for this car was not verified in this build - whether any joint on this car is serviceable with grease, and the grease type, are confirmed on the car before buying; sealed joints take no grease. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2019,
-title: 'Chassis Lubrication (Spec) - 2011-2019 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the chassis lubrication specification for this van was not verified first-hand in this build - a separate 2020-only entry already exists for this part type, so this entry is scoped 2011-2019; most joints on this van are sealed for life, and any serviceable point is confirmed on the van first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Chassis Lubrication (Spec) - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the chassis lubrication specification for this car was not verified in a primary source in this build - only the fittings and joints the factory procedure names are lubricated, in the grade that procedure names. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Chassis Lubrication (Spec) — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the chassis lubrication specification for this car was not verified in this build - which points, if any, are serviceable and what lubricant they take is confirmed on the car before buying, so this part type is held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Chassis Lubrication (Spec) - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is a specification record, not a buyable part: chassis lubrication points and grease spec for this car were not verified in a primary Hyundai source in this build, so no spec is printed - most joints on a car of this era are sealed for life; confirm on the actual car. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Chassis Lubrication (Spec) - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this car\'s suspension joints are sealed for life with no grease fittings - there is no chassis grease product or schedule item to buy for it; a joint with a split boot or proven play is renewed as a part (see the suspension entries), not greased back to life. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Chassis Lubrication (Spec) - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> SPEC entry: chassis lubrication points on this car are limited (sealed joints predominate on this generation); no specification figure is printed here because none was verified against the factory service information in this build - a figure that cannot be verified is left blank rather than guessed, and any joint that takes grease is served at inspection on proven dryness evidence. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Chassis Lubrication (Spec) - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this entry carries the specification only: the ball joints, tie-rod ends and bushings on this generation are sealed-for-life designs with no grease fittings, so there is no chassis grease service to buy - a joint is condemned on proven play or torn-boot evidence, by joint, and renewed, never greased back to life. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Chassis Lubrication (Spec) - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this entry carries the chassis lubrication specification only: the sealed joints on this family are not grease-serviceable in the standard form, and the propeller shaft joints on the all-wheel-drive forms follow the Toyota service information for the actual drivetrain (the service information is the referee - no grease figure is printed here because none was verified in a primary source read in this build). (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Chassis Lubrication (Spec) - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: this entry is the chassis-lubrication specification view for this range - most steering and suspension joints on these trucks are sealed for life with no grease fittings, and the points that do take grease follow the Ford specification for the actual truck. No lubricant product number or specification figure was verified in this build, so none is printed; a joint with no fitting is condemned on proven play, never drilled for one. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Chassis Lubrication (Spec) - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> chassis lubrication points in this range are largely sealed-for-life by design, with serviceable points following the form fitted; no lubricant specification was verified in this build, so none is printed - the GM owner manual for the actual truck is the referee. NOTE: this run prints no spec rather than risk a wrong one. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Chassis Lubrication (Spec) - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> chassis lubrication specification for this range is largely sealed-for-life joints with service points following the form fitted; no figure was verified in this build, so none is printed as settled - the owner manual is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Chassis Lubrication (Spec) - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> chassis lubrication on this range is a specification, not a stocked part: the grease type follows the owner manual / factory service information for the actual vehicle (the 2025 single-year entry in this catalog carries its own verified grease spec); no product number was verified for the full range in this build, so none is printed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Chassis Lubrication (Spec) - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> chassis lubrication points on this range (propeller shaft joints and sliding yoke where greaseable) follow the factory maintenance schedule for the actual vehicle; no grease specification was verified in this build, so none is printed - whether a joint is greaseable is proven at the joint itself, never assumed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'chassis-lubrication', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Chassis Lubrication (Spec) - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is a specification entry, not a buyable part: most chassis joints in this range are sealed for life, and any greaseable points follow the service schedule for the form fitted; no Ford specification line was verified first-hand in this build, so no grease spec is printed as settled - the owner manual for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26021,26651,26856,27010,27227,27436,27675,27888,28146,28354,28529,28747,28950,29158,29348,29488,29703,29909,30122,30343,30548,30740,31125,31316,31510]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1751,9 +1499,19 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> liftgate support differs between manual and power liftgate forms in this range (gas struts vs the power drive unit); no strut or drive number was verified for the full range in this build, so none is printed - struts are replaced in pairs on manual gates. Confirm gate type and VIN before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Liftgate Support Strut - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> liftgate support struts are sold and replaced in pairs on this car, and powered-liftgate forms use a different powered strut arrangement than manual forms; strut form differs by liftgate type fitted, and a strut is condemned on proven failure to hold the gate open. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26452,26656,26861,27015,27232,27680,27971,28151,28534,28750,29196,29353,29491,29912,30127,31129]);
-RPF_REGISTER("g|2030", [
+], [26452,26656,26861,27015,27232,27680,27971,28151,28534,28750,29196,29353,29491,29912,30127,31129,31823]);
+RPF_REGISTER("g|2026", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

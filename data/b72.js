@@ -734,7 +734,7 @@ rows: [
 companion: '2025 Lexus LC500/LC500h manual OM11709U pp.439-440, LC500 by name: <b>5.0 L 8-cylinder (2UR-GSE)</b>, V type 4-cycle gasoline, bore x stroke <b>94.0 x 89.5 mm</b>, <b>4969 cm3</b>, drive belt tension automatic. P.438: 187.4 in. long, 75.6 in. wide, wheelbase 113.0 in., height 53.0 in. coupe / 53.1 in. Convertible, 4 seats, capacity weight 720 lb. <b>Design split:</b> the LC500h in this same book is a 3.5 L 8GR-FXS hybrid — nothing hybrid applies here, and nothing is borrowed from the IS 500. Horsepower/torque HELD from this book. Grey rows.'
 }
 ], [11602,11839]);
-RPF_REGISTER("g|1147", [
+RPF_REGISTER("g|1146", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Blazer 3.6L V6 (Set of 6, 97,500 mi)',
@@ -786,7 +786,7 @@ rows: [
 companion: 'Manual p.366: gap <b>0.80-0.90 mm (0.031-0.035 in)</b>, preset, re-gapping not recommended. P.357: <b>3.6L replace every 97,500 mi</b> — not the 2.0L 60,000 mi interval — inspect wires and/or boots. Job quantity <b>set of 6</b>. Number HELD, <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12373,12434,12585,12647,12869]);
-RPF_REGISTER("g|1471", [
+RPF_REGISTER("g|1470", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 BMW X7 (Front Pair + Rear, Book Procedure pp.391-392 — Sizes and Number HELD)',
@@ -808,7 +808,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): p.375 gives the front-blade procedure (fold-out position, press the button, turn the blade slightly clockwise and pull it forward and out; the new blade must snap in audibly). <b>Held honestly:</b> the book prints NO blade lengths and NO part number, and no maker source read this run ties a blade set to the 2025 X6 by name — so no size is published rather than borrowed from the G05 X5 or an earlier G06 listing. Measure the blades fitted before ordering. Grey rows.'
 }
 ], [15497,15718]);
-RPF_REGISTER("g|1731", [
+RPF_REGISTER("g|1730", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifolds — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -830,7 +830,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Expedition was verified this run. On this twin-turbo V6 the manifolds feed the turbochargers — order by side and VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20880,20919]);
-RPF_REGISTER("g|1877", [
+RPF_REGISTER("g|1876", [
 {
 partId: 'cabin-air-filter', make: 'Mitsubishi', model: 'Outlander', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Mitsubishi Outlander (7803A112 — CARRIED From The Live 2022-2025 Layer)',
@@ -852,7 +852,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 Mitsubishi primary source read this run prints a cabin-filter number; the carry rests on MMNA\'s statement that the 2026 car carries over unchanged. CARRIED CONTEXT (labelled): this catalog\'s live Eclipse Cross layer carries <b>7803A112</b> behind the glove box (head of the FRAM CF10140 / WIX 49363 family; supersession chain 7803A004 → 7803A109 → 7803A112, the same chain as the Outlander entry); the owner manuals do not print its number, so none is sourced from them. Note the airflow arrow on the old filter before it comes out and match it on the new one. Confirm by VIN before buying. Grey rows.'
 }
 ], [23424,23494]);
-RPF_REGISTER("g|1883", [
+RPF_REGISTER("g|1882", [
 {
 partId: 'cabin-air-filter', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 MINI Countryman Gas (Number HELD For 2026, Order By VIN)',
@@ -874,7 +874,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined — and the quantity is not headlined either, because the new-generation HVAC case is unverified this run. The earlier-year number is named here only as do-not-carry context: <b>64116835404</b> is verified in this catalog for the 2014-2024 F56 Cooper Hardtop, where it is <b>sold as a PAIR</b> (MANN CUK 23 015-2 carbon pair / MAHLE LA 1156/S crosses; a single-element listing is the wrong product for that car). The F66/F65 is a new body with a new HVAC case, so neither the number nor the pair quantity is asserted for 2026. Match the element removed or confirm by VIN at a MINI parts counter. Grey rows are placeholders only.'
 }
 ], [23604,24297]);
-RPF_REGISTER("g|1929", [
+RPF_REGISTER("g|1928", [
 {
 partId: 'power-steering-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Power Steering Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',

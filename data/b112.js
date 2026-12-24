@@ -436,7 +436,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Tire Chains cautions (pp.353-354, read first-hand this run) name this truck\'s factory tire sizes — <b>265/65R18, 275/55R20, 275/60R20, 275/50R22 and 285/40R24</b> — and Chevrolet Pressroom\'s 2026 wheel ladder (18-in standard, 20-in, 22-in, 24-in available) matches those sizes rim for rim. The base fitment is <b>265/65R18</b>, carried as the headline from this catalog\'s live 2021-2025 entry. Bolt pattern 6x139.7 mm per the live record. <b>Cold pressure is not printed here</b> — it lives on the Tire and Loading Information label in YOUR truck\'s driver door opening, and it splits by size and load. <b>Suburban trap, disclosed:</b> these are Tahoe fitments as printed for this truck; nothing here is scoped to the Suburban model entry. Grey rows.'
 }
 ], [5499,5894,19249]);
-RPF_REGISTER("g|1139", [
+RPF_REGISTER("g|1138", [
 {
 partId: 'transmission-fluid', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Buick Envision (DEXRON-VI, Severe 45,000 mi With Filter)',
@@ -488,7 +488,7 @@ rows: [
 companion: '2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.324: automatic transmission fluid is <b>DEXRON-VI Automatic Transmission Fluid</b>; p.254: it is not necessary to check the fluid level — a leak is the only reason for loss, and level checks go to the dealer. P.320 (Severe Service): <b>change automatic transmission fluid every 45,000 mi</b>. No capacity is printed in the pages read, so capacity is HELD, and no normal-service interval is printed in the schedule pages read, so none is invented. <b>Trap:</b> the pressroom splits the gearbox by engine (9T60 on the 2.0L, 9T65 on the 3.6L) — fluid spec is DEXRON-VI for both, hardware is not interchangeable on that basis alone. Grey rows.'
 }
 ], [12350,12382,12656,20489,22815]);
-RPF_REGISTER("g|1240", [
+RPF_REGISTER("g|1239", [
 {
 partId: 'brake-caliper', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Brake Calipers — 2025 Ford Explorer (By Corner And VIN)',
@@ -540,7 +540,7 @@ rows: [
 companion: '2024 Venza Owner Manual p.487 prints the brake service limits around the calipers: <b>brake pad wear limit 0.04 in (1.0 mm)</b>, pedal clearance 5.1 in (129 mm) minimum, pedal free play 0.04-0.24 in (1.0-6.0 mm). Caliper numbers are not printed — HELD by VIN and corner. The live front/rear brake-pads entries carry the pad numbers at 2021-2024 scope (04465-33480 front, 04466-42080 rear). Rear calipers carry the parking brake actuators — see the EPB entry. Grey rows.'
 }
 ], [13333,13470,14379,14806,14836]);
-RPF_REGISTER("g|1420", [
+RPF_REGISTER("g|1419", [
 // Batch 815: Honda Passport 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -564,7 +564,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed pp.552-553, read first-hand this run via the manua.ls mirror: <b>displacement 211.8 cu-in (3,471 cm3)</b> and <b>spark plugs NGK DILZKR7B11G</b> are the engine figures this page prints for the J35Y6. The mirror text of this page does not expose a compression ratio, bore/stroke, firing order or any horsepower/torque figure, so <b>output and compression are HELD from this source</b> — the live 2017-2025 engine-specs entry stands on its own earlier sources and is not re-cited here. One powertrain only (3.5L V6, ZF 9-speed, AWD). Grey rows.'
 }
 ], [15134,15170]);
-RPF_REGISTER("g|1436", [
+RPF_REGISTER("g|1435", [
 {
 partId: 'engine-oil', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Volvo XC90 (VCC C6SP SAE 0W-20 — B5/B6 6.1 L / T8 5.6 L With Filter)',
@@ -586,7 +586,7 @@ rows: [
 companion: 'BOTH 2025 books read first-hand this run prescribe the NEW spec: mild hybrid book printed p.385 and plug-in hybrid book printed p.408 both read <b>fully synthetic engine oil, at least 0W-20 C6 (API SP), must be used — Volvo recommends VCC C6SP SAE 0W-20</b> (Castrol Edge Professional V 0W-20 is the named grade). <b>Volume splits by powertrain:</b> mild book <b>approx 6.1 litre incl filter</b>; plug-in book <b>approx 5.6 litre incl filter</b>. <b>Traps:</b> VCC C6SP replaced VCC RBS0-2AE for 2025 — the live 2018-2024 oil entry\'s spec does not carry forward; and a T8 filled to the B-car 6.1 L is overfilled by half a litre. No dipstick — the level is checked in the centre display (mild book section 13.5.2.1). No oil additives. Grey rows.'
 }
 ], [15356,15541]);
-RPF_REGISTER("g|1556", [
+RPF_REGISTER("g|1555", [
 {
 partId: 'blower-motor', make: 'Hyundai', model: 'Palisade', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Hyundai Palisade, Both Powertrains (Number HELD — Confirm By VIN)',
@@ -708,7 +708,7 @@ rows: [
 companion: '<b>Held honestly:</b> no blower motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Separate a control/resistor complaint from the motor itself before ordering, check the cabin air filter first on a weak-airflow complaint, and confirm by VIN and HVAC configuration (single-zone vs dual-zone). Grey rows are placeholders only.'
 }
 ], [17627,20768,21944,22022,22070,22114,22146,22223,22307,22342,25704,25745]);
-RPF_REGISTER("g|1781", [
+RPF_REGISTER("g|1780", [
 {
 partId: 'coolant-reservoir', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -730,259 +730,7 @@ rows: [
 companion: 'The manual\'s motor-compartment list (read this run via the manual mirror) names <b>two reservoirs — heater coolant reservoir and power control unit coolant reservoir</b> — checked between their MAX and MIN lines with the EV system cold. The two reservoirs serve different coolant classes and are not interchangeable by shape. Reservoir and cap numbers HELD by VIN and circuit.'
 }
 ], [22074,22111]);
-RPF_REGISTER("g|1938", [
-{
-partId: 'idler-pulley', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Idler Pulley — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Idler Pulley — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Idler Pulley — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Idler Pulley — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no idler pulley number was verified in a primary Ford source read this run; the secondary lead in the research file is unverified and is not printed. Position (smooth vs grooved) must be confirmed on the truck. Grey rows are placeholders only.'
-},
-{
-partId: 'idler-pulley', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Idler Pulley — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Idler Pulley — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Idler Pulley — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Idler Pulley — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the belt run’s pulley hardware is serviceable hardware on this engine, but the sources read in this build print no idler pulley part number and do not settle the exact pulley count/positions on the 1.8L Nu belt run — so no number is printed. A noisy pulley is diagnosed by spinning each pulley with the belt off before ordering; confirm the position by VIN. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Idler Pulley - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive path; their count, positions and numbers for this car were not verified in this build - an idler is confirmed by spinning it belt-off (a dry or rough bearing is felt, not guessed) and ordered by its position. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Idler Pulley - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler/guide pulley(s) ARE fitted in the belt drive; their numbers by position were not verified in this build - a pulley is condemned on bearing roughness/noise proven with the belt off. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Idler Pulley - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive as catalogued; their number(s) by position were not verified in this build - a pulley is condemned on bearing noise/play evidence with the belt off. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Idler Pulley - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive; their numbers by position were not verified in this build - a pulley is condemned on bearing noise/roughness proven with the belt off, and ordered by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Idler Pulley - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive; their numbers by position were not verified in this build - a pulley is condemned on bearing noise/roughness proven with the belt off, and ordered by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Idler Pulley - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the belt drive; their numbers by position were not verified in this build - a pulley is condemned on proven bearing noise/roughness evidence with the belt off. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Idler Pulley - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulleys ARE fitted; their numbers by position were not verified in this build - a noisy pulley is identified by position on the engine before ordering, and pulleys are counted with any belt job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Idler Pulley - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an idler pulley IS fitted; its number was not verified in this build - a pulley fault is proven by bearing play and noise testing with the belt off before the pulley is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Idler Pulley - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulleys ARE fitted; their numbers by position were not verified in this build - a pulley is replaced on proven bearing roughness or noise proven by testing with the belt off. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Idler Pulley - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulleys ARE fitted; their number and count by position were not verified in this build - the position is matched to the pulley removed before ordering, and a pulley is condemned on proven bearing roughness or wobble. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Idler Pulley - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an idler pulley IS fitted in the accessory drive; its number was not verified in this build - each pulley is spun and proven before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Idler Pulley - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulleys ARE fitted; their numbers by position were not verified in this build - a pulley is condemned on proven bearing roughness, noise or wobble first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Idler Pulley - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) are fitted in the belt run; their count/numbers were not verified in this build - a pulley is condemned on proven bearing noise/wobble evidence. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Idler Pulley - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler/guide pulleys ARE fitted in the accessory drive on the gas engines; their numbers were not verified in this build - a pulley is condemned on proven bearing roughness or wobble evidence, by position, and pulleys are spun by hand whenever the belt is off. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Idler Pulley - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the accessory drive on some engine forms (the count and positions differ by engine); their numbers were not verified in this build - a pulley is condemned on proven bearing roughness or wobble evidence with the belt off, by position. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Idler Pulley - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the gasoline accessory drive (forms differ by position); no pulley number was verified in this build - a pulley is condemned on proven bearing roughness or wobble evidence by position, with the belt off, never by noise alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Idler Pulley - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted on the gasoline/hybrid forms in this range (count and position follow the engine and accessory package; the Lightning has none); no pulley number was verified in this build - a pulley is condemned on proven bearing roughness, wobble or noise evidence at that pulley. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Idler Pulley - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulleys ARE fitted in the belt drive in this range (count and position follow the engine); no pulley number was verified in this build, so none is printed - a pulley is condemned on proven bearing roughness / wobble evidence with the belt off, pinpointed to the pulley before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Idler Pulley - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the belt drive in this range (count follows the engine); no number was verified in this build, so none is printed - condemned on proven bearing evidence pinpointed to the pulley. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Idler Pulley - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulleys ARE fitted in the belt drive on the engines in this range (count and form follow the engine); no pulley number was verified in this build, so none is printed - a pulley is condemned on proven bearing roughness, wobble or noise evidence with the belt off, spun by hand, never on a belt chirp alone. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Idler Pulley - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the accessory drive on both engines in this range (count and position follow the engine fitted); no pulley number was verified in this build, so none is printed - a pulley is condemned on proven bearing roughness, wobble or noise evidence with the belt off, spun by hand, never on belt noise alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Idler Pulley - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler / guide pulleys ARE fitted in the drive belt run on forms in this range (count and position follow the engine fitted); no pulley number was verified in this build, so none is printed - a pulley is condemned on proven bearing roughness, play or wobble evidence at that pulley. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'idler-pulley', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Idler Pulley - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Idler Pulley - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Idler Pulley - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> idler pulley(s) ARE fitted in the accessory drive in this range; no pulley number was verified in this build, so none is printed - count and form follow the engine fitted, and a pulley is condemned on proven bearing noise/wobble evidence. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25857,26218,26677,26867,27084,27306,27516,27737,27947,28157,28363,28577,28756,28971,29359,29712,29918,30133,30354,30555,30751,30937,31008,31324,31521]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1989", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',

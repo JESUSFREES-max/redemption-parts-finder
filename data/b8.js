@@ -625,7 +625,7 @@ rows: [
 companion: 'Manual Changing a Road Wheel, section headed <b>F-250 and F-350 Single Rear Wheel Vehicles</b> (pp.513-515): spare valve stem <b>facing outward front, and outward for single-rear-wheel rear position</b>; dual-rear-wheel flip in the shared book not applied to F-250. Winch stow minimum three clicks, tire flat against frame. Tire/wheel size, load rating, TPMS HELD to door label/VIN. Grey rows.'
 }
 ], [11717,11765]);
-RPF_REGISTER("g|1195", [
+RPF_REGISTER("g|1194", [
 {
 partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Volkswagen Tiguan 2.0L TSI (Spec on Car Label — 10,000-Mile Interval)',
@@ -657,7 +657,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, from the VW USA Warranty and Maintenance booklet 25VWGASWMUSENV3 (05.2025) pp.29–30: <b>engine oil and filter at every Minor and Standard service — 10,000 miles or one year</b>, sooner under severe conditions. <b>Spec HELD honestly:</b> no US primary read prints the standard for this generation — VW 508 00 0W-20 is a dealer-reported lead only and <b>NEEDS CONFIRMATION</b> against the underhood/filler label, which governs; secondary capacity figures conflict (5.7–6.3 qt) and none is printed. Grey rows.'
 }
 ], [12927,14265,21891]);
-RPF_REGISTER("g|1205", [
+RPF_REGISTER("g|1204", [
 {
 partId: 'ac-desiccant', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 Buick Enclave (Every Seven Years)',
@@ -709,7 +709,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Owner Checks in the 2026 book (p.392) print <b>replace Air Conditioning Desiccant every seven years</b> — a complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Grey rows.'
 }
 ], [12976,13308,13442,14310,19419]);
-RPF_REGISTER("g|1640", [
+RPF_REGISTER("g|1639", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Chevrolet Silverado 2500HD (CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -731,7 +731,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
 ], [19618,19786]);
-RPF_REGISTER("g|1969", [
+RPF_REGISTER("g|1966", [
 {
 partId: 'pump-union-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Union O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -971,9 +971,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump union O-ring IS fitted on engines in this range where the pump meets its union/pipe joint; no O-ring number was verified in this build, so none is printed - a disturbed union seal is renewed, never reused, and dielectric-appropriate coolant-side sealing practice applies at reassembly. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Water Pump Union O-Ring - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this O-ring seals a coolant union joint at the water pump area; its size and section differ by engine form, it is a single-use seal replaced whenever the joint is opened, and the joint faces must be clean and undamaged before it can seal. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28869,29072,29283,29695,29821,30021,30241,30469,30849,31063,31197,31408]);
-RPF_REGISTER("g|2024", [
+], [26002,26575,26757,26974,27191,27499,27625,27839,28051,28243,28468,28671,28869,29072,29283,29695,29821,30021,30241,30469,30849,31063,31197,31408,31793]);
+RPF_REGISTER("g|2020", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

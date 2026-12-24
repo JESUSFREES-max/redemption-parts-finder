@@ -491,259 +491,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> drain and refill <b>6.13 US qt (5.8 L)</b> of <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> is carried from this catalog’s live 2023–2025 Sportage entry, sourced there from the NQ5 owner’s manual Recommended Lubricants table — the 2026 US gas book’s lubricants page was not paged directly this run, so the figure is labelled carried, not 2026-book-verified; the same 5.8 L / 0W-20 figure appears in Kia’s NQ5 webhelp lubricants table read this run. Schedule pattern (verified for the 2026 hybrid book and carried for gas): oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe. Never add oil additives. No verified specific listing yet — grey rows.'
 }
 ], [9002,16932,16973,17015]);
-RPF_REGISTER("g|1072", [
-{
-partId: 'serpentine-belt', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
-title: 'Drive Belt — 2025 Subaru WRX (Automatic Tension Adjuster; Number HELD)',
-oemBrand: 'Subaru spec', oemPart: 'Drive belt — number HELD',
-rows: [
-{ brand: 'Subaru spec', part: 'Drive belt (by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru spec', part: 'Drive belt (by VIN)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: 'Manual p.429: <b>automatic belt tension adjuster</b>, no periodic deflection check; replace per Warranty booklet schedule, dealer for loose/cracked/worn belt. Belt and tensioner numbers, rib count and length HELD — not borrowed from another FA24 engine bay. Grey rows.'
-},
-{
-partId: 'drive-belt', make: 'Honda', model: 'Ridgeline', y0: 2025, y1: 2025,
-title: 'Drive Belt — 2025 Honda Ridgeline (Inspect at Code 2; Number HELD)',
-oemBrand: 'Honda spec', oemPart: 'Drive belt — number HELD',
-rows: [
-{ brand: 'Honda spec', part: 'Drive belt (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda spec', part: 'Drive belt (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: 'Manual p.471 code 2: <b>inspect drive belt</b> with the air cleaner and dust/pollen filter — inspection item, not a fixed-mileage replacement on this page. This is the accessory drive belt, <b>not the timing belt</b> in code 4. Length/routing/tensioner HELD by VIN. Grey rows.'
-},
-{
-partId: 'drive-belt', make: 'Lincoln', model: 'Navigator', y0: 2026, y1: 2026,
-title: 'Drive Belt — 2026 Lincoln Navigator (Number HELD; Routing Overview Exists in the 2026 Manual)',
-oemBrand: 'Lincoln spec', oemPart: 'Drive belt — number HELD',
-rows: [
-{ brand: 'Lincoln spec', part: 'Drive belt (by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lincoln spec', part: 'Drive belt (by VIN)', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held entry: the 2026 manual carries a <b>Drive Belt Routing Overview</b> in its Maintenance chapter, but no belt part number was read first-hand this run, so none is printed — and no F-150 or Expedition belt number is borrowed across. Match by VIN and the routing diagram. The 2026 schedule inspects the accessory drive belt at 100,000 mi. Grey rows are placeholders only.'
-},
-{
-partId: 'drive-belt', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Drive Belt — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Drive Belt — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Drive Belt — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Drive Belt — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the same belt as the serpentine-belt part type in this batch, stated plainly so nobody orders two: on this engine \"drive belt\" and \"serpentine belt\" are one single multi-rib belt (alternator, A/C compressor, water pump), not two belts. The duplicate part types exist in the catalog taxonomy; the car takes ONE belt. No part number was verified in a primary Hyundai source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Drive Belt - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a drive belt entry under this second tree listing: the engine\'s accessory drive belt is covered by the serpentine belt entry already in this catalog for this car; no separate drive-belt number is printed here - order from the serpentine belt entry so the belt is not double-bought under two names. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Drive Belt - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second-listing of the accessory drive belt covered by the serpentine belt entry above; no separate number is printed here, so the same belt is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Drive Belt - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the tree\'s second listing of the accessory drive belt covered by the serpentine belt entry above; no separate number is printed here, so the same belt is not double-bought under two names. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Drive Belt - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the same belt as the serpentine-belt part type in this batch, stated plainly so nobody orders two: on this engine drive belt and serpentine belt are one single multi-rib belt, not two belts. No separate number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Drive Belt - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the same belt as the serpentine-belt part type in this batch, stated plainly so nobody orders two: on this engine drive belt and serpentine belt are one single multi-rib belt, not two belts. No separate number is printed here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Drive Belt - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the general drive belt view for this car - the serpentine belt covered above is the drive belt on this engine; do not buy the same belt twice under two names. Its number was not verified in this build. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Drive Belt - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this Belts-view part type is counted separately in the coverage tree; the drive belt form on this car was not verified in this build - see also the serpentine-belt entry for this car, and never buy both views for the same belt. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Drive Belt - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a drive belt IS fitted; its number was not verified in this build - see also the serpentine belt entry for this car, and never buy both views for the same job. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Drive Belt - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a drive belt IS fitted; its number was not verified in this build - this is the Belts & Hoses view of the accessory drive belt; see also the serpentine belt entry for this car, and never buy both views for the same job. A belt is replaced on proven cracking, glazing or noise proven by testing. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Drive Belt - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a drive belt form was not verified in this build - whether the accessory drive on this car uses a belt separate from the serpentine belt entry, and its routing, are confirmed on the car before ordering; see also the serpentine belt entry for this car. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Drive Belt - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a drive belt IS fitted (the serpentine accessory drive); its number was not verified in this build - see the serpentine belt entry for this van. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2018, y1: 2022,
-title: 'Drive Belt - 2018-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the drive belt arrangement for this car was not verified in this build - which belt circuits the specific car carries is confirmed on the car before ordering. Scoped 2018-2022 here because a separate 2016-2017 drive belt entry already exists for this car. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Drive Belt - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the general drive-belt view of the same belt system covered in the serpentine-belt entry - order once, from that entry, after matching the removed belt. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Drive Belt - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: the accessory drive belt is covered in the serpentine-belt entry - order from that entry, and judge the tensioner and idlers with it (see the belt-tensioner and idler-pulley entries). Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Drive Belt - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the engine drive belt for this truck is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; routing and length follow the engine actually fitted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Drive Belt - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the engine drive belt for this truck is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; the diagnostic standard is the same - proven cracking, glazing or noise evidence pinpointed to the belt before the tensioner is blamed. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Drive Belt - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the drive belt for this truck is also covered in the serpentine-belt entry. This view exists so the belt is findable under either tree name. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Drive Belt - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the drive belt for this truck is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; photograph the routing before removal. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Drive Belt - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted on both engines in this range (routing and length follow the engine fitted); no belt number was verified in this build, so none is printed - a belt is condemned on proven cracking, glazing, stretch or contamination evidence, and pulleys/tensioner are checked whenever a belt is renewed. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Drive Belt - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a single serpentine drive belt IS fitted on both engines in this range - this is the same belt covered under the serpentine-belt entry, shown here under this part name; no belt number was verified in this build, so none is printed - a belt is condemned on proven cracking, glazing, stretch or noise evidence traced to the belt. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'drive-belt', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Drive Belt - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Drive Belt - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the accessory drive belt IS fitted on every form in this range (the serpentine-belt entry carries the same drive); no belt number was verified first-hand in this build, so none is printed - form follows the engine fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [11974,12006,21516,26214,26673,26863,27080,27302,27512,27733,27943,28153,28360,28573,28752,28967,29355,29492,30350,30552,30747,30934,30991,31320,31517]);
-RPF_REGISTER("g|1142", [
+RPF_REGISTER("g|1141", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Buick Envision (Pair, J-Hook Latch; Lengths HELD)',
@@ -855,7 +603,7 @@ rows: [
 companion: 'Disclosure: the connector detail here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual p.241: type and length from the dealer; <b>release button on top</b>, pull the blade out of the arm end, slide the connector in until the button clicks — not an assumed J-hook), the arms and cowl carry over, and no 2026 page read this run prints a wiper length or a change — carried, not re-verified for 2026. No lengths are carried from the 2020-2024 GM wiper entry (42709497 / 42709499 / 42709516). Job quantity is the front <b>pair</b>. Grey rows.'
 }
 ], [12363,12394,12424,12667,12693,12725,12754,12794,12886,20507,20644]);
-RPF_REGISTER("g|1266", [
+RPF_REGISTER("g|1265", [
 {
 partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Brake Calipers — 2025 Nissan Rogue (By Corner, EPB Rear)',
@@ -1057,7 +805,7 @@ rows: [
 companion: '<b>Held honestly:</b> no caliper part number for any corner of the 2025 Yukon was verified in a primary source read first-hand this run, and no rotor diameter or thickness is printed here — the live 2025 front/rear brake-rotor entries record that the 2025 book prints no rotor size, and the rotor sizes in the live 2026 layer come from GMC Pressroom 2026 specifications, so they are NOT carried into this 2025 entry. <b>VERIFIED for 2025:</b> the live 2025 brake-fluid entry, from this same book, settles the bleed fluid — <b>GM approved DOT 4 brake fluid only</b> — and the genuine 2025 Owner Manual (GMNA-17942154, p.411), read first-hand this run, gives <b>wheel nut torque 140 lb ft</b>; the live 2025 rear-rotor entry records the rear calipers working with the <b>electric parking brake</b> (book pp.215, 336). Confirm by corner and VIN. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same caliper numbers on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13505,13712,13749,13811,13880,13915,13949,13982,14006,14051,14137,14172,17938,18802,20597,20841,20885,20924,25573,25627]);
-RPF_REGISTER("g|1297", [
+RPF_REGISTER("g|1296", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Hyundai Tucson 2.5L Gas (ISG Charging)',
@@ -1169,7 +917,7 @@ rows: [
 companion: '<b>Held honestly:</b> no alternator part number or output rating naming the 2025 Expedition was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual prints no alternator output or number, so neither is printed; output can split by option content, so never order by engine size alone. <b>VERIFIED for 2025 context:</b> the 2025 book\'s Motorcraft Parts table (p.416), read first-hand this run, prints the battery line only as <b>\'See your dealer for the most current part number\'</b> with a footnote requiring the battery management system to be configured to match a replacement battery (the live 2025 car-battery-12v entry carries that hold) — so rule out the 12-volt battery and its BMS configuration first, then confirm alternator rating and number by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same alternator on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13697,13731,13798,14167,20826,20972,21314,22018,25555,25616,25651]);
-RPF_REGISTER("g|1489", [
+RPF_REGISTER("g|1488", [
 {
 partId: 'transfer-case-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Land Rover Defender (Twin-Speed Transfer Box — Specification HELD)',

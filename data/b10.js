@@ -500,7 +500,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> for the diesel truck\'s Allison 10-speed automatic. <b>Trap:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI — and this truck\'s transfer case takes DEXRON-VI (own entry), so the two cases on the same truck take two different fluids. Capacity and filter numbers HELD. Grey rows.'
 }
 ], [10702,10928,19612,19648,19780,19815,19826]);
-RPF_REGISTER("g|1179", [
+RPF_REGISTER("g|1178", [
 {
 partId: 'fuel-tank', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Fuel Tank — 2025 Chevrolet Suburban (Book: Long Wheelbase 28.0 gal vs Short 24.0 gal)',
@@ -552,7 +552,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.398) prints <b>short wheelbase 90.8 L / 24.0 gal, long wheelbase 106.0 L / 28.0 gal</b> — this one book covers Escalade and Escalade ESV, and wheelbase decides capacity, so tank, pump, sender and seals are by VIN and HELD. <b>Disclosed:</b> Cadillac Pressroom Arabia prints the ESV tank as 28.3 gal — the Escalade own manual 28.0 gal governs here and the pressroom figure is not scoped. Short/long and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12623,13295,13660,14303,19403]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2087", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Wiper Blades (general view) - 2016-2021 Honda Civic (HELD)',

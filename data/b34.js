@@ -1004,7 +1004,7 @@ rows: [
 companion: 'Manual chassis table p.299: <b>automatic if equipped — use only Mopar ZF 8 &amp; 9 Speed ATF or equivalent</b>; 8-speed operation p.115, fluid/filter p.262. Gearbox code, capacity, pan/filter HELD — not ATF+4, which book assigns to manual box and transfer case. Grey rows.'
 }
 ], [11935,12118,12291]);
-RPF_REGISTER("g|1192", [
+RPF_REGISTER("g|1191", [
 {
 partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Corvette', y0: 2025, y1: 2025,
 title: 'Fuel Filler — 2025 Chevrolet Corvette (Capless — No Fuel Cap)',
@@ -1056,7 +1056,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual states <b>the capless refueling system does not have a fuel cap</b>; the capless funnel adapter must be inserted and latched for portable containers. Overfilling past the clicks can stall or damage the system. There is no cap to buy for this truck — the funnel adapter number is HELD. Grey rows.'
 }
 ], [12902,12961,13294,14302,19402]);
-RPF_REGISTER("g|1382", [
+RPF_REGISTER("g|1381", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Electric Parking Brake — 2025 Volkswagen ID.4 (Set Before Any Underhood Work) — HELD',
@@ -1108,7 +1108,7 @@ rows: [
 companion: '<b>Verified for 2026, number held:</b> the 2026 Owner\'s Manual (p.690, read first-hand this run) documents the electric parking brake by its indicator logic: <b>pulling the parking brake switch for 1 to 4 seconds turns the indicator on (brake set); pushing it for 1 to 4 seconds turns it off</b>, and the brake system warning light (yellow) must not be illuminated. There is no cable to adjust on this car. The book prints no actuator, caliper or switch number and no rear-pad service mode procedure — all HELD by VIN. Grey rows.'
 }
 ], [14615,14763,14868,14968,18982]);
-RPF_REGISTER("g|1611", [
+RPF_REGISTER("g|1610", [
 {
 partId: 'fuel-filter', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filters — 2026 Ram 2500 6.7L Cummins (Front 3-Micron + Rear 5-Micron, Mopar/Cummins Approved Elements Only — Numbers HELD, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: '<b>Verified for 2026 on spec, held on numbers:</b> the genuine 2026 manual\'s diesel fluids table (p.350) states <b>Fuel Filters: Mopar Fuel Filters — must meet 3 micron rating (front mounted filter), must meet 5 micron rating (rear engine mounted filter)</b>, and the biodiesel section (p.348) requires <b>Mopar/Cummins approved fuel filter elements in both engine-mounted assemblies</b> for water separation. The diesel Maintenance Plan carries the rear-filter replacement line. <b>No filter part number is printed in the 2026 book</b>, so none is headlined — confirm both elements by VIN. Grey rows are placeholders only.'
 }
 ], [19520,19562]);
-RPF_REGISTER("g|1624", [
+RPF_REGISTER("g|1623", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Ram 2500 (Service Verified for 2026 in Both Maintenance Plans — Number HELD, No Number Printed in the 2026 Manual)',
@@ -1172,7 +1172,7 @@ rows: [
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 Duramax supplement carries the <b>Engine Air Filter Life System</b> (pp.48-49): replace at the next oil change on REPLACE AT NEXT OIL CHANGE, at the earliest convenience on REPLACE ENGINE AIR FILTER SOON, and reset the display after replacement. <b>No air-filter part number is printed in either 2026 book</b>, so none is headlined and the gasoline truck\'s carried A3244C is NOT cross-applied to the diesel here — match the element coming out and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19539,19582,19645,19823]);
-RPF_REGISTER("g|1643", [
+RPF_REGISTER("g|1642", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Chevrolet Silverado 2500HD (Base Bulbs Replaceable, Higher Trims Dealer-Serviced — Verified for 2026 in the 2026 Owner\'s Manual, Numbers HELD)',
@@ -1194,7 +1194,7 @@ rows: [
 companion: 'Spec entry — <b>verified structure for 2026, numbers held</b>: the genuine 2026 manual (pp.300-302) gives the <b>base level headlight assembly an owner bulb-replacement procedure</b> (cover, socket counterclockwise, connector clip) and directs <b>midlevel headlight replacement and uplevel service to the dealer</b>, with LED lighting assemblies dealer-replaced. Headlight aim is preset. <b>No headlight bulb number is printed in the 2026 book</b>, so none is headlined — do not carry a halogen number from an earlier HD layer into 2026 scope without a GM catalog line naming 2026. Grey rows are placeholders only.'
 }
 ], [19624,19792]);
-RPF_REGISTER("g|1715", [
+RPF_REGISTER("g|1714", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Steering Rack — 2026 Chevrolet Trax (Column-Mounted Electric Rack-and-Pinion Verified for 2026 — Number HELD)',
@@ -1216,7 +1216,7 @@ rows: [
 companion: 'Type <b>verified for 2026, number held</b>: GMC Pressroom\'s 2026 Yukon specifications (read first-hand this run) list the steering type as <b>electric power-assisted rack-and-pinion</b> — there is no hydraulic pump, reservoir or fluid (live power-steering-fluid entry). Rack, motor, tie-rod and boot numbers are HELD — confirm by VIN, and expect a steering learn/calibration procedure after replacement per GM service information (procedure HELD). Grey rows are placeholders only.'
 }
 ], [20569,20817]);
-RPF_REGISTER("g|1874", [
+RPF_REGISTER("g|1873", [
 {
 partId: 'oil-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Mazda MX-5 Miata 2.0L (Number HELD For 2026, Order By VIN)',
@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23409,23419,23449,23459,23519,24324]);
-RPF_REGISTER("g|1970", [
+RPF_REGISTER("g|1967", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Mounting Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1508,5 +1508,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a water pump mounting gasket/seal IS fitted on engines in this range at the pump-to-block joint; no gasket number was verified in this build, so none is printed - a disturbed pump mounting seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Water Pump Mounting Gasket - 2017-2022 Honda CR-V (HELD)',
+oemBrand: 'Honda (OEM)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the water pump mounting gasket form differs by engine on this range; it is a single-use seal - replace it whenever the pump is removed, and never reuse a compressed gasket to chase a coolant leak. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,29073,29284,29696,29822,30022,30242,30470,30850,31064,31198,31409]);
+], [26003,26576,26758,26975,27192,27500,27626,27840,28052,28244,28469,28672,29073,29284,29696,29822,30022,30242,30470,30850,31064,31198,31409,31794]);

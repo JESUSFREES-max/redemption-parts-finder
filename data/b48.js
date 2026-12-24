@@ -240,7 +240,7 @@ rows: [
 companion: 'Manual Front Axle tables in the shared Super Duty book: <b>80W-90 WSP-M2C197-A XY-80W90-QL</b> both; 9.25 <b>2.20 qt</b> (limited slip: 4.4 fl oz XL-3 included in total), 10.08 <b>2.75 qt</b>. HONEST SCOPE: pages read do not map either axle to a given F-250 trim — identify axle/VIN first, mapping HELD, do not assume the larger axle is yours. Grey rows.'
 }
 ], [11706,11754]);
-RPF_REGISTER("g|1196", [
+RPF_REGISTER("g|1195", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Volkswagen Tiguan (3 Years, Then Every 2 Years)',
@@ -272,7 +272,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31 Additional Maintenance: <b>brake fluid changed 3 years after registration, then every 2 years, regardless of mileage</b>, all vehicles. <b>Fluid standard HELD</b> for the US car — VW 501 14 is verified here only through 2024, <b>NEEDS CONFIRMATION</b> before printing; never DOT 5 silicone. Grey rows.'
 }
 ], [12930,14271,21894]);
-RPF_REGISTER("g|1199", [
+RPF_REGISTER("g|1198", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Cabin (Dust and Pollen) Filter — 2025 Volkswagen Tiguan (40,000 Miles or 2 Years)',
@@ -304,7 +304,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31: <b>dust and pollen filter every 40,000 miles or 2 years</b> — the 2-year clock usually wins. No number printed: <b>HELD</b> by VIN; previous-generation cabin filters <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12936,14268,21900]);
-RPF_REGISTER("g|1242", [
+RPF_REGISTER("g|1241", [
 {
 partId: 'catalytic-converter', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Catalytic Converter — 2025 Ford Explorer (By Engine And VIN)',
@@ -326,7 +326,7 @@ rows: [
 companion: 'Catalytic Converter p.170; fuel rules pp.164-165 ban leaded fuel and MMT that damage emissions hardware. Converter count, close-coupled/underfloor positions, 2.3L/2.7L/3.0L and emissions certification not printed in pages read — all HELD by VIN, both positions confirmed before selling one. Cross-engine interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13350,13665]);
-RPF_REGISTER("g|1306", [
+RPF_REGISTER("g|1305", [
 {
 partId: 'spare-tire', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spare Tire / Tire Mobility Kit — 2025 Hyundai Tucson Gas (If Equipped)',
@@ -358,7 +358,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Tires and wheels table, read first-hand this run: <b>compact spare tire (steel wheel, if equipped) T135/90D17 on 4B x 17, LI 104, speed M, 60 psi</b>; the <b>compact spare (alloy wheel) size is based on the full-size tire equipped on the vehicle</b>. The same 2024 book carries both flat-tire procedures — with spare tire and with Tire Mobility Kit — so equipment varies by car: what YOUR car carries is read off the cargo floor, never guessed by trim. Spare wheel/tire and TMK part numbers are not printed in the owner book — HELD by VIN. Grey rows.'
 }
 ], [13719,13753,25577]);
-RPF_REGISTER("g|1885", [
+RPF_REGISTER("g|1884", [
 {
 partId: 'wiper-blades', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 MINI Countryman SE ALL4 (Sizes HELD For 2026)',

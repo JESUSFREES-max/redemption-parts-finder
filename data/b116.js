@@ -553,7 +553,7 @@ rows: [
 companion: 'Interval <b>carried</b> from the verified 2024–2025 Prologue layer (read in both the 2024 and 2025 US manuals): <b>every 161,000 km (100,000 mi), replace the hood and/or body lift support gas struts, or every 10 years, whichever comes first</b>. <b>Trap:</b> this is a scheduled replacement, not wait-until-it-drops, and hood and liftgate/body struts are not assumed identical. Length, force and part numbers were never in the owner book — HELD; no shared-platform GM strut number is borrowed. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
 ], [10866,10934,21203]);
-RPF_REGISTER("g|1102", [
+RPF_REGISTER("g|1101", [
 {
 partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Chevrolet Silverado 1500 (DOT 4, Every Five Years, Do Not Top Off)',
@@ -705,7 +705,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fluids table (p.431) prints <b>Hydraulic Brake System: DOT 4 Hydraulic Brake Fluid</b>, and its Brake Fluid section (p.361) prints <b>use only GM approved DOT 4 brake fluid from a clean, sealed container</b> and <b>do not top off</b> — add or remove fluid only when work is done on the brake hydraulic system. Schedule (p.429): <b>replace brake fluid every five years</b>. This entry is shared across all 2024 Sierra 1500 engines, following the live layers — the book\'s brake-fluid line carries no engine split, and the diesel supplement lists no brake fluid of its own. No capacity is printed; the reservoir is kept between its marks. Grey rows are placeholders only.'
 }
 ], [12067,12213,12234,12271,12354,12385,12659,12683,12716,12745,12880,17904,18208,20452,24991]);
-RPF_REGISTER("g|1161", [
+RPF_REGISTER("g|1160", [
 {
 partId: 'rear-axle-fluid', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 Cadillac CT5 (Four Differentials, 0.79-1.5 qt; Grade HELD)',
@@ -727,7 +727,7 @@ rows: [
 companion: 'Manual p.380 four rear ends: <b>open small 0.79 qt (0.75 L), open large 1.0 qt, mechanical limited slip 1.0 qt, electronic limited slip (Blackwing) 1.3 qt (1.3 L)</b>. P.375 <b>See your dealer</b>, no 75W-90/additive claim. Intervals clear: normal <b>limited slip 45,000 mi, without 150,000 mi</b> p.371; severe <b>with 45,000, without 75,000</b> pp.372-373. Identify differential first; do not power wash seals. Grey rows.'
 }
 ], [12448,12598]);
-RPF_REGISTER("g|1290", [
+RPF_REGISTER("g|1289", [
 {
 partId: 'ev-system-coolant', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2025, y1: 2025,
 title: 'High Voltage System Coolant — 2025 Honda Accord Hybrid (Second Loop, Dealer Refill)',
@@ -759,7 +759,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 Civic Hybrid has a <b>separate High Voltage System coolant loop</b> with its own tank (the 2026 hybrid manual material covers its level check and directs owners to a dealer if the level is below MIN) — but the manual does <b>not</b> print its coolant type or capacity, so both are HELD. Owner role is level check only; refill and leak work are dealer service. Do NOT top this loop from the engine loop\'s Type 2 bottle on an assumption — the engine coolant is its own entry. Grey rows are placeholders only.'
 }
 ], [13639,17812,17981]);
-RPF_REGISTER("g|1307", [
+RPF_REGISTER("g|1306", [
 {
 partId: 'tail-light-assembly', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Tail / Rear Lamp Assemblies — 2025 Hyundai Tucson Gas (Type A Bulb Or Type B LED)',
@@ -791,7 +791,7 @@ rows: [
 companion: 'Assembly entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Light bulbs pages, read first-hand this run: the rear combination lamp comes in <b>Type A (bulb type: tail, tail/stop/rear turn, back up and side marker positions) and Type B (LED type: tail, tail/stop/rear turn and side marker, with a bulb-type back up lamp)</b>, the <b>high mounted stop lamp is LED Type</b> and the license plate lamp is bulb type; the same LED integrated-unit rule as the headlamp entry applies to every LED position — it is replaced with the unit, never as a bulb. The serviceable Type A bulbs themselves (stop P28/8W, rear turn PY27W, plate W5W) are batch 1303\'s exterior-light-bulbs entry, verified for 2024 there. <b>Held honestly:</b> body-side vs liftgate-side lamp sections, type by trim, and assembly numbers are not printed in the owner book — HELD by side, type and VIN; confirm which section failed before selling an assembly. Grey rows.'
 }
 ], [13721,14215,25601]);
-RPF_REGISTER("g|1401", [
+RPF_REGISTER("g|1400", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Hybrid Battery Air Intake Vent Filter — 2025 Lexus UX 300h (Clean, Never Run Without The Exclusive Filter)',
@@ -823,7 +823,7 @@ rows: [
 companion: '<b>Held honestly:</b> the filter number is not printed in any source read this run — HELD by VIN. What the 2026 book does carry (its contents and the 2026 manual Q&A read this run) is the same cleaning regime: inspect the traction battery air intake vents for clogs and clean them at once if <b>Maintenance Required for Traction Battery Cooling Parts</b> is displayed — continued driving on that message can restrict hybrid battery output. The detailed rules carried from the 2025 book (pp.589-592) — <b>no water or other liquids on the vents, no air blow gun, exclusive filters only, never run without the filters</b> — are labelled carried context, not 2026-verified text. Grey rows are placeholders only.'
 }
 ], [14767,14973,19001]);
-RPF_REGISTER("g|1441", [
+RPF_REGISTER("g|1440", [
 {
 partId: 'lug-nuts', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Wheel Bolts — 2025 Volvo XC90 (Bolts, Not Lug Nuts; 160 Nm / 118 lb-ft for 2025 — CHANGED from 140 Nm)',
@@ -845,7 +845,7 @@ rows: [
 companion: '2025 Volvo XC60 User Manual (mild hybrid book), printed pp.330-331, section 13.4.3, read first-hand this run: the wheels are fastened with <b>wheel bolts</b>; fasten <b>crosswise</b> and <b>tighten to 160 Nm (118 lb-ft)</b>, check with a torque wrench, <b>never use lubricant on the threads</b>, and re-check the fasteners a few days after a wheel change; the plug-in hybrid book prints the same 160 Nm figure. <b>CHANGE FLAGGED:</b> the live 2018-2024 XC60 wheel entry prints 140 Nm (103 ft-lb) from the earlier books — the 2025 books raise it to 160 Nm, so the old figure must not be carried onto a 2025 car. The OE bolt part number, thread, seat and length are not printed in the 2025 books and stay HELD — order by VIN. Grey rows.'
 }
 ], [15378,15553]);
-RPF_REGISTER("g|1508", [
+RPF_REGISTER("g|1507", [
 {
 partId: 'exterior-light-bulbs', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
 title: 'Exterior Light Bulbs — 2025 Jaguar F-Pace (LED Tail Lights — No Bulb Types Verified; Units by VIN)',
@@ -877,7 +877,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the Mk8.5 facelift redesigned the exterior lighting (this catalog\'s 2025 entry), so no bulb type or lamp number is carried from a pre-facelift car, and no bulb table for the 2026 car was read in any source this run. If a lamp is out, identify the unit fitted and order by VIN. Grey rows are placeholders only.'
 }
 ], [16050,16168,22665]);
-RPF_REGISTER("g|1541", [
+RPF_REGISTER("g|1540", [
 {
 partId: 'ac-refrigerant', make: 'Subaru', model: 'Outback', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Subaru Outback (Type and Charge HELD — Underhood Label Governs)',
@@ -899,7 +899,7 @@ rows: [
 companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print the refrigerant type or charge — the same hold as this catalog\'s live entries for the prior cars — and no 2026 primary source stating them was read this run, so neither is printed rather than borrowed from another year. <b>The underhood A/C label on YOUR car is the authority</b> for type and weighed charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
 ], [17174,17413]);
-RPF_REGISTER("g|1739", [
+RPF_REGISTER("g|1738", [
 {
 partId: 'front-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
@@ -1021,7 +1021,7 @@ rows: [
 companion: 'Ford 2026 Technical Specifications: front brakes are <b>power anti-lock discs with 12.1 in outer / 6.5 in inner rotors</b> on the 2026 Transit — the dimensions are verified, the rotor part number is HELD (no Ford source read this run prints one). Measure the disc on the actual van (diameter and thickness) and confirm by VIN before ordering; rotors are replaced in <b>pairs</b>, with pads as an axle set. Grey rows, hunts owed.'
 }
 ], [20967,22045,22096,22129,22171,22208,22408,22494,22534,22574,22676,22716]);
-RPF_REGISTER("g|1834", [
+RPF_REGISTER("g|1833", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi Q3 (2026 Grade and Capacity HELD — Sticker Governs)',
@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
 ], [22840,23178,23251]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1972", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Cam Follower — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1226,7 +1226,7 @@ rows: [
 companion: '<b>Held honestly:</b> the high-pressure fuel pump is driven off the camshaft through a follower on the direct-injection forms; a worn follower damages both pump and cam, so inspect the follower face and cam lobe whenever the pump is off. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26009,27259,27468,27691,27902,28518,28920,29328,29671,30074,30295,30514,30699,30891,31285,31460,31775]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1258,7 +1258,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26438,29658,31119]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1380,7 +1380,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear wiper blade IS fitted on this hatchback form; its number was not verified in this build - the blade is condemned on proven streaking or torn rubber evidence, and the rear washer spray is proven with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26688,26880,27097,27765,27964,28589,28787,29172,29364,29525,29931,30146]);
-RPF_REGISTER("g|2076", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',

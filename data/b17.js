@@ -342,7 +342,7 @@ rows: [
 companion: 'Held-spec entry — <b>no blade set is printed as settled for this car yet, on purpose:</b> no genuine A-number and no maker\'s-own-catalog size for the H247 was retrieved this pass, and the commonly quoted 26 in / 19 in front pair traces to non-primary sources whose OE cross (A2468201345) belongs to the previous-generation X156 car — it is not carried over. <b>Measure your front and rear blades before ordering</b>, or confirm the genuine blade numbers by VIN at a Mercedes dealer. No verified specific listing yet — grey rows.'
 }
 ], [4066,4091,4113]);
-RPF_REGISTER("g|1279", [
+RPF_REGISTER("g|1278", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'A/C Condenser — 2025 Toyota RAV4 Gas',
@@ -364,7 +364,7 @@ rows: [
 companion: 'Middle core of the radiator/condenser/intercooler stack pp.522/526. Manual and automatic A/C systems pp.442/447; refrigerant type/charge are a live held entry (underhood label only) — no charge figure invented here. Desiccant integration and seals HELD. Grey rows.'
 }
 ], [13579,13617]);
-RPF_REGISTER("g|1430", [
+RPF_REGISTER("g|1429", [
 // Batch 818: Toyota Grand Highlander 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
@@ -397,7 +397,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>engine model T24A-FTS, 4-cylinder in line, 4-cycle gasoline with turbocharger, bore and stroke 3.44 x 3.92 in (87.5 x 99.5 mm), displacement 146.0 cu in (2393 cm3), valve clearance automatic adjustment, drive belt tension automatic adjustment</b> — carried from this catalog live 2025 Grand Highlander gas entry (2025 gas book OM0E111U, Specifications p.521); the 2026 gas book pages read this run did not include its engine table, so the table is labelled carried for 2026, confirm by VIN. No output figure is headlined — the owner books print none on this page. This is the Grand Highlander — do NOT use regular Highlander figures. Grey rows.'
 }
 ], [15244,15276,18284]);
-RPF_REGISTER("g|1466", [
+RPF_REGISTER("g|1465", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 BMW X7 (8-Speed Steptronic — Fluid Spec and Capacity HELD)',
@@ -459,7 +459,7 @@ rows: [
 companion: 'Verified existence, held specification — the same posture as the Batch 1258 S68 entry and the live 2025/2026 engine-null layers. The gearbox itself is verified for the 2024 xDrive40i: <b>EPA FuelEconomy.gov certifies the 2024 xDrive40i with an Automatic (S8)</b> and BMW\'s technical data prints an <b>8-speed automatic</b> for the car. But <b>no 2024 primary source names an ATF specification, a fluid number or a capacity</b> — the 2024 Owner\'s Manual contains no transmission-fluid specification — so none is headlined and none is carried from 2025, 2026 or any other year. Service is by VIN through BMW channels; do not fill on a generic ATF claim. Grey rows are placeholders only.'
 }
 ], [15480,15701,16578,22893,25016,25032]);
-RPF_REGISTER("g|1590", [
+RPF_REGISTER("g|1589", [
 {
 partId: 'transfer-case-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 GMC Yukon 4WD (Capacity 1.6 qt / 1.5 L Verified for 2026 — Fluid Spec HELD, Manual Defers to Dealer)',
@@ -501,7 +501,7 @@ rows: [
 companion: '<b>4WD trucks only. Split verdict, stated plainly:</b> the 2026 combined Yukon/Yukon XL manual verifies the <b>capacity — 1.6 US qt (1.5 L)</b> — but its Recommended Fluids table lists the transfer case as <b>see your dealer</b>: GM names no fluid specification in this book, so <b>none is printed here</b>. Do not pour a generic ATF or gear oil on a forum\'s say-so; confirm the fluid by VIN at a GM parts counter. Grey rows are placeholders only.'
 }
 ], [19106,19242,19291,21248]);
-RPF_REGISTER("g|1714", [
+RPF_REGISTER("g|1713", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'A/C Desiccant — 2026 Chevrolet Trailblazer (Seven-Year Replacement Verified for 2026 in the 2026 Owner\'s Manual — Number HELD)',
@@ -533,7 +533,7 @@ rows: [
 companion: 'Service <b>verified for 2026, number held</b>: the 2026 manual\'s Owner Checks (p.290) order <b>Air Conditioning Desiccant replacement every seven years</b> — the system requires it for longevity and efficient operation, and the book calls the service complex (dealer). The headlamp-fogging desiccant mentioned elsewhere in the book is a DIFFERENT part — do not merge them. No desiccant number was printed in a 2026 source read this run. Grey rows are placeholders only.'
 }
 ], [20556,20573,20641]);
-RPF_REGISTER("g|1796", [
+RPF_REGISTER("g|1795", [
 {
 partId: 'blower-motor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Genesis GV70 (Number HELD)',
@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22386,22433]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1995", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -777,255 +777,3 @@ rows: [
 companion: '<b>Held honestly:</b> the alternator on this car is engine-specific in output and mounting across the 2.4L, 1.5L turbo, and hybrid forms (the hybrid charging arrangement differs - confirm by VIN); an alternator is condemned on a tested charging failure - low or no output, failed diode ripple, or bearing noise - after the battery and cable connections are proven good, never on a dead battery alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26144,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28808,28902,29308,29626,29851,30052,30272,30677,31270,31439,31753]);
-RPF_REGISTER("g|2058", [
-{
-partId: 'turn-signal-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Turn Signal Bulb - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted front and rear; the bulb sizes for this car were not verified in a primary source read in this build (the owner\'s manual bulb chart was not among the pages read), so no bulb size is printed - pull the failed bulb and match the number printed on its base exactly. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Turn Signal Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type was not verified in this build - match the bulb off the removed one before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Turn Signal Bulb - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their type was not verified in this build - no bulb type is printed here; match the bulb off the removed one, and note a fast flash usually means a bulb out, not a flasher fault. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Turn Signal Bulb - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Turn Signal Bulb - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type was not verified in this build, so no type is printed - match the type marked on the removed bulb. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Turn Signal Bulb - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type was not verified in this build - match the removed bulb exactly, and prove any fast-flash fault by checking every bulb on that side before ordering. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Turn Signal Bulb - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type and number were not verified in this build - the type marked on the bulb removed from this car governs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Turn Signal Bulb - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turn signal bulb form was not verified in this build - the bulb type is read off the bulb removed from this car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Turn Signal Bulb - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type and number were not verified in this build - a bulb is matched by type to the bulb removed, and flash rate faults are proven by circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Turn Signal Bulb - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether the turn signal light source on this car is a separately serviceable bulb or part of an LED assembly was not verified in this build - that form is confirmed on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Turn Signal Bulb - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb type was not verified in this build - the bulb type is read from the bulb removed before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Turn Signal Bulb - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the turn signal bulb arrangement for this car was not verified in this build - whether the specific position carries a serviceable bulb or an LED unit is confirmed on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Turn Signal Bulb — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted; their bulb numbers by position were not verified in this build - the removed bulb is read for its type marking and matched exactly before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Turn Signal Bulb - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'SYLVANIA', part: '1157ALED.BP2 (ZEVO 1157 Amber LED, 2-pack)', dePick: true, price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B01A77TQ2S?tag=redemptionm06-20' },
-{ brand: 'Hyundai', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs are fitted where the lamp form is bulb-type (LED forms have no serviceable bulb); the bulb size by position/year was not verified in this build - match the bulb by the number printed on the removed bulb. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Stocked 2026-12-23 with a verified tracked row above (dated value record in the stocking batch); the remaining grey rows are placeholders only. The ZEVO LED row is the De\'s Pick LED lead; an LED turn signal can hyperflash — an LED-rated flasher or load equalizers may be needed.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Turn Signal Bulb - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs are a bulb-type item: the bulb type is read from the removed bulb or the bulb chart in the owner\'s manual for the actual car - that chart was not read in this build, so no bulb type is printed here. LED-equipped cars have no replaceable bulb for this position. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Turn Signal Bulb - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted where the trim uses bulb-type signals (LED trims service the lamp section instead); no bulb form is printed here because the trim split was not verified in this build - the lamp on the actual car is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Turn Signal Bulb - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted on the bulb-type lamp forms (the LED lamp forms signal with integrated LEDs - the assembly is then the service part); no bulb type was verified in this build, so none is printed - the lamp form on the actual car is the referee, and a fast flash is proven at the bulb and socket before the flasher logic is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Turn Signal Bulb - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted where the lamp form is bulb-serviceable (some forms are LED - the lamp on the actual car is the referee); no bulb number was verified in this build, so none is printed - the bulb type is read from the lamp and the owner manual, and a fast flash is proven to the out bulb before any flasher part is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Turn Signal Bulb - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal light sources differ across this range by trim and lamp design - bulb-serviced and LED-serviced forms both appear; no bulb type or number was verified in this build, so none is printed - the lamp on the actual truck (and its owner-manual bulb chart) is the referee, and a fast-flash complaint is proven to the lamp before parts are ordered. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Turn Signal Bulb - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal light sources ARE fitted in this range (replaceable-bulb and LED forms differ by trim); no bulb number was verified in this build, so none is printed - the lamp form on the actual truck is the referee, and a fast-flash is proven at the lamp and its circuit before a bulb is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Turn Signal Bulb - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulb form follows the lamp fitted (incandescent / LED forms differ by trim - LED forms are serviced as assemblies); no bulb number was verified in this build, so none is printed - the lamp on the actual truck is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Turn Signal Bulb - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal light sources ARE fitted on every form in this range (on LED-equipped trims the signal is part of the lamp assembly rather than a replaceable bulb, so the lamp fitted is the referee); no bulb number was verified in this build, so none is printed - a signal fault is proven by power, ground and socket evidence before a bulb is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Turn Signal Bulb - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn-signal bulbs follow the lamp form fitted in this range (LED lamp forms have no serviceable bulb); no bulb number was verified in this build, so none is printed. LED-swap note for this position: an LED turn-signal bulb can hyperflash without an LED-rated flasher or load resistors - that caveat rides with the LED pick when it lands. When assembling any electrical connection, add dielectric grease to prevent corrosion. Per De’s 2026-12-22 LED-everything standard, a verified LED upgrade in the correct bulb size/base is the DE PICK target for this slot and its hunt is owed; the stock bulb stays listed below it once verified. LED caveats for this position (CANbus bulb-out warnings / decoders where they apply) will be stated on the entry when the LED row lands. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Turn Signal Bulb - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted front and rear in this range (bulb size follows the lamp fitted); no bulb number / size was verified in this build, so none is printed - a bulb is condemned on proven filament evidence after power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matching this bulb size is the De’s Pick target for this entry - the LED pick leads once a verified tracked listing passes the best-value gate; the stock bulb stays listed below it. Hunt owed. Hyperflash caveat: an LED swap can cause fast flashing - an LED-rated flasher or load resistors may be needed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turn-signal-bulb', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Turn Signal Bulb - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Turn Signal Bulb - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turn signal bulbs ARE fitted on forms in this range; no bulb size was verified first-hand in this build, so no size is printed as settled - the bulb chart for the actual vehicle is the referee. LED swap caveat where an LED upgrade is fitted: turn signals can hyperflash without an LED-rated flasher or load resistors. LED upgrade row owed as De’s Pick behind the best-value gate. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26682,26873,27090,27312,27522,27743,27958,28163,28367,28583,28782,28985,29199,29386,29519,29718,29924,30139,30360,30561,30757,30943,31090,31213,31527]);

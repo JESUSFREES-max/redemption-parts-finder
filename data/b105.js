@@ -466,7 +466,7 @@ rows: [
 companion: 'Manual pp.500-501: unsnap clips, pull cover rearward while lifting, clean case front and rear with damp cloth, projections into slits; <b>surface with UPR printed faces upward</b>. No element number printed; 2019-2024 element interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [11972,12004,12078]);
-RPF_REGISTER("g|1170", [
+RPF_REGISTER("g|1169", [
 {
 partId: 'lug-nuts', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
 title: 'Lug Nuts — 2025 Mazda3 (80-108 ft-lbf Printed Range)',
@@ -488,7 +488,7 @@ rows: [
 companion: 'Manual Tires 70070800: <b>108-147 N·m (12-14 kgf·m, 80-108 ft·lbf)</b>, one range for the car, no turbo-specific figure despite its higher front pressure. Mazda prints a RANGE — a lone chart number inside it may be usable but is not the book specification, and one outside it is wrong. Thread, seat and number HELD. Grey rows.'
 }
 ], [12512,12858]);
-RPF_REGISTER("g|1207", [
+RPF_REGISTER("g|1206", [
 {
 partId: 'lug-nuts', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Lug Nuts / Wheel Nuts — 2025 Buick Enclave (140 lb ft / 190 Nm)',
@@ -540,7 +540,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.399) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b>; tighten evenly in the proper sequence (also helps prevent brake pulsation). Thread, seat and count are not stated in the pages read — HELD. Grey rows.'
 }
 ], [12986,13250,13284,13317,19428]);
-RPF_REGISTER("g|1304", [
+RPF_REGISTER("g|1303", [
 {
 partId: 'rear-shock-absorber', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Rear Shocks — 2025 Hyundai Tucson Gas',
@@ -662,7 +662,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — rear suspension design and shock numbers are <b>not printed</b> in the 2025 owner book — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book shock page was read first-hand this run</b>. FWD vs AWD rear hardware sameness is flagged <b>NEEDS CONFIRMATION</b> (AWD adds the transfer case, propeller shaft and rear drive). Mounts and hardware audited with the job. Pre-2023 (QL) shocks are a different generation and are never extended here on habit. Numbers HELD by drive and VIN. Grey rows.'
 }
 ], [13715,13814,13883,13918,13952,13986,14009,14054,14155,14176,14204,25589]);
-RPF_REGISTER("g|1340", [
+RPF_REGISTER("g|1339", [
 {
 partId: 'engine-specs', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Mazda CX-5 2.5L Turbo (SKYACTIV-G 2.5T)',
@@ -684,7 +684,7 @@ rows: [
 companion: '2025 CX-50 Owner Manual CX-50_8MW6-EA-24B Edition 1 (617 pp.; genuine US book via disclosed manua.ls mirror) p.10-62: <b>SKYACTIV-G 2.5T — DOHC-16V in-line 4-cylinder, bore x stroke 89.0 x 100.0 mm (3.50 x 3.94 in), displacement 2,488.5 cc, compression ratio 10.5</b>. Same displacement and bore/stroke as the non-turbo engine, lower compression for boost — shared dimensions never make internal or boosted hardware interchangeable. Output figures are not printed in the owner book and are not headlined here. <b>Fence:</b> the 13.0:1 non-turbo engine and the CX-50 Hybrid are different scopes. Grey rows.'
 }
 ], [14110,14247]);
-RPF_REGISTER("g|1684", [
+RPF_REGISTER("g|1683", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Drive Belt — 2026 Toyota Sequoia (Automatic Tension Verified for 2026 in the 2026 Owner\'s Manual; Belt Number HELD)',
@@ -716,7 +716,7 @@ rows: [
 companion: '<b>Held honestly, with the routing fact verified:</b> the genuine 2026 hybrid owner\'s manual\'s Engine table (OM0C085U, printed p.569, read first-hand this run) verifies <b>drive belt tension: automatic adjustment</b> on the V35A-FTS, but prints <b>no belt part number and no routing diagram</b>, and no Toyota primary source read this run pinned a belt number to the 2026 hybrid Tundra — the hybrid\'s belt is not assumed identical to the gas truck\'s. Confirm by VIN at a Toyota dealer. Grey rows are placeholders only.'
 }
 ], [19883,19980,19981]);
-RPF_REGISTER("g|1743", [
+RPF_REGISTER("g|1742", [
 {
 partId: 'rear-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Kia EV9 (13.6 in Vented Disc — Rotor Number HELD)',
@@ -758,7 +758,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed — no dimension is borrowed from the 2026 layer, the Silverado, or any other year. <b>Carried, labelled:</b> the live 2026 layer records that its manual prints no rear rotor diameter, thickness or part number, that rear rotors differ SRW vs DRW, and the related wheel-nut torque of <b>140 lb ft</b> with a warning that uneven wheel-nut torque causes pulsation and rotor damage; the live 2025 layer\'s brake-fluid entry records the system fluid as <b>GM approved DOT 4 only</b>. Both carried as context only, never as a 2025 rotor source. Rotors are replaced in axle pairs with pads as a set; confirm by axle, SRW/DRW and VIN, and measure the rotor coming off. Grey rows are placeholders only.'
 }
 ], [21047,21219,25792,25810]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Oil - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -910,7 +910,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: engine oil grade and capacity follow the engine fitted; no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual and the oil filler cap on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26644,26847,27001,27218,27427,27667,27880,28345,29531,29687,29902,30113,30334,30734,31500]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Drain Plug Gasket (general view) - 2016-2021 Honda Civic (HELD)',

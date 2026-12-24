@@ -836,7 +836,7 @@ rows: [
 companion: 'Manual p.2-16, one line for both engines: <b>9.7 US qt (9.2 L), GS ATF SP-IV-RR, Genesis/HYUNDAI genuine ATF SP-IV-RR</b> or approved brands meeting that spec — <b>SP-IV-RR, not plain SP-IV or SP4-M by assumption</b>. P.9-13 normal: <b>no check, no service required</b>; p.9-14 severe: replace every <b>60,000 miles</b>. P.9-17: red when new, darkening alone is normal, only the specified fluid. 9.7 qt is the book volume, not a proven drain-and-fill amount; gear count, procedure and filter HELD. Grey rows.'
 }
 ], [11679,11797]);
-RPF_REGISTER("g|1097", [
+RPF_REGISTER("g|1096", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (6.2L V8, Premium 91+, No E85)',
@@ -898,7 +898,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel (6.2L V8 Engine) section (pp.304-305) prints <b>premium unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 91 or greater, recommended</b>; 87 may be used if premium is unavailable, with reduced performance and driveability; <b>do not use any fuel labeled E85 or FlexFuel, and no gasoline over 15% ethanol</b>. TOP TIER recommended. <b>EPA disclosure:</b> the EPA\'s 2024 2WD class page read this run lists no 6.2L 2WD Sierra (the 6.2L is a 4WD application in this line), so no EPA MPG is headlined for this engine rather than borrowed from a 4WD page not read or from another engine. Tank (manual): <b>24.0 gal standard/short, 28.3 gal long box</b>. Nothing to order. Grey rows by design.'
 }
 ], [12060,12206,12650,12901,18205,24995]);
-RPF_REGISTER("g|1223", [
+RPF_REGISTER("g|1222", [
 {
 partId: 'engine-specs', make: 'Ford', model: 'Bronco Sport', engine: '2.0L EcoBoost', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Ford Bronco Sport 2.0L EcoBoost I4 (Badlands)',
@@ -921,7 +921,7 @@ rows: [
 companion: '2025 Ford Maverick Owner Manual (Ford, Edition date: 202410) p.368: <b>2.0L EcoBoost, displacement 1,995 cm3 (121.7 in3), compression ratio 10.8:1, firing order 1-3-4-2, coil-on-plug ignition, spark plug gap 0.65-0.75 mm (0.026-0.030 in)</b>. The 2025 book is a facelift-year book (Maverick CFE, Edition date: 202410) and its figures are scoped to 2025 only; 2022-2024 EcoBoost figures in the earlier entries are not assumed to carry over. Grey rows.'
 }
 ], [13151,14399]);
-RPF_REGISTER("g|1717", [
+RPF_REGISTER("g|1716", [
 {
 partId: 'sway-bar-link', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Chevrolet Trax — HELD (No Number Verified for 2026)',

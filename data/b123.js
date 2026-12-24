@@ -482,7 +482,7 @@ rows: [
 companion: 'Disclosure: the <b>every-seven-years</b> desiccant interval is carried from this catalog live 2019-2024 XT4 desiccant entry (2024 manual Owner Checks, recorded there); the 2025 schedule extracts read this run did not re-print that line first-hand, so the interval is presented as carried, not as read from the 2025 book. The desiccant or condenser part number was not verified in a GM catalog this run and stays HELD. Do not order a generic receiver-drier by XT4 year alone — confirm whether the service part is separate or condenser-integrated by VIN. Grey rows are placeholders only.'
 }
 ], [9981,10114,10204,16196]);
-RPF_REGISTER("g|1180", [
+RPF_REGISTER("g|1179", [
 {
 partId: 'front-axle-fluid', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Front Axle Fluid — 2025 Chevrolet Suburban 4WD (See Dealer — No Grade Printed)',
@@ -514,7 +514,7 @@ rows: [
 companion: '<b>Held honestly, deferral verified for 2026:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s Recommended Fluids table (p.390) lists <b>Front Axle (4WD Only) and Rear Axle — See your dealer</b>. No viscosity, spec or capacity is printed in the 2026 book, so none is printed here — the deferral itself is the verified 2026 fact, continuing the hold recorded at 2025 scope. <b>Twin trap:</b> no Tahoe, Yukon or Yukon XL axle figure is borrowed to fill the gap. Get the spec by VIN before draining anything. Grey rows are placeholders only.'
 }
 ], [12627,12681,19289]);
-RPF_REGISTER("g|1327", [
+RPF_REGISTER("g|1326", [
 {
 partId: 'cv-axle', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'CV Axles — 2025 Honda Civic 2.0L FWD (Pair, By Side)',
@@ -586,7 +586,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cv axles part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> EPA lists the 2025 truck in 2WD and 4WD (batch 1311 run, first-hand) — front CV axles exist only on 4WD trucks and split by side; confirm drivetrain, side and VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13978,14003,14044,14152,14174,20592,25671]);
-RPF_REGISTER("g|1496", [
+RPF_REGISTER("g|1495", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'E-Class', engine: '2.0L (M264)', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Mercedes-Benz E 350 (Cartridge — Number HELD, Order by VIN)',
@@ -678,7 +678,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 number, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines cartridge kit <b>11428593186</b> (earlier MAHLE-housing cars 11428570590) for the transverse F48 — carried only, never assumed for the U11; order by VIN and match the cartridge removed. <b>Generation trap:</b> the live earlier layer is the F48 (2016-2022) — the 2026 car is the U11 generation (in the US since 2023), a different car; no F48 number is headlined here and every F48 figure below is labelled CARRIED context only, confirm by VIN before buying for a 2026 car. Grey rows are placeholders only.'
 }
 ], [15848,15849,16529,16530,22965,22966,23005,23006,23161]);
-RPF_REGISTER("g|1557", [
+RPF_REGISTER("g|1556", [
 {
 partId: 'hybrid-battery-fan', make: 'Hyundai', model: 'Palisade', engine: '2.5L Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Hybrid Battery Cooling Fan — 2026 Hyundai Palisade Hybrid (Number HELD)',
@@ -720,7 +720,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota primary source read this run prints a battery cooling fan number for the 2026 Crown Signia. The related intake FILTER is a verified service item in this catalog (inspected every 5,000 mi, cleaned every 20,000 mi) whose own number is also held — clean/check the filter before condemning a fan, and never borrow the Prius G92DH-series hardware. Fan number HELD by VIN. Grey rows are placeholders only.'
 }
 ], [17644,22014,22193,22314]);
-RPF_REGISTER("g|1595", [
+RPF_REGISTER("g|1594", [
 {
 partId: 'front-brake-rotors', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 GMC Yukon (13.5 x 1.2 in / 343 x 30.4 mm, Verified for 2026 in GMC Pressroom — Rotor Number HELD)',
@@ -742,7 +742,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>four-wheel disc with vented Duralife rotors, front 13.5 x 1.2 in (343 x 30.4 mm)</b> for the combined line — the sheet does not split rotor size by wheelbase. No GM rotor number was verified for 2026, so none is printed — confirm by VIN and measure the old disc. Sold each; replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [19113,21255]);
-RPF_REGISTER("g|1655", [
+RPF_REGISTER("g|1654", [
 {
 partId: 'ac-desiccant', make: 'GMC', model: 'Sierra 2500HD', y0: 2026, y1: 2026,
 title: 'A/C Desiccant — 2026 GMC Sierra 2500HD (Replace Every Seven Years, Verified for 2026 in the 2026 Manual\'s Schedule — Desiccant Number HELD)',
@@ -764,7 +764,7 @@ rows: [
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 manual\'s Additional Required Services schedule carries <b>Replace Air Conditioning Desiccant every seven years</b> (to help the longevity and efficient operation of the air conditioning system). The desiccant part number is not printed in the book and is HELD — it is serviced with receiver/drier work by VIN. Refrigerant type and charge stay on the underhood label (own entry). Grey rows.'
 }
 ], [19674,19838]);
-RPF_REGISTER("g|1723", [
+RPF_REGISTER("g|1722", [
 {
 partId: 'fuel-injector', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Fuel Injectors — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>Held honestly:</b> no injector number for the 2026 Atlas was verified in a primary source this run. The job quantity on this four-cylinder is a <b>set of 4</b> where injectors are replaced as a set; plan injector seals with the job, all by VIN. Grey rows are placeholders only.'
 }
 ], [20763,21003]);
-RPF_REGISTER("g|1761", [
+RPF_REGISTER("g|1760", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Toyota Tacoma 2.4L Turbo (Stabilizer Disconnect Trims Split — Verified on Toyota.com; Numbers HELD)',
@@ -898,7 +898,7 @@ rows: [
 companion: '<b>Held honestly:</b> no sway bar link part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> links are bought by position (front / rear) and VIN, not by year alone, and are normally replaced in axle pairs — match the link removed for length and stud orientation before ordering; a link listed for a gasoline Toyota or for the platform-mate Solterra is not this car\'s verified part. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22007,22055,22106,22180,22217,22256,22300,22334,22420,22456,25725]);
-RPF_REGISTER("g|1829", [
+RPF_REGISTER("g|1828", [
 {
 partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Rear Brake Pads — 2026 Chevrolet Blazer (Axle Set; Electric Parking Brake; 2026 Number HELD)',
@@ -930,7 +930,7 @@ rows: [
 companion: '<b>HELD honestly:</b> as on the front entry — held at the 2025 scope, held for 2026, confirm by VIN on the actual car. Rear calipers carry the electric parking brake: use the service procedure / scan tool before pushing pistons back, never force them. Job label <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [22820,22862,22897]);
-RPF_REGISTER("g|1898", [
+RPF_REGISTER("g|1897", [
 {
 partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Genesis G70 (3.3L T-GDI V6 / 3.3T — Number HELD For 2025 — Set Of 6, Order By VIN)',
@@ -952,259 +952,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; the gasoline engine headlined in this layer is a V6, and a single plug is never the job). This entry is scoped to the 2.9L V6 only, mirroring Batch 1173 and the live layer\'s engine-split plug entries; the live 2026 (972) layer holds the number too, so there is no 972 number to carry. The earlier-year pairing is named here only as do-not-carry context: <b>9A790560150, paired in the live layer with NGK 93560 / SILKGR9A7ES, Porsche schedule 30,000 miles / 4 years, 14 mm bi-hex thin-wall socket required</b>, verified in this catalog for the 971 V6 cars at 2017-2023. It is not asserted for 2025. <b>Fences:</b> the live layer\'s 4.0L V8 plug (NGK 96220, set of 8) belongs to the 971 V8 variants and is not carried here either — the 2025 GTS is a real 2025 car (see engine-specs), but no 2025 V8 plug source was read this run, so no V8 plug entry is built in this batch; and gap figures were not printed in the live layer (single-source), so none is printed here either. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24387,24418]);
-RPF_REGISTER("g|1950", [
-{
-partId: 'fog-light', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Fog Light — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Fog Light — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Fog Light — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Fog Light — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no fog lamp bulb or assembly number was verified for the 2000 truck in a primary Ford source read this run — the 2000 Owner Guide bulb chart (p.217, read first-hand this run) contains <b>no fog lamp line at all</b>, and fog lamps were an if-equipped option whose fitment varies by trim. Secondary sources conflict for this year (9145 vs 9006 claims), and a fog number read in a later-year Ford guide belongs to that year, not this one — none of it prints. Read the trade number off the bulb in the truck, or confirm by VIN/option in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'fog-light', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Fog Light - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted in the front bumper on this car; the lamp/bulb form and number were not verified in this build - a fog light is matched by side and by whether the fault is the bulb or the lamp assembly, then ordered by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Fog Light - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights are fitted on some trims and absent on others; whether the specific car carries them, and the lamp/bulb number, were not verified in this build - confirm the trim/hardware on the car first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Fog Light - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights are fitted on equipped trims as catalogued; whether the specific car is equipped and the lamp/bulb form were not verified in this build - confirm the hardware on the car before ordering, matched by side. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Fog Light - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights in the form this part type assumes are trim/option dependent on this car; whether this exact car is fitted, and the number, were not verified in this build - confirm fitment on the car (bumper apertures and switch) before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Fog Light - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights in the form this part type assumes are trim/option dependent on this car; whether this exact car is fitted, and the number, were not verified in this build - confirm fitment on the car (bumper apertures and switch) before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Fog Light - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether fog lights are fitted depends on this car\'s trim and was not verified in this build - confirm fog lights are present on the car before ordering bulbs or assemblies for them. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Fog Light - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted on equipped trims; whether this exact car carries them and their numbers were not verified in this build - confirm the trim equipment on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Fog Light - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a fog light form was not verified in this build - fog lights were an option on this car line, so confirm they are fitted on this car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Fog Light - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights on this car are equipment-dependent; whether this exact car carries them and their bulb / assembly number were not verified in this build - fitment is confirmed on the car (lamps present in the front fascia) before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Fog Light - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car carries separate fog lamps, and their form, were not verified in this build - fitment is confirmed on the car (bumper apertures and switch) before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Fog Light - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted on equipped trims; their numbers were not verified in this build - whether a given van is fog-light equipped is confirmed on the van before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Fog Light - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted on cars so equipped; their numbers were not verified in this build - whether the specific car carries fog lights is confirmed on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Fog Light - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lamps are fitted on equipped trims only (assembly and bulb forms differ); their numbers were not verified in this build - confirm the car is equipped and order by side/form from the actual car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Fog Light - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> front fog lights ARE fitted on most trims (lamp and bulb forms differ); their numbers were not verified in this build - a fog light is matched by side and form on the car, and a bulb-only fault is proven before an assembly is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Fog Light - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted only on the trims that carry them - a Camry without the fog-light option has no fog light to buy; no lamp or bulb form is printed here because the trim split was not verified in this build - the bumper on the actual car is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Fog Light - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted on many trims of this generation (and absent on the base forms - the bumper on the actual car is the referee); no bulb type or assembly number was verified in this build - a fog light is condemned on proven bulb/LED, lens or wiring evidence, by side, after its switch and relay are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Fog Light - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lamps ARE fitted on equipped forms only (not every trim carries them - the equipment on the actual car is the referee); no lamp or bulb number was verified in this build - a fog lamp is condemned on proven lens, bulb or wiring evidence by side, where one is fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Fog Light - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted on many forms in this range (fitment and lamp design follow the trim - not every form has them); no lamp or bulb number was verified in this build, so none is printed - the bumper / lamp on the actual truck is the referee. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Fog Light - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> front fog lamps ARE fitted on the forms in this range so equipped (trim-dependent); no lamp or bulb number was verified in this build, so none is printed - the trim on the actual truck is the referee, and an outage is proven at power, ground and switch before a lamp is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Fog Light - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted on many forms in this range (form follows trim / bumper); no number was verified in this build, so none is printed - the lamp fitted to the actual truck is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Fog Light - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights ARE fitted on many forms in this range (they are trim / package equipment, not universal - the bumper on the actual truck is the referee); no lamp number was verified in this build, so none is printed - a fog light fault is proven by power, ground and switch evidence before a lamp is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Fog Light - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lights are fitted on many trims in this range and absent on others - the trim fitted to the actual vehicle is the referee; no lamp number was verified in this build, so none is printed - a lamp is condemned on proven lens, housing or internal LED evidence after bulb (where serviceable), power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1849-1851). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Fog Light - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lamps ARE fitted on equipped trims in this range (not every truck carries them - fitment follows the trim and bumper fitted); no lamp or bulb number was verified in this build, so none is printed - a lamp is condemned on proven lens, housing or bulb evidence after power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matching this bulb size is the De’s Pick target for this entry - the LED pick leads once a verified tracked listing passes the best-value gate; the stock bulb stays listed below it. Hunt owed. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'fog-light', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Fog Light - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Fog Light - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> fog lamps ARE fitted on many forms in this range (base forms may have none - the bumper fitted to the actual vehicle is the referee); no lamp or bulb number was verified in this build, so none is printed. LED upgrade row owed as De’s Pick behind the best-value gate where a bulb form is fitted. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25936,26684,26875,27092,27314,27524,27745,27960,28165,28369,28585,28784,28987,29388,29521,29720,29926,30141,30362,30563,30759,30945,31010,31215,31529]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2094", [
 {
 partId: 'inverter-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Water Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

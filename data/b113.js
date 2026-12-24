@@ -1167,7 +1167,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b> on operation: OM46161U Specifications describe the 2026 RZ parking brake as a <b>switch-operated electric parking brake</b> — pushing the parking brake switch for 1 to 4 seconds turns it off and pulling it for 1 to 4 seconds turns it on, confirmed by the parking brake indicator, with the book directing the driver to confirm the yellow brake warning light does not illuminate. Rear pad service interacts with this system, which is why the book frames rear brake work as a dealer procedure. <b>Held:</b> no EPB actuator, switch or caliper-motor part number is published in the 2026 owner\'s literature read this run, so none is printed. Grey rows are placeholders only.'
 }
 ], [11450,11493,21656]);
-RPF_REGISTER("g|1250", [
+RPF_REGISTER("g|1249", [
 {
 partId: 'muffler', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Muffler — 2025 Hyundai Palisade',
@@ -1209,7 +1209,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage owner\'s manual (ownersmanual.kia.com, 24MY en_US), read first-hand this run, names the <b>muffler</b> in the Exhaust system maintenance item — visually inspect the exhaust pipes, <b>muffler</b> and hangers for cracks, deterioration or damage, and listen for exhaust gas leakage. <b>Carried, labelled:</b> the live 2025 Sportage entry records that the 2025 book prints no section drawing, tip/trim split or muffler number, and that 2023-2024 interchange is <b>NEEDS CONFIRMATION</b> — carried across and labelled. <b>Held honestly:</b> the muffler part number stays HELD for the 2024 car on the same basis. Hangers and gasket with the job. Grey rows are placeholders only.'
 }
 ], [13403,13707,13743,25567]);
-RPF_REGISTER("g|1383", [
+RPF_REGISTER("g|1382", [
 {
 partId: 'battery-charger', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: '12V Battery Charging — 2025 Volkswagen ID.4 (Voltage-Limited Charging; Charged With The HV Battery)',
@@ -1251,7 +1251,7 @@ rows: [
 companion: '2024 Venza Owner Manual p.486, read first-hand: 12-volt battery open voltage is <b>12.0 V or higher at 68 F (20 C)</b> (power switch OFF, high beams on for 30 seconds first); if lower, charge the battery. Charging rates: <b>quick charge 15 A max, slow charge 5 A max</b> — never exceed them. The live car-battery-12v entry carries the battery group at 2021-2024 scope. No charger part number is printed or sold here. Grey rows.'
 }
 ], [14618,14765,14813,14847]);
-RPF_REGISTER("g|1415", [
+RPF_REGISTER("g|1414", [
 {
 partId: 'thermostat', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Thermostat — 2025 Lexus GX 550 — HELD (No Lexus Number Or Opening Temperature Read This Run)',
@@ -1273,7 +1273,7 @@ rows: [
 companion: 'Held entry: no thermostat part number or opening-temperature rating was verified in a 2026 primary source this run, so none is printed. The coolant it works in is verified (Motorcraft Yellow VC-13DL-G, WSS-M97B57-A2 — see coolant entry). Match by VIN. Grey rows are placeholders only.'
 }
 ], [15084,21523]);
-RPF_REGISTER("g|1497", [
+RPF_REGISTER("g|1496", [
 {
 partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Mercedes-Benz E-Class (Replaced At Service B — Number HELD, Order by VIN)',
@@ -1305,7 +1305,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 cabin filter number, so none is printed — the same hold as the 2025 layer, which also recorded the filter as replaced at Service B (carried W214 service context, not a 2026 print read this run). Confirm the element count and number by VIN before ordering; the W213 two-location system (interior filter plus engine-compartment prefilter) is the old car\'s layout and is not assumed here. Grey rows are placeholders only.'
 }
 ], [15851,16532,22968]);
-RPF_REGISTER("g|1603", [
+RPF_REGISTER("g|1602", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (3.0L Duramax Turbo-Diesel — 305 hp / 495 lb-ft, Verified for 2026 in GMC Pressroom Specifications; Late Availability)',

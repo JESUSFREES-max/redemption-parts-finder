@@ -225,7 +225,7 @@ rows: [
 companion: 'Spec <b>carried</b> from the verified 2024–2025 Prologue layer: at every <b>12,000 km (7,500 mi)</b> tire rotation, <b>lubricate body components</b>; the 2025 manual\'s fluids table names <b>Key Lock Cylinders, Hood and Liftgate Hinges — Multi-Purpose Lubricant, Superlube</b>. This is hinges/latches/body hardware, <b>not</b> a chassis grease-zerk service and not suspension grease. Part number HELD in every year. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
 ], [10880,10935,21204]);
-RPF_REGISTER("g|1123", [
+RPF_REGISTER("g|1122", [
 {
 partId: 'spare-tire', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Compact Spare Tire — 2025 GMC Terrain (If Equipped; AWD Limits)',
@@ -297,7 +297,7 @@ rows: [
 companion: 'Disclosure: the spare rules here are <b>CARRIED</b> — they stand on this catalog\'s 2025 Encore GX verification (compact spare if equipped at <b>60 psi</b>, temporary use, <b>50 mph</b> limit, full-size tire fitted as soon as possible), and Buick Pressroom\'s 2026 sheet confirms the spare-if-equipped framing (the TPMS tire fill alert <b>excludes the spare tire, if equipped</b>) — carried, not re-verified page-by-page for 2026. Whether YOUR car carries a spare, and its size, are by equipment/label — <b>NEEDS CONFIRMATION</b> on the car, size HELD. Grey rows.'
 }
 ], [12249,12281,12984,13143,20469,20552,20637]);
-RPF_REGISTER("g|1251", [
+RPF_REGISTER("g|1250", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Exhaust Pipe / Mid-Pipe — 2025 Hyundai Palisade',
@@ -319,7 +319,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust pipe part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 manual (p.188, batch 1311 run) splits this truck by body length — 23.6 gal Base / 27.8 gal Expedition MAX tank — and exhaust sections split the same way; confirm body length and VIN, never quote one section size for both bodies. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13404,25674]);
-RPF_REGISTER("g|1295", [
+RPF_REGISTER("g|1294", [
 // Batch 773: Hyundai Tucson 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -354,7 +354,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> the 2024 Kia Sportage Owner Manual specifications chapter, read first-hand this run via its published transcription, lists <b>one gas engine — Smartstream G2.5 GDi, 2,497 cc (152.3 cu in), bore x stroke 88.5 x 101.5 mm, firing order 1-3-4-2, 4 cylinders inline</b>; the book prints the displacement as 2,497 (152.3) under a [cu in (cc)] heading — the unit labels are reversed in the book (the same quirk the live 2025 layer disclosed), values left as the car actually is. Same chapter: <b>wheelbase 108.5 in, GVW 4,674 lb FWD / 4,850 lb AWD</b>. EPA FuelEconomy.gov independently confirms the 2024 US gas car: 2.5 L, 4 cyl, Automatic (S8), Regular Gasoline (FWD 28/25/33 mpg, AWD 25/23/26). <b>Fence:</b> Hybrid/PHEV (1.6 T-GDi, separate book, inverter coolant) never sells here; global 2.0/1.6T/diesel cars are not US gas Sportages, and the 2017-2022 QL car (2.4L/2.0T) is a different generation. Engine code/output are not printed in the specifications table read this run and stay HELD. Tucson and 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13688,13722,25545]);
-RPF_REGISTER("g|1720", [
+RPF_REGISTER("g|1719", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifold — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20750,21012]);
-RPF_REGISTER("g|1997", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26137,26396,29619,29844,31003,31227]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2049", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> a battery charger / maintainer is a shop tool used on this truck, not a fitted part of it; no charger is catalogued as a vehicle part here - charger choice follows the 12V battery fitted, and the battery entry for this range is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26664,26893,27110,27332,27542,27755,27981,28184,28387,28601,28799,29003,29185,29376,29500,29735,29943,30160,30381,30578,30775,30962,31335,31547]);
-RPF_REGISTER("g|2103", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

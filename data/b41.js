@@ -554,7 +554,7 @@ rows: [
 companion: 'Manual pp.218-220: opener switch, cap holder on the door, turn <b>until you hear a click</b> — once released it turns slightly back; <b>do not use anything but a genuine Lexus fuel tank cap designed for your vehicle</b>. Not capless; number HELD, no universal cap. Grey rows.'
 }
 ], [11558,11607,11845]);
-RPF_REGISTER("g|1112", [
+RPF_REGISTER("g|1111", [
 {
 partId: 'starter', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Starter Motor — 2025 GMC Acadia (Stop/Start Car; Number HELD)',
@@ -796,7 +796,7 @@ rows: [
 companion: '<b>Held honestly:</b> the starter motor differs by engine form on this range (2.4L, 1.5L turbo, and hybrid starting arrangements differ - the hybrid starts the engine from the hybrid system, so confirm by VIN what the fitted car actually uses); a starter is condemned on a bench or in-car test showing a dead solenoid, worn brushes, or a dragging armature after battery, cables, and grounds are proven - never on a no-crank alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [12155,20684,25536,25844,26296,26789,27058,27294,27504,27725,27937,28107,28309,28562,28701,28903,29309,29852,30053,30273,30678,31271,31440,31754]);
-RPF_REGISTER("g|1258", [
+RPF_REGISTER("g|1257", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
 title: 'Valve Cover Gasket — 2025 Nissan Rogue KR15DDT (Valve Clearance Only If Noise Increases)',
@@ -848,7 +848,7 @@ rows: [
 companion: '<b>Held honestly:</b> no gasket or seal number for the 2026 truck was verified this run — the same hold as the live 2025 entry. The 2026 book verifies automatic valve clearance adjustment on this engine — service the cover seals as a set with the job, including the plug-tube seals the set carries. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13490,13593,13623,17197,17851]);
-RPF_REGISTER("g|1322", [
+RPF_REGISTER("g|1321", [
 {
 partId: 'ignition-coils', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Subaru Crosstrek 2.5L (Set Of 4)',
@@ -880,7 +880,7 @@ rows: [
 companion: 'Plugs p.762: <b>NGK DILZKAR7G11Y</b> for CVT models (live spark-plug entry); fuse table p.750 lists <b>IG COIL 15 A</b> and INJ 15 A on the CVT column. Coil design, boots and cylinder-position sameness are not printed; boots/seals belong in the job audit. <b>Trap:</b> ILZKAR8J8SY on the same page is the manual/Type R plug, and the Si 1.5T is a different engine in a different book — neither plug nor coil transfers on a Civic badge. Grey rows. Grey rows.'
 }
 ], [13903,13937,13971]);
-RPF_REGISTER("g|1657", [
+RPF_REGISTER("g|1656", [
 {
 partId: 'engine-oil', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Ford F-250 Super Duty (Gas SAE 5W-30 WSS-M2C971-A1, 8.0 qt — SPEC CHANGED for 2026; Diesel SAE 10W-30 WSS-M2C171-F1, 15.0 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -902,7 +902,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Engine Oil Capacity and Specification sections (printed pp.455-461), engine-stated: <b>6.8L and 7.3L gas each 8.0 qt (7.57 L) with filter, Motorcraft SAE 5W-30, specification WSS-M2C971-A1</b> (XO-5W30-Q1SP/Q1FS), extreme-cold alternative SAE 0W-30 WSS-M2C973-A1. <b>2026 CHANGE: the gas specification code moved from WSS-M2C961-A1 (2023-2025 books) to WSS-M2C971-A1 — do not carry the old code forward.</b> <b>6.7L diesel (standard and High-Output): 15.0 qt (14.2 L) with filter, SAE 10W-30 WSS-M2C171-F1</b> (XO-10W30-QSDF); biodiesel B20 alternatives SAE 5W-40 full synthetic or SAE 15W-40, severe-duty SAE 5W-40, extreme-cold SAE 0W-40 — all to WSS-M2C171-F1. Gas oil and diesel oil are different products to different specifications — never cross them. No supplemental additives. Grey rows.'
 }
 ], [19683,19725]);
-RPF_REGISTER("g|1701", [
+RPF_REGISTER("g|1700", [
 {
 partId: 'brake-fluid', make: 'Buick', model: 'Envision', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Buick Envision (DOT 4, Replace Every Five Years — Verified for 2026)',
@@ -944,7 +944,7 @@ rows: [
 companion: 'Verified for 2023 from the genuine 2023 Malibu Owner Manual fluids table read first-hand this run: <b>Hydraulic Brake System: DOT 4 Hydraulic Brake Fluid</b>, with brake fluid replacement <b>every five years</b> in the Owner Checks and Services schedule. This entry carries NO engine field, matching the live Malibu layers. <b>The DOT trap, now partly settled:</b> the live catalog\'s 2013–2015 and 2016–2020 Malibu entries are DOT 3 per their own books, and the live 2024 layer is DOT 4 with its changeover year unestablished — the 2023 book read this run is DOT 4, so the changeover is no later than 2023; the 2021–2022 books remain unread here, so no exact changeover year is claimed. The 2023 book prints no GM bottle number, so none is headlined. Never DOT 5 silicone. The job quantity label is <b>each bottle</b>. Grey rows — hunts owed.'
 }
 ], [20493,20541,20627,24530]);
-RPF_REGISTER("g|1760", [
+RPF_REGISTER("g|1759", [
 {
 partId: 'rear-shock-absorber', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Toyota Tacoma 2.4L Turbo (Multi-Link Coil Rear on Double Cab — Verified on Toyota.com; Numbers HELD)',
@@ -986,7 +986,7 @@ rows: [
 companion: 'Kia Media 2026 K4 Hatchback Specifications (read first-hand this run): <b>rear suspension splits by trim — Coupled Torsion Beam Axle on EX hatchback, multi-link on GT-Line and GT-Line Turbo — with hydraulic twin-tube gas shock absorbers</b>; Kia.com sedan material shows the same split (base coupled torsion bar, GT-Line multi-link). A torsion-beam car and a multi-link car do not share rear damper assumptions: numbers HELD by trim/VIN. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22006,22054,22105,22252]);
-RPF_REGISTER("g|1803", [
+RPF_REGISTER("g|1802", [
 {
 partId: 'side-mirror', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Hyundai Ioniq 6 N (Number HELD)',
@@ -1008,7 +1008,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a mirror part number or a full mirror equipment split for the 2026 car, so none is claimed. Mirrors on a car with standard blind-spot and camera driver-assistance systems (bmwusa.com lists Active Blind Spot Detection as standard 2026 equipment) can carry indicators/cameras beyond the glass — buy the assembly by side and VIN, never glass-only by shape. Grey rows are placeholders only.'
 }
 ], [22470,22635]);
-RPF_REGISTER("g|1884", [
+RPF_REGISTER("g|1883", [
 {
 partId: 'coolant-antifreeze', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant — 2026 MINI Countryman SE ALL4 (Type + Capacity HELD For 2026 — Level Checked At CBS)',
@@ -1030,7 +1030,7 @@ rows: [
 companion: 'HELD honestly for 2026 — type and capacity are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the i4 Owner\'s Manual\'s Operating materials wording: \' <b>The cooling system is maintenance-free. Have coolant topped up by an authorized service center</b> or another qualified service center or repair shop\', with a <b>Check Control message displayed when the coolant level is low</b> — and that no BMW owner\'s source publishes the coolant chemistry or a system capacity for the i4. No 2026 primary source read this run publishes either. (For the shop\'s reference only, the live layer also records a BMW service bulletin for a G26 i4 drive-unit replacement listing HT-12 antifreeze among its bulk materials — recorded there as a research note; it is not an owner-facing spec and no capacity comes with it, so it is not promoted here.) If the level is low, that is a service-center top-up, not a guess-a-jug fill. Grey rows are placeholders only.'
 }
 ], [23630,23966]);
-RPF_REGISTER("g|1904", [
+RPF_REGISTER("g|1903", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2024, y1: 2024,
 title: 'Oil Filter — 2024 Mercedes-Benz E-Class (Cartridge, Each, By Engine/VIN) — HELD',
@@ -1062,7 +1062,7 @@ rows: [
 companion: 'HELD honestly for 2024: no primary source read this run prints a 2024 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24495,24645,24665]);
-RPF_REGISTER("g|2082", [
+RPF_REGISTER("g|2076", [
 {
 partId: 'oxygen-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Oxygen (O2) Sensor (general view) - 2018-2024 Toyota Camry (HELD)',
