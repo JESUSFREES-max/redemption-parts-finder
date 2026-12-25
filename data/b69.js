@@ -406,7 +406,7 @@ rows: [
 companion: '<b>Routing verified for 2026, number held:</b> the genuine 2026 manual\'s Engine Drive Belt Routing pages (pp.378-379) print <b>6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> routings — check which fitment YOUR truck has before ordering, because the belts differ. No belt part number is printed in the 2026 book, so none is headlined. The Duramax runs a different two-belt arrangement (own entry). Grey rows.'
 }
 ], [19668,19823]);
-RPF_REGISTER("g|1830", [
+RPF_REGISTER("g|1829", [
 {
 partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Chevrolet Blazer (2026 Size and Number HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 rear blade size or number was primary-verified this run. <b>Body-style trap:</b> the E-Class sedan has no rear wiper — a rear blade belongs to the wagon cars (the E 450 4MATIC All-Terrain and, new for 2026 in EPA listings, the AMG E 53 wagon) only; a sedan listing for a rear blade is wrong. Match the blade coming off the car or confirm by VIN. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22836,22882,23004]);
-RPF_REGISTER("g|1991", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'transmission-dipstick', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Transmission Dipstick — 2013 Hyundai Elantra (6-Speed Automatic)',

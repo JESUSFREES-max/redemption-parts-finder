@@ -764,7 +764,7 @@ rows: [
 companion: 'Lamp structure <b>verified for 2026</b> in the genuine 2026 manual\'s lighting chapter (pp.300-303): the <b>base headlight assembly has serviceable turn signal, low-beam and high-beam bulbs</b> (owner replacement procedure printed); <b>midlevel headlight and uplevel turn signal replacement are dealer service</b>; the <b>uplevel taillights, turn signals, stoplights and back-up lights are LEDs</b> (dealer replacement), while the base taillight assembly has serviceable bulbs; and the book warns <b>do not replace incandescent bulbs with aftermarket LED replacement bulbs</b>. The 2026 book prints <b>no bulb part numbers</b>, so none are headlined — match the bulb coming out and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19629,19797]);
-RPF_REGISTER("g|1720", [
+RPF_REGISTER("g|1719", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Upstream Oxygen Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota catalog line pinning an upstream sensor number to the 2026 Tacoma was verified this run. Upstream and downstream sensors are different parts on this truck and are never swapped by connector similarity; confirm position and number from the old sensor\'s label or by VIN. Other T24A applications\' sensors are <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [20757,22036]);
-RPF_REGISTER("g|1861", [
+RPF_REGISTER("g|1860", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 BMW 7 Series (LC-18 / HT-12 Green, 83192468442 CARRIED From The Live 2025 Layer — See Companion)',
@@ -808,7 +808,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a coolant spec or canister number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records from the 2025 Owner\'s Manual (p.369) — <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b>, level just below the max mark in the reservoir filler neck, checked cold — with the green HT-12 canister <b>83192468442</b> standing on earlier X6-by-name verification in that layer. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. Total system capacity was printed in neither layer and stays HELD. Confirm the colour in your reservoir before any fill. Grey rows.'
 }
 ], [23279,23356]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Engine Oil Dipstick — 2016 Honda CR-V (2.4L K24W9)',
@@ -830,7 +830,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (Honda DreamShop catalog number). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [26383,27198]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2085", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -862,7 +862,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front control arms on this car are covered in the front-control-arm entry - order from that entry. This general view exists so the arm is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29673,29898,30099]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'rear-transaxle-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Rear Transaxle / e-Motor Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -884,7 +884,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is a conventional front-engine truck with a separate rear differential - there is no rear transaxle or e-motor fitted on this range, so there is no rear transaxle / e-motor fluid to buy; the rear axle uses rear differential fluid, listed under its own entry. Confirm by VIN before ordering.'
 }
 ], [31176,31362]);
-RPF_REGISTER("g|2141", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'hood-hinges', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Hinges - 2017-2022 Honda CR-V (HELD)',
@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Held honestly:</b> hood hinges split by side; a hood that sits crooked is the hinge and the latch alignment proven together. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31724,31961,32069,32177,32279,32381,32483,32585,32687,32789,32891,32993,33096,33205,33313]);
-RPF_REGISTER("g|2173", [
+RPF_REGISTER("g|2172", [
 {
 partId: 'seat-belt-buckle', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Seat Belt Buckle - 2017-2022 Honda CR-V (HELD)',

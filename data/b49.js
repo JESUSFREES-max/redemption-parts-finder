@@ -896,7 +896,7 @@ rows: [
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
 ], [19704,19746,19914]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2020", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -919,7 +919,7 @@ rows: [
 companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26448,27530]);
-RPF_REGISTER("g|2247", [
+RPF_REGISTER("g|2246", [
 {
 partId: 'tpms-sensor', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'TPMS Sensor — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',

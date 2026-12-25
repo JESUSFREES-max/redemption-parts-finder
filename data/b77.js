@@ -658,7 +658,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in Ford Media\'s 2026 Technical Specifications: <b>TorqShift-G 10-speed (10R100)</b> behind the 6.8L and 7.3L gas V8s (ratios 4.70 / 2.99 / 2.15 / 1.77 / 1.52 / 1.28 / 1.00 / 0.85 / 0.69 / 0.64, reverse 4.87, oil capacity 13.2 qt) and <b>Heavy-Duty TorqShift 10-speed (10R140)</b> behind the 7.3L gas and both 6.7L diesels (4.62 / 2.92 / 2.13 / 1.77 / 1.52 / 1.28 / 1.00 / 0.85 / 0.69 / 0.63, reverse 4.70, oil capacity 18.1 qt, SAE 10-bolt PTO opening). <b>The 7.3L is the swing engine — it pairs with EITHER gearbox, so identify the transmission before ordering any transmission part (see the transmission-filter entry).</b> Assembly numbers are held — a complete transmission is priced by VIN and gearbox code. Grey rows.'
 }
 ], [19703,19745]);
-RPF_REGISTER("g|1745", [
+RPF_REGISTER("g|1744", [
 {
 partId: 'shock-absorber', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Shock Absorbers / Struts — 2026 Kia EV9 — HELD (No Numbers Verified for 2026)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no shock or strut number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Dampers are trim- and drivetrain-sensitive on a heavy EV; confirm by VIN and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [21069,21240]);
-RPF_REGISTER("g|1856", [
+RPF_REGISTER("g|1855", [
 {
 partId: 'tire', make: 'Porsche', model: 'Macan', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Tires — 2026 Porsche Macan / Macan T (2.0L — 2026 Sizes HELD, See Companion)',
@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23106,23107,23249]);
-RPF_REGISTER("g|2186", [
+RPF_REGISTER("g|2185", [
 {
 partId: 'airbag-module', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Airbag Module - 2017-2022 Honda CR-V (HELD)',

@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed or gap for the 2026 B58 cars, so neither is printed — the same hold as the 2025 layer, which refused to carry the pre-LCI B58 plug across generations or models. Job quantity <b>set of 6</b>; this entry serves both B58 cars. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [15859,15860,16539,21977,22976,22977,23016]);
-RPF_REGISTER("g|1728", [
+RPF_REGISTER("g|1727", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Valve Cover Gaskets — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -614,7 +614,7 @@ rows: [
 companion: '<b>Held honestly:</b> no valve cover gasket number for either bank of the 2026 Expedition\'s V6 was verified this run. The job quantity is a <b>pair — one gasket per bank</b> — plus plug-tube seals where fitted, all by VIN; a seal audit is owed with the job. Grey rows are placeholders only.'
 }
 ], [20882,20921]);
-RPF_REGISTER("g|1729", [
+RPF_REGISTER("g|1728", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Turbochargers — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -636,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
 ], [20884,20923]);
-RPF_REGISTER("g|1960", [
+RPF_REGISTER("g|1959", [
 {
 partId: 'oil-pan-sealant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Sealant — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -888,7 +888,7 @@ rows: [
 companion: 'Discovery only: Toyota FIPG 00295-00103 is the sealant cited in 5VZ reseal procedures (valve cover corners, pan and chain cover joints; a second FIPG variant 00295-00105 also appears in secondary lists - the two are NOT the same product and the split was not primary-verified in this pass). Held until the correct FIPG number per application is read in a Toyota source. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26004,26646,26785,26982,27204,27421,27643,27857,28069,28329,28497,28700,28899,29108,29302,29636,30273,30506,30687,30887,31103,31242,31441,31666,33446]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Crankshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -920,7 +920,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the crankshaft position sensor on this car is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29471,29625,30042]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Camshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',

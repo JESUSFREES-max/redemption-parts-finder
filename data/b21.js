@@ -804,7 +804,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Engine Oil section (pp.46-48) specifies <b>SAE 15W-40</b> (SAE 5W-40 may be used to improve cold starting below freezing), its Recommended Fluids table (p.61) requires <b>engine oils with the letters CJ-4 or CK-4</b>, and its Capacities table (p.64) prints <b>Engine Oil with Filter 9.5 L / 10.0 qt</b>. Change on the Oil Life System, at least once a year. <b>Traps:</b> the gasoline L8T takes dexos1 5W-30 — a different oil entirely; dexosD is the 3.0L Duramax\'s specification, not this 6.6L\'s. Grey rows.'
 }
 ], [19647,19825]);
-RPF_REGISTER("g|1842", [
+RPF_REGISTER("g|1841", [
 {
 partId: 'wiper-blades', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22880,22943,22963]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2026", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

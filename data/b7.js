@@ -578,7 +578,7 @@ rows: [
 companion: '<b>Held honestly:</b> no alternator output, mounting or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. Context verified for 2026: the engine has automatic stop/start (Chevrolet pressroom) and the 2026 manual prints the LSD belt routing at p.291, so charging demand is stop/start duty — diagnose battery (AGM, own entry), cables and grounds before condemning the alternator, and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17235,17938]);
-RPF_REGISTER("g|1746", [
+RPF_REGISTER("g|1745", [
 {
 partId: 'rear-shock-absorber', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Kia EV9 — HELD (No Numbers Verified for 2026)',
@@ -600,7 +600,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Confirm by VIN/trim and replace in pairs. Grey rows are placeholders only.'
 }
 ], [21070,21241]);
-RPF_REGISTER("g|1808", [
+RPF_REGISTER("g|1807", [
 {
 partId: 'wiper-blades', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Ford Mustang Mach-E (Rain-sensing; sizes HELD for 2026)',
@@ -642,7 +642,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 wiper blade lengths or numbers, and the live 2025 entries hold their lengths too (front pair and rear blade are separate entries at 2025 scope). Match the blades fitted to the car rather than borrowing a G01 size — the G45 glass and arms are a new generation. Grey rows are placeholders only.'
 }
 ], [22521,22561,22601,22643]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1839", [
 {
 partId: 'key-fob-battery', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Audi Q3 (2026 Cell Type HELD)',
@@ -664,7 +664,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 key battery type, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer records that Audi printed no CR number for the 8V key either — read the cell fitted in the actual key before buying a replacement. Grey rows are placeholders only.'
 }
 ], [22865,23203]);
-RPF_REGISTER("g|1858", [
+RPF_REGISTER("g|1857", [
 {
 partId: 'cabin-air-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Lexus NX 350 (Number HELD For 2026, See Companion)',
@@ -736,7 +736,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971819429</b> (later forms 971819429B / 976819429 / 9A7819429) is verified in this catalog for the 971 at 2017-2024, with MANN-FILTER FP 32 007 (FreciousPlus) recorded there as the maker cross for the biofunctional carbon element. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s cabin filter (97057362300, MANN CUK 22 005) is a different size and does not fit the 971. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23129,23231,23248,23590,24273,24313,24323]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2134", [
 {
 partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Light Bulbs - 2017-2022 Honda CR-V (HELD)',
@@ -878,7 +878,7 @@ rows: [
 companion: '<b>Held honestly:</b> interior bulbs split by position (dome, map, trunk) and base form. LED upgrade is the house pick for this slot once a verified listing in the correct base is gated - the LED row leads when stocked, the stock bulb stays listed below it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31718,32067,32171,32273,32374,32476,32579,32681,32783,32885,32987,33090,33199,33307]);
-RPF_REGISTER("g|2194", [
+RPF_REGISTER("g|2193", [
 // Batch1931 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {

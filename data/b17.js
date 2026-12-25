@@ -533,7 +533,7 @@ rows: [
 companion: 'Service <b>verified for 2026, number held</b>: the 2026 manual\'s Owner Checks (p.290) order <b>Air Conditioning Desiccant replacement every seven years</b> — the system requires it for longevity and efficient operation, and the book calls the service complex (dealer). The headlamp-fogging desiccant mentioned elsewhere in the book is a DIFFERENT part — do not merge them. No desiccant number was printed in a 2026 source read this run. Grey rows are placeholders only.'
 }
 ], [20562,20579,20647]);
-RPF_REGISTER("g|1795", [
+RPF_REGISTER("g|1794", [
 {
 partId: 'blower-motor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Genesis GV70 (Number HELD)',
@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22392,22439]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -785,9 +785,29 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Alternator — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Amperage/RPO splits (105A/130A/145A era) require a GM Parts Catalog pull by RPO/VIN. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 1999, y1: 2006,
+title: 'Alternator — 1999–2006 Chevrolet Silverado 3500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Amperage/RPO splits (105A/130A/145A era) require a GM Parts Catalog pull by RPO/VIN. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26165,26316,26824,27093,27334,27544,27770,27982,28152,28359,28617,28864,28958,29369,29687,29912,30113,30333,30738,31331,31500,31819,33856]);
-RPF_REGISTER("g|2188", [
+], [26165,26316,26824,27093,27334,27544,27770,27982,28152,28359,28617,28864,28958,29369,29687,29912,30113,30333,30738,31331,31500,31819,33856,33944,33965]);
+RPF_REGISTER("g|2187", [
 {
 partId: 'shift-knob', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Shift Knob - 2017-2022 Honda CR-V (HELD)',

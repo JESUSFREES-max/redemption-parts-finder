@@ -1216,7 +1216,7 @@ rows: [
 companion: 'Type <b>verified for 2026, number held</b>: GMC Pressroom\'s 2026 Yukon specifications (read first-hand this run) list the steering type as <b>electric power-assisted rack-and-pinion</b> — there is no hydraulic pump, reservoir or fluid (live power-steering-fluid entry). Rack, motor, tie-rod and boot numbers are HELD — confirm by VIN, and expect a steering learn/calibration procedure after replacement per GM service information (procedure HELD). Grey rows are placeholders only.'
 }
 ], [20575,20823]);
-RPF_REGISTER("g|1873", [
+RPF_REGISTER("g|1872", [
 {
 partId: 'oil-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Mazda MX-5 Miata 2.0L (Number HELD For 2026, Order By VIN)',
@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23415,23425,23455,23465,23525,24330]);
-RPF_REGISTER("g|1971", [
+RPF_REGISTER("g|1970", [
 {
 partId: 'pump-mounting-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Water Pump Mounting Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1520,7 +1520,7 @@ rows: [
 companion: '<b>Held honestly:</b> the water pump mounting gasket form differs by engine on this range; it is a single-use seal - replace it whenever the pump is removed, and never reuse a compressed gasket to chase a coolant leak. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26019,26602,26794,27011,27233,27541,27672,27886,28098,28290,28525,28728,29134,29345,29757,29883,30083,30303,30531,30911,31125,31259,31470,31860]);
-RPF_REGISTER("g|2201", [
+RPF_REGISTER("g|2200", [
 {
 partId: 'trunk-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Trunk / Liftgate / Tailgate Weatherstrip - 2017-2022 Honda CR-V (HELD)',

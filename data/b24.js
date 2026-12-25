@@ -822,7 +822,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>available High-Output 6.7L Cummins Turbo Diesel at 430 maximum horsepower and 1,075 lb-ft</b>, with <b>maximum diesel towing 36,610 lb and maximum diesel payload 6,050 lb, properly equipped</b> — the towing figure no other Ram reaches. The genuine 2026 Owner\'s Manual (E5) carries full 6.7L diesel sections — fuel and biodiesel rules (pp.347-348), fluids (pp.350-351), capacities (p.354) and its own diesel Maintenance Plan (pp.291-293) — <b>the HD book integrates the diesel; no separate Cummins supplement was needed or used</b>. The HO is the only diesel in the 2026 3500 material read — the lower-output chassis-cab diesel tune is a different truck and is never scoped here. Grey rows.'
 }
 ], [19521,19563]);
-RPF_REGISTER("g|1915", [
+RPF_REGISTER("g|1914", [
 {
 partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -844,7 +844,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [25212,25250]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1949", [
 {
 partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod Inner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -886,7 +886,7 @@ rows: [
 companion: 'Inner tie rod (rack end) PNC 45503; Moog EV433 is the catalog cross in the Moog 6-lug package deal (2x EV433, 4WD 1995-2004 / PreRunner 1998-2004). Toyota lead 45503-39075 family appears in steering-gear cross lists (44250-04010 gear cross mentions 45503-39065/39066/39085 variants by year) — exact year number HELD. Count threads / mark the outer end position before removal, then align. Worn inners show as play at 3-and-9 with the boot pulled back. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25935,26154,29901,33536]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1108,7 +1108,7 @@ rows: [
 companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms in this range (full-size spare under the bed on most forms); no spare size was verified first-hand in this build, so none is printed - fitment and size follow the form fitted, and the spare on the actual truck is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26701,26944,27161,27379,27589,27807,28033,28245,28453,28662,28858,29575,29807,30016,30236,30457,30649,30849,31035,31201,31402,31623]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1342,7 +1342,7 @@ rows: [
 companion: 'Discovery only: GMT800 headlight applications split by year/trim (sealed-beam vs composite) - the LED-everything pick is owed once the verified bulb size for the exact year is read in a primary source; no LED row is printed until then. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26906,27123,27350,27560,27786,28001,28206,28417,28636,28835,29038,29776,29982,30197,30418,30619,30815,31001,31149,31272,31585,31898,33859]);
-RPF_REGISTER("g|2193", [
+RPF_REGISTER("g|2192", [
 {
 partId: 'mud-guards', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Mud Guards / Splash Guards - 2017-2022 Honda CR-V (HELD)',
@@ -1494,3 +1494,45 @@ rows: [
 companion: '<b>Held honestly:</b> mud guards are a fitted accessory set split by front vs rear position; guards are matched to the sedan body form. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31778,32021,32130,32232,32334,32433,32538,32640,32742,32844,32943,33049,33151,33260,33368]);
+RPF_REGISTER("g|2251", [
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2002,
+title: 'Oil Filter — 2001–2002 Chevrolet Silverado 2500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF454',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2001 manual p.6-83 / 2002 p.6-90: PF454 for VIN G (8.1L V8 GAS). Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2003, y1: 2006,
+title: 'Oil Filter — 2003–2006 Chevrolet Silverado 2500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF454',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'PF454 for VIN G (8.1L V8 GAS) verified in every GM manual that lists VIN G, 2001-2006 (2004: GM 89028862; 2005-2006: GM 25324052). Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2002,
+title: 'Oil Filter — 2001–2002 Chevrolet Silverado 3500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF454',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2001 manual p.6-83 / 2002 p.6-90: PF454 for VIN G (8.1L V8 GAS). Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '8.1L V8 GAS', y0: 2003, y1: 2006,
+title: 'Oil Filter — 2003–2006 Chevrolet Silverado 3500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF454',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'PF454 for VIN G (8.1L V8 GAS) verified in every GM manual that lists VIN G, 2001-2006 (2004: GM 89028862; 2005-2006: GM 25324052). Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+}
+], [33908,33909,33911,33912]);

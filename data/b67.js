@@ -472,7 +472,7 @@ rows: [
 companion: '2025 XC60 Plug-in Hybrid User Manual, printed p.369, read first-hand this run: <b>there is a separate container in the engine compartment for the traction battery cooling system, and refilling the traction battery cooling fluid should only be done by authorised technicians</b>; section 13.6.1.2 describes the system actively regulating battery temperature while parked, charging or driving. <b>Held honestly:</b> the book prints no fluid type or capacity for this circuit, so neither is guessed and it is NOT assumed to be the engine coolant — workshop service only. T8 cars only; the mild cars have no such circuit. Grey rows are placeholders only.'
 }
 ], [15368,15549]);
-RPF_REGISTER("g|1731", [
+RPF_REGISTER("g|1730", [
 {
 partId: 'oxygen-sensor', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Oxygen Sensors — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -494,7 +494,7 @@ rows: [
 companion: '<b>Held honestly:</b> no sensor number for any position on the 2026 Expedition was verified this run. Upstream air-fuel and downstream oxygen sensors are different parts — order by bank and position, confirmed by VIN. Grey rows are placeholders only.'
 }
 ], [20889,20928]);
-RPF_REGISTER("g|1774", [
+RPF_REGISTER("g|1773", [
 {
 partId: 'brake-booster', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Booster — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -516,7 +516,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a booster type or number. Brake actuation on this dual-motor EV is integrated with the regenerative/ABS system — never substitute a vacuum booster from a gas Cadillac. HELD by VIN. Grey rows.'
 }
 ], [22054,22329]);
-RPF_REGISTER("g|1930", [
+RPF_REGISTER("g|1929", [
 {
 partId: 'fuel-injector', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Fuel Injector — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -538,7 +538,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25792,25810]);
-RPF_REGISTER("g|1996", [
+RPF_REGISTER("g|1995", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -610,7 +610,7 @@ rows: [
 companion: 'Held: EPC shows NO separate hose seal — radiator hoses seal on the nipples and are secured by clips 90467-37005 (05/1997 onward; 90467-37002 earlier), verified in ToyoDIY EPC. A standalone \'hose seal\' part does not appear; held rather than not-equipped because the sealing function is by clamp, and a dedicated seal search in the full EPC was not completed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26146,26411,29884,30914,31262,32048,33507]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Dipstick — 2016 Honda CR-V (2.4L K24W9)',
@@ -642,7 +642,7 @@ rows: [
 companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
 }
 ], [26384,27199,31662]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -714,7 +714,7 @@ rows: [
 companion: '<b>Held honestly:</b> a high-voltage hybrid traction battery pack of the hybrid-car form is NOT fitted in this range; eTorque forms carry a small 48V battery module for the belt starter-generator system only - no number for either was verified in this build, so none is printed. The system fitted to the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26692,29243,29434,29793,30218,30439,30833]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -806,7 +806,7 @@ rows: [
 companion: '<b>Held honestly:</b> the liftgate splits by power vs manual form and by rear-camera/window form fitted; the struts and latch are counted with the job. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31740,32086,32194,32296,32398,32500,32602,32806,33222]);
-RPF_REGISTER("g|2219", [
+RPF_REGISTER("g|2218", [
 {
 partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Parking Brake Cable - 2010-2015 Toyota Prius (HELD)',
@@ -938,7 +938,7 @@ rows: [
 companion: 'System is cables only (no actuator): front cable PNC 46410 + two rear cables PNC 46420/46430 to each rear drum; lengths split by cab (Regular/XtraCab/Double Cab) and bed. PartSouq Tacoma diagram confirms rear parking-brake shoe levers 47611-35040 RH / 47612-35040 LH (RZN161/171, VZN170, from 2000-09). Specific cable numbers are cab-specific and were not read per-cab on a primary page — HELD at system level. Seized rear cables are the common cause of dragging rear drums on this truck. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31941,32053,32159,32261,32465,32669,32771,32873,32975,33079,33184,33292,33510]);
-RPF_REGISTER("g|2236", [
+RPF_REGISTER("g|2235", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',

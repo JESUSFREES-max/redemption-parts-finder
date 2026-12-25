@@ -800,7 +800,7 @@ rows: [
 companion: '<b>Verified for 2026</b>: the genuine 2026 Duramax supplement\'s DEF section (p.15) states <b>the blue DEF cap is behind the fuel/DEF door</b> and warns <b>do not remove the fuel and DEF caps at the same time</b> — the diesel truck HAS caps, and putting DEF in the fuel tank or diesel in the DEF tank is a costly error the shared door invites. <b>Split against the gasoline truck:</b> the L8T pickup is capless (own entry); chassis-cab and box-delete diesel trucks follow the supplement together with the manual\'s chassis-cab filling section. Cap numbers HELD by VIN. Grey rows.'
 }
 ], [19659,19833]);
-RPF_REGISTER("g|1822", [
+RPF_REGISTER("g|1821", [
 {
 partId: 'radiator', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 Volvo XC40 B4 / B5 — HELD (No Primary Number Verified)',
@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22755,22804]);
-RPF_REGISTER("g|2031", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -884,7 +884,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric inverter water pump IS fitted on the 2020-2022 Hybrid forms only in this range; the gasoline forms have no inverter and no such pump; no pump number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26528,29334,29649,30067,30287,31680]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry: the headline specifications of each engine on this range (2.4L 2017-2019 LX, 1.5L turbo, 2.0L hybrid system) are read from the Honda owner\'s manual Specifications section for the exact engine fitted - no specification figure is printed on this entry until that manual page for the engine fitted is the one being read, because figures differ by engine and a figure for the wrong engine is worse than none. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26676,26884,27038,27260,27469,27714,27927,28397,28580,28798,29001,29405,29593,29964,30175,30396,30796,31184,31374,31562,31912]);
-RPF_REGISTER("g|2131", [
+RPF_REGISTER("g|2130", [
 {
 partId: 'ac-expansion-valve', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'A/C Expansion Valve / Orifice Tube - 2017-2022 Honda CR-V (HELD)',
@@ -1238,7 +1238,7 @@ rows: [
 companion: '<b>Held honestly:</b> this system meters refrigerant with an expansion valve at the evaporator - the valve form is matched to the system fitted; a starved evaporator is the valve, the charge and the drier proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31713,32062,32174,32276,32377,32479,32582,32684,32786,32888,32990,33093,33202,33310]);
-RPF_REGISTER("g|2208", [
+RPF_REGISTER("g|2207", [
 {
 partId: 'sunshade', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Sunshade - 2017-2022 Honda CR-V (HELD)',

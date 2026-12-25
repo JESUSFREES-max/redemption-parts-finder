@@ -681,7 +681,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: BOTH chassis tables of the genuine 2026 manual (6.4L p.352, 6.7L p.353) recommend <b>Mopar DOT 3 SAE J1703</b> for the brake master cylinder, so this entry is unscoped, following the live 2025 convention. Not DOT 4 and not DOT 5. Bottle number is this catalog\'s older HD line and is not headlined at 2026 scope. Grey rows.'
 }
 ], [19537,19579]);
-RPF_REGISTER("g|1793", [
+RPF_REGISTER("g|1792", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake Actuators — 2026 Genesis GV70 (Number HELD)',
@@ -703,7 +703,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an EPB actuator number for the 2026 N car. Rear brake service on this car is done in the EPB service mode for the actual car — never force a piston back. Actuator numbers HELD by side and VIN; a standard-car actuator is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [22380,22458]);
-RPF_REGISTER("g|1852", [
+RPF_REGISTER("g|1851", [
 {
 partId: 'brake-fluid', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 BMW 5 Series (2026 Grade HELD — See Companion)',
@@ -725,7 +725,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 brake-fluid grade or bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records <b>DOT 4 LV (low-viscosity DOT 4, ISO 4925 Class 6), bottle BMW 83132405977</b> at BMW-product level — carried only; confirm by VIN before buying. <b>Traps:</b> plain non-LV DOT 4 is not the carried spec for this DSC generation, and silicone DOT 5 is never acceptable. Only new fluid from a sealed container. Grey rows.'
 }
 ], [23018,23172]);
-RPF_REGISTER("g|1857", [
+RPF_REGISTER("g|1856", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lexus NX 350 (Spin-On — Number HELD For 2026, See Companion)',
@@ -757,7 +757,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
 ], [23127,23227,23228]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'rear-quarter-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Quarter Panel - 2017-2022 Honda CR-V (HELD)',
@@ -909,7 +909,7 @@ rows: [
 companion: '<b>Held honestly:</b> quarter panels are weld-on sedan panels split by side; rust repair scope is proven by inspection before a panel is ordered. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31731,31968,32077,32185,32287,32389,32491,32593,32695,32797,32899,33002,33104,33213,33321]);
-RPF_REGISTER("g|2229", [
+RPF_REGISTER("g|2228", [
 {
 partId: 'grille-shutter', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Grille Shutter - 2024-2026 Lexus TX 350 (HELD)',

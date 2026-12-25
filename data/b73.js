@@ -1064,7 +1064,7 @@ rows: [
 companion: 'Spec entry — <b>tables verified for 2026</b> in the genuine 2026 owner\'s manual\'s Front Axle sections: both axles take <b>Motorcraft SAE 80W-90 Premium Rear Axle Lubricant XY-80W90-QL, WSP-M2C197-A</b> — <b>9.25 axle 2.20 qt (2.08 L)</b> (limited-slip total includes 4.4 fl oz of Additive Friction Modifier XL-3, EST-M2C118-A), <b>10.08 axle 2.75 qt (2.6 L)</b>. Ford Media\'s 2026 sheet gives the F-450 its own front-suspension line (mono beam, WIDE front track), but neither source maps a front-axle size to the F-450 — identify the axle on the truck or by VIN first; the mapping stays HELD. 4WD only. Grey rows.'
 }
 ], [19696,19738,19906]);
-RPF_REGISTER("g|1847", [
+RPF_REGISTER("g|1846", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Mercedes-Benz E-Class (Bolts, Not Lug Nuts — 2026 Torque HELD, See Companion)',
@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22988,23031,23109]);
-RPF_REGISTER("g|1965", [
+RPF_REGISTER("g|1964", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Outlet Pipe O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1170,7 +1170,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo outlet pipe O-ring is fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26009,28502,28904,30278,30692,31446,31672]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1402,7 +1402,7 @@ rows: [
 companion: '<b>Held honestly:</b> on this car the front differential is integral with the transmission, so its fluid is the transmission fluid of the unit fitted (CVT fluid on gasoline forms, e-CVT fluid on the Hybrid) rather than a separate gear oil; no separate front-differential fluid is printed until the unit fitted is confirmed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26561,26868,27022,27244,27453,27682,27895,28109,28300,28535,28773,28987,29317,29480,29709,30157,30378,30593,30781,30974,31360,31543,31866]);
-RPF_REGISTER("g|2184", [
+RPF_REGISTER("g|2183", [
 {
 partId: 'glove-box', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Glove Box Door / Assembly - 2017-2022 Honda CR-V (HELD)',

@@ -652,7 +652,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
 }
 ], [17783,17950,17951]);
-RPF_REGISTER("g|1777", [
+RPF_REGISTER("g|1776", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -684,7 +684,7 @@ rows: [
 companion: 'Live wiper-blades entry already covers front+rear together for 2026; this front-specific scope records the same verified facts: <b>Rainsense automatic front wipers and a heated wiper park / Windshield Wiper Deicer</b>, with the manual deferring type/length to the dealer — sizes HELD, measure the blades coming off. Job label <b>pair</b>. <b>Trap:</b> aggregator lengths for this new model are not printed as fact. Grey rows.'
 }
 ], [22072,22233,22351]);
-RPF_REGISTER("g|2167", [
+RPF_REGISTER("g|2166", [
 {
 partId: 'side-mirror-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Side Mirror Glass - 2017-2022 Honda CR-V (HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>Held honestly:</b> mirror glass splits by side and by the mirror form fitted; a glass is matched to the mirror on the car, never by outline alone. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125,33234,33342]);
-RPF_REGISTER("g|2210", [
+RPF_REGISTER("g|2209", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Portable Jump Starter - 2017-2022 Honda CR-V (HELD)',
@@ -968,3 +968,25 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31795,32249,32351,32555,32657,32759,32861,32963,33066,33168,33277,33385,33887]);
+RPF_REGISTER("g|2261", [
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
+title: 'Spark Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL) (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Spark Plugs - NOT EQUIPPED (DIESEL)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Spark Plugs - NOT EQUIPPED (DIESEL)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Spark Plugs - NOT EQUIPPED (DIESEL)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The 6.6L Duramax DIESEL has no spark plugs - it uses glow plugs (see the 62G/63G/9G glow-plug entries by LB7/LLY/LBZ). GAS versions of this truck take spark plugs instead. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
+title: 'Spark Plugs — 1999–2006 Chevrolet Silverado 3500HD (6.6L Duramax DIESEL) (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Spark Plugs - NOT EQUIPPED (DIESEL)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Spark Plugs - NOT EQUIPPED (DIESEL)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Spark Plugs - NOT EQUIPPED (DIESEL)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The 6.6L Duramax DIESEL has no spark plugs - it uses glow plugs (see the 62G/63G/9G glow-plug entries by LB7/LLY/LBZ). GAS versions of this truck take spark plugs instead. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [33958,33979]);

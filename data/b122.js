@@ -639,7 +639,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel fluids table</b> (p.350: same Mopar OAT 10 Year/150,000 Mile recommendation) and capacities (p.354): <b>Cooling System — 6.7L Engine: 22 qt (21 L)</b>. The OAT mixing cautions printed with the diesel table (p.351) match the gas book: a non-OAT emergency fill means drain, flush and refill with OAT conforming to MS.90032. Grey rows.'
 }
 ], [19530,19572]);
-RPF_REGISTER("g|1726", [
+RPF_REGISTER("g|1725", [
 {
 partId: 'idler-pulley', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Idler Pulley — 2026 Toyota Sequoia — HELD (No Number Verified for 2026)',
@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20871,20911,20999]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Strut Assembly (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -703,3 +703,25 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front strut assemblies on this car are covered in the front-suspension-strut entry - order from that entry. This general view exists so the assembly is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29672,29897,30098]);
+RPF_REGISTER("g|2252", [
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
+title: 'Oil Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF2232',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF2232', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF2232', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco PF2232 (Ultraguard UPF2232R; GM 88917036 in period Kodiak manuals for the same engine) - GM/ACDelco Duramax Maintenance Parts Guide (c)2019, Filtration table: PF2232 for Silverado/Sierra 2500HD/3500HD LB7 2001-2004, LLY 2004-2005, LBZ 2006-2007. This is a DIESEL-only filter - never use the GAS PF46/PF47 on a Duramax. The Silverado Duramax Supplement table itself was not read in this pass; verification rests on the GM ACDelco catalog guide. Confirm by VIN. Grey rows - live rows owed.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
+title: 'Oil Filter — 2001–2006 Chevrolet Silverado 3500HD (6.6L Duramax DIESEL)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF2232',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF2232', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF2232', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco PF2232 (Ultraguard UPF2232R; GM 88917036 in period Kodiak manuals for the same engine) - GM/ACDelco Duramax Maintenance Parts Guide (c)2019, Filtration table: PF2232 for Silverado/Sierra 2500HD/3500HD LB7 2001-2004, LLY 2004-2005, LBZ 2006-2007. This is a DIESEL-only filter - never use the GAS PF46/PF47 on a Duramax. The Silverado Duramax Supplement table itself was not read in this pass; verification rests on the GM ACDelco catalog guide. Confirm by VIN. Grey rows - live rows owed.'
+}
+], [33910,33913]);

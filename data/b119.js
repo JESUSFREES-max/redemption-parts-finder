@@ -685,7 +685,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines drive their accessories with a single ribbed belt with automatic tensioning, and routing and length follow the engine and its equipment (carried context from the 2025 layer). Order by VIN and compare the new belt\'s length and rib count against the belt removed before fitting. Timing is by chain on both engines — there is no timing belt on this car (carried context). Grey rows are placeholders only.'
 }
 ], [14431,17300,18278,23114]);
-RPF_REGISTER("g|1750", [
+RPF_REGISTER("g|1749", [
 {
 partId: 'windshield', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Windshield — 2026 Lexus RZ (HELD — No Glass Number Verified for 2026)',
@@ -707,7 +707,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 windshield glass number. Glass HELD by VIN; camera/sensor brackets behind the glass make driver-assistance equipment matter — plan camera calibration with a glass job, and note the AWD Pro S Plus panoramic roof cars are a different roof/glass buy from a Pro. Grey rows.'
 }
 ], [21681,22600]);
-RPF_REGISTER("g|1819", [
+RPF_REGISTER("g|1818", [
 {
 partId: 'wiper-blades-rear', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Volkswagen Golf GTI — HELD (No 2026 Blade Number or Size Primary-Verified)',
@@ -729,7 +729,7 @@ rows: [
 companion: '<b>HELD honestly:</b> as at the 2025 scope, the car\'s book confirms the rear blade exists and is owner-replaceable (including reconnecting the blade\'s washer hose) but prints no rear blade length or part number, and no maker line naming the 2026 XC40 was verified this run. The rear size and number stay HELD. Measure the blade fitted before ordering. Grey rows are placeholders only.'
 }
 ], [22669,22748]);
-RPF_REGISTER("g|1859", [
+RPF_REGISTER("g|1858", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Volkswagen Jetta 1.5T — Number HELD For 2026, See Companion',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 3.0L layer verifies cartridge <b>06M115561H</b> (MANN HU 7049 z) for the earlier V6 — the 2026 engine is a new-generation application, so confirm by VIN and match the element removed before ordering; do not assume the carried number fits. <b>Trap:</b> 06L115562B is the earlier 2.0L car\'s filter and never fitted the V6. Grey rows are placeholders only.'
 }
 ], [23206,23258]);
-RPF_REGISTER("g|1931", [
+RPF_REGISTER("g|1930", [
 {
 partId: 'fuel-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Fuel Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and states the split that governs it — the gas L8T runs a gasoline fuel system, while the Duramax supplement covers <b>diesel fuel, biodiesel limits, water-in-fuel and a replaceable fuel filter on a Fuel Filter Life system</b>, so a high-pressure diesel injection supply is not a gasoline in-tank pump application — and the live 2025 layer\'s fuel-tank entry records tank sizes splitting by cab, bed and engine; both carried as context only, never as a 2025 pump source. Pump fitment follows engine, tank and VIN; never cross L8T and L5P fuel parts. Grey rows are placeholders only.'
 }
 ], [25793,25811]);
-RPF_REGISTER("g|1949", [
+RPF_REGISTER("g|1948", [
 {
 partId: 'power-steering-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Power Steering Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -865,7 +865,7 @@ rows: [
 companion: '<b>Held honestly:</b> a hydraulic power steering pump IS fitted on both engines in this range (form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven pressure / flow evidence after fluid, belt and hose causes are ruled out, never on noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25934,27709,27922,28150,28357,28754,28956,29518,31293]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1027,7 +1027,7 @@ rows: [
 companion: '<b>Held honestly:</b> a U-joint is present only where the AWD propeller shaft runs to the rear differential - FWD cars have no propeller shaft - and its size differs by shaft fitted; it is condemned on proven play, binding or rust-bleed evidence at the joint. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26453,26866,27020,27680,27893,28534,28986,29479,30155,30376,30592,30780,30973,31359,31541,31865]);
-RPF_REGISTER("g|2159", [
+RPF_REGISTER("g|2158", [
 {
 partId: 'fuel-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fuel Filler Door - 2017-2022 Honda CR-V (HELD)',
@@ -1169,7 +1169,7 @@ rows: [
 companion: '<b>Held honestly:</b> the fuel door splits by the release form fitted; a door that will not open is the door hinge/spring and the release cable proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31744,32090,32198,32300,32402,32504,32606,32708,32810,32912,33015,33117,33226,33334]);
-RPF_REGISTER("g|2162", [
+RPF_REGISTER("g|2161", [
 // Batch1928 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1313,7 +1313,7 @@ rows: [
 companion: '<b>Held honestly:</b> door glass splits by door and side; the glass is matched to the exact door before ordering. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31747,32093,32201,32303,32405,32507,32609,32711,32813,32915,33018,33120,33229,33337]);
-RPF_REGISTER("g|2199", [
+RPF_REGISTER("g|2198", [
 {
 partId: 'spoiler', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Spoiler - 2017-2022 Honda CR-V (HELD)',

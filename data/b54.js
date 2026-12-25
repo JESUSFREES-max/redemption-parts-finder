@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a part number for this item on the 2026 car. Compressor numbers are HELD by VIN. (Refrigerant spec itself is already catalogued for 2022-2025 and is not repeated or re-dressed here.) Grey rows are placeholders only.'
 }
 ], [16565,22390]);
-RPF_REGISTER("g|1816", [
+RPF_REGISTER("g|1815", [
 {
 partId: 'ignition-coils', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
 ], [22651,22731,22772]);
-RPF_REGISTER("g|2195", [
+RPF_REGISTER("g|2194", [
 {
 partId: 'roof-rack', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Roof Rails & Cross Bars - 2017-2022 Honda CR-V (HELD)',
@@ -776,7 +776,7 @@ rows: [
 companion: '<b>Held honestly:</b> roof rails/cross bars are an accessory form on this sedan, fitted only where equipped; a rack is matched to the roof form on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31780,32023,32132,32234,32336,32435,32540,32642,32744,32846,32945,33051,33153,33262,33370]);
-RPF_REGISTER("g|2205", [
+RPF_REGISTER("g|2204", [
 {
 partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Seal - 2017-2022 Honda CR-V (HELD)',
@@ -928,3 +928,55 @@ rows: [
 companion: '<b>Held honestly:</b> the sunroof seal applies only where a sunroof is fitted; a sunroof leak is the seal and the four drain tubes proven together - blocked drains are the common cause. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31790,32033,32142,32244,32346,32445,32550,32652,32754,32856,32955,33061,33163,33272,33380]);
+RPF_REGISTER("g|2253", [
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2004,
+title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.3L V6 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 in every gasoline replacement-parts table 1999-2003 for this engine; 2004 table gives GM 25121792 / GF626. The 2005-2006 gasoline tables list NO fuel filter - do not carry GF626 into 2005-2006. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.8L V8 GAS', y0: 1999, y1: 2004,
+title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.8L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 in every gasoline replacement-parts table 1999-2003 for this engine; 2004 table gives GM 25121792 / GF626. The 2005-2006 gasoline tables list NO fuel filter - do not carry GF626 into 2005-2006. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8 GAS', y0: 1999, y1: 2004,
+title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (5.3L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 in every gasoline replacement-parts table 1999-2003 for this engine; 2004 table gives GM 25121792 / GF626. The 2005-2006 gasoline tables list NO fuel filter - do not carry GF626 into 2005-2006. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.0L V8 GAS', y0: 1999, y1: 2004,
+title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (6.0L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 in every gasoline replacement-parts table 1999-2003 for this engine; 2004 table gives GM 25121792 / GF626. The 2005-2006 gasoline tables list NO fuel filter - do not carry GF626 into 2005-2006. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2004,
+title: 'Fuel Filter — 2001–2004 Chevrolet Silverado 2500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 listed for VIN G in the 2001-2003 gasoline tables. Scoped 2001-2004 as read. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+}
+], [33914,33915,33916,33917,33918]);

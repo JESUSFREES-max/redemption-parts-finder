@@ -789,7 +789,7 @@ rows: [
 companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications\' F-450 column prints the rear brakes as <b>400 x 20 mm vented rotors, sliding dual-piston calipers, 64 mm pistons</b> — the largest rear brake in the Super Duty pickup line. <b>The F-250/F-350 column\'s 363 x 20 mm rear rotor is NOT claimed here.</b> <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-450, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [19445,19446,19700,19701,19742,19743,19910,19911]);
-RPF_REGISTER("g|1772", [
+RPF_REGISTER("g|1771", [
 {
 partId: 'tire-mobility-kit', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -811,7 +811,7 @@ rows: [
 companion: 'Live spare-tire entry verifies plainly: <b>no spare, no tire-changing equipment, no place to store a tire; self-sealing tires are the factory answer</b>, and TPMS context requires <b>GM approved sealant only</b>. Whether a given car carries a separate inflator/sealant kit, and any kit number, is HELD by VIN — do not sell a generic kit as the factory kit. Grey rows.'
 }
 ], [22049,22357]);
-RPF_REGISTER("g|1786", [
+RPF_REGISTER("g|1785", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Toyota bZ4X (Number HELD)',
@@ -833,7 +833,7 @@ rows: [
 companion: 'Live wiper-blades entry verifies a <b>rear intermittent wiper</b> on this car; the manual prints no rear blade length and defers to the dealer, so the size is HELD — measure the blade coming off. Never borrow a Lyriq rear blade length on Cadillac-EV logic. Grey rows.'
 }
 ], [22234,22352]);
-RPF_REGISTER("g|1787", [
+RPF_REGISTER("g|1786", [
 {
 partId: 'washer-reservoir', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Washer Reservoir — 2026 Toyota bZ4X (Number HELD)',
@@ -875,7 +875,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer reservoir part number or capacity naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so neither is printed. <b>Context:</b> reservoir, cap and any level-sensor splits are by VIN — match the reservoir removed. <b>Carried, labelled:</b> the live 2026 bZ4X washer-reservoir entry holds this same part on this same basis, and the live 2024 washer-fluid entry carries the fluid rule for the system this reservoir serves (washer fluid only); carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22237,22317,22356,25743]);
-RPF_REGISTER("g|1818", [
+RPF_REGISTER("g|1817", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Volkswagen Golf GTI (Rain-Sensing Wipers Verified; Sizes HELD)',
@@ -897,7 +897,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22668,22781]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2047", [
 {
 partId: 'egr-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EGR Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1150,7 +1150,7 @@ sizeNote: 'Held: existence itself is application-specific.',
 companion: 'EGR fitment on this generation is emissions/year specific - many federal 5VZ/3RZ trucks have no EGR at all while some early/CA applications do. Do NOT assume an EGR valve exists on a given truck; inspect for the valve on the intake before ordering. OE number held pending EPC read by VIN/emissions. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26666,26857,27112,27322,27531,27758,27970,28184,28390,28598,28793,29019,29400,29743,29940,30146,30367,30584,30771,30965,31139,31299,31532,31852,33604]);
-RPF_REGISTER("g|2146", [
+RPF_REGISTER("g|2145", [
 {
 partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
@@ -1313,7 +1313,7 @@ sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyo
 companion: 'Reinforcement/stay structure for the rear step bumper. No primary number retrieved - held. Check frame horns for damage before bolting a new bumper to bent mounts. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211,33319,33741]);
-RPF_REGISTER("g|2212", [
+RPF_REGISTER("g|2211", [
 {
 partId: 'cargo-organizer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cargo Organizer / Net - 2017-2022 Honda CR-V (HELD)',

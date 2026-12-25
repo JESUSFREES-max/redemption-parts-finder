@@ -917,7 +917,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) locates the <b>brake fluid reservoir in the engine compartment overview</b>, specifies <b>GM-approved DOT 4 brake fluid from a clean, sealed container</b> (Brake Fluid; Recommended Fluids, p.368: DOT 4 Hydraulic Brake Fluid) and requires brake fluid replacement <b>every five years</b>. No master cylinder number is printed — held by VIN and brake package. <b>Do not borrow a GMC Sierra 3500HD figure as Chevrolet verification.</b> Grey rows.'
 }
 ], [20196,20234]);
-RPF_REGISTER("g|1865", [
+RPF_REGISTER("g|1864", [
 {
 partId: 'cabin-air-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Cadillac CT5 (Number HELD For 2026 — 22,500 mi / 24 Months Carried In Companion)',
@@ -959,7 +959,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 Ford primary source read this run prints a cabin filter number, so none is headlined. This is the part where carrying forward has already burned this catalog once: the live entries run <b>FP-89 for 2020-2022</b> and <b>FP-103 for 2023-2024</b>, and the 2025 book CHANGED the number again to <b>FP-90</b> — FP-90 is named here only as labelled 2025-only context, never as a 2026 headline, because a number that has changed twice in six years is not carried a third time unexamined. A Ford service-content HTML page titled as a PHEV Motorcraft Parts table also prints FP-90, but its year could not be attributed and no 2026 Aviator PHEV exists, so it is not 2026 evidence. No aftermarket cross is published for 2026. Order by VIN and match the filter removed. Grey rows are placeholders only.'
 }
 ], [23320,23330,23390,23400]);
-RPF_REGISTER("g|1868", [
+RPF_REGISTER("g|1867", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Mercedes-Benz S-Class (Number HELD For 2026, By Engine/VIN — See Companion)',
@@ -981,7 +981,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, and this merged scope includes the OCTA, whose element was expressly NOT asserted in this catalog\'s live 2025 layer, so no number is headlined here. CARRIED CONTEXT (labelled, not a 2026 headline): the live 2025 layer carries <b>LR129322</b> for the Ingenium cars and the 5.0L V8 (OCTA excluded) — named here only so the carried context is auditable; it is not asserted for 2026 and never for the OCTA. <b>Trap:</b> the OCTA\'s uprated intake/cooling hardware means a standard Defender element must never be assumed for it. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23351,23381]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Rear Brake Pads — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1151,9 +1151,29 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (rear discs with an electric parking brake); no pad number was verified in this build, so none is printed - the EPB must be put in service mode before the rear pistons are wound back, and pads are condemned on proven thickness evidence at that axle. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Rear Brake Pads — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Brake pads appear in NO GM owner-manual replacement-parts table read (1999-2006); a GM Parts Catalog / ACDelco brake-catalog pull by VIN, cab, GVWR and rear drum-vs-disc is owed - HD pad shapes split too much to publish from secondary listings. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 1999, y1: 2006,
+title: 'Rear Brake Pads — 1999–2006 Chevrolet Silverado 3500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Brake pads appear in NO GM owner-manual replacement-parts table read (1999-2006); a GM Parts Catalog / ACDelco brake-catalog pull by VIN, cab, GVWR and rear drum-vs-disc is owed - HD pad shapes split too much to publish from secondary listings. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26085,26798,27083,27305,27514,27742,27953,28123,28934,29348,29661,29886,30087,30307,30712,31474,31693]);
-RPF_REGISTER("g|2181", [
+], [26085,26798,27083,27305,27514,27742,27953,28123,28934,29348,29661,29886,30087,30307,30712,31474,31693,33943,33964]);
+RPF_REGISTER("g|2180", [
 {
 partId: 'carpet', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Carpet / Floor Liner - 2017-2022 Honda CR-V (HELD)',

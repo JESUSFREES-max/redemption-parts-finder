@@ -764,7 +764,7 @@ rows: [
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 manual\'s Additional Required Services schedule carries <b>Replace Air Conditioning Desiccant every seven years</b> (to help the longevity and efficient operation of the air conditioning system). The desiccant part number is not printed in the book and is HELD — it is serviced with receiver/drier work by VIN. Refrigerant type and charge stay on the underhood label (own entry). Grey rows.'
 }
 ], [19680,19844]);
-RPF_REGISTER("g|1722", [
+RPF_REGISTER("g|1721", [
 {
 partId: 'fuel-injector', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Fuel Injectors — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>Held honestly:</b> no injector number for the 2026 Atlas was verified in a primary source this run. The job quantity on this four-cylinder is a <b>set of 4</b> where injectors are replaced as a set; plan injector seals with the job, all by VIN. Grey rows are placeholders only.'
 }
 ], [20769,21009]);
-RPF_REGISTER("g|1760", [
+RPF_REGISTER("g|1759", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Toyota Tacoma 2.4L Turbo (Stabilizer Disconnect Trims Split — Verified on Toyota.com; Numbers HELD)',
@@ -898,7 +898,7 @@ rows: [
 companion: '<b>Held honestly:</b> no sway bar link part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> links are bought by position (front / rear) and VIN, not by year alone, and are normally replaced in axle pairs — match the link removed for length and stud orientation before ordering; a link listed for a gasoline Toyota or for the platform-mate Solterra is not this car\'s verified part. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22013,22061,22112,22186,22223,22262,22306,22340,22426,22462,25736]);
-RPF_REGISTER("g|1828", [
+RPF_REGISTER("g|1827", [
 {
 partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Rear Brake Pads — 2026 Chevrolet Blazer (Axle Set; Electric Parking Brake; 2026 Number HELD)',
@@ -930,7 +930,7 @@ rows: [
 companion: '<b>HELD honestly:</b> as on the front entry — held at the 2025 scope, held for 2026, confirm by VIN on the actual car. Rear calipers carry the electric parking brake: use the service procedure / scan tool before pushing pistons back, never force them. Job label <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [22826,22868,22903]);
-RPF_REGISTER("g|1897", [
+RPF_REGISTER("g|1896", [
 {
 partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Genesis G70 (3.3L T-GDI V6 / 3.3T — Number HELD For 2025 — Set Of 6, Order By VIN)',
@@ -952,7 +952,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; the gasoline engine headlined in this layer is a V6, and a single plug is never the job). This entry is scoped to the 2.9L V6 only, mirroring Batch 1173 and the live layer\'s engine-split plug entries; the live 2026 (972) layer holds the number too, so there is no 972 number to carry. The earlier-year pairing is named here only as do-not-carry context: <b>9A790560150, paired in the live layer with NGK 93560 / SILKGR9A7ES, Porsche schedule 30,000 miles / 4 years, 14 mm bi-hex thin-wall socket required</b>, verified in this catalog for the 971 V6 cars at 2017-2023. It is not asserted for 2025. <b>Fences:</b> the live layer\'s 4.0L V8 plug (NGK 96220, set of 8) belongs to the 971 V8 variants and is not carried here either — the 2025 GTS is a real 2025 car (see engine-specs), but no 2025 V8 plug source was read this run, so no V8 plug entry is built in this batch; and gap figures were not printed in the live layer (single-source), so none is printed here either. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24393,24424]);
-RPF_REGISTER("g|2108", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'inverter-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Water Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -994,7 +994,7 @@ rows: [
 companion: 'No hybrid inverter system on GMT800 Silverado 1500 (the later Silverado Hybrid is a different generation/application) - no inverter pump. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31111,31310,31454,33839]);
-RPF_REGISTER("g|2174", [
+RPF_REGISTER("g|2173", [
 {
 partId: 'seat-track', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Seat Track / Adjuster - 2017-2022 Honda CR-V (HELD)',
@@ -1136,7 +1136,7 @@ rows: [
 companion: '<b>Held honestly:</b> seat tracks split by side and by manual adjuster form fitted on this car; a seat that rocks or will not slide is the track rails and adjuster proven before the seat is blamed. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31759,32111,32213,32315,32414,32519,32621,32723,32825,32924,33030,33132,33241,33349]);
-RPF_REGISTER("g|2179", [
+RPF_REGISTER("g|2178", [
 {
 partId: 'center-console', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Center Console - 2017-2022 Honda CR-V (HELD)',

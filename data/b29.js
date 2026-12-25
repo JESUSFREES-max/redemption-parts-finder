@@ -540,7 +540,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear-blade sources for the 2026 car conflict — one fitment family lists a 14 in rear blade for a set it extends to 2026, while the 2020-2025 car\'s rear blade in this catalog\'s sources is 16 in — and no Subaru primary source settles the seventh-generation size, so none is printed. Measure the blade coming off YOUR liftgate before ordering. Grey rows are placeholders only.'
 }
 ], [17136,17176]);
-RPF_REGISTER("g|1911", [
+RPF_REGISTER("g|1910", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
 title: 'Engine Air Filter — 2023 Mercedes-Benz S-Class (Number HELD For 2023, By Engine/VIN — See Companion)',
@@ -562,7 +562,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read first-hand this run prints an air element number for either 2023 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2023; how many elements a 2023 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24642,24813]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'key-fob', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Key Fob - 2016 Honda CR-V 2.4L K24W9 (HELD)',

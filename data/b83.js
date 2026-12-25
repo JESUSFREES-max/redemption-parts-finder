@@ -636,7 +636,7 @@ rows: [
 companion: 'Routing <b>verified for 2026, belt number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Drive Belt Routing, pp.373-374) prints separate routings for the gas 6.6L with a <b>single generator and with dual generators</b>; the 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.65) prints the <b>L5P single-generator and dual-generator routings plus a separate fan drive belt routing</b>. <b>A gas single-generator belt, a gas dual-generator belt and a diesel belt are different applications.</b> No belt number or length is printed — held by VIN, engine and generator fitment. Grey rows.'
 }
 ], [20225,20244]);
-RPF_REGISTER("g|1779", [
+RPF_REGISTER("g|1778", [
 {
 partId: 'heater-core', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Heater Core — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -658,7 +658,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a heater-core number, and cabin heat on this EV involves separate coolant circuits including 3rd-row heating (live coolant entry context) — <b>do not sell a gas-car heater core for this car</b>. What the car carries is service data by VIN, HELD here. Grey rows.'
 }
 ], [22077,22349]);
-RPF_REGISTER("g|1928", [
+RPF_REGISTER("g|1927", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Engine Cooling Fan — 2025 Chevrolet Silverado 3500HD (HELD — Number Not Verified for 2025; Fan and Clutch Follow Engine)',
@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; hold by VIN and engine (gas vs Duramax fitments are not assumed to share a fan or clutch). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from both 2026 books, that the truck has a <b>clutched engine cooling fan</b> whose clutch engages under heavy loading, towing or high outside temperatures — carried as corroboration of fan type only, never as a 2025 source or number, and not a basis for an electric-fan conversion. Grey rows are placeholders only.'
 }
 ], [25765,25784]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1939", [
 {
 partId: 'serpentine-belt', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Serpentine Belt — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -872,7 +872,7 @@ rows: [
 companion: '<b>Held honestly:</b> the serpentine belt length and routing differ by engine and accessory layout on this range; a belt is condemned on proven cracking, glazing, chunking or noise evidence - and the tensioner and idlers are checked before a new belt is blamed for a repeat noise. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25866,26234,26898,27115,27342,27552,27778,27988,28198,28807,29022,29415,29768,29974,30189,30410,30807,31577,31890]);
-RPF_REGISTER("g|2189", [
+RPF_REGISTER("g|2188", [
 {
 partId: 'pedal-pads', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Pedal Pads - 2017-2022 Honda CR-V (HELD)',
@@ -1035,3 +1035,35 @@ sizeNote: 'A worn smooth brake pad is a wet-foot slip hazard — cheap safety re
 companion: 'Brake/clutch pads: manual trucks have 3 pads (clutch+brake same small pad), automatics have a wide brake pad; accelerator pad differs. Rubber pads are a wear/safety item. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31774,32014,32126,32228,32330,32429,32534,32636,32738,32840,32939,33045,33147,33256,33364,33791]);
+RPF_REGISTER("g|2248", [
+{
+partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Drive Belt (Serpentine) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt (Serpentine) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt (Serpentine) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Drive Belt (Serpentine) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt (Serpentine) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt (Serpentine) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 1999, y1: 2006,
+title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 3500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Drive Belt (Serpentine) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt (Serpentine) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt (Serpentine) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33875,33947,33968]);

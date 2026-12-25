@@ -799,5 +799,315 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Glow plugs exist ONLY on the 6.6L Duramax DIESEL version of this truck - GAS trucks have spark plugs instead and no glow plugs. Number held until read in the Duramax Supplement / primary GM source. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2002,
+title: 'Oil Filter — 2001–2002 Chevrolet Silverado 2500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF454',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2001 manual p.6-83 / 2002 p.6-90: PF454 for VIN G (8.1L V8 GAS). Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2003, y1: 2006,
+title: 'Oil Filter — 2003–2006 Chevrolet Silverado 2500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF454',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF454', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'PF454 for VIN G (8.1L V8 GAS) verified in every GM manual that lists VIN G, 2001-2006 (2004: GM 89028862; 2005-2006: GM 25324052). Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
+title: 'Oil Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF2232',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF2232', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF2232', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco PF2232 (Ultraguard UPF2232R; GM 88917036 in period Kodiak manuals for the same engine) - GM/ACDelco Duramax Maintenance Parts Guide (c)2019, Filtration table: PF2232 for Silverado/Sierra 2500HD/3500HD LB7 2001-2004, LLY 2004-2005, LBZ 2006-2007. This is a DIESEL-only filter - never use the GAS PF46/PF47 on a Duramax. The Silverado Duramax Supplement table itself was not read in this pass; verification rests on the GM ACDelco catalog guide. Confirm by VIN. Grey rows - live rows owed.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2004,
+title: 'Fuel Filter — 2001–2004 Chevrolet Silverado 2500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 listed for VIN G in the 2001-2003 gasoline tables. Scoped 2001-2004 as read. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
+title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'TP3018',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'TP3018', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'TP3018', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Current ACDelco service catalog number TP3018 - GM/ACDelco Duramax Maintenance Parts Guide (c)2019, Fuel Filters table: TP3018 for Silverado/Sierra 2500HD/3500HD LB7 2001-2006, LLY 2004-2006, LBZ 2006-2007. Period note: period GM manuals for the same 6.6L engine listed TP1298A / GM 97385488 (read in Kodiak manuals, same engine, different model) - TP3018 is the current catalog number, not a claim about what the period supplement printed; check supersession by VIN before ordering. DIESEL only. Grey rows - live rows owed.'
+},
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2004,
+title: 'Glow Plugs — 2001–2004 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LB7)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '62G',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '62G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '62G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco 62G, quantity 8 (one per cylinder) - GM/ACDelco Duramax Maintenance Parts Guide, Ignition/Glow Plugs table: LB7 2001-2004 = 62G. DIESEL only - GAS trucks have spark plugs, no glow plugs. The 61G number circulating in secondary sources does NOT appear in the primary guide and is not printed. Grey rows - live rows owed.'
+},
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2004, y1: 2005,
+title: 'Glow Plugs — 2004–2005 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LLY)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '63G',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '63G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '63G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco 63G, quantity 8 - GM/ACDelco Duramax Maintenance Parts Guide: LLY 2004-2005 = 63G. DIESEL only. Grey rows - live rows owed.'
+},
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2006, y1: 2006,
+title: 'Glow Plugs — 2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LBZ)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '9G',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '9G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '9G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco 9G, quantity 8 - GM/ACDelco Duramax Maintenance Parts Guide: LBZ + LLY 2006-2007 = 9G (guide annotates GM Dealer Item only). Scoped here to 2006, the last GMT800 year in this build; the guide row also covers 2007. DIESEL only. Grey rows - live rows owed.'
+},
+{
+partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Headlight Bulb — 1999–2006 Chevrolet Silverado 2500HD (9006 low / 9005 high)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '9006 (low beam) / 9005 (high beam)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '9006 (low beam) / 9005 (high beam)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '9006 (low beam) / 9005 (high beam)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified in GM owner-manual Replacement Bulbs charts at both ends of the run: 1999 p.6-73 low 9006 / high 9005, 2002 p.6-85 same, 2006 p.5-72 same - NO headlamp year split 1999-2006 for composite housings. LED UPGRADE (De\'s Pick standard): the LED upgrade takes the SAME sizes - 9006 LED low beam and 9005 LED high beam; the verified LED listing is still owed behind the best-value gate, so no LED row is printed yet - hunt owed, never a guessed listing. Sealed-beam work-truck housings, if fitted, are a different application - confirm housing type. When assembling any electrical connection, add dielectric grease to prevent corrosion. Grey rows - live rows owed.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2002,
+title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 2500HD (CF104 / GM 52485513)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF104 (GM 52485513)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'CF104 (GM 52485513)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'CF104 (GM 52485513)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'GM 52485513 Passenger Compartment Air Filter Kit in the 1999-2002 Silverado manuals for all listed VIN codes; ACDelco equivalent CF104 (GM parts-rebate list: 52485513 / CF104). Scoped 1999-2002 only - see the 2003 conflict and 2004-2006 NOT EQUIPPED entries. Grey rows - live rows owed.'
+},
+{
+partId: 'water-pump', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Water Pump — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Splits by engine (4.3 vs LS V8 vs 8.1 vs Duramax) - GM Parts Catalog verification per engine is owed. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Thermostat — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Radiator — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Front Brake Pads — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Brake pads appear in NO GM owner-manual replacement-parts table read (1999-2006); a GM Parts Catalog / ACDelco brake-catalog pull by VIN, cab, GVWR and rear drum-vs-disc is owed - HD pad shapes split too much to publish from secondary listings. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Rear Brake Pads — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Brake pads appear in NO GM owner-manual replacement-parts table read (1999-2006); a GM Parts Catalog / ACDelco brake-catalog pull by VIN, cab, GVWR and rear drum-vs-disc is owed - HD pad shapes split too much to publish from secondary listings. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Alternator — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Alternator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Alternator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Amperage/RPO splits (105A/130A/145A era) require a GM Parts Catalog pull by RPO/VIN. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Starter — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Starter - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Battery (12V) — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Battery (12V) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Battery (12V) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Battery (12V) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Owner manuals give no group size/CCA in the tables read; secondary fitments variously list groups 75, 78 and 34/78 with OE CCA stated as both 600 and 770 - a single group must not be printed until a VIN-scoped ACDelco catalog application is read. Discovery only: side-terminal, Group 78 most-cited. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Drive Belt (Serpentine) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt (Serpentine) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt (Serpentine) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'A/C Compressor — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shock-absorber', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Shock Absorber — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Ball Joint — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Control Arm — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Tie Rod End — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Fuel Pump — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Oxygen Sensor — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Oxygen Sensor - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Oxygen Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Valve Cover Gasket — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Valve Cover Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Intake Manifold Gasket — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Intake Manifold Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Timing Chain Kit — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Timing Chain Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
+title: 'Spark Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL) (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Spark Plugs - NOT EQUIPPED (DIESEL)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Spark Plugs - NOT EQUIPPED (DIESEL)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Spark Plugs - NOT EQUIPPED (DIESEL)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The 6.6L Duramax DIESEL has no spark plugs - it uses glow plugs (see the 62G/63G/9G glow-plug entries by LB7/LLY/LBZ). GAS versions of this truck take spark plugs instead. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Timing Belt Kit — 1999–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'All GMT800 HD engines - GAS V8s and the 6.6L Duramax DIESEL - are timing-CHAIN driven; no timing belt exists on this truck. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [919,920,921,922,923,924,11315,11316,11317,11318,11319,11320,11321,11322,11323,11324,11325,11326,11327,11328,11329,11330,11331,11332,11333,11334,11335,11336,11337,11338,19604,19605,19606,19607,19608,19609,19610,19611,19612,19613,19614,19615,19616,19617,19618,19619,19620,19621,19622,19623,19624,19625,19626,19627,19628,19629,19630,19631,19632,19633,19634,19635,19636,19637,19638,19639,19640,19641,19642,19643,19644,19645,33829,33888,33889,33890,33891]);
+], [919,920,921,922,923,924,11315,11316,11317,11318,11319,11320,11321,11322,11323,11324,11325,11326,11327,11328,11329,11330,11331,11332,11333,11334,11335,11336,11337,11338,19604,19605,19606,19607,19608,19609,19610,19611,19612,19613,19614,19615,19616,19617,19618,19619,19620,19621,19622,19623,19624,19625,19626,19627,19628,19629,19630,19631,19632,19633,19634,19635,19636,19637,19638,19639,19640,19641,19642,19643,19644,19645,33829,33888,33889,33890,33891,33908,33909,33910,33918,33920,33921,33922,33923,33929,33932,33939,33940,33941,33942,33943,33944,33945,33946,33947,33948,33949,33950,33951,33952,33953,33954,33955,33956,33957,33958,33959]);

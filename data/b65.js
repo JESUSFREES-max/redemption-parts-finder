@@ -190,7 +190,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Buick Pressroom\'s 2026 specifications rate the <b>ECOTEC 1.3L Turbo I-3 at 155 hp @ 5600 rpm and 174 lb-ft @ 1600 rpm</b> (79 x 91 mm), and the genuine <b>2026 manual (p.297)</b> names it <b>1.3L L3 Gas Engine (L3T), VIN code L</b>, plug gap <b>0.65-0.75 mm</b>. Pressroom\'s transmission table fixes the pairings: <b>CVT on FWD cars (1.2L and 1.3L), 9-speed automatic on 1.3L AWD only</b> — so engine alone never picks a transmission fluid, and AWD means the 1.3L/9-speed car. Same RPO code as earlier years does NOT prove part interchange — <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [20529,20613]);
-RPF_REGISTER("g|1895", [
+RPF_REGISTER("g|1894", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Audi SQ8 (4M, 4.0L V8 TFSI — 4M0133843D Family — CARRIED From The Live 2025 Entry)',
@@ -212,7 +212,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — engine airbox element, Audi <b>4M0133843D</b> (the <b>D/E/G suffix family; exact suffix by VIN</b>), verified FOR THE RS Q8 BY NAME there — MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DHUB</b>, this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (the plain Q8 car) and does NOT fit the V8. Grey rows.'
 }
 ], [24147,24177]);
-RPF_REGISTER("g|2142", [
+RPF_REGISTER("g|2141", [
 {
 partId: 'hood-latch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Latch - 2017-2022 Honda CR-V (HELD)',
@@ -354,7 +354,7 @@ rows: [
 companion: '<b>Held honestly:</b> the latch splits by the release cable form fitted; a hood that will not stay shut is a safety item - the latch is replaced, never bent back into service. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31725,32070,32178,32280,32382,32484,32586,32688,32790,32892,32994,33097,33206,33314]);
-RPF_REGISTER("g|2169", [
+RPF_REGISTER("g|2168", [
 {
 partId: 'sunroof-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Glass Panel - 2017-2022 Honda CR-V (HELD)',

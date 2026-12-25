@@ -370,7 +370,7 @@ rows: [
 companion: 'Torque <b>verified for 2026</b>: the 2026 manual\'s Capacities (p.296) print <b>Wheel Nut Torque 140 Nm / 100 lb ft</b> — road wheels and spare alike, tightened evenly in sequence (uneven torque is a brake-pulsation cause). The book prints no nut part number, thread or seat, so none is headlined — confirm by VIN and the fitted wheel before ordering a set. Grey rows.'
 }
 ], [20556,20641]);
-RPF_REGISTER("g|1914", [
+RPF_REGISTER("g|1913", [
 {
 partId: 'front-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -392,7 +392,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a front pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its front pad number the same way and records the 2025 book’s brake limits — <b>pad wear limit 0.04 in (1 mm)</b>, pedal free play 1-6 mm — which are vehicle-level figures for the 2025 car. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records front pad kit 04465-02530 on Toyota’s FMPC joint AXUH/GSU row (hybrid and gas shared front brakes in that layer, with shim kit 04945-02311 and fit kit 04947-0E010); whether that number carries to 2025 is <b>NEEDS CONFIRMATION by VIN</b> — it is not printed here as the 2025 number. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [25211,25249]);
-RPF_REGISTER("g|1967", [
+RPF_REGISTER("g|1966", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant flange O-ring seals ARE fitted on engines in this range at the coolant flange/outlet joints; no seal number was verified in this build, so none is printed - a disturbed flange seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26014,26131,26405,26597,26772,27006,27228,27536,27667,27881,28093,28285,28520,28723,28921,29129,29340,29746,30078,30298,30570,31204,31465]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Half Shaft / Drive Axle (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -656,7 +656,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive axles on this car are covered in the cv-axle entry - order from that entry. This general view exists so the axles are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29702,29942,30150]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2133", [
 {
 partId: 'oil-pump', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Oil Pump - 2017-2022 Honda CR-V (HELD)',
@@ -828,3 +828,25 @@ rows: [
 companion: 'Discovery only: retailer cross-references point to Toyota 15100-62050 (superseding 15100-62040), AISIN OPT-022 / Melling M242 for the 5VZ-FE. Not yet read in a primary Toyota source, so held. Trap: 4-cylinder pumps are different castings - do not interchange. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31717,31954,32066,32155,32257,32361,32463,32563,32665,32767,32869,32971,33076,33177,33285,33393,33394]);
+RPF_REGISTER("g|2257", [
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2006, y1: 2006,
+title: 'Glow Plugs — 2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LBZ)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '9G',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '9G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '9G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco 9G, quantity 8 - GM/ACDelco Duramax Maintenance Parts Guide: LBZ + LLY 2006-2007 = 9G (guide annotates GM Dealer Item only). Scoped here to 2006, the last GMT800 year in this build; the guide row also covers 2007. DIESEL only. Grey rows - live rows owed.'
+},
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L Duramax DIESEL', y0: 2006, y1: 2006,
+title: 'Glow Plugs — 2006 Chevrolet Silverado 3500HD (6.6L Duramax DIESEL, LBZ)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '9G',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '9G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '9G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco 9G, quantity 8 - GM/ACDelco Duramax Maintenance Parts Guide: LBZ + LLY 2006-2007 = 9G (guide annotates GM Dealer Item only). Scoped here to 2006, the last GMT800 year in this build; the guide row also covers 2007. DIESEL only. Grey rows - live rows owed.'
+}
+], [33923,33927]);

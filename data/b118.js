@@ -657,7 +657,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Transfer Case Fluid Capacity and Specification section: <b>variant All 1.9 qt (1.8 L) of Motorcraft MERCON LV, XT-10-QLVC, WSS-M2C938-A</b>. Trap carried from the earlier layers and still true: the automatic transmission takes MERCON ULV, the transfer case takes MERCON LV — different fluids. 4WD only; a 4x2 F-450 has no transfer case. Case model and plug numbers HELD. Grey rows.'
 }
 ], [19695,19737,19905]);
-RPF_REGISTER("g|1827", [
+RPF_REGISTER("g|1826", [
 {
 partId: 'front-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Chevrolet Blazer (Axle Set; 2026 Number HELD)',
@@ -709,7 +709,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared pad entry, narrowed to the only 2026 2.0L trim: no Subaru primary source read this run pins a pad number to the <b>2026 Sport</b>, so none is printed, and the GK car’s pad family is not carried over. Note the 2026 Sport’s standard wheel/brake package differs from the 2024–2025 Sport’s (18-inch fitment line-wide for 2026, subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run) — match the old pads by shape, note the rotor diameter, and confirm the kit by VIN. Axle set with wear hardware. Grey rows are placeholders only.'
 }
 ], [22825,22867,22902,22944,22964]);
-RPF_REGISTER("g|1829", [
+RPF_REGISTER("g|1828", [
 {
 partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Chevrolet Blazer (2026 Sizes and Numbers HELD)',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 front blade sizes or numbers, so neither is printed rather than carried from the G30 or a size aggregator — the same hold as the 2025 layer\'s wiper-blades entry, which this scope splits out for the front pair. Match the blades coming off the car (length per side and connector type) or confirm by VIN; the two sides are not assumed to be the same length. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22835,23003,23036,23044]);
-RPF_REGISTER("g|2221", [
+RPF_REGISTER("g|2220", [
 {
 partId: 'ac-expansion-valve', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'A/C Expansion Valve - 2010-2015 Toyota Prius (HELD)',
@@ -773,7 +773,7 @@ rows: [
 companion: 'No EPC valve number captured in this run - held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31950,33709]);
-RPF_REGISTER("g|2234", [
+RPF_REGISTER("g|2233", [
 {
 partId: 'trunk-lid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Trunk Lid - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -825,3 +825,25 @@ rows: [
 companion: '<b>Held honestly:</b> the trunk lid is the sedan deck lid; hinges, latch and the torsion bars are counted with a lid swap. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32601,32703,32907,33112,33329]);
+RPF_REGISTER("g|2259", [
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
+title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 1500 (CF104 / GM 52485513)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF104 (GM 52485513)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'CF104 (GM 52485513)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'CF104 (GM 52485513)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'GM 52485513 Passenger Compartment Air Filter Kit in the 1999-2002 Silverado manuals for all listed VIN codes; ACDelco equivalent CF104 (GM parts-rebate list: 52485513 / CF104). Scoped 1999-2002 only - see the 2003 conflict and 2004-2006 NOT EQUIPPED entries. Grey rows - live rows owed.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2002,
+title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 2500HD (CF104 / GM 52485513)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF104 (GM 52485513)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'CF104 (GM 52485513)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'CF104 (GM 52485513)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'GM 52485513 Passenger Compartment Air Filter Kit in the 1999-2002 Silverado manuals for all listed VIN codes; ACDelco equivalent CF104 (GM parts-rebate list: 52485513 / CF104). Scoped 1999-2002 only - see the 2003 conflict and 2004-2006 NOT EQUIPPED entries. Grey rows - live rows owed.'
+}
+], [33931,33932]);

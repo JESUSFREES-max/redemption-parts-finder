@@ -1048,7 +1048,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat part number or opening temperature appears in the 2025 owner manual — its Motorcraft Parts table (p.416), read first-hand this run, lists no thermostat — and no Ford/Motorcraft catalog line pinning one to the 2025 Expedition was verified first-hand this run, so neither a number nor a temperature is printed; confirm whether the thermostat is serviced alone or as a housing assembly by VIN before ordering. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (Cooling System Capacity, p.405), read first-hand this run, splits the system this thermostat regulates by tow duty — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b> — filled with Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2 (p.406; the live 2025 coolant-antifreeze entry carries the full spec). <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same thermostat number on this same basis; carried as corroboration only. Do not borrow an F-150 EcoBoost thermostat number on engine-family resemblance. Grey rows are placeholders only.'
 }
 ], [14071,14167,14357,14492,14550,14551,14580,14826,18153,18195,18325,21110,21323,21923,22323,25660]);
-RPF_REGISTER("g|1817", [
+RPF_REGISTER("g|1816", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Volkswagen Golf GTI (2026 Spec HELD)',
@@ -1070,7 +1070,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 brake-fluid specification, so none is printed as 2026 verification — the 2026 Getting Started Guide (read first-hand this run) shows the brake fluid reservoir in the engine-compartment layout but prints no spec. This catalog verifies <b>FMVSS No.116 DOT 3 or DOT 4</b> in the 2025 BRZ manual Fluids table at the <b>2025</b> scope — that scope is pointed at, not stretched; confirm the 2026 spec from the car book or reservoir cap before buying. <b>Carried conflict, as a warning only:</b> the Toyota GR86 manual for the same hardware prints DOT 3 only — the Subaru book is the wider one, and the BRZ follows Subaru. Use only freshly opened fluid; never DOT 5 silicone. Grey rows are placeholders only.'
 }
 ], [22653,22774]);
-RPF_REGISTER("g|1900", [
+RPF_REGISTER("g|1899", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2023, y1: 2023,
 title: 'Oil Filter — 2023 Mercedes-Benz GLC (Spec-Compliant Filter Only) — HELD',
@@ -1092,3 +1092,25 @@ rows: [
 companion: 'HELD honestly for 2023: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2023 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2023 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24461,24782]);
+RPF_REGISTER("g|2256", [
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2004, y1: 2005,
+title: 'Glow Plugs — 2004–2005 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LLY)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '63G',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '63G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '63G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco 63G, quantity 8 - GM/ACDelco Duramax Maintenance Parts Guide: LLY 2004-2005 = 63G. DIESEL only. Grey rows - live rows owed.'
+},
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L Duramax DIESEL', y0: 2004, y1: 2005,
+title: 'Glow Plugs — 2004–2005 Chevrolet Silverado 3500HD (6.6L Duramax DIESEL, LLY)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '63G',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '63G', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '63G', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco 63G, quantity 8 - GM/ACDelco Duramax Maintenance Parts Guide: LLY 2004-2005 = 63G. DIESEL only. Grey rows - live rows owed.'
+}
+], [33922,33926]);

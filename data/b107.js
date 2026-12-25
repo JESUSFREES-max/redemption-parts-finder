@@ -309,7 +309,7 @@ rows: [
 companion: 'Spec <b>verified for 2026</b>: same 2026 book — <b>DEX-COOL 50/50 only</b> (p.293) and the <b>1.3L system at 7.8 qt (7.4 L)</b> (p.296), a full quart-plus more than the 1.2L — do not copy the other engine\'s capacity onto a fill order. Drain/fill at <b>150,000 mi or six years</b>. GMW3420 wording is <b>CARRIED</b> from this catalog\'s 2020-2025 GX verification on the basis stated in the 1.2L entry. Surge-tank cap, thermostat and pump numbers are held in their own entries. Grey rows.'
 }
 ], [20537,20621]);
-RPF_REGISTER("g|1744", [
+RPF_REGISTER("g|1743", [
 {
 partId: 'cv-axle', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Shafts / CV Axles — 2026 Kia EV9 (RWD Rear / AWD Front + Rear) — HELD',
@@ -351,7 +351,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a drive shaft / half-shaft number to the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. Layout, verified by the EPA 2025 record in the engine-specs entry: the Long Range RWD car drives the REAR wheels only (single 221 kW ACPM motor); Dual Motor cars add front shafts — a front CV axle order for an RWD car is a part for hardware the car does not have. Shafts mate to the drive units (KAF1 fluid — see the gearbox-fluid entry, verified for 2025 in batch 1257). Confirm by VIN, drivetrain and side. Grey rows are placeholders only.'
 }
 ], [21058,21193,21234,25072]);
-RPF_REGISTER("g|1767", [
+RPF_REGISTER("g|1766", [
 {
 partId: 'tie-rod-end', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Tie Rod Ends — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — EPS Rack, Free Play Verified)',
@@ -453,7 +453,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tie rod end part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> ends are bought by side and VIN, with an alignment budgeted after replacement; the 2025 Owner Manual specifications, read first-hand this run, give the steering check this part is judged against — <b>free play less than 1.2 in. (30 mm)</b> — and excess play is diagnosed across the end, the inner joint and the rack before any one part is sold. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — never borrow a Solterra end on platform similarity. Grey rows are placeholders only.'
 }
 ], [22031,22064,22114,22188,22222,22261,22305,22338,22483,25738]);
-RPF_REGISTER("g|1810", [
+RPF_REGISTER("g|1809", [
 {
 partId: 'lug-nuts', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Genesis Electrified GV70 (Bolts, not nuts; 2026 torque HELD)',
@@ -485,7 +485,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 wheel bolt torque, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer verifies <b>120 Nm (90 ft lbs)</b> for the 8V car — do not assume it carries to 2026; confirm the torque for the actual car. These are bolts, not lug nuts, despite the partId name. Tighten crosswise and re-check with a torque wrench. Grey rows are placeholders only.'
 }
 ], [22527,22861,23198]);
-RPF_REGISTER("g|1947", [
+RPF_REGISTER("g|1946", [
 {
 partId: 'crankshaft-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Seal (Front) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -527,7 +527,7 @@ rows: [
 companion: 'Discovery only: front crankshaft seal 90311-40022 appears consistently in FSM-based 5VZ timing belt parts lists and OEM kit contents (one per job, with cam seals 90311-38051 x2). Not read on a genuine-part page in this pass, so held - but it is a mandatory companion part at every 90k timing belt service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26104,31084,33437]);
-RPF_REGISTER("g|1974", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'maf-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Mass Air Flow (MAF) Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -769,7 +769,7 @@ rows: [
 companion: '<b>Held honestly:</b> the mass air flow sensor sits in the intake tract ahead of the turbo on 1.5L forms and meters intake air for fueling; a contaminated element causes lean and drivability faults, and sensor forms differ by engine - match to the engine fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26023,26622,26842,27074,27296,27505,27733,27944,28169,28375,28570,28972,29196,29385,29533,29728,30352,30566,30756,30949,31060,31342,31517,31837]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -811,7 +811,7 @@ rows: [
 companion: 'Positive/negative cable assemblies differ by engine and cab; OE cable numbers not read in a primary source this pass - held. Trap: 5VZ ground and starter cable routing differs from 4-cylinder; corroded ends mimic starter/alternator failure - voltage-drop test before replacing components. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26167,26425,29689,33556]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -833,3 +833,25 @@ rows: [
 companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted on every form in this range; no reservoir number was verified in this build, so none is printed - a reservoir is condemned on proven cracking or leakage, and the pump grommet seal is renewed with it. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26476,31271]);
+RPF_REGISTER("g|2260", [
+{
+partId: 'battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Battery (12V) — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Battery (12V) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Battery (12V) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Battery (12V) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Owner manuals give no group size/CCA in the tables read; secondary fitments variously list groups 75, 78 and 34/78 with OE CCA stated as both 600 and 770 - a single group must not be printed until a VIN-scoped ACDelco catalog application is read. Discovery only: side-terminal, Group 78 most-cited. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 1999, y1: 2006,
+title: 'Battery (12V) — 1999–2006 Chevrolet Silverado 3500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Battery (12V) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Battery (12V) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Battery (12V) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Owner manuals give no group size/CCA in the tables read; secondary fitments variously list groups 75, 78 and 34/78 with OE CCA stated as both 600 and 770 - a single group must not be printed until a VIN-scoped ACDelco catalog application is read. Discovery only: side-terminal, Group 78 most-cited. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33946,33967]);

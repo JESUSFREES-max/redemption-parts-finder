@@ -1030,7 +1030,7 @@ rows: [
 companion: 'Verified for 2026: Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run) — <b>LED headlamps and LED taillamps are this car\'s lighting, also available with DIGITAL LIGHT technology</b> — and the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) carries a full DIGITAL LIGHT section of its own, so the LED fitment is a 2026 book fact, not a carry. Service is at the lamp-unit level, by side and equipment, confirmed by VIN. <b>Held:</b> the assembly number — no source read this run prints one. <b>Trap:</b> there is no replaceable halogen or HID bulb to buy for an LED lamp. This scope is new in the 2026 layer (the 2025 layer carried no lighting entry). Grey rows are placeholders only.'
 }
 ], [15269,15349,15618,15655,15771,15804,15883,20389,22875,23000,23073]);
-RPF_REGISTER("g|1743", [
+RPF_REGISTER("g|1742", [
 {
 partId: 'water-pump', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Pump (Electric Water Pump) — 2026 Kia EV9 — HELD',
@@ -1062,7 +1062,7 @@ rows: [
 companion: '<b>Held honestly:</b> the Model Y has no belt-driven water pump — coolant is moved by electric pump(s) in the thermal system — but no Tesla catalog line pinning an electric coolant pump number to the Model Y was verified in any year, in either neighbouring layer or this run, so no number is printed. This partId is new to the 2025 Model Y layer in this catalog (it exists previously only in the 2026 layer, held the same way). System context verified for 2025 in batch 1257: one G-48 / HTF-LS coolant spec serves the thermal system (see the coolant entry — never mix the two, and the build plant decides which is in the car); Tesla directs owners not to open the coolant reservoir — pump diagnosis is scan-tool, professional work. Confirm any pump number by VIN. Grey rows are placeholders only.'
 }
 ], [21055,21199,25036]);
-RPF_REGISTER("g|1766", [
+RPF_REGISTER("g|1765", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Control Arms — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Trim / Package Splits)',
@@ -1154,7 +1154,7 @@ rows: [
 companion: '<b>Held honestly:</b> no control arm part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Upper vs lower, left vs right and 2WD vs 4WD are separate parts, and whether a ball joint services separately from its arm is service-manual data held with the numbers. The 2025 truck\'s front suspension is an independent short/long-arm design with torsion bars (GMC Pressroom specifications, read first-hand this run). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Confirm by position, side and VIN. Grey rows are placeholders only.'
 }
 ], [22030,22062,22220,22259,22303,22335,25717,25763,25782]);
-RPF_REGISTER("g|1942", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'tie-rod-end', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod End — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1376,9 +1376,29 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Tie Rod End — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 1999, y1: 2006,
+title: 'Tie Rod End — 1999–2006 Chevrolet Silverado 3500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25891,26153,26812,27056,27278,27487,27699,27912,28140,28347,28552,28744,28947,30321,30542,30726,30926,31160,31326,31488,31807,33872]);
-RPF_REGISTER("g|2063", [
+], [25891,26153,26812,27056,27278,27487,27699,27912,28140,28347,28552,28744,28947,30321,30542,30726,30926,31160,31326,31488,31807,33872,33952,33973]);
+RPF_REGISTER("g|2062", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

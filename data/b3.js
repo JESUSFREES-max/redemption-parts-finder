@@ -403,7 +403,7 @@ rows: [
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.279 capacities: <b>3.6L engine oil with filter 6 qt (5.6 L)</b>; p.234 groups 3.6L/5.7L oil selection together and refers to p.276, whose line reads Mopar SAE 0W-20 full synthetic meeting MS-6395, API Starburst (the p.276 page itself rendered blank in the mirror this run — grade/spec corroborated by the book\'s own cross-reference and Mopar\'s published 2026 Durango oil guidance; treat the MS-6395 line as verified-by-corroboration, capacities as direct-read). Oil-change cap for 3.6L/5.7L: never over <b>10,000 mi / 12 months / 350 hours</b>. Grey rows.'
 }
 ], [19941,21969]);
-RPF_REGISTER("g|1785", [
+RPF_REGISTER("g|1784", [
 {
 partId: 'tail-light-assembly', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
 title: 'Tail Light Assemblies — 2026 Chrysler Pacifica 3.6L V6 Gas (Numbers HELD — No 2026 Lamp Table Read)',
@@ -425,7 +425,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 tail light assembly number. Assembly numbers by side HELD by VIN; never sell incandescent bulbs for this car by habit from older Volkswagens without checking the lamp on the car. Grey rows are placeholders only.'
 }
 ], [22192,22598]);
-RPF_REGISTER("g|1812", [
+RPF_REGISTER("g|1811", [
 {
 partId: 'key-fob', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob — 2026 Volkswagen ID.4 (Numbers HELD)',
@@ -457,7 +457,7 @@ rows: [
 companion: 'Ford 2026 Transit Order Guide (Ford media site, fromtheroad.ford.com, 04/01/26 and 04/30/26 updates, read first-hand this run) Major Product Changes: <b>Keyless push button Start standard on all models</b> for 2026, and the standard-equipment pages list Push-Button Start on every series (Intelligent Access with push-button start on Passenger Van XLT). No 2026 fob or transmitter number was read first-hand this run, so none is printed. A replacement fob is a programming job, not just a part sale — budget the provisioning procedure and confirm by VIN. (The fob BATTERY is its own entry in this batch.) Grey rows, hunts owed.'
 }
 ], [22575,22662,22708]);
-RPF_REGISTER("g|1943", [
+RPF_REGISTER("g|1942", [
 {
 partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel Hub Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -519,7 +519,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wheel hub / bearing assemblies ARE fitted on every form in this range (2WD/4WD forms differ); no hub number was verified in this build, so none is printed - a hub is condemned on proven play, roughness or noise evidence isolated to that corner. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25894,26157,26421,29679,29904,31287]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'shift-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Shift Cable / Linkage - 2021-2025 Nissan Rogue (HELD)',
@@ -541,7 +541,7 @@ rows: [
 companion: '<b>Held honestly:</b> shift actuation in this range is by cable or electronic rotary shifter by year and trim (later forms are shift-by-wire with no service cable run to the transmission); no cable number was verified in this build, so none is printed - whether a cable exists at all follows the shifter form fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31144,31552]);
-RPF_REGISTER("g|2163", [
+RPF_REGISTER("g|2162", [
 {
 partId: 'quarter-window-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Quarter Window Glass - 2017-2022 Honda CR-V (HELD)',

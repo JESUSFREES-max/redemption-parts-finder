@@ -4191,5 +4191,256 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batches 2074-2077: GMT800 Chevrolet Silverado - 2026-12-24 (GMT800 continuation; Prius stocking hunt first - 0 merge-ready, see project.md).
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 1999,
+title: 'Oil Filter — 1999 Chevrolet Silverado 1500 (4.3L V6 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF52',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF52', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF52', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '1999 manual p.6-77: PF52 for VIN W (4.3L V6 GAS) - a one-year trap: the 1999 4.3L does NOT take the PF47 used from 2000. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.8L V8 GAS', y0: 1999, y1: 1999,
+title: 'Oil Filter — 1999 Chevrolet Silverado 1500 (4.8L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF59',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '1999 manual p.6-77: PF59 for this V8 GAS engine. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8 GAS', y0: 1999, y1: 1999,
+title: 'Oil Filter — 1999 Chevrolet Silverado 1500 (5.3L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF59',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '1999 manual p.6-77: PF59 for this V8 GAS engine. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.0L V8 GAS', y0: 1999, y1: 1999,
+title: 'Oil Filter — 1999 Chevrolet Silverado 1500 (6.0L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF59',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '1999 manual p.6-77: PF59 for this V8 GAS engine. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 2000, y1: 2002,
+title: 'Oil Filter — 2000–2002 Chevrolet Silverado 1500 (4.3L V6 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF47',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF47', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF47', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2000 manual p.6-75 / 2001 p.6-83 / 2002 p.6-90: PF47 for this engine. V8 GAS filters change PF59 (1999-2002) to PF44 (2003-2004) to PF46 (2005-2006) - never carry PF46 backwards. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.8L V8 GAS', y0: 2000, y1: 2002,
+title: 'Oil Filter — 2000–2002 Chevrolet Silverado 1500 (4.8L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF59',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2000 manual p.6-75 / 2001 p.6-83 / 2002 p.6-90: PF59 for this engine. V8 GAS filters change PF59 (1999-2002) to PF44 (2003-2004) to PF46 (2005-2006) - never carry PF46 backwards. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8 GAS', y0: 2000, y1: 2002,
+title: 'Oil Filter — 2000–2002 Chevrolet Silverado 1500 (5.3L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF59',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2000 manual p.6-75 / 2001 p.6-83 / 2002 p.6-90: PF59 for this engine. V8 GAS filters change PF59 (1999-2002) to PF44 (2003-2004) to PF46 (2005-2006) - never carry PF46 backwards. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.0L V8 GAS', y0: 2000, y1: 2002,
+title: 'Oil Filter — 2000–2002 Chevrolet Silverado 1500 (6.0L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF59',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF59', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2000 manual p.6-75 / 2001 p.6-83 / 2002 p.6-90: PF59 for this engine. V8 GAS filters change PF59 (1999-2002) to PF44 (2003-2004) to PF46 (2005-2006) - never carry PF46 backwards. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 2003, y1: 2004,
+title: 'Oil Filter — 2003–2004 Chevrolet Silverado 1500 (4.3L V6 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF47',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF47', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF47', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2003 manual pp.5-121/5-122 and 2004 p.6-16 (GM 25010792): PF47 for this engine. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.8L V8 GAS', y0: 2003, y1: 2004,
+title: 'Oil Filter — 2003–2004 Chevrolet Silverado 1500 (4.8L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF44',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF44', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF44', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2003 manual pp.5-121/5-122 and 2004 p.6-16 (GM 25010633): PF44 for this engine. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8 GAS', y0: 2003, y1: 2004,
+title: 'Oil Filter — 2003–2004 Chevrolet Silverado 1500 (5.3L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF44',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF44', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF44', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2003 manual pp.5-121/5-122 and 2004 p.6-16 (GM 25010633): PF44 for this engine. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.0L V8 GAS', y0: 2003, y1: 2004,
+title: 'Oil Filter — 2003–2004 Chevrolet Silverado 1500 (6.0L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'PF44',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'PF44', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'PF44', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '2003 manual pp.5-121/5-122 and 2004 p.6-16 (GM 25010633): PF44 for this engine. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2004,
+title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.3L V6 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 in every gasoline replacement-parts table 1999-2003 for this engine; 2004 table gives GM 25121792 / GF626. The 2005-2006 gasoline tables list NO fuel filter - do not carry GF626 into 2005-2006. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.8L V8 GAS', y0: 1999, y1: 2004,
+title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.8L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 in every gasoline replacement-parts table 1999-2003 for this engine; 2004 table gives GM 25121792 / GF626. The 2005-2006 gasoline tables list NO fuel filter - do not carry GF626 into 2005-2006. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8 GAS', y0: 1999, y1: 2004,
+title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (5.3L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 in every gasoline replacement-parts table 1999-2003 for this engine; 2004 table gives GM 25121792 / GF626. The 2005-2006 gasoline tables list NO fuel filter - do not carry GF626 into 2005-2006. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.0L V8 GAS', y0: 1999, y1: 2004,
+title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (6.0L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'GF626',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'GF626', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco GF626 in every gasoline replacement-parts table 1999-2003 for this engine; 2004 table gives GM 25121792 / GF626. The 2005-2006 gasoline tables list NO fuel filter - do not carry GF626 into 2005-2006. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2005, y1: 2006,
+title: 'Fuel Filter — 2005–2006 Chevrolet Silverado 1500 (HELD - not listed by GM)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Fuel Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The 2005 and 2006 Silverado gasoline replacement-parts tables list NO fuel filter at all (only air filter, oil filter, spark plugs, wiper blades). Held exactly that way: no serviceable-filter number is printed for 2005-2006 GAS, and GF626 is NOT carried forward. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Headlight Bulb — 1999–2006 Chevrolet Silverado 1500 (9006 low / 9005 high)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '9006 (low beam) / 9005 (high beam)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '9006 (low beam) / 9005 (high beam)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '9006 (low beam) / 9005 (high beam)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified in GM owner-manual Replacement Bulbs charts at both ends of the run: 1999 p.6-73 low 9006 / high 9005, 2002 p.6-85 same, 2006 p.5-72 same - NO headlamp year split 1999-2006 for composite housings. LED UPGRADE (De\'s Pick standard): the LED upgrade takes the SAME sizes - 9006 LED low beam and 9005 LED high beam; the verified LED listing is still owed behind the best-value gate, so no LED row is printed yet - hunt owed, never a guessed listing. Sealed-beam work-truck housings, if fitted, are a different application - confirm housing type. When assembling any electrical connection, add dielectric grease to prevent corrosion. Grey rows - live rows owed.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
+title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 1500 (CF104 / GM 52485513)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CF104 (GM 52485513)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'CF104 (GM 52485513)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'CF104 (GM 52485513)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'GM 52485513 Passenger Compartment Air Filter Kit in the 1999-2002 Silverado manuals for all listed VIN codes; ACDelco equivalent CF104 (GM parts-rebate list: 52485513 / CF104). Scoped 1999-2002 only - see the 2003 conflict and 2004-2006 NOT EQUIPPED entries. Grey rows - live rows owed.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2003, y1: 2003,
+title: 'Cabin Air Filter — 2003 Chevrolet Silverado 1500 (HELD - primary sources conflict)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Cabin Air Filter - number HELD (2003 conflict)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Cabin Air Filter - number HELD (2003 conflict)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Cabin Air Filter - number HELD (2003 conflict)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'CONFLICTING PRIMARY SOURCES for 2003: the 2003 manual still prints GM 52485513, but GM Bulletin PIT3330G states that starting in the 2003 model year the passenger compartment air filter is no longer available as a factory option and the redesigned HVAC case has no filter cavity opening (2003-2006 Silverado, 2003-2007 Classic). Held for 2003 - do not order CF104 for a 2003 truck until the truck\'s HVAC case is inspected. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2004, y1: 2006,
+title: 'Cabin Air Filter — 2004–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Cabin Air Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Cabin Air Filter - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Cabin Air Filter - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No passenger-compartment filter row appears in the 2004, 2005 or 2006 gasoline replacement-parts tables, consistent with GM Bulletin PIT3330G (filter provision removed from the 2003 redesign onward). Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2002,
+title: 'PCV Valve — 1999–2002 Chevrolet Silverado 1500 (4.3L V6 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CV769C',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'CV769C', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'CV769C', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco CV769C for VIN W (4.3L V6 GAS) in the 1999-2002 Silverado replacement-parts tables. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'pcv-valve', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8 GAS', y0: 1999, y1: 2002,
+title: 'PCV Valve — 1999–2002 Chevrolet Silverado 1500 (5.3L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CV948C',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'CV948C', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'CV948C', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco CV948C for the V8 GAS codes (V/T/U, and G where listed) in the 1999-2002 tables; this entry is scoped to the 5.3L - the same CV948C row covers the 4.8L/6.0L codes in those tables. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'pcv-valve', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8 GAS', y0: 2003, y1: 2003,
+title: 'PCV Valve — 2003 Chevrolet Silverado 1500 (5.3L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'CV2001C',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'CV2001C', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'CV2001C', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'ACDelco CV2001C for V/T/U/N codes in the 2003 table (the 4.3L keeps CV769C in 2003). Scoped to 2003 as read; the 2004 PCV row was not completely extracted in this pass, so 2004 is not printed. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
+},
+{
+partId: 'fog-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Fog Light Bulbs — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Fog Light Bulbs - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Fog Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Fog Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No fog-lamp bulb number was read in a GM manual Replacement Bulbs chart in this pass (the 2006 chart read does not list a fog lamp). Secondary sources suggest a year split, but that is discovery only and is NOT printed until a primary chart is read. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [35,36,37,38,148,1183,1184,1185,1186,1187,1188,1189,1190,1191,1192,1203,1204,1205,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,7192,7193,7194,7195,7196,7197,7198,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,8371,8372,8373,8374,8375,8376,8377,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,12075,12076,12077,12078,12079,12080,12081,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512,17513,17514,17515,17516,17517,17518,17519,30460,30461,30462,30463,30464,30465,30466,30467,30468,30469,30470,30471,30472,30473,30474,30475,30476,30477,30478,30479,30480,30481,30482,30483,30484,30485,30486,30487,30488,30489,30490,30491,30492,30493,30494,30495,30496,30497,30498,30499,30500,30501,30502,30503,30504,30505,30506,30507,30508,30509,30510,30511,30512,30513,30514,30515,30516,30517,30518,30519,30520,30521,30522,30523,30524,30525,30526,30527,30528,30529,30530,30531,30532,30533,30534,30535,30536,30537,30538,30539,30540,30541,30542,30543,30544,30545,30546,30547,30548,30549,30550,30551,30552,30553,30554,30555,30556,30557,30558,30559,30560,30561,30562,30563,30564,30565,30566,30567,30568,30569,30570,30571,30572,30573,30574,30575,30576,30577,30578,30579,30580,30581,30582,30583,30584,30585,30586,30587,30588,30589,30590,30591,30592,30593,30594,30595,30596,30597,30598,30599,30600,30601,30602,30603,30604,30605,30606,30607,30608,30609,30610,30611,30612,30613,30614,30615,30616,30617,30618,30619,30620,30621,30622,30623,30624,30625,30626,30627,30628,30629,30630,30631,30632,30633,30634,30635,30636,30637,30638,30639,30640,30641,30642,30643,30644,30645,30646,30647,30648,30649,30650,30651,33820,33821,33822,33823,33824,33825,33826,33827,33828,33830,33831,33832,33833,33834,33835,33836,33837,33838,33839,33840,33841,33842,33843,33844,33845,33846,33847,33848,33849,33850,33851,33852,33853,33854,33855,33856,33857,33858,33859,33860,33861,33862,33863,33864,33865,33866,33867,33868,33869,33870,33871,33872,33873,33874,33875,33876,33877,33878,33879,33880,33881,33882,33883,33884,33885,33886,33887]);
+], [35,36,37,38,148,1183,1184,1185,1186,1187,1188,1189,1190,1191,1192,1203,1204,1205,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,7192,7193,7194,7195,7196,7197,7198,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,8371,8372,8373,8374,8375,8376,8377,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,12075,12076,12077,12078,12079,12080,12081,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512,17513,17514,17515,17516,17517,17518,17519,30460,30461,30462,30463,30464,30465,30466,30467,30468,30469,30470,30471,30472,30473,30474,30475,30476,30477,30478,30479,30480,30481,30482,30483,30484,30485,30486,30487,30488,30489,30490,30491,30492,30493,30494,30495,30496,30497,30498,30499,30500,30501,30502,30503,30504,30505,30506,30507,30508,30509,30510,30511,30512,30513,30514,30515,30516,30517,30518,30519,30520,30521,30522,30523,30524,30525,30526,30527,30528,30529,30530,30531,30532,30533,30534,30535,30536,30537,30538,30539,30540,30541,30542,30543,30544,30545,30546,30547,30548,30549,30550,30551,30552,30553,30554,30555,30556,30557,30558,30559,30560,30561,30562,30563,30564,30565,30566,30567,30568,30569,30570,30571,30572,30573,30574,30575,30576,30577,30578,30579,30580,30581,30582,30583,30584,30585,30586,30587,30588,30589,30590,30591,30592,30593,30594,30595,30596,30597,30598,30599,30600,30601,30602,30603,30604,30605,30606,30607,30608,30609,30610,30611,30612,30613,30614,30615,30616,30617,30618,30619,30620,30621,30622,30623,30624,30625,30626,30627,30628,30629,30630,30631,30632,30633,30634,30635,30636,30637,30638,30639,30640,30641,30642,30643,30644,30645,30646,30647,30648,30649,30650,30651,33820,33821,33822,33823,33824,33825,33826,33827,33828,33830,33831,33832,33833,33834,33835,33836,33837,33838,33839,33840,33841,33842,33843,33844,33845,33846,33847,33848,33849,33850,33851,33852,33853,33854,33855,33856,33857,33858,33859,33860,33861,33862,33863,33864,33865,33866,33867,33868,33869,33870,33871,33872,33873,33874,33875,33876,33877,33878,33879,33880,33881,33882,33883,33884,33885,33886,33887,33896,33897,33898,33899,33900,33901,33902,33903,33904,33905,33906,33907,33914,33915,33916,33917,33919,33928,33931,33933,33934,33935,33936,33937,33938]);
