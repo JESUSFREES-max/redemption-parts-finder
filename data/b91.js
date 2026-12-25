@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Carried, charge held:</b> the refrigerant TYPE is carried from this catalog\'s verified 2024 Super Duty layer — the 2024 book printed R-134a (YN-19) for this truck line, and no 2026 primary source read this run prints a refrigerant change: the genuine 2026 owner\'s manual\'s climate chapter states only that an under-hood label identifies the refrigerant fitted and that only qualified personnel should service the system. <b>Charge quantity HELD:</b> no 2026 source read this run prints a charge weight (the 2024 figure is NOT carried across generations of the book) — charge by the under-hood label on the individual truck. Never assume the F-150\'s refrigerant or charge applies to a Super Duty. Grey rows.'
 }
 ], [19723,19765,19931]);
-RPF_REGISTER("g|1967", [
+RPF_REGISTER("g|1966", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Mounting Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1068,9 +1068,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. held rather than called not-equipped, because the seal story splits by engine: GAS engines have no GDI high-pressure pump or mounting seal, while the Duramax DIESEL high-pressure pump mounts and seals in its own form in the valley - the engine fitted is the referee and no seal number is printed unverified. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'HPFP Mounting Seal — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'HPFP Mounting Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. mounting seals split by the DIESEL pump form fitted across the run (LB7 vs LLY/LBZ pump and cover forms differ); a seal is matched to the pump on the truck. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26026,27302,27511,27739,27950,28576,28978,29391,29734,29841,30137,30358,30577,30762,30954,31167,31348,31523,31843,34361]);
-RPF_REGISTER("g|1971", [
+], [26026,27302,27511,27739,27950,28576,28978,29391,29734,29841,30137,30358,30577,30762,30954,31167,31348,31523,31843,34361,34671]);
+RPF_REGISTER("g|1970", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1322,7 +1332,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the jack and tool kit split by cab form (stowage differs); a missing kit is completed as the jack, handle/extensions and lug wrench for this truck\'s wheel form - the winch and the kit are judged together. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26053,26700,26943,27160,27378,27588,27806,28032,28244,28452,28661,28857,29062,29264,29453,29574,30015,30235,30456,30464,30848,31622,31935,34250,34444]);
-RPF_REGISTER("g|2235", [
+RPF_REGISTER("g|2234", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Magnetic Oil Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',

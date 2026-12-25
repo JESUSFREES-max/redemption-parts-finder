@@ -832,7 +832,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
 ], [19724,19766,19932]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1974", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Cam Adjuster Seal (CVVT) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -864,7 +864,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam adjuster / VVT sealing IS present on both engines in this range (form follows the engine fitted); no seal number was verified in this build, so none is printed - adjuster sealing is renewed when the adjuster or cover is disturbed, and a VVT fault is proven by commanded-versus-actual cam evidence first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26106,29851,31100]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2082", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
@@ -896,7 +896,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo feed sealing washers ARE fitted on the turbocharged KR15DDT (2022-2025) and do not exist on the PR25DD (2021); no washer number was verified in this build, so none is printed - crush washers are one-time-use hardware, renewed every time the joint is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [30508,30889,31105]);
-RPF_REGISTER("g|2267", [
+RPF_REGISTER("g|2266", [
 {
 partId: 'strut-assembly', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Strut Assembly — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -916,5 +916,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Strut Assembly - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this truck has no MacPherson struts - the front suspension is double-wishbone with torsion bars and separate shock absorbers. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'strut-assembly', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Strut Assembly — 2001–2006 Chevrolet Silverado 3500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Strut Assembly - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Strut Assembly - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Strut Assembly - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this truck has no struts - the front suspension is control arms with shocks and coil springs (2WD) or torsion bars (4WD); see the shock absorber entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34198,34328]);
+], [34198,34328,34645]);

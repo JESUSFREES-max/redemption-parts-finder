@@ -731,7 +731,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
 ], [19624,19792]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -893,7 +893,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the differential fluid call splits by front vs rear axle and by locker form - the axle-specific entries carry the specific calls; this entry is the umbrella record and the axle fitted is the referee. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26560,26867,27021,27243,27452,27681,27894,28108,28299,28772,29316,30377,31173,31542,34148,34384]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2134", [
 {
 partId: 'front-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
@@ -1076,7 +1076,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the front reinforcement is the steel bumper structure itself on these trucks and splits by year form; crash parts are matched in person against the truck - no number is printed unverified. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31728,31965,32073,32181,32283,32385,32487,32589,32691,32793,32895,32997,33100,33209,33317,33739,34055,34453]);
-RPF_REGISTER("g|2181", [
+RPF_REGISTER("g|2179", [
 {
 partId: 'body-side-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Body Side Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1259,7 +1259,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2106-2109). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. side moldings split by position, cab/bed form and trim finish; moldings are matched in person against the truck and its trim level. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31775,32018,32127,32229,32331,32430,32535,32637,32739,32841,32940,33046,33148,33257,33365,33792,34098,34501]);
-RPF_REGISTER("g|2182", [
+RPF_REGISTER("g|2180", [
 {
 partId: 'window-trim-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Surround / Belt Molding - 2017-2022 Honda CR-V (HELD)',

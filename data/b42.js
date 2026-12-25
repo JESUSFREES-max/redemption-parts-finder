@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22874,23194]);
-RPF_REGISTER("g|2146", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'grille', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Grille - 2017-2022 Honda CR-V (HELD)',
@@ -967,7 +967,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. grilles split by year form (2001-2002 vs the 2003-2006 facelift, whose grille and lamp forms changed together) and by trim finish; the grille fitted is the referee. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111,33220,33328,33879,34464]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2153", [
 {
 partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Regulator - 2017-2022 Honda CR-V (HELD)',
@@ -1139,7 +1139,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. regulators split by door and by manual vs power form - the cable-driven power regulators on these trucks fail by frayed cable, and the regulator and motor are judged together at the same teardown. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31749,31986,32095,32203,32305,32407,32509,32611,32713,32815,32917,33020,33122,33231,33339,33884,34475]);
-RPF_REGISTER("g|2209", [
+RPF_REGISTER("g|2207", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',
@@ -1252,7 +1252,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2114-2117). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31940,32668,32770,32872,32974,33078,33183,33291,34017,34315,34625]);
-RPF_REGISTER("g|2262", [
+RPF_REGISTER("g|2261", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Banjo Washer (12 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1274,7 +1274,7 @@ rows: [
 companion: '<b>Verified negative:</b> no separate turbo feed washer service part is catalogued for this slot as a standalone buy - sealing rides with the turbocharger / line assembly entries; the gasoline engines have no turbo at all. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34187,34601]);
-RPF_REGISTER("g|2265", [
+RPF_REGISTER("g|2264", [
 {
 partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Breather Tube Flange Gasket — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

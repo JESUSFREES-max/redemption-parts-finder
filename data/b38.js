@@ -1153,7 +1153,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. turbo oil feed o-ring split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26005,28498,28900,29846,30274,30507,30688,30888,31104,31442,31667,34291]);
-RPF_REGISTER("g|2002", [
+RPF_REGISTER("g|2000", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1393,9 +1393,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. inner tie rod split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Inner Tie Rod — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. inner tie rods split by steering form and thread; play is proven at the joint itself with the boot peeled back before the rod is condemned, and alignment follows any tie-rod work. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26418,26613,26813,27057,27279,27488,27700,27913,28141,28348,28553,28745,29149,29512,30102,30322,30543,30727,30927,31292,31489,31808,34027,34329]);
-RPF_REGISTER("g|2111", [
+], [26418,26613,26813,27057,27279,27488,27700,27913,28141,28348,28553,28745,29149,29512,30102,30322,30543,30727,30927,31292,31489,31808,34027,34329,34646]);
+RPF_REGISTER("g|2109", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'ICCU (Integrated Charging Control Unit) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1427,7 +1437,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no ICCU on this vehicle - that is a Hyundai/Kia EV charge-control unit; this truck is a gasoline/diesel pickup with a conventional alternator charging system, so there is no such unit to buy. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31392,34240,34427]);
-RPF_REGISTER("g|2118", [
+RPF_REGISTER("g|2116", [
 {
 partId: 'horn', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Horn - 2017-2022 Honda CR-V (HELD)',
@@ -1607,9 +1617,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. horn split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Horn — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. horns split by note/form and mount; a dead horn is power and ground at the horn and the relay proven before the horn is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31709,31946,32058,32164,32266,32367,32469,32572,32674,32776,32878,32980,33083,33189,33297,33547,34033,34340]);
-RPF_REGISTER("g|2211", [
+], [31709,31946,32058,32164,32266,32367,32469,32572,32674,32776,32878,32980,33083,33189,33297,33547,34033,34340,34653]);
+RPF_REGISTER("g|2209", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',

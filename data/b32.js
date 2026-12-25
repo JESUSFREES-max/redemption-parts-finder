@@ -981,7 +981,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, and this merged scope includes the OCTA, whose element was expressly NOT asserted in this catalog\'s live 2025 layer, so no number is headlined here. CARRIED CONTEXT (labelled, not a 2026 headline): the live 2025 layer carries <b>LR129322</b> for the Ingenium cars and the 5.0L V8 (OCTA excluded) — named here only so the carried context is auditable; it is not asserted for 2026 and never for the OCTA. <b>Trap:</b> the OCTA\'s uprated intake/cooling hardware means a standard Defender element must never be assumed for it. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23351,23381]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1972", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Rear Brake Pads — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1184,7 +1184,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear pads split by rear disc vs rear drum form (both were built in this range) and by cab/bed brake package; the brake form fitted is proven at the wheel before ordering, and pads are renewed per axle with hardware. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26085,26798,27083,27305,27514,27742,27953,28123,28934,29348,29661,29886,30087,30307,30712,31474,31693,33943,33964,34197]);
-RPF_REGISTER("g|2172", [
+RPF_REGISTER("g|2170", [
 {
 partId: 'carpet', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Carpet / Floor Liner - 2017-2022 Honda CR-V (HELD)',

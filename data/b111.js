@@ -612,7 +612,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 remote key or transmitter number, so none is printed. A replacement remote is a programming / provisioning job, not just a part sale — confirm by VIN and budget the procedure. (The fob BATTERY is its own entry in this batch, held for 2026 with the 2025 CR2032 figure pointed at, not stretched.) Grey rows are placeholders only.'
 }
 ], [22839,22866,22922]);
-RPF_REGISTER("g|2143", [
+RPF_REGISTER("g|2141", [
 // Batch1927 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -786,3 +786,25 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door latches split by door and cab form and carry the lock actuator story with them on these doors; a door that will not latch is the latch, striker and hinge sag proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31735,31972,32081,32189,32291,32393,32495,32597,32699,32801,32903,33006,33108,33217,33325,34062,34461]);
+RPF_REGISTER("g|2233", [
+{
+partId: 'water-pump-union', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Water Pump Union Pipe - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Water Pump Union Pipe - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM)', part: 'Water Pump Union Pipe - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Water Pump Union Pipe - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this engine has no water-pump-to-oil-cooler union pipe - the 3100 water pump is a belt-driven front-cover pump with hose and bypass connections, not the module-to-oil-cooler union form this slot describes; that union is an Audi EA888-form part. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump-union', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Water Pump Union Pipe — 2001–2006 Chevrolet Silverado 3500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Water Pump Union Pipe - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Water Pump Union Pipe - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Water Pump Union Pipe - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the GMT800 pumps (GAS and Duramax DIESEL) are belt-driven front-cover pumps with no separate pump union pipe of the cartridge-pump form - there is no union pipe to buy for this truck. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [33175,34637]);

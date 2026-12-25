@@ -231,7 +231,7 @@ sizeNote: '<b>Thread:</b> M18 x 1.5 — the eCVT drain and filler plugs are the 
 companion: 'The hybrid transaxle drain plug — same hardware as the Prius eCVT. Gold Plug AP-05 is the verified magnetic replacement. Tracked buy rows are owed. Fresh gasket at every fluid change.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2174", [
+RPF_REGISTER("g|2172", [
 // Batch1930 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -416,7 +416,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2106-2109). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. visors split by side, trim/colour and option form (lighted mirror forms differ); a visor that will not stay up is its pivot proven before the visor is condemned. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31768,32008,32120,32222,32324,32423,32528,32630,32732,32834,32933,33039,33141,33250,33358,33784,34091,34494]);
-RPF_REGISTER("g|2246", [
+RPF_REGISTER("g|2245", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Engine Oil — 1999–2006 Chevrolet Silverado 2500HD (VERIFIED SPEC)',
