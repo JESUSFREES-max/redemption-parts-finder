@@ -1124,5 +1124,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Running Boards / Side Steps - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this is a low 4-door sedan - no running boards or side steps were fitted to the 1998 Corolla; there is no step to replace. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'side-step', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Running Boards / Side Steps — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Running Boards / Side Steps - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Running Boards / Side Steps - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Running Boards / Side Steps - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> a sedan has no running boards or side steps - entry is at sill height and the rocker panel (see the rocker-panel entry) is the part at that position; there is no step to buy for this car. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32944,33152,33369]);
+], [32944,33152,33369,34908]);

@@ -1093,5 +1093,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door weatherstrips split by door and cab form; wind noise and water leaks are the strip, door sag (hinge pins) and latch adjustment proven together - a new strip on a sagging door still leaks. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Door Weatherstrip Seal — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door weatherstrips split by door and by body-side vs door-side form; a wind or water leak is the seal, the door adjustment and the drains proven before the seal alone is condemned. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31785,32028,32137,32239,32341,32440,32545,32647,32749,32851,32950,33056,33158,33267,33375,34108,34511,34807]);
+], [31785,32028,32137,32239,32341,32440,32545,32647,32749,32851,32950,33056,33158,33267,33375,34108,34511,34807,34914]);

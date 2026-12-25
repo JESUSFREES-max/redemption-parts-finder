@@ -1675,5 +1675,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. mirror caps split by side and by the mirror form fitted (manual/power/heated/signal and tow-mirror forms differ); the cap is matched to the mirror on the truck. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Side Mirror Cover / Cap — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. mirror caps split by side and paint form; a cap is matched by side and the paint code fitted. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31783,32026,32135,32237,32339,32438,32543,32645,32747,32849,32948,33054,33156,33265,33373,34106,34509,34805]);
+], [31783,32026,32135,32237,32339,32438,32543,32645,32747,32849,32948,33054,33156,33265,33373,34106,34509,34805,34912]);

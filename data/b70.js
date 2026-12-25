@@ -796,8 +796,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fob covers are an accessory buy matched to this truck\'s keyless-entry fob form (see the key-fob entry) - the cover must not block the fob buttons in use. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Key Fob Cover / Case — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a fob cover is a universal accessory case for this car\'s smart key - no Infiniti OE part number exists for it; a cover is matched by the fob\'s button form fitted. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31799,32253,32355,32559,32661,32763,32865,32967,33070,33172,33281,33389,34120,34525,34821]);
+], [31799,32253,32355,32559,32661,32763,32865,32967,33070,33172,33281,33389,34120,34525,34821,34928]);
 RPF_REGISTER("g|2252", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2004,

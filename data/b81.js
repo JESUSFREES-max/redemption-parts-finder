@@ -1551,8 +1551,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the antenna mast splits by its mount form (fixed mast vs the later forms) and includes the radio antenna story; a dead radio is the mast, its cable and the ground at its base proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Antenna Mast — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the antenna on this range is a roof fin form carrying radio/satellite content by trim; a fin is matched by its content and paint form - a dead radio is the fin, its cable and the head unit proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31782,32025,32134,32236,32338,32437,32542,32644,32746,32848,32947,33053,33155,33264,33372,34105,34508,34804]);
+], [31782,32025,32134,32236,32338,32437,32542,32644,32746,32848,32947,33053,33155,33264,33372,34105,34508,34804,34911]);
 RPF_REGISTER("g|2227", [
 {
 partId: 'glow-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

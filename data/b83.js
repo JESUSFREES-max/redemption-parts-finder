@@ -1083,8 +1083,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. pedal pads split by transmission (automatic brake pad is wide, manual clutch/brake pads are narrow) and are a wear-and-grip safety item - a worn-smooth pad is renewed, never driven on metal. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Pedal Pads — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. pedal pads split by pedal (brake vs accelerator forms differ and this car is automatic, so there is no clutch pad); a worn pad is a grip/safety item renewed on wear evidence. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31774,32014,32126,32228,32330,32429,32534,32636,32738,32840,32939,33045,33147,33256,33364,33791,34097,34500,34796]);
+], [31774,32014,32126,32228,32330,32429,32534,32636,32738,32840,32939,33045,33147,33256,33364,33791,34097,34500,34796,34903]);
 RPF_REGISTER("g|2245", [
 {
 partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
