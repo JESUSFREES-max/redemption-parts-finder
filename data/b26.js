@@ -1451,8 +1451,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> emblems split by position (grille, trunk, fender scripts); the emblem is matched to the position before ordering. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Emblems & Nameplates — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. emblems split by position (grille, tailgate, fender badges) and by year script (Silverado lettering changed across the run); the badge fitted is the referee. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31743,32089,32197,32299,32401,32503,32605,32707,32809,32911,33014,33116,33225,33333]);
+], [31743,32089,32197,32299,32401,32503,32605,32707,32809,32911,33014,33116,33225,33333,34068]);
 RPF_REGISTER("g|2227", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -1514,8 +1524,18 @@ rows: [
 ],
 sizeNote: 'Not equipped - do not list a trunk lid for a pickup.',
 companion: 'VERIFIED NEGATIVE: Tacoma is a pickup - there is no trunk or trunk lid on any 1995-2004 Tacoma. Cargo closure is the tailgate (see tailgate entry) and an optional tonneau/canopy, neither of which is a trunk lid. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Trunk Lid — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this is a pickup truck with a cargo bed and a tailgate - there is no trunk lid on this vehicle; the rear closing panel is the tailgate entry. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32397,32499,32805,33010,33221,33755]);
+], [32397,32499,32805,33010,33221,33755,34065]);
 RPF_REGISTER("g|2246", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

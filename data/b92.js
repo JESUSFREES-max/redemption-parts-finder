@@ -1241,5 +1241,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the clock spring (spiral cable) carries the horn, cruise and airbag circuits through the wheel; a horn/airbag-light fault that changes with steering angle is the clock spring proven before the column is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Clock Spring (SRS) — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the clock spring carries wheel controls and the driver airbag circuit; an airbag light with dead wheel controls is the clock spring proven before the module is blamed, and the wheel is kept centred during any column work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31772,32012,32124,32226,32328,32427,32532,32634,32736,32838,32937,33043,33145,33254,33362]);
+], [31772,32012,32124,32226,32328,32427,32532,32634,32736,32838,32937,33043,33145,33254,33362,34095]);

@@ -853,8 +853,18 @@ rows: [
 ],
 sizeNote: 'Clogged nozzles usually clear with a pin — replace only if cracked.',
 companion: 'Hood/cowl-mounted washer jets, typically 2. No OEM number verified in this pass; universal adjustable jets fit but aim/spray pattern differs. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Windshield Washer Nozzles — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. nozzles are cowl/hood-mounted and split by form across the run; a weak spray is the pump, hoses and clogged nozzles proven in that order. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31756,32108,32210,32312,32448,32516,32618,32720,32822,32958,33027,33129,33238,33346,33772]);
+], [31756,32108,32210,32312,32448,32516,32618,32720,32822,32958,33027,33129,33238,33346,33772,34080]);
 RPF_REGISTER("g|2200", [
 {
 partId: 'windshield-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1005,5 +1015,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the windshield molding/seal is counted with glass work on this bonded-glass car; a windshield leak is the seal/molding and the pinch-weld proven before glass is ordered. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Windshield Seal / Weatherstrip — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the windshield is urethane-set - the weatherstrip in this slot is the reveal molding/seal around the glass, matched to the GMT800 form; glass work is specialist work. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31788,32031,32140,32242,32344,32443,32548,32650,32752,32854,32953,33059,33161,33270,33378]);
+], [31788,32031,32140,32242,32344,32443,32548,32650,32752,32854,32953,33059,33161,33270,33378,34111]);

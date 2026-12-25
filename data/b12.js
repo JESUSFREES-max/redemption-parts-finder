@@ -749,8 +749,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the dash pad/panel is a sedan interior panel matched to the E110 form and interior colour; dash work counts the cluster, vents and glove box with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Dashboard / Instrument Panel — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the dash panel is matched to the GMT800 cab form (1999-2002 vs 2003-2006 interiors differ); dash work is trim work - clips and screws are renewed, not forced. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31762,32002,32114,32216,32318,32417,32522,32624,32726,32828,32927,33033,33135,33244,33352]);
+], [31762,32002,32114,32216,32318,32417,32522,32624,32726,32828,32927,33033,33135,33244,33352,34085]);
 RPF_REGISTER("g|2175", [
 {
 partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -912,5 +922,15 @@ rows: [
 ],
 sizeNote: 'Match tach, transmission and era — a V6 tach cluster reads wrong in a 4-cyl truck without correction.',
 companion: 'Cluster splits: with tach (SR5/V6) vs without (base 4-cyl), mechanical vs later electronic odometer era, 1995-97 / 1998-2000 / 2001-04 styling, and Double Cab automatic applications. Engine/transmission affects speedometer calibration — verify by VIN. No OEM number verified. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Instrument Cluster — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. clusters split by year (1999-2002 vs 2003-2006), transmission and gauge package, and GMT800 stepper-motor failure is the known fault - a dead gauge is the cluster\'s stepper motors proven before the sender is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31763,32003,32115,32217,32319,32418,32523,32625,32727,32829,32928,33034,33136,33245,33353,33779]);
+], [31763,32003,32115,32217,32319,32418,32523,32625,32727,32829,32928,33034,33136,33245,33353,33779,34086]);

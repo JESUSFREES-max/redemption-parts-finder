@@ -1286,8 +1286,18 @@ rows: [
 ],
 sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyota EPC/parts.toyota.com page confirming this exact number was retrieved 2026-12-24, so number is held, not verified. Confirm by VIN on partsouq.com / parts.toyota.com before ordering.',
 companion: 'Steel reinforcement behind the front bumper face, year-split sensitive. Fascia splits: 1995-97, 1998-2000 and 2001-04 front ends differ (grille, bumper and valance shapes are not interchangeable across splits) - confirm year split and 2WD vs 4WD/PreRunner bumper/grille variant by VIN. No primary number retrieved - held. Replace, do not straighten, after a bend - it is crash structure. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Front Bumper Reinforcement — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the reinforcement bar is matched to the GMT800 front form and splits by 1500 vs HD face years (2003+ facelift); crash damage is never straightened - the bar is replaced. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31728,31965,32073,32181,32283,32385,32487,32589,32691,32793,32895,32997,33100,33209,33317,33739]);
+], [31728,31965,32073,32181,32283,32385,32487,32589,32691,32793,32895,32997,33100,33209,33317,33739,34055]);
 RPF_REGISTER("g|2187", [
 {
 partId: 'body-side-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1449,8 +1459,18 @@ rows: [
 ],
 sizeNote: 'Measure the door/cab section needed — full kits for the wrong cab waste money.',
 companion: 'Adhesive/clip side mouldings by cab and bed length; SR5/Limited chrome/black treatments differ, S-Runner colour-keyed. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Body Side Molding — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. side moldings split by cab/bed position and by trim (chrome vs body-colour); the molding fitted is matched by position before ordering. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31775,32018,32127,32229,32331,32430,32535,32637,32739,32841,32940,33046,33148,33257,33365,33792]);
+], [31775,32018,32127,32229,32331,32430,32535,32637,32739,32841,32940,33046,33148,33257,33365,33792,34098]);
 RPF_REGISTER("g|2188", [
 {
 partId: 'window-trim-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1601,5 +1621,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> belt moldings split by door and position; a lifting molding lets water into the door - the molding and its clips are replaced together. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Window Surround / Belt Molding — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. belt moldings split by door and side; a whistle or water leak at the belt line is the molding and run channel proven in that order. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31776,32019,32128,32230,32332,32431,32536,32638,32740,32842,32941,33047,33149,33258,33366]);
+], [31776,32019,32128,32230,32332,32431,32536,32638,32740,32842,32941,33047,33149,33258,33366,34099]);

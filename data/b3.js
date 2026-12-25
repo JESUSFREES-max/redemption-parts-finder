@@ -702,5 +702,15 @@ rows: [
 ],
 sizeNote: 'Xtracab pop-out glass is a junkyard item; Double Cab rear-door quarter is 2001-2004 only.',
 companion: 'Xtracab side quarter glass (pop-out on many trims) and Double Cab rear-door quarter glass (2001-2004 only) are different parts. Regular Cab has no quarter window. No OEM number verified from a primary Toyota page in this pass. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Quarter Window Glass — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. quarter glass applies to extended-cab rear side windows, splitting by side and by fixed vs opening form; regular/crew forms differ - the glass fitted is the referee. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31748,31985,32094,32202,32304,32406,32508,32610,32712,32814,32916,33019,33121,33230,33338,33764]);
+], [31748,31985,32094,32202,32304,32406,32508,32610,32712,32814,32916,33019,33121,33230,33338,33764,34073]);

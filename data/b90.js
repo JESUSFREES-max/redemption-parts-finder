@@ -394,8 +394,18 @@ rows: [
 ],
 sizeNote: 'Used visors sag too — check pivot tension before buying used.',
 companion: 'Driver/passenger visors, with/without vanity mirror by trim; colour by trim code. Mounting is era-consistent but verify 1995-97 vs later clip style. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Sun Visor — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. visors split by side and by lighted-mirror fitment; the visor fitted is matched by side before ordering. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31768,32008,32120,32222,32324,32423,32528,32630,32732,32834,32933,33039,33141,33250,33358,33784]);
+], [31768,32008,32120,32222,32324,32423,32528,32630,32732,32834,32933,33039,33141,33250,33358,33784,34091]);
 RPF_REGISTER("g|2248", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,

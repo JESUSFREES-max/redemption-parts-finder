@@ -1535,5 +1535,15 @@ rows: [
 ],
 sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyota EPC/parts.toyota.com page confirming this exact number was retrieved 2026-12-24, so number is held, not verified. Confirm by VIN on partsouq.com / parts.toyota.com before ordering.',
 companion: 'Front doors fit Regular Cab, Xtracab and Double Cab (front doors). Xtracab has NO separate rear doors - its cab access is through the same front doors (no suicide/club doors on Gen1 Xtracab); state this to buyers who ask for Xtracab rear doors. Vent-window vs full-glass and trim variants exist by year. No primary number retrieved - held. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Front Door Shell — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door shells split by side and by cab form (regular vs extended/crew rear-door build differs); the shell fitted is matched by side and cab before ordering. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31732,32078,32186,32288,32390,32492,32594,32696,32798,32900,33003,33105,33214,33322,33745]);
+], [31732,32078,32186,32288,32390,32492,32594,32696,32798,32900,33003,33105,33214,33322,33745,34059]);

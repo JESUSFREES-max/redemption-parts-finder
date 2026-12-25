@@ -1426,5 +1426,15 @@ rows: [
 ],
 sizeNote: 'Universal brackets fit the rear; front needs the bumper-correct moulded bracket to look right.',
 companion: 'Front bracket is bumper/valance dependent (2WD vs 4WD/PreRunner bumper differs, chrome vs painted); rear plate mounts at rear bumper/lamp area. Many trucks run no front bracket. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'License Plate Bracket — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the front bracket is state-fitment dependent and the rear plate mounts in the step bumper; the bracket fitted is the referee. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31781,32024,32133,32235,32337,32436,32541,32643,32745,32847,32946,33052,33154,33263,33371,33798]);
+], [31781,32024,32133,32235,32337,32436,32541,32643,32745,32847,32946,33052,33154,33263,33371,33798,34104]);

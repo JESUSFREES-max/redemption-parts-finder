@@ -6034,6 +6034,8 @@ oemBrand: 'Toyota (OEM)', oemPart: 'DENSO K16TR11 (3194) / NGK BKR5EKB-11 (3967)
 rows: [
 { brand: 'DENSO', part: 'DENSO (3194) K16TR11 Spark Plugs, Pack of 4', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B005BR0P8Y?tag=redemptionm06-20' },
+{ brand: 'DENSO', part: '3194 (K16TR11) Spark Plug (each — order 6 for the set of 6)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3194' },
 { brand: 'Toyota (OEM)', part: 'DENSO K16TR11 (3194) / NGK BKR5EKB-11 (3967)', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: 'DENSO K16TR11 (3194) / NGK BKR5EKB-11 (3967)', price: '—', where: 'eBay', nolisting: true }
 ],
@@ -6138,6 +6140,8 @@ oemBrand: 'Toyota (OEM)', oemPart: 'DENSO 951-0001',
 rows: [
 { brand: 'DENSO', part: 'DENSO 951-0001 Electric Fuel Pump', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00108CKIG?tag=redemptionm06-20' },
+{ brand: 'DENSO', part: '951-0001 Electric Fuel Pump — pump only, WITHOUT fuel sending unit (each)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Ffuel-pump%2Fdenso%2Fnp9510001' },
 { brand: 'DENSO', part: 'DENSO 951-0001 Electric Fuel Pump', price: 'See today\'s price', where: 'PartsGeek',
 url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fchbgd1r-toyota-tacoma-electric-fuel-pump.html' },
 { brand: 'Toyota (OEM)', part: 'DENSO 951-0001', price: '—', where: 'Amazon', nolisting: true },
@@ -6405,6 +6409,8 @@ partId: 'oxygen-sensor-downstream', make: 'Toyota', model: 'Tacoma', y0: 2000, y
 title: 'Oxygen Sensor Downstream - 2000-2004 — 2000–2004 Toyota Tacoma',
 oemBrand: 'Toyota (OEM)', oemPart: 'DENSO 234-4189',
 rows: [
+{ brand: 'DENSO', part: '234-4189 Downstream Oxygen Sensor (each)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Foxygen-sensor%2Fdenso%2Fnp2344189' },
 { brand: 'DENSO', part: 'DENSO 234-4189 Downstream O2 Sensor, Tacoma 2000-2004', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/227063256213?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'Toyota (OEM)', part: 'DENSO 234-4189', price: '—', where: 'Amazon', nolisting: true },

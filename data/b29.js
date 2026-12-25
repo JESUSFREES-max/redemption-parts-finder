@@ -583,5 +583,15 @@ rows: [
 ],
 sizeNote: 'Check for RS3200 receiver/alarm before ordering.',
 companion: 'HONEST FITMENT: 1995-2004 Tacoma keys are plain metal (TR47/TOY43, no transponder on most). There was NO standard factory fob program for retail trims - keyless entry exists only where a dealer/port RS3200 system was installed, and that remote explicitly \'will not work with factory installed keyless entry\' per its catalog. HYQ12BAN/HYQ12BBX remotes are also cataloged for some 2000-2004 trucks. Verify the truck actually has a receiver before selling any fob. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Key Fob — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Key Fob - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Key Fob - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Key Fob - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fobs split by 3-button vs 4-button form and by year (1999-2002 vs 2003-2006 systems differ, and 2007 Classic carries the later form); a dead fob is its battery and reprogramming proven before the fob is condemned, and a replacement fob needs programming to the truck. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26495,33701]);
+], [26495,33701,34123]);
