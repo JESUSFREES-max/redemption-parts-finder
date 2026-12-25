@@ -413,7 +413,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Canyon manual specifies <b>SAE 5W-30 viscosity grade</b> (Engine Oil section; SAE 0W-30 below -29 C / -20 F), <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b> (Recommended Fluids, p.319), and <b>engine oil with filter 5.7 L / 6.0 qt</b> (Capacities, p.323). Change on the Oil Life System, at least once a year. Turbo bearings live on this oil — dexos1 is not a formality. The oil FILTER is the live 2023-2026 PF66 entry and is not rebuilt here. Grey rows.'
 }
 ], [4698,4869,5150,8338,19018,20277]);
-RPF_REGISTER("g|916", [
+RPF_REGISTER("g|917", [
 {
 partId: 'transmission-fluid', make: 'Dodge', model: 'Charger', y0: 2020, y1: 2020,
 title: 'Transmission Fluid — 2020 Dodge Charger 8-Speed (Mopar ZF 8&9 Speed ATF Only)',
@@ -435,7 +435,7 @@ rows: [
 companion: '2020 Challenger owner manual 20_LA_OM_EN_USC pp.301/304 (non-SRT and SRT): <b>8-speed automatic — Mopar ZF 8&amp;9 Speed ATF or equivalent only</b>. <b>Not ATF+4</b> — on this car ATF+4 is the 6-speed MANUAL fluid (separate entry), a real mix-up risk. No capacity printed in the manual, so none guessed; pan/filter not verified here. Scoped to the 2020 book read. No verified specific listing yet — grey rows.'
 }
 ], [9336,9496]);
-RPF_REGISTER("g|1087", [
+RPF_REGISTER("g|1088", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (Duramax Diesel — Supplement HELD)',
@@ -467,7 +467,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 main manual sends every diesel engine, fuel, fluid and capacity question to the <b>separate Duramax diesel supplement, which was NOT obtained this run</b> — so the diesel engine code, output and specs are HELD, never borrowed from the 2020–2024 diesel entries, the Silverado, or dealer pages. The main book proves only the tank split (2WD diesel 22.0 gal — fuel-tank entry). Engine string 3.0L Diesel and motor Diesel are the live catalog existing labels. Grey rows.'
 }
 ], [12054,12200,18233]);
-RPF_REGISTER("g|1174", [
+RPF_REGISTER("g|1175", [
 {
 partId: 'cooling-fan', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Engine Cooling Fan — 2025 Buick Envista (Electric, Can Start With Engine Off)',
@@ -719,7 +719,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fan, motor, module or shroud part number naming the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. Diagnose the fan circuit and module before condemning the assembly, and confirm by VIN. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, gives the system this fan serves — <b>engine cooling system 5.3L V8 14.8 L (15.6 qt); 6.2L V8 14.3 L (15.1 qt)</b> — and the live 2025 coolant-antifreeze entries carry the DEX-COOL 50/50 (GMW3420) spec from the same book. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same fan number on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [12564,13494,13701,13735,13875,13903,13937,14002,14037,14072,14150,14171,17631,17758,17936,20588,20746,20837,20867,20907,21003,21073,22197,25562,25641]);
-RPF_REGISTER("g|1175", [
+RPF_REGISTER("g|1176", [
 {
 partId: 'ac-desiccant', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 Buick Envista (Every Seven Years)',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s schedule (p.387) states <b>replace the Air Conditioning Desiccant every seven years</b> — the system requires this maintenance for longevity and efficiency, and the book calls the service complex and dealer-level. No desiccant part number or form (separate vs condenser-integral) was verified in a 2026 GM source this run, so none is printed; seals and form are by VIN, <b>NEEDS CONFIRMATION</b>. This is scheduled maintenance, not a failure part. Grey rows are placeholders only.'
 }
 ], [12566,12640,19300]);
-RPF_REGISTER("g|1191", [
+RPF_REGISTER("g|1192", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'XT6', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Cadillac XT6 (DEXRON-VI, Severe 45,000 mi)',
@@ -773,7 +773,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 manual Recommended Fluids table (p.309): <b>DEXRON-VI Automatic Transmission Fluid</b> for the Hydra-Matic 9T50 nine-speed (Cadillac Pressroom 2025). This matches this catalog live 2019-2024 XT4 transmission entry exactly. <b>Trap, carried:</b> DEXRON ULV (GM 10-speed and Ford co-developed 8-speed logic) does not transfer here. Severe-service change every 45,000 miles per the live schedule record. <b>Capacity HELD</b> — no drain or total capacity was verified in GM primary data for 2025; set the level by the service procedure, do not buy by a chart guess. Grey rows.'
 }
 ], [12884,16197]);
-RPF_REGISTER("g|1562", [
+RPF_REGISTER("g|1563", [
 {
 partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Honda Accord Hybrid (2.0L Hybrid: HFO-1234yf, 15.3–17.1 oz — Oil ND-OIL 11, Verified in the 2026 Owner Manual)',
@@ -795,7 +795,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications, Air Conditioning (Honda TechInfo, read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s ND-OIL 14 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
 }
 ], [17789,17957]);
-RPF_REGISTER("g|1648", [
+RPF_REGISTER("g|1649", [
 {
 partId: 'intercooler-coolant', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Low-Temperature Cooling Circuit Coolant — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 2.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -817,7 +817,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement (pp.53-54) explains this second circuit — it <b>maintains the correct working temperature for the diesel fuel and the diesel exhaust fluid (DEF) injector</b> — is filled with the same <b>DEX-COOL 50/50 mixture</b>, and its Capacities table (p.64) prints <b>Low Temperature Cooling Circuit 1.9 L / 2.0 qt</b>. It is a SEPARATE circuit from the 29.0 qt engine system — do not lump the two capacities together. Grey rows.'
 }
 ], [19653,19831]);
-RPF_REGISTER("g|1732", [
+RPF_REGISTER("g|1733", [
 {
 partId: 'cv-axle', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'CV Axles — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -839,7 +839,7 @@ rows: [
 companion: '<b>Held honestly:</b> front CV axles exist only on <b>4WD models</b> — Ford\'s 2026 Order Guide (read first-hand this run) sells the Active in <b>4x2 and 4x4</b>, with 4x4 standard on the upper series; a 4x2 Expedition has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
 }
 ], [20890,20929]);
-RPF_REGISTER("g|1890", [
+RPF_REGISTER("g|1891", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi SQ7 (4M, 4.0L V8 TFSI — VW 511 00, SAE 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',
@@ -871,7 +871,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
 ], [24130,24140,24170]);
-RPF_REGISTER("g|2158", [
+RPF_REGISTER("g|2161", [
 {
 partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cowl Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1023,7 +1023,7 @@ rows: [
 companion: '<b>Held honestly:</b> the cowl panel splits by the wiper/washer form fitted; a cowl leak shows as wet front carpets - the drains under the cowl are cleared with the panel off. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227,33335]);
-RPF_REGISTER("g|2190", [
+RPF_REGISTER("g|2193", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fender / Wheel Arch Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1175,7 +1175,7 @@ rows: [
 companion: '<b>Held honestly:</b> arch moldings split by corner and side where fitted; the molding is matched to the fender form on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150,33259,33367]);
-RPF_REGISTER("g|2202", [
+RPF_REGISTER("g|2205", [
 {
 partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Seal - 2017-2022 Honda CR-V (HELD)',
@@ -1325,5 +1325,16 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hood seals split by position (front vs cowl side); a perished seal lets water and noise into the bay/cowl area and is matched by position. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Hood Seal — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Universal profile seal by the metre is the value fix for a perished hood seal.',
+companion: 'Rubber seals at hood rear/cowl and front hood-to-radiator-support area; simple profile strips, often sold by length aftermarket. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31789,32032,32141,32243,32345,32444,32549,32651,32753,32855,32954,33060,33162,33271,33379]);
+], [31789,32032,32141,32243,32345,32444,32549,32651,32753,32855,32954,33060,33162,33271,33379,33807]);

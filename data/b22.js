@@ -491,7 +491,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 manual\'s Chassis Fluids table (p.351): the <b>transfer case takes Mopar ATF+4</b>, level to the bottom edge of the fill hole with the vehicle level. The 2026 plan inspects it at 30,000 / 90,000 / 150,000 miles on the 2.0L and 3.6L (severe-use changes at 60,000 / 120,000) and drains/refills it every 30,000 miles on the 6.4L plan. Grey rows.'
 }
 ], [4753,4915,6491,8076,8302,18037,18086]);
-RPF_REGISTER("g|798", [
+RPF_REGISTER("g|799", [
 {
 partId: 'lug-nuts', make: 'Ford', model: 'Mustang', y0: 2024, y1: 2025,
 title: 'Wheel Nut Torque — 2024–2025 Ford Mustang (S650 — M14×1.5, 150 lb-ft / 204 Nm)',
@@ -533,7 +533,7 @@ rows: [
 companion: 'Spec entry — <b>torque verified for 2026</b> in the genuine 2026 owner\'s manual\'s Wheel Nuts table: <b>M14 x 1.5 — 150 lb-ft (204 Nm)</b>, threads clean and dry, star sequence, retightened within 100 miles of any wheel disturbance. <b>F-350 DRW discipline:</b> dual-rear-wheel trucks get a SECOND retorque at 500 miles — that interval is carried from this catalog\'s verified 2024 F-350 layer (the 2024 book\'s Wheel Nuts page, headed for this truck); the 2026 Wheel Nuts table read this run prints the size and torque above. Nut seat type differs SRW vs DRW and the nut part number itself is HELD by VIN and wheel. Grey rows.'
 }
 ], [5944,19462,19708,19750]);
-RPF_REGISTER("g|968", [
+RPF_REGISTER("g|969", [
 {
 partId: 'washer-fluid', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
 title: 'Washer Fluid — 2024 Acura ZDX (Regional Freeze Protection)',
@@ -565,7 +565,7 @@ rows: [
 companion: 'Spec entry — verified system context for 2026 (subaru.com 2026 BRZ Compare Specs and the 2026 Getting Started Guide, both read first-hand this run): the windshield washer tank sits in the engine compartment layout, and the wipers are <b>two-speed with variable-intermittent mode and a mist feature</b> across the range. No Subaru bottle number or reservoir capacity was verified in the 2026 sources read this run, so none is claimed. Use automotive windshield washer fluid with freeze protection matched to your region; plain water alone freezes and can split the reservoir and lines. Grey rows.'
 }
 ], [10944,19417,22780]);
-RPF_REGISTER("g|1095", [
+RPF_REGISTER("g|1096", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (2.7L Turbo, 87 Octane, No E85 Sticker Rule)',
@@ -747,7 +747,7 @@ rows: [
 companion: 'Verified for 2024 from primary sources read first-hand this run. The <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel section (p.304) prints, for the <b>2.7L L4 and 5.3L V8: regular unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 87 or greater</b>; TOP TIER Detergent Gasoline recommended; no yellow-sticker E85 route exists for the 2.7L — <b>no E85, max 15% ethanol</b> on a non-FlexFuel truck (pp.304-305). <b>EPA gate:</b> EPA FuelEconomy.gov\'s 2024 Standard Pickup Trucks 2WD class page lists the 2024 GMC Sierra 2WD 2.7L 8-spd at <b>20 MPG combined (18 city / 22 hwy)</b> and a second 2.7L configuration at 19 combined (17/21) — configuration splits exist, so no single MPG is headlined as universal. Tank (manual pp.436-437): <b>24.0 gal standard/short box, 28.3 gal long box</b>. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
 }
 ], [12064,12210,12350,12382,12414,12555,12624,12657,12680,12713,12742,12879,12966,17909,18209,20490,22817,24999]);
-RPF_REGISTER("g|1385", [
+RPF_REGISTER("g|1386", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Volkswagen ID.4 (Same Length And Design Only) — Sizes HELD',
@@ -769,7 +769,7 @@ rows: [
 companion: 'The 2025 UX 300h Owner Manual pages read in this run print <b>no front wiper blade lengths or numbers</b> — HELD for 2025 (the wiper replacement pages were not among the pages verified first-hand before the read window closed; see the research notes). No length is borrowed from the UX 200/250h books or from retailer fitment charts — measure both blades on the exact car. Grey rows.'
 }
 ], [14626,14778]);
-RPF_REGISTER("g|1658", [
+RPF_REGISTER("g|1659", [
 {
 partId: 'fuel-tank', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Ford F-250 Super Duty (Gas 34 gal / 48 gal at 176-in Wheelbase; Diesel 29 / 34 / 48 gal by Wheelbase, Verified for 2026 in the 2026 Owner\'s Manual and Ford Media Specifications)',
@@ -791,7 +791,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 for the F-350</b>: the genuine 2026 owner\'s manual (Fuel Tank Capacity - Gasoline / - Diesel, printed pp.216-217), complete-vehicle lines only: <b>gas 34.0 gal for every wheelbase except 176-in, which takes 48.0 gal; diesel 29.0 gal (142/148-in wheelbase), 34.0 gal (160/164-in), 48.0 gal (176-in)</b>. Ford Media\'s 2026 Technical Specifications print the same ladder by cab and do NOT split it by model — the F-350 (SRW or DRW) takes these same complete-vehicle tanks; that sameness was read in both sources this run, not assumed from the F-250 layer. The incomplete-vehicle and aft-axle tank lines in the shared Super Duty book are chassis-cab figures and are NOT claimed for an F-350 pickup. Confirm your wheelbase before ordering; tank, pump module and sender numbers HELD by VIN. Grey rows.'
 }
 ], [19691,19733]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'half-shaft-drive-axle', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Half Shaft / Drive Axle — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1043,7 +1043,7 @@ rows: [
 companion: '<b>Held honestly:</b> the half shaft / drive axle arrangement on this car differs by side, engine/transmission form and FWD/AWD driveline - including the intermediate shaft arrangement where fitted; length, splines and support bearing form must match the vehicle fitted before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26202,26451,26551,26861,27015,27237,27446,27676,27890,28102,28293,28529,28766,28981,29174,29310,29475,30371,30588,30775,30969,31171,31286,31536,31856]);
-RPF_REGISTER("g|2151", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'door-hinge', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Hinge - 2017-2022 Honda CR-V (HELD)',
@@ -1193,9 +1193,20 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door hinges split by door and upper vs lower position; a sagging door is the hinge pins/bushings and the check strap proven together. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Door Hinge — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyota EPC/parts.toyota.com page confirming this exact number was retrieved 2026-12-24, so number is held, not verified. Confirm by VIN on partsouq.com / parts.toyota.com before ordering.',
+companion: 'Upper/lower hinges, LH/RH; worn front-door hinges sag the long Xtracab/Regular doors. No primary number retrieved - held. Support the door before unbolting; check striker alignment after. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31736,31973,32082,32190,32292,32394,32496,32598,32700,32802,32904,33007,33109,33218,33326]);
-RPF_REGISTER("g|2159", [
+], [31736,31973,32082,32190,32292,32394,32496,32598,32700,32802,32904,33007,33109,33218,33326,33750]);
+RPF_REGISTER("g|2162", [
 {
 partId: 'rear-window-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Window Glass (Backlite) - 2017-2022 Honda CR-V (HELD)',

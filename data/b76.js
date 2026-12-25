@@ -92,7 +92,7 @@ rows: [
 companion: 'Rear pad set <b>58302-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 152 / P 30 153 family) lists this OE number for the EV6 (CV) / Ioniq 5 (NE) rear axle with electric parking brake, FMSI D2394 shape (aftermarket catalogs confirm the D2394 fitment for 2022–2026 EV6). Kia service data: rear disc 325 mm (12.79 in) solid, 12 mm thick, pad service limit 2 mm. Put the EPB in service mode before pushing the pistons back. <b>Trap:</b> not for the EV6 GT. No verified specific listing yet — grey rows.'
 }
 ], [2287,2296]);
-RPF_REGISTER("g|912", [
+RPF_REGISTER("g|913", [
 {
 partId: 'timing-cover-gasket', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2020,
 title: 'Timing Cover Gasket Set — 2015–2020 Dodge Charger 3.6L V6',
@@ -130,7 +130,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 companion: 'DRiV/FEL-PRO lists <b>TCS 46162, Challenger 2011–2020 3.6L V6</b>, qty 1. <b>2021–2023 not claimed</b> — the manufacturer line ends in 2020. Crank-seal inclusion not itemized in the source; confirm contents and one-time hardware before teardown. No verified specific listing yet — grey rows.'
 }
 ], [9328,9405,9489]);
-RPF_REGISTER("g|935", [
+RPF_REGISTER("g|936", [
 {
 partId: 'key-fob-battery', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
 title: 'Key Fob Battery — 2020–2024 Lincoln Aviator (CR2450, Not CR2032)',
@@ -162,7 +162,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 manual (Keys and Remote Controls, p.71): <b>the remote control uses one coin-type 3-volt lithium battery CR2450 or equivalent</b> — unchanged from the live 2020–2024 entry, now confirmed for 2025 itself despite the new Phone as a Key standard equipment. <b>Trap carried:</b> CR2032 is the common wrong guess. Replacement does not erase the programmed key. Grey rows.'
 }
 ], [10015,10230,16247]);
-RPF_REGISTER("g|958", [
+RPF_REGISTER("g|959", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Honda Prologue (No Water-Repellent Coating; 3/4 Full When Very Cold)',
@@ -214,7 +214,7 @@ rows: [
 companion: 'Spec <b>carried</b> from the verified 2025 Prologue layer: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>; <b>do not use fluid with any water repellent coating</b> (blade chatter/skip), no engine coolant, do not dilute ready-to-use fluid, and <b>fill only three-quarters full when very cold</b> for freeze expansion. Reservoir capacity was not printed in the pages read in any year — HELD. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
 ], [10883,11010,11054,11156,21215]);
-RPF_REGISTER("g|1019", [
+RPF_REGISTER("g|1020", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant \u2014 2025 Lexus NX 350h (Hood Label Governs; Type HELD)',
@@ -256,7 +256,7 @@ rows: [
 companion: 'Manual pp.294-295: refrigerant label on the hood shows system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols — the pages read print no refrigerant name or charge, so both HELD rather than assumed. A/C part repair/replacement by the dealer per the book, replaced evaporator must be new. Read your hood label. Grey rows.'
 }
 ], [11583,11607,11630,11868]);
-RPF_REGISTER("g|1052", [
+RPF_REGISTER("g|1053", [
 {
 partId: 'turn-signal-bulb', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Turn Signal Bulbs — 2024 Ford F-350 (Front 4257NA Low; Rear 3175K Pickup Low/Mid)',
@@ -278,7 +278,7 @@ rows: [
 companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one-digit trap), high LED. Position and series decide. Grey rows.'
 }
 ], [11726,11774]);
-RPF_REGISTER("g|1218", [
+RPF_REGISTER("g|1219", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel Tank Cap — 2025 Toyota 4Runner 2.4L Turbo (Has a Cap — Not Capless)',
@@ -310,7 +310,7 @@ rows: [
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
 ], [13127,14377,14442]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2082", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Turbo-to-Catalyst Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

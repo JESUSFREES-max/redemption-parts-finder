@@ -980,7 +980,7 @@ rows: [
 companion: 'Spec entry — the 2026 Hybrid manual\'s Hybrid Transmission table (§8-1, p.597), read directly: <b>fluid type Toyota Genuine e-Transaxle fluid TE, capacity 3.88 US qt (3.67 L)</b>, with Toyota\'s warning that any other fluid type may cause noise, vibration or damage. <b>MAJOR TRAP:</b> the 2019–2025 RAV4 Hybrid\'s front transaxle took ATF WS — this generation does NOT. ATF WS survives on the 2026 car only in the rear electric motor (own entry). The manual names the fluid but prints no bottle part number, so none is headlined. No verified specific listing yet — grey rows.'
 }
 ], [4629,6299]);
-RPF_REGISTER("g|957", [
+RPF_REGISTER("g|958", [
 {
 partId: 'ac-refrigerant', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Honda Prologue (Type and Amount on Underhood Label Only)',
@@ -1042,7 +1042,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2024–2025 layer verified the owner book prints <b>no refrigerant name, gram charge or compressor oil</b> — Technical Data defers to <b>the refrigerant label under the hood</b>, and refrigerants must be reclaimed, never vented. That position is carried to 2026 unchanged: <b>R-1234yf is NOT stated in the Honda manual and is not published here</b>, however confidently GM sibling books state it — a Blazer EV / Equinox EV / Lyriq charge figure is never Prologue verification. Read YOUR car\'s underhood label. Certified-technician A/C work. Grey rows are placeholders only.'
 }
 ], [10882,10936,10943,11009,11053,21220]);
-RPF_REGISTER("g|980", [
+RPF_REGISTER("g|981", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Ioniq 9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Brake Pads — 2026 Hyundai Ioniq 9 (Disc + EPB, Service Mode Required)',
@@ -1064,7 +1064,7 @@ rows: [
 companion: 'Manual p.429: front and rear <b>disc-type self-adjusting brakes</b>, audible wear indicators heard in motion whether pedal depressed or not. Rear pad/FMSI/rotor numbers not printed and HELD by VIN — <b>QX50 D2191/D4060-5NA0A NOT borrowed</b>. Parking brake uses shoes (next entry). Price axle set. Grey rows.'
 }
 ], [11101,11831]);
-RPF_REGISTER("g|1011", [
+RPF_REGISTER("g|1012", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Lexus RX 500h (Unleaded Only; Octane Table HELD)',
@@ -1086,7 +1086,7 @@ rows: [
 companion: 'Manual p.240: tank opening <b>only accommodates the special nozzle on unleaded fuel pumps</b>; pressurized tank needs several seconds after opener switch, finish within <b>30 minutes</b> or internal valve closes and fuel may overflow, do not top off. Octane/ethanol tables pp.566/575 were not retrieved and are HELD — do not borrow RX 500h premium requirement or other years. Grey rows.'
 }
 ], [11531,11586]);
-RPF_REGISTER("g|1092", [
+RPF_REGISTER("g|1093", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Chevrolet Silverado 1500 (2.7L Turbo, DEX-COOL, 12.4 qt)',
@@ -1108,7 +1108,7 @@ rows: [
 companion: 'Manual 87855280 B p.353 only <b>50/50 DEX-COOL meeting GMW3420</b> and clean drinkable water; p.431 repeats; p.435 entire system <b>12.4 qt (11.8 L)</b>. P.354 L3B <b>own automatic coolant service-fill/air-removal</b> (charger, service mode, accelerator+brake, about 15 min); p.356 2.7L shuts down automatically on ENGINE OVERHEATED STOP ENGINE. <b>Conflict disclosed:</b> p.353 designed to remain 5 years or 150,000 mi vs p.428 drain/fill every 150,000 mi <b>or six years</b> — follow schedule/dealer, do not silently pick one. Surge tank driver side p.353; numbers HELD. Grey rows.'
 }
 ], [12061,12207]);
-RPF_REGISTER("g|1160", [
+RPF_REGISTER("g|1161", [
 {
 partId: 'transmission-fluid-manual', make: 'Cadillac', model: 'CT5', engine: '6.2L V8 LT4 (V-Series Blackwing)', y0: 2025, y1: 2025,
 title: 'Manual Transmission Fluid — 2025 Cadillac CT5-V Blackwing 6-Speed (DEXRON III ATF)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: 'Manual p.375: <b>manual transmission — DEXRON III Automatic Transmission Fluid</b>. 6-speed manual (plate code 6 p.377) takes neither gear oil nor HP/ULV. P.302 check not necessary absent leak; p.372 severe <b>45,000 mi</b> if equipped. Capacity/gearbox/clutch/seals HELD. Grey rows.'
 }
 ], [12451,12602]);
-RPF_REGISTER("g|1273", [
+RPF_REGISTER("g|1274", [
 {
 partId: 'head-gasket-set', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Head Gasket Set — 2025 Honda CR-V 1.5L Turbo',
@@ -1152,7 +1152,7 @@ rows: [
 companion: 'P.780 3,471 cm3 V6 displacement and plugs; p.691 sub item 4 timing belt and water pump inspection, with footnote <b>60,000 miles in very high/low temperatures or towing</b>. The book prints no gasket material, head-bolt reuse rule or set contents — a complete set vs base set plus missing seals is priced only after Honda contents are confirmed, never two overlapping sets. Grey rows.'
 }
 ], [13542,13788]);
-RPF_REGISTER("g|1905", [
+RPF_REGISTER("g|1906", [
 {
 partId: 'engine-air-filter', make: 'Buick', model: 'Envision', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Buick Envision (Number HELD For 2024, Order By VIN, See Companion)',
@@ -1174,7 +1174,7 @@ rows: [
 companion: 'HELD honestly for 2024 on the number and on the interval: no Audi primary source read first-hand this run prints an air element number or a 2024 interval for the 8Y car, so neither is headlined — the same hold the live 2026 A3 layer carries for this partId. <b>SECONDARY (labelled, not 2024 verification):</b> a dealer-compiled reproduction of the MY2024 Audi schedule prints the air filter at 60,000 miles for all models except the RS 6 / RS 7 — the same interval the live 2022 layer verified from the MY2022 schedule — recorded here as a lead only, not as a verified 2024 fact. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V cars — a different airbox generation; do not assume it fits the 8Y car. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24522,24833]);
-RPF_REGISTER("g|1909", [
+RPF_REGISTER("g|1910", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Engine Air Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, By Engine/VIN — See Companion)',
@@ -1196,7 +1196,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read first-hand this run prints an air element number for either 2022 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2022; how many elements a 2022 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24602,24803]);
-RPF_REGISTER("g|1919", [
+RPF_REGISTER("g|1920", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Magnetic Oil Drain Plug — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
@@ -1248,9 +1248,39 @@ url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
 ],
 sizeNote: '<b>Thread:</b> M12 x 1.25, 14 mm hex — factory plug <b>90341-12012</b> (Toyota/Lexus catalog), gasket 90430-12031. Thread verified from the Berner OE datasheet and Febi 30264 cross for this number. One eBay listing prints M12-1.5 for this number — that is a listing error; the verified thread is M12x<b>1.25</b>. Gold Plug AP-03 lists 90341-12012 in its own OEM equivalents; Votex DP006 is the same M12x1.25 size. Torque about 39–40 Nm — secondary Toyota-family service-data value; Lexus does not print it in the catalog.',
 companion: 'The magnetic upgrade for this engine oil drain plug — stainless body, strong magnet, fresh gasket at every change. The magnet catches the fine ferrous wear metal the filter passes; what it collects is a wear trend you can read at every oil change.'
+},
+{
+partId: 'oil-drain-plug', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Oil Drain Plug — 1995–2004 Toyota Tacoma',
+oemBrand: 'Toyota (OEM)', oemPart: '90341-12012',
+rows: [
+{ brand: 'Dorman', part: '090-049CD', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fjx46zmr-toyota-tacoma-oil-drain-plug.html' },
+{ brand: 'Dorman', part: '090-049CD', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FTacoma%2FDorman%2FOil_Drain_Plug%2F2018%2FRB090049CD.html' },
+{ brand: 'Toyota (OEM)', part: '90341-12012', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90341-12012', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '2026-12-24: Dorman 090-049CD is $3.97 at PartsGeek vs $19.99 for the identical Dorman part at CarParts.com (product page data) - a 5x spread on the same part number; lead with the PartsGeek price and flag CarParts as the expensive channel.',
+companion: 'Thread verified FIRST from the OE plug family as instructed: Toyota 90341-12012 is M12 x 1.25 with a 14mm hex head - confirmed in the febi/Bilstein OE catalog comparison table (Toyota 90341-12012, M12x1.25, wrench 14mm), in Dorman\'s own interchange (65214 / 090-049CD replaces 9034112012), and in the 1996 Tacoma service data (drain plug M12x1.25, 14mm hex, torque approx. 29 ft-lb). Same plug serves all three engines. Always fit a new gasket 90430-12031.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Magnetic Oil Drain Plug — 1995–2004 Toyota Tacoma',
+oemBrand: 'Toyota (OEM)', oemPart: '90341-12012',
+rows: [
+{ brand: 'Votex', part: 'DP006 (M12x1.25, stainless, magnetic)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07YVKL6DQ?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03 (M12x1.25, stainless, magnetic)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '90341-12012', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '90341-12012', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '2026-12-24: TEQSPORT stainless magnetic plug $14.99 leads GoldPlug AP03 at $22.00 (sale, reg. $25.99); Amazon M12x1.25 magnetic options exist (e.g. ASIN B0B5DH6DYN, explicitly cross-referencing 90341-12012) but no Amazon price was captured in search data - do not quote one. <b>Value record (2026-12-24):</b> thread verified from the factory plug number 90341-12012 = M12x1.25 - the same plug number as the Gen 3 Prius entry, whose Votex DP006 and Gold Plug AP-03 Amazon rows were verified in the 2026-12-24 magnetic rollout. Unmonetized direct-store benchmarks seen 2026-12-24: TEQSPORT stainless M12x1.25 $14.99, Gold Plug AP03 $22.00. A no-name Amazon magnetic plug (ASIN B0B5DH6DYN) was seen but is not stocked - house brand floor.',
+companion: 'Aftermarket-only part type (Toyota offers no OE magnetic plug; the headline number is the factory plug the magnetic unit replaces). Thread discipline per instruction: rows are stocked ONLY in the verified OE thread M12 x 1.25 (from OE plug 90341-12012 - see oil-drain-plug entry). GoldPlug\'s own catalog confirms AP03 (M12x1.25, 15mm hex, SW03 washer included) services Toyota 90341-12012/90341-A0007; TEQSPORT\'s stainless neodymium plug likewise lists 90341-12012/12023/A0007 and M12x1.25 fitment. Held because the part type itself has no primary Toyota number - the thread and crosses are verified, the part is aftermarket.'
 }
-], [25284,25289,26639,29101]);
-RPF_REGISTER("g|1964", [
+], [25284,25289,26639,29101,33443,33444]);
+RPF_REGISTER("g|1965", [
 {
 partId: 'turbo-coolant-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1322,7 +1352,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo coolant banjo washers are fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,28500,28902,30276,30690,31444,31670]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1354,7 +1384,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29772,29978,30193]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2150", [
 {
 partId: 'front-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Door Shell - 2017-2022 Honda CR-V (HELD)',
@@ -1494,5 +1524,16 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front door shells split by side and by the sedan body form; the regulator, latch and glass transfer or are counted with the shell. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Front Door Shell — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyota EPC/parts.toyota.com page confirming this exact number was retrieved 2026-12-24, so number is held, not verified. Confirm by VIN on partsouq.com / parts.toyota.com before ordering.',
+companion: 'Front doors fit Regular Cab, Xtracab and Double Cab (front doors). Xtracab has NO separate rear doors - its cab access is through the same front doors (no suicide/club doors on Gen1 Xtracab); state this to buyers who ask for Xtracab rear doors. Vent-window vs full-glass and trim variants exist by year. No primary number retrieved - held. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31732,32078,32186,32288,32390,32492,32594,32696,32798,32900,33003,33105,33214,33322]);
+], [31732,32078,32186,32288,32390,32492,32594,32696,32798,32900,33003,33105,33214,33322,33745]);

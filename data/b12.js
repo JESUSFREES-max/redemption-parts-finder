@@ -322,7 +322,7 @@ note: '2.0 T-GDI: <b>SAE 5W-30 ACEA A5</b> (the manual also allows SAE 0W-30 ACE
 companion: 'Spec entry — all figures from the <b>2020</b> Sportage owner\'s manual Recommended Lubricants and Capacities table (the QL-year table fetched in full this pass; other years\' tables are held rather than assumed identical, so this entry is honestly scoped to 2020). Wording note: the 2019 manual table prints the classification as API SM or above / ILSAC GF-4 or above / ACEA-A5 or above with no grade in that table — the grades here are the 2020 table\'s. No verified specific listing yet — grey rows.'
 }
 ], [3801,3822]);
-RPF_REGISTER("g|778", [
+RPF_REGISTER("g|779", [
 {
 partId: 'wiper-blades', make: 'Volkswagen', model: 'Atlas', y0: 2018, y1: 2023,
 title: 'Front Wiper Blades — 2018–2023 Volkswagen Atlas (Front Set 3CN-998-002)',
@@ -344,7 +344,7 @@ rows: [
 companion: 'VW\'s Fluid Capacity Chart lists the front wipers as a <b>set, 3CN-998-002</b> — the 3CN part family is the Atlas platform the Cross Sport is built on, the windshield and front clip are shared with the Atlas, and one part number buys the pair (a listing selling a single blade under this number is not the chart\'s set). Scoped 2020–2023 on the chart era; the 2024+ cars were not verified on this set number this pass and are not claimed here. <b>Rear blade HELD, disclosed:</b> the Atlas rear blade (3CN-955-427, in this catalog for the Atlas) was NOT carried over — the Cross Sport\'s sloped hatch uses a different rear wiper arrangement and no Cross Sport rear-blade number was verified; confirm by VIN. No verified specific listing yet — grey rows.'
 }
 ], [5458,5844]);
-RPF_REGISTER("g|830", [
+RPF_REGISTER("g|831", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Traverse (Regular Unleaded 87 Octane — Tank 19.4 gal FWD / 21.7 gal AWD)',
@@ -376,7 +376,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual gives the 5.3L its own Recommended Fuel page (p.295): <b>regular unleaded meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>; TOP TIER Approved Gasoline is recommended, with ACDelco Fuel System Cleaner at every oil change or 7,500 mi where TOP TIER is unavailable. <b>Prohibited:</b> no E85 or FlexFuel, no gasoline over 15% ethanol by volume, nothing below 87. Tank capacity (p.393): the Tahoe is the short-wheelbase truck — <b>24.0 gal (90.8 L)</b>; the 28.0 gal figure in the same table is the long-wheelbase Suburban, not this truck. <b>Trap:</b> do not copy the 6.2L\'s premium recommendation onto this engine. The fuel system is CAPLESS — see the fuel entries\' note and the manual pp.297-298. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [6314,6414,19240]);
-RPF_REGISTER("g|833", [
+RPF_REGISTER("g|834", [
 {
 partId: 'rear-axle-fluid', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 Chevrolet Traverse AWD (Change 150,000 mi / 75,000 mi Severe; Fluid Type HELD)',
@@ -408,7 +408,7 @@ rows: [
 companion: '<b>Axle hardware verified for 2026, fluid held honestly:</b> Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) headlines the <b>heavy-duty locking rear differential</b> and an <b>available large axle with a 12-inch ring gear</b> — the rear axle is where this truck\'s 14,000 lb GVWR and 40,000 lb GCWR are earned — and the genuine 2026 manual (p.236) covers both the <b>automatic mechanical locking rear axle</b> (engages on its own when traction is low) and an <b>electronic locking rear axle if equipped</b> (button on the center stack, off-road use). <b>The fluid TYPE and capacity are held, because GM holds them:</b> the manual\'s fluids table (p.368) lists <b>Front Axle (Four-Wheel Drive) and Rear Axle — See your dealer</b> and its Capacities table prints no rear-axle capacity, so neither is claimed here, and no axle ratio is printed either — ratio, ring gear and locker type all follow the truck\'s RPO list. <b>Lead, labeled:</b> secondary sources put a synthetic gear oil in this axle — it is not a manual-printed spec for this truck, so it is disclosed as a lead and not headlined. Confirm fluid and capacity by VIN/RPO before filling. Grey rows are placeholders only.'
 }
 ], [6320,19633,19801]);
-RPF_REGISTER("g|906", [
+RPF_REGISTER("g|907", [
 {
 partId: 'sway-bar-link', make: 'Dodge', model: 'Charger', y0: 2015, y1: 2023,
 title: 'Front Sway Bar Links — 2015–2023 Dodge Charger RWD (Left and Right Differ)',
@@ -438,7 +438,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 companion: 'DRiV/MOOG lists <b>K80823 front left and K80822 front right, Challenger 2008–2016 then 2017–2022 RWD</b>, engine blank, qty 1 each, <b>213.0 mm / 8.385 in bolt length, greaseable</b>. <b>No 2023 line was read, so 2023 is not claimed</b>, and AWD (2017+ 3.6L) is excluded by the RWD qualifier. Sides are separate numbers; a second DRiV brand page for K80823 shows different specs, so match the MOOG listing. No verified specific listing yet — grey rows.'
 }
 ], [9322,9482]);
-RPF_REGISTER("g|953", [
+RPF_REGISTER("g|954", [
 {
 partId: 'liftgate-support-strut', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Gas Struts — 2025 Cadillac Lyriq (Hood/Body Lift Supports, 100,000 mi / 10 Years)',
@@ -490,7 +490,7 @@ rows: [
 companion: '<b>Carried — verified for the 2025 Lyriq only, NOT verified for 2026:</b> the 2025 manual schedule (p.319) calls for replacing the <b>hood and/or body lift support gas struts every 100,000 mi (161,000 km) or 10 years</b>, and pp.275-276 direct inspection for wear/cracks and warn against operating a hood/liftgate the struts fail to hold. <b>Trap:</b> hood and liftgate struts are not assumed interchangeable; lengths, forces and numbers stay HELD. Grey rows are placeholders only.'
 }
 ], [10784,11011,11055,11158,21585]);
-RPF_REGISTER("g|1079", [
+RPF_REGISTER("g|1080", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Ford F-150 (V6 Set of 6 / V8 Set of 8; Numbers HELD)',
@@ -522,7 +522,7 @@ rows: [
 companion: '<b>Set of 6</b> either V6, coil on plug, 24 valves (Ford 2026 Technical Specifications). Compression splits hard — <b>11.8:1 PFDi vs 10.0:1 EcoBoost</b> — and this catalog shows Transit plug numbers changed in 2024 and never matched F-150 EcoBoost plugs, so numbers, gaps and intervals are HELD per engine; a dealer page naming 2026 plugs was NOT used as verification. Price the full set, never a single headline; counterfeit floor on any hunt — iridium plugs are judged on seller and listing evidence, never price alone. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12031,12322,22691]);
-RPF_REGISTER("g|1627", [
+RPF_REGISTER("g|1628", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 Chevrolet Silverado 2500HD (6.6L Duramax Diesel L5P — 470 hp / 975 lb-ft, Verified for 2026 in Chevrolet Primary Sources)',
@@ -544,7 +544,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) rates the <b>available Duramax 6.6L Turbo-Diesel V8 at 470 horsepower and 975 lb-ft of torque</b>, paired with the <b>10-speed Allison automatic</b>, with an exhaust brake and an available Power Take-Off Package on the chassis cab. The genuine 2026 6.6L Duramax Diesel Supplement (86595977 C, GMNA-19458018, read first-hand this run) identifies it at p.65 as the <b>6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN code Y, V8</b>. Truck-level capability for this model (Chevrolet 2026 material): max GVWR <b>14,000 lb</b> and max available GCWR <b>40,000 lb</b> — 3500HD figures, not the 2500HD\'s. The supplement is a combined Chevrolet/GMC book — it is the Duramax engine\'s own GM book and names Silverado on its cover material; no GMC Sierra HD truck figure is used as Chevrolet verification anywhere in this batch. Grey rows.'
 }
 ], [19605,19773]);
-RPF_REGISTER("g|1799", [
+RPF_REGISTER("g|1800", [
 // ===== BATCH 999 (2026-12-13 growth run) =====
 {
 partId: 'tire', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
@@ -567,7 +567,7 @@ rows: [
 companion: 'GM Chevrolet Pressroom (pressroom.chevrolet.ca) 2026 Chevrolet Blazer Specifications, read first-hand this run: tire sizes are <b>P235/65R18 all-season, P235/55R20 all-season and P265/45R21 all-season</b>, on 18-in., 20-in. and 21-in. aluminum wheels respectively. chevrolet.com 2026 Blazer model page, read first-hand this run: RS carries <b>standard 20-inch wheels</b> with available 21-inch high-gloss machine wheels, and the Midnight/Sport Edition (2LT/3LT) carries 18-inch high-gloss Black wheels. <b>Trim trap:</b> the pressroom specification sheet still lists a Premier trim in its wheel table — chevrolet.com\'s US 2026 lineup is <b>2LT, 3LT and RS only</b>, so Premier is NOT carried here as a US 2026 trim; the tire sizes themselves are the same set on both GM sources. Buy the size and load rating on the door-jamb placard for the car in hand; pressures are read off that placard, checked cold — no pressure figure is printed here because no placard was read. Brand/model beyond size HELD. Grey rows.'
 }
 ], [22405,22840]);
-RPF_REGISTER("g|1879", [
+RPF_REGISTER("g|1880", [
 {
 partId: 'ev-system-coolant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cooling System Capacity — 2026 Tesla Model 3 (Dry-Fill Capacity HELD For 2026)',
@@ -599,7 +599,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Nissan primary source read this run prints a dry-fill capacity for the 2026 car, so none is published. What is verified for 2026, from the press kit: the thermal system serves a <b>liquid-cooled 75 kWh pack</b> (a circuit the ZE1 did not have), captures waste heat from the drive motor and on-board charger to warm the battery, and works with a standard heat pump and a battery heater. <b>Do-not-carry context, labelled:</b> the ZE1\'s 5.3 L with-reservoir figure in this catalog\'s live layer is that car\'s motor/inverter/heater loop only, per its manual — it is not a dry-fill figure for a car with a battery cooling circuit, and it is not carried here even as an estimate. A repair fill follows the Nissan service procedure for this car, never a guessed jug count. Grey rows are placeholders only.'
 }
 ], [23557,23597,23647]);
-RPF_REGISTER("g|2175", [
+RPF_REGISTER("g|2178", [
 {
 partId: 'dashboard', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Dashboard / Instrument Panel - 2017-2022 Honda CR-V (HELD)',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>Held honestly:</b> the dash pad/panel is a sedan interior panel matched to the E110 form and interior colour; dash work counts the cluster, vents and glove box with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31762,32002,32114,32216,32318,32417,32522,32624,32726,32828,32927,33033,33135,33244,33352]);
-RPF_REGISTER("g|2176", [
+RPF_REGISTER("g|2179", [
 {
 partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Instrument Cluster - 2017-2022 Honda CR-V (HELD)',
@@ -901,5 +901,16 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> clusters split by tachometer vs no-tach form and by odometer form fitted; a dead gauge is the sender, the wiring and the cluster proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Instrument Cluster — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Match tach, transmission and era — a V6 tach cluster reads wrong in a 4-cyl truck without correction.',
+companion: 'Cluster splits: with tach (SR5/V6) vs without (base 4-cyl), mechanical vs later electronic odometer era, 1995-97 / 1998-2000 / 2001-04 styling, and Double Cab automatic applications. Engine/transmission affects speedometer calibration — verify by VIN. No OEM number verified. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31763,32003,32115,32217,32319,32418,32523,32625,32727,32829,32928,33034,33136,33245,33353]);
+], [31763,32003,32115,32217,32319,32418,32523,32625,32727,32829,32928,33034,33136,33245,33353,33779]);

@@ -125,7 +125,7 @@ rows: [
 companion: 'Set of 6, V6 cars only (3.0 base/4 2017–2020, 2.9 4S / E-Hybrid, and the 2021-on 2.9 base/4). Porsche <b>9A790560150</b> — NGK\'s <b>93560 / SILKGR9A7ES</b> application data names the Panamera (971) in all those V6 versions against this plug. A 14 mm bi-hex thin-wall socket is required. Porsche\'s schedule: plugs every <b>30,000 miles / 4 years</b>. The 4.0 V8 takes a different plug (next entry) — do not mix the two. Gap figures are not printed (single-source). No verified specific listing yet — grey rows.'
 }
 ], [2529,2630,2915]);
-RPF_REGISTER("g|895", [
+RPF_REGISTER("g|896", [
 {
 partId: 'chassis-lubrication', make: 'Nissan', model: 'Kicks', y0: 2021, y1: 2024,
 title: 'Chassis / Multi-Purpose Grease — 2021–2024 Nissan Kicks 1.6L (NLGI No. 2 Lithium Soap Base)',
@@ -187,7 +187,7 @@ rows: [
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.558 specifies the car\'s multi-purpose grease directly: <b>NLGI No. 2, lithium soap base</b>. No brand or cartridge number is printed in the book — none invented here. Grey rows.'
 }
 ], [8877,9191,13108,18335,18832,21871]);
-RPF_REGISTER("g|1341", [
+RPF_REGISTER("g|1342", [
 {
 partId: 'spare-tire', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Temporary Spare Tire — 2025 Mazda CX-5 2.5L Turbo (T155/90D17, 60 Psi)',
@@ -229,7 +229,7 @@ rows: [
 companion: 'Temporary spare (U.S.A. and Canada): <b>T155/90D17 101M at 420 kPa (60 psi)</b> — verified first-hand in the 2025 gas book (which prints no engine split for the spare, unlike the CX-5 book) and <b>confirmed for 2026 in the genuine 2026 Hybrid book, which lists the same T155/90D17 101M compact spare</b>: one spare size for the whole 2026 range. The Mexico spare in the gas book (185/80R17 at 320 kPa, 46 psi) is fenced — an OCR pass that reads 46 psi into the US row is reading the wrong market\'s line. Lug torque 108-147 N-m (80-108 ft-lbf). Grey rows.'
 }
 ], [14126,14245,14263,16726]);
-RPF_REGISTER("g|1509", [
+RPF_REGISTER("g|1510", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Chevrolet Express (4.3L V6 / 6.6L V8 — A3228C, GM 84612001, Carried; One Element Both Engines)',
@@ -251,7 +251,7 @@ rows: [
 companion: 'One element for BOTH engines. Disclosure: <b>A3228C / GM 84612001</b> is carried from this catalog live 2023-2024 Savana air-filter entry — the 2023 and 2024 GMC manuals read there print a single air-filter row for both engines, and the 2023 book single six-screw housing procedure confirms the housings unified for 2023 on. The 2025 schedule, read first-hand this run, still calls for engine air filter replacement every 45,000 miles or 48 months. <b>Trap: do not carry the 2021-2022 6.6L element A3221C forward — from 2023 the 6.6L converged on A3228C.</b> Confirm by VIN and match the element coming out if there is any doubt. Grey rows.'
 }
 ], [16114,16272]);
-RPF_REGISTER("g|1724", [
+RPF_REGISTER("g|1725", [
 // Batch 960: GMC Yukon 2026 second layer — built 2026-12-13.
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -274,7 +274,7 @@ rows: [
 companion: 'Service entry, <b>verified for 2026</b> on the service: the 2026 combined Yukon/Yukon XL manual\'s severe-service schedule calls for an <b>automatic transmission fluid AND filter change at 45,000 mi</b>. No GM filter number was verified for 2026, so none is printed — confirm by VIN. The fluid is DEXRON ULV (see the transmission-fluid entry). Grey rows are placeholders only.'
 }
 ], [20822,21265]);
-RPF_REGISTER("g|1904", [
+RPF_REGISTER("g|1905", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Mercedes-Benz E-Class (Each, By Engine/VIN) — HELD',
@@ -306,7 +306,7 @@ rows: [
 companion: 'HELD honestly for 2024: no primary source read first-hand this run prints an air element number for either 2024 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2024; how many elements a 2024 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24502,24652,24823]);
-RPF_REGISTER("g|1952", [
+RPF_REGISTER("g|1953", [
 {
 partId: 'injector-seal-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Injector Seal Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -328,7 +328,7 @@ rows: [
 companion: '<b>Held honestly:</b> injector seal kits ARE fitted (the direct-injected turbo engines use high-pressure injector seals that are one-time-use; the port-injected 2.0L uses conventional O-rings); no kit number was verified in this build - seals are renewed every time an injector comes out, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25946,29856]);
-RPF_REGISTER("g|1991", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Magnetic Oil Drain Plug — 2013 Hyundai Elantra (1.8L Nu)',
@@ -358,7 +358,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm thread length, 17 mm hex — factory 
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26109,27636]);
-RPF_REGISTER("g|2163", [
+RPF_REGISTER("g|2166", [
 {
 partId: 'window-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Motor - 2017-2022 Honda CR-V (HELD)',

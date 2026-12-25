@@ -272,7 +272,7 @@ rows: [
 companion: 'The GX owner\'s manual electronic-key battery section lists the items to prepare as a flathead screwdriver, a small flathead screwdriver and a <b>lithium battery CR2032</b> — replace only with the same or equivalent type, new battery fitted with the + terminal facing up (verified in this book family in this catalog\'s live GX 550 entries). <b>The optional card key is different:</b> its battery is available only at Lexus dealers, who replace it — no cell size is published for it here. <b>Conflict flagged:</b> secondary key-battery websites claim a CR2450 cell for this truck\'s flat key — the book says CR2032 for the standard electronic key, and the code printed on the old cell is the final check before buying. Any name-brand CR2032 is the correct cell for the standard key. No verified specific listing pinned this run — grey rows.'
 }
 ], [4489,4499,7427,7545,7667,7896,8071,15083,16017,16797]);
-RPF_REGISTER("g|863", [
+RPF_REGISTER("g|864", [
 {
 partId: 'washer-fluid', make: 'Ford', model: 'Bronco Sport', engine: '1.5L EcoBoost', y0: 2021, y1: 2024,
 title: 'Windshield Washer Fluid — 2021–2024 Ford Bronco Sport (1.5L EcoBoost, Motorcraft ZC-32-B2)',
@@ -294,7 +294,7 @@ rows: [
 companion: 'Spec entry — the Bronco manual\'s materials table names <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant, ZC-32-B2 (U.S.), spec WSS-M14P19-A</b> (Canada: CXC-37-F/M), quantity <b>fill as required</b>; the table serves every engine and this entry scopes the record to the 2.3L trucks. Any ready-to-use washer fluid meeting the same spec is the practical fill, and a winter-rated fluid is the right fill where temperatures freeze; this entry exists so the spec is on record. No verified specific listing yet — grey rows.'
 }
 ], [7631,8167]);
-RPF_REGISTER("g|1374", [
+RPF_REGISTER("g|1375", [
 {
 partId: 'rear-brake-rotors', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Nissan Versa (1.6L, Rear DRUM — No Rear Rotors)',
@@ -316,7 +316,7 @@ rows: [
 companion: 'No rear rotor is fitted — the rear brakes are drums (see the rear-brake-pads and rear-brake-shoes entries). No drum diameter or drum part number is printed in the owner\'s manual, so none is claimed here; drums are measured and confirmed by VIN at service time. Grey rows.'
 }
 ], [14509,16626]);
-RPF_REGISTER("g|1398", [
+RPF_REGISTER("g|1399", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Lexus UX 300h — Number HELD For 2025',
@@ -348,7 +348,7 @@ rows: [
 companion: 'The 2025 Sienna Owner Manual prints <b>no oil filter part number</b> in the pages read — the lubrication table (p.689) is a capacity table (4.5 qt with filter / 4.2 qt without), and the DIY section covers checking and adding oil, not the filter number. Filter number is therefore HELD from this source; the live 2021-2026 oil-filter entry carries its number from catalog sources, which this batch neither repeats nor extends. Change the filter with the oil and dispose of used oil and filters only in a safe and acceptable manner (book warning, DIY section). Grey rows.'
 }
 ], [14755,14927,14964]);
-RPF_REGISTER("g|1473", [
+RPF_REGISTER("g|1474", [
 {
 partId: 'ac-refrigerant', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 BMW X7 — HELD / NEEDS CONFIRMATION (Read the Underhood Label)',
@@ -380,7 +380,7 @@ rows: [
 companion: '<b>Held honestly — NEEDS CONFIRMATION:</b> the 2025 Owner\'s Manual read first-hand this run prints no refrigerant type and no charge amount in the sections read, and no BMW primary source read this run states one for the 2025 G70 — so neither is published here rather than asserted from the model line\'s general practice. The underhood refrigerant label on YOUR car states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
 }
 ], [15505,15726,16604]);
-RPF_REGISTER("g|1488", [
+RPF_REGISTER("g|1489", [
 {
 partId: 'differential-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Differential Fluid — 2025 Land Rover Defender (Specification HELD, Order by VIN)',
@@ -401,7 +401,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> no Land Rover primary source read this run prints the Velar front or rear differential fluid specification or capacity, so none is headlined. Front and rear units on AWD Land Rovers do not automatically share a fluid — do not fill either axle on a generic gear-oil assumption. Confirm both specifications by VIN at a Land Rover retailer. Grey rows are placeholders only.'
 }
 ], [15690,16504]);
-RPF_REGISTER("g|1503", [
+RPF_REGISTER("g|1504", [
 {
 partId: 'ac-refrigerant', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Mercedes-Benz E-Class (Type And Charge On The Hood Label — HELD)',
@@ -433,7 +433,7 @@ rows: [
 companion: '<b>HELD honestly — NEEDS CONFIRMATION:</b> no BMW primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted — the same hold as the 2025 layer. The <b>underhood refrigerant label on YOUR car</b> states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
 }
 ], [15881,22998,23038]);
-RPF_REGISTER("g|1664", [
+RPF_REGISTER("g|1665", [
 {
 partId: 'power-steering-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Ford F-250 Super Duty (Motorcraft High Temperature PSF XL-22 Now Primary for 2026; MERCON LV Compatible, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -465,7 +465,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, with a change</b>: the genuine 2026 owner\'s manual\'s Steering section now recommends <b>Motorcraft High Temperature Power Steering Fluid XL-22, WSS-M2C184-A1</b> to fill or top off the hydraulic system, fill as required, and states <b>MERCON LV ATF is also compatible</b> with it. The 2024 book headlined MERCON LV itself — at 2026 scope HT PSF leads and LV is the compatible alternative, the reverse of the older layer\'s order. Steering is hydraulic power-assisted with a recirculating-ball gear per Ford Media\'s 2026 sheet — there IS a reservoir and fluid on this truck. Pump, gear and hose numbers HELD. Grey rows.'
 }
 ], [19699,19741,19909]);
-RPF_REGISTER("g|1935", [
+RPF_REGISTER("g|1936", [
 {
 partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Rear Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -487,7 +487,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that rear shocks differ SRW vs DRW and by rear axle and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, wheel configuration and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25805,25822]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2133", [
 {
 partId: 'flywheel-flexplate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Flywheel / Flexplate - 2017-2022 Honda CR-V (HELD)',
@@ -611,7 +611,7 @@ rows: [
 companion: '<b>Held honestly:</b> this slot splits by transmission fitted: manual cars take a flywheel, automatic cars take a flexplate - the transmission on the car decides which form, and the ring gear is counted with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301]);
-RPF_REGISTER("g|2207", [
+RPF_REGISTER("g|2210", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Phone Mount - 2017-2022 Honda CR-V (HELD)',

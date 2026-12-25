@@ -226,7 +226,7 @@ rows: [
 companion: 'Spec entry, cross-checked in two books — the early WK2 torque is <b>110 ft lbs (150 N·m)</b>, printed in the wheel-changing text of both the <b>2011 and the 2012 manuals</b> (tighten in a star/crisscross pattern until each nut has been tightened twice; recheck after 25 miles). <b>Trap:</b> the later WK2 figure is 130 lb-ft (see the 2014–2020 entry) — one body, two torques, and the split is real. The nut thread and hex are not printed alongside the figure in these early books, so they are not claimed here — match the hardware on the car. No verified specific listing yet — grey rows.'
 }
 ], [4738,4920]);
-RPF_REGISTER("g|838", [
+RPF_REGISTER("g|839", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Ford Explorer (CR2450)',
@@ -278,7 +278,7 @@ rows: [
 companion: '<b>CR2450 is carried</b> from this catalog\'s live Tundra entries — verified there from the 2022-2024 manuals and printed again in the live 2025 entry from the 2025 book (CR2450, plus terminal up); the 2026 key-battery page was not paged first-hand this run, so the cell is labelled carried, confirm against the cell coming out of YOUR key. <b>Trap:</b> not the CR2032 most Toyota fob listings assume — the cells do not interchange. Grey rows.'
 }
 ], [6479,17296,17344,17471,17602]);
-RPF_REGISTER("g|1187", [
+RPF_REGISTER("g|1188", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
 title: 'Power Steering Fluid — 2025 Chevrolet Malibu (NONE: Electric EPS)',
@@ -520,7 +520,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.418: <b>electric power steering</b>, and the capacities table carries no steering fluid at all — a change from the 2015-2024 Murano, whose books specified Genuine NISSAN E-PSF. <b>Do not sell E-PSF for this car.</b> Heavy steering is an electrical diagnosis. Rack/column type and numbers HELD. Grey rows are placeholders only.'
 }
 ], [12732,12762,12802,12829,12894,12927,12986,13044,13143,13182,13202,13248,13316,13342,13481,17303,17346,17363,17473,17517,17556,17912,19427,21874]);
-RPF_REGISTER("g|1498", [
+RPF_REGISTER("g|1499", [
 {
 partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'E-Class', engine: '3.0L I6 (M256)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Mercedes-Benz E 450 4MATIC (Set of 6 — Plug Number HELD, Order by VIN)',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed or gap for the 2026 B58 cars, so neither is printed — the same hold as the 2025 layer, which refused to carry the pre-LCI B58 plug across generations or models. Job quantity <b>set of 6</b>; this entry serves both B58 cars. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [15859,15860,16539,21977,22976,22977,23016]);
-RPF_REGISTER("g|1728", [
+RPF_REGISTER("g|1729", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Valve Cover Gaskets — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -614,7 +614,7 @@ rows: [
 companion: '<b>Held honestly:</b> no valve cover gasket number for either bank of the 2026 Expedition\'s V6 was verified this run. The job quantity is a <b>pair — one gasket per bank</b> — plus plug-tube seals where fitted, all by VIN; a seal audit is owed with the job. Grey rows are placeholders only.'
 }
 ], [20882,20921]);
-RPF_REGISTER("g|1729", [
+RPF_REGISTER("g|1730", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Turbochargers — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -636,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
 ], [20884,20923]);
-RPF_REGISTER("g|1961", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'oil-pan-sealant', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Pan Sealant — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -876,9 +876,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil pans in this range seal with a liquid sealant rather than a pre-formed gasket; no sealant number was verified in this build, so none is printed - sealant work follows the maker cure-time and surface-prep directions, and a pan reseal is done on proven leak evidence at the rail. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Oil Pan Sealant — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Pan Sealant - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Discovery only: Toyota FIPG 00295-00103 is the sealant cited in 5VZ reseal procedures (valve cover corners, pan and chain cover joints; a second FIPG variant 00295-00105 also appears in secondary lists - the two are NOT the same product and the split was not primary-verified in this pass). Held until the correct FIPG number per application is read in a Toyota source. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26004,26646,26785,26982,27204,27421,27643,27857,28069,28329,28497,28700,28899,29108,29302,29636,30273,30506,30687,30887,31103,31242,31441,31666]);
-RPF_REGISTER("g|2080", [
+], [26004,26646,26785,26982,27204,27421,27643,27857,28069,28329,28497,28700,28899,29108,29302,29636,30273,30506,30687,30887,31103,31242,31441,31666,33446]);
+RPF_REGISTER("g|2083", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Crankshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -910,7 +920,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the crankshaft position sensor on this car is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29471,29625,30042]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Camshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',

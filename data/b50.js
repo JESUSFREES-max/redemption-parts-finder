@@ -292,7 +292,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>CR2032</b>, carried from this catalog\'s live 2021-2025 Rogue entry (T33 Intelligent Key) — labelled carried for 2026. The mechanical key inside the fob releases the cover; a cell swap does not unpair the key. <b>Trap:</b> a CR2025 is thinner and makes intermittent contact in a CR2032 key — match the cell that comes out. Grey rows.'
 }
 ], [4390,7142,7445,7566,10489,17088,17214]);
-RPF_REGISTER("g|929", [
+RPF_REGISTER("g|930", [
 {
 partId: 'ac-refrigerant', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
 title: 'A/C Refrigerant — 2019–2024 Cadillac XT4 (Type/Charge on Underhood Label Only)',
@@ -374,7 +374,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 manual specification pages read first-hand this run print no refrigerant type or charge figure for this car, and no R-1234yf or R-134a claim is published from secondary charts alone. Read the underhood refrigerant label on the actual car and charge by weight from it. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
 ], [9986,10119,10209,16200,16358,16389,16442,16748]);
-RPF_REGISTER("g|1454", [
+RPF_REGISTER("g|1455", [
 {
 partId: 'starter', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Starter Motor — 2025 Porsche Macan (Stop-Start Duty, All Gas Engines — Part Number HELD, Order by VIN)',
@@ -406,7 +406,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no starter part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines use automatic stop-start, so the starter is a stop-start-duty unit and the 12V battery\'s state and registration (see the battery entry) are checked first in any no-crank diagnosis (carried context from the 2025 layer). Order by VIN and match the number on the unit removed. Grey rows are placeholders only.'
 }
 ], [15470,15543,23120]);
-RPF_REGISTER("g|1463", [
+RPF_REGISTER("g|1464", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 BMW X7 xDrive40i (LCI B58, Set of 6 — Plug Number HELD, Order by VIN)',
@@ -438,7 +438,7 @@ rows: [
 companion: 'HELD for 2024, exactly as the live catalog already holds it for the LCI car: the pre-LCI plug BMW <b>12122455258</b> (NGK SILZKGR8E8S / 96206) is verified in this catalog FOR THE X7 xDrive40i BY NAME only through 2022, and the live 2019-2022 plug entry states the LCI car is a newer B58 generation whose plug no primary source names for this car. The 2024 car is that LCI car, the 2024 book prints no plug number, and no source read this run names one — so <b>12122455258 is NOT carried forward to 2024</b>. The job quantity on any hunt is a <b>set of 6</b> — a single plug is never the job. Order by VIN and match the number on a plug removed from the car. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
 ], [15482,15703,25026]);
-RPF_REGISTER("g|1761", [
+RPF_REGISTER("g|1762", [
 {
 partId: 'headlight-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Headlight Assemblies — 2026 Toyota Tacoma 2.4L Turbo (LED Assembly; Only the 7444NA Turn Bulb Is Owner-Serviceable — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -520,7 +520,7 @@ rows: [
 companion: 'Chevrolet Canada 2026 build data (GM, read first-hand this run): <b>LED headlamps with LED signature Daytime Running Lamps and IntelliBeam auto high beam are standard equipment</b> — there is no owner bulb to sell for these lamps. Assembly numbers split by side/trim and are HELD by VIN. <b>Trap:</b> a gas-Equinox lamp, or a 2024-2025 EV lamp, is not assumed to fit the 2026 car. Grey rows.'
 }
 ], [22014,22068,22095,22157,22191,22282,22296,22411]);
-RPF_REGISTER("g|1969", [
+RPF_REGISTER("g|1970", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Temp Sensor Seal & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

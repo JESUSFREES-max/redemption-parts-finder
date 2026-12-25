@@ -1,4 +1,4 @@
-RPF_REGISTER("g|866", [
+RPF_REGISTER("g|867", [
 {
 partId: 'brake-fluid', make: 'Toyota', model: 'Corolla', engine: '2.0L', y0: 2020, y1: 2022,
 title: 'Brake Fluid — 2020–2022 Toyota Corolla (2.0L: FMVSS No.116 DOT 3 / DOT 4 — SAE J1703 / J1704)',
@@ -40,7 +40,7 @@ rows: [
 companion: '2026 Lexus NX 350 Owner\'s Manual OMF6051U (Toyota Motor Corporation, read first-hand this run), Brakes p.702, read first-hand this run: <b>fluid type FMVSS No.116 DOT 3 or SAE J1703; FMVSS No.116 DOT 4 or SAE J1704</b> — either grade meets the factory spec for 2026; the same table gives brake pad wear limit 0.04 in (1.0 mm). CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live NX 350 layer\'s Toyota DOT 3 bottle <b>00475-1BF03</b> is carried from earlier-year verification; the 2026 manual prints the spec, not a bottle number. Use only newly opened fluid and <b>never DOT 5 silicone</b>, which meets neither spec. Grey rows.'
 }
 ], [7791,8401,14079,23132]);
-RPF_REGISTER("g|905", [
+RPF_REGISTER("g|906", [
 // Batch 599: Dodge Charger 2015-2023 depth — built 2026-12-10.
 {
 partId: 'front-control-arm', make: 'Dodge', model: 'Charger', y0: 2015, y1: 2023,
@@ -72,7 +72,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 companion: 'DRiV/MOOG lists <b>CK622225 left and CK622224 right for Challenger 3.6L (2011–2016, then 2017–2023 RWD)</b>, qty 1 each, forged steel, ball joint and bushings included, non-adjustable, scoped 2015–2023. <b>Big trap, different from Charger:</b> the Challenger 5.7L line on these numbers <b>ends in 2014</b> and there are no 6.4/6.2L lines — V8 cars take different arms (a 6.2/6.4L RK620258 line was seen), and AWD is not covered. Forward lower arm only, not the rearward tension or upper arm. DRiV left/right length and grease-fitting specs are asymmetric as printed, so match listing photos. Alignment after. No verified specific listing yet — grey rows.'
 }
 ], [9321,9481]);
-RPF_REGISTER("g|1107", [
+RPF_REGISTER("g|1108", [
 {
 partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Fuel Filler — 2025 Chevrolet Silverado 1500 (Pickup Capless vs Chassis Cab Locking Cap)',
@@ -104,7 +104,7 @@ rows: [
 companion: 'Official GM 2026 GMC Sierra/Sierra Denali 1500 Owner Manual 86595943 C (GMNA-Localizing-U.S./Canada/Mexico-19411199), read first-hand this run on GM contentdelivery, Fuel Filling section: <b>pickup trucks are capless — there is no fuel cap to buy</b>, and a funnel adapter is required for portable-container fueling; <b>chassis cab trucks use a key-locked cap</b>. Verify the body before ordering anything; filler and cap numbers HELD. Grey rows.'
 }
 ], [12079,12225,18222]);
-RPF_REGISTER("g|1202", [
+RPF_REGISTER("g|1203", [
 {
 partId: 'rear-axle-fluid', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid (AWD) — 2025 Buick Enclave (Dealer Fluid, 150,000 / 75,000 mi)',
@@ -136,7 +136,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 as a deferral</b>: same p.395 line as the front axle — <b>See your dealer</b>. Additive need for the locking rear axle (if equipped), ratio, spec and capacity are not printed and are HELD by VIN/RPO. Open/locking and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12972,13306,19415]);
-RPF_REGISTER("g|1308", [
+RPF_REGISTER("g|1309", [
 {
 partId: 'ignition-coils', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Kia Sportage 2.5L Gas (Set Of 4)',
@@ -248,7 +248,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the spark-plug explanation names the <b>ignition coil boot</b> (wipe the boot bottom and plug insulator), plugs replace every <b>96,000 mi</b> normal (more frequently severe), and the engine is four cylinders, so the quantity is <b>4 — price the set, label each vs set</b> — across to the 2024 car and labelled carried; EPA read this run confirms the 2024 engine is <b>2.5 L, 4 cyl</b>. <b>Wide-range note:</b> a wide-range 2023-2024 ignition-coils entry already exists in this catalog (number held; swap a suspect coil to another cylinder and see whether the misfire follows, and inspect that cylinder\'s plug first). <b>Held honestly:</b> coil design and part number stay HELD; hybrid 1.6T coils are never assumed. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13741,14466,17113,17148,17159,17415,20996,21884,21919,22367,25570]);
-RPF_REGISTER("g|1344", [
+RPF_REGISTER("g|1345", [
 {
 partId: 'brake-hose', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Brake Hoses — 2025 Chevrolet Equinox 1.5L Turbo LSD (By Corner)',
@@ -330,7 +330,7 @@ rows: [
 companion: '<b>Verified for 2024:</b> Kia\'s own 2024 Sportage book, read first-hand this run, carries a <b>Brake hoses and lines</b> Explanation item — visually check for proper installation, chafing, cracks, deterioration and any leakage; replace any deteriorated or damaged parts immediately — and its schedule lists <b>Brake lines, hoses and connections</b> for inspection. The fluid behind them is also verified for 2024 in that book\'s Recommended Lubricants table: <b>SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO4925 CLASS-6</b>, inspected every 8,000 mi / 12 months and replaced every 48,000 mi / 48 months. Hose lengths, fittings and numbers are <b>not printed</b> — HELD by corner and VIN. Grey rows.'
 }
 ], [14179,14212,17945,20894,20933,21062,21230,25602]);
-RPF_REGISTER("g|1406", [
+RPF_REGISTER("g|1407", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'ES', engine: 'ES 300h Hybrid', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lexus ES 300h (DENSO FC16HR-Q8 Iridium, 0.8 mm, Do Not Gap)',
@@ -362,7 +362,7 @@ rows: [
 companion: '2026 ES 350h Owner Manual, Specifications, read first-hand: the A25A-FXS is designed for <b>DENSO FC16HR-Q8 iridium spark plugs gapped at 0.8 mm (0.03 in.)</b> — leave the gap as-is; iridium tips are damaged by adjustment. This is verified in the 2026 book itself, not carried: it happens to be the same plug the 2019-2025 hybrid used, while the sixth-generation system around it is new. Four-cylinder job — price a set of 4. <b>Traps:</b> the old V6 plug FK20HBR8 and the older hybrid FK16HR-A8 are different plugs, and there is no V6 in the 2026 lineup. Toyota-box number HELD. Counterfeit floor applies on any hunt. Grey rows.'
 }
 ], [14863,14965,21742]);
-RPF_REGISTER("g|1596", [
+RPF_REGISTER("g|1597", [
 {
 partId: 'complete-transmission', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Transmission (10-Speed Automatic) — 2026 GMC Yukon (Type and Axle Ratio Verified for 2026 in GMC Pressroom — Assembly Number HELD)',
@@ -384,7 +384,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b> on type: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists a <b>10-speed automatic, axle ratio 3.23</b> behind every engine in the line. No GM transmission assembly number was verified for 2026, so none is printed — a transmission is ordered by VIN and RPO, never by this page. Grey rows are placeholders only.'
 }
 ], [19123,21263]);
-RPF_REGISTER("g|1652", [
+RPF_REGISTER("g|1653", [
 {
 partId: 'serpentine-belt', make: 'GMC', model: 'Sierra 2500HD', motor: 'Gas', engine: '6.6L V8 (L8T)', y0: 2026, y1: 2026,
 title: 'Drive Belt — 2026 GMC Sierra 2500HD (6.6L L8T — Routing Single AND Dual Generator Verified for 2026 in the 2026 Manual, Belt Number HELD)',
@@ -406,7 +406,7 @@ rows: [
 companion: '<b>Routing verified for 2026, number held:</b> the genuine 2026 manual\'s Engine Drive Belt Routing pages (pp.378-379) print <b>6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> routings — check which fitment YOUR truck has before ordering, because the belts differ. No belt part number is printed in the 2026 book, so none is headlined. The Duramax runs a different two-belt arrangement (own entry). Grey rows.'
 }
 ], [19668,19823]);
-RPF_REGISTER("g|1830", [
+RPF_REGISTER("g|1831", [
 {
 partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Chevrolet Blazer (2026 Size and Number HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 rear blade size or number was primary-verified this run. <b>Body-style trap:</b> the E-Class sedan has no rear wiper — a rear blade belongs to the wagon cars (the E 450 4MATIC All-Terrain and, new for 2026 in EPA listings, the AMG E 53 wagon) only; a sedan listing for a rear blade is wrong. Match the blade coming off the car or confirm by VIN. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22836,22882,23004]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'transmission-dipstick', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Transmission Dipstick — 2013 Hyundai Elantra (6-Speed Automatic)',

@@ -404,7 +404,7 @@ rows: [
 companion: 'Held-spec entry — <b>no belt number is printed for this car yet, on purpose:</b> the Versa manual shows the drive belt\'s location and inspection only and names no part number, and no Nissan catalog or belt-maker catalog application for the N18 Versa was retrieved this pass. <b>Confirm the belt number by VIN at a Nissan dealer before ordering</b>, and compare rib count and length against the old belt. One belt drives the accessories on the HR16DE — there is no separate A/C belt. No verified specific listing yet — grey rows.'
 }
 ], [3872,3938,3950]);
-RPF_REGISTER("g|921", [
+RPF_REGISTER("g|922", [
 // Batch 610: Buick Envision Gen1 2016-2020 depth — built 2026-12-10.
 {
 partId: 'engine-oil', make: 'Buick', model: 'Envision', engine: '2.0L Turbo', y0: 2016, y1: 2018,
@@ -428,7 +428,7 @@ rows: [
 companion: 'Genuine manuals by GMNA (2017 9659146, 2018 11349110, 2019 12146119): <b>SAE 5W-30 dexos1, 5.7 L/6.0 qt with filter</b>; 0W-30 may be used below -29C/-20F. <b>Disclosed:</b> 2017 recommended ACDelco dexos1 Synthetic Blend, 2019 says full synthetic — dexos1 spec governs. 3.6L was the only U.S. engine these years; no 2.0L Turbo before 2020. No verified specific listing yet — grey rows.'
 }
 ], [9547,9567]);
-RPF_REGISTER("g|948", [
+RPF_REGISTER("g|949", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2020,
 title: 'Transmission Fluid — 2020 Cadillac CT4 10-Speed Automatic (DEXRON ULV, NOT HP)',
@@ -500,7 +500,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> for the diesel truck\'s Allison 10-speed automatic. <b>Trap:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI — and this truck\'s transfer case takes DEXRON-VI (own entry), so the two cases on the same truck take two different fluids. Capacity and filter numbers HELD. Grey rows.'
 }
 ], [10708,10934,19618,19654,19786,19821,19832]);
-RPF_REGISTER("g|1179", [
+RPF_REGISTER("g|1180", [
 {
 partId: 'fuel-tank', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Fuel Tank — 2025 Chevrolet Suburban (Book: Long Wheelbase 28.0 gal vs Short 24.0 gal)',
@@ -552,7 +552,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.398) prints <b>short wheelbase 90.8 L / 24.0 gal, long wheelbase 106.0 L / 28.0 gal</b> — this one book covers Escalade and Escalade ESV, and wheelbase decides capacity, so tank, pump, sender and seals are by VIN and HELD. <b>Disclosed:</b> Cadillac Pressroom Arabia prints the ESV tank as 28.3 gal — the Escalade own manual 28.0 gal governs here and the pressroom figure is not scoped. Short/long and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12629,13301,13666,14309,19409]);
-RPF_REGISTER("g|2101", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Wiper Blades (general view) - 2016-2021 Honda Civic (HELD)',

@@ -242,7 +242,7 @@ rows: [
 companion: 'Spec entry — Mercedes\' Operating Fluids sheet <b>320.1</b> approves ONLY the <b>.6</b> coolants for the M26x engine family: <b>325.6 concentrate / 326.6 premixed</b> (pink). <b>Trap caught:</b> the genuine bottle A 000 989 28 25 sold for older Mercedes cars is the <b>325.0 blue</b> concentrate — the .0 sheet is expressly NOT approved for this engine, so that bottle is wrong here despite being genuine; no correct-spec genuine A-number was primary-verified this pass, so buy by the 325.6/326.6 sheet. The US GLA manual requires premixed coolant at 50% minimum / 55% maximum concentrate. <b>Capacity conflict disclosed, neither figure printed as settled:</b> the US 2023 manual prints <b>8.9 litres (9.4 US qt)</b> for all models, while secondary compilations of the 2024 manual give 12.9 litres — check against your car\'s manual before a full refill. No verified specific listing yet — grey rows.'
 }
 ], [4089,4112]);
-RPF_REGISTER("g|870", [
+RPF_REGISTER("g|871", [
 {
 partId: 'oil-filter', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2019, y1: 2024,
 title: 'Oil Filter — 2019–2024 Toyota RAV4 (2.5L Gas: Spin-On 90915-YZZN1)',
@@ -266,7 +266,7 @@ url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 companion: 'Verified — from Toyota\'s own parts catalog (the owner manuals print no filter number): <b>90915-YZZN1</b> is the Genuine Toyota canister oil filter for this car (previous version 90915-YZZF2), already verified in this catalog at the motor scope for the 2021–2024 Venza. This generation uses a <b>spin-on canister</b>: it screws onto the engine and is replaced as one piece at every oil service, paired with the 0W-16 in the engine-oil entry. <b>Traps:</b> cartridge elements that live inside a reusable housing (04152-YZZA1 class, older Toyota hybrids) do NOT fit this car, and the first-generation Venza\'s filters belong to different engines entirely. Confirm by VIN if in doubt. No verified specific listing in this entry — grey rows.'
 }
 ], [7902,8003]);
-RPF_REGISTER("g|896", [
+RPF_REGISTER("g|897", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2024, y1: 2026,
 title: 'Key Fob Battery — 2024–2026 Chevrolet Trax 1.2L Turbo (CR2032)',
@@ -288,7 +288,7 @@ rows: [
 companion: 'The 2019 Encore manual (GMNA 12163005) and the 2022 book (GMNA 15498924) both say replace the transmitter battery with a <b>CR2032 or equivalent, positive side facing the back cover</b>, pushed down until held in place. A fob still not detected after a fresh CR2032 is a key, antenna or programming diagnosis, not a second battery. Keep coin cells away from children. No verified specific listing yet — grey rows.'
 }
 ], [8894,8980]);
-RPF_REGISTER("g|1033", [
+RPF_REGISTER("g|1034", [
 {
 partId: 'engine-air-filter', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Engine Air Cleaner Filter — 2026 Genesis G90 (Retailer Replacement in Book)',
@@ -330,7 +330,7 @@ rows: [
 companion: 'Manual pp.253 inspection/replacement; number not printed in pages obtained. 2020-2024 number and Wrangler element not carried in without 2025 Mopar line. Grey rows.'
 }
 ], [11692,11731,11893,12304]);
-RPF_REGISTER("g|1039", [
+RPF_REGISTER("g|1040", [
 {
 partId: 'transmission-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Automatic Transmission Fluid — 2024 Ford F-350 (MERCON ULV XT-12-QULV Only)',
@@ -352,7 +352,7 @@ rows: [
 companion: 'Manual Automatic Transmission Fluid section: <b>MERCON ULV, WSS-M2C949-A, XT-12-QULV</b>; only ULV where ULV required, other fluid could damage transmission. Capacity/drain amount NOT printed in table read and HELD — do not borrow F-150 quarts. Transfer case and steering are MERCON LV, a different fluid. Grey rows.'
 }
 ], [11709,11757]);
-RPF_REGISTER("g|1113", [
+RPF_REGISTER("g|1114", [
 // Batch 726: GMC Terrain 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -376,7 +376,7 @@ rows: [
 companion: '2025 GM Chevrolet Equinox Owner Manual 18110620B (GMNA-Localizing-U.S./Canada-18110620, 2024 GM LLC, GM contentdelivery) p.308 lists <b>one engine only: 1.5L L4 Gas Engine (LSD), VIN code G, Automatic</b>, plug gap 0.60-0.70 mm. The tow chart p.229 settles the split the spec table hides: <b>1.5T CVT FWD (800 lb trailer) vs 1.5T 8 Speed Automatic AWD (1,500 lb)</b> — drivetrain decides the gearbox, fluids and several capacities. P.306: eighth VIN character is the engine code; service-parts barcode on the center pillar. This is the gas Equinox, not the Equinox EV book. Output and trim availability HELD; interchange with 2023-2024 LSD cars <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12228,12739]);
-RPF_REGISTER("g|1153", [
+RPF_REGISTER("g|1154", [
 {
 partId: 'headlight-assembly', make: 'Buick', model: 'Encore GX', y0: 2025, y1: 2025,
 title: 'Headlamp Assembly — 2025 Buick Encore GX (LED Assemblies; Headlamp Desiccant If Equipped)',
@@ -448,7 +448,7 @@ rows: [
 companion: 'Disclosure: the lamp context here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual pp.243-246: aim preset, <b>several LED lamps — dealer for any LED lighting assembly</b>, do not replace incandescent bulbs with aftermarket LED bulbs, headlamp moisture <b>desiccant if equipped</b>, and an uplevel-LED-taillamp vs base-serviceable-bulb split, so NOT every exterior lamp is LED) — carried, not re-verified for 2026. Trim/option and bulb serviceability <b>NEEDS CONFIRMATION</b> by VIN. All numbers HELD. Grey rows.'
 }
 ], [12432,12580,14319,14369,14454,14540,20652]);
-RPF_REGISTER("g|1217", [
+RPF_REGISTER("g|1218", [
 {
 partId: 'ac-refrigerant', make: 'Nissan', model: 'Frontier', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant \u2014 2025 Nissan Frontier (R-1234yf)',
@@ -470,7 +470,7 @@ rows: [
 companion: 'Manual pp.517, 522: <b>HFO-1234yf (R-1234yf) only</b>, other refrigerant/oil may severely damage system; certified technicians, new SAE J2842 evaporator only, never salvaged. Capacity dashes p.517; specification label under hood p.528 — weight HELD, read label. Grey rows.'
 }
 ], [13105,13273]);
-RPF_REGISTER("g|1351", [
+RPF_REGISTER("g|1352", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Oxygen Sensor (Upstream) — 2025 Chevrolet Equinox 1.5L Turbo LSD (By VIN)',
@@ -502,7 +502,7 @@ rows: [
 companion: '<b>Held honestly:</b> no primary source read this run prints an upstream oxygen sensor part number for the 2024 Sportage 2.5L, and no Kia or sensor-maker catalog line pinning one to the 2024 car was verified this run — the number stays HELD, exactly as this catalog\'s wider 2023-2024 upstream entry and the live 2025 entry both hold it. <b>Carried context, labelled:</b> the live 2025 Sportage entry records the 2025 owner book for this same NQ5 platform — the emission control system coverage and ch.1 prohibitions (no leaded fuel; silicone, MMT and metallic additives can damage emissions hardware) — carried across to the 2024 car and labelled as such; sensor count, position naming, thread and connector are not printed in either owner book. Upstream and downstream sensors are different parts, never interchanged on connector similarity; diagnose the code first and confirm by VIN at a Kia parts counter. Grey rows are placeholders only.'
 }
 ], [14197,14203,25593]);
-RPF_REGISTER("g|1407", [
+RPF_REGISTER("g|1408", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 Lexus ES (Engine A/B Boxes + Driver Panel; Type C Is Dealer-Only)',
@@ -534,7 +534,7 @@ rows: [
 companion: '<b>Held honestly:</b> the 2026 book carries a checking-and-replacing-fuses section (contents read this run), but its pages were not read this run, so no 2026 fuse location list or rating is printed. Carried as context from the 2025 book (pp.596-598): three locations — engine compartment, left side instrument panel, right side luggage compartment — only type A fuses come out with the pullout tool, and a blown fuse is replaced with the <b>amperage rating printed on the fuse box lid</b> — never a higher rating, never wire in place of a fuse. Confirm locations against YOUR car\'s lid diagrams. Grey rows.'
 }
 ], [14881,14994,19011]);
-RPF_REGISTER("g|1417", [
+RPF_REGISTER("g|1418", [
 {
 partId: 'ignition-coils', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Lexus GX 550 — HELD (No Lexus Coil Number Verified)',
@@ -556,7 +556,7 @@ rows: [
 companion: 'Held entry: no coil part number was verified for 2026, so none is printed. What is verified is the plug they fire — <b>Motorcraft SP-596, set of 6</b> (2026 Motorcraft Parts table; see spark-plugs entry). Price coils as a set of 6 when a verified number lands; counterfeit floor on any hunt. Grey rows are placeholders only.'
 }
 ], [15092,21531]);
-RPF_REGISTER("g|1544", [
+RPF_REGISTER("g|1545", [
 {
 partId: 'alternator', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2026, y1: 2026,
 title: 'Alternator — 2026 Honda Pilot 3.5L V6 J35Y8 (Number HELD)',
@@ -578,7 +578,7 @@ rows: [
 companion: '<b>Held honestly:</b> no alternator output, mounting or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. Context verified for 2026: the engine has automatic stop/start (Chevrolet pressroom) and the 2026 manual prints the LSD belt routing at p.291, so charging demand is stop/start duty — diagnose battery (AGM, own entry), cables and grounds before condemning the alternator, and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17235,17938]);
-RPF_REGISTER("g|1746", [
+RPF_REGISTER("g|1747", [
 {
 partId: 'rear-shock-absorber', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Kia EV9 — HELD (No Numbers Verified for 2026)',
@@ -600,7 +600,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Confirm by VIN/trim and replace in pairs. Grey rows are placeholders only.'
 }
 ], [21070,21241]);
-RPF_REGISTER("g|1808", [
+RPF_REGISTER("g|1809", [
 {
 partId: 'wiper-blades', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Ford Mustang Mach-E (Rain-sensing; sizes HELD for 2026)',
@@ -642,7 +642,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 wiper blade lengths or numbers, and the live 2025 entries hold their lengths too (front pair and rear blade are separate entries at 2025 scope). Match the blades fitted to the car rather than borrowing a G01 size — the G45 glass and arms are a new generation. Grey rows are placeholders only.'
 }
 ], [22521,22561,22601,22643]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1841", [
 {
 partId: 'key-fob-battery', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Audi Q3 (2026 Cell Type HELD)',
@@ -664,7 +664,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 key battery type, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer records that Audi printed no CR number for the 8V key either — read the cell fitted in the actual key before buying a replacement. Grey rows are placeholders only.'
 }
 ], [22865,23203]);
-RPF_REGISTER("g|1858", [
+RPF_REGISTER("g|1859", [
 {
 partId: 'cabin-air-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Lexus NX 350 (Number HELD For 2026, See Companion)',
@@ -736,7 +736,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971819429</b> (later forms 971819429B / 976819429 / 9A7819429) is verified in this catalog for the 971 at 2017-2024, with MANN-FILTER FP 32 007 (FreciousPlus) recorded there as the maker cross for the biofunctional carbon element. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s cabin filter (97057362300, MANN CUK 22 005) is a different size and does not fit the 971. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23129,23231,23248,23590,24273,24313,24323]);
-RPF_REGISTER("g|2133", [
+RPF_REGISTER("g|2136", [
 {
 partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Light Bulbs - 2017-2022 Honda CR-V (HELD)',
@@ -878,7 +878,7 @@ rows: [
 companion: '<b>Held honestly:</b> interior bulbs split by position (dome, map, trunk) and base form. LED upgrade is the house pick for this slot once a verified listing in the correct base is gated - the LED row leads when stocked, the stock bulb stays listed below it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31718,32067,32171,32273,32374,32476,32579,32681,32783,32885,32987,33090,33199,33307]);
-RPF_REGISTER("g|2192", [
+RPF_REGISTER("g|2195", [
 // Batch1931 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {

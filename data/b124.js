@@ -329,7 +329,7 @@ note: '2023–2026 AWD: HCF-2 change <b>4.1 US qt (3.9 L)</b> per the current ma
 companion: 'Spec entry — the Honda manuals specify <b>Honda HCF-2</b> CVT fluid; the quart bottle is <b>08200-HCF2</b>, named in Honda Service Bulletin 20-125. <b>Never substitute</b> a universal CVT fluid, Honda CVT Type 2.0, or DW-1 ATF — HCF-2 is its own fluid (the same warning this catalog carries on the Accord CVT entry). 2017–2022 2WD change: <b>3.9 US qt (3.7 L)</b>. No verified specific listing yet — grey rows.'
 }
 ], [3729,4123]);
-RPF_REGISTER("g|1088", [
+RPF_REGISTER("g|1089", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Silverado 1500 (2.7L Turbo, SAE 5W-30 dexos1, 6.0 qt)',
@@ -431,7 +431,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.349 prints <b>full synthetic dexos1, SAE 5W-30 for the 2.7L L4</b> (SAE 0W-30 may be used below -29 C / -20 F), and its Capacities table (p.436) prints <b>6.0 qt (5.7 L) with filter</b>. <b>Not the V8s\' 0W-20.</b> Oil-life system: change within 600 mi of the message and at least yearly; no additives or flushes (p.349). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [12055,12201,12377,12586,12649,12678,12871,18203,22808,24983]);
-RPF_REGISTER("g|1400", [
+RPF_REGISTER("g|1401", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Hybrid Battery (Traction Battery) — 2025 Lexus UX 300h (Lithium-Ion, 60 Cells, 222 V Nominal)',
@@ -514,7 +514,7 @@ rows: [
 companion: 'A dealer-published 2026 Pacifica Plug-in Hybrid specification summary read first-hand this run (Johnsons of Kingfisher, summarizing the 2026 hybrid book) gives the pack as <b>16 kWh, 96-cell lithium-ion, 360 V nominal</b>, and the 2026 owner\'s manual read this run (p.311) verifies the pack has its own OAT coolant loop (4.5 qt, p.314). Pack, module and service numbers are NOT printed in any source read — HELD. High-voltage work is certified-technician territory. <b>Context:</b> the plug-in hybrid was discontinued during the 2026 model year (multiple 2026 buyer guides read this run) — the 2026 vans built are real, but availability/support planning belongs in the conversation before any pack money moves. Grey rows.'
 }
 ], [14772,14820,17333,17459,17541,17592,22019,22170]);
-RPF_REGISTER("g|1574", [
+RPF_REGISTER("g|1575", [
 {
 partId: 'oil-filter', make: 'Jeep', model: 'Grand Cherokee', engine: '3.6L', y0: 2026, y1: 2026,
 title: 'Oil Filter (Cartridge) — 2026 Jeep Grand Cherokee (3.6L Pentastar V6 — Mopar 68191349AC, CARRIED From the Live WL Entry)',
@@ -536,7 +536,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> cartridge element <b>68191349AC</b>, carried from this catalog\'s live 2019–2024 JL 3.6L entries — labelled carried for 2026, confirm by VIN. Note the live 2025 Wrangler entry HELD this number for that year; the number itself is the verified JL Pentastar cartridge from the earlier entries, and the engine is unchanged. <b>Trap:</b> the 2.0L takes a spin-on, not this cartridge. Changed with the oil (5 qt 0W-20, own entry). Grey rows.'
 }
 ], [18049,18093]);
-RPF_REGISTER("g|1630", [
+RPF_REGISTER("g|1631", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 Chevrolet Silverado 2500HD 6.6L Gas (87 Octane, E15 Max Unless Yellow FlexFuel Sticker, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -558,7 +558,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel (p.267) recommends <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater</b>, TOP TIER Approved Gasoline highly recommended (ACDelco Fuel System Cleaner at every oil change or 7,500 miles where TOP TIER is unavailable). <b>Only a truck with a yellow sticker on the fuel door may use E85/FlexFuel</b> (p.268); all other trucks are capped at 15 percent ethanol, and E85 is unsuitable below -18 degrees C. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19608,19776]);
-RPF_REGISTER("g|1824", [
+RPF_REGISTER("g|1825", [
 {
 partId: 'tpms-sensor', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Subaru BRZ (System Verified for 2026 With Individual Pressure Display; Sensor Number HELD)',
@@ -580,7 +580,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 sensor number is printed — held at the 2025 scope in this catalog as well, where the system is a direct Tire Pressure Monitor. Confirm the sensor by VIN before selling one, and reset / relearn the system after a sensor or rotation service per the car\'s manual. A persistent warning with correct placard pressures is a system diagnosis first. Grey rows are placeholders only.'
 }
 ], [22798,22913]);
-RPF_REGISTER("g|1872", [
+RPF_REGISTER("g|1873", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Lincoln Aviator (Number HELD For 2026 — Set Of 6, Order By VIN)',
@@ -612,7 +612,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; this is a V6, and a single plug is never the job). The earlier-year pairing is named here only as do-not-carry context: <b>18852-09070 (NGK stock 97976, dealer-only)</b> is verified in this catalog for the G70 3.3T at 2019-2022 ONLY — the live entry itself holds 2023-2024, so it is not asserted for 2026 either. The live entry also records the Genesis schedule interval of <b>42,000 miles</b> for the turbo cars, carried here as schedule context, not 2026 verification. <b>Warnings:</b> do not substitute the 2.0T or 2.5T plugs. Order by VIN and match the number on a plug removed from the car; buy genuine — counterfeit risk is judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
 ], [23402,24324,24333]);
-RPF_REGISTER("g|1957", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'diverter-valve', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Diverter Valve (Turbo Bypass) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -704,7 +704,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo bypass / diverter function IS fitted on the 1.5L forms only in this range (built into the turbocharger assembly on these engines rather than a separate bolt-on valve on most forms); the 2.4L and hybrid forms have no turbo and no such valve; no number was verified in this build, so none is printed - whether a separate service valve exists follows the turbo fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25999,28474,28883,30256,30489,30669,30869,31423,31644]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'tire-mobility-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tire Mobility Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -926,7 +926,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry is the same provision as the Tire Repair Kit entry under its other common name - the sealant-plus-compressor mobility kit fitted to Hybrid forms (2020-2022) instead of a spare tire (verified, Honda sources). No separate Honda mobility-kit number was verified in a Honda catalog in this build, so no second number is printed and no second kit exists to buy: order against the Tire Repair Kit entry. Gasoline forms carry a real spare and no mobility kit. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26055,26946,27163,27381,27591,27809,28035,28247,28455,28664,28860,29064,29266,29455,29577,29809,30018,30238,30459,31203,31625,31938]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'battery-cable-set', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Cables - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -450,7 +450,7 @@ rows: [
 companion: 'Held-spec entry — <b>no rear rotor number is printed yet, on purpose:</b> the same primary-source gap as the front rotor. The rear rotor also carries the electronic-parking-brake hardware — confirm the exact rotor (including whether your car\'s parking-brake drum/shoe arrangement applies) by VIN before ordering. <b>Confirm by VIN and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
 }
 ], [4319,4351,4419]);
-RPF_REGISTER("g|883", [
+RPF_REGISTER("g|884", [
 {
 partId: 'transmission-fluid-manual', make: 'Jeep', model: 'Wrangler', engine: '2.0L Turbo', y0: 2021, y1: 2024,
 title: 'Manual Transmission Fluid — 2021–2024 Jeep Wrangler JL (2.0L Turbo, 6-Speed Manual: Mopar ATF+4)',
@@ -482,7 +482,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 manual\'s Chassis Fluids table (p.351): the <b>manual transmission takes Mopar ATF+4</b>. Level sits between the bottom of the fill hole and no more than 3/16 in below it. The 2026 Maintenance Plan changes manual fluid on the severe-service schedule (towing, off-road, heavy loading and similar). The manual gearbox is a 3.6L-only fitment for 2026. Grey rows.'
 }
 ], [8301,8630,18085]);
-RPF_REGISTER("g|909", [
+RPF_REGISTER("g|910", [
 {
 partId: 'strut-assembly', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2023,
 title: 'Front Strut and Coil Spring Assembly — 2015–2023 Dodge Charger 3.6L V6 RWD',
@@ -508,7 +508,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 companion: 'DRiV/Monroe lists <b>172665 Challenger front qty 2, 3.6L 2012–2016 then 2017–2023 RWD</b>, scoped 2015–2023: spring, mount, insulators, bump stop and hardware included, passive, <b>25.5 in extended / 20.36 in compressed / 5.14 in travel</b>. <b>No V8 or AWD lines</b>, and the indexed table showed no standard-vs-sport suspension footnote — confirm your suspension code and ride height before ordering. Replace in pairs, alignment after. No verified specific listing yet — grey rows.'
 }
 ], [9325,9485]);
-RPF_REGISTER("g|1055", [
+RPF_REGISTER("g|1056", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Lexus LC 500 (Number HELD; 9.1 qt With Filter)',
@@ -591,7 +591,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter IS fitted on every form in this range; no Motorcraft filter number was verified first-hand in this build, so none is printed - filter form follows the engine fitted, and the filter is replaced with the engine oil at the interval in the owner manual. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11847,11871,11899,11957,12009,12083,30391,31556]);
-RPF_REGISTER("g|1208", [
+RPF_REGISTER("g|1209", [
 {
 partId: 'liftgate-support-strut', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Gas Struts — 2025 Buick Enclave (100,000 mi Or 10 Years)',
@@ -633,7 +633,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 schedule (p.391) prints <b>replace hood and/or body lift support gas struts every 100,000 mi or 10 years</b>, and the Vehicle Care section covers the hood/liftgate gas struts that lift and hold those panels open. Inspect for wear/cracks; a failing strut is a serious-injury warning. Positions and numbers HELD. Grey rows.'
 }
 ], [12993,13324,14328,19435]);
-RPF_REGISTER("g|1563", [
+RPF_REGISTER("g|1564", [
 {
 partId: 'ac-compressor-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'A/C Compressor Oil — 2026 Honda Accord Hybrid (ND-OIL 11 POE, 7.32–8.24 cu-in — Verified in the 2026 Owner Manual)',
@@ -655,7 +655,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): the hybrid\'s A/C compressor lubricant is <b>ND-OIL 11 (POE)</b>, total quantity <b>7.32–8.24 cu-in (120–135 cm3)</b>. The quantity is the TOTAL system charge, not a top-up amount; how much goes back in depends on which component was replaced. The gas car\'s oil is ND-OIL 14 — a different oil for its compressor. Grey rows.'
 }
 ], [17790,17958]);
-RPF_REGISTER("g|1585", [
+RPF_REGISTER("g|1586", [
 {
 partId: 'engine-oil', make: 'Ram', model: '1500', engine: '5.7L Hemi V8', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Ram 1500 5.7L HEMI V8 (SAE 0W-20 MS-6395 Full Synthetic, 7 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -677,7 +677,7 @@ rows: [
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.279: <b>5.7L engine oil with filter 7 qt (6.6 L)</b>; oil selection grouped with the 3.6L at p.234 → p.276 (0W-20 MS-6395, API Starburst — see the 3.6L entry for the mirror-page disclosure). <b>Trap:</b> older 5.7L habit was 5W-20 — the current Durango books print 0W-20. Cap 10,000 mi / 12 months / 350 hours. Grey rows.'
 }
 ], [19066,21970]);
-RPF_REGISTER("g|1604", [
+RPF_REGISTER("g|1605", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'Mustang', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Ford Mustang (Rotor Dimensions Verified for 2026 in Ford Media Specifications; Number HELD)',
@@ -759,7 +759,7 @@ rows: [
 companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications\' F-450 column prints the rear brakes as <b>400 x 20 mm vented rotors, sliding dual-piston calipers, 64 mm pistons</b> — the largest rear brake in the Super Duty pickup line. <b>The F-250/F-350 column\'s 363 x 20 mm rear rotor is NOT claimed here.</b> <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-450, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [19445,19446,19700,19701,19742,19743,19910,19911]);
-RPF_REGISTER("g|1772", [
+RPF_REGISTER("g|1773", [
 {
 partId: 'tire-mobility-kit', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -781,7 +781,7 @@ rows: [
 companion: 'Live spare-tire entry verifies plainly: <b>no spare, no tire-changing equipment, no place to store a tire; self-sealing tires are the factory answer</b>, and TPMS context requires <b>GM approved sealant only</b>. Whether a given car carries a separate inflator/sealant kit, and any kit number, is HELD by VIN — do not sell a generic kit as the factory kit. Grey rows.'
 }
 ], [22049,22357]);
-RPF_REGISTER("g|1786", [
+RPF_REGISTER("g|1787", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Toyota bZ4X (Number HELD)',
@@ -803,7 +803,7 @@ rows: [
 companion: 'Live wiper-blades entry verifies a <b>rear intermittent wiper</b> on this car; the manual prints no rear blade length and defers to the dealer, so the size is HELD — measure the blade coming off. Never borrow a Lyriq rear blade length on Cadillac-EV logic. Grey rows.'
 }
 ], [22234,22352]);
-RPF_REGISTER("g|1787", [
+RPF_REGISTER("g|1788", [
 {
 partId: 'washer-reservoir', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Washer Reservoir — 2026 Toyota bZ4X (Number HELD)',
@@ -845,7 +845,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer reservoir part number or capacity naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so neither is printed. <b>Context:</b> reservoir, cap and any level-sensor splits are by VIN — match the reservoir removed. <b>Carried, labelled:</b> the live 2026 bZ4X washer-reservoir entry holds this same part on this same basis, and the live 2024 washer-fluid entry carries the fluid rule for the system this reservoir serves (washer fluid only); carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22237,22317,22356,25743]);
-RPF_REGISTER("g|1818", [
+RPF_REGISTER("g|1819", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Volkswagen Golf GTI (Rain-Sensing Wipers Verified; Sizes HELD)',
@@ -867,7 +867,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22668,22781]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'egr-valve', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EGR Valve - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1107,9 +1107,20 @@ rows: [
 { brand: 'Honda (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: EGR provision and valve form differ by engine and year on this range, so no equipped/not-equipped call is printed until a primary Honda source for the exact engine is read; where an EGR valve is fitted it is condemned on proven flow and electrical evidence, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'EGR Valve — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'EGR Valve - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Held: existence itself is application-specific.',
+companion: 'EGR fitment on this generation is emissions/year specific - many federal 5VZ/3RZ trucks have no EGR at all while some early/CA applications do. Do NOT assume an EGR valve exists on a given truck; inspect for the valve on the intake before ordering. OE number held pending EPC read by VIN/emissions. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26666,26857,27112,27322,27531,27758,27970,28184,28390,28598,28793,29019,29400,29743,29940,30146,30367,30584,30771,30965,31139,31299,31532,31852]);
-RPF_REGISTER("g|2144", [
+], [26666,26857,27112,27322,27531,27758,27970,28184,28390,28598,28793,29019,29400,29743,29940,30146,30367,30584,30771,30965,31139,31299,31532,31852,33604]);
+RPF_REGISTER("g|2147", [
 {
 partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
@@ -1259,9 +1270,20 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear reinforcement bar splits by the body form fitted; a bent bar is replaced, never straightened for reuse. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Rear Bumper Reinforcement — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyota EPC/parts.toyota.com page confirming this exact number was retrieved 2026-12-24, so number is held, not verified. Confirm by VIN on partsouq.com / parts.toyota.com before ordering.',
+companion: 'Reinforcement/stay structure for the rear step bumper. No primary number retrieved - held. Check frame horns for damage before bolting a new bumper to bent mounts. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211,33319]);
-RPF_REGISTER("g|2210", [
+], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211,33319,33741]);
+RPF_REGISTER("g|2213", [
 {
 partId: 'cargo-organizer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cargo Organizer / Net - 2017-2022 Honda CR-V (HELD)',

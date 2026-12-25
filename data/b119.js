@@ -427,7 +427,7 @@ rows: [
 companion: 'Held-spec entry — <b>no belt number is printed for this car yet, on purpose:</b> no belt part number appears in any Forester manual table read this pass, and no Gates/Continental maker-catalog application for the SK FB25 was retrieved. The FB25 is a timing-CHAIN engine, so this is the accessory drive belt only (alternator / A/C / water pump drive) — there is no timing belt to replace on this car. <b>Confirm the belt number by VIN at a Subaru dealer</b>, and compare rib count and length against the old belt before ordering. No verified specific listing yet — grey rows.'
 }
 ], [4320,4352,4400,4401,4421]);
-RPF_REGISTER("g|887", [
+RPF_REGISTER("g|888", [
 {
 partId: 'engine-specs', make: 'Subaru', model: 'Outback', engine: '2.4L Turbo', y0: 2020, y1: 2025,
 title: 'Engine Specifications — 2020–2025 Subaru Outback 2.4L Turbo (FA24 — 2,387 cc / 10.6:1)',
@@ -449,7 +449,7 @@ rows: [
 companion: 'Spec entry — use this entry to confirm WHICH engine an Ascent has before ordering from any other entry. From the 2024 Ascent manual\'s Engine table (identical FA24 figures in the 2025 book): <b>FA24, displacement 146 cu-in (2,387 cc), bore × stroke 3.70 × 3.39 in (94.0 × 86.0 mm), compression ratio 10.6:1, firing order 1-3-2-4</b>, horizontally opposed direct-injection turbo four. The Ascent has only ever been sold with this engine — any listing or guide pairing an Ascent with a 2.5L (FB25) is a copy-over error from the Outback and is wrong for this car. The Electrical System table adds this engine\'s plug type, <b>SILKFR8A6 (NGK)</b> — see the spark-plugs entry at this scope. No part number applies to a specification. No verified specific listing — grey rows.'
 }
 ], [8591,8713]);
-RPF_REGISTER("g|1073", [
+RPF_REGISTER("g|1074", [
 {
 partId: 'washer-fluid', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Subaru WRX (Antifreeze Washer Fluid)',
@@ -501,7 +501,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer reservoir capacity for the 2027 car was verified from a Kia primary source this run, so no figure is printed. Fill to the neck of YOUR reservoir with a washer fluid rated for your climate; freezing weather calls for a winter-rated fluid. Grey rows are placeholders only.'
 }
 ], [11981,13464,17182,17421,17475]);
-RPF_REGISTER("g|1080", [
+RPF_REGISTER("g|1081", [
 {
 partId: 'coolant-antifreeze', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Ford F-150 (pp.510-516; Type/Capacities HELD)',
@@ -533,7 +533,7 @@ rows: [
 companion: '<b>Conflict disclosed:</b> the Ford 2026 Technical Specifications sheet prints PFDi 15.1 qt and EcoBoost 14.9 / 16.4 qt with auxiliary heater — exactly the 2020-2021 manual figures, while the 2022-2024 manuals in this catalog dropped to 12.26/13.21 and 13.31/14.27 qt. The sheet is demonstrably carrying old capacities forward (the same pattern this catalog caught on the 2025 sheet), so 2026 coolant type, concentration and capacity are <b>HELD</b>, with the auxiliary-heater split to be checked in the 2026 manual, not assumed. <b>Never</b> mix a different coolant chemistry into a Ford yellow system. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12032,12323,22693]);
-RPF_REGISTER("g|1274", [
+RPF_REGISTER("g|1275", [
 {
 partId: 'muffler', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Muffler — 2025 Honda CR-V 1.5L',
@@ -555,7 +555,7 @@ rows: [
 companion: 'No exhaust section drawing or tip/trim split in the owner pages read. Wilderness rear styling and clearance make trim interchange <b>NEEDS CONFIRMATION</b>; hangers and gasket with the job. Grey rows.'
 }
 ], [13549,13916]);
-RPF_REGISTER("g|1292", [
+RPF_REGISTER("g|1293", [
 {
 partId: 'control-arm', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
 title: 'Front Control Arms — 2025 Ford Bronco (By Side/Position)',
@@ -587,7 +587,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Kia catalog line pinning left/right control arm numbers to the 2024 Sportage was verified this run — the numbers stay HELD, exactly as this catalog\'s wider 2023-2024 control-arm entry and the live 2025 entry both hold them; Hyundai Tucson (NX4) platform-mate arm numbers are NOT copied onto the Sportage. <b>Carried context, labelled:</b> the live 2025 Sportage entry records the 2025 owner book\'s scheduled-maintenance items for this same NQ5 platform — <b>steering gear box, linkage and boots / lower arm ball joint and suspension mounting bolts are inspected items</b> — carried across to the 2024 car and labelled as such. Arm design, bushing and ball-joint serviceability (joint serviced with the arm vs separately) are not printed in the owner book — HELD by side and VIN. Alignment with the job, and wheel torque 79~94 lbf-ft (verified for 2024 in the lug-nuts entry). Grey rows are placeholders only.'
 }
 ], [13685,14205,25595]);
-RPF_REGISTER("g|1314", [
+RPF_REGISTER("g|1315", [
 {
 partId: 'ball-joint', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Ball Joints — 2025 Honda Pilot (Arm Integration Held)',
@@ -619,7 +619,7 @@ rows: [
 companion: '<b>Held honestly:</b> no ball joint part number for the 2025 Yukon was verified in a primary source read first-hand this run, and whether a joint is serviced separately or only with its control arm is NOT asserted — the genuine 2025 Owner Manual (GMNA-17942154) prints no ball-joint data, so neither a number nor a serviceability claim is printed. Confirm by corner and VIN in GM catalog data before selling a joint job. <b>VERIFIED for 2025 context:</b> the same book (Capacities, p.411), read first-hand this run, gives the wheel-off figure this work ends with — <b>wheel nut torque 140 lb ft</b>, tightened evenly in sequence. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same joint numbers on exactly this basis; that hold is carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13786,20853,25635]);
-RPF_REGISTER("g|1334", [
+RPF_REGISTER("g|1335", [
 // Batch 785: Mazda CX-5 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -643,7 +643,7 @@ rows: [
 companion: '2025 CX-50 Owner Manual CX-50_8MW6-EA-24B Edition 1 (617 pp.; genuine US book via disclosed manua.ls mirror; capacities also on Mazda USA HTML manual) p.10-62: <b>SKYACTIV-G 2.5 — DOHC-16V in-line 4-cylinder, bore x stroke 89.0 x 100.0 mm (3.50 x 3.94 in), displacement 2,488.5 cc, compression ratio 13.0</b>. The turbo engine on the same page is 10.5:1 — compression follows the engine, never the nameplate. US line-up is all-wheel drive; output figures are not printed in the owner book and are not headlined here. <b>Fence:</b> SKYACTIV-G 2.5T and the 2025 CX-50 Hybrid (a different, Toyota-based powertrain) are different scopes. Grey rows.'
 }
 ], [14099,14235]);
-RPF_REGISTER("g|1372", [
+RPF_REGISTER("g|1373", [
 {
 partId: 'serpentine-belt', make: 'Ford', model: 'Maverick', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Ford Maverick (Inspect 100,000 mi / Replace 150,000 mi; Number HELD)',
@@ -685,7 +685,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines drive their accessories with a single ribbed belt with automatic tensioning, and routing and length follow the engine and its equipment (carried context from the 2025 layer). Order by VIN and compare the new belt\'s length and rib count against the belt removed before fitting. Timing is by chain on both engines — there is no timing belt on this car (carried context). Grey rows are placeholders only.'
 }
 ], [14431,17300,18278,23114]);
-RPF_REGISTER("g|1750", [
+RPF_REGISTER("g|1751", [
 {
 partId: 'windshield', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Windshield — 2026 Lexus RZ (HELD — No Glass Number Verified for 2026)',
@@ -707,7 +707,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 windshield glass number. Glass HELD by VIN; camera/sensor brackets behind the glass make driver-assistance equipment matter — plan camera calibration with a glass job, and note the AWD Pro S Plus panoramic roof cars are a different roof/glass buy from a Pro. Grey rows.'
 }
 ], [21681,22600]);
-RPF_REGISTER("g|1819", [
+RPF_REGISTER("g|1820", [
 {
 partId: 'wiper-blades-rear', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Volkswagen Golf GTI — HELD (No 2026 Blade Number or Size Primary-Verified)',
@@ -729,7 +729,7 @@ rows: [
 companion: '<b>HELD honestly:</b> as at the 2025 scope, the car\'s book confirms the rear blade exists and is owner-replaceable (including reconnecting the blade\'s washer hose) but prints no rear blade length or part number, and no maker line naming the 2026 XC40 was verified this run. The rear size and number stay HELD. Measure the blade fitted before ordering. Grey rows are placeholders only.'
 }
 ], [22669,22748]);
-RPF_REGISTER("g|1859", [
+RPF_REGISTER("g|1860", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.5T', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Volkswagen Jetta 1.5T — Number HELD For 2026, See Companion',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 3.0L layer verifies cartridge <b>06M115561H</b> (MANN HU 7049 z) for the earlier V6 — the 2026 engine is a new-generation application, so confirm by VIN and match the element removed before ordering; do not assume the carried number fits. <b>Trap:</b> 06L115562B is the earlier 2.0L car\'s filter and never fitted the V6. Grey rows are placeholders only.'
 }
 ], [23206,23258]);
-RPF_REGISTER("g|1931", [
+RPF_REGISTER("g|1932", [
 {
 partId: 'fuel-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Fuel Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and states the split that governs it — the gas L8T runs a gasoline fuel system, while the Duramax supplement covers <b>diesel fuel, biodiesel limits, water-in-fuel and a replaceable fuel filter on a Fuel Filter Life system</b>, so a high-pressure diesel injection supply is not a gasoline in-tank pump application — and the live 2025 layer\'s fuel-tank entry records tank sizes splitting by cab, bed and engine; both carried as context only, never as a 2025 pump source. Pump fitment follows engine, tank and VIN; never cross L8T and L5P fuel parts. Grey rows are placeholders only.'
 }
 ], [25793,25811]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'power-steering-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Power Steering Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -865,7 +865,7 @@ rows: [
 companion: '<b>Held honestly:</b> a hydraulic power steering pump IS fitted on both engines in this range (form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven pressure / flow evidence after fluid, belt and hose causes are ruled out, never on noise alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25934,27709,27922,28150,28357,28754,28956,29518,31293]);
-RPF_REGISTER("g|2023", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1027,7 +1027,7 @@ rows: [
 companion: '<b>Held honestly:</b> a U-joint is present only where the AWD propeller shaft runs to the rear differential - FWD cars have no propeller shaft - and its size differs by shaft fitted; it is condemned on proven play, binding or rust-bleed evidence at the joint. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26453,26866,27020,27680,27893,28534,28986,29479,30155,30376,30592,30780,30973,31359,31541,31865]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2160", [
 {
 partId: 'fuel-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fuel Filler Door - 2017-2022 Honda CR-V (HELD)',
@@ -1169,7 +1169,7 @@ rows: [
 companion: '<b>Held honestly:</b> the fuel door splits by the release form fitted; a door that will not open is the door hinge/spring and the release cable proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31744,32090,32198,32300,32402,32504,32606,32708,32810,32912,33015,33117,33226,33334]);
-RPF_REGISTER("g|2160", [
+RPF_REGISTER("g|2163", [
 // Batch1928 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1313,7 +1313,7 @@ rows: [
 companion: '<b>Held honestly:</b> door glass splits by door and side; the glass is matched to the exact door before ordering. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31747,32093,32201,32303,32405,32507,32609,32711,32813,32915,33018,33120,33229,33337]);
-RPF_REGISTER("g|2197", [
+RPF_REGISTER("g|2200", [
 {
 partId: 'spoiler', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Spoiler - 2017-2022 Honda CR-V (HELD)',

@@ -322,7 +322,7 @@ rows: [
 companion: '<b>Verified for 2026</b>: the genuine 2026 Owner\'s Manual\'s Capacities table (p.320) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b> — the same figure as the earlier third-generation books, now verified in the 2026 book itself. Torque in the star pattern the manual\'s Tire Changing section directs, and recheck after fitting a spare. The wheel-nut part number itself was not read in a 2026 source and is HELD — match thread, seat and length to a nut removed from YOUR truck. Grey rows.'
 }
 ], [3069,3078,19058]);
-RPF_REGISTER("g|849", [
+RPF_REGISTER("g|850", [
 // Batch 472: Chevrolet Traverse 2024-2025 depth — built 2026-12-09.
 {
 partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
@@ -375,7 +375,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2024-2025 entry — GM\'s order-guide feature data for this generation lists <b>LED headlamps</b> (automatic on/off, IntelliBeam auto high beam; the RS adds walk-up/exit animation and sequential turn signals), <b>LED taillamps</b> and <b>LED daytime running lamps</b>, and the 2026 manual\'s own contents list the same IntelliBeam and lamp systems with no bulb chart or bulb-replacement procedure for the exterior positions. There is <b>no replaceable bulb to buy</b> for the headlamp or tail positions — a dead lamp is an LED module / lamp-assembly diagnosis (own entry), not a bulb swap. Never sell a bulb kit for this year. Grey rows are placeholders only.'
 }
 ], [6798,6888,6910,17134,17376]);
-RPF_REGISTER("g|1000", [
+RPF_REGISTER("g|1001", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'TX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Engine Oil \u2014 2025 Lexus TX 500h (0W-20 ILSAC GF-6A, 5.6 qt With Filter)',
@@ -397,7 +397,7 @@ rows: [
 companion: 'Manual pp.567-568 RX500h: <b>5.6 qt (5.3 L) with filter, 5.3 qt (5.0 L) without</b>, reference; Toyota Genuine or equivalent <b>ILSAC GF-6A SAE 0W-20</b>. If 0W-20 unavailable 5W-20 may be used but must be replaced with 0W-20 next change. Pp.471-472: low-to-refill-upper <b>1.6 qt (1.5 L)</b>, reset oil maintenance in center display. TRAP: RX350h on same pages is GF-6B 0W-16, 4.5 qt \u2014 not this car. Grey rows.'
 }
 ], [11436,11530]);
-RPF_REGISTER("g|1045", [
+RPF_REGISTER("g|1046", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'A/C Refrigerant — 2024 Ford F-350 (R-134a 27 oz — Not R-1234yf)',
@@ -419,7 +419,7 @@ rows: [
 companion: 'Manual Air Conditioning section, variant All: <b>R-134a, 27 oz (0.765 kg), WSH-M17B19-A, YN-19</b>. Heavy-truck trap: do not assume late-model R-1234yf from F-150/passenger cars. Qualified personnel, high pressure. Grey rows.'
 }
 ], [11716,11764]);
-RPF_REGISTER("g|1100", [
+RPF_REGISTER("g|1101", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Chevrolet Silverado 1500 (8-Speed DEXRON-HP vs 10-Speed DEXRON ULV)',
@@ -461,7 +461,7 @@ rows: [
 companion: 'Verified for 2024 from the trucks\' own books, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fluids table (p.431) prints <b>Automatic Transmission (8-Speed): DEXRON-HP; Automatic Transmission (10-Speed): DEXRON ULV</b> — two different fluids, not interchangeable, and the wrong fluid may damage the transmission. The <b>2024 Chevrolet/GMC 3.0L Duramax Diesel Engine Supplement (GMNA-Localizing-U.S./Canada/Central America-17382976) - 2024</b> (p.42) prints <b>DEXRON ULV only</b> for the diesel truck\'s automatic. The books read do <b>not</b> print an engine-to-gearbox pairing table, so gearbox-to-truck pairing <b>NEEDS CONFIRMATION</b> by VIN/RPO before ordering. No dipstick — special check/change procedure, dealer-level (main book p.350; supplement p.28). Severe service (p.429): <b>change fluid and filter every 45,000 mi</b>. Capacities and filter number HELD — neither book prints them in the pages read. Grey rows are placeholders only.'
 }
 ], [12070,12216,18212,24998]);
-RPF_REGISTER("g|1109", [
+RPF_REGISTER("g|1110", [
 {
 partId: 'rear-brake-pads', make: 'Subaru', model: 'Forester', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Subaru Forester 2.5L (Axle Set; Parking-Brake Procedure HELD)',
@@ -503,7 +503,7 @@ rows: [
 companion: 'Ford 2026: <b>12.1 in outer / 7.9 in inner rear rotor, single caliper 2.13 in diameter, 133 sq in swept area, rear integrated-caliper parking brake</b> (Technical Specifications). The Order Guide sharpens the parking-brake split for 2026: <b>Electric on SRW configurations only; Mechanical on 9,950 lb DRW GVWR; Push Down Mechanical on 11,000 lb GVWR</b> — know which brake the van carries before ordering or servicing, and use service mode where the brake is electric, never force pistons back. Axle set, HELD by VIN and SRW/DRW. Grey rows, hunts owed.'
 }
 ], [12090,12175,12343,22721]);
-RPF_REGISTER("g|1111", [
+RPF_REGISTER("g|1112", [
 {
 partId: 'ac-desiccant', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 GMC Acadia (Replace Every Seven Years; Number HELD)',
@@ -525,7 +525,7 @@ rows: [
 companion: '<b>Held honestly:</b> an A/C receiver-drier / desiccant element IS fitted in the air conditioning system in this range (form follows the condenser / drier fitted); no desiccant number was verified in this build, so none is printed - the desiccant is renewed whenever the system is opened for a major repair, and system faults are proven by pressures and leak evidence, never by guessing at the drier. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [12159,31301]);
-RPF_REGISTER("g|1330", [
+RPF_REGISTER("g|1331", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Elantra', motor: 'Gas', engine: '1.6L Turbo', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Hyundai Elantra N Line 1.6L Turbo (Number Held)',
@@ -557,7 +557,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda catalog or brake-maker (Brembo / Akebono / TRW) line pinning a front pad set number or FMSI shape to the Prologue was verified in any year. Regenerative braking does most of the slowing, so pads wear slowly — but wear is not a part number. Read the number off the old pads or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14027,21050,21222]);
-RPF_REGISTER("g|1480", [
+RPF_REGISTER("g|1481", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Audi SQ7 (VW 511 00, SAE 0W-40, 9.5 L With Filter)',
@@ -589,7 +589,7 @@ rows: [
 companion: 'V8 cars only. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, which verified for those cars by name: <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong. The same underhood-sticker rule from the 2025 manual applies: the sticker on your car is the final word. Grey rows.'
 }
 ], [15625,15735,15736]);
-RPF_REGISTER("g|1768", [
+RPF_REGISTER("g|1769", [
 {
 partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Wheel Hub / Bearing Assemblies — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
@@ -681,7 +681,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a hub or bearing number for the 2026 N car, which carries 400 mm front brakes and 275-section tires — loads no standard hub listing was verified against. Numbers HELD by corner and VIN. Grey rows are placeholders only.'
 }
 ], [22032,22065,22109,22189,22224,22263,22307,22342,22484]);
-RPF_REGISTER("g|1770", [
+RPF_REGISTER("g|1771", [
 {
 partId: 'side-mirror', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Feature Splits by Trim)',
@@ -803,7 +803,7 @@ rows: [
 companion: 'Volkswagen Newsroom 2026-lineup release (read this run): <b>S Plus models receive a factory-installed HomeLink mirror</b> — that is the INTERIOR rearview mirror, not a door mirror, and it is verified here only so the two are never confused on a parts order. <b>HELD:</b> no VW primary source read this run prints a 2026 door-mirror number; mirrors on this car can carry signal, camera and folding equipment, so they are bought by side, trim and VIN. Grey rows.'
 }
 ], [22043,22071,22122,22164,22284,22298,22326,22383,22413,22519,22559,22599]);
-RPF_REGISTER("g|1789", [
+RPF_REGISTER("g|1790", [
 {
 partId: 'key-fob', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a smart-key or transmitter part number for the 2026 N car. Key numbers HELD by VIN; a new key is a programming job, not just a part sale. (The key-fob BATTERY is its own entry in this batch.) Grey rows are placeholders only.'
 }
 ], [22294,22472]);
-RPF_REGISTER("g|1855", [
+RPF_REGISTER("g|1856", [
 {
 partId: 'headlight-assembly', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 BMW 5 Series (Each Side By VIN — Number HELD)',
@@ -847,7 +847,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Porsche primary source read this run prints a 2026 lamp assembly number or lighting type, so neither is printed. The assembly splits by side and by lighting equipment, so confirm by VIN and by the lamp fitted to the actual car before ordering. Carried context from the 2025 layer, labelled as such: that layer records LED units serviced at the assembly level. This scope is new in the 2026 layer (the 2025 layer carried lighting under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23043,23123]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'brake-lines', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Steel Brake Line / Line Kit - 2017-2022 Honda CR-V (HELD)',
@@ -979,7 +979,7 @@ rows: [
 companion: '<b>Held honestly:</b> steel lines split by position and length; a rusted line is replaced in the full run to a clean fitting, never spliced at the rust. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31705,32054,32160,32262,32364,32466,32568,32772,32874,32976,33080,33185,33293]);
-RPF_REGISTER("g|2220", [
+RPF_REGISTER("g|2225", [
 {
 partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Trunk / Liftgate Weatherstrip - 2010-2015 Toyota Prius (HELD)',

@@ -244,7 +244,7 @@ rows: [
 companion: 'Spin-on filter on top of the engine. Disclosure: <b>Subaru 15208AA170</b> is carried from this catalog live 2022-2024 BRZ oil-filter entry, where genuine Subaru listing data names the 2022-2026 BRZ for this exact filter — the carry into 2025 is stated plainly, and the 2025 car is an unchanged FA24 carryover. <b>Traps, carried:</b> gen-1 15208AA130 does NOT carry over, and the turbo-FA24 cars 15208AA21A family is NOT this filter. Change the crush washer 803916010 with the filter. <b>Careful:</b> 15208AA170 (oil) vs 16546AA170 (air) — same suffix, different parts. Grey rows.'
 }
 ], [507,511,16307]);
-RPF_REGISTER("g|765", [
+RPF_REGISTER("g|766", [
 {
 partId: 'rear-brake-pads', make: 'Mercedes-Benz', model: 'C-Class', y0: 2015, y1: 2021,
 title: 'Rear Brake Pads — 2015–2021 Mercedes-Benz C-Class (W205 — Shape HELD)',
@@ -266,7 +266,7 @@ rows: [
 companion: 'Held-shape entry — the G30 was sold with <b>more than one rear brake specification</b> (standard and M Sport cars differ, and the parking brake is electric on all of them), and no Brembo / maker catalog page naming a single G30 rear shape by OE number could be verified this pass, so <b>no shape is printed rather than borrowing the front-pad data or a smaller BMW\'s rear shape</b>. Compare any rear set against YOUR old pads, confirm by VIN, and plan on the electric parking brake being put in service mode before the rear pistons are touched. Grey rows are placeholders only.'
 }
 ], [5311,5359]);
-RPF_REGISTER("g|873", [
+RPF_REGISTER("g|874", [
 {
 partId: 'power-steering-fluid', make: 'Honda', model: 'Ridgeline', engine: '3.5L V6', y0: 2017, y1: 2025,
 title: 'Power Steering Fluid — 2017–2025 Honda Ridgeline (3.5L V6: NONE — Electric Power Steering)',
@@ -308,7 +308,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Toyota USA Newsroom’s 2026 release states <b>Electric Power Steering (EPS) enhances steering feel and supports advanced safety features across the lineup</b>, and no steering fluid appears anywhere in OM35C07U’s section 8-1 fluid tables (pp.618-619 — its Steering line gives free play only, less than 1.2 in.). There is no fluid to buy, top up or flush — a low-power-steering-fluid diagnosis on a 2026 4Runner is a wrong diagnosis; heavy steering is EPS electrical/mechanical diagnosis. <b>Trap:</b> the ATF DEXRON-type entry in this catalog belongs to the 2010-2024 hydraulic truck only. Rack and motor numbers HELD. Grey rows mark honest absence.'
 }
 ], [8019,15212,18554,18916]);
-RPF_REGISTER("g|915", [
+RPF_REGISTER("g|916", [
 {
 partId: 'intake-manifold-gasket', make: 'Dodge', model: 'Charger', engine: '5.7L V8', y0: 2015, y1: 2020,
 title: 'Lower Intake Manifold Gasket Set — 2015–2020 Dodge Charger 5.7L Hemi V8',
@@ -330,7 +330,7 @@ rows: [
 companion: 'DRiV/FEL-PRO lists <b>MS 97089 Challenger lower: 5.7L 2009–2020, 6.4L 2011–2021</b>, qty 1 — this 5.7L entry stops at <b>2020</b>; do not borrow the 6.4L end year, and no 6.2L line was read. Lower only, not upper-and-lower. Inspect plastic manifold warpage and MDS/PCV seals disturbed. No verified specific listing yet — grey rows.'
 }
 ], [9332,9493]);
-RPF_REGISTER("g|1135", [
+RPF_REGISTER("g|1136", [
 {
 partId: 'engine-oil', make: 'Buick', model: 'Envision', engine: '2.0L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Buick Envision (Full-Synthetic dexos1 SAE 0W-20, 5.3 qt)',
@@ -412,7 +412,7 @@ rows: [
 companion: '2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.252: use <b>SAE 0W-20</b> viscosity grade for the 2.0L L4 engine, full synthetic meeting the <b>dexos1</b> specification (ACDelco dexos1 full synthetic recommended, p.324); p.327: <b>5.3 qt (5.0 L) with filter</b> — five quarts alone is short. Pp.252-253: oil-life system, change within 600 mi of CHANGE ENGINE OIL SOON and at least once a year, accidental reset means service within 3,000 mi, no additives or flushes. <b>Engine trap:</b> the 3.6L V6 takes 5W-30, not this grade. Grey rows.'
 }
 ], [12345,12376,12435,12585,12648,12870,20487,22807]);
-RPF_REGISTER("g|1163", [
+RPF_REGISTER("g|1164", [
 {
 partId: 'rear-brake-pads', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Cadillac CT5 (Axle Set, Electric Parking Brake)',
@@ -434,7 +434,7 @@ rows: [
 companion: 'Manual pp.311-314: axle sets, audible except J57, Blackwing sensors with pads, pad-life reset. Electric parking brake referenced in book (service light/sections); caliper service mode must come from GM service info, not printed here, never forced. Numbers by option/VIN HELD. Grey rows.'
 }
 ], [12457,12607]);
-RPF_REGISTER("g|1338", [
+RPF_REGISTER("g|1339", [
 {
 partId: 'lug-nuts', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Lug Nuts / Wheel Torque — 2025 Mazda CX-5 2.5L (80-108 Ft-Lbf)',
@@ -486,7 +486,7 @@ rows: [
 companion: 'The CX-50 book\'s tire table prints: <b>when installing a tire, tighten the lug nut to 108-147 N-m (12-14 kgf-m, 80-108 ft-lbf)</b> — one torque range for the whole gas range, verified first-hand in the 2025 book and carried to 2026 with the carry disclosed. Thread, seat and nut count are not printed in the book and are HELD by VIN — match the hardware on the car. The Hybrid book\'s tire section carries the same spare and pressure discipline; confirm Hybrid hardware by VIN as well. Grey rows.'
 }
 ], [14107,14124,14243,14261,16724]);
-RPF_REGISTER("g|1362", [
+RPF_REGISTER("g|1363", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'ABS Wheel Speed Sensors — 2025 Honda HR-V (2.0L, By Corner) — HELD',
@@ -588,7 +588,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a wheel-speed-sensor number for the 2026 car. Chevrolet Canada verifies the system exists — <b>4-wheel antilock brakes</b>, with StabiliTrak-class stability functions depending on these sensors — so a sensor is bought by corner and VIN, and its harness/connector is part of the audit. A gas-Equinox sensor is not EV verification. Grey rows.'
 }
 ], [14344,14479,14514,14559,14589,14622,14814,14845,18184,22422]);
-RPF_REGISTER("g|1363", [
+RPF_REGISTER("g|1364", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Oxygen Sensors — 2025 Honda HR-V (2.0L, By Position) — HELD',
@@ -650,7 +650,7 @@ rows: [
 companion: '<b>Held honestly:</b> no oxygen sensor number and no upstream/downstream split was verified for 2026 this run, mirroring the held live 2025 entry. Diagnose with scan data before replacing a sensor. Held by VIN and position. Grey rows are placeholders only.'
 }
 ], [14352,14487,14521,14565,14595,18190]);
-RPF_REGISTER("g|1465", [
+RPF_REGISTER("g|1466", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Coolant / Antifreeze — 2025 BMW X7 (BMW LC-18 / HT-12 Green, 50:50 — Canister 83192468442)',
@@ -682,7 +682,7 @@ rows: [
 companion: '2025 Owner\'s Manual, printed pp.369-370, read first-hand this run (mirror — see batch header): <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b> — and the level is correct when it is just below the max mark in the reservoir filler neck, checked cold, with <b>up to two coolant reservoirs depending on the drive variant</b> (the 750e\'s system is the two-reservoir case — check both). The LC-18 fill is the green HT-12: the canister number <b>83192468442</b> stands on this catalog\'s earlier BY-NAME verification (live X7 and 5 Series coolant entries: BMW service literature names this HT-12 canister for the LC-18 spec); the 2025 book confirms the LC-18 spec itself for this car. <b>Rule, unchanged:</b> blue G48 must NOT be added to an HT-12-filled car. <b>Held:</b> total system capacity — the book prints none, so none is published. Grey rows.'
 }
 ], [15484,15705,16582]);
-RPF_REGISTER("g|1611", [
+RPF_REGISTER("g|1612", [
 {
 partId: 'fuel-tank', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Ram 2500 6.4L HEMI (31 gal Shortbed / 32 gal Longbed / 50 gal Crew Longbed If Equipped, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -704,7 +704,7 @@ rows: [
 companion: 'Capacity <b>verified for 2026</b>: the genuine 2026 manual\'s Capacities table (p.353) prints, for the gasoline specifications, <b>2500/3500 Shortbed 31 gal, Longbed 32 gal, Crew Cab Longbed — If Equipped 50 gal</b>. The book is a combined 2500/3500 book — these rows are shared HD rows, headlined here because the 3500 takes these same three tanks in the 2025 layer of this catalog; Ram\'s 2026 3500 material also names the available 50 gal tank on Crew Cab models with the 8-foot bed. Tank, pump module and sender numbers HELD by VIN and cab/bed. Grey rows.'
 }
 ], [19527,19569]);
-RPF_REGISTER("g|1637", [
+RPF_REGISTER("g|1638", [
 {
 partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 Chevrolet Silverado 2500HD 4WD (DEXRON-VI, 2.4 qt, Verified for 2026 in Both 2026 Books)',
@@ -726,7 +726,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.369) specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case (four-wheel drive), its Capacities table (p.372) prints <b>2.3 L / 2.4 qt</b>, and the 2026 Duramax supplement repeats 2.4 qt (p.64) — so both engines are covered, which is why this entry is unscoped, following the Batch 931 convention. Normal Service changes it at <b>50,000 miles</b> (p.365); Severe Service at <b>25,000 miles</b> (p.366). Never power-wash the transfer case or axle output seals. <b>Trap:</b> the transmission takes ULV, the transfer case takes VI. 2WD trucks (including most chassis cabs) have no transfer case. Grey rows.'
 }
 ], [19620,19788]);
-RPF_REGISTER("g|1708", [
+RPF_REGISTER("g|1709", [
 {
 partId: 'rear-axle-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'Rear Axle Fluid — 2026 Chevrolet Trailblazer AWD (See Dealer; 150k Normal / 75k Severe, Verified for 2026)',
@@ -748,7 +748,7 @@ rows: [
 companion: 'Deferral and intervals <b>verified for 2026</b>: Recommended Fluids (p.293) say <b>Rear Axle (All-Wheel Drive) — see your dealer</b>, with no viscosity, spec or capacity printed, so no gear oil is claimed from habit; the schedule prints the service points — <b>150,000 mi Normal (p.289), 75,000 mi Severe (p.290)</b> — and the no-direct-power-wash warning for the output seals. Additive/locker needs by VIN are <b>NEEDS CONFIRMATION</b> before anything is drained. AWD means the 1.3L 9-speed car; FWD CVT cars have no rear axle fluid. Grey rows are placeholders only.'
 }
 ], [20546,20631]);
-RPF_REGISTER("g|1769", [
+RPF_REGISTER("g|1770", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'ABS Wheel Speed Sensors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
@@ -820,7 +820,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a wheel-speed-sensor number. Sensors split by corner and are HELD by VIN; the Genesis US window sticker read this run verifies only the driver-assist context these sensors feed (Forward Collision-Avoidance Assist, Blind-Spot Collision Avoidance-Assist, Parking Distance Warning). Grey rows are placeholders only.'
 }
 ], [22033,22066,22107,22142,22190,22330,22379]);
-RPF_REGISTER("g|1981", [
+RPF_REGISTER("g|1982", [
 {
 partId: 'transmission-fluid-manual', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Manual Transmission Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

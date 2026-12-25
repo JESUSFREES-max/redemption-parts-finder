@@ -267,7 +267,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>brake fluid type FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b>; the same live source page gives <b>brake pad wear limit 0.04 in (1 mm)</b> — carried from this catalog live 2025 Grand Highlander gas entry (2025 gas book OM0E111U p.525), labelled carried for 2026. The genuine Toyota bottle number 00475-1BF03 in the live 2024–2025 entry stands on the catalog earlier Grand Highlander verification (disclosed). Never DOT 5. Use only newly opened fluid — brake fluid absorbs moisture from the air. Grey rows.'
 }
 ], [4635,15260,18000,18300]);
-RPF_REGISTER("g|753", [
+RPF_REGISTER("g|754", [
 {
 partId: 'lug-nuts', make: 'Toyota', model: 'Yaris', engine: '1.5L', y0: 2012, y1: 2019,
 title: 'Wheel Nuts — 2012–2019 Toyota Yaris Liftback (Torque 76 ft·lbf / 103 N·m)',
@@ -429,7 +429,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual flat-tire section (p.658, read first-hand this run) prints <b>tightening torque 76 ft-lbf (103 N-m, 10.5 kgf-m)</b>, tightened two or three times in the illustrated order, and the tire table repeats 76 ft-lbf in the 17-inch, 18-inch and 20-inch sections. The book\'s wheels section adds the fitting rule: <b>never use oil or grease on the wheel bolts or wheel nuts</b>. Thread, seat, hex and nut part number are not printed — this is a torque entry and no buyable nut number is claimed for 2026. Grey rows.'
 }
 ], [5059,7426,7544,7666,7797,7895,7998,8406,8929,10074,10162,14879,14986,18005,18588,18994]);
-RPF_REGISTER("g|780", [
+RPF_REGISTER("g|781", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Suburban', engine: '3.0L Duramax Diesel', y0: 2021, y1: 2025,
 title: 'Engine Oil — 2021–2025 Chevrolet Suburban (3.0L Duramax Diesel LM2 / LZ0 — dexosD 0W-20, 7.0 US qt)',
@@ -461,7 +461,7 @@ rows: [
 companion: 'The diesel is its own spec: the GM 3.0L Duramax Diesel Supplement calls for <b>dexosD SAE 0W-20, 7.0 US qt (6.6 L) with filter</b> in these SUVs. <b>dexosD is NOT dexos1</b> — same 0W-20 viscosity, entirely different certification, and gas-engine dexos1 oil must not go in this engine. Engine scope: LM2 in the 2021–2024 SUVs; the refreshed LZ0 reached the full-size SUVs for 2025 — same dexosD spec either way. The diesel oil filter is ACDelco PF66 (entry below), not the V8\'s PF63. No verified specific listing yet — grey rows.'
 }
 ], [5490,5888,6115]);
-RPF_REGISTER("g|818", [
+RPF_REGISTER("g|819", [
 // Batch 440: Toyota Sequoia XK80 depth — built 2026-12-09.
 {
 partId: 'engine-oil', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2023, y1: 2025,
@@ -494,7 +494,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1, OM0C085U, read first-hand): <b>ILSAC GF-6A multigrade, SAE 0W-20, capacity 7.7 US qt (7.3 L) with filter, 7.4 qt without</b>, reference quantity — warm up, switch off, wait about <b>8 minutes</b> (not the 5-minute habit) and finish on the dipstick. SAE 5W-20 is a one-cycle stopgap only. The hybrid takes the SAME oil and quantity as the gas truck — one of the few figures the two powertrains share exactly. Grey rows.'
 }
 ], [6175,17566,17582]);
-RPF_REGISTER("g|859", [
+RPF_REGISTER("g|860", [
 {
 partId: 'brake-fluid', make: 'Toyota', model: 'RAV4', engine: '2.5L Gas', y0: 2019, y1: 2024,
 title: 'Brake Fluid — 2019–2024 Toyota RAV4 (2.5L Gas, DOT 3 or DOT 4)',
@@ -516,7 +516,7 @@ rows: [
 companion: 'Spec entry — the 2022 manual\'s Brakes table (§8-1, p.504) prints BOTH fluid families for this car: <b>SAE J1703 or FMVSS No.116 DOT 3, or SAE J1704 or FMVSS No.116 DOT 4</b>. The genuine Toyota DOT 3 bottle is <b>00475-1BF03</b>, already verified in this catalog. The same table prints the service limits that belong with any brake job on this car: <b>pedal clearance 3.7 in. (94 mm) minimum</b>, <b>pedal free play 0.04–0.24 in. (1–6 mm)</b> and <b>brake pad wear limit 0.04 in. (1 mm)</b>. <b>Trap:</b> the Hybrid book prints pedal clearance 3.6 in. (91 mm) — that figure is the hybrid car\'s, not this one\'s. Never use DOT 5 (silicone) in either family. No capacity is printed in the owner manual, so none is stated. No verified specific listing — grey rows.'
 }
 ], [7420,7539]);
-RPF_REGISTER("g|1093", [
+RPF_REGISTER("g|1094", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Chevrolet Silverado 1500 (5.3L V8, DEX-COOL, 13.8 qt)',
@@ -538,7 +538,7 @@ rows: [
 companion: 'Manual 87855280 B p.353 only <b>50/50 DEX-COOL meeting GMW3420</b> and clean drinkable water; p.431 repeats; p.435 entire system <b>13.8 qt (13.1 L)</b>. Pp.354-355 gasoline-except-L3B fill, run to about 90 C (195 F), recheck cold. Largest gas capacity. <b>Conflict disclosed:</b> p.353 designed to remain 5 years or 150,000 mi vs p.428 drain/fill every 150,000 mi <b>or six years</b> — follow schedule/dealer, do not silently pick one. Surge tank driver side p.353; numbers HELD. Grey rows.'
 }
 ], [12062,12208]);
-RPF_REGISTER("g|1249", [
+RPF_REGISTER("g|1250", [
 {
 partId: 'crankshaft-seal', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Front Crankshaft Seal — 2025 Hyundai Palisade 3.8L GDI',
@@ -560,7 +560,7 @@ rows: [
 companion: 'Engine oil and filter pp.8-13/8-16; this book names no crank seal, so location in a cover versus a loose seal, size and number are HELD for Kia service parts. Never sold from a generic Lambda listing. Grey rows.'
 }
 ], [13405,13451]);
-RPF_REGISTER("g|1264", [
+RPF_REGISTER("g|1265", [
 {
 partId: 'tie-rod-end', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Outer Tie Rod Ends — 2025 Nissan Rogue (Linkage Inspection)',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>Held honestly:</b> no outer tie rod end number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> the steering linkage is inspected for damage, looseness and leakage on the manual\'s schedule; the inner tie rod is its own (held) entry, so inner and outer are never merged into one vague listing. Side, thread and boot/clamp details are held with the numbers, and any tie rod work is finished with an alignment. <b>Trap carried from the live inner-rod entry:</b> T32 tie rod hardware (the ES800582/ES800583 family) fits the old car, not this one. Confirm by side and VIN. Grey rows are placeholders only.'
 }
 ], [13508,13575,17765]);
-RPF_REGISTER("g|1275", [
+RPF_REGISTER("g|1276", [
 {
 partId: 'washer-pump', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
 title: 'Washer Pump — 2025 Honda CR-V',
@@ -684,7 +684,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer pump part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> a pump that runs but does not spray is a nozzle/line diagnosis first, not an automatic pump sale — check fluid level, nozzles and lines before ordering. <b>Carried, labelled:</b> the live 2026 bZ4X washer-pump entry holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13558,13782,14219,14380,22236,22316,22355,25610,25742]);
-RPF_REGISTER("g|1516", [
+RPF_REGISTER("g|1517", [
 {
 partId: 'front-brake-rotors', make: 'Mercedes-Benz', model: 'S-Class', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Mercedes-Benz S-Class (By VIN / Brake System) — HELD',
@@ -706,7 +706,7 @@ rows: [
 companion: '<b>Held honestly:</b> no 2026 source read this run prints a front rotor number, diameter, thickness or minimum-thickness service limit — the 2026 book\'s brake section prints pedal figures and the 1.0 mm pad wear limit only (own entries). Rotors were held at 2025 scope for the same reason. Measure the disc coming off the car, match it, and confirm by VIN at a Toyota parts counter. Rotors are serviced in axle pairs; pads are their own entry. Grey rows are placeholders only.'
 }
 ], [16561,19004]);
-RPF_REGISTER("g|1672", [
+RPF_REGISTER("g|1673", [
 {
 partId: 'fuel-filter', make: 'Ford', model: 'F-250 Super Duty', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Ford F-250 Super Duty 6.7L Diesel (Motorcraft FD-4647 — CHANGED for 2026, Verified in the 2026 Owner\'s Manual Motorcraft Table)',
@@ -738,7 +738,7 @@ rows: [
 companion: 'Number <b>verified for 2026 — and CHANGED</b>: the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual prints <b>fuel filter FD-4647</b>. The 2023-2025 books printed FD-4625AA, and a dealer claim of FD-4647 was rejected in those years precisely because it was not in the book — <b>for 2026 the genuine book itself prints FD-4647, so FD-4625AA does NOT carry into 2026 scope</b>. The book\'s diesel chapter requires the filters be changed at the correct service interval or when the low-fuel-pressure message appears, and its water-trap draining procedure applies; the scheduled-maintenance section splits the diesel set into engine-mounted and frame-mounted filters. Applies to standard and High-Output 6.7L alike — and every F-450 pickup is one of the two. Grey rows.'
 }
 ], [19715,19757,19923]);
-RPF_REGISTER("g|1748", [
+RPF_REGISTER("g|1749", [
 {
 partId: 'water-pump', make: 'Audi', model: 'Q5', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 Audi Q5 — HELD (No GU Number Verified)',
@@ -760,7 +760,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run pins a water pump number to the 2026 GTI, so none is printed rather than borrowed from a Mk7 GTI, a Golf R or another EA888 application. Confirm by VIN and engine before ordering, and plan the coolant and the seals the job disturbs with it. Grey rows are placeholders only.'
 }
 ], [21402,22674]);
-RPF_REGISTER("g|1831", [
+RPF_REGISTER("g|1832", [
 {
 partId: 'headlight-assembly', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Headlamps — 2026 Chevrolet Blazer (LED Daytime Running Lamps Verified; Assembly Number HELD)',
@@ -792,7 +792,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 lamp assembly number, so none is printed. Service is at the LED lamp-unit level, by side, confirmed by VIN (see also the headlight-bulb entry in this batch — there is no replaceable bulb). <b>Trap:</b> left and right units are not interchangeable, and trim / option level changes the unit. Grey rows are placeholders only.'
 }
 ], [22837,22876,22924]);
-RPF_REGISTER("g|1870", [
+RPF_REGISTER("g|1871", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT4', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Cadillac CT4 (Spin-On, By Engine/VIN — Number HELD For 2026, Order By VIN)',
@@ -814,7 +814,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined. This catalog\'s live 2025 XT5 layer HELD this same scope on the same basis — the 2025 book prints no replacement-parts table and no filter number (fluids and capacities only), for either engine. <b>Do-not-carry warning:</b> the numbers verified in this catalog for earlier XT5 years — <b>ACDelco PF66 (GM 55495105) for the 2020-2024 2.0L and UPF63R (GM 12693541) for the 2020-2024 3.6L, with PF63E on the 2017-2019 V6</b> — are NOT carried into 2026 on assumption; thread and any heavy-duty requirement are part of what must be confirmed. The filter changes with the oil, on the oil-life system. Match the number on the filter removed or confirm by VIN in the GM catalog before buying. Grey rows are placeholders only.'
 }
 ], [23385,23475]);
-RPF_REGISTER("g|1910", [
+RPF_REGISTER("g|1911", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
 title: 'Oil Filter — 2023 Mercedes-Benz S-Class (Number HELD For 2023, Order By VIN — See Companion)',
@@ -836,7 +836,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read this run prints a 2023 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24641,24661]);
-RPF_REGISTER("g|1965", [
+RPF_REGISTER("g|1966", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Return Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -948,7 +948,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo oil return gasket is fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,28501,28903,29847,30277,30510,30691,30891,31107,31445,31671]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1977", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1150,7 +1150,7 @@ rows: [
 companion: '<b>Held honestly:</b> the cam-driven high-pressure fuel pump is fitted on the direct-injection forms (1.5L turbo and 2017-2019 2.4L); the 2.0L hybrid uses port injection and has no high-pressure fuel pump of this form - match to the engine fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26024,26437,27299,27508,27736,27947,28573,28975,29388,29731,29840,30134,30355,30569,30759,30951,31138,31345,31520,31840]);
-RPF_REGISTER("g|2004", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1172,7 +1172,7 @@ rows: [
 companion: '<b>Held honestly:</b> a starter motor IS fitted on gas models (Hybrid models are started by the hybrid motor-generator through the transaxle - there is no conventional starter to buy on a Hybrid); its number was not verified in this build - a starter is condemned on proven power/ground and draw testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26166,29688]);
-RPF_REGISTER("g|2200", [
+RPF_REGISTER("g|2203", [
 {
 partId: 'window-channel-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Run Channel Seal - 2017-2022 Honda CR-V (HELD)',

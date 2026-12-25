@@ -619,7 +619,7 @@ rows: [
 companion: 'Spec entry — verified across the whole run: the 2012 manual (Sec. 10-10) says <b>SAE 5W-30 is the best viscosity grade for the vehicle</b> and warns against 10W-30, 10W-40 or 20W-50; the 2020 book repeats the same 5W-30 line. Oil must be <b>licensed to the dexos1 specification</b>, and the capacity with filter is <b>4.0 L (4.2 qt)</b> in every book checked — 2012, 2013, 2014, 2015, 2017 and 2020. Below -29 C (-20 F), SAE 0W-30 dexos oil may be used for easier cold starting. <b>Wording drift, disclosed:</b> early books recommend ACDelco dexos1 Synthetic Blend; the 2020 book recommends dexos1 <b>full synthetic</b> — the spec and grade never change, only the blend wording. <b>Trap:</b> the 1.8L car takes MORE oil (4.8 qt) on the same grade — do not swap the capacities. No verified specific listing yet — grey rows.'
 }
 ], [4808,4827,4946]);
-RPF_REGISTER("g|807", [
+RPF_REGISTER("g|808", [
 {
 partId: 'rear-differential-fluid', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
 title: 'Rear Differential Gear Oil — 2024–2025 Subaru Impreza (GU — GL-5 75W-90, 0.8 US qt)',
@@ -661,7 +661,7 @@ rows: [
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) differential table, p.512: rear differential gear oil — API classification GL-5 (75W-90), capacity 0.8 US qt (0.8 L)</b> (the front row\\\'s factory-fill note names SUBARU Extra MT; the rear row prints the GL-5 grade). Quantity is the book\\\'s guideline — check the level after refilling. Applies across the AWD lineup, hybrids included, as printed in the single specifications set. No verified specific listing yet — grey rows.'
 }
 ], [5983,6928,8198,16668]);
-RPF_REGISTER("g|879", [
+RPF_REGISTER("g|880", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2023, y1: 2025,
 title: 'Transmission Fluid (HEVF-Type 1) — 2023–2025 Honda Accord Hybrid (Change 2.6 US qt)',
@@ -683,7 +683,7 @@ rows: [
 companion: 'Spec entry — fluid and capacity <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>Honda HEVF-Type 1, change capacity 2.6 US qt (2.5 L)</b>, serviced on Maintenance Minder sub item 3 as dealer service. <b>Held honestly:</b> the HEVF-Type 1 BOTTLE number is still not primary-verified — the same hold as this catalog\'s live 2023–2025 entry — so none is printed; buy by the fluid NAME. <b>Traps:</b> this is NOT the 2018–2022 Hybrid\'s ATF DW-1 and NOT the gas car\'s HCF-2; Honda Newsroom confirms the two-motor system uses no traditional transmission or CVT at all. Grey rows.'
 }
 ], [8267,17787]);
-RPF_REGISTER("g|903", [
+RPF_REGISTER("g|904", [
 {
 partId: 'oil-drain-plug', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2022,
 title: 'Oil Drain Plug — 2020–2022 Subaru Legacy (32195AA021, New 17 mm Hex)',
@@ -717,7 +717,7 @@ sizeNote: '<b>Thread:</b> M16 x 1.5 — the TR580 CVT drain plug is the same plu
 companion: 'The CVT drain plug — unusually, it is the same M16x1.5 plug as the engine on this car, so the magnetic upgrade path is the same hardware. Confirm thread length on the old plug before fitting any candidate; a plug that is too long can foul inside the case.'
 }
 ], [9279,26778,26781]);
-RPF_REGISTER("g|1057", [
+RPF_REGISTER("g|1058", [
 // Batch 713: Toyota Tundra 2025 gas — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
@@ -741,7 +741,7 @@ rows: [
 companion: 'Lexus GX 550 Owner Manual, Specifications, viewer p.563 (printed p.560), read first-hand: <b>model 3.5 L V6 (V35A-FTS)</b> — the book name for the engine Lexus markets as 3.4L — <b>6-cylinder V type, 4-cycle, gasoline, with turbocharger; bore and stroke 3.37 x 3.94 in. (85.5 x 100.0 mm); displacement 210.2 cu.in. (3445 cm3); valve clearance automatic adjustment; drive belt tension automatic adjustment</b>. Horsepower and torque are not printed in this table — HELD, not borrowed from press material. Grey rows.'
 }
 ], [11869,15069]);
-RPF_REGISTER("g|1239", [
+RPF_REGISTER("g|1240", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Ford Explorer (Pair, EPB)',
@@ -913,7 +913,7 @@ rows: [
 companion: '<b>Held honestly:</b> No rear rotor dimension or number was verified for the 2026 Trax in a primary source this run. The rear calipers work with the electric parking brake — use the service procedure, never force a piston. Measure and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
 }
 ], [13338,13473,13509,13634,13682,13717,13816,13885,13920,13954,13987,14056,14668,14940,18182,18730,20602]);
-RPF_REGISTER("g|1255", [
+RPF_REGISTER("g|1256", [
 {
 partId: 'key-fob', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Smart Key Fob — 2025 Kia Telluride (Digital Key Separate)',
@@ -965,7 +965,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 SmartKey or transmitter number, so none is printed — the same hold as the 2025 layer. Book-verified key fact for 2026: the battery is a CR 2032 3 V cell (live 2026 key-fob-battery entry, read in the 2026 book this run). A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
 ], [13456,14471,14706,15019,23072]);
-RPF_REGISTER("g|1848", [
+RPF_REGISTER("g|1849", [
 {
 partId: 'headlight-assembly', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 Mercedes-Benz E-Class (LED Unit, Each Side By VIN — Number HELD)',
@@ -987,7 +987,7 @@ rows: [
 companion: 'HELD on the number: no primary source read this run prints a 2026 headlamp assembly number, so none is printed. Verified equipment for 2026 in the Owner\'s Manual (OMF6051U, pp.692-693, read first-hand this run): headlights are LED dealer-replacement units — the assembly splits by side and equipment, so confirm by VIN before ordering. This scope is new in the 2026 layer (the live earlier-year layer carried the lighting entry under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23001,23164]);
-RPF_REGISTER("g|1906", [
+RPF_REGISTER("g|1907", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
 title: 'Oil Filter — 2021 Mercedes-Benz S-Class (Number HELD For 2021, Order By VIN — See Companion)',
@@ -1009,7 +1009,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24561,24581]);
-RPF_REGISTER("g|1923", [
+RPF_REGISTER("g|1924", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Magnetic Differential Drain Plug — 2010–2015 Toyota Prius (Hybrid)',
@@ -1031,7 +1031,7 @@ rows: [
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
 ], [25288,29105]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Feed O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1143,7 +1143,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo oil feed line sealing rings ARE fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such rings; no ring number was verified in this build, so none is printed - feed-line seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26005,28498,28900,29846,30274,30507,30688,30888,31104,31442,31667]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1365,7 +1365,7 @@ rows: [
 companion: '<b>Held honestly:</b> the inner tie rod screws into the steering rack behind the bellows boot on each side; it is condemned on axial play felt at the joint with the boot moved aside, a clunk on steering input, or a damaged bellows that has let grit into the joint - confirm play is in the inner joint and not the rack itself before ordering; a toe alignment is required afterwards. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26418,26613,26813,27057,27279,27488,27700,27913,28141,28348,28553,28745,29149,29512,30102,30322,30543,30727,30927,31292,31489,31808]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2128", [
 {
 partId: 'horn', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Horn - 2017-2022 Honda CR-V (HELD)',
@@ -1515,9 +1515,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the horn splits by the single vs dual form fitted; a dead horn is the fuse, the relay, the clock spring path and the horn itself proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Horn — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Brief cover (horn belongs to another slice): PNC 86510 high-pitch + 86520 low-pitch horns behind the grille; Tacoma-specific numbers not primary-read in this pass — HELD. Test with direct 12V before condemning (spiral cable and horn relay are the other usual suspects). When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31709,31946,32058,32164,32266,32367,32469,32572,32674,32776,32878,32980,33083,33189,33297]);
-RPF_REGISTER("g|2218", [
+], [31709,31946,32058,32164,32266,32367,32469,32572,32674,32776,32878,32980,33083,33189,33297,33547]);
+RPF_REGISTER("g|2221", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',

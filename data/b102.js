@@ -794,7 +794,7 @@ rows: [
 companion: '<b>Held honestly:</b> a lead exists — secondary catalog summaries list <b>30520-59B-023</b> (superseding 30520-59B-013) across recent Honda 1.5T and 2.0L Hybrid applications, and Honda\'s own bulletin A25-062 does name 30520-59B-023 — <b>but for the 2017–2021 Civic Type R, which does not verify this car</b>. No Honda catalog page for the 2023–2025 CR-V Hybrid coil and no Denso maker number for it was retrieved this pass, so the lead is not printed as verified. Coil-on-plug, one per cylinder (4 total). The plugs ARE verified for this car (NGK DILZKAR7G11Y — see the Hybrid Spark Plugs entry); a verified plug does not verify its coil. <b>Confirm by VIN at a Honda dealer.</b> No verified specific listing yet — grey rows.'
 }
 ], [4355,4415,5527]);
-RPF_REGISTER("g|834", [
+RPF_REGISTER("g|835", [
 {
 partId: 'fuel', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 GMC Acadia (2.5L Turbo — Regular 87 AKI, TOP TIER; Tank 19.4 gal FWD / 21.7 gal AWD)',
@@ -816,7 +816,7 @@ rows: [
 companion: 'Spec entry — read directly from the 2025 Yukon manual\'s Recommended Fuel (5.3L Engine) page (p.283): <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>, and GM recommends TOP TIER detergent gasoline (p.283); if TOP TIER is unavailable, add ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 15,000 km (9,000 mi) (p.284). <b>Prohibited:</b> no E85/FlexFuel and no gasoline over 15% ethanol (p.284). Tank capacity (p.411): <b>24.0 gal (90.8 L)</b> — that is the SHORT-wheelbase Yukon figure; the long-wheelbase Yukon XL holds 28.0 gal, so do not quote one tank size for both trucks. <b>Engine trap:</b> the 6.2L in this same truck is a premium-fuel engine — see its own entry. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [6332,6431]);
-RPF_REGISTER("g|1034", [
+RPF_REGISTER("g|1035", [
 {
 partId: 'cabin-air-filter', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Cabin Air Filters — 2026 Genesis G90 (TWO: Glove Box Arrow Down + Engine Compartment Arrow Up)',
@@ -838,7 +838,7 @@ rows: [
 companion: 'Manual pp.9-27 to 9-29, the trap on this car: <b>two cabin air filter locations</b> — behind the <b>glove box</b> (support rod, both stoppers, left lock) and in the <b>engine compartment</b> (screwed air filter cover, left lock). Directions are opposite: <b>glove box arrow down, engine compartment arrow up</b>. Severe pollution/dusty rough roads means inspect more often and replace immediately (p.9-27). Normal-schedule R columns and whether both elements share one number HELD — do not sell one filter as the whole job. Grey rows.'
 }
 ], [11693,11812]);
-RPF_REGISTER("g|1098", [
+RPF_REGISTER("g|1099", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Chevrolet Silverado 1500 (Gas, Filter-Life System; Performance Intake Split)',
@@ -1050,7 +1050,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 element number, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines panel element <b>13718513944</b> for the F48 airbox — carried only; the U11 airbox is a different generation, so match the element removed and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [12068,12214,12234,12271,12354,12416,12717,12781,12846,12847,14026,17442,18720,18721,20452,20493,20541,20626,20969,21379,23168]);
-RPF_REGISTER("g|1144", [
+RPF_REGISTER("g|1145", [
 {
 partId: 'headlight-assembly', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Headlamp Assembly — 2025 Buick Envision (All-LED, No Serviceable Bulbs)',
@@ -1092,7 +1092,7 @@ rows: [
 companion: 'Lighting <b>verified for 2026</b>: the 2026 manual LED Lighting section states <b>this vehicle is equipped with LED light sources for all exterior lights</b> — there is no serviceable headlamp bulb to sell for this car (see the headlight-bulb entry). A failed unit is an assembly, ordered by side and VIN; assembly numbers HELD. Trim/option split NEEDS CONFIRMATION by VIN. Grey rows.'
 }
 ], [12371,12462,13347,20505]);
-RPF_REGISTER("g|1252", [
+RPF_REGISTER("g|1253", [
 {
 partId: 'heater-hose', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Heater Hoses — 2025 Hyundai Palisade (Front and Rear Climate)',
@@ -1114,7 +1114,7 @@ rows: [
 companion: 'Manual p.8-7: at least every 6 months check the <b>radiator, heater and air conditioning hoses for leaks or damage</b>; cooling system p.8-14. Radiator hoses are live; heater hoses, rear-climate routing if equipped, clamps and connectors HELD by VIN. Grey rows.'
 }
 ], [13413,13445]);
-RPF_REGISTER("g|1259", [
+RPF_REGISTER("g|1260", [
 {
 partId: 'fuel-filler-cap', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Fuel Filler — 2025 Nissan Rogue (Capless — No Fuel Cap)',
@@ -1136,7 +1136,7 @@ rows: [
 companion: 'Manual How to Refuel topic: <b>your fuel tank is not equipped with a fuel filler cap; the tank seals itself again when you pull out the nozzle</b>. Minimum add <b>1.3 US gal (5 L)</b> if not filling full, repeated smaller fills may light the malfunction lamp; smaller siphon tubes can damage the filler opening. Specifications: <b>unleaded 87 octane or higher, 14 US gal (53 L)</b> — a dealer page claiming 91 recommended contradicts Honda. A catalog gas cap is a wrong part; filler/door hardware HELD. Grey rows.'
 }
 ], [13499,13526]);
-RPF_REGISTER("g|1573", [
+RPF_REGISTER("g|1574", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: 'Corolla', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Toyota Corolla (2.0L: DENSO FC20HR-Q8, Gap 0.032 in — Type Verified in the 2026 Owner Manual, Toyota Number 90919-01297 Carried)',
@@ -1158,7 +1158,7 @@ rows: [
 companion: 'Set of 4. The plug TYPE and GAP are <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM0A034U, Ignition system p.443, read first-hand this run) prints <b>make DENSO FC20HR-Q8, gap 0.031 in. (0.8 mm)</b>, iridium-tipped — do not adjust the gap. The Toyota-box number <b>90919-01297</b> is <b>carried</b> from this catalog\'s live 2022-2025 Corolla Cross entry (Toyota\'s spark-plug chart there) and labelled carried for 2026. <b>Big trap:</b> most listings push 90919-01289 / FC16HR-Q8 for \'Corolla Cross\' — that is the HYBRID (M20A-FXS) plug and is WRONG for the gas car. No NGK row — no NGK primary-catalog pairing to this plug was verified. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
 ], [18015,18576]);
-RPF_REGISTER("g|1655", [
+RPF_REGISTER("g|1656", [
 // Batch 933: Ford F-250 Super Duty 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -1182,7 +1182,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ford Media\'s 2026 F-Series Super Duty Pickup Technical Specifications (fromtheroad.ford.com, 02/27/26 V 1.0, read first-hand this run) print the same four engines for the whole Super Duty pickup line — <b>6.8L PFI gas V8 405 hp @ 5,000 / 445 lb-ft @ 4,000; 7.3L PFI gas V8 430 hp @ 5,500 / 485 lb-ft @ 4,000; 6.7L Power Stroke V8 turbo diesel 475 hp @ 2,600 / 1,050 lb-ft @ 1,600; High-Output 6.7L Power Stroke 500 hp @ 2,600 / 1,200 lb-ft @ 1,600</b>. Displacements 6.8/415, 7.3/445, 6.7/406 cu in; bore x stroke 4.22 x 3.68 (6.8L), 4.22 x 3.98 (7.3L), 3.90 x 4.25 (6.7L); compression 10.8:1 / 10.5:1 / 15.2:1. The genuine 2026 owner\'s manual (Super Duty TFH, Canada/United States enUSA, Edition 202506, read first-hand this run) prints the same architecture (printed pp.488-490): diesel firing order 1-3-7-2-6-5-4-8, gas firing order 1-5-4-8-6-3-7-2, 6.8L coil-on-plug, 7.3L coil-near-plug with plug wires. <b>F-350-SPECIFIC capability, from the same media sheet\'s F-350 payload tables (NOT the F-250 tables): F-350 SRW GVWR runs to 12,400 lb (Crew Cab 175.9-in, 18-in all-terrain table, diesel) with maximum SRW payload 5,137 lb; F-350 DRW GVWR is 14,000 lb across the table with maximum DRW payload 7,774 lb (4x2 Regular Cab 6.8L, requires the F-350 Gas Heavy-Duty Payload Package) and 6,952 lb for the DRW diesel.</b> The F-250\'s ceilings (11,400 lb GVWR / 4,246 lb payload) are the smaller truck\'s and are NOT claimed here. Trims XL / XLT / Lariat / King Ranch / Platinum. Grey rows.'
 }
 ], [19688,19730]);
-RPF_REGISTER("g|1676", [
+RPF_REGISTER("g|1677", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Ford F-250 Super Duty (Under-Hood, Interior and Battery Fuse Boxes — Carried Types, Gas/Diesel Ratings Differ, Confirm in the 2026 Book)',
@@ -1214,7 +1214,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the fuse-type set is carried from this catalog\'s verified 2024 Super Duty layer (Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case across the under-hood and interior boxes, with diesel-only circuits such as the DEF heater and glow plugs live on this all-diesel truck). The genuine 2026 owner\'s manual keeps a full Fuses chapter and adds a <b>Battery Fuse Box</b> section the 2024 layer did not headline — but its rating tables were not read line-by-line this run, so individual 2026 ratings are NOT headlined here: match the rating printed in YOUR truck\'s box and in the 2026 book, never fit a higher amperage, and disconnect the batteries (this diesel carries two) before servicing high-current fuses. Relay numbers HELD. Grey rows.'
 }
 ], [19720,19762,19928]);
-RPF_REGISTER("g|1849", [
+RPF_REGISTER("g|1850", [
 {
 partId: 'engine-oil', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 BMW 530i (2026 Approval And Capacity HELD — See Companion)',
@@ -1256,7 +1256,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 oil approval, viscosity grade or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live F48 layer reports <b>BMW Longlife-17 FE+ at SAE 0W-20, 5.25 litres with filter</b> for the earlier B46 car — F48 figures, carried only; the U11 approval and capacity must be confirmed in the 2026 book for your VIN before buying. <b>Generation trap:</b> the live earlier layer is the F48 (2016-2022) — the 2026 car is the U11 generation (in the US since 2023), a different car; no F48 number is headlined here and every F48 figure below is labelled CARRIED context only, confirm by VIN before buying for a 2026 car. Grey rows.'
 }
 ], [23008,23009,23010,23166]);
-RPF_REGISTER("g|1901", [
+RPF_REGISTER("g|1902", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
 title: 'Oil Filter — 2024 Mercedes-Benz GLC (Spec-Compliant Filter Only) — HELD',
@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2024: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022, 2023 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2024 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24491,24832]);
-RPF_REGISTER("g|1963", [
+RPF_REGISTER("g|1964", [
 {
 partId: 'turbo-feed-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Banjo Washer (12 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1350,7 +1350,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo oil feed banjo washers are fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,28499,28901,30275,30689,31443,31669]);
-RPF_REGISTER("g|1967", [
+RPF_REGISTER("g|1968", [
 {
 partId: 'breather-flange-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Breather Tube Flange Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1562,7 +1562,7 @@ rows: [
 companion: '<b>Held honestly:</b> a breather tube flange gasket IS fitted on the gasoline forms in this range; no gasket number was verified in this build, so none is printed - gasket form follows the engine fitted, and a disturbed flange gasket is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,26396,26647,26791,26988,27210,27427,27649,27863,28075,28335,28503,28706,28905,29114,29308,29642,30280,30693,31447,31673]);
-RPF_REGISTER("g|2223", [
+RPF_REGISTER("g|2228", [
 {
 partId: 'brake-drum', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Brake Drum - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',

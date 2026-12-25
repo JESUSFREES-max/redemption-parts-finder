@@ -762,7 +762,7 @@ rows: [
 companion: 'Spec entry — the nut NUMBER is held (thread and seat must be matched to YOUR wheel), but the torque is verified in the owner manual, twice over: the Specifications tire tables and the flat-tire procedure both state <b>wheel nut torque 76 ft·lbf (103 N·m, 10.5 kgf·m)</b>, and the manual directs that nuts be tightened with a torque wrench to that figure as soon as possible after a wheel change, in the illustrated star order, two or three passes. <b>Trap:</b> only use wheel nuts designed for that wheel — conical-seat aftermarket nuts on a Toyota flat-seat (mag-style) wheel, or the reverse, will not clamp correctly at any torque. No verified specific listing yet — grey rows.'
 }
 ], [4471,4548,5543,5544,5545,6305,6306,7143]);
-RPF_REGISTER("g|782", [
+RPF_REGISTER("g|783", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2020,
 title: 'Coolant / Antifreeze — 2015–2020 Chevrolet Suburban (K2XX — DEX-COOL, 50/50)',
@@ -784,7 +784,7 @@ rows: [
 companion: 'Spec entry — read directly from the 2025 Yukon/Yukon XL manual: the Recommended Fluids table (p.407) specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and the capacities table (p.411) prints the cooling-system capacities <b>by engine, not by wheelbase</b> — <b>5.3L V8: 15.6 US qt (14.8 L); 6.2L V8: 15.1 US qt (14.3 L)</b> — so the long-wheelbase XL takes the same fill as the short truck with the same engine, and the 6.2L holds about half a quart LESS than the 5.3L. Drain and fill every 150,000 mi or six years (schedule p.404). <b>Trap:</b> green conventional coolant is not interchangeable with DEX-COOL. Diesel trucks: the manual defers diesel cooling figures to the Duramax supplement — none is claimed here. No verified specific listing yet — grey rows.'
 }
 ], [5494,6438]);
-RPF_REGISTER("g|785", [
+RPF_REGISTER("g|786", [
 {
 partId: 'rear-brake-pads', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
 title: 'Rear Brake Pads — 2020–2025 Ford Escape (Ford SZ6Z-2200-A, Electronic Parking Brake)',
@@ -816,7 +816,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> Ford <b>SZ6Z-2200-A</b> rear pad kit with clips, carried from this catalog\'s live rear-brake-pads entry scoped 2021-2025 (a TSB service kit, verified there) and labelled carried for 2026 — no 2026 Ford line extending or superseding the kit was read this run, so confirm by VIN before ordering. Complete <b>axle set</b>. The rear calipers work with the <b>electric parking brake</b> — use the Ford brake-service mode procedure, never force a piston back. Grey rows.'
 }
 ], [5619,5656,18437]);
-RPF_REGISTER("g|795", [
+RPF_REGISTER("g|796", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Tahoe', engine: '6.2L V8', y0: 2021, y1: 2024,
 title: 'Oil Filter — 2021–2024 Chevrolet Tahoe (6.2L L87 — ACDelco PF63 Family, 22 psi Bypass)',
@@ -840,7 +840,7 @@ rows: [
 companion: 'Engine-scoped view of this catalog\'s Yukon oil-filter entries: the Yukon manuals\' Maintenance Replacement Parts tables are <b>not engine-split</b> — the same PF63 family serves the 6.2L L87 as the 5.3L, in the Yukon\'s own books (2021 GMNA 13690468; 2022 GMNA 15555988; 2023 GMNA 16417394; 2024 GMNA 17746371): <b>2021 = PF63E (GM 12690385); 2022–2024 = PF63 (GM 12707246)</b>. Scoped to 2024 honestly: the 2025 Yukon book carries no parts table in the text read, so no 2025 filter number is headlined. <b>Trap:</b> PF48/PF48E does NOT fit — GM bulletin 17-NA-157 puts this engine family on the 22 psi bypass PF63 spec, and the PF48 is a 15 psi part. No verified specific listing yet — grey rows.'
 }
 ], [5892,6119]);
-RPF_REGISTER("g|817", [
+RPF_REGISTER("g|818", [
 {
 partId: 'lug-nuts', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
 title: 'Wheel Nut Torque — 2021–2025 GMC Yukon (140 lb-ft / 190 Nm)',
@@ -882,7 +882,7 @@ rows: [
 companion: 'Spec entry — the 2025 Yukon/Yukon XL manual\'s Capacities and Specifications table (p.411) prints <b>Wheel Nut Torque 190 N·m (140 lb-ft)</b> for this truck, read directly in the XL\'s own book — the long-wheelbase truck torques exactly like the short one, but that is verified here rather than assumed from the Yukon entry. Tighten firmly in a crisscross sequence when refitting a wheel. <b>Not claimed:</b> the manual does not print the nut thread size, and retail listings conflict on it — match the nuts on the truck before ordering replacements. No verified specific listing yet — grey rows.'
 }
 ], [6124,6312,6333,6442]);
-RPF_REGISTER("g|865", [
+RPF_REGISTER("g|866", [
 {
 partId: 'lug-nuts', make: 'Subaru', model: 'Crosstrek', engine: '2.5L', y0: 2021, y1: 2023,
 title: 'Lug Nuts / Wheel Lug Nuts — 2021–2023 Subaru Crosstrek (2.5L: Torque 89 lbf·ft / 120 N·m)',
@@ -914,7 +914,7 @@ rows: [
 companion: 'Spec entry — the Tires table in the 2024 Impreza manual (Specifications) prints <b>wheel nut tightening torque 89 lbf·ft (120 N·m, 12 kgf·m)</b> for this car. The manual\'s footnote equates it to roughly 88–110 lbf applied at the end of the wheel nut wrench and directs you to have the torque checked at a service facility as soon as possible after tightening by hand. Tighten evenly in a star sequence. The lug nut\'s own Subaru part number is not published in the owner manuals, so none is printed — match thread, seat style and length to the nut and wheel coming off. No verified specific listing yet — grey rows.'
 }
 ], [7758,8717,8819]);
-RPF_REGISTER("g|947", [
+RPF_REGISTER("g|948", [
 // Batch 663 entries — Cadillac CT4 depth: 23 entries, all NEW (existing Batch 181 x7: 2020-2024 PF66 oil filter, A3245C air, CF185 cabin, 2.0/2.7 plugs, coolant, brake fluid — untouched; picker labels '2.0L Turbo'/'2.7L Turbo' only, Blackwing scoped by title, no new engine label). Single years READ: 2020 x4 + 2024 x19 — see research. Not stretched.
 // VERIFIED: 2020 GM CT4 manual GMNA 13183937 / 84186799 A pp.313-319 + 2024 GM manual GMNA 17287300 / 85525037 B (GM contentdelivery PDF) pp.12,182-185,275,294-297,309-321,329-332,342-347,369-377. KEY TRAPS: 8-speed DEXRON-HP vs 10-speed DEXRON ULV vs Blackwing manual DEXRON III; LSY 0W-20/91-recommended vs L3B+LF4 5W-30/91-required; M12 100 lb-ft vs Blackwing M14 140; CR2450 not CR2032; PF63/A3235C x2/41-147 Blackwing vs PF66/A3245C fours; high-speed tire pressures are NOT placard pressures; LSY VIN K (2020) vs 4 (2024).
 // CORRECTION FLAG (not duplicated here): 2020 manual p.313 prints DOT 3 brake fluid, contradicting existing 'DOT 4 2020-2024 all years' entry (2024 book pp.309/369 is DOT 4). Existing entry needs year-split fix by integrator.
@@ -941,7 +941,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 GMC Savana owner manual (GMNA-18528035) Recommended Fluids table (p.244): a single Automatic Transmission line, <b>DEXRON-HP Automatic Transmission Fluid</b> — the same position as this catalog live 2024 Savana entry, now confirmed for 2025 itself. Both 2025 engines pair with an 8-speed automatic (MTH behind the V6, N8X behind the V8, per the GM Authority 2025 table). <b>Flag:</b> two secondary spec grids pair the 6.6L with a 6-speed — treated as stale copy against GMC own fluids table and the 8-speed evidence, and flagged here rather than followed; do not pour DEXRON-VI into a 2025 van on that copy. <b>Capacity HELD</b> — no drain or total capacity is printed in the 2025 capacities table; set the level by the service procedure. Grey rows.'
 }
 ], [10707,16280]);
-RPF_REGISTER("g|949", [
+RPF_REGISTER("g|950", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Remote Key Battery — 2025 Chevrolet Equinox EV (CR2450 Lithium, Not CR2032)',
@@ -993,7 +993,7 @@ rows: [
 companion: '<b>Verified for 2026</b>: the genuine 2026 Terrain manual\'s Remote Key battery procedure (Keys section, read first-hand this run) states: <b>insert the new battery with the positive side facing up; replace with a CR2450 Lithium or equivalent battery</b>. <b>Trap:</b> the CR2032 habit from other GM fobs does not apply — this fob takes the larger CR2450. Confirm against the cell that comes out of YOUR fob. No programming is needed after the swap. Grey rows.'
 }
 ], [10757,19026,19114,20285,20480]);
-RPF_REGISTER("g|1025", [
+RPF_REGISTER("g|1026", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Lexus IS 500 (DOT 3 or DOT 4; Pad and Parking Limit 1 mm)',
@@ -1015,7 +1015,7 @@ rows: [
 companion: 'Manual p.445: <b>SAE J1703 or FMVSS No.116 DOT 3, SAE J1704 or FMVSS No.116 DOT 4</b>; pad wear limit <b>1.0 mm</b>, parking lining 1.0 mm, pedal free play 1.0-6.0 mm, clearance 5.2 in. minimum at 500 N. Disclosed tension: the DIY list p.346 names DOT 3 and <b>DOT 4 (Convertible)</b> — match body style and reservoir cap before a flush. Newly opened fluid only; never DOT 5 silicone. Pad/rotor/caliper hardware and packages HELD. Grey rows.'
 }
 ], [11617,11855]);
-RPF_REGISTER("g|1037", [
+RPF_REGISTER("g|1038", [
 {
 partId: 'fuel', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Fuel — 2024 Ford F-350 (6.8L Flex E85, 7.3L E15 Max, Diesel ULSD B20 Max)',
@@ -1037,7 +1037,7 @@ rows: [
 companion: 'Manual Fuel Quality pp.209-213, engine-stated: <b>6.8L flex-fuel 87 minimum or up to 85% ethanol E85</b> (yellow identifiers); <b>7.3L 87 minimum, NO more than 15% ethanol, no E85</b> — the big gas trap. 91+ recommended best performance/towing both. Diesel: <b>ultra-low sulfur 1-D/2-D, 15 ppm max, up to B20</b> ASTM D975/D7467; DEF complete vehicle 7.5 gal WSS-M99C130-A PM-27-GAL/JUG. No methanol/MMT, no alcohol diesel additives. Grey rows.'
 }
 ], [11706,11754]);
-RPF_REGISTER("g|1201", [
+RPF_REGISTER("g|1202", [
 {
 partId: 'complete-transmission', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Buick Enclave (Automatic; Speed Count Not Printed)',
@@ -1131,7 +1131,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Cadillac Pressroom 2026 Escalade specifications print the <b>Hydra-Matic 10-speed automatic</b> with final drive ratio <b>3.23</b> for the 6.2L (the V pressroom page prints the same 10-speed for the LT4). The 2026 owner manual itself says automatic and prints no speed count — the count here rests on Pressroom, stated openly. No dipstick; dealer check/change procedure. Assembly by VIN; L87/LT4 and 2WD/4WD interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12970,13130,13302,13333,13427,14031,14310,18915,19410]);
-RPF_REGISTER("g|1214", [
+RPF_REGISTER("g|1215", [
 {
 partId: 'fuel', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Nissan Frontier (87 AKI Regular, Max 15% Ethanol)',
@@ -1153,7 +1153,7 @@ rows: [
 companion: 'Manual pp.518-520: <b>87 AKI (91 RON) regular; do NOT use E-15 or E-85</b> — no more than 10% oxygenate (MTBE to 15%), methanol max 5%, no MMT/leaded, aftermarket additives not recommended. Stricter than many 15%-ethanol cars. Grey rows.'
 }
 ], [13095,13261]);
-RPF_REGISTER("g|1431", [
+RPF_REGISTER("g|1432", [
 {
 partId: 'spare-tire', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Toyota Grand Highlander (Compact T165/90D18 107M, 60 psi)',
@@ -1175,7 +1175,7 @@ rows: [
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.577, read first-hand: the hybrid book\'s tire table lists the <b>compact spare T165/90D18 107M at 60 psi (420 kPa)</b> on an 18 x 4T wheel alongside the 255/65R18 fitment; the gas book (printed p.526) lists the same spare for both its 18-inch and 20-inch fitments. The live 2025 Hybrid MAX tire entry carries the road tires and stands unchanged — this entry adds the spare scope it does not carry. Grey rows.'
 }
 ], [15265,15285]);
-RPF_REGISTER("g|1462", [
+RPF_REGISTER("g|1463", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 BMW X7 (Activated-Charcoal Set of 2, BMW 64115A1BDB6)',
@@ -1197,7 +1197,7 @@ rows: [
 companion: 'Cabin microfilter SET of TWO activated-charcoal cartridges — BMW <b>64115A1BDB6</b> (maker cross MANN CUK 23 014-2, verified in the live entry). Disclosure: the number stands on this catalog\'s earlier X6-BY-NAME verification (live 2020-2024 cabin entry: febi and MANN data name the X6 G06 for this set, and BMW ETK fitment runs a single row <b>X6 40iX (B58C/B58N) 2019-2028</b> under this set — spanning the 2025 car on its face — and the live X6 M60i entry carries the same set, verified with literal G06N M60iX ETK rows); the 2025 book confirms the interior filter as a service item but prints no number. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same housing — check by VIN. <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set, and 64119382886 is the X3/X4/3 Series set. Grey rows.'
 }
 ], [15481,15702]);
-RPF_REGISTER("g|1464", [
+RPF_REGISTER("g|1465", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 BMW X7 M60i (S68, Set of 8, BMW 12120057704)',
@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15483,15704,25020]);
-RPF_REGISTER("g|1576", [
+RPF_REGISTER("g|1577", [
 {
 partId: 'fuel-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Toyota Grand Highlander (Number HELD — No Primary Source Read This Run)',
@@ -1483,7 +1483,7 @@ rows: [
 companion: '<b>Held honestly:</b> the fuel filter on this range is integrated in the in-tank fuel pump module rather than a separate inline canister, so it is serviced with the module, not as a routine standalone filter swap. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [18324,26179,26838,27070,27292,27501,27729,27940,28165,28371,28566,28733,28968,29171,29381,29597,29724,29926,30127,30348,30752,31164,31279,31565,31833]);
-RPF_REGISTER("g|2126", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear View Camera - 2017-2022 Honda CR-V (HELD)',
@@ -1605,7 +1605,7 @@ rows: [
 companion: '<b>Held honestly:</b> the rear camera splits by the liftgate handle/mounting form and the radio/display form fitted; a black screen is the camera, the liftgate harness flex point and the display proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190]);
-RPF_REGISTER("g|2195", [
+RPF_REGISTER("g|2198", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Antenna Mast - 2017-2022 Honda CR-V (HELD)',

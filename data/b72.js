@@ -533,7 +533,7 @@ rows: [
 companion: 'Spec entry — the 2023 manual\'s Wheel Nuts table (Changing a Road Wheel, p.576, model-wide section, carried from this catalog\'s Batch 506 direct read of the same book) prints one figure for this truck: <b>150 lb·ft (204 N·m)</b> on <b>M14 x 1.5</b> wheel nuts, with the footnote that torque specifications are for nut and bolt threads free of dirt and rust and that only Ford\'s recommended replacement wheel nuts should be used. Tighten evenly in a crisscross sequence with a torque wrench after any wheel refit. <b>Traps:</b> the half-ton figure from the previous generation and the 140 lb·ft figures quoted for other trucks are not this book\'s number; and the manual warns never to use impact or power tools over 200 RPM on the spare-tire carrier winch. The wheel nut\'s own Ford part number is not published in the owner manual, so none is printed — match thread (M14 x 1.5) and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
 }
 ], [4860,5486,7485,7935,8288]);
-RPF_REGISTER("g|775", [
+RPF_REGISTER("g|776", [
 // Batch 404: Volkswagen Atlas depth — built 2026-12-08.
 {
 partId: 'engine-oil', make: 'Volkswagen', model: 'Atlas', engine: '2.0L Turbo', y0: 2018, y1: 2023,
@@ -566,7 +566,7 @@ rows: [
 companion: 'Spec entry — verified FOR THE CROSS SPORT BY NAME: the VW Atlas oil application guide (Blauparts, summarising VW\'s own tables) lists <b>\'2020–2023 VW Atlas Cross Sport 3.6L VR6 — VW 504 00, SAE 0W-30\'</b> and <b>\'2020–2023 VW Atlas Cross Sport 2.0T — VW 504 00, SAE 0W-30\'</b> verbatim. Capacities with filter, from VW\'s Fluid Capacity Chart for these engines: <b>2.0L Turbo 5.7 L (6.0 US qt); 3.6L VR6 5.5 L (5.8 US qt)</b> — the shared spec does not identify the quantity; measure by engine. <b>Conflicts disclosed:</b> early manual printings name VW 502 00 first (VW\'s 2018 service update moved these cars to 504 00 — the underhood sticker governs), and a dealer blog claiming ~2021+ 2.0T cars take VW 508 00 0W-20 contradicts VW\'s tables for 2020–2023 and was NOT followed — 508 00 belongs to the 2024+ car only (next entry). No verified specific listing yet — grey rows.'
 }
 ], [5445,5446,5834]);
-RPF_REGISTER("g|969", [
+RPF_REGISTER("g|970", [
 {
 partId: 'washer-fluid', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Lexus RZ (Washer Fluid Only, Dilute Per Freeze Label)',
@@ -678,7 +678,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: OM46161U p.597 — add washer fluid when the washers do not spray or <b>Windshield Washer Fluid Low</b> displays. The book\'s two prohibitions are part of the spec: <b>do not use soapy water or engine antifreeze</b> instead of washer fluid (streaking on painted surfaces and pump damage), and <b>do not add washer fluid when the EV system is hot or operating</b> (the fluid contains alcohol and may catch fire if spilled on the motor). Dilute with water as necessary per the <b>freezing temperatures on the bottle label</b>. No capacity is printed in the 2026 book sections read this run, so capacity stays HELD and no bottle number is printed. Grey rows are placeholders only.'
 }
 ], [10974,11434,11452,11528,11579,11605,11626,11864,11891,12094,21648]);
-RPF_REGISTER("g|995", [
+RPF_REGISTER("g|996", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Acura', model: 'Integra Type S', y0: 2024, y1: 2024,
 title: 'Electric Parking Brake — 2024 Integra Type S (Release With Brake Pedal; Actuator HELD)',
@@ -710,7 +710,7 @@ rows: [
 companion: 'Manual pp.195-196: EPB switch, red status + amber service lights, applies even off if power sufficient, insufficient power means it cannot apply or release, auto-apply in some situations and auto-release on drive-away. P.320 dead battery: EPB cannot be released, tire skates/dollies, do not drag. Whether actuator is separate or caliper-integrated <b>NEEDS CONFIRMATION</b> in GM catalog; numbers HELD. Grey rows.'
 }
 ], [11409,11551,12147]);
-RPF_REGISTER("g|1021", [
+RPF_REGISTER("g|1022", [
 // Batch 702: Lexus IS 500 2025 depth — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
@@ -734,7 +734,7 @@ rows: [
 companion: '2025 Lexus LC500/LC500h manual OM11709U pp.439-440, LC500 by name: <b>5.0 L 8-cylinder (2UR-GSE)</b>, V type 4-cycle gasoline, bore x stroke <b>94.0 x 89.5 mm</b>, <b>4969 cm3</b>, drive belt tension automatic. P.438: 187.4 in. long, 75.6 in. wide, wheelbase 113.0 in., height 53.0 in. coupe / 53.1 in. Convertible, 4 seats, capacity weight 720 lb. <b>Design split:</b> the LC500h in this same book is a 3.5 L 8GR-FXS hybrid — nothing hybrid applies here, and nothing is borrowed from the IS 500. Horsepower/torque HELD from this book. Grey rows.'
 }
 ], [11608,11845]);
-RPF_REGISTER("g|1147", [
+RPF_REGISTER("g|1148", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Blazer 3.6L V6 (Set of 6, 97,500 mi)',
@@ -786,7 +786,7 @@ rows: [
 companion: 'Manual p.366: gap <b>0.80-0.90 mm (0.031-0.035 in)</b>, preset, re-gapping not recommended. P.357: <b>3.6L replace every 97,500 mi</b> — not the 2.0L 60,000 mi interval — inspect wires and/or boots. Job quantity <b>set of 6</b>. Number HELD, <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [12379,12440,12591,12653,12875]);
-RPF_REGISTER("g|1471", [
+RPF_REGISTER("g|1472", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 BMW X7 (Front Pair + Rear, Book Procedure pp.391-392 — Sizes and Number HELD)',
@@ -808,7 +808,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): p.375 gives the front-blade procedure (fold-out position, press the button, turn the blade slightly clockwise and pull it forward and out; the new blade must snap in audibly). <b>Held honestly:</b> the book prints NO blade lengths and NO part number, and no maker source read this run ties a blade set to the 2025 X6 by name — so no size is published rather than borrowed from the G05 X5 or an earlier G06 listing. Measure the blades fitted before ordering. Grey rows.'
 }
 ], [15503,15724]);
-RPF_REGISTER("g|1730", [
+RPF_REGISTER("g|1731", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifolds — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -830,7 +830,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Expedition was verified this run. On this twin-turbo V6 the manifolds feed the turbochargers — order by side and VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20886,20925]);
-RPF_REGISTER("g|1876", [
+RPF_REGISTER("g|1877", [
 {
 partId: 'cabin-air-filter', make: 'Mitsubishi', model: 'Outlander', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Mitsubishi Outlander (7803A112 — CARRIED From The Live 2022-2025 Layer)',
@@ -852,7 +852,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 Mitsubishi primary source read this run prints a cabin-filter number; the carry rests on MMNA\'s statement that the 2026 car carries over unchanged. CARRIED CONTEXT (labelled): this catalog\'s live Eclipse Cross layer carries <b>7803A112</b> behind the glove box (head of the FRAM CF10140 / WIX 49363 family; supersession chain 7803A004 → 7803A109 → 7803A112, the same chain as the Outlander entry); the owner manuals do not print its number, so none is sourced from them. Note the airflow arrow on the old filter before it comes out and match it on the new one. Confirm by VIN before buying. Grey rows.'
 }
 ], [23430,23500]);
-RPF_REGISTER("g|1882", [
+RPF_REGISTER("g|1883", [
 {
 partId: 'cabin-air-filter', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 MINI Countryman Gas (Number HELD For 2026, Order By VIN)',
@@ -874,7 +874,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined — and the quantity is not headlined either, because the new-generation HVAC case is unverified this run. The earlier-year number is named here only as do-not-carry context: <b>64116835404</b> is verified in this catalog for the 2014-2024 F56 Cooper Hardtop, where it is <b>sold as a PAIR</b> (MANN CUK 23 015-2 carbon pair / MAHLE LA 1156/S crosses; a single-element listing is the wrong product for that car). The F66/F65 is a new body with a new HVAC case, so neither the number nor the pair quantity is asserted for 2026. Match the element removed or confirm by VIN at a MINI parts counter. Grey rows are placeholders only.'
 }
 ], [23610,24303]);
-RPF_REGISTER("g|1933", [
+RPF_REGISTER("g|1934", [
 {
 partId: 'power-steering-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Power Steering Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -896,3 +896,26 @@ rows: [
 companion: '<b>Held honestly:</b> no power steering pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (system data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>Steering, Recirculating Ball with smart flow power steering system</b> for this truck — a hydraulic system, not electric-only. <b>Carried, labelled:</b> the live 2025 layer\'s power-steering-fluid entry records <b>GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity</b> from the 2025 manual, and the live 2026 layer repeats that same fluid and capacity in both its books, for the diesel as well as the gas truck — both carried as system context only, never as a 2025 pump source. Pump fitment follows steering and brake-assist configuration; confirm by VIN, and do not assume an electric-steering part by car habit. Grey rows are placeholders only.'
 }
 ], [25799,25817]);
+RPF_REGISTER("g|2223", [
+{
+partId: 'hood-latch', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
+title: 'Hood Latch / Hood Lock - 2010-2015 Toyota Prius (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Latch / Hood Lock - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Latch / Hood Lock - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Latch / Hood Lock - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> Toyota catalogues this part as the hood lock assembly (the latch the hood striker engages, worked by the release cable). A number circulating in secondary sources (53510-47102, via a manuals mirror) was not verified in a primary Toyota source read in this build - Toyota\'s own parts pages read in this build showed hood lock assemblies for other models only - so no number is printed. When assembling any electrical connection on the release/sensor wiring, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batch 1948). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Hood Latch / Hood Lock — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Latch / Hood Lock - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Latch / Hood Lock - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Latch / Hood Lock - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyota EPC/parts.toyota.com page confirming this exact number was retrieved 2026-12-24, so number is held, not verified. Confirm by VIN on partsouq.com / parts.toyota.com before ordering.',
+companion: 'Hood lock assembly on the radiator support with cable release. No primary-source number retrieved - held. Lubricate and check secondary catch; a stretched release cable mimics a failed latch. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [31962,33734]);

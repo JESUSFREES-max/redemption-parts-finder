@@ -624,7 +624,7 @@ rows: [
 companion: '2011 OM76004U p.660, 2014 p.628, 2017 p.583. No capacity is printed. Same pages: brake pad wear limit 0.04 in (1.0 mm), parking brake lining limit 0.04 in, pedal free play 0.04-0.24 in. <b>House pick (De, 2026-12-20): DOT 4 exceeds the DOT 3 spec and is the preferred fill on DOT 3 cars</b> — one-way rule, never DOT 3 where DOT 4 is specified; this car specifies DOT 3, so the DOT 4-class Bosch ESI6-32N row is the live pick. Stocked 2026-12-20: Bosch ESI6-32N (CarParts page fitnotes print DOT 3, DOT 4, DOT 5.1; Guaranteed to Fit 2015 CT200h).'
 }
 ], [4045,4619,7303,10071]);
-RPF_REGISTER("g|774", [
+RPF_REGISTER("g|775", [
 {
 partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2025,
 title: 'Front Brake Pads — 2020–2025 Mercedes-Benz GLE 350 / 450 / 580 (V167 — Pad Number HELD, Two Brake Systems)',
@@ -656,7 +656,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake-maker primary catalog application naming an Expedition front pad shape/OE number was verified this pass — retailer fitment pages for this truck conflict and mix F-150 applications in with Expedition ones, and the two trucks\' brake packages are not assumed identical. <b>Match the FMSI shape stamped on your old pads and confirm by VIN</b> before ordering. The Expedition runs an electric parking brake at the rear and four-wheel discs; front pad wear is inspected at every oil service per the scheduled maintenance. Grey rows are placeholders only.'
 }
 ], [5438,5460,5487]);
-RPF_REGISTER("g|805", [
+RPF_REGISTER("g|806", [
 {
 partId: 'brake-fluid', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
 title: 'Brake Fluid — 2024–2025 Subaru Impreza (GU, DOT 3 or DOT 4)',
@@ -678,7 +678,7 @@ rows: [
 companion: 'The 2024 Crosstrek owner\'s manual Fluids table (p.506) specifies <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and do not mix DOT 3 and DOT 4. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Service Bulletin 01-167-08R. No verified specific listing yet — grey rows.'
 }
 ], [5981,6926]);
-RPF_REGISTER("g|862", [
+RPF_REGISTER("g|863", [
 {
 partId: 'transfer-case-fluid', make: 'Mazda', model: 'CX-50', engine: '2.5L', y0: 2023, y1: 2024,
 title: 'Transfer Case Fluid (AWD) — 2023–2024 Mazda CX-50 (2.5L, SG1)',
@@ -730,7 +730,7 @@ rows: [
 companion: 'Book figures carried from the first-hand-verified CX-50 book tables (Batch 789, 2025 book) with the carry disclosed — the AWD hardware is unchanged for 2026: <b>Lubricant Quality: transfer case oil — Mazda Long Life Hypoid Gear Oil SG1</b>, footnoted <b>replacement is necessary when the component is submerged in water</b>; <b>Capacity 0.40 L (0.42 US qt)</b> — one fill for both gas engines on the CX-50; the CX-5 book\'s per-engine transfer split is a different car and is never copied here. US 2026 CX-50 is an all-wheel-drive line-up, so the transfer case is real hardware, but no printed interval exists to sell fluid against. The Hybrid has no transfer case — its eAWD is a different scope. Grey rows.'
 }
 ], [7521,14128,14247,14265,16699]);
-RPF_REGISTER("g|974", [
+RPF_REGISTER("g|975", [
 {
 partId: 'ac-refrigerant', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 GMC Hummer EV Pickup (Underhood Label Type and Amount Only)',
@@ -762,7 +762,7 @@ rows: [
 companion: 'Capacities p.299: <b>for air conditioning refrigerant charge type and amount, see the refrigerant label under the hood</b>; dealer for more information. Cooling p.240 adds why it matters: the A/C compressor also cools HV battery coolant when pack temperature rises. Book names no refrigerant, grams or oil, so none assumed. Read your car label before recovery/charging. Grey rows.'
 }
 ], [11034,11155,11204]);
-RPF_REGISTER("g|1028", [
+RPF_REGISTER("g|1029", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Full-Size Spare — 2025 Silverado 3500HD (If Equipped; No TPMS Sensor)',
@@ -794,7 +794,7 @@ rows: [
 companion: '<b>Held on size:</b> no spare size or pressure was read as a verified 2026 record for this truck this run, so none is headlined. The spare and its hoist live under the rear of the truck; a dually\'s spare position and wheel finish differ from a single-rear-wheel truck\'s — confirm what YOUR truck carries, and its pressure, against the door-jamb placard before a trip. Grey rows are placeholders only.'
 }
 ], [11677,11749,19851]);
-RPF_REGISTER("g|1481", [
+RPF_REGISTER("g|1482", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '2.0L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Audi Q7 45 TFSI (Set of 4 — Plug Number HELD, Order by VIN)',
@@ -826,7 +826,7 @@ rows: [
 companion: 'Spec entry — <b>held honestly:</b> the 45 TFSI is a different tune of the same engine, and a plug verified for an early car or for the 40 tune is not asserted for this tune in 2025. This catalog held the 2022-2024 US Q3 plugs for lack of a Q3-by-name primary source, nothing read this run supplies one for 2025, and the 2025 Owner\'s Manual prints no plug number — so <b>no plug number is headlined</b>. Set of 4. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [15632,15779,15780]);
-RPF_REGISTER("g|1583", [
+RPF_REGISTER("g|1584", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Colorado (NONE — Electric Power-Assisted Rack-and-Pinion Steering, Verified for 2026)',
@@ -858,7 +858,7 @@ rows: [
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this truck, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the steering type as <b>electric power-assisted rack-and-pinion</b>. There is no steering reservoir under the hood; heavy steering or a steering warning is an electrical/EPS diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19028,19113,21258]);
-RPF_REGISTER("g|1691", [
+RPF_REGISTER("g|1692", [
 {
 partId: 'radiator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 GMC Sierra 3500HD (DEX-COOL System Verified in the 2026 Owner\'s Manual; Radiator Number HELD)',
@@ -880,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20202,20237]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',

@@ -556,7 +556,30 @@ rows: [
 companion: 'The manuals\' Engine coolant table (2019 p.492; 2022 p.516) specifies <b>SUBARU Super Coolant</b> — the blue long-life fill — at <b>9.0 US qt (8.5 L)</b> total system capacity (a drain-and-fill takes less; the manual calls the figure a guideline). Subaru\'s schedule gives the factory fill an 11-year / 137,500-mile first life; mixing in a different coolant shortens that life, so top up with Super Coolant or the same blue Subaru-spec coolant only — never the old green. <b>Not printed:</b> the gallon-jug number (SOA868V9272 in retailer data) rests on retailer/mirror evidence only and is held until a Subaru catalog page confirms it. No verified specific listing yet — grey rows.'
 }
 ], [3994,4404]);
-RPF_REGISTER("g|776", [
+RPF_REGISTER("g|752", [
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: '4Runner', engine: '4.0L', y0: 2010, y1: 2024,
+title: 'Power Steering Fluid — 2010–2024 Toyota 4Runner (4.0L; ATF DEXRON II/III)',
+oemBrand: 'Toyota spec', oemPart: 'Automatic transmission fluid DEXRON II or III',
+rows: [
+{ brand: 'Toyota spec', part: 'Power steering fluid (ATF DEXRON II or III)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota spec', part: 'Power steering fluid (ATF DEXRON II or III)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spec entry — this truck has hydraulic power steering for the whole run (no electric-steering changeover), and the steering sections of the 2013, 2015 and 2024 manuals all print the same fluid: <b>power steering fluid type — automatic transmission fluid DEXRON II or III</b>. That is ATF in the steering reservoir, not a bottle labeled \"power steering fluid\" — generic PSF is not what the book calls for. No capacity is printed in the manuals, so none is claimed. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'power-steering-fluid', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Power Steering Fluid — 1995–2004 Toyota Tacoma',
+oemBrand: 'Toyota (OEM)', oemPart: 'Automatic transmission fluid DEXRON II or III',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Automatic transmission fluid DEXRON II or III', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Automatic transmission fluid DEXRON II or III', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'No dedicated PS fluid needed — Dexron II/III ATF.',
+companion: '\'Power steering fluid type: Automatic transmission fluid DEXRON II or III\' — 2004 Tacoma Owner\'s Manual OM35814U (carmanualsonline mirror, pp.325-328, 348); 2004 manual checking section likewise \'add automatic transmission fluid DEXRON II or III\'. No verified specific listing was verified for this entry yet - grey rows.'
+}
+], [4932,33662]);
+RPF_REGISTER("g|777", [
 {
 partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Atlas', y0: 2018, y1: 2025,
 title: 'Coolant / Antifreeze — 2018–2025 Volkswagen Atlas (G12evo, VW TL 774-L, Violet — At Least 40%, Max 55%)',
@@ -579,7 +602,7 @@ url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
 companion: 'Spec entry — from the Atlas-family Owner\'s Manual coolant section (2023 manual, verified in this catalog for the Atlas): the system is factory-filled with <b>G12evo additive (TL 774-L)</b>, recognisable by its <b>violet</b> colour; the mixture must always contain <b>at least 40%</b> additive and <b>never more than 55%</b>, and top-ups are a blend of <b>distilled water and at least 40% G12evo</b>. The Cross Sport shares this cooling specification across both engines and the Gen4 car; no Cross Sport-specific coolant document stating a different fill was found. Early cars were filled in the G13 (TL 774-J) era — G12evo is VW\'s current service coolant. Never use green/universal coolant, and never judge by colour alone — the TL 774-L specification on the bottle is the ordering key. No system capacity is printed because the verified manual section gives the mixture, not a litre figure (a secondary guide\'s \'20 L\' figure was not used). The Amazon row reuses the verified G12evo premix listing already carried in this catalog for this exact part number.'
 }
 ], [5455,5836]);
-RPF_REGISTER("g|826", [
+RPF_REGISTER("g|827", [
 {
 partId: 'water-pump', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
 title: 'Water Pump — 2019–2025 Honda Passport (3.5L V6 J35Y6 — Honda 19200-RDV-J01)',
@@ -631,7 +654,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> water pump <b>19200-RDV-J01</b> (comes with its gasket), carried from this catalog\'s live 2018-2025 Odyssey entry (verified there from the Honda Dream Shop-derived 2019 Odyssey parts list and the genuine-parts timing kit listing with explicit Odyssey 2018-2023 fitment; the same pump is headlined for the SOHC Pilot / Ridgeline) and labelled carried for 2026, confirm by VIN. The pump is <b>timing-belt driven</b> and sits behind the belt — the 2026 manual\'s Maintenance Minder sub item 4 pairs the belt with \'inspect water pump\' (verified for 2026 this run), and the standard job replaces it with the belt, tensioner and idler rather than paying the labor twice. Coolant is Honda Type 2 (see that entry; 2026 change capacity 1.70 US gal including the reserve tank). No verified specific listing yet — grey rows.'
 }
 ], [6206,6610,15166,15198,18477]);
-RPF_REGISTER("g|1149", [
+RPF_REGISTER("g|1150", [
 {
 partId: 'differential-fluid', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 Chevrolet Blazer AWD (See Dealer; 150,000 Normal / 75,000 Severe)',
@@ -673,7 +696,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) Recommended Fluids table (p.324) lists the rear axle (all-wheel drive) only as <b>see your dealer</b> — no grade or capacity is printed, so none is printed here. Verified schedule context (p.320): change rear axle fluid if equipped with AWD every <b>150,000 mi normal service / 75,000 mi severe service</b>, with the power-wash warning for the axle output seals quoted on the transfer case entry. FWD cars have no rear axle to service. Grey rows are placeholders only.'
 }
 ], [12390,12421,12664,22823]);
-RPF_REGISTER("g|1213", [
+RPF_REGISTER("g|1214", [
 {
 partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Oil Drain Plug Washer \u2014 2025 Frontier (New Washer Every Change)',
@@ -725,7 +748,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no R53 owner-book page read this run states the drain-plug washer or its torque, so neither a washer number nor a torque is printed — unlike the Murano, whose 2026 book prints both (Batch 985); that car\'s washer practice is <b>not borrowed</b> across models. Treat the washer as a replace-at-service audit item and confirm its number by VIN. Grey rows are placeholders only.'
 }
 ], [13094,13260,14788,21848,21961]);
-RPF_REGISTER("g|1584", [
+RPF_REGISTER("g|1585", [
 {
 partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Chevrolet Colorado (13.3 in / 337 mm, Verified for 2026 in Chevrolet Pressroom — Rotor Number HELD)',
@@ -747,7 +770,7 @@ rows: [
 companion: 'Spec entry — <b>dimensions read for 2026, number held</b>: 2026 Canyon specification data read first-hand this run prints <b>rear brake rotor diameter 13.3 in</b> on the same 4-wheel disc / DuraLife system verified in GM order data. The rear rotor part number was not verified in a GMC catalog line this run, so it stays HELD — measure the disc coming off and confirm by VIN. The rear calipers work with the <b>electric parking brake</b> (the 2026 manual\'s Electric Parking Brake section) — use the service procedure, never force a piston back. Axle pairs. Grey rows.'
 }
 ], [19032,20291]);
-RPF_REGISTER("g|1591", [
+RPF_REGISTER("g|1592", [
 {
 partId: 'tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Tires by Size — 2026 GMC Yukon (275/60R20, 275/50R22, 285/40R24 — Verified for 2026 in GMC Pressroom Specifications)',
@@ -769,7 +792,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>275/60R20, 275/50R22 and 285/40R24</b> for the combined Yukon/Yukon XL line. <b>XL note:</b> the sheet does not split tire sizes by wheelbase, but the XL\'s longer wheelbase DOES change the turning circle (13.2 m on 20/22-in, 13.6 m on 24-in, against 12.0/12.4 m short) — a wheelbase effect, disclosed rather than hidden. The Tire and Loading Information placard on YOUR driver\'s door jamb governs size and cold pressure. Grey rows are placeholders only.'
 }
 ], [19116,21259]);
-RPF_REGISTER("g|1797", [
+RPF_REGISTER("g|1798", [
 {
 partId: 'coolant-reservoir', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Genesis GV70 (Number HELD)',
@@ -791,7 +814,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a reservoir part number for the 2026 N car. Reservoir numbers HELD by VIN; cap pressure and tank shape are read from the part on the car, never from the standard car book. Grey rows are placeholders only.'
 }
 ], [22396,22480]);
-RPF_REGISTER("g|1889", [
+RPF_REGISTER("g|1890", [
 {
 partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Mercedes-Benz EQS SUV (CR2032 3 V — CARRIED From The Live 2023–2025 Layer)',
@@ -813,7 +836,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this cell is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s \'Replacing the key battery\' section states its Requirements plainly: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, use it to open the cover, tap the old cell out, and fit the new cell with the <b>positive pole facing upwards</b>, handled with a lint-free cloth. Mercedes-Benz recommends replacement at a qualified specialist workshop, and the manual\'s danger warning is not decoration: a swallowed button cell can cause severe internal burns within two hours — keep cells away from children and get medical help immediately if one is swallowed. <b>Asymmetry trap, stated plainly:</b> this SUV\'s book names CR2032, so this entry carries it; the EQE SEDAN\'s book retrieved in its own layer never names a cell, so the sedan\'s key entry stays HELD — do not harmonise the two entries in either direction, and do not treat a family claim (\'all EQ keys take CR2032\') as a source for either car. Grey rows.'
 }
 ], [24110,24150]);
-RPF_REGISTER("g|1912", [
+RPF_REGISTER("g|1913", [
 {
 partId: 'washer-fluid', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
 title: 'Windshield Washer Fluid — 2024 BMW X7 (BMW Windshield Washer Concentrate Or Equivalent, One Tank — Minimum Fill 0.4 US gal / 2 Liters, Book pp.376-377 — Verified For 2024)',
@@ -835,7 +858,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25085,25114]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -887,7 +910,7 @@ rows: [
 companion: '<b>Held honestly:</b> a separate inverter radiator IS fitted on the 2020-2022 Hybrid forms only in this range, cooling the two-motor hybrid inverter circuit; the gasoline forms have no inverter and no such radiator; no number was verified in this build, so none is printed - whether one exists follows the powertrain fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26521,29116,29644,30282,31675]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1027,9 +1050,20 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a key fob battery IS fitted in every fob in this range; no battery size was verified first-hand in this build, so no size is printed as settled - the size printed inside the fob for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Key Fob Battery — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Key Fob Battery - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Open the remote and match the printed cell - both are cheap coin cells.',
+companion: 'Only applies to trucks WITH a remote: keyless entry was a dealer/port-installed Toyota RS3200 accessory, not standard factory equipment. Sources conflict on the cell: dealer-remote catalog lists CR2025 for FCC BAB237131-056 (PN 08191-00922); a locksmith catalog lists CR2032 for the HYQ12BBX remote. Read the cell in the actual remote - held until the fob type is known. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26688,26922,27139,27366,27576,27794,28020,28223,28431,29239,29554,30214,30435,31601]);
-RPF_REGISTER("g|2068", [
+], [26688,26922,27139,27366,27576,27794,28020,28223,28431,29239,29554,30214,30435,31601,33700]);
+RPF_REGISTER("g|2071", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Electric Parking Brake Actuator - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1221,7 +1255,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric parking brake actuator IS fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven motor or gear evidence at that corner, and the EPB service mode is used before rear pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26807,27092,27314,27523,27750,27962,28616,28942,29357,29510,29670,29895,30096,30316,30574,30721,31159,31483,31702]);
-RPF_REGISTER("g|2194", [
+RPF_REGISTER("g|2197", [
 {
 partId: 'license-plate-bracket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'License Plate Bracket - 2017-2022 Honda CR-V (HELD)',
@@ -1371,5 +1405,16 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front plate bracket splits by bumper form fitted; the bracket is matched to the front cover on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'License Plate Bracket — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Universal brackets fit the rear; front needs the bumper-correct moulded bracket to look right.',
+companion: 'Front bracket is bumper/valance dependent (2WD vs 4WD/PreRunner bumper differs, chrome vs painted); rear plate mounts at rear bumper/lamp area. Many trucks run no front bracket. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31781,32024,32133,32235,32337,32436,32541,32643,32745,32847,32946,33052,33154,33263,33371]);
+], [31781,32024,32133,32235,32337,32436,32541,32643,32745,32847,32946,33052,33154,33263,33371,33798]);

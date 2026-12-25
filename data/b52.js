@@ -975,7 +975,7 @@ rows: [
 companion: 'Spec entry — <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 or equivalent</b> front and rear (2022 manual §8-1, p.548; 1L can <b>08885-02506</b> already verified in this catalog). Capacities from the same page: <b>front (4WD) 1.6 qt (1.5 L)</b>; <b>rear with automatic transmission is model-code-split in the manual itself — 3.1 qt / 3.22 qt / 4.0 qt / 4.2 qt</b> depending on model code and whether the truck has the rear differential lock; <b>rear with manual transmission 4.0 qt (3.8 L)</b>. The model code is on your truck\'s Certification Label. <b>Never fill this rear axle from a single published number</b> — secondary sites conflict across the whole 2.8–4.2 qt range because they collapse the manual\'s split table; read your model code, or fill to the bottom of the filler hole. No verified specific listing — grey rows.'
 }
 ], [4135,4147,7305]);
-RPF_REGISTER("g|857", [
+RPF_REGISTER("g|858", [
 {
 partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
 title: 'A/C Refrigerant — 2018–2022 Honda Accord (1.5L Turbo)',
@@ -997,7 +997,7 @@ rows: [
 companion: 'Facelift US manuals directly checked 2019-2020; 2022 prints same refrigerant and charge but 2021 table was not retrieved, so no unbroken 2019-2022 claim. <b>Not the 2016-2018 R-134a system</b> and not the larger 2023+ charge. No verified specific listing yet — grey rows.'
 }
 ], [7342,9791]);
-RPF_REGISTER("g|933", [
+RPF_REGISTER("g|934", [
 {
 partId: 'lug-nuts', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
 title: 'Wheel Nuts — 2019–2024 Cadillac XT4 (140 lb-ft / 190 Nm; Thread Held)',
@@ -1029,7 +1029,7 @@ rows: [
 companion: 'GM capacities tables 2020 p.322, 2022 p.428, 2023 p.483 and 2024 GMNA 17287236 p.381: <b>Wheel Nut Torque 190 Nm, 140 lb ft</b> — high for a sedan, do not use a generic 100 lb-ft chart. Thread, seat, hex and GM nut number are not in the owner books and were not EPC-verified, so held. Grey rows are placeholders only.'
 }
 ], [9997,10128,10215]);
-RPF_REGISTER("g|977", [
+RPF_REGISTER("g|978", [
 {
 partId: 'brake-hose', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
 title: 'Brake Hoses / Lines — 2024–2025 Tesla Cybertruck (Bracket 10 Nm; Do Not Twist)',
@@ -1051,7 +1051,7 @@ rows: [
 companion: 'Guide charts pp.40-44 brake lines and hoses inspected repeatedly; p.46: proper installation, <b>chafing, cracks, deterioration and leakage</b>, replace deteriorated/damaged parts, qualified technician. Position lengths, brackets, hard lines HELD by VIN — state corner. Grey rows.'
 }
 ], [11080,12178]);
-RPF_REGISTER("g|1027", [
+RPF_REGISTER("g|1028", [
 {
 partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Silverado 3500HD 4WD (DEXRON-VI, 2.4 qt)',
@@ -1073,7 +1073,7 @@ rows: [
 companion: 'Manual p.403: transfer case (four-wheel drive) <b>DEXRON-VI Automatic Transmission Fluid</b>; p.405 <b>2.3 L / 2.4 qt</b>. P.331: level to bottom of fill-plug hole on level surface, do not overtighten; do not directly power wash output seals. TRAP: gas automatic transmission itself is DEXRON ULV p.402 — do not swap the two bottles. Grey rows.'
 }
 ], [11666,11738]);
-RPF_REGISTER("g|1083", [
+RPF_REGISTER("g|1084", [
 {
 partId: 'brake-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Ford F-150 (Specification p.292; Type HELD)',
@@ -1105,7 +1105,7 @@ rows: [
 companion: 'Ford 2026 sources read this run verify the brake system (power anti-lock discs front and rear, AdvanceTrac with RSC, side-wind stabilization, rear integrated-caliper parking brake) but print no fluid specification, so DOT grade and Ford WSS number are HELD rather than copied from 2020-2024. <b>Market trap:</b> a right-hand-drive overseas 2026 Transit book circulating online quotes a brake-fluid spec for a different market and powertrain line — it is NOT US verification and is not used here. Only new fluid from a sealed container. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12037,12326,22696]);
-RPF_REGISTER("g|1277", [
+RPF_REGISTER("g|1278", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Fuel Tank Cap — 2025 Toyota RAV4 Gas (Real Cap, Genuine Only)',
@@ -1157,7 +1157,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry, which documents a real cap on this generation (a loose cap sets the warning light) — unlike capless Toyotas, there IS a cap to buy here, but its number is held until a Toyota catalog line pins it. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13568,13601,13808,14077,17859]);
-RPF_REGISTER("g|1428", [
+RPF_REGISTER("g|1429", [
 {
 partId: 'headlight-bulb', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Headlight Bulbs — 2025 Honda Passport (Low Beam LED / High Beam HB3 60 W)',
@@ -1179,7 +1179,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications bulb table, printed p.552, and Replacing Light Bulbs, printed pp.486-488, both read first-hand: <b>headlights (low beam) LED; headlights (high beam) 60 W (HB3)</b> — the low beam is LED on every 2025 trim and is serviced as an assembly through a dealer; the high beam is the replaceable halogen bulb, and the book states the daytime running light bulbs and high beam bulbs are the same. Handle a halogen bulb by its base only. The early-run H11 halogen low beam does NOT apply to a 2025 truck. Grey rows.'
 }
 ], [15160,15193]);
-RPF_REGISTER("g|1443", [
+RPF_REGISTER("g|1444", [
 {
 partId: 'ac-refrigerant', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Volvo XC90 (Type and Charge on the Bonnet Label — No Table Figure in the Books)',
@@ -1201,7 +1201,7 @@ rows: [
 companion: '<b>Verified for 2026:</b> the 2026 mild hybrid book, printed p.406, section 15.4.4, takes the label route — <b>the label with climate system fluid information is on the underside of the bonnet and shows the refrigerant type and refrigerant quantity</b>; the book tabulates no gram figure. Disclosure: Volvo\'s US XC60 A/C pages carried in this catalog\'s live 2018-2024 entry specify <b>R1234yf</b> for US cars with the charge weight on that same bonnet decal — expect R1234yf, but the decal on the actual car is the authority for both type and weight. Pressurised, mildly flammable system — trained and certified technicians only (SAE J2845), per the book (printed p.407). Compressor oil DID stay tabulated — see the A/C compressor oil entry. Grey rows are placeholders only.'
 }
 ], [15391,21620]);
-RPF_REGISTER("g|1609", [
+RPF_REGISTER("g|1610", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF — 2026 Ram 2500 6.7L Cummins (ULSD No. 2 ASTM D-975 S15, B20 Pickup Capable, ISO 22241 DEF, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1223,7 +1223,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s own diesel sections</b>: Fuel Requirements — Diesel (p.347) require <b>Ultra Low Sulfur Highway Diesel (15 ppm max)</b>, with <b>No. 2 diesel meeting ASTM D-975 Grade S15</b> for most year-round service; biodiesel rules (pp.347-348, 351): <b>fully compatible to B5; pickup models additionally compatible to B20 meeting ASTM D-7467</b>, fuel used within six months of manufacture. DEF (p.351): <b>Mopar DEF (API Certified) or equivalent API Certified to ISO 22241</b>. Drain water from BOTH fuel filters\' separators when the Water In Fuel light stays on. Grey rows.'
 }
 ], [19525,19567]);
-RPF_REGISTER("g|1620", [
+RPF_REGISTER("g|1621", [
 {
 partId: 'key-fob-battery', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Ram 2500 (One CR2032, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1245,7 +1245,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s key fob section states <b>\'The replacement battery model is one CR2032 battery\'</b>, positive (+) side facing upward, avoiding finger contact with the new cell. Same cell as the 2025 layer — re-verified in the 2026 book itself, not assumed. Grey rows.'
 }
 ], [19542,19585]);
-RPF_REGISTER("g|1784", [
+RPF_REGISTER("g|1785", [
 {
 partId: 'rear-shock-absorber', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Chrysler Pacifica 3.6L V6 Gas (Numbers HELD — No Primary Source Verified)',
@@ -1277,7 +1277,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a rear shock number for the 2026 car. Buy by VIN; trim and wheel package (19-in. LT vs 21-in. RS) may split the tuning. A Blazer EV shock on the shared Ultium platform is <b>NEEDS CONFIRMATION</b>, never an assumption. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22185,22302,22425]);
-RPF_REGISTER("g|1921", [
+RPF_REGISTER("g|1922", [
 {
 partId: 'transmission-dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Transmission Dipstick — 2010–2015 Toyota Prius (Hybrid eCVT)',
@@ -1319,7 +1319,7 @@ rows: [
 companion: 'This transaxle has <b>no transmission dipstick</b> — fluid level is set at the overflow plug with the fluid at the specified temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
 }
 ], [25286,26641,28492,29103]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1531,7 +1531,7 @@ rows: [
 companion: '<b>Held honestly:</b> on this car the front axle drive is integral with the transmission, so its fluid is the transmission fluid of the unit fitted rather than a separate axle oil; no separate front-axle fluid is printed until the unit fitted is confirmed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26670,26871,27025,27247,27456,27685,27898,28112,28303,28538,28776,28990,29320,29483,29712,30381,30784,30977,31363,31546,31869]);
-RPF_REGISTER("g|2100", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',

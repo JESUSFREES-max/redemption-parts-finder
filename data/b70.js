@@ -130,7 +130,7 @@ rows: [
 companion: 'Spec entry — <b>DOT-4 LV</b>: the 2021 Elantra Owner\'s Manual fluids table lists brake/clutch fluid at 0.74–0.85 US qt (0.7–0.8 L) with the footnote \'Standard: SAE J1704 DOT-4 LV, ISO4925 CLASS-6 and FMVSS 116 DOT-4\', and schedules replacement every <b>48,000 miles / 48 months</b>. Top up only from a sealed container — the LV (low-viscosity) grade is what the ABS/ESC system is calibrated for; plain DOT-3 is not the spec. No verified specific listing yet — grey rows.'
 }
 ], [2878,2887]);
-RPF_REGISTER("g|1024", [
+RPF_REGISTER("g|1025", [
 {
 partId: 'fuel', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Lexus IS 500 (91 Octane or Higher Required, E15 Max)',
@@ -152,7 +152,7 @@ rows: [
 companion: 'Manual p.440 and pp.447-448: unleaded only, <b>91 (Research Octane Number 96) or higher</b>; below 91 <b>damage may occur and may void the warranty</b>, persistent heavy knocking warning. Up to <b>15% ethanol</b>, no E30/E50/E85, no leaded, methanol and MMT not recommended, Top Tier strongly recommended, ASTM D4814 minimum. Not an 87-allowed car. Grey rows.'
 }
 ], [11611,11849]);
-RPF_REGISTER("g|1063", [
+RPF_REGISTER("g|1064", [
 {
 partId: 'rear-axle-fluid', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 Lincoln Navigator (Spec HELD; 3.73 Final Drive)',
@@ -204,7 +204,7 @@ rows: [
 companion: 'Solid rear axle on leaf springs with gas-pressurized shocks (Ford 2026). The 2026 specifications towing table verifies the ratios: <b>PFDi 3.73 and 4.10, EcoBoost 3.73</b>, with cargo ratings to 6,400 lb PFDi and 6,900 lb EcoBoost RWD in the tables read, and 350HD DRW separated. Limited-slip, GVWR and dual-rear-wheel splits make one capacity unsafe; viscosity, friction-modifier need and quarts HELD. The live entries show this fluid and its capacity changed inside 2020-2024, so no earlier figure is stretched. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [11909,12036,12327,21516,22697]);
-RPF_REGISTER("g|1090", [
+RPF_REGISTER("g|1091", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Silverado 1500 (2.7L Turbo, Set of 4, Gap 0.65-0.75 mm)',
@@ -346,7 +346,7 @@ rows: [
 companion: '<b>Held honestly, as in the live 2024-2025 layer:</b> no Hyundai source and no NGK catalog fitment naming the SX2 2.0L car was verified for 2026 this run, so no plug number is printed. The job quantity is a <b>set of 4</b>. Do NOT borrow the 1.6T\'s plug (own entry) or the first-generation Kona 2.0L\'s plug — neither is verified for the Smartstream G2.0 Atkinson. Read the number off the plugs coming out of the car, or confirm by VIN with a Hyundai dealer, before ordering. Grey rows are placeholders only.'
 }
 ], [12058,12204,12230,12347,12378,12439,12589,12590,12652,12711,12874,20447,20488,20702]);
-RPF_REGISTER("g|1132", [
+RPF_REGISTER("g|1133", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2025, y1: 2025,
 title: 'Power Steering Fluid — 2025 Chevrolet Trailblazer (Electric Steering — No Fluid)',
@@ -368,7 +368,7 @@ rows: [
 companion: 'Manual p.184: <b>electric power steering, does not have power steering fluid, regular maintenance not required</b>. Assist may reduce held at full lock with force. Any fluid/pump listing wrong for this car; rack/motor by VIN HELD. Grey placeholder rows so answer is findable.'
 }
 ], [12286,12614]);
-RPF_REGISTER("g|1150", [
+RPF_REGISTER("g|1151", [
 {
 partId: 'headlight-assembly', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Headlamp / LED Lighting — 2025 Chevrolet Blazer (Several LED Lamps, Dealer Replacement)',
@@ -420,7 +420,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s lighting service text states <b>this vehicle is equipped with LED light sources for all exterior lights</b> — lamp assemblies do not contain serviceable bulbs, so there is <b>no bulb type, wattage or trade number to buy</b> for this truck; a failed lamp is an assembly/driver diagnosis. Assembly numbers by side, trim and VIN are HELD (no 2026 GM catalog line read this run). <b>Twin trap:</b> Tahoe lamp interchange is <b>NEEDS CONFIRMATION</b>, never assumed from the shared book. Grey rows mark honest absence.'
 }
 ], [12402,12644,12675,12700,19302]);
-RPF_REGISTER("g|1215", [
+RPF_REGISTER("g|1216", [
 {
 partId: 'fuel-filler-cap', make: 'Nissan', model: 'Frontier', y0: 2025, y1: 2025,
 title: 'Fuel Filler Cap \u2014 2025 Frontier (Real Cap, Not Capless)',
@@ -472,7 +472,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> this truck has a <b>real threaded fuel-filler cap</b> — counterclockwise off, clockwise until it clicks, with a loose-cap warning if it is left loose — carried from this catalog\'s live 2025 Frontier entry (2025 book p.210) and labelled carried for 2026; the 2026 fuel pages read this run still reference the fuel filler door (the E-85 label lives on it), consistent with a capped filler, but the cap procedure page itself was not re-read for 2026. Do NOT sell a capless funnel for this truck. Cap number and tether HELD. Grey rows.'
 }
 ], [13097,13234,13263,13399,18847]);
-RPF_REGISTER("g|1396", [
+RPF_REGISTER("g|1397", [
 {
 partId: 'tpms-sensor', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'TPMS — 2025 Mercedes-Benz GLC (Sensor Detail Not Printed) — HELD',
@@ -534,7 +534,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Porsche primary source read this run prints a 2026 TPMS sensor number or frequency, so neither is printed. Confirm the sensor by VIN, match the sensor coming out of the wheel, and relearn after fitting. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [14712,15872,22989,23033,23079,23124]);
-RPF_REGISTER("g|1412", [
+RPF_REGISTER("g|1413", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Lexus GX 550 (SAE 0W-20, ILSAC GF-6A, 7.7 qt With Filter)',
@@ -556,7 +556,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM0C087U, Lubrication system, printed p.697, read first-hand this run): <b>oil capacity 7.7 qt. (7.3 L) with filter / 7.4 qt. (7.0 L) without; oil grade ILSAC GF-6A multigrade; recommended viscosity SAE 0W-20</b>. SAE 0W-20 is the best choice for fuel economy and cold starting; if it is not available, SAE 5W-20 may be used but <b>must be replaced with SAE 0W-20 at the next oil change</b>. <b>Trap: do not borrow a Tundra oil figure — this is the Sequoia manual\'s own table for the hybrid V35A-FTS.</b> Grey rows.'
 }
 ], [15070,19857]);
-RPF_REGISTER("g|1515", [
+RPF_REGISTER("g|1516", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
 title: 'Headlamps — 2025 Subaru Forester (LED, No Serviceable Headlight Bulb — Verified in the 2025 Bulb Chart)',
@@ -578,7 +578,7 @@ rows: [
 companion: 'US 2025 A5 equipment data read this run lists <b>LED headlights</b> as standard (Premium Plus/Prestige add LED Headlights Plus with digital daytime-running-light signatures) — there is no replaceable halogen/xenon bulb to order, and no bulb code is published. A failed lamp is a dealer/VIN assembly matter (see the headlight-assembly entry). Do not order an H7/H11-style bulb for this car. Grey rows.'
 }
 ], [16387,16436]);
-RPF_REGISTER("g|1577", [
+RPF_REGISTER("g|1578", [
 {
 partId: 'washer-fluid', make: 'Nissan', model: 'Pathfinder', motor: 'Gas', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Windshield Washer Fluid — 2026 Nissan Pathfinder (Reservoir 4.8 L / 1-1/4 gal — CHANGED for 2026, Verified in the 2026 Owner Manual)',
@@ -600,7 +600,7 @@ rows: [
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.558: <b>Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze fluid or equivalent</b>, reservoir capacity (approximate) <b>4.8 L (1-1/4 US gal)</b>. Grey rows.'
 }
 ], [18336,21870]);
-RPF_REGISTER("g|1626", [
+RPF_REGISTER("g|1627", [
 // Batch 931: Chevrolet Silverado 2500HD 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
@@ -624,7 +624,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) rates the <b>6.6L V8 gas engine at 401 horsepower and 464 lb-ft of torque</b>, paired with the <b>10-speed Allison automatic transmission</b>. The genuine 2026 Owner\'s Manual (86595931 C, GMNA-19457873, read first-hand this run) identifies the engine in its Engine Specifications table (p.373) as <b>6.6L V8 (L8T), VIN code 7</b> (eighth VIN character), with a preset spark plug gap of 0.95-1.10 mm. <b>3500HD capability, from the same Chevrolet 2026 source — never borrow the 2500HD\'s lower maxima:</b> max available payload <b>7,329 lb</b> (the gas Regular Cab chassis cab tops the range; Crew Cab tops at 6,777 lb), max GVWR <b>14,000 lb</b>, max available GCWR <b>40,000 lb</b>. The 3500HD is the HD truck offered with <b>dual rear wheels and as a chassis cab</b> — both get their own entries below. <b>Two engines only for 2026</b> — this L8T gas V8 and the Duramax diesel (own entry). <b>Trap:</b> same 6.6L displacement as the diesel, a completely different engine; and no Silverado 1500 figure is used anywhere in this batch. Grey rows.'
 }
 ], [19604,19772]);
-RPF_REGISTER("g|1846", [
+RPF_REGISTER("g|1847", [
 {
 partId: 'fuel-tank', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Mercedes-Benz E-Class (2026 Capacity HELD — See Companion; Tank Number HELD)',
@@ -646,7 +646,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) tank tables print All models (not plug-in hybrid) at 16.4 gal, the GLC 350 e at 12.9 gal, and an AMG table naming only the <b>Mercedes-AMG GLC 53 4MATIC+ at 16.4 gal, reserve 1.8 gal</b> — <b>no GLC 63 S E PERFORMANCE tank figure is printed in the 2026 book</b>, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer reports the 2025 book\'s AMG E PERFORMANCE table at <b>17.2 gal (65.0 liters), reserve 2.6 gal (10.0 liters)</b> — labelled carried; do not plan range or order tank hardware off it without confirming by VIN. Part numbers HELD. Grey rows.'
 }
 ], [22986,23063]);
-RPF_REGISTER("g|2212", [
+RPF_REGISTER("g|2215", [
 {
 partId: 'key-fob-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Key Fob Cover / Case - 2017-2022 Honda CR-V (HELD)',

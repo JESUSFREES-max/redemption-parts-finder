@@ -610,7 +610,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual Specifications page (Honda Tech Info, read first-hand this run) prints <b>refrigerant type HFO-1234yf (R-1234yf), charge quantity 15.3-17.1 oz (435-485 g)</b>, with lubricant ND-OIL14 (POE) — see the ac-compressor-oil entry. <b>Traps:</b> the 13.9-15.7 oz charge circulating online is the OLD generation\'s figure, and R-134a fittings and oil do NOT belong in this system. A/C charging is weighed, licensed work — this entry is the spec, not a DIY kit. Grey rows.'
 }
 ], [4562,4685,18947]);
-RPF_REGISTER("g|810", [
+RPF_REGISTER("g|811", [
 {
 partId: 'coolant-antifreeze', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2022, y1: 2022,
 title: 'Coolant / Antifreeze — 2022 Ford Maverick (2.0L EcoBoost — Motorcraft Yellow VC-13DL-G, 9.2 / 8.7 qt)',
@@ -702,7 +702,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 itself</b> in Ford\'s 2026 Technical Specifications: <b>2.3L — 10.5 qt (9.9 L) with automatic transmission, 10.0 qt (9.5 L) with manual; 2.7L and 3.0L Raptor — 12.4 qt (11.7 L)</b> — identical to the live 2025 entry\'s figures. The product itself, <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b> (spec WSS-M97B57-A2, 50/50 prediluted — do not add water), is carried from the live Bronco coolant entries, where the owner manuals print it; the 2026 sheet prints capacities, not the bottle number, so that part is a stated carry. This is Ford\'s YELLOW coolant — do not mix with the older orange or green. Capacities are total system figures; a drain-and-fill takes less. No verified specific listing yet — grey rows.'
 }
 ], [5994,5995,5996,6096,6097,6098,6099,6230,16461]);
-RPF_REGISTER("g|823", [
+RPF_REGISTER("g|824", [
 {
 partId: 'fuel', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
 title: 'Fuel — 2019–2025 Honda Passport (Unleaded 87 Octane or Higher — 19.5 US gal Tank)',
@@ -744,7 +744,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.552, read first-hand: <b>fuel type unleaded gasoline, pump octane number 87 or higher; fuel tank capacity 19.5 US gal (73.8 L)</b>. The filler is capless — there is no gas cap to buy (the capless unit itself is the batch 718 fuel-filler-cap entry at this same 2025 scope). <b>Trap:</b> the first-generation Ridgeline\'s 22 gal tank belongs to a different truck. Grey rows.'
 }
 ], [6200,8137,15152,15184]);
-RPF_REGISTER("g|835", [
+RPF_REGISTER("g|836", [
 {
 partId: 'ac-refrigerant', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Toyota 4Runner (2.4L Turbo / Hybrid — Type + Charge HELD, Hood Label Governs)',
@@ -966,7 +966,7 @@ rows: [
 companion: '<b>Held honestly on the capacity:</b> no Lexus manual or primary source stating a washer reservoir capacity for the RX 350 was verified in any year — this entry is new to the RX 350 in this catalog — so no capacity is printed. Use an appropriate non-abrasive windshield washer fluid, fill to the neck and stop, and never run the pump dry. Generic capacity sites print RX washer numbers with no manual citation — not verification. Grey rows are placeholders only.'
 }
 ], [6389,21137,21138,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150,21151,21152,21153,21154,21155,21156,21157]);
-RPF_REGISTER("g|1020", [
+RPF_REGISTER("g|1021", [
 {
 partId: 'fuel-filler-cap', make: 'Lexus', model: 'RX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel Filler Cap — 2025 Lexus RX 350h (Screw Cap, Click; Pressurized Tank)',
@@ -988,7 +988,7 @@ rows: [
 companion: 'Owner manual contents p.163: <b>opening the fuel tank cap p.205</b> — this car is documented with a cap section, not sold as capless. Guide p.48: fuel tank cap gasket visually inspect for <b>cracks, deterioration and damage</b>, replace if necessary; charts inspect cap gasket with fuel system. Cap/gasket numbers and tether HELD; no universal cap claim. Grey rows.'
 }
 ], [11587,12186]);
-RPF_REGISTER("g|1036", [
+RPF_REGISTER("g|1037", [
 {
 partId: 'engine-oil', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Engine Oil — 2024 Ford F-350 (Gas 5W-30 8.0 qt; Diesel 10W-30 WSS-M2C171-F1 15.0 qt)',
@@ -1010,7 +1010,7 @@ rows: [
 companion: 'Manual engine-oil sections pp.526-531, variant All for each stated engine: 6.8L and 7.3L gas each <b>8.0 qt (7.57 L) with filter, SAE 5W-30 WSS-M2C961-A1</b> XO-5W30-Q1SP/Q1FS, 0W-30 WSS-M2C963-A1 extreme cold only. 6.7L diesel <b>15.0 qt (14.2 L), SAE 10W-30 WSS-M2C171-F1</b> XO-10W30-QSDF; 5W-40 severe duty/B20, 15W-40 B20 alternative, 0W-40 extreme cold, all F1. No supplemental additives. Grey rows.'
 }
 ], [11705,11753]);
-RPF_REGISTER("g|1060", [
+RPF_REGISTER("g|1061", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lincoln Navigator (Set of 6; Number and Gap HELD)',
@@ -1072,7 +1072,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry covers the 2021-2022 gap in this car\'s spark plug coverage: the 2017-2020 1.5L turbo plug is verified and stocked on its own entry, but no primary Honda source read in this build confirms the plug number carries unchanged into 2021-2022, so no number is printed here rather than extending the earlier entry by assumption. Confirm by VIN before ordering - a turbo direct-injection plug is heat-range and gap specific, and the wrong plug costs an engine, not a re-order. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11900,27817,27996,29375,30341,31939]);
-RPF_REGISTER("g|1317", [
+RPF_REGISTER("g|1318", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Toyota Corolla CVT (Serviceability Not Printed)',
@@ -1094,7 +1094,7 @@ rows: [
 companion: 'The 2025 book covers CVT fluid at pp.511 and 454 and inspects CVT fluid in the schedule (pp.495-507) but <b>names no owner-serviceable CVT filter, strainer, pan or gasket</b> — internal and external filter serviceability is <b>NEEDS CONFIRMATION</b> from Nissan service information before any filter kit is sold for this car. Do not confuse this with the in-tank fuel filter, which the book calls maintenance-free at p.492. Grey rows.'
 }
 ], [13800,14136]);
-RPF_REGISTER("g|1368", [
+RPF_REGISTER("g|1369", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant Reservoir — 2025 Toyota Highlander 2.4L Turbo (FULL / LOW Lines)',
@@ -1196,7 +1196,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14375,14461,14494,14527,14582,14654,14822,17627,22196,25680]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Adjuster Magnet Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

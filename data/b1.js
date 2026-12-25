@@ -247,7 +247,7 @@ rows: [
 companion: 'There is <b>no standalone thermostat to order for this engine</b>: on the A25A-FKS the thermostat function lives in the <b>water inlet housing serviced as one assembly with the electric water pump under PNC 16032</b> — the design verified in this catalog for this same engine in the RAV4 (AISIN WPT-207 / OEM family 16032-25010 and successors). The NX-specific housing suffix was not separately pinned, so the design is headlined rather than a guessed suffix. Listings selling a loose wax thermostat for this car should be treated with suspicion; a temperature-control fault is diagnosed at the pump/housing assembly and its control circuit. Grey rows are placeholders for the housing assembly only.'
 }
 ], [4340,5546,5793]);
-RPF_REGISTER("g|1044", [
+RPF_REGISTER("g|1045", [
 {
 partId: 'power-steering-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Power Steering Fluid — 2024 Ford F-350 (Hydraulic, MERCON LV XT-10-QLVC)',
@@ -269,7 +269,7 @@ rows: [
 companion: 'Manual Hydraulic Power Steering section, variant All fill as required: <b>MERCON LV WSS-M2C938-A, XT-10-QLVC</b>. Same LV as transfer case, NOT transmission ULV and not generic power-steering fluid by assumption. Pump/gear/hoses HELD. Grey rows.'
 }
 ], [11715,11763]);
-RPF_REGISTER("g|1059", [
+RPF_REGISTER("g|1060", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 Toyota Tundra Gas (Sizes HELD; No DIY Blade Line)',
@@ -291,7 +291,7 @@ rows: [
 companion: 'Guide charts pp.40-44: wiper blades <b>I at every 5,000-mile column</b>; p.49 no cracking, splitting, wear, contamination or deformation, clear windshield without streaking or skipping. Manual contents p.163 wipers and washer p.200. Lengths, connector, beam vs conventional HELD. Grey rows.'
 }
 ], [11896,12194]);
-RPF_REGISTER("g|1155", [
+RPF_REGISTER("g|1156", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Cadillac CT5 (Three Engines — Numbers HELD by VIN)',
@@ -313,7 +313,7 @@ rows: [
 companion: 'Book requires oil <b>and filter</b> together, with-filter capacities p.379, but <b>2025 book prints no replacement-part numbers at all</b> (no PF numbers in text). HELD for GM catalog by VIN: LSY K / L3B L / LF4 P not assumed shared, 2020-2024 PF66/PF63 catalog entries not carried forward on habit — interchange <b>NEEDS CONFIRMATION</b>. Drain-plug seal audit owed. Grey rows.'
 }
 ], [12438,12588]);
-RPF_REGISTER("g|1403", [
+RPF_REGISTER("g|1404", [
 {
 partId: 'belt-tensioner', make: 'Nissan', model: 'Armada', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Drive Belt Auto Tensioner — 2025 Nissan Armada 3.5L — HELD',
@@ -335,7 +335,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tensioner number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. A weak tensioner takes the new belt with it: check bearing play and tensioner travel whenever the belt is off, and confirm the part by VIN. Grey rows are placeholders only.'
 }
 ], [14808,17195]);
-RPF_REGISTER("g|1888", [
+RPF_REGISTER("g|1889", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheel Bolts / Lug Torque — 2026 Mercedes-Benz EQE Sedan (150 Nm / 111 lb-ft, After 80 Nm First Pass — CARRIED From The Live 2023–2025 Layer)',
@@ -357,7 +357,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
 ], [24105,24153]);
-RPF_REGISTER("g|1970", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'thermostat-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Thermostat O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -610,7 +610,7 @@ rows: [
 companion: '<b>Held honestly:</b> a thermostat O-ring/housing seal IS fitted on engines in this range at the thermostat housing joint; no seal number was verified in this build, so none is printed - a disturbed thermostat seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26017,26143,26408,26600,26792,27009,27231,27539,27670,27884,28096,28288,28523,28726,28924,29132,29343,29755,30081,30301,30529,30909,31123,31257,31468]);
-RPF_REGISTER("g|2237", [
+RPF_REGISTER("g|2243", [
 {
 partId: 'water-pump-union', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Water Pump Union Pipe - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',

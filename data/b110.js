@@ -385,7 +385,7 @@ rows: [
 companion: 'Maker-catalog entry — NiBK\'s <b>RN2351</b> verifies the Passport\'s rear disc: <b>solid, 330 mm x 11 mm</b> (min 9 mm) with a 210 mm drum-in-hat parking brake, Honda cross <b>42510-TG7-A00</b>, shared with the Pilot and Ridgeline (Passport applications 2019–2025 in NiBK\'s table). <b>Traps:</b> 42510-TK8-A01 is the previous Pilot generation\'s disc and 42510-THR-A00 is the 2018+ Odyssey\'s — neither fits. <b>Held:</b> the Brembo rear number (retailer listings only — not confirmed on Brembo\'s catalog, so no Brembo row). Priced each — replaced in pairs. No verified specific listing yet — grey rows.'
 }
 ], [3860,3869]);
-RPF_REGISTER("g|799", [
+RPF_REGISTER("g|800", [
 {
 partId: 'lug-nuts', make: 'Infiniti', model: 'QX60', y0: 2022, y1: 2025,
 title: 'Wheel Nut Torque — 2022–2025 Infiniti QX60 (83 ft-lb / 113 Nm)',
@@ -417,7 +417,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>83 ft-lb (113 N·m)</b>, carried from this catalog\'s live 2022–2025 Pathfinder entry (identical in the 2022 and 2025 manuals there, re-tighten after 621 mi / 1,000 km) — labelled carried for 2026; the 2026 technical pages read this run do not re-print the torque, and a 2026-manual FAQ summary quoting the same 83 ft-lb is a secondary source, not the basis here. Tighten in the star sequence. Nut number/thread HELD. Grey rows.'
 }
 ], [5956,6139,18347]);
-RPF_REGISTER("g|804", [
+RPF_REGISTER("g|805", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2024, y1: 2025,
 title: 'Coolant / Antifreeze — 2024–2025 Subaru Impreza (GU, 2.0L — SUBARU Super Coolant, 8.4 US qt)',
@@ -449,7 +449,7 @@ rows: [
 companion: 'The 2024 Crosstrek owner\'s manual (Engine Coolant table, p.507) specifies <b>SUBARU SUPER COOLANT</b> — capacity <b>8.4 US qt (7.9 L) for 2.0L models, 8.9 US qt (8.4 L) for 2.5L models</b>, which is why this entry carries both figures. Bottle <b>SOA868V9270</b> is the 1-gallon 50/50 Super Coolant in Subaru Service Bulletin 01-167-08R\'s Engine Coolants table. <b>Trap:</b> the GK capacities (8.0 MT / 8.2 CVT 2.0L / 8.8 qt 2.5L) do not carry over, and a claimed SOA868V9272 successor formula is retailer-only. No verified specific listing yet — grey rows.'
 }
 ], [5978,5979,6924]);
-RPF_REGISTER("g|898", [
+RPF_REGISTER("g|899", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2024,
 title: 'Engine Oil — 2022–2024 Kia Carnival 3.5L V6 (Full Synthetic 0W-20 — 6.13 qt / 5.8 L)',
@@ -491,7 +491,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> drain and refill <b>6.13 US qt (5.8 L)</b> of <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> is carried from this catalog’s live 2023–2025 Sportage entry, sourced there from the NQ5 owner’s manual Recommended Lubricants table — the 2026 US gas book’s lubricants page was not paged directly this run, so the figure is labelled carried, not 2026-book-verified; the same 5.8 L / 0W-20 figure appears in Kia’s NQ5 webhelp lubricants table read this run. Schedule pattern (verified for the 2026 hybrid book and carried for gas): oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe. Never add oil additives. No verified specific listing yet — grey rows.'
 }
 ], [9008,16938,16979,17021]);
-RPF_REGISTER("g|1142", [
+RPF_REGISTER("g|1143", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Buick Envision (Pair, J-Hook Latch; Lengths HELD)',
@@ -603,7 +603,7 @@ rows: [
 companion: 'Disclosure: the connector detail here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual p.241: type and length from the dealer; <b>release button on top</b>, pull the blade out of the arm end, slide the connector in until the button clicks — not an assumed J-hook), the arms and cowl carry over, and no 2026 page read this run prints a wiper length or a change — carried, not re-verified for 2026. No lengths are carried from the 2020-2024 GM wiper entry (42709497 / 42709499 / 42709516). Job quantity is the front <b>pair</b>. Grey rows.'
 }
 ], [12369,12400,12430,12673,12699,12731,12760,12800,12892,20513,20650]);
-RPF_REGISTER("g|1266", [
+RPF_REGISTER("g|1267", [
 {
 partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Brake Calipers — 2025 Nissan Rogue (By Corner, EPB Rear)',
@@ -805,7 +805,7 @@ rows: [
 companion: '<b>Held honestly:</b> no caliper part number for any corner of the 2025 Yukon was verified in a primary source read first-hand this run, and no rotor diameter or thickness is printed here — the live 2025 front/rear brake-rotor entries record that the 2025 book prints no rotor size, and the rotor sizes in the live 2026 layer come from GMC Pressroom 2026 specifications, so they are NOT carried into this 2025 entry. <b>VERIFIED for 2025:</b> the live 2025 brake-fluid entry, from this same book, settles the bleed fluid — <b>GM approved DOT 4 brake fluid only</b> — and the genuine 2025 Owner Manual (GMNA-17942154, p.411), read first-hand this run, gives <b>wheel nut torque 140 lb ft</b>; the live 2025 rear-rotor entry records the rear calipers working with the <b>electric parking brake</b> (book pp.215, 336). Confirm by corner and VIN. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same caliper numbers on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13511,13718,13755,13817,13886,13921,13955,13988,14012,14057,14143,14178,17944,18808,20603,20847,20891,20930,25584,25638]);
-RPF_REGISTER("g|1297", [
+RPF_REGISTER("g|1298", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Hyundai Tucson 2.5L Gas (ISG Charging)',
@@ -917,7 +917,7 @@ rows: [
 companion: '<b>Held honestly:</b> no alternator part number or output rating naming the 2025 Expedition was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual prints no alternator output or number, so neither is printed; output can split by option content, so never order by engine size alone. <b>VERIFIED for 2025 context:</b> the 2025 book\'s Motorcraft Parts table (p.416), read first-hand this run, prints the battery line only as <b>\'See your dealer for the most current part number\'</b> with a footnote requiring the battery management system to be configured to match a replacement battery (the live 2025 car-battery-12v entry carries that hold) — so rule out the 12-volt battery and its BMS configuration first, then confirm alternator rating and number by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same alternator on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13703,13737,13804,14173,20832,20978,21320,22024,25566,25627,25662]);
-RPF_REGISTER("g|1489", [
+RPF_REGISTER("g|1490", [
 {
 partId: 'transfer-case-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Land Rover Defender (Twin-Speed Transfer Box — Specification HELD)',

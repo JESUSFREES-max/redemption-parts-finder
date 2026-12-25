@@ -280,7 +280,7 @@ rows: [
 companion: 'Spec entry — the manuals\' Brake Fluid Specification pages (2022 manual p.347 in its Capacities and Specifications; the same specification section runs through the 2023 and 2024 books) specify <b>Motorcraft DOT 4 LV High Performance Brake Fluid, PM-20, meeting WSS-M6C65-A2 (ISO 4925 Class 6)</b>, quantity <b>fill as required</b> between MIN and MAX on the reservoir (existing unscoped catalog entry). This is the low-viscosity DOT 4 — plain DOT 3 or regular DOT 4 is not the printed spec, and DOT 5 silicone never goes in. Ford\'s schedule calls for a brake fluid change every 3 years regardless of mileage. Keep fluid clean and dry; contamination can damage the system. No verified specific listing — grey rows.'
 }
 ], [4370,7459,7619]);
-RPF_REGISTER("g|758", [
+RPF_REGISTER("g|759", [
 {
 partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Colorado', y0: 2023, y1: 2025,
 title: 'Transfer Case Fluid — 2023–2025 Chevrolet Colorado 4WD (DEXRON-VI, 1.6 qt)',
@@ -322,7 +322,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Owner\'s Manual specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case (Recommended Fluids, p.317) at <b>1.5 L / 1.6 qt</b> (Capacities, p.320), changed at <b>100,000 mi in Normal service and 50,000 mi in Severe service</b>. Applies to 4WD trucks only — WT, Custom and LT are 2WD-standard with 4WD available; Trail Boss, Z71 and ZR2 are 4WD-only (Chevrolet.com 2026), and the off-road trims carry a 2-speed transfer case. <b>Trap:</b> the transfer case takes DEXRON-VI while the TRANSMISSION takes DEXRON-HP — same shelf, different bottles, not interchangeable. Do not power-wash the transfer case or axle output seals (the manual\'s own warning). Grey rows.'
 }
 ], [5154,8342,8362,19043]);
-RPF_REGISTER("g|773", [
+RPF_REGISTER("g|774", [
 {
 partId: 'transmission-fluid', make: 'Audi', model: 'Q5', engine: '3.0L V6 Turbo (SQ5)', y0: 2018, y1: 2025,
 title: 'Transmission Fluid — 2018–2025 Audi SQ5 (8-Speed Tiptronic ZF 8HP — G 060 162 / ZF Lifeguard 8)',
@@ -358,7 +358,7 @@ rows: [
 companion: 'Every US 2025 Q8-family car — V6 and both V8s — runs the <b>ZF 8-speed Tiptronic torque-converter automatic</b> (8HP family); there is no S tronic in this family. Disclosure: the fluid number is carried from this catalog\'s verification for that same ZF 8HP gearbox in the live SQ5 entry — <b>G 060 162, ZF Lifeguard 8</b> — and is stated here as the gearbox-family fluid, to be confirmed by VIN before a service is sold. <b>Disclosure kept from the live entry:</b> Audi\'s own schedule lists <b>no fluid change</b> for this gearbox, while ZF — the box\'s maker — recommends service on high-mileage / hard-use cars; both positions are stated rather than resolved. Never substitute dual-clutch (S tronic) fluid or generic ATF. Grey rows.'
 }
 ], [5417,15600,15751]);
-RPF_REGISTER("g|1310", [
+RPF_REGISTER("g|1311", [
 {
 partId: 'brake-booster', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Brake Booster / EBB — 2025 Honda Pilot (Design Needs Confirmation)',
@@ -380,7 +380,7 @@ rows: [
 companion: 'Braking pp.615-620: ABS/EBD p.620, brake hold p.617; fuse table p.750 lists <b>ABS/VSA MTR 40 A and ABS/VSA FSR 40 A</b>. The book never diagrams the booster, so booster type and master-cylinder integration are <b>NEEDS CONFIRMATION</b> from Honda service information before selling any booster. DOT 3 fluid p.763 (live brake-fluid entry). Grey rows. Grey rows.'
 }
 ], [13767,13990]);
-RPF_REGISTER("g|1356", [
+RPF_REGISTER("g|1357", [
 {
 partId: 'fog-light', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Fog Lamp Assembly — 2025 GMC Yukon (LED, If Equipped)',
@@ -402,7 +402,7 @@ rows: [
 companion: 'Manual p.414: <b>front fog lights (if equipped)</b> are on the list of lights to be replaced by a Toyota dealer — there is no owner fog bulb in the p.479 table and no wattage printed. Do not sell a fog bulb for this year. Lamp, bezel and switch splits by trim HELD by VIN. Grey rows.'
 }
 ], [14321,14397]);
-RPF_REGISTER("g|1514", [
+RPF_REGISTER("g|1515", [
 {
 partId: 'headlight-bulb', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
 title: 'Headlamps — 2025 Toyota GR86 (LED Assemblies, No Bulb Swap — Verified Bulb Table in the 2025 Book)',
@@ -444,7 +444,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2026 manual Light bulbs table (p.389): the only serviceable exterior bulb listed is the <b>back-up light, W16W 16W wedge base</b> — there is NO headlight bulb in the table because the headlamps are LED assemblies. Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN and trim (Premium and Yuzu cars add adaptive front lighting). Grey rows.'
 }
 ], [16367,16407,16483,16757]);
-RPF_REGISTER("g|1554", [
+RPF_REGISTER("g|1555", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Silverado 1500 (EPB Verified for 2026; Actuator Number HELD)',
@@ -496,7 +496,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 parking-brake actuator number; the existing catalog entry is scoped to <b>2025</b> only. Rear brake work on this car starts with the parking-brake service procedure for the actual car, never with force. Numbers HELD by VIN. Grey rows.'
 }
 ], [17518,22423,22503,22543,22583]);
-RPF_REGISTER("g|1569", [
+RPF_REGISTER("g|1570", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'TPMS — 2026 Honda Accord (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
@@ -518,7 +518,7 @@ rows: [
 companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
 }
 ], [17821,17977]);
-RPF_REGISTER("g|1823", [
+RPF_REGISTER("g|1824", [
 {
 partId: 'serpentine-belt', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Serpentine / Auxiliary Belt — 2026 Volvo XC40 B4 / B5 — HELD (No 2026 Belt Data Primary-Verified)',
@@ -560,7 +560,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt number is printed for the 2026 LGX in any source read this run. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints a <b>separate Engine Drive Belt Routing diagram for the 3.6L V6 Engine (LGX)</b> — the V6 routing is its own diagram and is never copied from the 2.0L page. Confirm by VIN, compare rib count and length against the belt removed, and inspect the tensioner. Grey rows are placeholders only.'
 }
 ], [22757,22793,22833,22834]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'oil-pan-sealant', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Oil Pan Sealant (Spec) - 2016-2021 Honda Civic (HELD)',
@@ -582,7 +582,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the sealant specification only: the oil pan and timing cover on this engine family are sealed with the Toyota-specified formed-in-place gasket sealant - no sealant product number is printed in this build because none was verified in a primary Toyota source read here; the service information for the actual engine is the referee, including bead size and assembly time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29854,30054]);
-RPF_REGISTER("g|2227", [
+RPF_REGISTER("g|2232", [
 {
 partId: 'tailgate', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Tailgate (Truck) - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
