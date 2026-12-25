@@ -630,8 +630,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the sunroof motor splits by the sunroof form fitted; a dead sunroof is the switch, the motor and the track/cables proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Sunroof Motor - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the sunroof motor fits only sunroof-equipped vans and splits by the roof form fitted; a dead roof is the fuse, the switch and the motor proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128]);
+], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128,33237]);
 RPF_REGISTER("g|2204", [
 // Batch1932 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
@@ -764,5 +774,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> floor mats are an accessory fit matched to the coupe floor form and the driver-side retention form; mats are worthwhile only as a quality set that stays put, never a loose universal mat under the pedals. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Floor Mats - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> floor mats are a worthwhile accessory only in a quality form matched to this van\'s floor - including the Stow \'n Go wells; no no-name mat set is recommended here, and the mat form is verified before any row goes live. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164]);
+], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164,33273]);

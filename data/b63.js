@@ -814,8 +814,18 @@ rows: [
 { brand: 'GM (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> mirror glass splits by side and by heated vs plain form; a glass is matched to the mirror fitted, never by outline alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Side Mirror Glass - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> mirror glass splits by side and by heated form fitted; the glass alone replaces when the housing and motor still work. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125]);
+], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125,33234]);
 RPF_REGISTER("g|2208", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -916,5 +926,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a portable jump starter is an accessory - the worthwhile form is a quality lithium pack rated for a V6 gasoline engine, kept charged; it lives in the trunk, not as a battery replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Portable Jump Starter - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a portable jump starter is a worthwhile accessory only from a quality brand with honest cranking ratings sized for this V6; the unit is verified before any row goes live. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31795,32249,32351,32555,32657,32759,32861,32963,33066,33168]);
+], [31795,32249,32351,32555,32657,32759,32861,32963,33066,33168,33277]);

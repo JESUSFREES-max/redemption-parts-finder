@@ -842,5 +842,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> airbag modules are matched exactly to the system fitted and are never swapped on a guess; airbag work follows the factory disarm procedure before any part is touched. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Airbag Module - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the airbag control module is a safety part matched by VIN only - a deployed or flooded module is never reset by guesswork; the module form fitted is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31771,32011,32123,32225,32327,32426,32531,32633,32735,32837,32936,33042,33144]);
+], [31771,32011,32123,32225,32327,32426,32531,32633,32735,32837,32936,33042,33144,33253]);

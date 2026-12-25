@@ -1169,5 +1169,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat covers are an accessory fit matched to the seat form and the side-airbag form fitted - a cover that blocks a seat airbag is never fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Seat Covers - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat covers must be airbag-compatible with the seat-mounted airbags on this van - a cover that blocks a seat airbag is never recommended; the cover form is verified before any row goes live. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31792,32035,32144,32246,32348,32552,32654,32756,32858,32960,33063,33165]);
+], [31792,32035,32144,32246,32348,32552,32654,32756,32858,32960,33063,33165,33274]);

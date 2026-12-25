@@ -110,13 +110,15 @@ partId: 'front-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius', m
 title: 'Front Brake Pads — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '04465-47070',
 rows: [
+{ brand: 'Akebono', part: 'ACT1184A (front axle set of 4) - PartsGeek 123336-02969322', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fcatalog%2F2013%2Ftoyota%2Fprius%2Fbrake%2Fbrake_pad_set.html' },
 { brand: 'Akebono', part: 'ACT1184A', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Toyota', part: '04465-47070', price: '—', where: 'eBay', nolisting: true },
 { brand: 'Akebono', part: 'ACT1184A', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Akebono', part: 'ACT1184A', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fbrake-pad-set%2Fakebono%2Fakact1184a' }
 ],
-companion: 'Ceramic pads, OE compound. Toyota\'s number is <b>04465-47070</b> (it supersedes 04465-47060). First pick is the <b>Akebono ACT1184A</b> — Akebono is Toyota\'s OE friction maker, and this is their D1184 pad for this car. Shim and fitting kits are separate Toyota numbers and are not in the pad box.'
+companion: 'Ceramic pads, OE compound. <b>Stocked 2026-12-24:</b> the Akebono ACT1184A front axle set is live at PartsGeek (their SKU 123336-02969322, premium stainless hardware included, read live 2026-12-24, in stock) - the same store\'s W0133-4097302 Akebono line costs more, so the 123336 line leads at that store. Toyota\'s number is <b>04465-47070</b> (it supersedes 04465-47060). First pick is the <b>Akebono ACT1184A</b> — Akebono is Toyota\'s OE friction maker, and this is their D1184 pad for this car. Shim and fitting kits are separate Toyota numbers and are not in the pad box.'
 },
 {
 partId: 'rear-brake-pads', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
@@ -4188,10 +4190,12 @@ partId: 'steering-shaft', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Intermediate Steering Shaft - 2010-2015 Toyota Prius',
 oemBrand: 'Toyota (OEM)', oemPart: '45260-12710',
 rows: [
+{ brand: 'Dorman', part: 'Intermediate Steering Shaft (each) - PartsGeek 123336-05898763', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fcatalog%2F2013%2Ftoyota%2Fprius%2Fsteering%2Fsteering_shaft.html' },
 { brand: 'Toyota (OEM)', part: '45260-12710', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '45260-12710', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Verified:</b> Toyota intermediate steering shaft assembly 45260-12710, verified in the Toyota dealer catalog listing at ToyotaPartsDeal (Genuine Toyota 45260-12710, Intermediate Shaft, fits 2010-2015 Toyota Prius) read in this build (2026-12-23). This is the intermediate shaft between the steering column and the rack; clunk or notchiness on this car is checked at its U-joints before the rack is condemned. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Verified:</b> Toyota intermediate steering shaft assembly 45260-12710, verified in the Toyota dealer catalog listing at ToyotaPartsDeal (Genuine Toyota 45260-12710, Intermediate Shaft, fits 2010-2015 Toyota Prius) read in this build (2026-12-23). <b>Stocked 2026-12-24:</b> the Dorman intermediate shaft for this car is live at PartsGeek (their SKU 123336-05898763, position Intermediate, 14.17 in, U-joints included - read live 2026-12-24, in stock; PartsGeek does not print a Dorman MPN for this line, so none is claimed here). Do NOT order Dorman 425-474 for this slot - that is the UPPER shaft, a different part. This is the intermediate shaft between the steering column and the rack; clunk or notchiness on this car is checked at its U-joints before the rack is condemned. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
 partId: 'coil-spring', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
