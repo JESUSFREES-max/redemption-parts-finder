@@ -818,7 +818,7 @@ rows: [
 companion: '<b>Held honestly:</b> no water pump number, drive method, mounting or electric/auxiliary split for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. The verified 2026 cooling context is DEX-COOL 50/50, system 6.4 qt (6.1 L) (own coolant entry). Pump work is ordered by VIN from GM service information, with gaskets, seals and one-time-use hardware audited with the job. Grey rows are placeholders only.'
 }
 ], [17230,17418,17846,17933]);
-RPF_REGISTER("g|1625", [
+RPF_REGISTER("g|1624", [
 {
 partId: 'fuel-filler-cap', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 Ram 2500 6.4L HEMI (Conventional Tethered Screw Cap — Carried From the Verified 2025 Layer, Number HELD)',
@@ -840,7 +840,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the screw-cap filler is carried from this catalog\'s verified 2025 Ram 3500 layer, where the genuine 2025 book establishes the conventional tethered cap for the gas truck. The 2026 book\'s filler-cap section was not read first-hand this run, so the fact is labelled carried, never re-badged 2026-verified. <b>Trap:</b> the Ram 1500\'s capless filler does not transfer to this HD truck. Cap and tether numbers HELD by VIN. Grey rows.'
 }
 ], [19547,19591]);
-RPF_REGISTER("g|1634", [
+RPF_REGISTER("g|1633", [
 {
 partId: 'catalytic-converter', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Diesel Exhaust Aftertreatment / DEF — 2026 Chevrolet Silverado 2500HD Duramax (ISO 22241, 7.0 gal Tank, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -862,7 +862,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement</b>: its fluids table (p.61) requires <b>Diesel Exhaust Fluid that meets ISO 22241 or displays the API Diesel Exhaust Fluid Certification Mark</b>, and its Capacities table (p.64) prints the <b>DEF tank at 26.5 L / 7.0 gal — do not overfill</b>. DEF pages (pp.15-19): the blue DEF cap is behind the fuel/DEF door; never remove the fuel and DEF caps at the same time, and never put DEF in the fuel tank. DEF freezes below -11 degrees C (12 F); an empty or very low tank needs at least 2 gal added to release the speed limitation. Filed under the aftertreatment partId because this catalog has no DEF-specific partId. DPF/SCR hardware numbers HELD. Grey rows.'
 }
 ], [19614,19782]);
-RPF_REGISTER("g|1669", [
+RPF_REGISTER("g|1668", [
 {
 partId: 'turn-signal-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Turn Signal Bulbs — 2026 Ford F-250 Super Duty Pickup (Front 4257NA Low Series; Rear 3175K Low/Mid, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -894,7 +894,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>front turn signal and parking lamp 4257NA 30/7 W low series (LED mid/high); pickup rear turn signal 3175K 27/7 W low/mid series (LED high)</b>. One-digit trap carried from the earlier layers: the rear brake/tail bulb is 3157K, the rear turn bulb is 3175K — they are not interchangeable numbers. Position and series decide. Grey rows.'
 }
 ], [19706,19748,19916]);
-RPF_REGISTER("g|1689", [
+RPF_REGISTER("g|1688", [
 {
 partId: 'brake-master-cylinder', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Brake Master Cylinder — 2026 GMC Sierra 3500HD (Brake Fluid Reservoir Verified in the 2026 Owner\'s Manual; Number HELD)',
@@ -917,7 +917,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) locates the <b>brake fluid reservoir in the engine compartment overview</b>, specifies <b>GM-approved DOT 4 brake fluid from a clean, sealed container</b> (Brake Fluid; Recommended Fluids, p.368: DOT 4 Hydraulic Brake Fluid) and requires brake fluid replacement <b>every five years</b>. No master cylinder number is printed — held by VIN and brake package. <b>Do not borrow a GMC Sierra 3500HD figure as Chevrolet verification.</b> Grey rows.'
 }
 ], [20196,20234]);
-RPF_REGISTER("g|1866", [
+RPF_REGISTER("g|1865", [
 {
 partId: 'cabin-air-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Cadillac CT5 (Number HELD For 2026 — 22,500 mi / 24 Months Carried In Companion)',
@@ -959,7 +959,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 Ford primary source read this run prints a cabin filter number, so none is headlined. This is the part where carrying forward has already burned this catalog once: the live entries run <b>FP-89 for 2020-2022</b> and <b>FP-103 for 2023-2024</b>, and the 2025 book CHANGED the number again to <b>FP-90</b> — FP-90 is named here only as labelled 2025-only context, never as a 2026 headline, because a number that has changed twice in six years is not carried a third time unexamined. A Ford service-content HTML page titled as a PHEV Motorcraft Parts table also prints FP-90, but its year could not be attributed and no 2026 Aviator PHEV exists, so it is not 2026 evidence. No aftermarket cross is published for 2026. Order by VIN and match the filter removed. Grey rows are placeholders only.'
 }
 ], [23320,23330,23390,23400]);
-RPF_REGISTER("g|1869", [
+RPF_REGISTER("g|1868", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Mercedes-Benz S-Class (Number HELD For 2026, By Engine/VIN — See Companion)',
@@ -981,7 +981,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, and this merged scope includes the OCTA, whose element was expressly NOT asserted in this catalog\'s live 2025 layer, so no number is headlined here. CARRIED CONTEXT (labelled, not a 2026 headline): the live 2025 layer carries <b>LR129322</b> for the Ingenium cars and the 5.0L V8 (OCTA excluded) — named here only so the carried context is auditable; it is not asserted for 2026 and never for the OCTA. <b>Trap:</b> the OCTA\'s uprated intake/cooling hardware means a standard Defender element must never be assumed for it. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23351,23381]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1986", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Rear Brake Pads — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1153,7 +1153,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake pads ARE fitted on every form in this range (rear discs with an electric parking brake); no pad number was verified in this build, so none is printed - the EPB must be put in service mode before the rear pistons are wound back, and pads are condemned on proven thickness evidence at that axle. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26085,26798,27083,27305,27514,27742,27953,28123,28934,29348,29661,29886,30087,30307,30712,31474,31693]);
-RPF_REGISTER("g|2182", [
+RPF_REGISTER("g|2181", [
 {
 partId: 'carpet', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Carpet / Floor Liner - 2017-2022 Honda CR-V (HELD)',

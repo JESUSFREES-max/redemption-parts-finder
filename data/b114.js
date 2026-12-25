@@ -869,7 +869,7 @@ rows: [
 companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Number and gap held honestly:</b> Hyundai\'s manuals print no plug number for this engine and the candidates in circulation conflict (retailer listings variously push NGK 96496 / 9723, and a blog-sourced 18846-10060 belongs to a non-turbo engine the US MX5 does not offer), so no number is headlined — exactly as this catalog\'s live 2024-2025 entry holds it. <b>Interval carried</b> from that live entry (Hyundai\'s published normal schedule for the Smartstream 2.5 T-GDi): replace every <b>48,000 mi</b> — half the old non-turbo interval. Read the number off a plug coming out of YOUR engine and match it exactly. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
 ], [16946,16947,17040,17106]);
-RPF_REGISTER("g|1694", [
+RPF_REGISTER("g|1693", [
 {
 partId: 'radiator-cap', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Coolant Surge Tank Pressure Cap — 2026 GMC Sierra 3500HD (Pressure Cap Verified in the 2026 Owner\'s Manual; Rating and Number HELD)',
@@ -891,7 +891,7 @@ rows: [
 companion: 'Part <b>verified for 2026, rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.287-288) covers the <b>coolant surge tank pressure cap</b> in detail — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur. The book prints <b>no cap pressure rating or part number</b>, so none is claimed. This truck uses a surge-tank cap, not an old-style radiator-neck cap. Held by VIN. Grey rows.'
 }
 ], [20204,20239]);
-RPF_REGISTER("g|1895", [
+RPF_REGISTER("g|1894", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Audi SQ8 (4M — MANN CUK 31 003 — CARRIED From The Live 2020–2024 Layer)',
@@ -913,7 +913,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2020–2024 Audi RS Q8 layer (the live RS Q8 layer has no separate 2025 cabin-air-filter entry), where the record states: activated-charcoal element <b>MANN CUK 31 003</b>, below the glove compartment, <b>311 x 220 x 31 mm</b>; Audi OE family <b>4M0819439</b> (A/B/C suffixes in cross data — exact current US suffix held there, so the verified MANN numbers lead); the basic <b>CU 31 003</b> is the other verified option in the live entry and the premium FP 31 003 fits the same housing. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24143,24173]);
-RPF_REGISTER("g|2201", [
+RPF_REGISTER("g|2200", [
 {
 partId: 'door-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Weatherstrip Seal - 2017-2022 Honda CR-V (HELD)',

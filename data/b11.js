@@ -1196,7 +1196,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14375,14461,14494,14527,14582,14654,14822,17627,22196,25680]);
-RPF_REGISTER("g|1960", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Adjuster Magnet Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

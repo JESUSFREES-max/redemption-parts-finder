@@ -606,7 +606,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat number, opening temperature, housing design or integrated-module form for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed, and no conventional thermostat or housing is sold on habit for this generation. The cooling context IS verified for 2026 (own coolant entry): DEX-COOL 50/50 only, system 6.4 qt (6.1 L). Seal and gasket audit with any cooling work. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17112,17183,17231,17417,17847,17932]);
-RPF_REGISTER("g|1827", [
+RPF_REGISTER("g|1826", [
 {
 partId: 'turbocharger', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Turbocharger — 2026 Chevrolet Blazer 2.0L Turbo (LSY Only; Number HELD)',
@@ -628,7 +628,7 @@ rows: [
 companion: 'audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run): the one 2026 engine is <b>Turbocharged</b> (I-4 DOHC / 16V / Direct Injection / Turbocharged) — the turbo exists on every 2026 US car. <b>HELD on the number:</b> no Audi primary source read this run pins a turbocharger unit number to the 2026 car, so none is printed and no prior-generation unit is carried forward. Confirm by VIN, and plan the oil/coolant feed seals the job disturbs once the number is confirmed. Grey rows are placeholders only.'
 }
 ], [22820,22884]);
-RPF_REGISTER("g|1939", [
+RPF_REGISTER("g|1938", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -808,5 +808,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness, runout or scoring evidence measured at that rotor, never on appearance alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-rotors', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Front Brake Rotors — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Front Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Front Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26134,26343,26800,27085,27307,27516,27955,28125,28861,29350,29663,29888,30089,30309,30714,31476,31695]);
+], [25859,26134,26343,26800,27085,27307,27516,27955,28125,28861,29350,29663,29888,30089,30309,30714,31476,31695,33853]);

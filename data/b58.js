@@ -605,7 +605,7 @@ rows: [
 companion: 'P.392 rear turn 21 W amber, back-up 16 W, rear marker (bulb type) 5 W; stop/tail not in the bulb table and LED per pp.334-335. Trunk-lid sedan lamps — hatchback lamps <b>NEEDS CONFIRMATION</b> at best. Positions HELD by VIN. Grey rows.'
 }
 ], [13690,13777,13826]);
-RPF_REGISTER("g|1683", [
+RPF_REGISTER("g|1682", [
 {
 partId: 'fuses-relays', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Toyota Sequoia (Engine-Compartment Type A and Type B Boxes Plus Passenger-Side Panel — Verified for 2026 in the 2026 Owner\'s Manual; Ratings Held to the Box Covers)',
@@ -627,7 +627,7 @@ rows: [
 companion: 'Boxes and rule <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Checking and replacing fuses, printed p.506): replace a blown fuse with a <b>new fuse of an appropriate amperage rating — the rating is found on the fuse box lid</b> — and <b>always use a genuine Lexus fuse or equivalent</b>; only a type A fuse is removed with the pullout tool. The do-it-yourself list (p.478) repeats the rule: a fuse <b>with the same amperage rating as the original</b>. Individual circuit ratings are HELD to the box lids of the truck in front of you rather than printed from another source. Grey rows.'
 }
 ], [19887,20027]);
-RPF_REGISTER("g|1712", [
+RPF_REGISTER("g|1711", [
 {
 partId: 'tpms-sensor', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Chevrolet Trailblazer (System With Tire Fill Alert Verified for 2026 — Sensor Number HELD)',
@@ -659,7 +659,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20557,20580,20642]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2089", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -681,7 +681,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29713,30161]);
-RPF_REGISTER("g|2234", [
+RPF_REGISTER("g|2233", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',

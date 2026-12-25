@@ -749,5 +749,55 @@ rows: [
 { brand: 'GM spec', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Routing verified, number held:</b> the genuine 2026 manual prints <b>Engine Drive Belt Routing diagrams for the 6.6L gas engine in single-generator and dual-generator form</b> (pp.373-374), and the 2026 Duramax supplement prints its own <b>single-generator, dual-generator and fan-drive belt routings</b> for the L5P (p.65) — the two engines\' belts and routings are not interchangeable. Neither book prints a belt part number or length, so none is headlined for either engine; this entry is unscoped on the number only, and the routing split above governs. Confirm by VIN and generator configuration. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2005, y1: 2006,
+title: 'Spark Plugs — 2005–2006 Chevrolet Silverado 2500HD (8.1L V8 GAS)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: '41-983',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: '41-983', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: '41-983', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'GM part number 12578277 (ACDelco 41-983). Verified in the 2005 and 2006 Silverado owner manuals, Normal Maintenance Replacement Parts table. Quantity: one per cylinder. Scoped 2005-2006 only - earlier years differ. Confirm by VIN before ordering. Grey rows - live rows owed.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Engine Oil — 1999–2006 Chevrolet Silverado 2500HD (VERIFIED SPEC)',
+oemBrand: 'GM (specification)', oemPart: 'Engine Oil - VERIFIED SPEC: SAE 5W-30 (GAS) / diesel see note',
+rows: [
+{ brand: 'GM (specification)', part: 'Engine Oil - VERIFIED SPEC: SAE 5W-30 (GAS) / diesel see note', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (specification)', part: 'Engine Oil - VERIFIED SPEC: SAE 5W-30 (GAS) / diesel see note', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'VERIFIED SPEC for GAS engines from GM owner manuals: SAE 5W-30 preferred, 6.0 qt with filter for the 6.0L V8 GAS. The 6.6L Duramax DIESEL takes its oil specification from the Duramax Diesel Supplement for the year - do not use the gas spec on a diesel. Fuel type is in the selection labels for this truck: choose GAS or DIESEL engine before ordering any part. Spec entry.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Coolant — 1999–2006 Chevrolet Silverado 2500HD (VERIFIED SPEC)',
+oemBrand: 'GM (specification)', oemPart: 'Coolant - VERIFIED SPEC: DEX-COOL 50/50',
+rows: [
+{ brand: 'GM (specification)', part: 'Coolant - VERIFIED SPEC: DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (specification)', part: 'Coolant - VERIFIED SPEC: DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'VERIFIED SPEC: DEX-COOL 50/50 for both GAS and DIESEL GMT800 HD trucks per GM manuals; diesel capacities and supplement details differ - confirm in the Duramax Supplement for a diesel truck. Spec entry.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
+title: 'Oil Filter — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Oil Filter - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Oil Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Oil Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'GAS 6.0L/8.1L and DIESEL 6.6L Duramax take different oil filters - held until the engine-scoped numbers are read in a primary GM source for this HD range. The verified 2005-2006 1500 numbers (PF46/PF47) must not be carried onto a diesel. Choose the GAS or DIESEL engine label before ordering. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
+title: 'Glow Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL only) (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Glow Plugs - number HELD (DIESEL only)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Glow plugs exist ONLY on the 6.6L Duramax DIESEL version of this truck - GAS trucks have spark plugs instead and no glow plugs. Number held until read in the Duramax Supplement / primary GM source. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [919,920,921,922,923,924,11315,11316,11317,11318,11319,11320,11321,11322,11323,11324,11325,11326,11327,11328,11329,11330,11331,11332,11333,11334,11335,11336,11337,11338,19604,19605,19606,19607,19608,19609,19610,19611,19612,19613,19614,19615,19616,19617,19618,19619,19620,19621,19622,19623,19624,19625,19626,19627,19628,19629,19630,19631,19632,19633,19634,19635,19636,19637,19638,19639,19640,19641,19642,19643,19644,19645]);
+], [919,920,921,922,923,924,11315,11316,11317,11318,11319,11320,11321,11322,11323,11324,11325,11326,11327,11328,11329,11330,11331,11332,11333,11334,11335,11336,11337,11338,19604,19605,19606,19607,19608,19609,19610,19611,19612,19613,19614,19615,19616,19617,19618,19619,19620,19621,19622,19623,19624,19625,19626,19627,19628,19629,19630,19631,19632,19633,19634,19635,19636,19637,19638,19639,19640,19641,19642,19643,19644,19645,33829,33888,33889,33890,33891]);

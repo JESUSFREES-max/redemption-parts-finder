@@ -488,7 +488,7 @@ rows: [
 companion: '2025 ES gas Owner Manual p.316 (hybrid book washer tank p.324), read first-hand: add washer fluid when the Windshield Washer Fluid Low message shows or a washer does not work; <b>do not add washer fluid when the engine is hot or running, as washer fluid contains alcohol</b>; <b>do not use soapy water or engine antifreeze instead of washer fluid</b> — antifreeze in the washer tank damages paint and the pump; dilute concentrate with water per the freeze-protection temperatures on the bottle label. No reservoir capacity is printed — none claimed. Grey rows.'
 }
 ], [14777,14883]);
-RPF_REGISTER("g|1646", [
+RPF_REGISTER("g|1645", [
 {
 partId: 'fuel', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel and DEF — 2026 GMC Sierra 2500HD Duramax (Ultra Low Sulfur Diesel, B20 Maximum, DEF ISO 22241, DEF Tank 7.0 gal, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -510,7 +510,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Fuel for Diesel Engines section (p.20) requires <b>Ultra Low Sulfur Fuel — less than 15 ppm sulfur</b> — and states <b>do not use a diesel blend containing more than 20 percent biodiesel by volume</b>; TOP TIER Approved Diesel is recommended and no other aftermarket diesel additives are approved. DEF (pp.15-18, 61): use only <b>DEF meeting ISO 22241 or displaying the API Diesel Exhaust Fluid Certification Mark</b>; tank capacity <b>26.5 L / 7.0 gal</b> (p.64) — do not overfill. <b>Never put gasoline in this truck.</b> Fuel tank capacities are in the unscoped fuel-tank entry (36.0 gal most; 29.4 Double Cab Diesel; 28.0 Regular Cab Diesel long box; 3500 chassis cab 23.5 front plus 40.0 rear). Grey rows are placeholders only.'
 }
 ], [19648,19826]);
-RPF_REGISTER("g|2171", [
+RPF_REGISTER("g|2170", [
 {
 partId: 'sunroof-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Motor - 2017-2022 Honda CR-V (HELD)',
@@ -652,7 +652,7 @@ rows: [
 companion: '<b>Held honestly:</b> the sunroof motor applies only where a sunroof is fitted; a dead roof is the switch, the motor and the cables/guides proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128,33237,33345]);
-RPF_REGISTER("g|2207", [
+RPF_REGISTER("g|2206", [
 // Batch1932 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -804,5 +804,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> mats are an accessory set matched to the sedan floor form; a driver mat must be the anchored form that cannot slide under the pedals. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Floor Mats — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164,33273,33381]);
+], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164,33273,33381,33886]);

@@ -1572,5 +1572,45 @@ rows: [
 { brand: 'Chevrolet', part: 'Starter motor (each, by VIN and engine) — number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — the 2026 manual lists only the starter switch among Multi-Point Inspection checks, and the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b> — carried as corroboration only, never as a 2025 source. Confirm by VIN and engine before ordering, and rule out battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 1999, y1: 2006,
+title: 'Engine Oil — 1999–2006 Chevrolet Silverado 3500HD (VERIFIED SPEC)',
+oemBrand: 'GM (specification)', oemPart: 'Engine Oil - VERIFIED SPEC: SAE 5W-30 (GAS) / diesel see note',
+rows: [
+{ brand: 'GM (specification)', part: 'Engine Oil - VERIFIED SPEC: SAE 5W-30 (GAS) / diesel see note', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (specification)', part: 'Engine Oil - VERIFIED SPEC: SAE 5W-30 (GAS) / diesel see note', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'VERIFIED SPEC for GAS engines from GM owner manuals: SAE 5W-30 preferred, 6.0 qt with filter for the 6.0L V8 GAS. The 6.6L Duramax DIESEL takes its oil specification from the Duramax Diesel Supplement for the year - do not use the gas spec on a diesel. Fuel type is in the selection labels for this truck: choose GAS or DIESEL engine before ordering any part. Spec entry.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 1999, y1: 2006,
+title: 'Coolant — 1999–2006 Chevrolet Silverado 3500HD (VERIFIED SPEC)',
+oemBrand: 'GM (specification)', oemPart: 'Coolant - VERIFIED SPEC: DEX-COOL 50/50',
+rows: [
+{ brand: 'GM (specification)', part: 'Coolant - VERIFIED SPEC: DEX-COOL 50/50', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (specification)', part: 'Coolant - VERIFIED SPEC: DEX-COOL 50/50', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'VERIFIED SPEC: DEX-COOL 50/50 for both GAS and DIESEL GMT800 HD trucks per GM manuals; diesel capacities and supplement details differ - confirm in the Duramax Supplement for a diesel truck. Spec entry.'
+},
+{
+partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 1999, y1: 2006,
+title: 'Oil Filter — 1999–2006 Chevrolet Silverado 3500HD (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Oil Filter - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Oil Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Oil Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'GAS 6.0L/8.1L and DIESEL 6.6L Duramax take different oil filters - held until the engine-scoped numbers are read in a primary GM source for this HD range. The verified 2005-2006 1500 numbers (PF46/PF47) must not be carried onto a diesel. Choose the GAS or DIESEL engine label before ordering. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
+title: 'Glow Plugs — 1999–2006 Chevrolet Silverado 3500HD (6.6L Duramax DIESEL only) (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Glow Plugs - number HELD (DIESEL only)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Glow plugs exist ONLY on the 6.6L Duramax DIESEL version of this truck - GAS trucks have spark plugs instead and no glow plugs. Number held until read in the Duramax Supplement / primary GM source. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [935,936,937,938,939,940,11656,11657,11658,11659,11660,11661,11662,11663,11664,11665,11666,11667,11668,11669,11670,11671,11672,11673,11674,11675,11676,11677,11678,11679,19772,19773,19774,19775,19776,19777,19778,19779,19780,19781,19782,19783,19784,19785,19786,19787,19788,19789,19790,19791,19792,19793,19794,19795,19796,19797,19798,19799,19800,19801,19802,19803,19804,19805,19806,19807,19808,19809,19810,19811,19812,19813,20234,20235,20236,20237,20238,20239,20240,20241,20242,20243,20244,20245,20246,20247,20248,20249,20250,20251,20252,20253,20254,20255,20256,20257,20258,20259,20260,20261,20262,20263,20264,20265,20266,20267,20268,20269,20270,20271,20272,20273,20274,20275,25749,25750,25751,25752,25753,25754,25755,25756,25757,25758,25759,25760,25761,25762,25763,25764,25765,25766,25767,25768,25789,25790,25791,25792,25793,25794,25795,25796,25797,25798,25799,25800,25801,25802,25803,25804,25805,25806,25807,25808]);
+], [935,936,937,938,939,940,11656,11657,11658,11659,11660,11661,11662,11663,11664,11665,11666,11667,11668,11669,11670,11671,11672,11673,11674,11675,11676,11677,11678,11679,19772,19773,19774,19775,19776,19777,19778,19779,19780,19781,19782,19783,19784,19785,19786,19787,19788,19789,19790,19791,19792,19793,19794,19795,19796,19797,19798,19799,19800,19801,19802,19803,19804,19805,19806,19807,19808,19809,19810,19811,19812,19813,20234,20235,20236,20237,20238,20239,20240,20241,20242,20243,20244,20245,20246,20247,20248,20249,20250,20251,20252,20253,20254,20255,20256,20257,20258,20259,20260,20261,20262,20263,20264,20265,20266,20267,20268,20269,20270,20271,20272,20273,20274,20275,25749,25750,25751,25752,25753,25754,25755,25756,25757,25758,25759,25760,25761,25762,25763,25764,25765,25766,25767,25768,25789,25790,25791,25792,25793,25794,25795,25796,25797,25798,25799,25800,25801,25802,25803,25804,25805,25806,25807,25808,33892,33893,33894,33895]);

@@ -707,7 +707,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>SG1, 0.35 L (0.37 US qt)</b>, carried from the live 2025 entry and labelled carried for 2026. Do not import a larger CX-5/CX-9 capacity because the engine family is shared. Coupling, seals and bottle number HELD. Grey rows.'
 }
 ], [17876,18704,18705]);
-RPF_REGISTER("g|1637", [
+RPF_REGISTER("g|1636", [
 {
 partId: 'intercooler-coolant', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Low-Temperature Cooling Circuit — 2026 Chevrolet Silverado 2500HD Duramax (Separate 2.0 qt Reservoir, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -729,7 +729,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement labels a separate <b>low temperature cooling circuit coolant reservoir and pressure cap</b> beside the engine surge tank (p.51), gives the circuit its own cooling chapter (p.53), and lists it separately in Capacities (p.64) at <b>1.9 L / 2.0 qt</b> on top of the 29.0 qt engine circuit, on the same DEX-COOL 50/50 fluid. Two reservoirs means check both levels. Pump, reservoir and cap numbers HELD. Grey rows.'
 }
 ], [19617,19785]);
-RPF_REGISTER("g|1698", [
+RPF_REGISTER("g|1697", [
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Transmission Filter — 2026 GMC Sierra 3500HD (Severe-Service Fluid and Filter Change Verified in the 2026 Owner\'s Manual; Filter Number HELD)',
@@ -751,7 +751,7 @@ rows: [
 companion: 'Service <b>verified for 2026, filter number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) requires, under <b>Additional Required Services — Severe Service, every 45,000 mi: change automatic transmission fluid and filter</b> (p.366), and specifies <b>DEXRON ULV automatic transmission fluid</b> (Recommended Fluids, p.368). The 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.61) specifies the same DEXRON ULV for the diesel\'s transmission. Filter number is printed in neither book — held by VIN and transmission. Grey rows.'
 }
 ], [20224,20243]);
-RPF_REGISTER("g|1822", [
+RPF_REGISTER("g|1821", [
 {
 partId: 'water-pump', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 Volvo XC40 B4 / B5 — HELD (No XC40 Primary Number Verified)',
@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a water pump number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering, and plan the coolant and the seals the job disturbs with it. Grey rows are placeholders only.'
 }
 ], [22754,22795]);
-RPF_REGISTER("g|1842", [
+RPF_REGISTER("g|1841", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Audi Q3 (Type and Charge HELD — Sticker Governs)',
@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22874,23194]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'grille', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Grille - 2017-2022 Honda CR-V (HELD)',
@@ -945,9 +945,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the grille splits by the 1998-2000 E110 facelift form; the grille form on the car is the referee. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Grille — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111,33220,33328]);
-RPF_REGISTER("g|2165", [
+], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111,33220,33328,33879]);
+RPF_REGISTER("g|2164", [
 {
 partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Regulator - 2017-2022 Honda CR-V (HELD)',
@@ -1097,9 +1107,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> regulators split by door and by power vs manual form fitted; a slow or dropped window is the regulator, the motor (on power cars) and the guides proven together. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Window Regulator — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31749,31986,32095,32203,32305,32407,32509,32611,32713,32815,32917,33020,33122,33231,33339]);
-RPF_REGISTER("g|2219", [
+], [31749,31986,32095,32203,32305,32407,32509,32611,32713,32815,32917,33020,33122,33231,33339,33884]);
+RPF_REGISTER("g|2218", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',

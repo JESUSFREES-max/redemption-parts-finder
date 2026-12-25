@@ -708,7 +708,7 @@ rows: [
 companion: '<b>Held honestly:</b> no blower motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Separate a control/resistor complaint from the motor itself before ordering, check the cabin air filter first on a weak-airflow complaint, and confirm by VIN and HVAC configuration (single-zone vs dual-zone). Grey rows are placeholders only.'
 }
 ], [17633,20774,21950,22028,22076,22120,22152,22229,22313,22348,25715,25756]);
-RPF_REGISTER("g|1781", [
+RPF_REGISTER("g|1780", [
 {
 partId: 'coolant-reservoir', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -730,7 +730,7 @@ rows: [
 companion: 'The manual\'s motor-compartment list (read this run via the manual mirror) names <b>two reservoirs — heater coolant reservoir and power control unit coolant reservoir</b> — checked between their MAX and MIN lines with the EV system cold. The two reservoirs serve different coolant classes and are not interchangeable by shape. Reservoir and cap numbers HELD by VIN and circuit.'
 }
 ], [22080,22117]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1997", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',
@@ -802,7 +802,7 @@ rows: [
 companion: 'Held: no standalone heater hose connector verified in primary Toyota sources in this hunt. Related verified context: HPS kit cross lists heater hoses 87245-04150, 87245-04160, 87245-04110 for 4-cyl Tacoma (retailer cross only). Heater control valve exists (2RZ/3RZ/5VZ 1995-2000, Yota1 genuine listing) but its number was not primary-verified here. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26147,26412,29869,30915,31264,32047,33508]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'park-assist-sensor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Park Assist Sensor - 2017-2022 Honda CR-V (HELD)',
@@ -924,7 +924,7 @@ rows: [
 companion: '<b>Held honestly:</b> park sensors split by position and by paint form; a system fault is each sensor, the bumper harness and the module proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31711,31948,32060,32166,32268,32369,32471,32574,32676,32778,32880,33191]);
-RPF_REGISTER("g|2233", [
+RPF_REGISTER("g|2232", [
 {
 partId: 'hood-support-strut', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Hood Support Strut - 2014-2018 Subaru Forester (NOT EQUIPPED)',

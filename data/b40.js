@@ -706,7 +706,7 @@ rows: [
 companion: '<b>Held honestly:</b> no 2026 source read this run prints a front rotor number, diameter, thickness or minimum-thickness service limit — the 2026 book\'s brake section prints pedal figures and the 1.0 mm pad wear limit only (own entries). Rotors were held at 2025 scope for the same reason. Measure the disc coming off the car, match it, and confirm by VIN at a Toyota parts counter. Rotors are serviced in axle pairs; pads are their own entry. Grey rows are placeholders only.'
 }
 ], [16561,19004]);
-RPF_REGISTER("g|1673", [
+RPF_REGISTER("g|1672", [
 {
 partId: 'fuel-filter', make: 'Ford', model: 'F-250 Super Duty', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Ford F-250 Super Duty 6.7L Diesel (Motorcraft FD-4647 — CHANGED for 2026, Verified in the 2026 Owner\'s Manual Motorcraft Table)',
@@ -738,7 +738,7 @@ rows: [
 companion: 'Number <b>verified for 2026 — and CHANGED</b>: the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual prints <b>fuel filter FD-4647</b>. The 2023-2025 books printed FD-4625AA, and a dealer claim of FD-4647 was rejected in those years precisely because it was not in the book — <b>for 2026 the genuine book itself prints FD-4647, so FD-4625AA does NOT carry into 2026 scope</b>. The book\'s diesel chapter requires the filters be changed at the correct service interval or when the low-fuel-pressure message appears, and its water-trap draining procedure applies; the scheduled-maintenance section splits the diesel set into engine-mounted and frame-mounted filters. Applies to standard and High-Output 6.7L alike — and every F-450 pickup is one of the two. Grey rows.'
 }
 ], [19715,19757,19923]);
-RPF_REGISTER("g|1749", [
+RPF_REGISTER("g|1748", [
 {
 partId: 'water-pump', make: 'Audi', model: 'Q5', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 Audi Q5 — HELD (No GU Number Verified)',
@@ -760,7 +760,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run pins a water pump number to the 2026 GTI, so none is printed rather than borrowed from a Mk7 GTI, a Golf R or another EA888 application. Confirm by VIN and engine before ordering, and plan the coolant and the seals the job disturbs with it. Grey rows are placeholders only.'
 }
 ], [21402,22674]);
-RPF_REGISTER("g|1832", [
+RPF_REGISTER("g|1831", [
 {
 partId: 'headlight-assembly', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Headlamps — 2026 Chevrolet Blazer (LED Daytime Running Lamps Verified; Assembly Number HELD)',
@@ -792,7 +792,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 lamp assembly number, so none is printed. Service is at the LED lamp-unit level, by side, confirmed by VIN (see also the headlight-bulb entry in this batch — there is no replaceable bulb). <b>Trap:</b> left and right units are not interchangeable, and trim / option level changes the unit. Grey rows are placeholders only.'
 }
 ], [22837,22876,22924]);
-RPF_REGISTER("g|1871", [
+RPF_REGISTER("g|1870", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT4', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Cadillac CT4 (Spin-On, By Engine/VIN — Number HELD For 2026, Order By VIN)',
@@ -814,7 +814,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined. This catalog\'s live 2025 XT5 layer HELD this same scope on the same basis — the 2025 book prints no replacement-parts table and no filter number (fluids and capacities only), for either engine. <b>Do-not-carry warning:</b> the numbers verified in this catalog for earlier XT5 years — <b>ACDelco PF66 (GM 55495105) for the 2020-2024 2.0L and UPF63R (GM 12693541) for the 2020-2024 3.6L, with PF63E on the 2017-2019 V6</b> — are NOT carried into 2026 on assumption; thread and any heavy-duty requirement are part of what must be confirmed. The filter changes with the oil, on the oil-life system. Match the number on the filter removed or confirm by VIN in the GM catalog before buying. Grey rows are placeholders only.'
 }
 ], [23385,23475]);
-RPF_REGISTER("g|1911", [
+RPF_REGISTER("g|1910", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
 title: 'Oil Filter — 2023 Mercedes-Benz S-Class (Number HELD For 2023, Order By VIN — See Companion)',
@@ -836,7 +836,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read this run prints a 2023 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24641,24661]);
-RPF_REGISTER("g|1966", [
+RPF_REGISTER("g|1964", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Return Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -948,7 +948,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo oil return gasket is fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,28501,28903,29847,30277,30510,30691,30891,31107,31445,31671]);
-RPF_REGISTER("g|1977", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1150,7 +1150,7 @@ rows: [
 companion: '<b>Held honestly:</b> the cam-driven high-pressure fuel pump is fitted on the direct-injection forms (1.5L turbo and 2017-2019 2.4L); the 2.0L hybrid uses port injection and has no high-pressure fuel pump of this form - match to the engine fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26024,26437,27299,27508,27736,27947,28573,28975,29388,29731,29840,30134,30355,30569,30759,30951,31138,31345,31520,31840]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1170,9 +1170,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a starter motor IS fitted on gas models (Hybrid models are started by the hybrid motor-generator through the transaxle - there is no conventional starter to buy on a Hybrid); its number was not verified in this build - a starter is condemned on proven power/ground and draw testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Starter — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Starter - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,29688]);
-RPF_REGISTER("g|2203", [
+], [26166,29688,33857]);
+RPF_REGISTER("g|2202", [
 {
 partId: 'window-channel-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Run Channel Seal - 2017-2022 Honda CR-V (HELD)',

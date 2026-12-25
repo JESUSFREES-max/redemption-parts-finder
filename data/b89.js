@@ -464,7 +464,7 @@ rows: [
 companion: 'Held honestly: the live 2025 CX-5 entry held the TPMS sensor number and this run verified none for the 2026 car, so none is printed. One sensor per wheel; stems, seals and nuts are serviced with the sensor, and a sensor swap is finished with the car\'s relearn procedure. A light that flashes at start-up before staying on is a system/sensor fault, not low pressure. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17726,17905]);
-RPF_REGISTER("g|1759", [
+RPF_REGISTER("g|1758", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Toyota Tacoma 2.4L Turbo (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -566,7 +566,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
 }
 ], [22010,22056,22094,22138,22181,22256,22300,22327,25759,25779]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1939", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -768,7 +768,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness, runout or scoring evidence measured at that rotor. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25860,26135,26344,26530,26801,27086,27308,27517,27744,27956,28862,28935,29351,29664,29889,30090,30310,30715,31477,31696]);
-RPF_REGISTER("g|2173", [
+RPF_REGISTER("g|2172", [
 // Batch1929 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -921,5 +921,15 @@ rows: [
 ],
 sizeNote: 'Buy cab- and colour-correct; never swap a frayed belt for a different-cab unit without checking anchor geometry.',
 companion: 'Front belts: bench (center lap belt on split-bench) vs bucket applications, cab-specific lengths; Xtracab rear jump-seat belts and Double Cab rear belts (2001-2004) differ. Colour-matched (oak/grey/blue era interiors). Pretensioner/SRS caution on later years — verify by VIN. No OEM number verified in this pass. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Seat Belt Assembly — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31757,32109,32211,32313,32412,32517,32619,32721,32823,32922,33028,33130,33239,33347,33773]);
+], [31757,32109,32211,32313,32412,32517,32619,32721,32823,32922,33028,33130,33239,33347,33773,33885]);

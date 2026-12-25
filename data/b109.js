@@ -834,7 +834,7 @@ rows: [
 companion: '<b>Held honestly:</b> key and remote part numbers and programming are not printed in the owner\'s book and no 2026 Ford line pinning a remote number was verified this run — HELD by VIN / dealer; a replacement remote is never sold as a self-program part on this book. The fob battery is the key-fob-battery entry (CR2450, carried). Grey rows.'
 }
 ], [14331,14574,18447]);
-RPF_REGISTER("g|1917", [
+RPF_REGISTER("g|1916", [
 {
 partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
@@ -866,7 +866,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
 ], [25213,25239,25252]);
-RPF_REGISTER("g|1942", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1106,9 +1106,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the belt tensioner form differs by engine fitted (automatic spring/hydraulic tensioner on the accessory drive); it is condemned on proven weak tension, bearing noise or pulley wobble evidence, never on belt age alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Belt Tensioner — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25867,26237,26481,26706,26901,27118,27345,27555,27781,27991,28201,28631,28810,29025,29418,29771,29977,30192,30413,30810,31042,31383,31580,31893]);
-RPF_REGISTER("g|2114", [
+], [25867,26237,26481,26706,26901,27118,27345,27555,27781,27991,28201,28631,28810,29025,29418,29771,29977,30192,30413,30810,31042,31383,31580,31893,33876]);
+RPF_REGISTER("g|2111", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1141,7 +1151,39 @@ sizeNote: 'Do not stock.',
 companion: 'VERIFIED NEGATIVE: no hybrid Tacoma existed in 1995-2004 (first Tacoma Hybrid is 2024 i-FORCE MAX). Engines are gasoline 2RZ-FE/3RZ-FE/5VZ-FE only. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31115,31393,33704]);
-RPF_REGISTER("g|2229", [
+RPF_REGISTER("g|2120", [
+{
+partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Turbocharger - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbocharger - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbocharger - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines fitted in this range (2.7L 2TR-FE and 3.5L 2GR-FKS) are naturally aspirated - there is no turbocharger fitted and none to buy. Confirm by VIN before ordering.'
+},
+{
+partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Turbocharger — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbocharger - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbocharger - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: no Gen1 Tacoma was factory-turbocharged. All three engines are naturally aspirated gasoline. The only factory-backed forced induction was the dealer-accessory TRD SUPERCHARGER (roots blower, not a turbo) for the 5VZ-FE - a supercharger is not a turbocharger and must not be stocked under this part type. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Turbocharger — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Turbocharger - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Turbocharger - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No factory turbocharger was fitted to any US GMT800 Silverado 1500 gasoline engine. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [31225,33421,33838]);
+RPF_REGISTER("g|2228", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1163,7 +1205,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32363,32567]);
-RPF_REGISTER("g|2236", [
+RPF_REGISTER("g|2235", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',

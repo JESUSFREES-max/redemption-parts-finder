@@ -522,7 +522,7 @@ rows: [
 companion: '<b>Set of 6</b> either V6, coil on plug, 24 valves (Ford 2026 Technical Specifications). Compression splits hard — <b>11.8:1 PFDi vs 10.0:1 EcoBoost</b> — and this catalog shows Transit plug numbers changed in 2024 and never matched F-150 EcoBoost plugs, so numbers, gaps and intervals are HELD per engine; a dealer page naming 2026 plugs was NOT used as verification. Price the full set, never a single headline; counterfeit floor on any hunt — iridium plugs are judged on seller and listing evidence, never price alone. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12031,12322,22691]);
-RPF_REGISTER("g|1628", [
+RPF_REGISTER("g|1627", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 Chevrolet Silverado 2500HD (6.6L Duramax Diesel L5P — 470 hp / 975 lb-ft, Verified for 2026 in Chevrolet Primary Sources)',
@@ -544,7 +544,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) rates the <b>available Duramax 6.6L Turbo-Diesel V8 at 470 horsepower and 975 lb-ft of torque</b>, paired with the <b>10-speed Allison automatic</b>, with an exhaust brake and an available Power Take-Off Package on the chassis cab. The genuine 2026 6.6L Duramax Diesel Supplement (86595977 C, GMNA-19458018, read first-hand this run) identifies it at p.65 as the <b>6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN code Y, V8</b>. Truck-level capability for this model (Chevrolet 2026 material): max GVWR <b>14,000 lb</b> and max available GCWR <b>40,000 lb</b> — 3500HD figures, not the 2500HD\'s. The supplement is a combined Chevrolet/GMC book — it is the Duramax engine\'s own GM book and names Silverado on its cover material; no GMC Sierra HD truck figure is used as Chevrolet verification anywhere in this batch. Grey rows.'
 }
 ], [19605,19773]);
-RPF_REGISTER("g|1800", [
+RPF_REGISTER("g|1799", [
 // ===== BATCH 999 (2026-12-13 growth run) =====
 {
 partId: 'tire', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2026, y1: 2026,
@@ -567,7 +567,7 @@ rows: [
 companion: 'GM Chevrolet Pressroom (pressroom.chevrolet.ca) 2026 Chevrolet Blazer Specifications, read first-hand this run: tire sizes are <b>P235/65R18 all-season, P235/55R20 all-season and P265/45R21 all-season</b>, on 18-in., 20-in. and 21-in. aluminum wheels respectively. chevrolet.com 2026 Blazer model page, read first-hand this run: RS carries <b>standard 20-inch wheels</b> with available 21-inch high-gloss machine wheels, and the Midnight/Sport Edition (2LT/3LT) carries 18-inch high-gloss Black wheels. <b>Trim trap:</b> the pressroom specification sheet still lists a Premier trim in its wheel table — chevrolet.com\'s US 2026 lineup is <b>2LT, 3LT and RS only</b>, so Premier is NOT carried here as a US 2026 trim; the tire sizes themselves are the same set on both GM sources. Buy the size and load rating on the door-jamb placard for the car in hand; pressures are read off that placard, checked cold — no pressure figure is printed here because no placard was read. Brand/model beyond size HELD. Grey rows.'
 }
 ], [22405,22840]);
-RPF_REGISTER("g|1880", [
+RPF_REGISTER("g|1879", [
 {
 partId: 'ev-system-coolant', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cooling System Capacity — 2026 Tesla Model 3 (Dry-Fill Capacity HELD For 2026)',
@@ -599,7 +599,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Nissan primary source read this run prints a dry-fill capacity for the 2026 car, so none is published. What is verified for 2026, from the press kit: the thermal system serves a <b>liquid-cooled 75 kWh pack</b> (a circuit the ZE1 did not have), captures waste heat from the drive motor and on-board charger to warm the battery, and works with a standard heat pump and a battery heater. <b>Do-not-carry context, labelled:</b> the ZE1\'s 5.3 L with-reservoir figure in this catalog\'s live layer is that car\'s motor/inverter/heater loop only, per its manual — it is not a dry-fill figure for a car with a battery cooling circuit, and it is not carried here even as an estimate. A repair fill follows the Nissan service procedure for this car, never a guessed jug count. Grey rows are placeholders only.'
 }
 ], [23557,23597,23647]);
-RPF_REGISTER("g|2178", [
+RPF_REGISTER("g|2177", [
 {
 partId: 'dashboard', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Dashboard / Instrument Panel - 2017-2022 Honda CR-V (HELD)',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>Held honestly:</b> the dash pad/panel is a sedan interior panel matched to the E110 form and interior colour; dash work counts the cluster, vents and glove box with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31762,32002,32114,32216,32318,32417,32522,32624,32726,32828,32927,33033,33135,33244,33352]);
-RPF_REGISTER("g|2179", [
+RPF_REGISTER("g|2178", [
 {
 partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Instrument Cluster - 2017-2022 Honda CR-V (HELD)',

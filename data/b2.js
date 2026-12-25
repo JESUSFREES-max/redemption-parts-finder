@@ -921,7 +921,7 @@ rows: [
 companion: '2025 Ford Maverick Owner Manual (Ford, Edition date: 202410) p.368: <b>2.0L EcoBoost, displacement 1,995 cm3 (121.7 in3), compression ratio 10.8:1, firing order 1-3-4-2, coil-on-plug ignition, spark plug gap 0.65-0.75 mm (0.026-0.030 in)</b>. The 2025 book is a facelift-year book (Maverick CFE, Edition date: 202410) and its figures are scoped to 2025 only; 2022-2024 EcoBoost figures in the earlier entries are not assumed to carry over. Grey rows.'
 }
 ], [13157,14405]);
-RPF_REGISTER("g|1717", [
+RPF_REGISTER("g|1716", [
 {
 partId: 'sway-bar-link', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Chevrolet Trax — HELD (No Number Verified for 2026)',
@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20611,22510,22550,22590,22633]);
-RPF_REGISTER("g|2167", [
+RPF_REGISTER("g|2166", [
 {
 partId: 'window-switch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Window Switch - 2017-2022 Honda CR-V (HELD)',

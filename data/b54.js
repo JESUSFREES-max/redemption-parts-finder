@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a part number for this item on the 2026 car. Compressor numbers are HELD by VIN. (Refrigerant spec itself is already catalogued for 2022-2025 and is not repeated or re-dressed here.) Grey rows are placeholders only.'
 }
 ], [16565,22390]);
-RPF_REGISTER("g|1817", [
+RPF_REGISTER("g|1816", [
 {
 partId: 'ignition-coils', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
 ], [22651,22731,22772]);
-RPF_REGISTER("g|2196", [
+RPF_REGISTER("g|2195", [
 {
 partId: 'roof-rack', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Roof Rails & Cross Bars - 2017-2022 Honda CR-V (HELD)',
@@ -776,7 +776,7 @@ rows: [
 companion: '<b>Held honestly:</b> roof rails/cross bars are an accessory form on this sedan, fitted only where equipped; a rack is matched to the roof form on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31780,32023,32132,32234,32336,32435,32540,32642,32744,32846,32945,33051,33153,33262,33370]);
-RPF_REGISTER("g|2206", [
+RPF_REGISTER("g|2205", [
 {
 partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Seal - 2017-2022 Honda CR-V (HELD)',

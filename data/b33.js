@@ -800,7 +800,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 GMC Savana owner manual (GMNA-18528035) Capacities table (p.248): <b>Wheel Nut Torque 190 Nm, 140 lb ft</b> — do not use a generic lighter chart figure on this heavy van. The live Savana record adds the dual-wheel caution from the 2019 book: dual-rear-wheel nut torque is rechecked at 100, 1,000 and 6,000 miles after a wheel service. <b>Held:</b> thread, seat and GM nut number — not printed in the 2025 book and not EPC-verified this run. Grey rows are placeholders only.'
 }
 ], [16211,16290]);
-RPF_REGISTER("g|1679", [
+RPF_REGISTER("g|1678", [
 {
 partId: 'ac-compressor-oil', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'A/C Compressor Oil — 2026 Ford F-250 Super Duty (PAG YN-12-D Carried From the Verified 2024 Layer; Quantity HELD for 2026)',
@@ -832,7 +832,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
 ], [19724,19766,19932]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Cam Adjuster Seal (CVVT) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -864,7 +864,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam adjuster / VVT sealing IS present on both engines in this range (form follows the engine fitted); no seal number was verified in this build, so none is printed - adjuster sealing is renewed when the adjuster or cover is disturbed, and a VVT fault is proven by commanded-versus-actual cam evidence first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26106,29851,31100]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'front-control-arm', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Control Arm - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1118,7 +1118,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front lower control arms on this car are handed left and right; an arm is condemned on ball-joint play at its outer end, cracked/perished bushings with pry-bar movement, or bend damage - the fitted side and the failure evidence are stated before ordering, and an alignment follows replacement. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26617,26818,27062,27284,27493,27705,27918,28146,28353,28558,28750,28952,29153,29514,29681,29906,30107,30327,30548,30732,30932,31128,31328,31494,31813]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',

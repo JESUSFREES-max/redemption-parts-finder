@@ -795,7 +795,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications, Air Conditioning (Honda TechInfo, read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s ND-OIL 14 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
 }
 ], [17789,17957]);
-RPF_REGISTER("g|1649", [
+RPF_REGISTER("g|1648", [
 {
 partId: 'intercooler-coolant', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Low-Temperature Cooling Circuit Coolant — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 2.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -817,7 +817,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement (pp.53-54) explains this second circuit — it <b>maintains the correct working temperature for the diesel fuel and the diesel exhaust fluid (DEF) injector</b> — is filled with the same <b>DEX-COOL 50/50 mixture</b>, and its Capacities table (p.64) prints <b>Low Temperature Cooling Circuit 1.9 L / 2.0 qt</b>. It is a SEPARATE circuit from the 29.0 qt engine system — do not lump the two capacities together. Grey rows.'
 }
 ], [19653,19831]);
-RPF_REGISTER("g|1733", [
+RPF_REGISTER("g|1732", [
 {
 partId: 'cv-axle', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'CV Axles — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -839,7 +839,7 @@ rows: [
 companion: '<b>Held honestly:</b> front CV axles exist only on <b>4WD models</b> — Ford\'s 2026 Order Guide (read first-hand this run) sells the Active in <b>4x2 and 4x4</b>, with 4x4 standard on the upper series; a 4x2 Expedition has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
 }
 ], [20890,20929]);
-RPF_REGISTER("g|1891", [
+RPF_REGISTER("g|1890", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi SQ7 (4M, 4.0L V8 TFSI — VW 511 00, SAE 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',
@@ -871,7 +871,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
 ], [24130,24140,24170]);
-RPF_REGISTER("g|2161", [
+RPF_REGISTER("g|2160", [
 {
 partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cowl Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1023,7 +1023,7 @@ rows: [
 companion: '<b>Held honestly:</b> the cowl panel splits by the wiper/washer form fitted; a cowl leak shows as wet front carpets - the drains under the cowl are cleared with the panel off. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227,33335]);
-RPF_REGISTER("g|2193", [
+RPF_REGISTER("g|2192", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fender / Wheel Arch Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1175,7 +1175,7 @@ rows: [
 companion: '<b>Held honestly:</b> arch moldings split by corner and side where fitted; the molding is matched to the fender form on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150,33259,33367]);
-RPF_REGISTER("g|2205", [
+RPF_REGISTER("g|2204", [
 {
 partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Seal - 2017-2022 Honda CR-V (HELD)',

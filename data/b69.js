@@ -362,7 +362,7 @@ rows: [
 companion: '2026 ES 350h Owner Manual, Specifications, read first-hand: the A25A-FXS is designed for <b>DENSO FC16HR-Q8 iridium spark plugs gapped at 0.8 mm (0.03 in.)</b> — leave the gap as-is; iridium tips are damaged by adjustment. This is verified in the 2026 book itself, not carried: it happens to be the same plug the 2019-2025 hybrid used, while the sixth-generation system around it is new. Four-cylinder job — price a set of 4. <b>Traps:</b> the old V6 plug FK20HBR8 and the older hybrid FK16HR-A8 are different plugs, and there is no V6 in the 2026 lineup. Toyota-box number HELD. Counterfeit floor applies on any hunt. Grey rows.'
 }
 ], [14863,14965,21742]);
-RPF_REGISTER("g|1597", [
+RPF_REGISTER("g|1596", [
 {
 partId: 'complete-transmission', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Transmission (10-Speed Automatic) — 2026 GMC Yukon (Type and Axle Ratio Verified for 2026 in GMC Pressroom — Assembly Number HELD)',
@@ -384,7 +384,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b> on type: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists a <b>10-speed automatic, axle ratio 3.23</b> behind every engine in the line. No GM transmission assembly number was verified for 2026, so none is printed — a transmission is ordered by VIN and RPO, never by this page. Grey rows are placeholders only.'
 }
 ], [19123,21263]);
-RPF_REGISTER("g|1653", [
+RPF_REGISTER("g|1652", [
 {
 partId: 'serpentine-belt', make: 'GMC', model: 'Sierra 2500HD', motor: 'Gas', engine: '6.6L V8 (L8T)', y0: 2026, y1: 2026,
 title: 'Drive Belt — 2026 GMC Sierra 2500HD (6.6L L8T — Routing Single AND Dual Generator Verified for 2026 in the 2026 Manual, Belt Number HELD)',
@@ -406,7 +406,7 @@ rows: [
 companion: '<b>Routing verified for 2026, number held:</b> the genuine 2026 manual\'s Engine Drive Belt Routing pages (pp.378-379) print <b>6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> routings — check which fitment YOUR truck has before ordering, because the belts differ. No belt part number is printed in the 2026 book, so none is headlined. The Duramax runs a different two-belt arrangement (own entry). Grey rows.'
 }
 ], [19668,19823]);
-RPF_REGISTER("g|1831", [
+RPF_REGISTER("g|1830", [
 {
 partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Chevrolet Blazer (2026 Size and Number HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 rear blade size or number was primary-verified this run. <b>Body-style trap:</b> the E-Class sedan has no rear wiper — a rear blade belongs to the wagon cars (the E 450 4MATIC All-Terrain and, new for 2026 in EPA listings, the AMG E 53 wagon) only; a sedan listing for a rear blade is wrong. Match the blade coming off the car or confirm by VIN. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22836,22882,23004]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'transmission-dipstick', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Transmission Dipstick — 2013 Hyundai Elantra (6-Speed Automatic)',

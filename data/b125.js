@@ -674,7 +674,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> no Land Rover primary source read this run pins a drive (serpentine) belt number to either Velar engine, and the P400 six carries extra mild-hybrid drive hardware the four does not — the two engines do not automatically share a belt. Order by engine and VIN, and photograph the belt routing before removal. Grey rows are placeholders only.'
 }
 ], [15689,16509]);
-RPF_REGISTER("g|1616", [
+RPF_REGISTER("g|1615", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Transmission Fluid, Automatic — 2026 Ram 2500 6.7L Cummins (TorqueFlite HD 8-Speed: Mopar ATF 818 Only, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -696,7 +696,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel chassis table</b> (p.353): for the <b>8-Speed Automatic TorqueFlite, use only Mopar ATF 818, or equivalent</b>. This is a DIFFERENT fluid from the gas truck\'s ZF 8 & 9 Speed ATF — the two 2026 transmissions do not share a fluid, and swapping them is exactly the error this split exists to prevent. Capacity, pan and filter numbers HELD. Grey rows.'
 }
 ], [19532,19574]);
-RPF_REGISTER("g|1635", [
+RPF_REGISTER("g|1634", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Chevrolet Silverado 2500HD 6.6L Gas (DEX-COOL 50/50, 15.4 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -728,7 +728,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (p.373) specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and its Capacities table (p.377) prints the <b>engine cooling system at 14.6 L / 15.4 qt</b>. Drain and fill at 150,000 mi or six years per the manual\'s schedule. <b>Trap:</b> the Duramax system is 29.0 qt plus a separate 2.0 qt low-temperature circuit (own entries) — never size a diesel fill from this figure, and never mix green conventional coolant into DEX-COOL. Grey rows.'
 }
 ], [19615,19783,19820]);
-RPF_REGISTER("g|1728", [
+RPF_REGISTER("g|1727", [
 {
 partId: 'fuel-injector', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Fuel Injectors — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -750,7 +750,7 @@ rows: [
 companion: '<b>Held honestly:</b> no injector number for the 2026 Expedition was verified in a primary source this run. Verified context only: 2026 specification data read this run lists this engine\'s fuel system as <b>port/direct injection</b> — two injector families on one engine — and the V6 job quantity is a <b>set of 6</b> per family where injectors are replaced as a set. Plan injector seals with the job, all by VIN. Grey rows are placeholders only.'
 }
 ], [20877,20916]);
-RPF_REGISTER("g|1814", [
+RPF_REGISTER("g|1813", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -772,7 +772,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [22647,22890]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -854,7 +854,7 @@ rows: [
 companion: '<b>Held honestly:</b> held, not marked not equipped: the IPU module fan on the 2020-2022 CR-V Hybrid is verified to exist, but no Honda source read in this build lists a serviceable battery-fan filter part, replacement item or service interval for this car (unlike Toyota hybrids, which do carry serviceable fan filters). No filter number is printed until a Honda catalog shows one; the service action Honda does publish is keeping the IPU air intake clear of obstruction. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26694,29245,29436,29795,30220,30441,30835,31921]);
-RPF_REGISTER("g|2131", [
+RPF_REGISTER("g|2130", [
 // Batch1925 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {

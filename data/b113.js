@@ -1305,7 +1305,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 cabin filter number, so none is printed — the same hold as the 2025 layer, which also recorded the filter as replaced at Service B (carried W214 service context, not a 2026 print read this run). Confirm the element count and number by VIN before ordering; the W213 two-location system (interior filter plus engine-compartment prefilter) is the old car\'s layout and is not assumed here. Grey rows are placeholders only.'
 }
 ], [15857,16538,22974]);
-RPF_REGISTER("g|1603", [
+RPF_REGISTER("g|1602", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (3.0L Duramax Turbo-Diesel — 305 hp / 495 lb-ft, Verified for 2026 in GMC Pressroom Specifications; Late Availability)',

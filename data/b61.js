@@ -460,7 +460,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> transfer case oil <b>0.65–0.72 US qt (0.62–0.68 L)</b> of HYPOID GEAR OIL API GL-5, SAE 75W/85 (SK HCT-5 GEAR OIL 75W85 recommended) is carried from this catalog’s live 2023–2025 Sportage entry (NQ5 manual table; Kia’s NQ5 webhelp table read this run prints the same 0.62–0.68 L range for the automatic car). AWD cars only — FWD Sportages have no transfer case. Fill to the level plug. Grey rows.'
 }
 ], [16944,17027]);
-RPF_REGISTER("g|1604", [
+RPF_REGISTER("g|1603", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Yukon (3.0L Duramax Diesel — dexosD SAE 0W-20, 7.0 qt With Filter, CARRIED From the Catalog\'s Verified Duramax Record)',
@@ -502,7 +502,7 @@ rows: [
 companion: 'Spec entry, <b>carried</b> and labelled carried: <b>SAE 0W-20 meeting dexosD, 7.0 US qt (6.6 L) with filter</b> — verified for the Yukon XL itself at 2025 in this catalog from GM\'s Duramax supplement record. It is NOT dressed as 2026-verified: the base 2026 owner\'s manual defers every diesel figure to the Duramax supplement, which was not read this run. <b>Never</b> use gasoline dexos1 oil in this engine — dexosD is a different, low-ash specification made for the DPF. Carried from the verified 2025 Yukon XL layer of this same vehicle. Grey rows are placeholders only.'
 }
 ], [19140,19230,19272,21266]);
-RPF_REGISTER("g|1660", [
+RPF_REGISTER("g|1659", [
 {
 partId: 'coolant-antifreeze', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Ford F-250 Super Duty (Motorcraft Yellow VC-13DL-G WSS-M97B57-A2; Gas 22.5 qt; Diesel Primary 31.7 qt + Secondary System, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -524,7 +524,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Cooling System Capacity and Specification sections (printed pp.469-470), engine-stated: every engine takes <b>Motorcraft Yellow Prediluted VC-13DL-G, WSS-M97B57-A2</b>. <b>Gas (6.8L shown, 7.3L same system family): 22.5 qt (21.3 L), variant All. Diesel: TWO systems — primary 31.7 qt (30 L), 33.3 qt (31.5 L) with auxiliary radiator; secondary 8.2 qt (7.8 L) with urea-injector cooling, 10.0 qt (9.5 L) with cooled compressor</b> — never quote one diesel total blindly. Ford Media\'s 2026 sheet prints the same figures. Yellow coolant darkening over time is normal per the book. Never mix colors or chemistries. Grey rows.'
 }
 ], [19692,19734]);
-RPF_REGISTER("g|1782", [
+RPF_REGISTER("g|1781", [
 {
 partId: 'key-fob', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -566,7 +566,7 @@ rows: [
 companion: 'Genesis Motor North America press release, Nov. 20, 2024 (read first-hand this run): the 2026 car is <b>available with Digital Key</b>, and <b>Smart Key access has been extended to the second row</b> for 2026. Fob, transmitter and provisioning numbers HELD by VIN; a replacement key is a programming job, not just a part sale. (The fob BATTERY is its own entry in this batch.) Grey rows.'
 }
 ], [22083,22210,22384,22535]);
-RPF_REGISTER("g|1872", [
+RPF_REGISTER("g|1871", [
 {
 partId: 'oil-filter', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lincoln Aviator (Cartridge — Number HELD For 2026, Order By VIN)',
@@ -608,7 +608,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 F66/F65 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>11428570590</b> is a cartridge element verified in this catalog for the 2014-2024 F56 Cooper Hardtop from MINI Service Information bulletin SI M11 01 17 (B36/B38/B46/B48 cars), with its later supersession 11428593186 already held in the live layer on secondary compilations only. The F66/F65 is a new generation and that bulletin does not name it, so the number is NOT asserted for 2026. The R56-era filter 11427512446 is a different, older part. Housing is separate. Match the cartridge removed or confirm by VIN at a MINI parts counter. Grey rows are placeholders only.'
 }
 ], [23395,23565,23605,24301]);
-RPF_REGISTER("g|1897", [
+RPF_REGISTER("g|1896", [
 {
 partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '2.5L T-GDI', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Genesis G70 (2.5L T-GDI / 2.5T — Number HELD For 2025 — Set Of 4, Order By VIN)',
@@ -640,7 +640,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job) — the same hold the live 2026 GLB layer carries for this partId. The earlier-year pairing is named here only as do-not-carry context: <b>NGK SILZKFR8F7S (stock 97566), factory gap 0.7 mm preset — do not re-gap</b> — is the plug NGK\'s catalogue assigns to the M260.920 applications and the plug verified in this catalog for the GLB 250 at 2020-2024. It is not asserted for 2025. <b>Holds and traps carried from the live layer:</b> the Mercedes OE plug number is held there too (the only GLB-by-name source for A0001590500 is a secondary marketplace listing, so no Mercedes-box number is printed); NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24392,24444,24554]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -670,5 +670,37 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> oxygen / air-fuel sensors ARE fitted upstream and downstream on both engines in this range (sensor form, thread and connector follow the engine and position fitted); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven heater-circuit and signal evidence (scope / scan data against a known mixture change) after wiring and exhaust-leak causes are ruled out, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Oxygen Sensor — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Oxygen Sensor - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Oxygen Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Oxygen Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26443,27525,31148]);
+], [26443,27525,31148,33867]);
+RPF_REGISTER("g|2240", [
+{
+partId: 'tailgate', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Tailgate (Truck) - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
+oemBrand: 'Ford (OEM)', oemPart: 'Tailgate (Truck) - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the tailgate is the 1999-2007 Super Duty form and splits by badging/trim; a tailgate that drops or will not latch is the cables, hinges and latch proven before a gate is ordered - a falling tailgate is a load-safety defect. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Tailgate (Truck) — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Tailgate (Truck) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33012,33881]);

@@ -684,7 +684,7 @@ rows: [
 companion: '2025 CX-50 Owner Manual CX-50_8MW6-EA-24B Edition 1 (617 pp.; genuine US book via disclosed manua.ls mirror) p.10-62: <b>SKYACTIV-G 2.5T — DOHC-16V in-line 4-cylinder, bore x stroke 89.0 x 100.0 mm (3.50 x 3.94 in), displacement 2,488.5 cc, compression ratio 10.5</b>. Same displacement and bore/stroke as the non-turbo engine, lower compression for boost — shared dimensions never make internal or boosted hardware interchangeable. Output figures are not printed in the owner book and are not headlined here. <b>Fence:</b> the 13.0:1 non-turbo engine and the CX-50 Hybrid are different scopes. Grey rows.'
 }
 ], [14116,14253]);
-RPF_REGISTER("g|1684", [
+RPF_REGISTER("g|1683", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Drive Belt — 2026 Toyota Sequoia (Automatic Tension Verified for 2026 in the 2026 Owner\'s Manual; Belt Number HELD)',
@@ -716,7 +716,7 @@ rows: [
 companion: '<b>Held honestly, with the routing fact verified:</b> the genuine 2026 hybrid owner\'s manual\'s Engine table (OM0C085U, printed p.569, read first-hand this run) verifies <b>drive belt tension: automatic adjustment</b> on the V35A-FTS, but prints <b>no belt part number and no routing diagram</b>, and no Toyota primary source read this run pinned a belt number to the 2026 hybrid Tundra — the hybrid\'s belt is not assumed identical to the gas truck\'s. Confirm by VIN at a Toyota dealer. Grey rows are placeholders only.'
 }
 ], [19889,19986,19987]);
-RPF_REGISTER("g|1743", [
+RPF_REGISTER("g|1742", [
 {
 partId: 'rear-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Kia EV9 (13.6 in Vented Disc — Rotor Number HELD)',
@@ -758,7 +758,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed — no dimension is borrowed from the 2026 layer, the Silverado, or any other year. <b>Carried, labelled:</b> the live 2026 layer records that its manual prints no rear rotor diameter, thickness or part number, that rear rotors differ SRW vs DRW, and the related wheel-nut torque of <b>140 lb ft</b> with a warning that uneven wheel-nut torque causes pulsation and rotor damage; the live 2025 layer\'s brake-fluid entry records the system fluid as <b>GM approved DOT 4 only</b>. Both carried as context only, never as a 2025 rotor source. Rotors are replaced in axle pairs with pads as a set; confirm by axle, SRW/DRW and VIN, and measure the rotor coming off. Grey rows are placeholders only.'
 }
 ], [21053,21225,25803,25821]);
-RPF_REGISTER("g|2055", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Oil - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -910,7 +910,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: engine oil grade and capacity follow the engine fitted; no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual and the oil filler cap on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26675,26883,27037,27259,27468,27713,27926,28396,29592,29748,29963,30174,30395,30795,31561]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Drain Plug Gasket (general view) - 2016-2021 Honda Civic (HELD)',
@@ -932,7 +932,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drain plug sealing washer on this car is covered in the oil-drain-plug entry - order from that entry. This general view exists so the washer is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29837,30053]);
-RPF_REGISTER("g|2126", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'steering-shaft', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Intermediate Steering Shaft - 2017-2022 Honda CR-V (HELD)',
@@ -1074,7 +1074,7 @@ rows: [
 companion: '<b>Held honestly:</b> the intermediate shaft splits by the column/rack form fitted; a clunk on lock-to-lock turns is the shaft joint, the rack mounts and the tie rods proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31706,32055,32161,32263,32365,32467,32569,32671,32773,32875,32977,33081,33186,33294]);
-RPF_REGISTER("g|2145", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'rear-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Bumper Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1226,7 +1226,7 @@ rows: [
 companion: '<b>Held honestly:</b> the rear cover splits by the sedan body form; covers ship unpainted and the reinforcement behind it is checked with the cover off. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31727,31964,32072,32180,32282,32384,32486,32588,32690,32792,32894,32996,33099,33208,33316]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'door-check', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Check Strap - 2017-2022 Honda CR-V (HELD)',

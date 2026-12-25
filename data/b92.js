@@ -398,8 +398,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a cabin air filter IS fitted behind the glove box on forms in this range; no Motorcraft filter number was verified first-hand in this build, so none is printed. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Cabin Air Filter — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Discovery only: cabin filter fitment splits across GMT800 years/trims (early trucks have a serviceable filter, later trucks may not) - held until the year split is verified in a primary GM source. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11902,11950,11979,12085,12130,12169,12305,19091,25870,30172,31559]);
+], [11902,11950,11979,12085,12130,12169,12305,19091,25870,30172,31559,33874]);
 RPF_REGISTER("g|1131", [
 {
 partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -857,7 +867,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 2026 manual prints no filter number; <b>26350-2M000</b> is carried from this catalog\'s live 2024-2025 Santa Fe Hybrid entry, where WIX\'s WL10473 application data names the Santa Fe Hybrid year by year for 2024 and 2025 — labelled carried for 2026, confirm by VIN. Cartridge service kit — drain the housing cap first; the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Grey rows.'
 }
 ], [16951,16992,17035,17118]);
-RPF_REGISTER("g|1668", [
+RPF_REGISTER("g|1667", [
 {
 partId: 'headlight-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ford F-250 Super Duty (Low Series H11L/9005LL; Mid/High Series LED, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -889,7 +899,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19705,19747,19915]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Auxiliary Water Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1071,7 +1081,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric auxiliary water pump IS fitted on the Hybrid forms in this range for the inverter / heater circuits; whether one exists on a gasoline form follows the trim fitted; no pump number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25969,26123,28079,28506,28709,28908,29117,29331,29492,29646,30064,30284,30515,30697,30895,31113,31451,31677]);
-RPF_REGISTER("g|2188", [
+RPF_REGISTER("g|2187", [
 {
 partId: 'clock-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Clock Spring (SRS) - 2017-2022 Honda CR-V (HELD)',

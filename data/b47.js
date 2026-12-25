@@ -601,7 +601,7 @@ rows: [
 companion: '<b>Held honestly:</b> no pcv valve part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> confirm by VIN; no PCV number or service interval is printed in the 2025 owner manual read first-hand in the batch 1311 run. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17200,20881,20920,21013,21112,21963,25692]);
-RPF_REGISTER("g|1587", [
+RPF_REGISTER("g|1586", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '1500', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Ram 1500 (Mopar ZF 8 and 9 Speed ATF Only, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -643,7 +643,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L Chassis Fluids table (p.352) states for the <b>8-Speed Automatic 8HP75: use only Mopar ZF 8 & 9 Speed ATF, or equivalent</b>, warning the wrong fluid may affect function or performance. <b>Not ATF+4 and not ATF 818</b> — the book assigns ATF 818 to the diesel\'s TorqueFlite (own entry). Capacity, pan and filter numbers HELD. Grey rows.'
 }
 ], [19085,19361,19531,19573]);
-RPF_REGISTER("g|1644", [
+RPF_REGISTER("g|1643", [
 // Batch 932: GMC Sierra 2500HD 2026 completion layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -666,7 +666,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Chevrolet/GMC 6.6L Duramax Diesel Engine Supplement (86595977 C, read first-hand this run) prints at p.65: <b>Engine 6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN Code Y, Type V8</b>. Output is not printed in the supplement; GM\'s own Powered Solutions L5P specification and GMC\'s 2026 Sierra HD pages rate this engine <b>470 hp at 2,800 rpm and 975 lb-ft at 1,600 rpm</b>, compression 16.0:1, common-rail direct injection, B20 compatible. <b>3500HD capability (GMC\'s own 3500 HD spec highlights, read first-hand this run):</b> with this engine in a <b>Regular Cab long-bed dual-rear-wheel</b> truck, max available gooseneck/fifth-wheel towing is <b>36,000 lb</b> and max available payload <b>7,290 lb</b>; Crew Cab DRW rates 31,440 lb gooseneck and 6,658 lb payload, Double Cab DRW 31,580 lb and 6,820 lb — configuration decides, and the truck\'s own labels govern. <b>Trap:</b> the same 6.6L displacement as the L8T gasoline V8 — a completely different engine. Grey rows.'
 }
 ], [19646,19824]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1944", [
 {
 partId: 'torque-converter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Torque Converter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

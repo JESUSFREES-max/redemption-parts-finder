@@ -738,7 +738,7 @@ rows: [
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): the 7 Series fastens its wheels with <b>lug bolts</b>, and the wheel-change / lug-bolt-lock section states <b>the tightening torque is 101 lbs ft / 140 Nm</b> (the book also warns to use only a lug wrench, never an impact wrench, on the wheel lock bolt). This matches the live G-chassis BMW figures in this catalog — here verified in the 2025 7 Series book itself. The OE bolt part number is not printed in the book and stays held — order by VIN. Grey rows.'
 }
 ], [15719,16597]);
-RPF_REGISTER("g|1600", [
+RPF_REGISTER("g|1599", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (5.3L V8 L84 — DEX-COOL 50/50, 15.6 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -760,7 +760,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s Recommended Fluids table specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and its capacities table prints <b>5.3L V8 cooling system 15.6 US qt (14.8 L)</b> — by engine, not by wheelbase, so the XL takes the same fill as the short truck with the same engine, verified here rather than assumed. Drain and fill on the manual\'s schedule (six years). <b>Trap:</b> green conventional coolant is not interchangeable with DEX-COOL. Grey rows are placeholders only.'
 }
 ], [19131,21247]);
-RPF_REGISTER("g|1639", [
+RPF_REGISTER("g|1638", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Silverado 2500HD (GM Power Steering Fluid, 2.1 qt, Verified for 2026 in Both 2026 Books)',
@@ -782,7 +782,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) lists the <b>Hydraulic Power Steering System: GM Power Steering Fluid (see your dealer)</b> with a reservoir in the engine compartment (p.291), its Capacities table (p.372) prints <b>2.0 L / 2.1 qt</b>, and the 2026 Duramax supplement repeats the same fluid line and 2.1 qt (pp.61, 64) — both engines verified, so this entry is unscoped, following the Batch 931 convention. This is a hydraulic system, not electric steering. Do not substitute ATF on color alone; the exact GM fluid bottle number is HELD. Grey rows.'
 }
 ], [19622,19790]);
-RPF_REGISTER("g|1645", [
+RPF_REGISTER("g|1644", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Sierra 2500HD Duramax (SAE 15W-40 API CK-4/CJ-4, 10.0 qt With Filter, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -804,7 +804,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Engine Oil section (pp.46-48) specifies <b>SAE 15W-40</b> (SAE 5W-40 may be used to improve cold starting below freezing), its Recommended Fluids table (p.61) requires <b>engine oils with the letters CJ-4 or CK-4</b>, and its Capacities table (p.64) prints <b>Engine Oil with Filter 9.5 L / 10.0 qt</b>. Change on the Oil Life System, at least once a year. <b>Traps:</b> the gasoline L8T takes dexos1 5W-30 — a different oil entirely; dexosD is the 3.0L Duramax\'s specification, not this 6.6L\'s. Grey rows.'
 }
 ], [19647,19825]);
-RPF_REGISTER("g|1843", [
+RPF_REGISTER("g|1842", [
 {
 partId: 'wiper-blades', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22880,22943,22963]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2027", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,

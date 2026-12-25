@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Toyota source read this run pins a TPMS sensor number to the 2026 GR86, and no number is borrowed from another Toyota or a universal-sensor listing — confirm by VIN. A Tire Pressure Monitor System is standard on all 2026 grades (Toyota pressroom). Cold pressure is 35 psi front and rear for both tire sizes (2026 manual, pp.388-389). A replacement sensor may need a relearn before the warning clears. Grey rows are placeholders only.'
 }
 ], [16212,16378,16769]);
-RPF_REGISTER("g|1588", [
+RPF_REGISTER("g|1587", [
 {
 partId: 'brake-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 GMC Yukon (DOT 4, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -792,7 +792,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual specifies <b>GM approved DOT 4 Hydraulic Brake Fluid</b>, replacement <b>every five years</b> on its schedule, from a clean sealed container only. <b>Trap:</b> DOT 3 is not a substitute spec for this truck, and a falling level is a leak check first, not a top-up. Grey rows are placeholders only.'
 }
 ], [19105,19245,19282,19621,19789,20301,21253]);
-RPF_REGISTER("g|1620", [
+RPF_REGISTER("g|1619", [
 {
 partId: 'headlight-bulb', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ram 2500 (None — All Headlamps Are LED Assemblies for 2026, Verified in the 2026 Owner\'s Manual)',
@@ -814,7 +814,7 @@ rows: [
 companion: 'Spec entry — <b>verified NONE for 2026</b>: the genuine 2026 manual\'s bulb chart (p.320) lists <b>Low & High Beam: LED</b> with the note to see an authorized dealer for LED replacement, and its exterior-bulb section (p.321) states \'This vehicle is equipped with LED lamps.\' There is <b>no H11LL or 9005LL fitment at 2026 scope</b> — those halogen numbers belong to this catalog\'s 2019-2025 Ram layers only. Assembly numbers HELD by VIN and trim. Grey rows are placeholders only.'
 }
 ], [19541,19584]);
-RPF_REGISTER("g|1676", [
+RPF_REGISTER("g|1675", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 Ford F-250 Super Duty Single Rear Wheel (Valve Stem Outward Front and Rear — Carried From the Verified 2024 Layer; Size HELD)',
@@ -836,7 +836,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the spare-handling rule is carried from this catalog\'s verified 2024 F-350 layer — the 2024 book\'s Changing a Road Wheel section (esp. its F-350 pages) places the spare valve stem <b>facing outward in both the front and rear single-rear-wheel positions; on dual-rear-wheel trucks the stem faces OUTWARD when replacing the inner dual and INWARD when replacing the outboard dual</b>, winch stowed with a minimum of three clicks and the tire flat against the frame. That DRW flip is an F-350 (and F-450) rule — the F-250 layer\'s SRW-only wording does not cover a dually. The 2026 book keeps its Changing a Road Wheel chapter, but that section was not read page-by-page this run, so the fact stays labelled carried for 2026. Tire and wheel size, load rating and TPMS fitment HELD to the door label and VIN — Ford Media\'s 2026 tire table (see the tires entry) gives the road fitments, never assume the spare matches them. Grey rows.'
 }
 ], [19719,19761]);
-RPF_REGISTER("g|1678", [
+RPF_REGISTER("g|1677", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Ford F-250 Super Duty (R-134a Carried From the Verified 2024 Layer; Charge HELD — the 2026 Book Prints No Charge)',
@@ -868,7 +868,7 @@ rows: [
 companion: '<b>Carried, charge held:</b> the refrigerant TYPE is carried from this catalog\'s verified 2024 Super Duty layer — the 2024 book printed R-134a (YN-19) for this truck line, and no 2026 primary source read this run prints a refrigerant change: the genuine 2026 owner\'s manual\'s climate chapter states only that an under-hood label identifies the refrigerant fitted and that only qualified personnel should service the system. <b>Charge quantity HELD:</b> no 2026 source read this run prints a charge weight (the 2024 figure is NOT carried across generations of the book) — charge by the under-hood label on the individual truck. Never assume the F-150\'s refrigerant or charge applies to a Super Duty. Grey rows.'
 }
 ], [19723,19765,19931]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1977", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Mounting Seal — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1060,7 +1060,7 @@ rows: [
 companion: '<b>Held honestly:</b> the high-pressure fuel pump mounting seal is a one-time-use seal - replace it new every time the pump is removed, never reuse the old seal, and torque the pump down evenly per the procedure for the engine fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26026,27302,27511,27739,27950,28576,28978,29391,29734,29841,30137,30358,30577,30762,30954,31167,31348,31523,31843]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1984", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

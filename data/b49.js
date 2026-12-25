@@ -864,7 +864,7 @@ rows: [
 companion: 'Spec entry — US specification data for the 2025 car, read this run, lists <b>electric power-assist speed-sensing steering</b>: this car has <b>no hydraulic power-steering pump, no reservoir and no power-steering fluid to buy or top up</b>. Heavy steering or a steering warning on a 2025 Cayenne is an electrical/sensor diagnosis, not a fluid top-up — do not add hydraulic fluid anywhere on the strength of an older car\'s layout. Grey rows.'
 }
 ], [15467,15545]);
-RPF_REGISTER("g|1667", [
+RPF_REGISTER("g|1666", [
 {
 partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Exterior Light Bulbs — 2026 Ford F-250 Super Duty Pickup (Series Split Chart Verified for 2026 in the 2026 Owner\'s Manual Bulb Chart)',
@@ -896,7 +896,7 @@ rows: [
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
 ], [19704,19746,19914]);
-RPF_REGISTER("g|2024", [
+RPF_REGISTER("g|2021", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -919,3 +919,26 @@ rows: [
 companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26448,27530]);
+RPF_REGISTER("g|2247", [
+{
+partId: 'tpms-sensor', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'TPMS Sensor — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'TPMS Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Not equipped from factory - any TPMS on a Gen1 is aftermarket add-on only.',
+companion: 'VERIFIED NEGATIVE: No tire pressure monitoring system on 1995-2004 Tacoma. TPMS arrived on Tacoma for 2006+ (Toyota\'s own 2006 alloy-wheel install doc scopes TPMS to that generation; the 2004 owner manual tire section covers manual pressure checking only, with no TPMS warning light or sensor service). Valves are plain rubber tubeless valves EPC 90080-45001 / 90080-45006. Do not sell a sensor for this generation. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tpms-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'TPMS Sensor — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'TPMS Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'TPMS Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'TPMS Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Direct TPMS was not fitted to GMT800 Silverado 1500 1999-2006 in this form (TPMS arrives on the GMT900 generation) - verified negative for a direct in-wheel sensor entry. Confirm by VIN/trim. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [33726,33845]);

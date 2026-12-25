@@ -553,7 +553,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — suspension mounting bolts are a named ch.8 inspection item in the 2025 book (p.8-13); bar, link design and numbers are <b>not printed</b> in that owner book — carried across to the 2024 car of the same generation and labelled carried. The 2024 book read this run likewise names only the generic <b>suspension mounting bolts</b> check (check the suspension connections for looseness or damage; retighten to the specified torque) and prints no link design or number — so no 2024-specific link fact is promoted here. Front and rear link sameness is <b>NEEDS CONFIRMATION</b>, never assumed; replace links in axle pairs and check joint play with the suspension loaded. <b>Overlap disclosed:</b> a wide engine-less 2023-2024 sway-bar-link HELD entry already exists in this catalog — it also holds the number; nothing conflicts. Numbers HELD by corner and VIN. Grey rows.'
 }
 ], [14185,14207,25597]);
-RPF_REGISTER("g|1593", [
+RPF_REGISTER("g|1592", [
 {
 partId: 'wheel-rim', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Wheels — 2026 GMC Yukon (20-in Standard, 22-in Available, 24-in Denali Ultimate — Verified for 2026 in GMC Pressroom Specifications)',
@@ -575,7 +575,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>20-in aluminum standard, 22-in aluminum available, 24-in standard on Denali Ultimate</b>. No GM wheel part number or offset was verified for 2026, so none is printed — confirm by VIN and match the size stamped on the wheel coming off. Grey rows are placeholders only.'
 }
 ], [19117,21260]);
-RPF_REGISTER("g|1681", [
+RPF_REGISTER("g|1680", [
 {
 partId: 'complete-transmission', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Complete Transmission — 2026 Toyota Sequoia (10-Speed Automatic With Bell-Housing Motor Generator, Verified for 2026 in Toyota Pressroom; Assembly Number HELD)',
@@ -597,7 +597,7 @@ rows: [
 companion: 'Unit <b>verified for 2026, number held</b>: Toyota\'s 2026 Tundra release material (read in search extract this run) describes the i-FORCE MAX hybrid\'s <b>10-speed automatic with the motor generator within the bell housing between the twin-turbo engine and the transmission</b> — a conventional automatic, not an e-CVT; the genuine 2026 hybrid manual (OM0C085U) verifies its fluid as Toyota Genuine ATF WS, 12.4 qt. reference (printed p.572) — the hybrid figure, not the gas book\'s 11.7 qt. <b>Held honestly: no primary source read this run printed a complete-transmission assembly number for the 2026 hybrid Tundra, so none is printed — a complete unit is priced by VIN.</b> The gas truck\'s complete transmission has its own live entry. Grey rows.'
 }
 ], [19872,19984]);
-RPF_REGISTER("g|1765", [
+RPF_REGISTER("g|1764", [
 {
 partId: 'inverter-radiator', make: 'Toyota', model: 'Tacoma', motor: 'Hybrid', engine: '2.4L Hybrid', y0: 2026, y1: 2026,
 title: 'Inverter / Power Control Unit Radiator — 2026 Toyota Tacoma Hybrid i-FORCE MAX (Separate PCU Circuit — Number HELD) (CARRIED — Verified for 2026 in Batch 886, Same Generation)',
@@ -619,7 +619,7 @@ rows: [
 companion: 'The PCU cooling circuit rejects its heat through its own low-temperature radiator, distinct from the heater-circuit radiator — but the 2026 car sits on a <b>new platform</b> (Subaru U.S. Media Center 2026 Solterra press kit (read first-hand this run)) and no PCU radiator number was verified from a Subaru catalog line this run: HELD by VIN. Hoses and seals in the audit with any listing.'
 }
 ], [22023,22097]);
-RPF_REGISTER("g|1925", [
+RPF_REGISTER("g|1924", [
 {
 partId: 'washer-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Windshield Washer Pump — 2010–2015 Toyota Prius (Number HELD)',
@@ -661,7 +661,7 @@ rows: [
 companion: 'Coverage note: in this build the verified research for this part covers 1995-2000 (see those entries). The number for 2001-2004 was not read in a primary Toyota source in this build, so this year range is HELD rather than guessed or carried over from another year. Confirm by VIN at a Toyota parts counter. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25449,26492,31909,33696]);
-RPF_REGISTER("g|1989", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oil Filter Housing Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -723,7 +723,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter housing sealing arrangement IS fitted in this range - the 3.5L V6 uses a cartridge filter housing whose seals are renewed with the element, and housing-to-engine sealing follows the engine fitted; no gasket number was verified in this build, so none is printed - a housing leak is proven by cleaning and re-checking the leak path before parts are ordered, because a pinched element O-ring mimics a housing gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26102,29853,30497,30878,31097,31236]);
-RPF_REGISTER("g|2177", [
+RPF_REGISTER("g|2176", [
 {
 partId: 'headrest', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Headrest - 2017-2022 Honda CR-V (HELD)',
@@ -886,3 +886,25 @@ sizeNote: 'Match by seat type and trim code, not just year.',
 companion: 'Separate headrests on bucket and split-bench seats (cloth-face bucket with separated headrests documented on SR5); solid bench/low-back variants differ. Post spacing is seat-specific — verify. Colour/trim must match. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31761,32001,32113,32215,32317,32416,32521,32623,32725,32827,32926,33032,33134,33243,33351,33777]);
+RPF_REGISTER("g|2250", [
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
+title: 'Glow Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL only) (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Glow Plugs - number HELD (DIESEL only)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Glow plugs exist ONLY on the 6.6L Duramax DIESEL version of this truck - GAS trucks have spark plugs instead and no glow plugs. Number held until read in the Duramax Supplement / primary GM source. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 3500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
+title: 'Glow Plugs — 1999–2006 Chevrolet Silverado 3500HD (6.6L Duramax DIESEL only) (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Glow Plugs - number HELD (DIESEL only)',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD (DIESEL only)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Glow plugs exist ONLY on the 6.6L Duramax DIESEL version of this truck - GAS trucks have spark plugs instead and no glow plugs. Number held until read in the Duramax Supplement / primary GM source. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33891,33895]);

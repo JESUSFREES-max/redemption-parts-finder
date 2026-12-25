@@ -629,7 +629,7 @@ rows: [
 companion: 'Rear pads to <b>FMSI D1724</b> — the fitment already verified for the 2017-2025 Ridgeline in this catalog\'s depth build (Honda 43022-TG7-A00 / 43022-TZ5-A00 family). Service trigger from the 2025 book: inspect front and rear brakes and check parking brake adjustment at every <b>B service</b> (read first-hand); the book prints no pad number (disclosed). This truck has an electric parking brake — follow the service procedure for the rear calipers rather than forcing the pistons back. Grey rows.'
 }
 ], [15168,15201]);
-RPF_REGISTER("g|1606", [
+RPF_REGISTER("g|1605", [
 // Batch 929: Ram 2500 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
@@ -653,7 +653,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>6.4L HEMI V8 at 405 maximum horsepower and 429 lb-ft</b>, with <b>maximum gas towing 18,150 lb and maximum gas payload 7,590 lb, properly equipped</b>. The genuine 2026 Owner\'s Manual (E5, vehicleinfo.mopar.com, read first-hand this run) carries full 6.4L gasoline sections — fuel (p.345), fluids (pp.348-349), capacities (p.353) and its own Maintenance Plan (p.288). <b>Two engines only for 2026</b> — this HEMI and the High-Output 6.7L Cummins (own entry). <b>2500 fence:</b> the Ram 2500\'s maximum gas payload is 3,930 lb — that is the smaller truck\'s figure, never this one-ton\'s. <b>Trap:</b> Ram 1500 HEMI figures (395 hp) and Ram 3500 Chassis Cab figures are different trucks and are NOT used here. Grey rows.'
 }
 ], [19520,19562]);
-RPF_REGISTER("g|1652", [
+RPF_REGISTER("g|1651", [
 {
 partId: 'serpentine-belt', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Drive Belts — 2026 GMC Sierra 2500HD Duramax (Engine Belt Routing Single/Dual Generator Plus Separate Fan Drive Belt, Verified for 2026 — Belt Numbers HELD)',
@@ -675,7 +675,7 @@ rows: [
 companion: '<b>Routing verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement\'s Engine Drive Belt Routing page (p.65) prints <b>single-generator and dual-generator routings plus a separate Fan Drive Belt Routing</b> — this diesel runs TWO belts, and which engine belt a truck takes depends on its generator fitment. No belt part number is printed in the supplement or the owner\'s manual, so none is headlined. Match generator count and belt length off YOUR truck and confirm by VIN. Grey rows.'
 }
 ], [19662,19835]);
-RPF_REGISTER("g|1742", [
+RPF_REGISTER("g|1741", [
 {
 partId: 'front-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Kia EV9 (14.2 in Vented Disc — Rotor Number HELD)',
@@ -717,7 +717,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (spec data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>4-wheel antilock, 4-wheel disc brakes with DURALIFE rotors</b> for this truck. <b>Carried, labelled:</b> the live 2026 layer prints no rotor diameter, thickness or number either — it warns that improperly torqued wheel nuts can lead to brake pulsation and rotor damage and sets wheel nut torque at <b>140 lb ft (190 Nm)</b> — and the live 2025 layer\'s front-brake-pads entry records pads replaced as complete axle sets under a Brake Pad Life system; both carried as context only, never as a 2025 rotor source. Rotor fitment splits by SRW vs DRW and front axle rating; confirm by VIN, and never borrow a Silverado 3500HD rotor figure for this GMC. Grey rows are placeholders only.'
 }
 ], [21052,21224,25790,25809]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'dipstick', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Engine Oil Dipstick — 2024–2026 Lexus TX 350 (2.4L T24A-FTS Turbo)',
@@ -749,7 +749,7 @@ rows: [
 companion: '<b>Held honestly:</b> the dipstick splits by tube form fitted; a broken handle or a stick that reads wrong is replaced as the stick matched to the tube on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28491,33179,33287]);
-RPF_REGISTER("g|2144", [
+RPF_REGISTER("g|2143", [
 {
 partId: 'front-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Bumper Cover - 2017-2022 Honda CR-V (HELD)',
@@ -899,9 +899,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front cover splits by the 1998-2000 E110 facelift form; covers ship unpainted - paint is counted with the job, and the reinforcement and brackets behind it are checked before the cover is blamed. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Front Bumper Cover — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207,33315]);
-RPF_REGISTER("g|2176", [
+], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207,33315,33878]);
+RPF_REGISTER("g|2175", [
 {
 partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Seat Motor - 2017-2022 Honda CR-V (HELD)',
