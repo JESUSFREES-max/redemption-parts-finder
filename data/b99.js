@@ -897,7 +897,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22668,22781]);
-RPF_REGISTER("g|2144", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
@@ -1070,7 +1070,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the rear reinforcement is the step-bumper structure itself on most trucks, splitting by bed/cab and tow fitment; crash damage is never straightened. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211,33319,33741,34058]);
-RPF_REGISTER("g|2210", [
+RPF_REGISTER("g|2206", [
 {
 partId: 'cargo-organizer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cargo Organizer / Net - 2017-2022 Honda CR-V (HELD)',
@@ -1232,7 +1232,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. cargo organisers for this pickup are bed/under-seat accessories matched to cab and bed form; no factory number is printed for this slot. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31797,32040,32149,32251,32353,32455,32557,32659,32761,32863,32965,33068,33170,33279,33387,34118]);
-RPF_REGISTER("g|2265", [
+RPF_REGISTER("g|2261", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rack & Pinion Steering Gear — 1999–2006 Chevrolet Silverado 1500',

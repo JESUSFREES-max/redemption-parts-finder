@@ -485,7 +485,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 wheel bolt torque, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer verifies <b>120 Nm (90 ft lbs)</b> for the 8V car — do not assume it carries to 2026; confirm the torque for the actual car. These are bolts, not lug nuts, despite the partId name. Tighten crosswise and re-check with a torque wrench. Grey rows are placeholders only.'
 }
 ], [22527,22861,23198]);
-RPF_REGISTER("g|1945", [
+RPF_REGISTER("g|1943", [
 {
 partId: 'crankshaft-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Seal (Front) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -527,259 +527,7 @@ rows: [
 companion: 'Discovery only: front crankshaft seal 90311-40022 appears consistently in FSM-based 5VZ timing belt parts lists and OEM kit contents (one per job, with cam seals 90311-38051 x2). Not read on a genuine-part page in this pass, so held - but it is a mandatory companion part at every 90k timing belt service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26104,31084,33437]);
-RPF_REGISTER("g|1969", [
-{
-partId: 'maf-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Mass Air Flow (MAF) Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Mass Air Flow (MAF) Sensor — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Mass Air Flow (MAF) Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Mass Air Flow (MAF) Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this entry stays HELD, exactly as recorded in batches 1332-1335: the Diesel Supplement names neither a MAF nor a MAP sensor for this truck, and supplement silence cannot prove which air-metering arrangement the truck uses, so no sensor number or non-fitment claim is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Mass Air Flow (MAF) Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> engine load sensing on the 2GR-FXE uses a mass air flow sensor in the intake tract (the engine-category MAF entry is already in this catalog); this fuel-system entry is held for the same part - its number was not verified in a primary source read for this car, so none is printed, and a MAF code is diagnosed before a sensor is ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Mass Air Flow (MAF) Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a MAF sensor IS fitted in the intake tract; its number was not verified in this build - a MAF code is proven by live airflow data and intake-leak checks before the sensor is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Mass Air Flow (MAF) Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a MAF fault is proven by live-data comparison against calculated load/speed-density expectations before ordering; see also the engine-section MAF entry in batch 1435 cross-reference. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Mass Air Flow (MAF) Sensor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a MAF fault is proven by live-data comparison before ordering; see also the engine-section MAF listing - do not buy the same sensor twice under two names. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Mass Air Flow (MAF) Sensor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car meters air with a MAF sensor in the form this part type assumes, versus a speed-density arrangement, was not verified in this build - confirm the sensor fitted on the car before ordering, and never condemn a sensor without signal testing. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Mass Air Flow (MAF) Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this engine meters air with a MAF sensor or by speed-density (MAP) calculation was deliberately not asserted in this build - confirm the sensor form on the car before ordering; the engine-category mass air flow entry carries the same caution. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Mass Air Flow (MAF) Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this Fuel-view part type is counted separately in the coverage tree; the air-flow sensing form on this car was not verified in this build - see also the mass-air-flow-sensor entry for this car, and never buy both views for the same sensor. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Mass Air Flow (MAF) Sensor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this specific car meters air with a MAF sensor in the form this part type assumes was not verified in this build - confirm the sensor form on the intake before ordering, and a sensor fault is proven by signal testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Mass Air Flow (MAF) Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - this is the Fuel System view of the sensor; see also the Engine mass air flow entry for this car, and never buy both views for the same job. A sensor fault is proven by signal and circuit testing before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Mass Air Flow (MAF) Sensor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a MAF sensor IS fitted; its number was not verified in this build - a sensor is condemned on proven signal testing against a known-good reading first, and the intake tract is checked for leaks before the sensor is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Mass Air Flow (MAF) Sensor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the air-metering sensor arrangement for this engine was not verified in this build - air-metering faults are proven by signal, circuit and intake-leak testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Mass Air Flow (MAF) Sensor — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted; its number was not verified in this build - a sensor fault is proven by signal and circuit testing, and contamination or intake leaks are ruled out before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Mass Air Flow (MAF) Sensor - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this engine meters air with a MAF sensor or a MAP-based (speed-density) arrangement was not verified in this build, so no form or number is printed - the engine entry already carries a HELD mass-air-flow-sensor record from the engine batch; confirm the metering arrangement on the actual car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Mass Air Flow (MAF) Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> DUPLICATE VIEW caution: this is the same sensor covered in the mass-air-flow-sensor entry - order from that entry. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Mass Air Flow (MAF) Sensor - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted in the intake tract (form differs by engine); its number was not verified in this build - a MAF is condemned on proven signal testing against calculated load, never on a fuel-trim code alone, and a contaminated element is cleaned before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Mass Air Flow (MAF) Sensor - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> air metering on this truck differs by engine - some forms meter with a MAF sensor and others are speed-density (MAP-based) with no MAF fitted, so the engine fitted to the actual truck is the referee; no sensor number was verified in this build - a metering fault is proven by scan-data plausibility testing, and a sensor is never condemned for a dirty element alone. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Mass Air Flow (MAF) Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the mass air flow sensor for this truck is covered in the mass-air-flow-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; the diagnostic standard is the same - proven scan-plausibility evidence, never a lean code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Mass Air Flow (MAF) Sensor - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: airflow sensing for this truck is also covered in the mass-air-flow-sensor entry - the gasoline engines are speed-density (MAP-based) and the EcoDiesel form differs, so the engine fitted is the referee. This view exists so the sensor is findable under either tree name. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Mass Air Flow (MAF) Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: the mass air flow sensor for this truck is covered in the mass-air-flow-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; the diagnostic standard is the same - proven scan-plausibility evidence, never a lean code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Mass Air Flow (MAF) Sensor - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on both engines in this range; no sensor number was verified in this build, so none is printed - a MAF sensor is condemned on proven signal evidence against intake, vacuum-leak and wiring checks, and cleaning is tried before replacement when contamination is the evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1846-1848). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Mass Air Flow (MAF) Sensor - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a mass air flow sensor IS fitted on both engines in this range; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal evidence against specification after intake leaks, air filter and wiring causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Mass Air Flow (MAF) Sensor - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an air-flow metering sensor IS fitted on forms in this range (mass-air or speed-density strategy by engine); no sensor number was verified in this build, so none is printed - sensor form and whether a MAF element exists at all follow the engine fitted to the actual vehicle, which is the referee, and a sensor is condemned on proven signal evidence, never cleaned or condemned on a code alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Mass Air Flow (MAF) Sensor - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the mass air flow sensor sits in the intake tract ahead of the turbo on 1.5L forms and meters intake air for fueling; a contaminated element causes lean and drivability faults, and sensor forms differ by engine - match to the engine fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'maf-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Mass Air Flow (MAF) Sensor — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the MAF sensor splits by engine and year form; a MAF fault is proven by scan-data grams/second against RPM/load and by checking for intake leaks and a dirty sensing element before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26023,26622,26842,27074,27296,27505,27733,27944,28169,28375,28570,28972,29196,29385,29533,29728,30352,30566,30756,30949,31060,31342,31517,31837,34216]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1994", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -821,7 +569,7 @@ rows: [
 companion: 'Positive/negative cable assemblies differ by engine and cab; OE cable numbers not read in a primary source this pass - held. Trap: 5VZ ground and starter cable routing differs from 4-cylinder; corroded ends mimic starter/alternator failure - voltage-drop test before replacing components. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26167,26425,29689,33556]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -843,7 +591,7 @@ rows: [
 companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted on every form in this range; no reservoir number was verified in this build, so none is printed - a reservoir is condemned on proven cracking or leakage, and the pump grommet seal is renewed with it. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26476,31271]);
-RPF_REGISTER("g|2263", [
+RPF_REGISTER("g|2259", [
 {
 partId: 'battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Battery (12V) — 1999–2006 Chevrolet Silverado 2500HD (HELD)',

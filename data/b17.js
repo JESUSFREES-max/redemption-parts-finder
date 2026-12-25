@@ -555,7 +555,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
 ], [22392,22439]);
-RPF_REGISTER("g|1997", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -807,7 +807,7 @@ rows: [
 companion: 'Amperage/RPO splits (105A/130A/145A era) require a GM Parts Catalog pull by RPO/VIN. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26165,26316,26824,27093,27334,27544,27770,27982,28152,28359,28617,28864,28958,29369,29687,29912,30113,30333,30738,31331,31500,31819,33856,33944,33965]);
-RPF_REGISTER("g|2186", [
+RPF_REGISTER("g|2182", [
 {
 partId: 'shift-knob', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Shift Knob - 2017-2022 Honda CR-V (HELD)',

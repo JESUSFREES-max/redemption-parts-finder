@@ -1031,7 +1031,7 @@ rows: [
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
 ], [25288,29105]);
-RPF_REGISTER("g|1958", [
+RPF_REGISTER("g|1955", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Feed O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1153,7 +1153,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. turbo oil feed o-ring split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26005,28498,28900,29846,30274,30507,30688,30888,31104,31442,31667,34291]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'tie-rod-inner', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Inner Tie Rod - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1395,7 +1395,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. inner tie rod split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26418,26613,26813,27057,27279,27488,27700,27913,28141,28348,28553,28745,29149,29512,30102,30322,30543,30727,30927,31292,31489,31808,34027,34329]);
-RPF_REGISTER("g|2118", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'ICCU (Integrated Charging Control Unit) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1417,7 +1417,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no ICCU on this truck - that unit belongs to dedicated EV platforms; this gasoline truck charges its 12V battery with a conventional alternator on the alternator entry. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31392,34240]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'horn', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Horn - 2017-2022 Honda CR-V (HELD)',
@@ -1599,7 +1599,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. horn split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31709,31946,32058,32164,32266,32367,32469,32572,32674,32776,32878,32980,33083,33189,33297,33547,34033,34340]);
-RPF_REGISTER("g|2218", [
+RPF_REGISTER("g|2214", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',

@@ -911,7 +911,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>G12evo</b> coolant (VW TL 774-L) for every year of this car — Audi TSB 19-19-98 puts model year 2019+ on G12evo and the RS Q8 starts in 2020, so there is no G13 split year here; genuine premix gallon <b>G12E0501GRTU</b> (50/50, ready to use), concentrate G12E100M2. <b>Capacity HELD:</b> no RS Q8 coolant capacity is printed in the live layer, and none is printed here — top up to the reservoir mark. <b>Trap, carried:</b> Zerex G40 is rated TL 774-G (G12++), NOT TL 774-L, so it is not presented as the exact G12evo equivalent. Grey rows.'
 }
 ], [24134,24144,24174]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'coolant-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Flange Seal - 2016-2021 Honda Civic (HELD)',
@@ -953,7 +953,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant flange sealing gaskets / O-rings ARE fitted on every form in this range and are renewed whenever the flange is disturbed; no seal number was verified in this build, so none is printed - a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29878,30912,31260,31691]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
 title: 'Cam Adjuster Magnet Seal - 2015-2020 Ford F-150 (NOT EQUIPPED)',
@@ -985,7 +985,7 @@ rows: [
 companion: '<b>Verified negative:</b> no cam adjuster magnet of this form is fitted - the gasoline V8s are pushrod engines and the Duramax is gear-driven; there is no variable cam adjuster seal to renew. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31436,34183,34283]);
-RPF_REGISTER("g|2257", [
+RPF_REGISTER("g|2253", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',

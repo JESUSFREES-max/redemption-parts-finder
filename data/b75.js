@@ -1288,7 +1288,7 @@ rows: [
 companion: 'Verified for 2024: the gearbox itself — Mercedes-Benz USA\'s 2024 guide names the <b>9G-TRONIC 9-speed automatic</b> on both 2024 sedans and the EPA certifies every 2024 E-Class configuration as <b>Automatic 9-spd</b>. <b>HELD honestly:</b> no source read this run prints the W214 fluid approval or capacity for 2024, so neither is printed — the same hold the live 2025 and 2026 W214 layers carry for this partId. <b>Do-not-carry:</b> the W213 transmission-fluid entry (9G-Tronic 725.0 practice, MB 236.17) must not be carried forward to 2024 on a shared gearbox name — the live W214 layers refuse the same carry. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [24497,24507]);
-RPF_REGISTER("g|1943", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'crank-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crank Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1320,7 +1320,7 @@ rows: [
 companion: '<b>Held honestly:</b> a crank position sensor IS fitted on both engines in this range - this is the short-name view of the same sensor catalogued under crankshaft-position-sensor; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal loss on a scope or a verified no-signal test, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25920,31094,31233]);
-RPF_REGISTER("g|1944", [
+RPF_REGISTER("g|1942", [
 {
 partId: 'cam-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Cam Position Sensor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1362,7 +1362,7 @@ rows: [
 companion: 'Duplicate part-type alias of camshaft-position-sensor in the Finder tree - held for the same reason: secondary sources conflict (90919-05026 is cited as both crank and cam sensor for the 5VZ-FE) and no number was read in a primary Toyota source in this pass. Verify by VIN before stocking either alias. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25921,31095,31234,33433]);
-RPF_REGISTER("g|2050", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1544,7 +1544,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tire size is the size on the door-jamb placard fitted to the truck - that placard is the referee (load range matters on a truck: a passenger-rated tire under a load rating is the wrong buy at any price); tires are matched by axle and renewed in pairs at minimum. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26696,26939,27156,27374,27584,27802,28028,28240,28448,28658,29570,30231,30452,30845,31031,31154,31618,34247]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2151", [
 {
 partId: 'rocker-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rocker Panel - 2017-2022 Honda CR-V (HELD)',

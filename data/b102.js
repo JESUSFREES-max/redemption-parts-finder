@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2024: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022, 2023 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2024 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24491,24832]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1956", [
 {
 partId: 'turbo-feed-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Banjo Washer (12 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1360,7 +1360,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. turbo banjo washer (12 mm) split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26006,28499,28901,30275,30689,31443,31669,34292]);
-RPF_REGISTER("g|1963", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'breather-flange-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Breather Tube Flange Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1582,7 +1582,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. breather tube flange gasket split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,26396,26647,26791,26988,27210,27427,27649,27863,28075,28335,28503,28706,28905,29114,29308,29642,30280,30693,31447,31673,34296]);
-RPF_REGISTER("g|2225", [
+RPF_REGISTER("g|2221", [
 {
 partId: 'brake-drum', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Brake Drum - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',

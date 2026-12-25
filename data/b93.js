@@ -1154,7 +1154,7 @@ rows: [
 companion: '<b>Held honestly:</b> no control arm part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Upper vs lower, left vs right and 2WD vs 4WD are separate parts, and whether a ball joint services separately from its arm is service-manual data held with the numbers. The 2025 truck\'s front suspension is an independent short/long-arm design with torsion bars (GMC Pressroom specifications, read first-hand this run). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Confirm by position, side and VIN. Grey rows are placeholders only.'
 }
 ], [22030,22062,22220,22259,22303,22335,25717,25763,25782]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1939", [
 {
 partId: 'tie-rod-end', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod End — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1398,7 +1398,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25891,26153,26812,27056,27278,27487,27699,27912,28140,28347,28552,28744,28947,30321,30542,30726,30926,31160,31326,31488,31807,33872,33952,33973]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22522,22562,22602]);
-RPF_REGISTER("g|2100", [
+RPF_REGISTER("g|2094", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -707,5 +707,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'EV System Coolant - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this gasoline truck has no EV drive system and no EV coolant circuit - its only coolant system is the engine system on the coolant entry (the later Silverado Hybrid is a different model entry). (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'EV System Coolant — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'EV System Coolant - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'EV System Coolant - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this vehicle has no electric-vehicle system and no EV coolant circuit - it is a gasoline/diesel truck with one engine cooling system; that coolant is the coolant-antifreeze entry. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,34233]);
+], [31114,31251,34233,34398]);

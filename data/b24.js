@@ -844,7 +844,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [25212,25250]);
-RPF_REGISTER("g|1948", [
+RPF_REGISTER("g|1946", [
 {
 partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod Inner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -886,7 +886,7 @@ rows: [
 companion: 'Inner tie rod (rack end) PNC 45503; Moog EV433 is the catalog cross in the Moog 6-lug package deal (2x EV433, 4WD 1995-2004 / PreRunner 1998-2004). Toyota lead 45503-39075 family appears in steering-gear cross lists (44250-04010 gear cross mentions 45503-39065/39066/39085 variants by year) — exact year number HELD. Count threads / mark the outer end position before removal, then align. Worn inners show as play at 3-and-9 with the boot pulled back. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25935,26154,29901,33536]);
-RPF_REGISTER("g|2052", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1119,7 +1119,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the spare is a full-size tire on a steel wheel under the bed on most builds in this range - its size matches the placard on the door jamb, and the spare is included in tire-age checks: an aged-out spare is renewed with the set, not discovered flat on the shoulder. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26701,26944,27161,27379,27589,27807,28033,28245,28453,28662,28858,29575,29807,30016,30236,30457,30649,30849,31035,31201,31402,31623,34251]);
-RPF_REGISTER("g|2059", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1353,7 +1353,7 @@ rows: [
 companion: 'Discovery only: GMT800 headlight applications split by year/trim (sealed-beam vs composite) - the LED-everything pick is owed once the verified bulb size for the exact year is read in a primary source; no LED row is printed until then. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26906,27123,27350,27560,27786,28001,28206,28417,28636,28835,29038,29776,29982,30197,30418,30619,30815,31001,31149,31272,31585,31898,33859]);
-RPF_REGISTER("g|2191", [
+RPF_REGISTER("g|2187", [
 {
 partId: 'mud-guards', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Mud Guards / Splash Guards - 2017-2022 Honda CR-V (HELD)',
@@ -1515,7 +1515,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. mud guards split by front/rear and by flare fitment; the guard fitted is matched by position before ordering. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31778,32021,32130,32232,32334,32433,32538,32640,32742,32844,32943,33049,33151,33260,33368,34101]);
-RPF_REGISTER("g|2254", [
+RPF_REGISTER("g|2250", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2002,
 title: 'Oil Filter — 2001–2002 Chevrolet Silverado 2500HD (8.1L V8 GAS)',

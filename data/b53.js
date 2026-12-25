@@ -304,7 +304,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22397,22463]);
-RPF_REGISTER("g|1967", [
+RPF_REGISTER("g|1964", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -516,7 +516,7 @@ rows: [
 companion: '<b>Held honestly:</b> radiator hose O-ring seals ARE fitted on forms in this range at quick-connect hose joints; no seal number was verified in this build, so none is printed - a disturbed hose seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26020,26603,26795,27012,27234,27542,27673,27887,28099,28291,28526,28729,28927,29135,29346,29758,30084,30304,30572,31207,31471]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1969", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Differential Fluid — LSD — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -666,9 +666,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a true clutch-type limited-slip was not the standard GMT800 rear axle - most trucks carry the G80 automatic locker, which is serviced with the standard rear-axle fluid and NO friction modifier; if a clutch LSD is actually fitted, its fluid call is read from that unit record, never assumed. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Rear Differential Fluid - LSD — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Differential Fluid - LSD - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a true clutch-type limited-slip was not the standard GMT800 rear axle - most trucks carry the G80 automatic locker, serviced with the standard rear-axle fluid and NO friction modifier; if a clutch LSD is actually fitted, its fluid call is read from that unit record, never assumed. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,27683,27896,28536,28988,29481,30158,30379,30594,30782,30975,31361,31544,31867,34151]);
-RPF_REGISTER("g|2073", [
+], [26030,27683,27896,28536,28988,29481,30158,30379,30594,30782,30975,31361,31544,31867,34151,34385]);
+RPF_REGISTER("g|2067", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
@@ -690,7 +700,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29659,29877]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',
@@ -712,7 +722,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: front axle fluid on this car is covered in the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29952,30160]);
-RPF_REGISTER("g|2169", [
+RPF_REGISTER("g|2165", [
 {
 partId: 'washer-nozzles', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Washer Nozzles - 2017-2022 Honda CR-V (HELD)',
@@ -875,7 +885,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. nozzles are cowl/hood-mounted and split by form across the run; a weak spray is the pump, hoses and clogged nozzles proven in that order. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31756,32108,32210,32312,32448,32516,32618,32720,32822,32958,33027,33129,33238,33346,33772,34080]);
-RPF_REGISTER("g|2201", [
+RPF_REGISTER("g|2197", [
 {
 partId: 'windshield-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Seal / Weatherstrip - 2017-2022 Honda CR-V (HELD)',

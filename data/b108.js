@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20756,21018]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26158,26422,29680,29905,31064,31288]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -690,7 +690,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a charger/maintainer is an accessory buy judged on charge profile for the 12V battery fitted (flooded/AGM setting where offered) and on maintainer current for storage; a charger never substitutes for proving a parasitic draw or a failed battery. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26695,26929,27146,27373,27583,27801,28027,28230,28438,28657,28855,29059,29246,29437,29561,29796,30004,30221,30442,30639,30836,31023,31396,31608,34245]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -722,7 +722,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no hybrid battery and therefore no hybrid battery cooling fan on this gasoline truck (the Silverado Hybrid is a different model entry). (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31116,31394,34243]);
-RPF_REGISTER("g|2245", [
+RPF_REGISTER("g|2241", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -752,5 +752,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the automatic transmissions in this range are dipstick-serviced (fluid level hot, in Park, per the dipstick markings); a bent or wrong-length stick reads wrong, so the stick for the transmission fitted is the referee. Sealed-unit language does not apply to these gearboxes. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Transmission Dipstick — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. automatic trucks in this range carry a transmission dipstick and tube (the stick is matched to the gearbox/pan form); manual-gearbox trucks check level at the fill plug and have no dipstick - the gearbox fitted is the referee. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33197,33305,34225]);
+], [33197,33305,34225,34380]);
