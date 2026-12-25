@@ -5605,5 +5605,545 @@ rows: [
 { brand: 'Toyota', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no tire mobility kit number was verified in this build - mobility kits are a later, spare-less arrangement; this car carries a spare (see the spare tire entries), so no mobility kit is bought for it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glow-plugs', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Glow Plugs - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this gasoline 1ZZ-FE uses spark plugs, not glow plugs - glow plugs are a diesel part and no diesel Corolla was sold in the US for 1998. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-pump', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Pump - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pump is driven off the crank at the front of the 1ZZ-FE; low oil pressure is the pump, the pickup screen and the bearings proven in that order before the pump is condemned. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Oil Gallery Gasket - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> oil gallery sealing on this engine splits by the exact gallery plate/plug form fitted; a gallery leak is proven by cleaning and dye before any gasket is ordered. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Engine Oil Dipstick - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the dipstick splits by tube form fitted; a broken handle or a stick that reads wrong is replaced as the stick matched to the tube on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Magnetic Oil Drain Plug - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a magnetic plug is an upgrade pick only in the verified thread form for this engine\'s oil pan - the thread size/pitch must be verified from the standard plug before any magnetic row goes live; no thread size is printed unverified. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Grille Shutter (Active Air Flap) - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Grille Shutter (Active Air Flap) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this 1998 car predates active grille shutters - the grille is a fixed opening and there is no shutter actuator on this car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump-union', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Water Pump Union Pipe - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> any pump union/pipe form is matched to the pump and housing actually fitted on this engine; the form on the car is the referee and no union number is printed unverified. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Brake Drum - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Drum - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear brakes on this car are drums on the standard form - drums split by the exact rear brake form fitted; a drum is measured for maximum diameter before it is reused, and shoes and hardware are counted with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'parking-brake-cable', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Parking Brake Cable - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking cables split by side and by the drum form fitted; a stretched or seized cable is proven at the equalizer and at the backing plate before ordering. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Steel Brake Line / Line Kit - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> steel lines split by position and length; a rusted line is replaced in the full run to a clean fitting, never spliced at the rust. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Intermediate Steering Shaft - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the intermediate shaft splits by the column/rack form fitted; a clunk on lock-to-lock turns is the shaft joint, the rack mounts and the tie rods proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Coil Spring - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> coil springs sit at all four corners on struts on this car and split by front vs rear and by the trim/body form fitted; springs are replaced in axle pairs. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Leaf Spring - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this car has coil springs on struts at all four corners - there are no leaf springs anywhere on it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'horn', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Horn - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the horn splits by the single vs dual form fitted; a dead horn is the fuse, the relay, the clock spring path and the horn itself proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear View Camera - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear View Camera - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear View Camera - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear View Camera - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> no factory rear view camera was offered on the 1998 US Corolla - cameras on these cars are aftermarket add-ons, not a factory part for this entry. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'park-assist-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Park Assist Sensor - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Park Assist Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Park Assist Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Park Assist Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> no factory park assist sensors were offered on the 1998 US Corolla. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'exhaust-hanger', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Exhaust Hanger / Insulator - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hangers split by position along the exhaust; a torn insulator lets the pipe knock - the hanger at the knock position is the one replaced. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Flywheel / Flexplate - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this slot splits by transmission fitted: manual cars take a flywheel, automatic cars take a flexplate - the transmission on the car decides which form, and the ring gear is counted with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Driveshaft / Prop Shaft - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Driveshaft / Prop Shaft - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this is a front-wheel-drive transaxle car - drive goes through the CV half-shafts (their own entries); there is no longitudinal prop shaft. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Magnetic Transmission Drain Plug - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a magnetic trans plug is an upgrade pick only in the verified thread form for the transaxle fitted (automatic vs manual forms differ) - the thread must be verified from the standard plug before any magnetic row goes live. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Magnetic Differential Drain Plug - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this front-wheel-drive car the differential lives inside the transaxle and shares its case - any separate diff drain form is matched to the transaxle actually fitted, and no plug number is printed unverified. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Transmission Dipstick - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the transmission dipstick fits the automatic form only and splits by the transaxle fitted; manual cars check level at the fill plug and take no dipstick. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Hood Support Strut - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Support Strut - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Support Strut - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Support Strut - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> the hood on this car is held by a prop rod, not gas struts - there is no hood support strut to replace. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'interior-light-bulb', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Interior Light Bulbs - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> interior bulbs split by position (dome, map, trunk) and base form. LED upgrade is the house pick for this slot once a verified listing in the correct base is gated - the LED row leads when stocked, the stock bulb stays listed below it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Wiper Arm - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper arms split by side; a chattering or lifting blade at speed is the arm spring proven before the arm is replaced. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'A/C Evaporator Core - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the evaporator sits in the dash case; a core is proven by leak test before the dash comes apart, and the expansion valve and receiver/drier are counted with the job. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'A/C Expansion Valve / Orifice Tube - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this system meters refrigerant with an expansion valve at the evaporator - the valve form is matched to the system fitted; a starved evaporator is the valve, the charge and the drier proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Wheel Center Cap - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> center caps split by the wheel form fitted (steel vs alloy wheels take different caps); the cap is matched to the wheel on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Hood - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the hood is a sedan panel matched by the E110 body form; hinges, latch and the prop rod are counted with a hood swap. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Hood Hinges - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood hinges split by side; a hood that sits crooked is the hinge and the latch alignment proven together. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Hood Latch - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the latch splits by the release cable form fitted; a hood that will not stay shut is a safety item - the latch is replaced, never bent back into service. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Bumper Cover - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front cover splits by the 1998-2000 E110 facelift form; covers ship unpainted - paint is counted with the job, and the reinforcement and brackets behind it are checked before the cover is blamed. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Bumper Cover - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear cover splits by the sedan body form; covers ship unpainted and the reinforcement behind it is checked with the cover off. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Bumper Reinforcement - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front reinforcement bar splits by the market/form fitted; a bent bar is replaced, never straightened for reuse. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Bumper Bracket - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> bumper brackets split by side and position; the small brackets are what align the cover - bent brackets are why a good cover fits badly. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Bumper Reinforcement - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear reinforcement bar splits by the body form fitted; a bent bar is replaced, never straightened for reuse. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Fender - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front fenders split by side; the fender is matched to the side and the liner and clips are counted with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Quarter Panel - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> quarter panels are weld-on sedan panels split by side; rust repair scope is proven by inspection before a panel is ordered. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Door Shell - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front door shells split by side and by the sedan body form; the regulator, latch and glass transfer or are counted with the shell. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Door Shell - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear door shells split by side on this 4-door sedan; the latch, regulator form and glass are counted with the shell. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Exterior Door Handle - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> outside handles split by door and side; a broken handle is the handle itself, proven before the latch is blamed. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Door Latch - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door latches split by door; a door that bounces back or will not catch is the latch and striker proven together. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Door Hinge - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door hinges split by door and upper vs lower position; a sagging door is the hinge pins/bushings and the check strap proven together. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Door Check Strap - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> check straps split by door; a door that swings free or pops loudly at the stops has a worn check. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Grille - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the grille splits by the 1998-2000 E110 facelift form; the grille form on the car is the referee. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Trunk Lid - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Trunk Lid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Trunk Lid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Trunk Lid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the trunk lid is the sedan deck lid; hinges, latch and the torsion bars are counted with a lid swap. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Liftgate / Hatch - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Liftgate / Hatch - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this is a 4-door sedan with a trunk - there is no liftgate or hatch on this body. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Tailgate (Truck) - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this is a sedan, not a truck - there is no tailgate on this car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rocker-panel', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rocker Panel - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rocker panels split by side and are weld-on sedan panels; rust scope is proven by inspection before ordering. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Emblems & Nameplates - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> emblems split by position (grille, trunk, fender scripts); the emblem is matched to the position before ordering. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Fuel Filler Door - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the fuel door splits by the release form fitted; a door that will not open is the door hinge/spring and the release cable proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Cowl Panel - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cowl panel splits by the wiper/washer form fitted; a cowl leak shows as wet front carpets - the drains under the cowl are cleared with the panel off. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear Window Glass (Backlite) - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the backlite is sedan glass; glass work counts the seal/molding with it, and the defroster grid connectors are handled with care. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Door Window Glass - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door glass splits by door and side; the glass is matched to the exact door before ordering. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [3,4,5,21,22,74,75,76,77,88,131,132,1885,1886,1887,1888,1889,4632,4633,4634,4635,4636,4637,4638,4639,4640,4641,4642,4643,7788,7789,7790,7791,7792,7793,7794,7795,7796,7797,7798,7799,7800,7801,7802,7803,7804,7805,7806,7807,8398,8399,8400,8401,8402,8403,8404,8405,8406,8407,8408,8409,8410,8411,8412,8413,8414,8415,8416,8417,13794,13795,13796,13797,13798,13799,13800,13801,13802,13803,13804,13805,13806,13807,13808,13809,13810,13811,13812,13813,13814,13815,13816,13817,13818,13819,13820,13821,13822,13823,13824,13825,13826,13827,17990,17991,17992,17993,17994,17995,17996,17997,17998,17999,18000,18001,18002,18003,18004,18005,18006,18007,18008,18009,18010,18011,18012,18013,18014,18015,18016,18017,18018,18019,18020,18021,18022,18023,18024,18025,18026,18027,18028,18029,18030,18031,24850,24851,24852,24853,24854,24855,24856,24857,24858,24859,24860,24861,24862,24863,24864,24865,24866,24867,24868,24869,24870,24871,24872,24873,24874,24875,24876,24877,24878,24879,24880,24881,24882,24883,24884,24885,24886,24887,24888,24889,24890,24891,24892,24893,24894,24895,24896,24897,24898,24899,24900,24901,24902,24903,24904,24905,24906,24907,24908,24909,24910,24911,24912,24913,24914,24915,24916,24917,24918,24919,24920,24921,24922,24923,24924,24925,24926,24927,24928,24929,24930,24931,24932,24933,24934,24935,24936,24937,24938,24939,24940,24941,24942,24943,24944,24945,24946,24947,24948,24949,24950,24951,24952,24953,24954,24955,24956,24957,24958,24959,25047,25048,25049,25050,25051,25052,25053,25054,25055,25056,25096,25097,25098,25099,25100,25101,25102,25103,25104,25105,25129,25130,25131,25132,25133,25134,25135,25136,25137,25138,25149,25150,25151,25152,25153,25154,25155,25156,25157,25158,25159,25160,25161,25162,25163,25164,25165,25166,25167,25168,25188,25189,25190,25191,25192,25193,25194,25195,25196,25197,25198,25199,25200,25201,25202,25203,25204,25205,25206,25207,25228,25229,25230,25231,25232,25233,25234,25235,25236,25237,25486,25487,28036,28037,28038,28039,28040,28041,28042,28043,28044,28045,28046,28047,28048,28049,28050,28051,28052,28053,28054,28055,28056,28057,28058,28059,28060,28061,28062,28063,28064,28065,28066,28067,28068,28069,28070,28071,28072,28073,28074,28075,28076,28077,28078,28079,28080,28081,28082,28083,28084,28085,28086,28087,28088,28089,28090,28091,28092,28093,28094,28095,28096,28097,28098,28099,28100,28101,28102,28103,28104,28105,28106,28107,28108,28109,28110,28111,28112,28113,28114,28115,28116,28117,28118,28119,28120,28121,28122,28123,28124,28125,28126,28127,28128,28129,28130,28131,28132,28133,28134,28135,28136,28137,28138,28139,28140,28141,28142,28143,28144,28145,28146,28147,28148,28149,28150,28151,28152,28153,28154,28155,28156,28157,28158,28159,28160,28161,28162,28163,28164,28165,28166,28167,28168,28169,28170,28171,28172,28173,28174,28175,28176,28177,28178,28179,28180,28181,28182,28183,28184,28185,28186,28187,28188,28189,28190,28191,28192,28193,28194,28195,28196,28197,28198,28199,28200,28201,28202,28203,28204,28205,28206,28207,28208,28209,28210,28211,28212,28213,28214,28215,28216,28217,28218,28219,28220,28221,28222,28223,28224,28225,28226,28227,28228,28229,28230,28231,28232,28233,28234,28235,28236,28237,28238,28239,28240,28241,28242,28243,28244,28245,28246,28247]);
+], [3,4,5,21,22,74,75,76,77,88,131,132,1885,1886,1887,1888,1889,4632,4633,4634,4635,4636,4637,4638,4639,4640,4641,4642,4643,7788,7789,7790,7791,7792,7793,7794,7795,7796,7797,7798,7799,7800,7801,7802,7803,7804,7805,7806,7807,8398,8399,8400,8401,8402,8403,8404,8405,8406,8407,8408,8409,8410,8411,8412,8413,8414,8415,8416,8417,13794,13795,13796,13797,13798,13799,13800,13801,13802,13803,13804,13805,13806,13807,13808,13809,13810,13811,13812,13813,13814,13815,13816,13817,13818,13819,13820,13821,13822,13823,13824,13825,13826,13827,17990,17991,17992,17993,17994,17995,17996,17997,17998,17999,18000,18001,18002,18003,18004,18005,18006,18007,18008,18009,18010,18011,18012,18013,18014,18015,18016,18017,18018,18019,18020,18021,18022,18023,18024,18025,18026,18027,18028,18029,18030,18031,24850,24851,24852,24853,24854,24855,24856,24857,24858,24859,24860,24861,24862,24863,24864,24865,24866,24867,24868,24869,24870,24871,24872,24873,24874,24875,24876,24877,24878,24879,24880,24881,24882,24883,24884,24885,24886,24887,24888,24889,24890,24891,24892,24893,24894,24895,24896,24897,24898,24899,24900,24901,24902,24903,24904,24905,24906,24907,24908,24909,24910,24911,24912,24913,24914,24915,24916,24917,24918,24919,24920,24921,24922,24923,24924,24925,24926,24927,24928,24929,24930,24931,24932,24933,24934,24935,24936,24937,24938,24939,24940,24941,24942,24943,24944,24945,24946,24947,24948,24949,24950,24951,24952,24953,24954,24955,24956,24957,24958,24959,25047,25048,25049,25050,25051,25052,25053,25054,25055,25056,25096,25097,25098,25099,25100,25101,25102,25103,25104,25105,25129,25130,25131,25132,25133,25134,25135,25136,25137,25138,25149,25150,25151,25152,25153,25154,25155,25156,25157,25158,25159,25160,25161,25162,25163,25164,25165,25166,25167,25168,25188,25189,25190,25191,25192,25193,25194,25195,25196,25197,25198,25199,25200,25201,25202,25203,25204,25205,25206,25207,25228,25229,25230,25231,25232,25233,25234,25235,25236,25237,25486,25487,28036,28037,28038,28039,28040,28041,28042,28043,28044,28045,28046,28047,28048,28049,28050,28051,28052,28053,28054,28055,28056,28057,28058,28059,28060,28061,28062,28063,28064,28065,28066,28067,28068,28069,28070,28071,28072,28073,28074,28075,28076,28077,28078,28079,28080,28081,28082,28083,28084,28085,28086,28087,28088,28089,28090,28091,28092,28093,28094,28095,28096,28097,28098,28099,28100,28101,28102,28103,28104,28105,28106,28107,28108,28109,28110,28111,28112,28113,28114,28115,28116,28117,28118,28119,28120,28121,28122,28123,28124,28125,28126,28127,28128,28129,28130,28131,28132,28133,28134,28135,28136,28137,28138,28139,28140,28141,28142,28143,28144,28145,28146,28147,28148,28149,28150,28151,28152,28153,28154,28155,28156,28157,28158,28159,28160,28161,28162,28163,28164,28165,28166,28167,28168,28169,28170,28171,28172,28173,28174,28175,28176,28177,28178,28179,28180,28181,28182,28183,28184,28185,28186,28187,28188,28189,28190,28191,28192,28193,28194,28195,28196,28197,28198,28199,28200,28201,28202,28203,28204,28205,28206,28207,28208,28209,28210,28211,28212,28213,28214,28215,28216,28217,28218,28219,28220,28221,28222,28223,28224,28225,28226,28227,28228,28229,28230,28231,28232,28233,28234,28235,28236,28237,28238,28239,28240,28241,28242,28243,28244,28245,28246,28247,33284,33285,33286,33287,33288,33289,33290,33291,33292,33293,33294,33295,33296,33297,33298,33299,33300,33301,33302,33303,33304,33305,33306,33307,33308,33309,33310,33311,33312,33313,33314,33315,33316,33317,33318,33319,33320,33321,33322,33323,33324,33325,33326,33327,33328,33329,33330,33331,33332,33333,33334,33335,33336,33337]);

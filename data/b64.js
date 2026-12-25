@@ -1204,3 +1204,25 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the radiator hoses on this car are covered in the upper-radiator-hose and lower-radiator-hose entries - order from those entries. This general view exists so the hoses are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29652,29865,30070]);
+RPF_REGISTER("g|2239", [
+{
+partId: 'magnetic-differential-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Magnetic Differential Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this front-wheel-drive transaxle the differential shares the transaxle case; whether a separate magnetic drain plug form exists is being verified before any number prints. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Magnetic Differential Drain Plug - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> on this front-wheel-drive car the differential lives inside the transaxle and shares its case - any separate diff drain form is matched to the transaxle actually fitted, and no plug number is printed unverified. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33196,33304]);

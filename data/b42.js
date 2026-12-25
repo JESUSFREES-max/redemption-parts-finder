@@ -935,8 +935,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the grille splits by trim finish form across the years; the grille is matched to the trim on the van before ordering. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Grille - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the grille splits by the 1998-2000 E110 facelift form; the grille form on the car is the referee. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111,33220]);
+], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111,33220,33328]);
 RPF_REGISTER("g|2162", [
 {
 partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1149,5 +1159,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brakes on this van split by year and trim - most of the run is rear disc, and drum forms apply only where fitted; the brake form on the van is the referee. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Brake Drum - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Brake Drum - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear brakes on this car are drums on the standard form - drums split by the exact rear brake form fitted; a drum is measured for maximum diameter before it is reused, and shoes and hardware are counted with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31940,32668,32770,32872,32974,33078,33183]);
+], [31940,32668,32770,32872,32974,33078,33183,33291]);

@@ -610,3 +610,25 @@ rows: [
 companion: '<b>Held honestly:</b> a thermostat O-ring/housing seal IS fitted on engines in this range at the thermostat housing joint; no seal number was verified in this build, so none is printed - a disturbed thermostat seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26017,26143,26408,26600,26792,27009,27231,27539,27670,27884,28096,28288,28523,28726,28924,29132,29343,29755,30081,30301,30529,30909,31123,31257,31468]);
+RPF_REGISTER("g|2237", [
+{
+partId: 'water-pump-union', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Water Pump Union Pipe - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this slot describes a pump-to-oil-cooler union pipe form; whether this engine carries that exact union form is being verified in a primary Mopar source before any number prints. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Water Pump Union Pipe - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> any pump union/pipe form is matched to the pump and housing actually fitted on this engine; the form on the car is the referee and no union number is printed unverified. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33182,33290]);

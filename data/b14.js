@@ -737,8 +737,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the engine oil dipstick splits by tube form across the run; a bent or broken stick is matched to the tube on the van before ordering. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Engine Oil Dipstick - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the dipstick splits by tube form fitted; a broken handle or a stick that reads wrong is replaced as the stick matched to the tube on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28491,33179]);
+], [28491,33179,33287]);
 RPF_REGISTER("g|2141", [
 {
 partId: 'front-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -879,8 +889,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front cover splits by fog-lamp and trim form across the years; the cover, its brackets and the absorber are counted as one job. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Front Bumper Cover - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front cover splits by the 1998-2000 E110 facelift form; covers ship unpainted - paint is counted with the job, and the reinforcement and brackets behind it are checked before the cover is blamed. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207]);
+], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207,33315]);
 RPF_REGISTER("g|2173", [
 {
 partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

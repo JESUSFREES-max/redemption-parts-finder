@@ -1066,8 +1066,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this gasoline V6 uses spark plugs, not glow plugs - glow plugs are a diesel part and no diesel was offered in this van. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'glow-plugs', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Glow Plugs - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this gasoline 1ZZ-FE uses spark plugs, not glow plugs - glow plugs are a diesel part and no diesel Corolla was sold in the US for 1998. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32358,32460,32562,32664,32766,32868,33073,33176]);
+], [32358,32460,32562,32664,32766,32868,33073,33176,33284]);
 RPF_REGISTER("g|2233", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1088,5 +1098,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Rear View Camera - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> no factory rear view camera was fitted to the 1995-1999 Monte Carlo - cameras on these cars are aftermarket add-ons matched to the head unit fitted, never a GM factory part for this generation. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'backup-camera', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Rear View Camera - 1998 Toyota Corolla (1.8L) (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Rear View Camera - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Rear View Camera - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Rear View Camera - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> no factory rear view camera was offered on the 1998 US Corolla - cameras on these cars are aftermarket add-ons, not a factory part for this entry. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32981,33084]);
+], [32981,33084,33298]);

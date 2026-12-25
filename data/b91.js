@@ -1292,3 +1292,25 @@ rows: [
 companion: '<b>Held honestly:</b> on gasoline forms the kit is the T155/90D17 temporary spare on its 17x4T steel wheel with the jack and tools under the cargo floor (see the Spare Tire entry); on Hybrid forms there is NO spare and NO jack kit for one - Honda fits the Tire Repair Kit instead (see the Tire Mobility Kit entry), because the hybrid battery unit occupies the space. No kit part number was verified in a Honda catalog in this build, so no number is printed; a missing gasoline-car kit is replaced by size (T155/90D17), not by a universal kit. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26053,26700,26943,27160,27378,27588,27806,28032,28244,28452,28661,28857,29062,29264,29453,29574,30015,30235,30456,30464,30848,31622,31935]);
+RPF_REGISTER("g|2236", [
+{
+partId: 'magnetic-oil-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Magnetic Oil Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a magnetic drain plug must match the pan thread exactly - thread size and pitch for this pan are being verified against the OE plug before any row goes live; a wrong-thread plug ruins the pan. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Magnetic Oil Drain Plug - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a magnetic plug is an upgrade pick only in the verified thread form for this engine\'s oil pan - the thread size/pitch must be verified from the standard plug before any magnetic row goes live; no thread size is printed unverified. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33180,33288]);
