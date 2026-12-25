@@ -717,7 +717,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (spec data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>4-wheel antilock, 4-wheel disc brakes with DURALIFE rotors</b> for this truck. <b>Carried, labelled:</b> the live 2026 layer prints no rotor diameter, thickness or number either — it warns that improperly torqued wheel nuts can lead to brake pulsation and rotor damage and sets wheel nut torque at <b>140 lb ft (190 Nm)</b> — and the live 2025 layer\'s front-brake-pads entry records pads replaced as complete axle sets under a Brake Pad Life system; both carried as context only, never as a 2025 rotor source. Rotor fitment splits by SRW vs DRW and front axle rating; confirm by VIN, and never borrow a Silverado 3500HD rotor figure for this GMC. Grey rows are placeholders only.'
 }
 ], [21052,21224,25790,25809]);
-RPF_REGISTER("g|2074", [
+RPF_REGISTER("g|2072", [
 {
 partId: 'dipstick', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Engine Oil Dipstick — 2024–2026 Lexus TX 350 (2.4L T24A-FTS Turbo)',
@@ -747,9 +747,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the dipstick splits by tube form fitted; a broken handle or a stick that reads wrong is replaced as the stick matched to the tube on the car. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Engine Oil Dipstick — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The factory fitted a real engine oil dipstick on every GMT800 1500 engine; the verified factory number per engine is owed - do not guess it. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28491,33179,33287]);
-RPF_REGISTER("g|2142", [
+], [28491,33179,33287,34000]);
+RPF_REGISTER("g|2140", [
 {
 partId: 'front-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Bumper Cover - 2017-2022 Honda CR-V (HELD)',
@@ -911,7 +921,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207,33315,33878]);
-RPF_REGISTER("g|2174", [
+RPF_REGISTER("g|2172", [
 {
 partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Seat Motor - 2017-2022 Honda CR-V (HELD)',

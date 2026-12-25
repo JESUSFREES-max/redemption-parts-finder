@@ -231,7 +231,7 @@ sizeNote: '<b>Thread:</b> M18 x 1.5 — the eCVT drain and filler plugs are the 
 companion: 'The hybrid transaxle drain plug — same hardware as the Prius eCVT. Gold Plug AP-05 is the verified magnetic replacement. Tracked buy rows are owed. Fresh gasket at every fluid change.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2182", [
+RPF_REGISTER("g|2180", [
 // Batch1930 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -396,7 +396,7 @@ sizeNote: 'Used visors sag too — check pivot tension before buying used.',
 companion: 'Driver/passenger visors, with/without vanity mirror by trim; colour by trim code. Mounting is era-consistent but verify 1995-97 vs later clip style. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31768,32008,32120,32222,32324,32423,32528,32630,32732,32834,32933,33039,33141,33250,33358,33784]);
-RPF_REGISTER("g|2249", [
+RPF_REGISTER("g|2248", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Engine Oil — 1999–2006 Chevrolet Silverado 2500HD (VERIFIED SPEC)',

@@ -913,7 +913,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2020–2024 Audi RS Q8 layer (the live RS Q8 layer has no separate 2025 cabin-air-filter entry), where the record states: activated-charcoal element <b>MANN CUK 31 003</b>, below the glove compartment, <b>311 x 220 x 31 mm</b>; Audi OE family <b>4M0819439</b> (A/B/C suffixes in cross data — exact current US suffix held there, so the verified MANN numbers lead); the basic <b>CU 31 003</b> is the other verified option in the live entry and the premium FP 31 003 fits the same housing. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24143,24173]);
-RPF_REGISTER("g|2199", [
+RPF_REGISTER("g|2197", [
 {
 partId: 'door-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Weatherstrip Seal - 2017-2022 Honda CR-V (HELD)',

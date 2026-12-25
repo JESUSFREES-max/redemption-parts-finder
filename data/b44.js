@@ -858,7 +858,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25085,25114]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -908,9 +908,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a separate inverter radiator IS fitted on the 2020-2022 Hybrid forms only in this range, cooling the two-motor hybrid inverter circuit; the gasoline forms have no inverter and no such radiator; no number was verified in this build, so none is printed - whether one exists follows the powertrain fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Hybrid Inverter Radiator — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'SPLIT: NOT EQUIPPED on non-hybrid trucks. The 2004-2006 Parallel Hybrid Truck (RPO HP2) has an SGCM radiator / SGCM coolant circuit (GM Hybrid Manual). Held as hybrid-only under SGCM naming: no number verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Confirm by VIN / RPO HP2 before ordering. Grey rows - live rows owed.'
 }
-], [26521,29116,29644,30282,31675]);
-RPF_REGISTER("g|2056", [
+], [26521,29116,29644,30282,31675,34014]);
+RPF_REGISTER("g|2054", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1063,7 +1073,7 @@ sizeNote: 'Open the remote and match the printed cell - both are cheap coin cell
 companion: 'Only applies to trucks WITH a remote: keyless entry was a dealer/port-installed Toyota RS3200 accessory, not standard factory equipment. Sources conflict on the cell: dealer-remote catalog lists CR2025 for FCC BAB237131-056 (PN 08191-00922); a locksmith catalog lists CR2032 for the HYQ12BBX remote. Read the cell in the actual remote - held until the fob type is known. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26688,26922,27139,27366,27576,27794,28020,28223,28431,29239,29554,30214,30435,31601,33700]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Electric Parking Brake Actuator - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1255,7 +1265,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric parking brake actuator IS fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven motor or gear evidence at that corner, and the EPB service mode is used before rear pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26807,27092,27314,27523,27750,27962,28616,28942,29357,29510,29670,29895,30096,30316,30574,30721,31159,31483,31702]);
-RPF_REGISTER("g|2195", [
+RPF_REGISTER("g|2193", [
 {
 partId: 'license-plate-bracket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'License Plate Bracket - 2017-2022 Honda CR-V (HELD)',

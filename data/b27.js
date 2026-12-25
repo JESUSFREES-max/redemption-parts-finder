@@ -785,7 +785,7 @@ rows: [
 companion: '<b>Held honestly:</b> electrical connectors and housings on this range serve engine, body and safety-system wiring, and housings, terminal counts and lock forms differ by circuit - match the housing keying and terminal count to the connector removed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25990,26656,26830,27099,27340,27550,27776,28018,28158,28364,28623,28762,28964,29165,29524,29918,30119,30339,30558,30744,30941,31131,31506,31825]);
-RPF_REGISTER("g|2113", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Spark Plug Wire Set - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -807,7 +807,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines in this range use coil-on-plug ignition with one coil per cylinder mounted directly on the plug - there are no separate spark plug wires fitted on this range to buy. Confirm by VIN before ordering.'
 }
 ], [31133,31336]);
-RPF_REGISTER("g|2167", [
+RPF_REGISTER("g|2165", [
 {
 partId: 'rearview-mirror', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Rearview Mirror - 2017-2022 Honda CR-V (HELD)',

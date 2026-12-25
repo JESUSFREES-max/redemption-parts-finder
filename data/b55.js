@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19613,19781]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'ev-system-coolant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EV System Coolant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1098,7 +1098,7 @@ rows: [
 companion: '<b>Held honestly:</b> an EV-system coolant circuit exists only on the Hybrid forms, where the power electronics carry their own coolant loop and specification; gasoline forms have no such circuit. No coolant number is printed until the Hybrid loop specification is verified in a primary Honda source. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26677,29215,29406,30177,30398,31881]);
-RPF_REGISTER("g|2073", [
+RPF_REGISTER("g|2071", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -1180,7 +1180,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW: these trucks steer with electric power assist (EPAS) - there is no hydraulic power steering pump and no power steering fluid service of the conventional kind (see the power-steering-pump entry, NOT EQUIPPED). This general view exists so the item is findable under either tree name; steering complaints on this range are diagnosed electrically and mechanically, never by topping up a reservoir that is not there. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1784-1788). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27722,27935,28193,28406,29007,29410,29594,30405]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Turbo Outlet O-Ring - 2016-2021 Honda Civic (HELD)',
@@ -1222,7 +1222,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29849,30511,30892,31108]);
-RPF_REGISTER("g|2149", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'rear-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Door Shell - 2017-2022 Honda CR-V (HELD)',
@@ -1354,7 +1354,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear door shells split by side on this 4-door sedan; the latch, regulator form and glass are counted with the shell. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31733,32079,32187,32289,32391,32493,32595,32697,32799,32901,33004,33215,33323]);
-RPF_REGISTER("g|2150", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'door-handle-exterior', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Exterior Door Handle - 2017-2022 Honda CR-V (HELD)',
@@ -1517,7 +1517,7 @@ sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyo
 companion: 'LH/RH exterior handles, black or colour/chrome by trim; rear-door handles Double Cab 2001-04 only. Plastic handle breakage at the pivot is common at this age. No primary number retrieved - held - order by side and cab. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31734,31971,32080,32188,32290,32392,32494,32596,32698,32800,32902,33005,33107,33216,33324,33748]);
-RPF_REGISTER("g|2181", [
+RPF_REGISTER("g|2179", [
 {
 partId: 'headliner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Headliner - 2017-2022 Honda CR-V (HELD)',
@@ -1680,7 +1680,7 @@ sizeNote: 'Re-cover, don\'t replace the board, unless the board is water-damaged
 companion: 'Headliner board is cab-specific (Regular shortest, Xtracab, Double Cab longest) and moonroof trucks (rare SR5/Limited) have an opening. Sagging fabric is the failure; re-covering the board is standard. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31767,32007,32119,32221,32323,32422,32527,32629,32731,32833,32932,33038,33140,33249,33357,33783]);
-RPF_REGISTER("g|2243", [
+RPF_REGISTER("g|2242", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Magnetic Transmission Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',

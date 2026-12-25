@@ -1079,9 +1079,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> an electric auxiliary water pump IS fitted on the Hybrid forms in this range for the inverter / heater circuits; whether one exists on a gasoline form follows the trim fitted; no pump number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Auxiliary Water Pump — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number was verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Note the 2004-2006 Parallel Hybrid Truck (RPO HP2) has an SGCM coolant pump circuit - hybrid-only, under GM SGCM naming; non-hybrid trucks have no auxiliary electric water pump. Confirm by VIN / RPO before ordering. Grey rows - live rows owed behind the best-value gate.'
 }
-], [25969,26123,28079,28506,28709,28908,29117,29331,29492,29646,30064,30284,30515,30697,30895,31113,31451,31677]);
-RPF_REGISTER("g|2186", [
+], [25969,26123,28079,28506,28709,28908,29117,29331,29492,29646,30064,30284,30515,30697,30895,31113,31451,31677,34011]);
+RPF_REGISTER("g|2184", [
 {
 partId: 'clock-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Clock Spring (SRS) - 2017-2022 Honda CR-V (HELD)',

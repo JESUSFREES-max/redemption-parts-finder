@@ -1087,7 +1087,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22916,23181]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1259,7 +1259,7 @@ rows: [
 companion: '<b>Held honestly:</b> liftgate support struts are sold and replaced in pairs on this car, and powered-liftgate forms use a different powered strut arrangement than manual forms; strut form differs by liftgate type fitted, and a strut is condemned on proven failure to hold the gate open. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26478,26687,26897,27051,27273,27726,28017,28197,28590,28806,29257,29414,29552,29973,30188,31190,31889]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2036", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1311,7 +1311,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26612,29148,29675,29900,30101]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'emblems', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Emblems & Nameplates - 2017-2022 Honda CR-V (HELD)',
@@ -1453,7 +1453,7 @@ rows: [
 companion: '<b>Held honestly:</b> emblems split by position (grille, trunk, fender scripts); the emblem is matched to the position before ordering. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31743,32089,32197,32299,32401,32503,32605,32707,32809,32911,33014,33116,33225,33333]);
-RPF_REGISTER("g|2229", [
+RPF_REGISTER("g|2227", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1516,7 +1516,7 @@ sizeNote: 'Not equipped - do not list a trunk lid for a pickup.',
 companion: 'VERIFIED NEGATIVE: Tacoma is a pickup - there is no trunk or trunk lid on any 1995-2004 Tacoma. Cargo closure is the tailgate (see tailgate entry) and an optional tonneau/canopy, neither of which is a trunk lid. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32397,32499,32805,33010,33221,33755]);
-RPF_REGISTER("g|2247", [
+RPF_REGISTER("g|2246", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

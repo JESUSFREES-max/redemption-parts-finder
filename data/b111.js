@@ -864,7 +864,7 @@ rows: [
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on forms in this range that carry a conventional dipstick tube; no O-ring number was verified in this build, so none is printed - O-ring form follows the engine fitted, and a disturbed tube O-ring is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26003,26381,26638,26777,26979,27196,27418,27635,27854,28066,28321,28489,28697,28896,29100,29299,29634,30051,30270,30503,30684,30884,31241,31438,31659]);
-RPF_REGISTER("g|2151", [
+RPF_REGISTER("g|2149", [
 // Batch1927 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {

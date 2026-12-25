@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23106,23107,23249]);
-RPF_REGISTER("g|2185", [
+RPF_REGISTER("g|2183", [
 {
 partId: 'airbag-module', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Airbag Module - 2017-2022 Honda CR-V (HELD)',

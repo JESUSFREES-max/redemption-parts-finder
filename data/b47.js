@@ -906,5 +906,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a torque converter is fitted only to the gasoline CVT forms - the Hybrid\'s e-CVT has no torque converter - and its form is specific to the CVT fitted; it is condemned on proven shudder, lockup or contamination evidence, never on a code alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Torque Converter — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Torque Converter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Splits by transmission and engine - per-application verification is owed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25910,26205,26357,26864,27018,27240,27449,28105,28296,28532,28769,28984,29477,29705,29945,30153,30374,30590,30778,30972,31141,31357,31539,31863]);
+], [25910,26205,26357,26864,27018,27240,27449,28105,28296,28532,28769,28984,29477,29705,29945,30153,30374,30590,30778,30972,31141,31357,31539,31863,34051]);
