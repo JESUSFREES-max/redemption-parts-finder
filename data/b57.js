@@ -820,7 +820,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a wheel-speed-sensor number. Sensors split by corner and are HELD by VIN; the Genesis US window sticker read this run verifies only the driver-assist context these sensors feed (Forward Collision-Avoidance Assist, Blind-Spot Collision Avoidance-Assist, Parking Distance Warning). Grey rows are placeholders only.'
 }
 ], [22033,22066,22107,22142,22190,22330,22379]);
-RPF_REGISTER("g|1978", [
+RPF_REGISTER("g|1976", [
 {
 partId: 'transmission-fluid-manual', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Manual Transmission Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -920,5 +920,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> manual transmission fluid IS used on manual-transmission forms in this range only - this is the same fluid covered under the manual transmission fluid entry, shown here under this part name; no fluid specification was verified in this build, so none is printed - the grade and capacity are taken from the owner manual for the actual vehicle. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Manual Transmission Fluid — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Manual Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. manual-gearbox trucks (NV3500/NV4500 forms) take the synchromesh fluid specified for that gearbox - the two gearboxes do NOT share one fluid call, so the gearbox fitted is the referee; automatics take their own ATF entry, never this one. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26035,26888,27042,27264,27473,28189,29407,29546,29967,31375]);
+], [26035,26888,27042,27264,27473,28189,29407,29546,29967,31375,34146]);

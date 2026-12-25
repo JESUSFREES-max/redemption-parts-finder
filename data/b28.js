@@ -1280,7 +1280,7 @@ sizeNote: '2026-12-24: TEQSPORT stainless magnetic plug $14.99 leads GoldPlug AP
 companion: 'Aftermarket-only part type (Toyota offers no OE magnetic plug; the headline number is the factory plug the magnetic unit replaces). Thread discipline per instruction: rows are stocked ONLY in the verified OE thread M12 x 1.25 (from OE plug 90341-12012 - see oil-drain-plug entry). GoldPlug\'s own catalog confirms AP03 (M12x1.25, 15mm hex, SW03 washer included) services Toyota 90341-12012/90341-A0007; TEQSPORT\'s stainless neodymium plug likewise lists 90341-12012/12023/A0007 and M12x1.25 fitment. Held because the part type itself has no primary Toyota number - the thread and crosses are verified, the part is aftermarket.'
 }
 ], [25284,25289,26639,29101,33443,33444]);
-RPF_REGISTER("g|1961", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'turbo-coolant-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1352,7 +1352,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo coolant banjo washers are fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26007,28500,28902,30276,30690,31444,31670]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2087", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1384,7 +1384,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29772,29978,30193]);
-RPF_REGISTER("g|2146", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'front-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Door Shell - 2017-2022 Honda CR-V (HELD)',

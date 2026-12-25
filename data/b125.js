@@ -772,7 +772,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [22647,22890]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -854,7 +854,7 @@ rows: [
 companion: '<b>Held honestly:</b> held, not marked not equipped: the IPU module fan on the 2020-2022 CR-V Hybrid is verified to exist, but no Honda source read in this build lists a serviceable battery-fan filter part, replacement item or service interval for this car (unlike Toyota hybrids, which do carry serviceable fan filters). No filter number is printed until a Honda catalog shows one; the service action Honda does publish is keeping the IPU air intake clear of obstruction. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26694,29245,29436,29795,30220,30441,30835,31921]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2129", [
 // Batch1925 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1006,5 +1006,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the evaporator sits in the dash case; a core is proven by leak test before the dash comes apart, and the expansion valve and receiver/drier are counted with the job. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'A/C Evaporator Core — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the evaporator sits in the dash HVAC case and splits by manual vs automatic climate control form; a leak is proven by dye/electronic detector before the dash comes out, and the expansion (orifice) tube and seals are renewed with it. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31712,31949,32061,32173,32275,32376,32478,32581,32683,32785,32887,32989,33092,33201,33309]);
+], [31712,31949,32061,32173,32275,32376,32478,32581,32683,32785,32887,32989,33092,33201,33309,34125]);

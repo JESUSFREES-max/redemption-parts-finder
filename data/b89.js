@@ -778,7 +778,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Applies to rear-disc applications only; rear-drum trucks take brake drums and shoes instead. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25860,26135,26344,26530,26801,27086,27308,27517,27744,27956,28862,28935,29351,29664,29889,30090,30310,30715,31477,31696,34020]);
-RPF_REGISTER("g|2169", [
+RPF_REGISTER("g|2171", [
 // Batch1929 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {

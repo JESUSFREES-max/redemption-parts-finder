@@ -757,7 +757,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
 ], [23127,23227,23228]);
-RPF_REGISTER("g|2145", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'rear-quarter-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Quarter Panel - 2017-2022 Honda CR-V (HELD)',
@@ -909,7 +909,7 @@ rows: [
 companion: '<b>Held honestly:</b> quarter panels are weld-on sedan panels split by side; rust repair scope is proven by inspection before a panel is ordered. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31731,31968,32077,32185,32287,32389,32491,32593,32695,32797,32899,33002,33104,33213,33321]);
-RPF_REGISTER("g|2226", [
+RPF_REGISTER("g|2228", [
 {
 partId: 'grille-shutter', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Grille Shutter - 2024-2026 Lexus TX 350 (HELD)',

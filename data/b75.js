@@ -1362,7 +1362,7 @@ rows: [
 companion: 'Duplicate part-type alias of camshaft-position-sensor in the Finder tree - held for the same reason: secondary sources conflict (90919-05026 is cited as both crank and cam sensor for the 5VZ-FE) and no number was read in a primary Toyota source in this pass. Verify by VIN before stocking either alias. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25921,31095,31234,33433]);
-RPF_REGISTER("g|2059", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1534,7 +1534,7 @@ rows: [
 companion: '<b>Held honestly:</b> tires ARE fitted on every form in this range; no tire size was verified first-hand in this build, so no size is printed as settled - size, load and speed ratings follow the tire label on the driver door jamb for the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26696,26939,27156,27374,27584,27802,28028,28240,28448,28658,29570,30231,30452,30845,31031,31154,31618]);
-RPF_REGISTER("g|2154", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'rocker-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rocker Panel - 2017-2022 Honda CR-V (HELD)',

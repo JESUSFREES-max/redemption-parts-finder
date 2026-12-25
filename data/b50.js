@@ -520,7 +520,7 @@ rows: [
 companion: 'Chevrolet Canada 2026 build data (GM, read first-hand this run): <b>LED headlamps with LED signature Daytime Running Lamps and IntelliBeam auto high beam are standard equipment</b> — there is no owner bulb to sell for these lamps. Assembly numbers split by side/trim and are HELD by VIN. <b>Trap:</b> a gas-Equinox lamp, or a 2024-2025 EV lamp, is not assumed to fit the 2026 car. Grey rows.'
 }
 ], [22014,22068,22095,22157,22191,22282,22296,22411]);
-RPF_REGISTER("g|1966", [
+RPF_REGISTER("g|1965", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Temp Sensor Seal & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -740,5 +740,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a coolant temperature sensor seal and retaining clip ARE fitted on engines in this range at the temperature sensor joint; no seal/clip number was verified in this build, so none is printed - a disturbed sensor seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Coolant Temp Sensor Seal & Clip — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the coolant temp sensor seals with its O-ring/thread seal as built; a weep at the sensor is the seal proven before the sensor is condemned - the gauge/PCM reading fault and a leak are two different proofs. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26016,26407,26599,26774,27008,27230,27538,27669,27883,28095,28287,28522,28725,28923,29131,29342,29754,30080,30300,30528,31122,31467]);
+], [26016,26407,26599,26774,27008,27230,27538,27669,27883,28095,28287,28522,28725,28923,29131,29342,29754,30080,30300,30528,31122,31467,34137]);

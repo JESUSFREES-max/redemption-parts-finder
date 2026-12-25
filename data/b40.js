@@ -836,7 +836,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read this run prints a 2023 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24641,24661]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1961", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Return Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -948,7 +948,7 @@ rows: [
 companion: '<b>Held honestly:</b> a turbo oil return gasket is fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,28501,28903,29847,30277,30510,30691,30891,31107,31445,31671]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1150,7 +1150,7 @@ rows: [
 companion: '<b>Held honestly:</b> the cam-driven high-pressure fuel pump is fitted on the direct-injection forms (1.5L turbo and 2017-2019 2.4L); the 2.0L hybrid uses port injection and has no high-pressure fuel pump of this form - match to the engine fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26024,26437,27299,27508,27736,27947,28573,28975,29388,29731,29840,30134,30355,30569,30759,30951,31138,31345,31520,31840]);
-RPF_REGISTER("g|2002", [
+RPF_REGISTER("g|2000", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1202,7 +1202,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26166,29688,33857,33945,33966]);
-RPF_REGISTER("g|2199", [
+RPF_REGISTER("g|2201", [
 {
 partId: 'window-channel-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Run Channel Seal - 2017-2022 Honda CR-V (HELD)',
@@ -1364,3 +1364,25 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. run channels split by door; a slow or crooked window is the channel seal proven before the regulator or motor is condemned. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31787,32030,32139,32241,32343,32442,32547,32649,32751,32853,32952,33058,33160,33269,33377,34110]);
+RPF_REGISTER("g|2249", [
+{
+partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Turbo Oil Return Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative: this is a turbo-system service part and no Gen1 Tacoma engine (2RZ-FE/3RZ-FE/5VZ-FE) was factory-turbocharged; the TRD supercharger accessory for the 5VZ-FE has no turbo oil/coolant feed or return plumbing. Nothing to stock. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Turbo Oil Return Gasket — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this vehicle has no turbocharger - all engines in this range are naturally aspirated, so there is no turbo oil return and no return gasket to buy. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [33450,34189]);

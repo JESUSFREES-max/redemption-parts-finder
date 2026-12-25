@@ -519,7 +519,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wheel hub / bearing assemblies ARE fitted on every form in this range (2WD/4WD forms differ); no hub number was verified in this build, so none is printed - a hub is condemned on proven play, roughness or noise evidence isolated to that corner. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25894,26157,26421,29679,29904,31287]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'shift-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Shift Cable / Linkage - 2021-2025 Nissan Rogue (HELD)',
@@ -541,7 +541,7 @@ rows: [
 companion: '<b>Held honestly:</b> shift actuation in this range is by cable or electronic rotary shifter by year and trim (later forms are shift-by-wire with no service cable run to the transmission); no cable number was verified in this build, so none is printed - whether a cable exists at all follows the shifter form fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31144,31552]);
-RPF_REGISTER("g|2160", [
+RPF_REGISTER("g|2162", [
 {
 partId: 'quarter-window-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Quarter Window Glass - 2017-2022 Honda CR-V (HELD)',

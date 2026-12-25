@@ -241,7 +241,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that front shocks differ by drive (2WD/4WD), cab and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, drive and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25807,25823]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

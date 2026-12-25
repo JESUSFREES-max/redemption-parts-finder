@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22880,22943,22963]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2023", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1017,5 +1017,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> per the US 2017 CR-V owner\'s manual bulb table (manual transcription read in this build): the serviceable halogen bulbs where fitted are high beam 60 W HB3, low beam 55 W H11 and fog 35 W H8, and the back-up light is 16 W; LED-type positions (LED headlamps on LED trims, DRL/position, front and mirror turn signals, brake/tail, rear turn and side markers) are lamp-assembly service, not bulb service. Non-US manual transcriptions circulating online give different wattages and are NOT used here. The exact bulb for the lamp fitted is confirmed before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED upgrade owed: this bulb entry carries the standing LED-everything standard - a verified LED upgrade row presented as De\'s Pick leads this entry once a verified, best-value-gated LED listing for the verified bulb size is hunted; the stock bulb stays listed below it. No LED listing is printed until that hunt verifies one. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Exterior Light Bulbs — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the umbrella bulb record for this truck: every exterior position (headlight, turn, brake, reverse, marker, plate) is matched from the bulb chart for the year fitted - positions carry their own entries, and the LED-everything standard applies position by position once listings are gate-verified. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26488,26717,26913,27130,27357,27567,27793,28008,28213,28422,28643,29584,30425,30463,30822,31008,31592,31914]);
+], [26488,26717,26913,27130,27357,27567,27793,28008,28213,28422,28643,29584,30425,30463,30822,31008,31592,31914,34168]);

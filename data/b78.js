@@ -487,7 +487,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that rear shocks differ SRW vs DRW and by rear axle and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, wheel configuration and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25805,25822]);
-RPF_REGISTER("g|2129", [
+RPF_REGISTER("g|2131", [
 {
 partId: 'flywheel-flexplate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Flywheel / Flexplate - 2017-2022 Honda CR-V (HELD)',
@@ -611,7 +611,7 @@ rows: [
 companion: '<b>Held honestly:</b> this slot splits by transmission fitted: manual cars take a flywheel, automatic cars take a flexplate - the transmission on the car decides which form, and the ring gear is counted with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301]);
-RPF_REGISTER("g|2206", [
+RPF_REGISTER("g|2208", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Phone Mount - 2017-2022 Honda CR-V (HELD)',
@@ -743,7 +743,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a phone mount is an accessory - mount type (dash, vent, windshield) is the buyer\'s choice; no factory number exists for this slot on this vehicle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116]);
-RPF_REGISTER("g|2235", [
+RPF_REGISTER("g|2237", [
 {
 partId: 'leaf-spring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Leaf Spring - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -765,7 +765,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed.  Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32979,34026]);
-RPF_REGISTER("g|2257", [
+RPF_REGISTER("g|2262", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Headlight Bulb — 1999–2006 Chevrolet Silverado 1500 (9006 low / 9005 high)',

@@ -453,7 +453,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 2.5T plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job). There is no earlier-year 2.5T plug in this catalog to carry — the live layer held the 2.5T plugs in its Batch 213 research as well. <b>Warnings:</b> the live 2.0T plug (Hyundai 18857-09085 / NGK SILZKR8H9G, 2021-2023) belongs to the discontinued 2.0L engine and is NOT asserted for this car, and the 3.3T plug (own entry) is a different plug in a different quantity. Order by VIN and match the number on a plug removed from the car. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
 ], [23422,23452,23462,23532,23582,23612,23622,24274,24304,24314,24332]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'thermostat-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Thermostat O-Ring / Seal - 2016-2021 Honda Civic (HELD)',

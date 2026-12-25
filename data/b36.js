@@ -917,7 +917,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23421,23451,23461,23471,23531,23571,23611,23621,24272,24302,24312,24322]);
-RPF_REGISTER("g|1996", [
+RPF_REGISTER("g|1994", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electric Parking Brake Actuator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (NOT EQUIPPED)',
@@ -959,7 +959,7 @@ rows: [
 companion: 'GMT800 uses a cable parking brake (foot pedal) - no electric parking brake actuator. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [26148,31323,33525,33844]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1141,7 +1141,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26648,26799,27084,27306,27515,27743,27954,28124,28336,28731,28936,29137,29349,30088,30532,31126,31475,33852]);
-RPF_REGISTER("g|2104", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'inverter-radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Inverter Radiator - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1183,7 +1183,7 @@ rows: [
 companion: 'No hybrid inverter system on GMT800 Silverado 1500 - no inverter radiator. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31110,31307,31449,33840]);
-RPF_REGISTER("g|2144", [
+RPF_REGISTER("g|2146", [
 {
 partId: 'front-fender', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Fender - 2017-2022 Honda CR-V (HELD)',
