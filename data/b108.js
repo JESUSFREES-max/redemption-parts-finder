@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20756,21018]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1989", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -438,259 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26158,26422,29680,29905,31064,31288]);
-RPF_REGISTER("g|2043", [
-{
-partId: 'battery-charger', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Battery Charger / Maintainer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop tool used ON this car, not a part fitted TO it: the 12V battery (already in this catalog) is what gets maintained, and on a hybrid the charger connects only to the 12V system, never to the 288V hybrid pack. No charger product is printed as a car part here. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Battery Charger / Maintainer - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger/maintainer is a generic shop accessory rather than a car part - no Subaru part number applies; any quality 12V maintainer suitable for the battery type in the car serves. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1432: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Battery Charger / Maintainer - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger/maintainer is a generic shop accessory rather than a car part - no Subaru part number applies; any quality 12V maintainer suitable for the battery type in the car serves. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Battery Charger / Maintainer - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop accessory rather than a fitted car part; no car-specific number applies - no number is printed here; any quality 12V charger/maintainer sized for automotive batteries serves. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Battery Charger / Maintainer - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop accessory rather than a fitted car part; no car-specific number applies - no number is printed here; any quality 12V charger/maintainer sized for automotive batteries serves. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Battery Charger / Maintainer - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger / maintainer is a universal shop accessory, not a car-specific part - no car-specific number applies and none is printed here; any quality 12V charger/maintainer rated for this battery type serves. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Battery Charger / Maintainer - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger / maintainer is shop equipment used with this car, not a part fitted to it; no vehicle part number applies - charger choice is by battery type and size on the car being charged. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Battery Charger / Maintainer - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger or maintainer product was not verified in this build - a charger is a generic tool chosen for the battery type in the car, and no product number is printed unverified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1559-1563). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Battery Charger / Maintainer - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger or maintainer product was not verified in this build - a charger is a generic tool chosen for the battery type in the car, and no product number is printed unverified. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Battery Charger / Maintainer - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no car-specific charger number applies - a charger or maintainer is chosen by battery type and charge rate for the 12V battery fitted to this car, read off that battery before buying. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Battery Charger / Maintainer - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop accessory rather than a fitted part for this van; no specific unit is verified or recommended in this build - charging follows the battery maker instructions for the battery fitted. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Battery Charger / Maintainer - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger / maintainer is a service tool used with this car rather than a fitted part - the charger used matches the battery type fitted to the specific car, and charging is done at the rate that battery type specifies. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Battery Charger / Maintainer — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no factory battery charger is printed here - a 12V charger/maintainer is chosen by battery type and label specification, so this part type is held as a specification entry rather than a numbered part. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1664-1668, CT 200h 2ZR-FXE belts/hoses, wipers/glass, batteries, HVAC, filters, lighting and wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Battery Charger / Maintainer - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is a generic accessory slot, not a Hyundai part: no Hyundai number applies and none is printed - use only a charger/maintainer whose maker rates it for this car\'s integrated 12V lithium arrangement and follow the car\'s jump/charge procedure in the owner\'s manual; a conventional lead-acid-only charger is not assumed safe here. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Battery Charger / Maintainer - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger/maintainer is a shop accessory, not a part fitted to this car - there is no vehicle part number for it; the 12V battery itself is covered in the battery-12v entry, and charging faults are proven with battery and alternator testing before anything is ordered. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Battery Charger / Maintainer - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> SHOP ACCESSORY note: a battery charger/maintainer is shop equipment used on this car, not a part fitted to it - there is no vehicle part number to verify. The 12V battery itself is covered in the 12v-battery entry, and charging follows the battery maker\'s procedure for the battery type fitted. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Battery Charger / Maintainer - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this entry carries the charger specification only: a charger/maintainer for this car must be rated for a 12V flooded automotive battery of this size class - no charger model or amperage figure is printed in this build because none was verified for this entry. A battery is condemned on proven load/conductance testing after a full charge, never on a slow crank alone. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Battery Charger / Maintainer - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this entry is the charger / maintainer accessory view: no Toyota charger number was verified in this build, so none is printed - a charger is chosen for the chemistry of the battery actually fitted to the car (conventional flooded versus AGM auxiliary forms differ), never by connector alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Battery Charger / Maintainer - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: a battery charger / maintainer is a shop tool used on this truck, not a fitted part - any quality smart charger / maintainer rated for the 12V battery chemistry fitted to the actual truck is the honest buy. No charger product was verified in this build, so none is printed; the fitted battery entry (car-battery-12v) is the referee for chemistry. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Battery Charger / Maintainer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger / maintainer is shop equipment used on this truck, not a fitted part - the 12V battery form on the actual truck is the referee for charger mode (flooded / AGM forms differ); no charger product was verified in this build, so none is printed - a battery is proven by load / conductance testing before a charger or a battery is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Battery Charger / Maintainer - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger / maintainer is a universal shop accessory for this truck (form follows the battery fitted - AGM forms need an AGM-capable charger); no Mopar number was verified in this build, so none is printed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Battery Charger / Maintainer - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: a battery charger / maintainer is a shop tool used on this truck, not a fitted part - any quality smart charger / maintainer rated for the 12V battery chemistry fitted to the actual truck is the honest buy. No charger product was verified in this build, so none is printed; the fitted battery entry (car-battery-12v) is the referee for chemistry. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Battery Charger / Maintainer - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger / maintainer is a shop accessory used with this range, not a part fitted to the vehicle - no vehicle-specific number is printed here; charger capacity is chosen for the 12V battery actually fitted, and charging follows the battery maker instructions. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Battery Charger / Maintainer - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a battery charger / maintainer is a shop tool used on this truck, not a fitted part of it; no charger is catalogued as a vehicle part here - charger choice follows the 12V battery fitted, and the battery entry for this range is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'battery-charger', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Battery Charger / Maintainer — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Battery Charger / Maintainer - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a charger/maintainer is an accessory buy judged on charge profile for the 12V battery fitted (flooded/AGM setting where offered) and on maintainer current for storage; a charger never substitutes for proving a parasitic draw or a failed battery. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26695,26929,27146,27373,27583,27801,28027,28230,28438,28657,28855,29059,29246,29437,29561,29796,30004,30221,30442,30639,30836,31023,31396,31608,34245]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2094", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -720,9 +468,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no hybrid battery and therefore no hybrid battery cooling fan on this gasoline truck (the Silverado Hybrid is a different model entry). (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Hybrid Battery Cooling Fan — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no hybrid battery and therefore no hybrid battery cooling fan on this vehicle - see the hybrid-battery-pack entry. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31394,34243]);
-RPF_REGISTER("g|2241", [
+], [31116,31394,34243,34430]);
+RPF_REGISTER("g|2239", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',

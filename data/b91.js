@@ -1070,7 +1070,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. held rather than called not-equipped, because the seal story splits by engine: GAS engines have no GDI high-pressure pump or mounting seal, while the Duramax DIESEL high-pressure pump mounts and seals in its own form in the valley - the engine fitted is the referee and no seal number is printed unverified. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26026,27302,27511,27739,27950,28576,28978,29391,29734,29841,30137,30358,30577,30762,30954,31167,31348,31523,31843,34361]);
-RPF_REGISTER("g|1973", [
+RPF_REGISTER("g|1972", [
 {
 partId: 'spare-tire-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Spare Tire & Jack Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1310,9 +1310,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the spare kit is the under-bed spare carrier, jack and tools as fitted; the carrier cable/mechanism is the known seize point - it is lowered and lubricated at every tire service so the spare is reachable on the road, and a missing kit piece is counted before it is needed. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Spare Tire & Jack Kit — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the jack and tool kit split by cab form (stowage differs); a missing kit is completed as the jack, handle/extensions and lug wrench for this truck\'s wheel form - the winch and the kit are judged together. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26053,26700,26943,27160,27378,27588,27806,28032,28244,28452,28661,28857,29062,29264,29453,29574,30015,30235,30456,30464,30848,31622,31935,34250]);
-RPF_REGISTER("g|2237", [
+], [26053,26700,26943,27160,27378,27588,27806,28032,28244,28452,28661,28857,29062,29264,29453,29574,30015,30235,30456,30464,30848,31622,31935,34250,34444]);
+RPF_REGISTER("g|2235", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Magnetic Oil Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',

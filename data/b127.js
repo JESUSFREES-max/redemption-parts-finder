@@ -888,8 +888,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> TPMS sensors ARE fitted on every form in this range; no sensor number was verified in this build, so none is printed - sensor form follows the wheel fitted, and sensors are relearned to the truck after replacement per the owner manual procedure. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'TPMS Sensor — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tire-pressure monitoring arrived on these trucks across this range and was not universal on 2500HD forms - whether a given truck carries sensors at all is read from the truck fitted (valve form and the dash telltale), and no sensor is listed for a truck that never had the system. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [15086,26276,26699,26942,27159,27377,27587,27805,28031,28660,29061,29452,29573,29806,30234,30455,30471,30847,31033,31401,31621]);
+], [15086,26276,26699,26942,27159,27377,27587,27805,28031,28660,29061,29452,29573,29806,30234,30455,30471,30847,31033,31401,31621,34443]);
 RPF_REGISTER("g|1493", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,
@@ -1162,7 +1172,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: CARTRIDGE element <b>MANN HU 7049 z</b> (Audi <b>06M115561H</b> family, kit <b>06M198405F</b>), verified FOR THE RS Q8 BY NAME there — MAHLE application data for the <b>OX 1184D</b> names the Q8 (4MN) RS Mild Hybrid quattro, 3996, and gives OE refs 06M115561E / 06M115561H with the HU 7049 z as its cross. <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24141,24171]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1292,9 +1302,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. blades are matched by length and attachment for the year fitted (the pair is the buy - both sides together); a blade that streaks in the middle is the arm spring proven with it. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Wiper Blades — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. this is the umbrella blade slot for this truck - the front-blades entry carries the front pair call; blade length is matched to the arm fitted, never guessed from another truck. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26249,26489,26914,27131,27358,27568,28214,28456,29231,29423,30426,31593,34170]);
-RPF_REGISTER("g|2052", [
+], [26249,26489,26914,27131,27358,27568,28214,28456,29231,29423,30426,31593,34170,34418]);
+RPF_REGISTER("g|2050", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1406,7 +1426,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: automatic transmission fluid specification follows the transmission fitted (6R80 vs 10R80 take different specifications - they are NOT interchangeable); no Ford specification line was verified first-hand in this build, so no spec is printed as settled - the owner manual and the transmission dipstick/tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26887,27041,27263,27472,27716,27929,28400,29751,30178,30399,31566]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'coil-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Coil Spring - 2017-2022 Honda CR-V (HELD)',
@@ -1578,7 +1598,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. coil spring split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31707,31944,32056,32162,32264,32366,32468,32570,32672,32774,32876,32978,33082,33187,33295,34025,34326]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2132", [
 // Batch1926 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1740,9 +1760,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Hood — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the hood is a steel panel that splits by year form across the run (the 2003-2006 facelift front end differs from 2001-2002); panels are matched in person against the truck and its paint code - no panel number is printed unverified. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31723,31960,32068,32176,32278,32380,32482,32584,32686,32788,32890,32992,33095,33204,33312,33877]);
-RPF_REGISTER("g|2174", [
+], [31723,31960,32068,32176,32278,32380,32482,32584,32686,32788,32890,32992,33095,33204,33312,33877,34448]);
+RPF_REGISTER("g|2172", [
 {
 partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Door Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1904,7 +1934,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door panels split by door, cab form and trim (manual vs power window/lock cutouts differ); the panel fitted is matched by door and options before ordering. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31765,32005,32117,32219,32321,32420,32525,32627,32729,32831,32930,33036,33138,33247,33355,34088]);
-RPF_REGISTER("g|2209", [
+RPF_REGISTER("g|2207", [
 {
 partId: 'roadside-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Roadside Emergency Kit - 2017-2022 Honda CR-V (HELD)',
@@ -2036,7 +2066,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a roadside kit is an accessory bundle - no factory number exists for this slot on this vehicle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31800,32254,32356,32560,32662,32764,32866,32968,33071,33173,33282,33390,34121]);
-RPF_REGISTER("g|2217", [
+RPF_REGISTER("g|2215", [
 {
 partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Front Bumper Bracket - 2010-2015 Toyota Prius (HELD)',
@@ -2209,5 +2239,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. brackets split by side, position and facelift year; a loose cover edge is the brackets and clips proven before the cover is blamed. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Front Bumper Bracket — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. bumper brackets split by side, position and year form; brackets are matched in person against the truck at teardown - no number is printed unverified. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32015,32046,32074,32182,32284,32386,32488,32590,32692,32794,32896,32999,33101,33210,33318,33740,34056]);
+], [32015,32046,32074,32182,32284,32386,32488,32590,32692,32794,32896,32999,33101,33210,33318,33740,34056,34454]);

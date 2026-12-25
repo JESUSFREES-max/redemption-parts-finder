@@ -328,7 +328,7 @@ rows: [
 companion: '<b>Held honestly:</b> injector seal kits ARE fitted (the direct-injected turbo engines use high-pressure injector seals that are one-time-use; the port-injected 2.0L uses conventional O-rings); no kit number was verified in this build - seals are renewed every time an injector comes out, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25946,29856]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1978", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Magnetic Oil Drain Plug — 2013 Hyundai Elantra (1.8L Nu)',
@@ -358,7 +358,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm thread length, 17 mm hex — factory 
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26109,27636]);
-RPF_REGISTER("g|2159", [
+RPF_REGISTER("g|2157", [
 {
 partId: 'window-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Motor - 2017-2022 Honda CR-V (HELD)',
@@ -508,5 +508,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. motors split by door and by manual vs power window build (manual-window trucks have no motor); a dead window is power at the motor and the switch proven before the motor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Window Motor — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. window motors split by door and regulator form; a dead window is power at the door jamb boot and the switch proven before the motor is condemned - broken jamb wires are the classic false motor call. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31750,31987,32096,32204,32306,32408,32510,32612,32714,32816,33021,33123,33232,33340,34074]);
+], [31750,31987,32096,32204,32306,32408,32510,32612,32714,32816,33021,33123,33232,33340,34074,34476]);

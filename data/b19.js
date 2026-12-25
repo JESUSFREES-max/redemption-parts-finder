@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant flange O-ring seals ARE fitted on engines in this range at the coolant flange/outlet joints; no seal number was verified in this build, so none is printed - a disturbed flange seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26014,26131,26405,26597,26772,27006,27228,27536,27667,27881,28093,28285,28520,28723,28921,29129,29340,29746,30078,30298,30570,31204,31465]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Half Shaft / Drive Axle (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -656,7 +656,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive axles on this car are covered in the cv-axle entry - order from that entry. This general view exists so the axles are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29702,29942,30150]);
-RPF_REGISTER("g|2128", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'oil-pump', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Oil Pump - 2017-2022 Honda CR-V (HELD)',
@@ -849,7 +849,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. oil pumps split by engine - the gasoline V8 pumps differ from the Duramax pump, and the engine fitted (GAS vs DIESEL in the selector) is the referee; low oil pressure is proven mechanical-gauge first before the pump is condemned. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31717,31954,32066,32155,32257,32361,32463,32563,32665,32767,32869,32971,33076,33177,33285,33393,33394,33981,34255]);
-RPF_REGISTER("g|2256", [
+RPF_REGISTER("g|2254", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2006, y1: 2006,
 title: 'Glow Plugs — 2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LBZ)',

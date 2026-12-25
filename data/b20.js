@@ -628,7 +628,7 @@ rows: [
 companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>GTI S models come standard with performance LED headlights, with Daytime Running Lights (DRLs) and mechanical Adaptive Front-lighting System (AFS) with dynamic cornering lights and integrated static cornering lights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level. Assembly numbers split by side and equipment and are HELD by VIN. <b>Trap:</b> a halogen or HID bulb bought for an LED car fits nothing. Grey rows.'
 }
 ], [22474,22639,22670]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'A/C Refrigerant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -790,7 +790,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. VERIFIED SPEC: this system is charged with R-134a refrigerant only - never R-12 and never a hydrocarbon blend; the exact charge weight is on the underhood A/C label fitted to the truck, and that label is the referee. Refrigerant is recovered and recycled, never vented. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26586,26936,27153,27331,27596,27767,27979,28237,28445,28607,29253,29568,30228,30449,31615,34131]);
-RPF_REGISTER("g|2026", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuel (Spec) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -962,7 +962,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. VERIFIED SPEC: regular unleaded gasoline, 87 octane (R+M)/2 minimum, for all engines in this range; flex-fuel (E85) applies only to trucks built with the flex-fuel option - the fuel-door/VIN record fitted is the referee, and E85 is never put in a non-flex truck. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26620,26836,27068,27290,27727,27938,28369,28564,28815,29596,29722,29924,30125,30346,30750,31831,34158]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2128", [
 {
 partId: 'wiper-arm', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Wiper Arm - 2017-2022 Honda CR-V (HELD)',
@@ -1132,5 +1132,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. wiper arms split by side and by spline/hook form across the run; a chattering or lifting blade is the arm spring and the blade proven together before the linkage is blamed. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Wiper Arm — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. wiper arms split by side and by the spline/hook form fitted; a chattering or lifting blade is the arm spring tension and the blade proven together before an arm is bought. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31719,31956,32104,32172,32274,32375,32477,32580,32682,32784,32886,32988,33091,33200,33308,33688,34169]);
+], [31719,31956,32104,32172,32274,32375,32477,32580,32682,32784,32886,32988,33091,33200,33308,33688,34169,34417]);

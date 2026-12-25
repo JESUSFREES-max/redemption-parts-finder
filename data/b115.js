@@ -503,7 +503,7 @@ rows: [
 companion: '<b>Held honestly:</b> no surge tank pressure cap part number or pressure rating naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed — a rating is never guessed from a generic cap chart. <b>Carried, labelled:</b> the live 2026 layer records, from the 2026 owner\'s manual, that this truck uses a <b>coolant surge tank pressure cap, not an old-style radiator-neck cap</b> — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur — and that the book prints no cap rating or number; the live 2025 layer\'s coolant entry records the system the cap seals as <b>DEX-COOL 50/50 only, gas cooling system 15.4 qt</b>, with diesel cooling held to the Duramax supplement there. Both carried as context only, never as a 2025 cap source. Confirm by VIN; a Duramax truck also has a separate low-temperature circuit to identify before ordering. Grey rows are placeholders only.'
 }
 ], [25801,25819]);
-RPF_REGISTER("g|1978", [
+RPF_REGISTER("g|1977", [
 {
 partId: 'dipstick-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Dipstick O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -535,7 +535,7 @@ rows: [
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on both engines in this range; no O-ring number was verified in this build, so none is printed - a tube-base oil weep is proven to the O-ring joint before the tube itself is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26108,29855,31102]);
-RPF_REGISTER("g|2000", [
+RPF_REGISTER("g|1999", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Magnetic Oil Drain Plug — 2016 Honda CR-V (2.4L K24W9)',
@@ -579,7 +579,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26382,27197,31660]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Fan Filter - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -620,5 +620,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no hybrid battery fan and no fan filter on this gasoline truck (the Silverado Hybrid is a different model entry). (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Hybrid Battery Fan Filter — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no hybrid battery fan and no fan filter on this vehicle - see the hybrid-battery-pack entry. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33706,34244]);
+], [31117,31395,33706,34244,34431]);
