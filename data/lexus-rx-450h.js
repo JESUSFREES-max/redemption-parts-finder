@@ -1538,6 +1538,61 @@ rows: [
 companion: '<b>Held honestly:</b> the dipstick tube IS fitted and seals into the oil pan/block joint with an O-ring; its size and number were not verified in this build, so neither is printed - the tube O-ring is replaced new whenever the tube is removed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
+partId: 'magnetic-oil-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Magnetic Oil Drain Plug — 2011 Lexus RX 450h (3.5L 2GR-FXE Hybrid)',
+oemBrand: 'Lexus', oemPart: '90341-12012',
+rows: [
+{ brand: 'Votex', part: 'DP006 (M12x1.25, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07YVKL6DQ?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03 (M12x1.25, stainless, magnetic)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M12 x 1.25, 14 mm hex — factory plug <b>90341-12012</b> (Toyota/Lexus catalog), gasket 90430-12031. Thread verified from the Berner OE datasheet and Febi 30264 cross for this number. One eBay listing prints M12-1.5 for this number — that is a listing error; the verified thread is M12x<b>1.25</b>. Gold Plug AP-03 lists 90341-12012 in its own OEM equivalents; Votex DP006 is the same M12x1.25 size. Torque about 39–40 Nm — secondary Toyota-family service-data value; Lexus does not print it in the catalog.',
+companion: 'The magnetic upgrade for this engine oil drain plug — stainless body, strong magnet, fresh gasket at every change. The magnet catches the fine ferrous wear metal the filter passes; what it collects is a wear trend you can read at every oil change.'
+},
+{
+partId: 'dipstick', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Engine Oil Dipstick — 2011 Lexus RX 450h (3.5L 2GR-FXE Hybrid)',
+oemBrand: 'Lexus', oemPart: '15301-31110 / 15301-0P030',
+rows: [
+{ brand: 'Lexus', part: '15301-31110 (Japan-built)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: '15301-31110 (Japan-built)', price: '—', where: 'eBay', nolisting: true }
+],
+splitWarning: '<b>BUILD-PLANT SPLIT.</b> Japan-built RX 450h → <b>15301-31110</b>. North-America-built RX 450h → <b>15301-0P030</b>. Check the build plant on the driver-door jamb label before ordering — the two sticks are not interchangeable. (15301-31070 and 15301-0P040 belong to the later 2GR-FKS cars, not this 2GR-FXE.)',
+companion: 'Factory engine oil dipstick for this car — which number fits depends on where the car was built (see the split note above). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
+},
+{
+partId: 'transmission-dipstick', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Transmission Dipstick — 2011 Lexus RX 450h (Hybrid eCVT)',
+oemBrand: 'Lexus', oemPart: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This transaxle has <b>no transmission dipstick</b> — fluid level is set at the overflow plug with the fluid at the specified temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Magnetic Transaxle Drain Plug (Front Hybrid Transaxle) — 2011 Lexus RX 450h',
+oemBrand: 'Lexus', oemPart: 'Transaxle Drain Plug - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transaxle Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transaxle Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the front hybrid transaxle (P313) is a drain-and-fill ATF-WS unit and its plugs exist, but their OE numbers were not verified in a primary Lexus source in this build — a retailer lead exists and is deliberately NOT printed. No magnetic plug can be matched until the numbers land. Confirm by VIN before ordering.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Magnetic Differential Drain Plug (Rear Electric Drive Unit) — 2011 Lexus RX 450h AWD',
+oemBrand: 'Lexus', oemPart: 'Rear Drive Unit Drain Plug - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Rear Drive Unit Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Rear Drive Unit Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the AWD rear unit (Q211) is a sealed electric drive unit with drain and fill plugs for its ATF-WS fill — there is no transfer case and no conventional differential. Its plug numbers were not verified in a primary Lexus source in this build, so nothing prints and no magnetic plug is matched yet. Confirm by VIN before ordering.'
+},
+{
 partId: 'oil-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Oil Drain Plug & Washer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
 oemBrand: 'Lexus', oemPart: 'Oil Drain Plug & Washer - number HELD',
@@ -3367,4 +3422,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a car cover is a worthwhile accessory sized to this SUV form with mirror pockets; a cover is fitted only on a clean car - a cover over grit scratches the paint it was bought to protect. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Accessory fit is matched to this car (cargo area form, seat airbag seams, fob form) before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [633,634,635,1287,1288,1289,1290,1291,1292,1293,1294,1295,1296,1297,1298,1299,26484,26485,26486,26487,26488,26489,26490,26491,26492,26493,26494,26495,26496,26497,26498,26499,26500,26501,26502,26503,26504,26505,26506,26507,26508,26509,26510,26511,26512,26513,26514,26515,26516,26517,26518,26519,26520,26521,26522,26523,26524,26525,26526,26527,26528,26529,26530,26531,26532,26533,26534,26535,26536,26537,26538,26539,26540,26541,26542,26543,26544,26545,26546,26547,26548,26549,26550,26551,26552,26553,26554,26555,26556,26557,26558,26559,26560,26561,26562,26563,26564,26565,26566,26567,26568,26569,26570,26571,26572,26573,26574,26575,26576,26577,26578,26579,26580,26581,26582,26583,26584,26585,26586,26587,26588,26589,26590,26591,26592,26593,26594,26595,26596,26597,26598,26599,26600,26601,26602,26603,26604,26605,26606,26607,26608,26609,26610,26611,26612,26613,26614,26615,26616,26617,26618,26619,26620,26621,26622,26623,26624,26625,26626,26627,26628,26629,26630,26631,26632,26633,26634,26635,26636,26637,26638,26639,26640,26641,26642,26643,26644,26645,26646,26647,26648,26649,26650,26651,26652,26653,26654,26655,26656,26657,26658,26659,26660,26661,26662,26663,26664,26665,26666,26667,26668,26669,26670,26671,26672,26673,26674,26675,26676,26677,26678,26679,26680,26681,26682,26683,26684,26685,26686,26687,26688,26689,26690,26691,26692,26693,32088,32089,32090,32091,32092,32093,32094,32095,32096,32097,32098,32099,32100,32101,32102,32103,32104,32105,32106,32107,32108,32109,32110,32111,32112,32113,32114,32115,32116,32117,32118,32119,32120,32121,32122,32123,32124,32125,32126,32127,32128,32129,32130,32131,32132,32133,32134,32135,32136,32137,32138,32139,32140,32141,32142,32143,32144,32145,32146,32147,32148,32149,32150,32151,32152,32153,32154,32155,32156,32157,32158,32159,32160,32161,32162,32163,32164,32165,32166,32167,32168,32169,32170,32171,32172,32173,32174,32175,32176,32177,32178,32179,32180,32181,32182,32183,32184,32185,32186,32187,32188,32189]);
+], [633,634,635,1293,1294,1295,1296,1297,1298,1299,1300,1301,1302,1303,1304,1305,26510,26511,26512,26513,26514,26515,26516,26517,26518,26519,26520,26521,26522,26523,26524,26525,26526,26527,26528,26529,26530,26531,26532,26533,26534,26535,26536,26537,26538,26539,26540,26541,26542,26543,26544,26545,26546,26547,26548,26549,26550,26551,26552,26553,26554,26555,26556,26557,26558,26559,26560,26561,26562,26563,26564,26565,26566,26567,26568,26569,26570,26571,26572,26573,26574,26575,26576,26577,26578,26579,26580,26581,26582,26583,26584,26585,26586,26587,26588,26589,26590,26591,26592,26593,26594,26595,26596,26597,26598,26599,26600,26601,26602,26603,26604,26605,26606,26607,26608,26609,26610,26611,26612,26613,26614,26615,26616,26617,26618,26619,26620,26621,26622,26623,26624,26625,26626,26627,26628,26629,26630,26631,26632,26633,26634,26635,26636,26637,26638,26639,26640,26641,26642,26643,26644,26645,26646,26647,26648,26649,26650,26651,26652,26653,26654,26655,26656,26657,26658,26659,26660,26661,26662,26663,26664,26665,26666,26667,26668,26669,26670,26671,26672,26673,26674,26675,26676,26677,26678,26679,26680,26681,26682,26683,26684,26685,26686,26687,26688,26689,26690,26691,26692,26693,26694,26695,26696,26697,26698,26699,26700,26701,26702,26703,26704,26705,26706,26707,26708,26709,26710,26711,26712,26713,26714,26715,26716,26717,26718,26719,26720,26721,26722,26723,26724,32154,32155,32156,32157,32158,32159,32160,32161,32162,32163,32164,32165,32166,32167,32168,32169,32170,32171,32172,32173,32174,32175,32176,32177,32178,32179,32180,32181,32182,32183,32184,32185,32186,32187,32188,32189,32190,32191,32192,32193,32194,32195,32196,32197,32198,32199,32200,32201,32202,32203,32204,32205,32206,32207,32208,32209,32210,32211,32212,32213,32214,32215,32216,32217,32218,32219,32220,32221,32222,32223,32224,32225,32226,32227,32228,32229,32230,32231,32232,32233,32234,32235,32236,32237,32238,32239,32240,32241,32242,32243,32244,32245,32246,32247,32248,32249,32250,32251,32252,32253,32254,32255]);

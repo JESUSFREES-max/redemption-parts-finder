@@ -247,7 +247,7 @@ rows: [
 ],
 companion: 'Toyota FMPC Oil Filters 2023, Avalon line: <b>2019- V6 2GR-FKS = 04152-YZZA1</b>, filler cap 12180-38010, drain plug 90341-A0007. Cartridge element, not the hybrid spin-on 90915-YZZN1. Replace the drain-plug washer and inspect the housing O-rings; washer number not verified on this chart, none guessed. No verified specific listing yet — grey rows.'
 }
-], [27,31,55,89,214,446,600,633,677,696,882,957,1220,1287,9240]);
+], [27,31,55,89,214,446,600,633,677,696,882,957,1226,1293,9246]);
 RPF_REGISTER("g|232", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Tahoe', y0: 2022, y1: 2024,
@@ -371,7 +371,7 @@ rows: [
 ],
 companion: 'Behind the glove box — <b>ACDelco CF206C / GM 13540923, CARRIED</b> from the verified 2025 Escalade layer (the Escalade manual parts table number at 2023–2025 scope in this catalog; the 2026 book prints no cabin-filter number). The <b>interval IS 2026-verified</b>: the 2026 schedule (p.391) prints <b>replace passenger compartment air filter every 22,500 mi or 24 months</b>, sooner in heavy-traffic, poor-air-quality or high-dust use. <b>2021 note in the live record:</b> the 2021 book printed CF185 / GM 13508023 for this same filter position. Grey rows.'
 }
-], [968,974,980,986,1652,1715,6405,16186,19231,19397]);
+], [968,974,980,986,1658,1721,6411,16192,19237,19403]);
 RPF_REGISTER("g|388", [
 {
 partId: 'brake-fluid', make: 'Kia', model: 'Niro', y0: 2017, y1: 2022,
@@ -393,7 +393,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2018–2021 Stinger manuals call for brake fluid meeting <b>FMVSS116 DOT-3 or DOT-4</b> (reservoir about 0.395 L); DOT 4 is the row shown because it covers the spec. This is a real year split: 2022–2023 cars take DOT 4 LV (separate entry). Check the reservoir cap — it is the final word. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
 }
-], [2262,3573]);
+], [2268,3579]);
 RPF_REGISTER("g|492", [
 {
 partId: 'engine-oil', make: 'Dodge', model: 'Charger', y0: 2015, y1: 2023,
@@ -415,7 +415,7 @@ rows: [
 ],
 companion: 'Spec entry — the Challenger Owner\'s Manual (Fluids and Lubricants) covers BOTH of this batch\'s engines with one line: <b>API Certified SAE 5W-20 meeting FCA Material Standard MS-6395</b> (the manual names Mopar and Pennzoil oils). Capacities with a filter change, from the same manual: <b>3.6L = 6 qt, 5.7L = 7 qt</b>. The 5.7L MUST use 5W-20 — its MDS cylinder-deactivation system runs on oil pressure. <b>Out of scope:</b> the 6.4L takes full-synthetic 0W-40 (MS-12633) — do not apply this entry to a Scat Pack or SRT 392. Never exceed 10,000 miles / 12 months between changes regardless of the oil-life indicator. No verified specific listing yet — grey rows.'
 }
-], [3005,3014]);
+], [3011,3020]);
 RPF_REGISTER("g|832", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -447,8 +447,8 @@ rows: [
 ],
 companion: '<b>Held honestly, deferral verified:</b> the genuine 2026 Owner\'s Manual\'s Capacities table (p.320) states, for the air conditioning system: <b>for refrigerant type and charge amount, see the refrigerant label under the hood</b> — the book itself refuses to print them, so this entry does too. No refrigerant type or charge is asserted for 2026 from any earlier year or from the GMC Canyon (twin-truck trap). Read YOUR truck\'s underhood label before any A/C service; refrigerant and oil must match the label exactly. The desiccant service is its own entry. Grey rows are placeholders only.'
 }
-], [6312,17354,19040]);
-RPF_REGISTER("g|1009", [
+], [6318,17360,19046]);
+RPF_REGISTER("g|1010", [
 {
 partId: 'windshield', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Windshield — 2025 Honda Civic Si (Camera Behind Mirror, Recalibrate After Replacement)',
@@ -469,8 +469,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Toyota-tier glass number was verified first-hand this run, so none is printed. Windshield replacement on this car is <b>professional-install work</b>: the glass is bonded, carries the rain-sensor / antenna equipment where fitted, and a poor bond is a structural and leak problem. Order by VIN and equipment, never by model name alone. Grey rows.'
 }
-], [11498,25439]);
-RPF_REGISTER("g|1188", [
+], [11504,25450]);
+RPF_REGISTER("g|1189", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Murano', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Nissan Murano (In-Cabin Microfilter, 11,250-mi Steps)',
@@ -501,8 +501,8 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.488: in-cabin microfilter within the instrument panel, dealer service recommended, replace early if airflow drops or windows fog; the schedule replaces it at <b>11,250-mi steps</b>. Number HELD rather than carried from the V6 car\'s 27277-3JC1A; <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12808,20964,21850]);
-RPF_REGISTER("g|1275", [
+], [12814,20970,21856]);
+RPF_REGISTER("g|1276", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Engine Coolant Reservoir and Pressurized Cap — 2025 Toyota RAV4 Gas',
@@ -533,8 +533,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no reservoir or cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Never remove the cap with the engine hot. The coolant level is checked between the FULL and LOW lines on the reservoir. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13558,13591,17849]);
-RPF_REGISTER("g|1596", [
+], [13564,13597,17855]);
+RPF_REGISTER("g|1597", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (5.3L V8 L84 — 355 hp / 383 lb-ft, Verified for 2026 in GMC Pressroom Specifications)',
@@ -556,8 +556,8 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet (read first-hand this run) lists the <b>5.3L V8 standard on Elevation and AT4</b> at <b>355 hp / 383 lb-ft, bore x stroke 3.78 x 3.62 in (96 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b> — the sheet covers the XL by name, so this is XL verification, not a short-Yukon figure borrowed across. The 2026 owner\'s manual (combined Yukon/Yukon XL book) names this engine <b>L84, VIN code D</b>. XL wheelbase is <b>134.1 in (3,407 mm)</b> against the short truck\'s 120.9 in — the engine is shared, the body is not. Grey rows are placeholders only.'
 }
-], [19123,21236]);
-RPF_REGISTER("g|1693", [
+], [19129,21242]);
+RPF_REGISTER("g|1694", [
 {
 partId: 'cooling-fan', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Engine Cooling Fan — 2026 GMC Sierra 3500HD (Clutched Fan Verified in Both 2026 Manuals; Number HELD)',
@@ -578,8 +578,8 @@ rows: [
 ],
 companion: 'Type <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Fan) states <b>the vehicle has a clutched engine cooling fan</b> — read first-hand this run at the Engine Fan section (the book\'s line: \'The vehicle has a clutched engine cooling fan\'). The 6.6L Duramax supplement (86595977 C, read first-hand this run) carries its own Engine Fan section for the diesel. Fan and clutch numbers are not printed — held by VIN and engine (L8T vs L5P). Grey rows.'
 }
-], [20201,20234]);
-RPF_REGISTER("g|1695", [
+], [20207,20240]);
+RPF_REGISTER("g|1696", [
 {
 partId: 'u-joint', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Universal Joint — 2026 GMC Sierra 3500HD (Driveshaft U-Joints Verified as an Inspection Item in the 2026 Owner\'s Manual; Number HELD)',
@@ -600,8 +600,8 @@ rows: [
 ],
 companion: 'Item <b>verified as fitted for 2026, size held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Multi-Point Vehicle Inspection, p.367) lists <b>axle boots or driveshaft and u-joints</b> among the systems a trained technician inspects — confirming this HD truck\'s driveshaft u-joints are a service item, while printing <b>no u-joint size, series or part number</b>. Size differs by shaft position, drive and wheelbase — held by VIN and position, measured on the shaft in hand. Grey rows.'
 }
-], [20217,20236]);
-RPF_REGISTER("g|1791", [
+], [20223,20242]);
+RPF_REGISTER("g|1792", [
 {
 partId: 'brake-master-cylinder', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Brake Master Cylinder — 2026 Genesis GV70 (Number HELD)',
@@ -622,8 +622,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
-], [22372,22414]);
-RPF_REGISTER("g|1999", [
+], [22378,22420]);
+RPF_REGISTER("g|2008", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen Sensor — Upstream (Air/Fuel) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -854,8 +854,30 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the upstream sensor on this car is an air/fuel ratio sensor, not a plain narrowband oxygen sensor, and its form and calibration differ by engine; it is condemned on proven signal evidence (live data, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26172,26816,27071,27276,27707,27919,28133,28334,28537,28732,28958,29145,29334,29476,29677,29874,30080,30301,30705,30897,31291,31466,31781]);
-RPF_REGISTER("g|2090", [
+], [26193,26852,27107,27317,27753,27965,28179,28385,28593,28788,29014,29206,29395,29537,29738,29935,30141,30362,30766,30958,31352,31527,31847]);
+RPF_REGISTER("g|2072", [
+{
+partId: 'magnetic-differential-drain-plug', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Magnetic Differential Drain Plug (Transfer Case + Rear Differential) — 2016–2020 Kia Sorento AWD',
+oemBrand: 'Kia', oemPart: 'Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Kia', part: 'Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Kia', part: 'Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> AWD Sorentos have transfer-case and rear-differential drain and fill plugs, but their numbers and threads were not verified in a primary Kia/Hyundai source in this build (a Hyundai-family lead exists and is deliberately not printed). No magnetic plug is matched yet. Confirm by VIN before ordering. Front-wheel-drive Sorentos have no rear differential — the final drive is internal to the transmission.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Magnetic Differential Drain Plug (Transfer Case + Rear Differential) — 2024–2026 Lexus TX 350 AWD',
+oemBrand: 'Lexus', oemPart: 'Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the AWD transfer case and rear differential have drain and fill plugs, but none of their numbers or threads were verified for the TX in a primary Lexus source in this build, so nothing prints and no magnetic plug is matched yet. Confirm by VIN before ordering.'
+}
+], [27640,28494]);
+RPF_REGISTER("g|2104", [
 {
 partId: 'oil-gallery-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
 title: 'Oil Gallery Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
@@ -1016,8 +1038,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the oil gallery plugs and passages on the 3100 block seal with plugs and O-rings rather than a flat gallery gasket set on most forms; a gallery leak is the plug seals proven before parts are ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30956,31028,31160,31578,31950,32034,32090,32192,32296,32398,32498,32600,32702,32804,32906,33011]);
-RPF_REGISTER("g|2190", [
+], [31017,31089,31221,31639,32016,32100,32156,32258,32362,32464,32564,32666,32768,32870,32972,33077]);
+RPF_REGISTER("g|2204", [
 {
 partId: 'seat-covers', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Seat Covers - 2017-2022 Honda CR-V (HELD)',
@@ -1127,5 +1149,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat covers are matched to the seat form (bench vs split-bench vs buckets) and to whether the seat carries any airbag form - a cover that blocks a deploying seat airbag seam is the wrong cover for that seat. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Seat Covers - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat covers are an accessory fit matched to the seat form and the side-airbag form fitted - a cover that blocks a seat airbag is never fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31726,31969,32078,32180,32282,32486,32588,32690,32792,32894,32997]);
+], [31792,32035,32144,32246,32348,32552,32654,32756,32858,32960,33063,33165]);

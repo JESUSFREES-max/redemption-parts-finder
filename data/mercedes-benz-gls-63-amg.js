@@ -68,4 +68,4 @@ rows: [
 ],
 companion: 'Spec: <b>MB 331.0 — DOT 4 Plus</b> (low-viscosity DOT 4, ISO 4925 Class 6), from the X167 GLS\'s own manual wording (\'Only use a brake fluid approved by Mercedes-Benz according to MB-Freigabe or MB-Approval 331.0\'). The genuine bottle is <b>A0009890807</b> (DOT 4 Plus, 1 L family), named in Mercedes-Benz\'s chemical-products document. Replace every <b>2 years</b>. No aftermarket cross row is printed — no maker page retrieved this pass prints MB 331.0 approval for a named bottle against this car, so the spec + genuine number carry the entry. Plain non-LV DOT 4 does NOT meet 331.0.'
 }
-], [1580,1581,1582,1583,1584,1585]);
+], [1586,1587,1588,1589,1590,1591]);

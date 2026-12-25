@@ -50,7 +50,7 @@ rows: [
 ],
 companion: '<b>ACDelco A3245C / GM 84498926</b> for the 2.0L, all years, no split. Aftermarket crosses held — none verified by CT5 name.'
 }
-], [1730,1739]);
+], [1736,1745]);
 RPF_REGISTER("g|332", [
 // Batch 204 (Subaru Ascent 2019-25 FA24 depth x5 + Subaru WRX 2022-24 FA24 depth x5 = 10 new entries; research batch204-research-ascent-wrx.md — Ascent + WRX owner's manuals read directly (fluids / coolant / gear-oil spec tables), Subaru of America bulletins + retailer announcements hosted on NHTSA (WRK-21R CVT fluid table, 06-92-24R front brake parts, Oct 2021 SOA821B600 battery announcement), OPTIMA's own WRX battery application data. Ascent battery scoped 2019-2021 = the years Subaru's announcement names; Ascent front pads scoped 2019-2024 = TSB 06-92-24R applicability, BOTH pad designs disclosed. HELD and NOT in this batch: Ascent wipers (26/20 vs 26/17 source conflict), Ascent rear pads, Ascent battery 2022-25, WRX front/rear pads (D2045 shape corroborated but no primary dealer catalog pins the VB OE kit number), WRX CVT fluid number (manual says consult dealer only), PCV both cars. ALL NEW ROWS GREY — no verified ASIN for these parts exists in the catalog yet) built 2026-12-07.
 {
@@ -73,7 +73,7 @@ rows: [
 ],
 companion: 'Spec entry — the WRX owner\'s manual coolant table calls for <b>SUBARU SUPER COOLANT</b> only. Capacity splits by transmission: <b>9.0 US qt (8.5 liters) manual / 9.2 US qt (8.7 liters) CVT</b>. The genuine jug is <b>SOA868V9272</b> — blue, 50/50 premixed, 1 gallon, superseding SOA868V9270. Factory fill is long-life (first replacement 137,500 miles / 11 years per Subaru\'s schedule, then every 75,000 miles). <b>Traps:</b> never mix with green/universal coolant, and never use an orange DEX-COOL type jug — blue Asian-vehicle chemistry only. No verified specific listing yet — grey rows.'
 }
-], [1978,1983]);
+], [1984,1989]);
 RPF_REGISTER("g|452", [
 {
 partId: 'oil-filter', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
@@ -95,7 +95,7 @@ rows: [
 ],
 companion: 'Cartridge element <b>11428570590</b> — from MINI\'s own Service Information bulletin SI M11 01 17, whose parts table lists this filter and whose model list names the Hardtop AND the Countryman with the B36/B38/B46/B48 engines. <b>Held:</b> the MANN/MAHLE crosses and the later supersession 11428593186 rest on secondary compilations only this pass — not printed. The R56-era filter 11427512446 is a different, older part. Housing is separate. No verified specific listing yet — grey rows.'
 }
-], [2599,2600]);
+], [2605,2606]);
 RPF_REGISTER("g|515", [
 {
 partId: 'brake-fluid', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
@@ -127,7 +127,7 @@ rows: [
 ],
 companion: 'Spec entry — the EX90 User Manual (§15.4.1) prescribes: \' <b>Volvo Original or equivalent brake fluid that fulfills a combination of the DOT 4, 5.1 and ISO 4925 class 6 classifications</b>.\' That is a low-viscosity Class 6 requirement on top of the DOT grades — a plain DOT 4 bottle that does not claim ISO 4925 Class 6 does NOT meet this car\'s spec, and neither does a plain DOT 5.1. Never DOT 5 (silicone). Volvo recommends brake fluid be changed or filled by an authorised Volvo workshop. No Volvo bottle part number is printed — none was verified from a source naming the EX90 this pass; note this figure was verified from the EX90\'s OWN manual, not carried over from the XC90 even though the wording matches. No verified specific listing yet — grey rows.'
 }
-], [3120,3184,3193]);
+], [3126,3190,3199]);
 RPF_REGISTER("g|568", [
 // Batch 302: Volvo C40 Recharge + EX40 (18) — built 2026-12-08.
 {
@@ -150,7 +150,7 @@ rows: [
 ],
 companion: 'The Volvo EX40 User Manual (§6.1.4, Replacing the standard key battery) is explicit: \' <b>The key requires a flat 3 V CR2032 cell battery</b>\' — and Volvo Support\'s own EX40 key-battery article confirms it independently: \'The key requires a flat <b>3 V CR2032</b> disc battery\' (updated 02/15/2025). The new cell goes in with the <b>positive side facing upward</b>; a low key battery shows up as a message in the instrument panel and a decreased locking range. <b>Note:</b> this CR2032 is for the standard key only — the smaller <b>key tag\'s battery is not replaceable</b>. This cell was verified in the EX40\'s own manual and Volvo\'s EX40 support article — it was not carried across from the C40 Recharge or XC40 Recharge books, even though the cell happens to be the same. No verified specific listing yet — grey rows.'
 }
-], [3417,3426]);
+], [3423,3432]);
 RPF_REGISTER("g|585", [
 {
 partId: 'lug-nuts', make: 'Acura', model: 'ADX', y0: 2025, y1: 2025,
@@ -172,7 +172,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2018 owner manual\'s wheel / flat-tire section prints <b>Wheel nut torque: 80 lbf·ft (108 N·m, 11 kgf·m)</b> for this car, and warns not to over-tighten the nuts by applying extra torque with your foot or a pipe. Tighten evenly in sequence with a torque wrench after any wheel refit. The wheel nut\'s own Honda part number is not published in the owner manual, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
 }
-], [3524,7335]);
+], [3530,7341]);
 RPF_REGISTER("g|604", [
 {
 partId: 'front-brake-rotors', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2023,
@@ -196,7 +196,7 @@ rows: [
 ],
 companion: 'The <b>295 × 25 mm</b> vented front disc (minimum thickness <b>23 mm</b>), OE <b>BDWK-33-251</b> — Brembo catalog data ties its <b>09.E836.11</b> to that OE number and fits it to the <b>2019–2024 Mazda3</b> (and 2020–2023 CX-30); maker dimension data confirms 295 mm / 25 mm against BDWK-33-251. <b>Measure before ordering:</b> friction-maker data for the D2218 pad mentions both 280 mm and 295 mm rotor applications in the wider range — measure your disc across the face if your car is a base 2.0L. <b>Trap:</b> B45G-33-251A is the older Mazda3/CX-3 295 mm disc with a different hat height — same diameter, does NOT substitute. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
 }
-], [3664,3685]);
+], [3670,3691]);
 RPF_REGISTER("g|605", [
 {
 partId: 'engine-oil', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
@@ -229,8 +229,8 @@ rows: [
 ],
 companion: 'Spec entry — the WRX owner\'s manual (2024 manual read from Subaru\'s own TechInfo server, Specifications) states <b>0W-20 synthetic oil is the required oil</b>, grade <b>API classification SP with the words RESOURCE CONSERVING, or ILSAC GF-6A</b> with the certification mark. Capacity <b>4.8 US qt (4.5 L) changing oil and filter</b>; 4.5 US qt changing oil only; 1.1 US qt from low to full. If 0W-20 is not available, 5W-30 conventional may be used for replenishment only and must be changed back to 0W-20 synthetic at the next oil change. The 2022 manual carries the same figures. No verified specific listing yet — grey rows.'
 }
-], [3669,3915,3925]);
-RPF_REGISTER("g|1457", [
+], [3675,3921,3931]);
+RPF_REGISTER("g|1458", [
 {
 partId: 'engine-oil', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 BMW X7 xDrive40i (BMW Longlife-01 FE / Longlife-22 FE++ — Capacity HELD, Grade on Engine-Compartment Sign)',
@@ -271,8 +271,8 @@ rows: [
 ],
 companion: '2025 Owner\'s Manual, printed pp.368-369, read first-hand this run (mirror — see batch header): for topping up, <b>the following oil specifications apply — Gasoline engine: BMW Longlife-01 FE, BMW Longlife-22 FE++</b>; if no oil suitable for continuous use is available, up to 1 US quart of API SL / SM / SN oil may be added, and <b>the suitable viscosity grade is indicated on a sign in the engine compartment</b> — the 2025 book prints NO viscosity list and NO oil capacity, so both stay off this headline: fill and top up by the electronic oil-level measurement (pp.366-368), never to a printed litre figure. No oil additives (p.368). The 750e\'s gasoline engine is the B58 six, and the book prints ONE gasoline top-up list for the whole book — no separate PHEV oil specification and no capacity for any car, so neither is published here. <b>Service note:</b> a plug-in hybrid\'s engine can run far fewer miles than the odometer shows — service follows the car\'s Condition Based Service display and the calendar, not engine hours guessed from mileage. Grey rows.'
 }
-], [15469,15690,16566,16567]);
-RPF_REGISTER("g|1620", [
+], [15475,15696,16572,16573]);
+RPF_REGISTER("g|1621", [
 {
 partId: 'ac-refrigerant', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Ram 2500 (R-134a — NOT the Ram 1500\'s R-1234yf — Charge From the Underhood Label, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -293,8 +293,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Air Conditioner Maintenance chapter carries a <b>\'Refrigerant Recovery And Recycling — R-134a\'</b> section (pp.301-302) and requires <b>only manufacturer-approved PAG compressor oil and refrigerants</b>, with no chemical flushes. <b>Change flagged honestly:</b> this catalog\'s live 2025 Ram 3500 entry prints R-1234yf from the 2025 book — the 2026 book prints R-134a, so 2026 scope follows the 2026 book and the <b>underhood label on the actual truck governs before any charge</b>. <b>Twin trap:</b> the Ram 1500 runs R-1234yf — never charge on analogy either way. No charge weight is printed in the pages read. Grey rows.'
 }
-], [19537,19580]);
-RPF_REGISTER("g|1639", [
+], [19543,19586]);
+RPF_REGISTER("g|1640", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'A/C Desiccant — 2026 Chevrolet Silverado 2500HD (Replace Every Seven Years, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -315,8 +315,8 @@ rows: [
 ],
 companion: 'Service fact <b>verified for 2026, number held</b>: the genuine 2026 manual\'s schedule (p.366) reads <b>Replace Air Conditioning Desiccant every seven years</b> to help the longevity and efficient operation of the system, and calls the service complex (dealer). The 2026 books print no desiccant part number, so none is headlined. Plan it with proper refrigerant recovery — never vent refrigerant. Grey rows are placeholders only.'
 }
-], [19619,19787]);
-RPF_REGISTER("g|1669", [
+], [19625,19793]);
+RPF_REGISTER("g|1670", [
 {
 partId: 'washer-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Washer Fluid — 2026 Ford F-250 Super Duty (Motorcraft ZC-32-B2, WSS-M14P19-A, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -347,8 +347,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Cleaning Products materials table (printed p.493) lists <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant ZC-32-B2, specification WSS-M14P19-A</b>. Fill as required — no reservoir capacity is printed in the sources read. Grey rows.'
 }
-], [19703,19745,19913]);
-RPF_REGISTER("g|1709", [
+], [19709,19751,19919]);
+RPF_REGISTER("g|1710", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'Wheel Nuts — 2026 Chevrolet Trailblazer (100 lb ft / 140 Nm, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -369,8 +369,8 @@ rows: [
 ],
 companion: 'Torque <b>verified for 2026</b>: the 2026 manual\'s Capacities (p.296) print <b>Wheel Nut Torque 140 Nm / 100 lb ft</b> — road wheels and spare alike, tightened evenly in sequence (uneven torque is a brake-pulsation cause). The book prints no nut part number, thread or seat, so none is headlined — confirm by VIN and the fitted wheel before ordering a set. Grey rows.'
 }
-], [20550,20635]);
-RPF_REGISTER("g|1913", [
+], [20556,20641]);
+RPF_REGISTER("g|1914", [
 {
 partId: 'front-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -391,8 +391,8 @@ rows: [
 ],
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a front pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its front pad number the same way and records the 2025 book’s brake limits — <b>pad wear limit 0.04 in (1 mm)</b>, pedal free play 1-6 mm — which are vehicle-level figures for the 2025 car. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records front pad kit 04465-02530 on Toyota’s FMPC joint AXUH/GSU row (hybrid and gas shared front brakes in that layer, with shim kit 04945-02311 and fit kit 04947-0E010); whether that number carries to 2025 is <b>NEEDS CONFIRMATION by VIN</b> — it is not printed here as the 2025 number. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
-], [25205,25243]);
-RPF_REGISTER("g|1962", [
+], [25211,25249]);
+RPF_REGISTER("g|1968", [
 {
 partId: 'coolant-flange-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Coolant Flange O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -623,8 +623,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> coolant flange O-ring seals ARE fitted on engines in this range at the coolant flange/outlet joints; no seal number was verified in this build, so none is printed - a disturbed flange seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25998,26110,26379,26571,26741,26970,27187,27495,27621,27835,28047,28239,28464,28667,28865,29068,29279,29685,30017,30237,30509,31143,31404]);
-RPF_REGISTER("g|2072", [
+], [26014,26131,26405,26597,26772,27006,27228,27536,27667,27881,28093,28285,28520,28723,28921,29129,29340,29746,30078,30298,30570,31204,31465]);
+RPF_REGISTER("g|2086", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Half Shaft / Drive Axle (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -655,8 +655,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive axles on this car are covered in the cv-axle entry - order from that entry. This general view exists so the axles are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29641,29881,30089]);
-RPF_REGISTER("g|2117", [
+], [29702,29942,30150]);
+RPF_REGISTER("g|2131", [
 {
 partId: 'oil-pump', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Oil Pump - 2017-2022 Honda CR-V (HELD)',
@@ -787,4 +787,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the oil pump is driven off the crank at the front of the block; low oil pressure is the pressure, the pickup screen and bearing wear proven before the pump is condemned. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31651,31888,32000,32089,32191,32295,32397,32497,32599,32701,32803,32905,33010]);
+], [31717,31954,32066,32155,32257,32361,32463,32563,32665,32767,32869,32971,33076]);

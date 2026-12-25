@@ -63,7 +63,7 @@ url: 'https://www.ebay.com/itm/336638918805?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'CARTRIDGE element in a reusable housing — there is no spin-on can on this car. The element the LS 460 left the factory with is <b>04152-38010</b>; the Lexus service element for it is <b>04152-YZZA5</b> (the long cartridge — WIX\'s own catalog names its <b>57173</b> cross for the LS460 2007–2017 by name, and FRAM CH10158 / MANN HU 7009 z cross the same OE family in maker data). Oil: SAE <b>0W-20</b>, <b>9.1 qt with filter (2WD) / 9.5 qt (AWD)</b> per the owner\'s manual. The Amazon and eBay rows above are the verified live listings for this exact YZZA5 element (the same listings this catalog carries for the 4Runner\'s identical cartridge). <b>Traps:</b> 04152-YZZA1 does NOT fit — it is the SHORTER cartridge for the V6 cars and can bypass unfiltered oil in this housing; 04152-YZZA3 is the GX 460\'s service number for its own listing — order the LS by YZZA5; and the LS 600h hybrid is a different car (not covered here).'
 }
-], [117,1300]);
+], [117,1306]);
 RPF_REGISTER("g|219", [
 {
 partId: 'oil-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2020, y1: 2022,
@@ -169,7 +169,7 @@ rows: [
 ],
 companion: 'Number <b>verified for 2026</b>: <b>Motorcraft FL-820-S</b> is printed in BOTH gasoline Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.8L p.492 and 7.3L p.493), with the book footnote to use a filter meeting SAE/USCAR-36 Filter Type D if a Motorcraft filter is not available. One gas filter serves both gas V8s. The diesel takes FL-2124-S instead (own entry) — do not cross them. Unscoped following the live catalog\'s 2023-2025 gas convention. Grey rows.'
 }
-], [908,947,988,1002,1011,1020,19705,19747]);
+], [908,947,988,1002,1011,1020,19711,19753]);
 RPF_REGISTER("g|223", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2020, y1: 2022,
@@ -369,7 +369,7 @@ url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
 ],
 companion: 'Panel filter in the engine airbox — ACDelco <b>A3244C</b> (GM 84121219) in EVERY 3.0L Duramax diesel supplement, 2020–2024 (the Chevrolet/GMC 3.0L Duramax diesel supplements (GMNA 13336148 for 2020 / 13811215 for 2021 / 15664254 for 2022 / 16417414 for 2023 / 17382976 for 2024)). The diesel takes ONLY this element: there is no air-cleaner qualifier question on the diesel — the gas trucks\' standard-cleaner <b>A3246C does NOT fit the diesel</b>, and the 6.6L HD Duramax\'s A3248C belongs to the heavy-duty trucks, not this 1500. LM2 (2020–2022) and LZ0 (2023–2024) use the same filter.'
 }
-], [921,922,927,928,937,938,943,944,1179,1189,1198,1201]);
+], [921,922,927,928,937,938,943,944,1185,1195,1204,1207]);
 RPF_REGISTER("g|343", [
 {
 partId: 'brake-fluid', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
@@ -411,7 +411,7 @@ rows: [
 ],
 companion: 'Spec entry — Volvo\'s XC40 support pages specify <b>Volvo Original brake fluid, or an equivalent meeting DOT 4, DOT 5.1 and ISO 4925 Class 6 combined</b> (a low-viscosity fluid — plain DOT 4 off the shelf is not automatically the same thing). <b>Never DOT 5 silicone</b>, and never mix types. Volvo recommends brake-fluid work be entrusted to a workshop. No verified specific listing yet — grey rows.'
 }
-], [2022,2060,2082,2104]);
+], [2028,2066,2088,2110]);
 RPF_REGISTER("g|477", [
 // Batch 268: Nissan Titan/Armada depth (20) — built 2026-12-08.
 {
@@ -434,7 +434,7 @@ rows: [
 ],
 companion: 'Spec entry — the Armada Owner\'s Manual (§10-2) specifies <b>Genuine NISSAN Motor Oil 0W-20</b> or equivalent for the 5.6L VK56VD. <b>Capacity: 6.5 L / 6-7/8 qt with filter</b> (6.2 L / 6-1/2 qt without) — identical in the 2020 and 2023 manuals. <b>Grade note:</b> the 2020 manual prints API SN, the 2023 manual prints SP; the viscosity never changed. Same engine and same fill as the Titan — and NOT the old 2005–2015 Armada\'s 5W-30 spec. No verified specific listing yet — grey rows.'
 }
-], [2846,2858]);
+], [2852,2864]);
 RPF_REGISTER("g|595", [
 {
 partId: 'coolant-antifreeze', make: 'Jeep', model: 'Gladiator', y0: 2020, y1: 2024,
@@ -458,7 +458,7 @@ rows: [
 ],
 companion: 'The Durango owner\'s manual prescribes <b>Mopar 10 Year / 150,000 Mile OAT</b> coolant meeting <b>MS.90032</b> — never mix coolant types. Per the Mopar Lubricant & Chemical Catalog: <b>68163848AB</b> concentrate (mix 50/50 with distilled water), <b>68163849AB</b> ready-to-use 50/50 (spec MS-12106). Capacities (2022 manual): 3.6L 10.4 qt (11 qt with Trailer Tow); 5.7L 15.4 qt (16 qt with Trailer Tow). No verified specific listing yet — grey rows.'
 }
-], [3619,3631]);
+], [3625,3637]);
 RPF_REGISTER("g|641", [
 {
 partId: 'pcv-valve', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
@@ -480,7 +480,7 @@ rows: [
 ],
 companion: '<b>Number held on purpose.</b> The only 1.5L Rogue PCV number found (11810-6RC0A) rests on a <b>single AliExpress buying guide</b> with no dealer or maker corroboration — not good enough to print. Verified Nissan PCV numbers from older engines (for example 11810-1KC0A) belong to the QR25DE era and are <b>not</b> carried over to the KR15DDT. Order by VIN from a Nissan parts counter. No verified specific listing yet — grey rows.'
 }
-], [3933,5559]);
+], [3939,5565]);
 RPF_REGISTER("g|751", [
 {
 partId: 'lug-nuts', make: 'Ford', model: 'Fusion', engine: '2.7L EcoBoost', y0: 2017, y1: 2020,
@@ -532,7 +532,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2023 manual\'s Wheel Nuts table (Changing a Road Wheel, p.576, model-wide section, carried from this catalog\'s Batch 506 direct read of the same book) prints one figure for this truck: <b>150 lb·ft (204 N·m)</b> on <b>M14 x 1.5</b> wheel nuts, with the footnote that torque specifications are for nut and bolt threads free of dirt and rust and that only Ford\'s recommended replacement wheel nuts should be used. Tighten evenly in a crisscross sequence with a torque wrench after any wheel refit. <b>Traps:</b> the half-ton figure from the previous generation and the 140 lb·ft figures quoted for other trucks are not this book\'s number; and the manual warns never to use impact or power tools over 200 RPM on the spare-tire carrier winch. The wheel nut\'s own Ford part number is not published in the owner manual, so none is printed — match thread (M14 x 1.5) and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
 }
-], [4854,5480,7479,7929,8282]);
+], [4860,5486,7485,7935,8288]);
 RPF_REGISTER("g|775", [
 // Batch 404: Volkswagen Atlas depth — built 2026-12-08.
 {
@@ -565,8 +565,8 @@ rows: [
 ],
 companion: 'Spec entry — verified FOR THE CROSS SPORT BY NAME: the VW Atlas oil application guide (Blauparts, summarising VW\'s own tables) lists <b>\'2020–2023 VW Atlas Cross Sport 3.6L VR6 — VW 504 00, SAE 0W-30\'</b> and <b>\'2020–2023 VW Atlas Cross Sport 2.0T — VW 504 00, SAE 0W-30\'</b> verbatim. Capacities with filter, from VW\'s Fluid Capacity Chart for these engines: <b>2.0L Turbo 5.7 L (6.0 US qt); 3.6L VR6 5.5 L (5.8 US qt)</b> — the shared spec does not identify the quantity; measure by engine. <b>Conflicts disclosed:</b> early manual printings name VW 502 00 first (VW\'s 2018 service update moved these cars to 504 00 — the underhood sticker governs), and a dealer blog claiming ~2021+ 2.0T cars take VW 508 00 0W-20 contradicts VW\'s tables for 2020–2023 and was NOT followed — 508 00 belongs to the 2024+ car only (next entry). No verified specific listing yet — grey rows.'
 }
-], [5439,5440,5828]);
-RPF_REGISTER("g|968", [
+], [5445,5446,5834]);
+RPF_REGISTER("g|969", [
 {
 partId: 'washer-fluid', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Lexus RZ (Washer Fluid Only, Dilute Per Freeze Label)',
@@ -677,8 +677,8 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: OM46161U p.597 — add washer fluid when the washers do not spray or <b>Windshield Washer Fluid Low</b> displays. The book\'s two prohibitions are part of the spec: <b>do not use soapy water or engine antifreeze</b> instead of washer fluid (streaking on painted surfaces and pump damage), and <b>do not add washer fluid when the EV system is hot or operating</b> (the fluid contains alcohol and may catch fire if spilled on the motor). Dilute with water as necessary per the <b>freezing temperatures on the bottle label</b>. No capacity is printed in the 2026 book sections read this run, so capacity stays HELD and no bottle number is printed. Grey rows are placeholders only.'
 }
-], [10968,11428,11446,11522,11573,11599,11620,11858,11885,12088,21642]);
-RPF_REGISTER("g|994", [
+], [10974,11434,11452,11528,11579,11605,11626,11864,11891,12094,21648]);
+RPF_REGISTER("g|995", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Acura', model: 'Integra Type S', y0: 2024, y1: 2024,
 title: 'Electric Parking Brake — 2024 Integra Type S (Release With Brake Pedal; Actuator HELD)',
@@ -709,8 +709,8 @@ rows: [
 ],
 companion: 'Manual pp.195-196: EPB switch, red status + amber service lights, applies even off if power sufficient, insufficient power means it cannot apply or release, auto-apply in some situations and auto-release on drive-away. P.320 dead battery: EPB cannot be released, tire skates/dollies, do not drag. Whether actuator is separate or caliper-integrated <b>NEEDS CONFIRMATION</b> in GM catalog; numbers HELD. Grey rows.'
 }
-], [11403,11545,12141]);
-RPF_REGISTER("g|1020", [
+], [11409,11551,12147]);
+RPF_REGISTER("g|1021", [
 // Batch 702: Lexus IS 500 2025 depth — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
@@ -733,8 +733,8 @@ rows: [
 ],
 companion: '2025 Lexus LC500/LC500h manual OM11709U pp.439-440, LC500 by name: <b>5.0 L 8-cylinder (2UR-GSE)</b>, V type 4-cycle gasoline, bore x stroke <b>94.0 x 89.5 mm</b>, <b>4969 cm3</b>, drive belt tension automatic. P.438: 187.4 in. long, 75.6 in. wide, wheelbase 113.0 in., height 53.0 in. coupe / 53.1 in. Convertible, 4 seats, capacity weight 720 lb. <b>Design split:</b> the LC500h in this same book is a 3.5 L 8GR-FXS hybrid — nothing hybrid applies here, and nothing is borrowed from the IS 500. Horsepower/torque HELD from this book. Grey rows.'
 }
-], [11602,11839]);
-RPF_REGISTER("g|1146", [
+], [11608,11845]);
+RPF_REGISTER("g|1147", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Blazer 3.6L V6 (Set of 6, 97,500 mi)',
@@ -785,8 +785,8 @@ rows: [
 ],
 companion: 'Manual p.366: gap <b>0.80-0.90 mm (0.031-0.035 in)</b>, preset, re-gapping not recommended. P.357: <b>3.6L replace every 97,500 mi</b> — not the 2.0L 60,000 mi interval — inspect wires and/or boots. Job quantity <b>set of 6</b>. Number HELD, <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12373,12434,12585,12647,12869]);
-RPF_REGISTER("g|1470", [
+], [12379,12440,12591,12653,12875]);
+RPF_REGISTER("g|1471", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 BMW X7 (Front Pair + Rear, Book Procedure pp.391-392 — Sizes and Number HELD)',
@@ -807,8 +807,8 @@ rows: [
 ],
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): p.375 gives the front-blade procedure (fold-out position, press the button, turn the blade slightly clockwise and pull it forward and out; the new blade must snap in audibly). <b>Held honestly:</b> the book prints NO blade lengths and NO part number, and no maker source read this run ties a blade set to the 2025 X6 by name — so no size is published rather than borrowed from the G05 X5 or an earlier G06 listing. Measure the blades fitted before ordering. Grey rows.'
 }
-], [15497,15718]);
-RPF_REGISTER("g|1729", [
+], [15503,15724]);
+RPF_REGISTER("g|1730", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifolds — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -829,8 +829,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Expedition was verified this run. On this twin-turbo V6 the manifolds feed the turbochargers — order by side and VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
-], [20880,20919]);
-RPF_REGISTER("g|1875", [
+], [20886,20925]);
+RPF_REGISTER("g|1876", [
 {
 partId: 'cabin-air-filter', make: 'Mitsubishi', model: 'Outlander', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Mitsubishi Outlander (7803A112 — CARRIED From The Live 2022-2025 Layer)',
@@ -851,8 +851,8 @@ rows: [
 ],
 companion: 'CARRIED honestly for 2026: no 2026 Mitsubishi primary source read this run prints a cabin-filter number; the carry rests on MMNA\'s statement that the 2026 car carries over unchanged. CARRIED CONTEXT (labelled): this catalog\'s live Eclipse Cross layer carries <b>7803A112</b> behind the glove box (head of the FRAM CF10140 / WIX 49363 family; supersession chain 7803A004 → 7803A109 → 7803A112, the same chain as the Outlander entry); the owner manuals do not print its number, so none is sourced from them. Note the airflow arrow on the old filter before it comes out and match it on the new one. Confirm by VIN before buying. Grey rows.'
 }
-], [23424,23494]);
-RPF_REGISTER("g|1881", [
+], [23430,23500]);
+RPF_REGISTER("g|1882", [
 {
 partId: 'cabin-air-filter', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 MINI Countryman Gas (Number HELD For 2026, Order By VIN)',
@@ -873,8 +873,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined — and the quantity is not headlined either, because the new-generation HVAC case is unverified this run. The earlier-year number is named here only as do-not-carry context: <b>64116835404</b> is verified in this catalog for the 2014-2024 F56 Cooper Hardtop, where it is <b>sold as a PAIR</b> (MANN CUK 23 015-2 carbon pair / MAHLE LA 1156/S crosses; a single-element listing is the wrong product for that car). The F66/F65 is a new body with a new HVAC case, so neither the number nor the pair quantity is asserted for 2026. Match the element removed or confirm by VIN at a MINI parts counter. Grey rows are placeholders only.'
 }
-], [23604,24297]);
-RPF_REGISTER("g|1927", [
+], [23610,24303]);
+RPF_REGISTER("g|1933", [
 {
 partId: 'power-steering-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Power Steering Pump — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -895,4 +895,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no power steering pump part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (system data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>Steering, Recirculating Ball with smart flow power steering system</b> for this truck — a hydraulic system, not electric-only. <b>Carried, labelled:</b> the live 2025 layer\'s power-steering-fluid entry records <b>GM Power Steering Fluid, 2.0 L / 2.1 qt system capacity</b> from the 2025 manual, and the live 2026 layer repeats that same fluid and capacity in both its books, for the diesel as well as the gas truck — both carried as system context only, never as a 2025 pump source. Pump fitment follows steering and brake-assist configuration; confirm by VIN, and do not assume an electric-steering part by car habit. Grey rows are placeholders only.'
 }
-], [25788,25806]);
+], [25799,25817]);

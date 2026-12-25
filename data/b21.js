@@ -202,7 +202,7 @@ url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
 ],
 companion: 'Filter entry — <b>carried, basis stated plainly:</b> <b>ACDelco PF63 / GM 12707246</b>, carried from this catalog\'s live GMC Sierra 3500HD oil-filter entry verified at 2023-2024 scope (the 2020-2022 trucks took PF63E — do not back-apply it). Labelled carried for 2026, NOT 2026-verified: <b>the genuine 2026 manual (86595935 C, read first-hand this run) prints no parts table and no filter number anywhere</b> (full-text search this run). The service around it IS verified for 2026 in the gasoline engine-oil entry: dexos1 SAE 5W-30, 8.0 qt with filter, Oil Life System. <b>Trap:</b> the Duramax takes a different filter (own entry, held). Confirm by VIN. Grey rows.'
 }
-], [965,971,977,983,1650,1738,6402,6403,16107,16265,19226,19227,19395,19628,19660,19796,19812]);
+], [965,971,977,983,1656,1744,6408,6409,16113,16271,19232,19233,19401,19634,19666,19802,19818]);
 RPF_REGISTER("g|276", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X1', y0: 2016, y1: 2022,
@@ -254,7 +254,7 @@ rows: [
 ],
 companion: 'CARTRIDGE kit — BMW <b>11428593186</b> for the F44 228i Gran Coupe (sDrive and xDrive take the same filter). Verified FOR THIS CAR BY NAME: genuine-BMW listing data titles this number for the <b>F44 2 Series</b>, and <b>MANN\'s own compatibility line for HU 6012 z KIT names "228i Gran Coupe, 228i xDrive Gran Coupe" verbatim</b>; maker cross <b>MAHLE OX 1238D</b>. <b>Trap — the Gran Coupe is NOT a small G42:</b> the rear-drive B48 filter 11428575211 / HU 6014/1 z does NOT fit this front-drive-architecture car, and 11428570590 / HU 6015 z is the older transverse part from the pre-2017 cars. WIX oil cross unverified — held.'
 }
-], [1335,1343,1405]);
+], [1341,1349,1411]);
 RPF_REGISTER("g|291", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'C 43 AMG', y0: 2023, y1: 2024,
@@ -336,7 +336,7 @@ rows: [
 ],
 companion: 'Spec: <b>MB 331.0 — DOT 4 Plus</b> (low-viscosity DOT 4, ISO 4925 Class 6). The genuine bottle is <b>A0009890807</b>, named against sheet 331.0 in Mercedes-Benz\'s own chemical-products document, and MB service info BB00.40-P-0330-01A lists the 331.0 fluids as approved for all MB models with a <b>2-year</b> change interval. Same spec and number as the GLS 63 entry in this catalog. Plain non-LV DOT 4 does NOT meet 331.0. No verified specific listing yet — grey rows.'
 }
-], [1536,1573,1579,1585,1616,4084,4107,5729]);
+], [1542,1579,1585,1591,1622,4090,4113,5735]);
 RPF_REGISTER("g|302", [
 {
 partId: 'brake-fluid', make: 'Lincoln', model: 'Navigator', y0: 2018, y1: 2024,
@@ -398,7 +398,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 manual: <b>Motorcraft DOT 4 LV High Performance brake fluid PM-20, spec WSS-M6C65-A2</b> (ISO 4925 Class 6 low viscosity), fill as required — identical to this catalog live 2020–2024 Aviator entry, now confirmed for 2025 itself. <b>Trap carried:</b> it must be DOT 4 LV — plain DOT 3 or regular DOT 4 is the wrong fluid for this car. Grey rows.'
 }
-], [1664,1693,1711,1728,5645,16230]);
+], [1670,1699,1717,1734,5651,16236]);
 RPF_REGISTER("g|486", [
 {
 partId: 'ac-refrigerant', make: 'Rivian', model: 'R1T', motor: 'Electric', y0: 2022, y1: 2025,
@@ -420,7 +420,7 @@ rows: [
 ],
 companion: 'Spec entry — the Owner\'s Guide Refrigerant System section (MY2022–2024 guide p.376; MY2025 guide p.381) states the vehicle is equipped with <b>R-1234yf</b> refrigerant, and the <b>required type and charge amount are on the Refrigerant label under the hood of the front trunk</b> — read that label before any service, because the guides do not print the charge weight. R-1234yf is mildly flammable and under high pressure: Rivian says the climate system should only be serviced by a trained and certified technician (SAE J2845), and refrigerant must be reclaimed, never vented. Never substitute R-134a. No verified specific listing yet — grey rows.'
 }
-], [2946,2955]);
+], [2952,2961]);
 RPF_REGISTER("g|518", [
 {
 partId: 'brake-fluid', make: 'Nissan', model: 'Ariya', motor: 'Electric', y0: 2023, y1: 2025,
@@ -452,7 +452,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Nissan Ariya manual was read this run, so this spec is carried from the live 2023–2025 Nissan Ariya layer, where the US Owner\'s Manual\'s Brake fluid section reads: add \'<b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3 fluid</b>\' up to the MAX line, using only new fluid from a sealed container, and its maintenance schedule replaces the fluid every <b>30,000 miles / 24 months</b> in standard use (15,000 miles / 12 months under severe conditions). <b>Market trap:</b> Nissan\'s UK/EU manual for this same car allows DOT 3 <i>or</i> DOT 4 and warns never to mix the two — the US book specifies DOT 3, so US cars get DOT 3; whichever grade is in the car, never mix DOT 3 and DOT 4. Never DOT 5 (silicone). Grey rows.'
 }
-], [3130,3139,24065]);
+], [3136,3145,24071]);
 RPF_REGISTER("g|821", [
 {
 partId: 'power-steering-fluid', make: 'Toyota', model: 'Sequoia', y0: 2023, y1: 2025,
@@ -484,7 +484,7 @@ rows: [
 ],
 companion: 'Verified negative, stated so a lookup answers the question instead of selling a fluid this truck does not use: BOTH genuine 2026 owner\'s manuals (gas OM0C084U Steering, printed p.561; hybrid OM0C085U Steering, printed p.573, read first-hand this run) list the <b>EPS (Electric Power Steering)</b> system, and their only steering specification is <b>free play of less than 1.2 in. (30 mm)</b> — there is <b>no power-steering fluid, no reservoir, and no fluid specification</b> on either powertrain. Heavy or uneven steering is an EPS or alignment diagnosis, not a fluid top-up. Grey rows are placeholders only.'
 }
-], [6181,19862,20001]);
+], [6187,19868,20007]);
 RPF_REGISTER("g|824", [
 {
 partId: 'oil-drain-plug', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
@@ -506,8 +506,8 @@ rows: [
 ],
 companion: 'Spec entry — the Ridgeline manual\'s own oil-change procedure, read directly in the 2018 book (p.532) and the 2019 book: <b>“Put a new washer on the drain bolt, then reinstall the drain bolt. Tightening torque: 29 lbf·ft (39 N·m, 4.0 kgf·m)”</b> — the washer is a one-time-use crush washer, never reused, and the same procedure prints the change capacity that pairs with it (5.7 US qt with filter, in the engine-oil entry). The bolt and washer Honda part numbers were not verified from a Honda catalog this pass, so none is headlined; match the washer to the bolt you remove. <b>Trap:</b> a re-used crush washer is the classic slow oil weep on this engine — the washer is part of the job, not an upsell. No verified specific listing — grey rows.'
 }
-], [6198,8014]);
-RPF_REGISTER("g|1067", [
+], [6204,8020]);
+RPF_REGISTER("g|1068", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '2500', motor: 'Diesel', engine: '6.7L Diesel', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Ram 2500 6.7L Cummins (8-Speed TorqueFlite, ATF 818 Only)',
@@ -528,8 +528,8 @@ rows: [
 ],
 companion: 'Manual p.387: <b>8-speed TorqueFlite, only Mopar ATF 818</b> or equivalent — a different fluid from the gas ZF box in the same book, never substituted. Plan p.320 lists automatic transmission fluid change, chart column HELD; capacity/filter numbers HELD. Grey rows.'
 }
-], [11936,12476]);
-RPF_REGISTER("g|1140", [
+], [11942,12482]);
+RPF_REGISTER("g|1141", [
 {
 partId: 'transfer-case-fluid', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Transfer Case Fluid — 2025 Buick Envision AWD (See Your Dealer — Grade HELD)',
@@ -580,8 +580,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the 2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) Recommended Fluids table (p.324) prints no transfer case fluid grade or capacity, so neither is printed for 2026. Verified schedule context (p.320): at 150,000 mi normal service the manual pairs a rear axle fluid change (AWD) with the warning <b>do not directly power wash the transfer case and/or front/rear axle output seals</b> — high-pressure water can overcome the seals and contaminate the fluid. FWD cars have no transfer case. Confirm grade and capacity with a dealer by VIN before buying anything. Grey rows are placeholders only.'
 }
-], [12352,12383,12657,20491,22816]);
-RPF_REGISTER("g|1236", [
+], [12358,12389,12663,20497,22822]);
+RPF_REGISTER("g|1237", [
 {
 partId: 'spare-tire', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Cadillac Escalade (Full-Size If Equipped, 70 mph Temporary)',
@@ -612,8 +612,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 book Full-Size Spare Tire section (p.372) covers the <b>temporary-use full-size spare: 70 mph max, 55 mph towing</b>; a spare that differs in size is excluded from rotation and, on 4WD, drive only in two-wheel drive with a different-size spare fitted. Check the tire sealant expiration date if equipped (MPVI, p.393) — so the equipment split is <b>NEEDS CONFIRMATION</b> by VIN. Size HELD. Grey rows.'
 }
-], [13315,14319,19426]);
-RPF_REGISTER("g|1342", [
+], [13321,14325,19432]);
+RPF_REGISTER("g|1343", [
 {
 partId: 'ignition-coils', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Chevrolet Equinox 1.5L Turbo LSD (Set Of 4, By VIN)',
@@ -694,8 +694,8 @@ rows: [
 ],
 companion: '<b>Held honestly — new partId for the Integra in this batch:</b> the 1.5T runs coil-on-plug ignition (four coils, one per cylinder, over the verified NGK DILKAR8P8SY plugs), but <b>no Honda/Acura coil part number was primary-verified for the Integra in any pass</b>, so no number is printed. The Civic Si shares this engine family, but its coil number was NOT transferred — platform sharing is not verification (twin trap, disclosed). Swap-test a suspect coil to another cylinder and confirm the misfire moves before replacing anything, and buy genuine Honda/NGK/Denso-channel coils only — counterfeit coils are common. Grey rows are placeholders only.'
 }
-], [14169,14341,14476,14510,14538,17272,18181,21316]);
-RPF_REGISTER("g|1483", [
+], [14175,14347,14482,14516,14544,17278,18187,21322]);
+RPF_REGISTER("g|1484", [
 {
 partId: 'tpms-sensor', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'TPMS Sensor — 2025 Land Rover Defender (Sensor Number HELD, Order by VIN)',
@@ -715,8 +715,8 @@ rows: [
 ],
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar handbook confirms the car runs a Tire Pressure Monitoring System and warns against rigid inflation wands on its valves, but no primary source read this run pins a sensor part number or frequency to the 2025 Velar, so none is headlined. Order by VIN and have the new sensor learned to the car. Grey rows are placeholders only.'
 }
-], [15674,16514]);
-RPF_REGISTER("g|1490", [
+], [15680,16520]);
+RPF_REGISTER("g|1491", [
 {
 partId: 'lug-nuts', make: 'BMW', model: 'X6', y0: 2025, y1: 2025,
 title: 'Wheel Bolts — 2025 BMW X6 (Bolts, Not Nuts; 140 Nm / 101 lb-ft, Book p.358)',
@@ -737,8 +737,8 @@ rows: [
 ],
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): the 7 Series fastens its wheels with <b>lug bolts</b>, and the wheel-change / lug-bolt-lock section states <b>the tightening torque is 101 lbs ft / 140 Nm</b> (the book also warns to use only a lug wrench, never an impact wrench, on the wheel lock bolt). This matches the live G-chassis BMW figures in this catalog — here verified in the 2025 7 Series book itself. The OE bolt part number is not printed in the book and stays held — order by VIN. Grey rows.'
 }
-], [15713,16591]);
-RPF_REGISTER("g|1598", [
+], [15719,16597]);
+RPF_REGISTER("g|1599", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (5.3L V8 L84 — DEX-COOL 50/50, 15.6 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -759,8 +759,8 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s Recommended Fluids table specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and its capacities table prints <b>5.3L V8 cooling system 15.6 US qt (14.8 L)</b> — by engine, not by wheelbase, so the XL takes the same fill as the short truck with the same engine, verified here rather than assumed. Drain and fill on the manual\'s schedule (six years). <b>Trap:</b> green conventional coolant is not interchangeable with DEX-COOL. Grey rows are placeholders only.'
 }
-], [19125,21241]);
-RPF_REGISTER("g|1637", [
+], [19131,21247]);
+RPF_REGISTER("g|1638", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Silverado 2500HD (GM Power Steering Fluid, 2.1 qt, Verified for 2026 in Both 2026 Books)',
@@ -781,8 +781,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s fluids table (p.368) lists the <b>Hydraulic Power Steering System: GM Power Steering Fluid (see your dealer)</b> with a reservoir in the engine compartment (p.291), its Capacities table (p.372) prints <b>2.0 L / 2.1 qt</b>, and the 2026 Duramax supplement repeats the same fluid line and 2.1 qt (pp.61, 64) — both engines verified, so this entry is unscoped, following the Batch 931 convention. This is a hydraulic system, not electric steering. Do not substitute ATF on color alone; the exact GM fluid bottle number is HELD. Grey rows.'
 }
-], [19616,19784]);
-RPF_REGISTER("g|1643", [
+], [19622,19790]);
+RPF_REGISTER("g|1644", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Sierra 2500HD Duramax (SAE 15W-40 API CK-4/CJ-4, 10.0 qt With Filter, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -803,8 +803,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Engine Oil section (pp.46-48) specifies <b>SAE 15W-40</b> (SAE 5W-40 may be used to improve cold starting below freezing), its Recommended Fluids table (p.61) requires <b>engine oils with the letters CJ-4 or CK-4</b>, and its Capacities table (p.64) prints <b>Engine Oil with Filter 9.5 L / 10.0 qt</b>. Change on the Oil Life System, at least once a year. <b>Traps:</b> the gasoline L8T takes dexos1 5W-30 — a different oil entirely; dexosD is the 3.0L Duramax\'s specification, not this 6.6L\'s. Grey rows.'
 }
-], [19641,19819]);
-RPF_REGISTER("g|1841", [
+], [19647,19825]);
+RPF_REGISTER("g|1842", [
 {
 partId: 'wiper-blades', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -835,8 +835,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
-], [22874,22937,22957]);
-RPF_REGISTER("g|2015", [
+], [22880,22943,22963]);
+RPF_REGISTER("g|2028", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1018,4 +1018,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> per the US 2017 CR-V owner\'s manual bulb table (manual transcription read in this build): the serviceable halogen bulbs where fitted are high beam 60 W HB3, low beam 55 W H11 and fog 35 W H8, and the back-up light is 16 W; LED-type positions (LED headlamps on LED trims, DRL/position, front and mirror turn signals, brake/tail, rear turn and side markers) are lamp-assembly service, not bulb service. Non-US manual transcriptions circulating online give different wattages and are NOT used here. The exact bulb for the lamp fitted is confirmed before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. LED upgrade owed: this bulb entry carries the standing LED-everything standard - a verified LED upgrade row presented as De\'s Pick leads this entry once a verified, best-value-gated LED listing for the verified bulb size is hunted; the stock bulb stays listed below it. No LED listing is printed until that hunt verifies one. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26462,26686,26877,27094,27316,27526,27747,27962,28167,28371,28587,29523,30364,30402,30761,30947,31531,31848]);
+], [26488,26717,26913,27130,27357,27567,27793,28008,28213,28422,28643,29584,30425,30463,30822,31008,31592,31914]);

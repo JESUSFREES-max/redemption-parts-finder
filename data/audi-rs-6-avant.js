@@ -71,4 +71,4 @@ rows: [
 ],
 companion: 'Spec: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6); fallback FMVSS 116 DOT 4 Class 6 — read in the A6 C8 owner\'s manual, this car\'s own model family, with Audi\'s all-model 501 14 wording behind it (an RS 6-titled manual page was not separately retrieved this pass, stated honestly — the same basis as this catalog\'s live SQ7 brake-fluid entry). Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Replace every <b>2 years</b>.'
 }
-], [1639,1640,1641,1642,1643]);
+], [1645,1646,1647,1648,1649]);

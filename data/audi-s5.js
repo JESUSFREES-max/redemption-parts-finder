@@ -95,4 +95,4 @@ rows: [
 ],
 companion: 'Spec from the S5\'s own manual series (the combined A5/S5 owner\'s manual, 2020 and 2021 books read directly): the brake fluid <b>must meet VW 501 14</b> — DOT 4 Low-Viscosity (ISO 4925 Class 6); if that fluid is not available the manual allows an equivalent meeting FMVSS 116 DOT 4, Class 6. Plain non-LV DOT 4 does NOT meet it; the LV fluid matters for the ABS/ESP pump, especially in the cold. Genuine 1-litre bottle: <b>B 000750M3</b>; Pentosin\'s DOT 4 LV is published against the same OE number. Audi\'s schedule: replace every <b>2 years</b> regardless of mileage.'
 }
-], [1467,1468,1469,1470,1471,1472,1473]);
+], [1473,1474,1475,1476,1477,1478,1479]);

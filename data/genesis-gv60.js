@@ -201,4 +201,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Genesis GV60 brake source was read this run, so this number is carried from the live 2023–2025 Genesis GV60 layer, where Brembo\'s catalog data for pad P 30 152 lists <b>GENESIS 58302-CUA71</b> among its OE numbers. Put the electric parking brake in service mode before pushing the rear pistons back. <b>Honest note, as in the live layer:</b> verified by the manufacturer OE cross, one notch below a dealer EPC page — confirm by VIN. Grey rows.'
 }
-], [2421,2422,2423,2424,2425,2426,2427,2428,2429,24033,24034,24035,24036,24037,24038,24039,24040,24041,24042]);
+], [2427,2428,2429,2430,2431,2432,2433,2434,2435,24039,24040,24041,24042,24043,24044,24045,24046,24047,24048]);

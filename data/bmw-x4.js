@@ -47,4 +47,4 @@ rows: [
 ],
 companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> is the NGK <b>SILZKGR8E8S</b> (NGK stock <b>96206</b>), the current B46/B48 service plug published in this catalog for the identical-platform G01 X3 xDrive30i and the G20 330i (both 2019–2024) from maker catalog data for the B48 family and the G-chassis cars. <b>Conflict disclosed:</b> the predecessor plug family BMW 12120040551 / NGK SILZKGR8B8S (94201) is still listed for early B48 cars and for G01/G02 cars in some sources — if your X4\'s build data or the plugs that come out carry the 40551 family, match what the car has and confirm by VIN before ordering; do not mix the two families in one engine. <b>Scope stop:</b> 2025 and later cars take a different High Power plug.'
 }
-], [1355,1356,1357,1358]);
+], [1361,1362,1363,1364]);

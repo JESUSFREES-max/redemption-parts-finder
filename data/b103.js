@@ -79,7 +79,7 @@ rows: [
 ],
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft SP-597-X, set of 4</b>, carried from this catalog\'s verified 2025 Mustang layer (2025 book Motorcraft Parts - 2.3L; gap <b>0.026 in (0.65 mm) - 0.030 in (0.75 mm)</b> from its Engine Specifications page). Labelled carried for 2026 — the 2026 book\'s tables were not read page-by-page this run. <b>Traps:</b> the S550 plugs SP-550 and SP-537 are not this plug, and the S550 gap of 0.028-0.031 in is not this gap. Grey rows.'
 }
-], [423,1691,5931,6215,6463,15106,17270,19448]);
+], [423,1697,5937,6221,6469,15112,17276,19454]);
 RPF_REGISTER("g|164", [
 {
 partId: 'oil-filter', make: 'Nissan', model: 'Z', y0: 2023, y1: 2025,
@@ -125,7 +125,7 @@ rows: [
 ],
 companion: '<b>Carried, basis stated plainly:</b> <b>Nissan 15208-65F1B</b>, carried from this catalog\'s verified 2025 Armada layer — verified there from Nissan\'s own filter bulletin NPSB/24-808, whose application table lists <b>ARMADA Y63, VR35DDTT</b> on the 15208-65F1B / 15208-65F1A family. It is labelled carried for 2026, NOT 2026-verified: <b>the genuine 2026 owner\'s manual prints no filter number</b>. The service around it IS verified for 2026 (0W-20 SP, 6-3/8 qt with filter — own entry). <b>Traps:</b> the V8 car\'s 15208-9E01A does NOT fit this engine, and 15208-65F0E is NOT a valid replacement (relief-valve pressure differs, per the bulletin). Confirm by VIN. Grey rows.'
 }
-], [553,851,6346,19499]);
+], [553,851,6352,19505]);
 RPF_REGISTER("g|216", [
 {
 partId: 'engine-air-filter', make: 'Nissan', model: 'Pathfinder', y0: 2022, y1: 2025,
@@ -161,7 +161,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Nissan <b>16546-6TA0A</b>, carried from this catalog\'s live 2022–2025 Pathfinder entry (WIX WA11687 / FRAM CA12931 families agree there) — labelled carried for 2026, confirm by VIN; the 2026 schedule (p.650) replaces the air cleaner filter at 90,000 mi standard, more often in dust. <b>Traps:</b> 16546-6CA0A is a Nissan Cube filter (one letter off) and 16546-3TA0A fits the older car — neither fits this Pathfinder. Grey rows.'
 }
-], [885,2686,18338]);
+], [885,2692,18344]);
 RPF_REGISTER("g|226", [
 {
 partId: 'oil-filter', make: 'Ford', model: 'F-250 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
@@ -233,7 +233,7 @@ rows: [
 ],
 companion: 'Number <b>verified for 2026</b>: <b>Motorcraft FL-2124-S</b> is printed in the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual, with the book footnote to use a filter meeting WSS-M99P55-D1 if a Motorcraft filter is not available. Applies to the standard and High-Output 6.7L alike — the book keeps one diesel table, and every F-450 pickup is a diesel. <b>The gasoline FL-820-S never fits an F-450 pickup order — there is no gas F-450 pickup.</b> Grey rows.'
 }
-], [953,994,1014,1023,19706,19748,19915]);
+], [953,994,1014,1023,19712,19754,19921]);
 RPF_REGISTER("g|538", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'Q4 e-tron', motor: 'Electric', y0: 2022, y1: 2025,
@@ -265,7 +265,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi Q4 e-tron manual was read this run, so this spec is carried from the live 2022–2025 Audi Q4 e-tron layer, where the Q4 e-tron Owner\'s Manual\'s Cooling system section states the system is factory-filled with purified water and coolant additive, and \'<b>if the G12evo coolant additive is not available in an emergency, do not add any other additive. You could damage the motor and the high-voltage battery</b>\' — in that emergency use <b>distilled water only</b> and restore the correct mixture ratio with G12evo as soon as possible. Only refill with new coolant, never add radiator sealant, and the manual says the cooling system should only be refilled by an authorized Audi facility. This coolant serves the electric drive and battery thermal system — there is no separate engine coolant circuit. <b>Held:</b> no mix-ratio percentage and no capacity is printed — the live layer holds both, and the ratio printed for the VW ID. Buzz in another batch came from that van\'s own book and is NOT carried across to this car. Grey rows.'
 }
-], [3275,3284,24016]);
+], [3281,3290,24022]);
 RPF_REGISTER("g|637", [
 {
 partId: 'drain-plug-gasket', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
@@ -387,7 +387,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> drain plug crush washer <b>803916010</b>, carried from this catalog\'s live 2019–2025 Ascent entry — labelled carried for 2026, confirm by VIN. It is a one-use washer: replace it at every oil change (4.8 US qt 0W-20 with filter — own entry) rather than reusing the crushed one and chasing a seep. Grey rows.'
 }
-], [3924,3982,3993,5983,6915,8816,9274,16302,16375,16382,16766,18155]);
+], [3930,3988,3999,5989,6921,8822,9280,16308,16381,16388,16772,18161]);
 RPF_REGISTER("g|648", [
 {
 partId: 'coolant-antifreeze', make: 'Buick', model: 'Envista', y0: 2024, y1: 2026,
@@ -422,7 +422,7 @@ note: '1.3L cars: cooling-system capacity <b>7.8 US qt (7.4 L)</b> per the manua
 },
 companion: 'The Trailblazer manuals\' Recommended Fluids table states: <b>"50/50 mixture of clean, drinkable water and use only DEX-COOL Coolant"</b> — DEX-COOL meeting GM standard <b>GMW3420</b>, orange OAT; never mix in green or universal coolant. ACDelco <b>10-5027</b> (GM 12378390) is the ready-to-pour 50/50 premix; the concentrate is ACDelco 10-101 (GM 12346290), diluted 50/50 with clean drinkable water — do not confuse the two bottles. Drain and fill every 150,000 miles / 6 years per the maintenance schedule. No verified specific listing yet — grey rows.'
 }
-], [3999,4010]);
+], [4005,4016]);
 RPF_REGISTER("g|763", [
 {
 partId: 'lug-nuts', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
@@ -464,7 +464,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>carried</b> from this catalog\'s live 2021-2025 K5 entries, where the K5 manuals print <b>wheel nut tightening torque 79-94 lbf-ft (107-127 Nm, 11-13 kgf-m)</b>. No 2026-dated source printing the torque was read this run, so it is labelled carried for 2026 — the wheel, brakes and hub are unchanged on the facelift car per Kia\'s 2026 specifications, but the figure is not claimed as 2026-verified. Tighten in a star pattern and re-check after 50 miles. Grey rows are placeholders only.'
 }
-], [5245,7811,8613,18669]);
+], [5251,7817,8619,18675]);
 RPF_REGISTER("g|837", [
 {
 partId: 'front-differential-fluid', make: 'Chevrolet', model: 'Tahoe', y0: 2025, y1: 2025,
@@ -506,8 +506,8 @@ rows: [
 ],
 companion: 'Partial-spec entry, <b>4WD trucks only</b>. <b>The fluid TYPE is held, because GM holds it — and the deferral itself is verified for 2026:</b> the genuine 2026 manual\'s fluids table (p.368) lists <b>Front Axle (Four-Wheel Drive) and Rear Axle — See your dealer</b>, and its Capacities table prints no front-axle capacity, so neither is claimed here. <b>Trap:</b> generic 75W-90 / 75W-85 axle-oil lines circulating for HD trucks are not a manual-printed spec for this truck — do not use them. Confirm the fluid by VIN at a GM parts counter before service. The rear axle is covered in the rear-differential entry. Grey rows are placeholders only.'
 }
-], [6410,19244,19626,19794]);
-RPF_REGISTER("g|975", [
+], [6416,19250,19632,19800]);
+RPF_REGISTER("g|976", [
 // Batch 679: Tesla Cybertruck depth — built 2026-12-10.
 {
 partId: 'tpms-sensor', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
@@ -549,8 +549,8 @@ rows: [
 ],
 companion: 'Manual pp.300-304: sensors on each road tire/wheel, <b>excluding the spare</b>; unique ID codes; <b>Auto Learn</b> — stationary about 20 minutes, then relearn up to 10 minutes driving at least 20 km/h (12 mph). Tire Fill Alert if equipped pp.303-304. Non-approved sealant can damage sensors p.302. Frequency/number HELD; do not assume older Acadia sensor. Price set of 4. Grey rows.'
 }
-], [11069,11100,12042,12137]);
-RPF_REGISTER("g|1000", [
+], [11075,11106,12048,12143]);
+RPF_REGISTER("g|1001", [
 {
 partId: 'fuel', make: 'Lexus', model: 'TX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Lexus TX 500h (91 Octane Premium Required, E15 Max)',
@@ -571,8 +571,8 @@ rows: [
 ],
 companion: 'Manual pp.406 and 412-413: unleaded only, premium <b>91 octane (RON 96) or higher required</b> for optimum performance; <b>below 91 engine damage may occur and may void warranty</b>. Up to <b>15% ethanol</b> only, no E30/E50/E85, no leaded, methanol and MMT not recommended, Top Tier strongly recommended. Light brief knock accelerating/uphill can be normal, persistent heavy knock is not. This is not an 87-octane regular Corolla. Grey rows.'
 }
-], [11431,11501]);
-RPF_REGISTER("g|1070", [
+], [11437,11507]);
+RPF_REGISTER("g|1071", [
 {
 partId: 'key-fob-battery', make: 'Ram', model: '2500', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Ram 2500 (One CR2032)',
@@ -603,8 +603,8 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Durango in this catalog\'s Batch 717 from the 2025 manual 25_WD_OM_EN_E2, same WD generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book keys section: <b>recommended replacement battery is one CR2032</b> per fob. (A 2026-manual Q&A summary read this run also states CR2032 for the 2026 fob, but the batch keeps the stricter CARRIED label since the 2026 book page itself was not opened.) Fob/emergency-key numbers HELD. Grey rows.'
 }
-], [11948,13886,21992]);
-RPF_REGISTER("g|1135", [
+], [11954,13892,21998]);
+RPF_REGISTER("g|1136", [
 {
 partId: 'radiator-cap', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Coolant Surge-Tank Pressure Cap — 2025 Buick Envision (Either of Two Caps — Verify)',
@@ -645,8 +645,8 @@ rows: [
 ],
 companion: 'Disclosure: the service context here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual pp.230-234: DEX-COOL system, never turn the cap hot, and the <b>automatic coolant service fill procedure if equipped</b>), the cooling system and capacities are verified unchanged for 2026 in the 2026 book (pp.293/296), and no 2026 page read this run prints a cap number or a change — carried, not re-verified for 2026. Cap rating and number HELD; engine interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12343,12416,20505,20626]);
-RPF_REGISTER("g|1286", [
+], [12349,12422,20511,20632]);
+RPF_REGISTER("g|1287", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Wiper Blade Rubbers — 2025 Honda Accord 1.5L Turbo (Maintenance Position First)',
@@ -667,8 +667,8 @@ rows: [
 ],
 companion: 'Manual pp.528-530: maintenance position before lifting, then the <b>rubber slides out of the holder and end cap</b>; flat side down, holder locks back on, one MIST cycle returns the arms. Do not drop an arm on the windshield. Lengths/numbers not printed and HELD; gas-car sameness <b>NEEDS CONFIRMATION</b>, not assumed. Grey rows.'
 }
-], [13634,13648]);
-RPF_REGISTER("g|1578", [
+], [13640,13654]);
+RPF_REGISTER("g|1579", [
 {
 partId: 'fuel-tank', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Nissan Sentra (12.4 US gal, Verified for 2026 in Nissan Specifications)',
@@ -689,8 +689,8 @@ rows: [
 ],
 companion: 'Capacity <b>verified for 2026</b>: Hyundai USA\'s 2026 Kona specifications list <b>fuel tank capacity 12.4 gal for the 2.0L trims (SE, SEL Sport)</b>, FWD and AWD alike. The genuine 2026 global book\'s single fuel line (47 L / 12.4 US gal) agrees with this figure but does not describe the turbo cars. Tank, pump module and sender numbers are by VIN and HELD. Grey rows are placeholders only.'
 }
-], [18855,20702]);
-RPF_REGISTER("g|1597", [
+], [18861,20708]);
+RPF_REGISTER("g|1598", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 GMC Yukon (5.3L V8 L84 — SAE 0W-20 dexos1 Full Synthetic, 8.0 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -741,8 +741,8 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL owner\'s manual specifies the same gasoline-V8 fill for the 6.2L as for the 5.3L — <b>full-synthetic SAE 0W-20 meeting dexos1, 8.0 US qt (7.6 L) with filter</b>, printed by engine, not by wheelbase. Never substitute a heavier grade on a forum\'s say-so. Grey rows are placeholders only.'
 }
-], [19124,19129,19265,21239,21240]);
-RPF_REGISTER("g|1640", [
+], [19130,19135,19271,21245,21246]);
+RPF_REGISTER("g|1641", [
 {
 partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Exterior Bulbs — 2026 Chevrolet Silverado 2500HD (Base Bulbs Serviceable, Uplevel Tail Lamps LED — Structure Verified for 2026 in the 2026 Owner\'s Manual, Bulb Numbers HELD)',
@@ -763,8 +763,8 @@ rows: [
 ],
 companion: 'Lamp structure <b>verified for 2026</b> in the genuine 2026 manual\'s lighting chapter (pp.300-303): the <b>base headlight assembly has serviceable turn signal, low-beam and high-beam bulbs</b> (owner replacement procedure printed); <b>midlevel headlight and uplevel turn signal replacement are dealer service</b>; the <b>uplevel taillights, turn signals, stoplights and back-up lights are LEDs</b> (dealer replacement), while the base taillight assembly has serviceable bulbs; and the book warns <b>do not replace incandescent bulbs with aftermarket LED replacement bulbs</b>. The 2026 book prints <b>no bulb part numbers</b>, so none are headlined — match the bulb coming out and confirm by VIN. Grey rows are placeholders only.'
 }
-], [19623,19791]);
-RPF_REGISTER("g|1719", [
+], [19629,19797]);
+RPF_REGISTER("g|1720", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Upstream Oxygen Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -785,8 +785,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Toyota catalog line pinning an upstream sensor number to the 2026 Tacoma was verified this run. Upstream and downstream sensors are different parts on this truck and are never swapped by connector similarity; confirm position and number from the old sensor\'s label or by VIN. Other T24A applications\' sensors are <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
-], [20751,22030]);
-RPF_REGISTER("g|1860", [
+], [20757,22036]);
+RPF_REGISTER("g|1861", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 BMW 7 Series (LC-18 / HT-12 Green, 83192468442 CARRIED From The Live 2025 Layer — See Companion)',
@@ -807,8 +807,30 @@ rows: [
 ],
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a coolant spec or canister number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records from the 2025 Owner\'s Manual (p.369) — <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification; do not mix coolant additives of different colors; use a 50:50 mixing ratio of water to coolant additive</b>, level just below the max mark in the reservoir filler neck, checked cold — with the green HT-12 canister <b>83192468442</b> standing on earlier X6-by-name verification in that layer. <b>Rule, unchanged:</b> blue G48 (82141467704) must NOT be added to an HT-12-filled car. Total system capacity was printed in neither layer and stays HELD. Confirm the colour in your reservoir before any fill. Grey rows.'
 }
-], [23273,23350]);
-RPF_REGISTER("g|2071", [
+], [23279,23356]);
+RPF_REGISTER("g|2016", [
+{
+partId: 'dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Engine Oil Dipstick — 2016 Honda CR-V (2.4L K24W9)',
+oemBrand: 'Honda', oemPart: '15650-5A2-A04',
+rows: [
+{ brand: 'Honda', part: '15650-5A2-A04', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '15650-5A2-A04', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory engine oil dipstick for this car (Honda DreamShop catalog number). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
+},
+{
+partId: 'dipstick', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Engine Oil Dipstick — 2013–2017 Honda Accord (2.4L K24W)',
+oemBrand: 'Honda', oemPart: '15650-5A2-A04',
+rows: [
+{ brand: 'Honda', part: '15650-5A2-A04', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '15650-5A2-A04', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory engine oil dipstick for this car (Honda DreamShop catalog number). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
+}
+], [26383,27198]);
+RPF_REGISTER("g|2085", [
 {
 partId: 'control-arm', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Control Arm (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -839,8 +861,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front control arms on this car are covered in the front-control-arm entry - order from that entry. This general view exists so the arm is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29612,29837,30038]);
-RPF_REGISTER("g|2101", [
+], [29673,29898,30099]);
+RPF_REGISTER("g|2115", [
 {
 partId: 'rear-transaxle-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Rear Transaxle / e-Motor Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -861,8 +883,8 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is a conventional front-engine truck with a separate rear differential - there is no rear transaxle or e-motor fitted on this range, so there is no rear transaxle / e-motor fluid to buy; the rear axle uses rear differential fluid, listed under its own entry. Confirm by VIN before ordering.'
 }
-], [31115,31301]);
-RPF_REGISTER("g|2124", [
+], [31176,31362]);
+RPF_REGISTER("g|2138", [
 {
 partId: 'hood-hinges', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Hinges - 2017-2022 Honda CR-V (HELD)',
@@ -993,8 +1015,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> hood hinges split by side; a hood that sits crooked or binds is the hinges and the alignment proven before hinges are blamed. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31658,31895,32003,32111,32213,32315,32417,32519,32621,32723,32825,32927,33030]);
-RPF_REGISTER("g|2156", [
+], [31724,31961,32069,32177,32279,32381,32483,32585,32687,32789,32891,32993,33096]);
+RPF_REGISTER("g|2170", [
 {
 partId: 'seat-belt-buckle', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Seat Belt Buckle - 2017-2022 Honda CR-V (HELD)',
@@ -1104,5 +1126,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> buckles split by seating position and cab form; a buckle that will not latch or releases falsely is replaced, never repaired - buckles are life-safety parts. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Seat Belt Buckle - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> buckles split by side and carry the switch form on equipped cars; a buckle that will not latch or release is replaced, never opened up. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31692,32044,32146,32248,32347,32452,32554,32656,32758,32857,32963]);
+], [31758,32110,32212,32314,32413,32518,32620,32722,32824,32923,33029,33131]);

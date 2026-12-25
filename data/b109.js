@@ -230,7 +230,7 @@ rows: [
 ],
 companion: 'Spin-on filter — ACDelco <b>PF63E</b> from the GMC Sierra\'s own GM manual tables (GMNA 11698638 / 13337776 / 14632426 / 15664242 / 15883563 / 16515120 / 17382743): GM 19330000 in the 2019 book (printed on the shared \'5.3L V8; 6.2L V8\' line), GM 12690385 in the 2020–2021 books — same PF63E. Oil: 0W-20 dexos1, 8.0 qt with filter. <b>PF66 is the 2.7L four-cylinder\'s filter, never the 6.2L\'s.</b> The 2022–2024 trucks changed to PF63 (see that entry). This entry is the 2019 NEW BODY truck — the 2019 Sierra 1500 Limited (old body) is covered by the earlier entry.'
 }
-], [174,237,277,331,914,919,925,935,941,998,1029,1035,1048,1054,1177,1184,1187,1194]);
+], [174,237,277,331,914,919,925,935,941,998,1029,1035,1048,1054,1183,1190,1193,1200]);
 RPF_REGISTER("g|75", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Equinox', engine: '1.5L Turbo', y0: 2018, y1: 2019,
@@ -322,7 +322,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> cartridge element — Genesis <b>26320-3N000</b>, named for the GV80 3.5L in the PG99676EX cross listing and same-family 3.5 cataloging in this catalog. Engine oil: <b>0W-30 API SP / ILSAC GF-6, 7.4 qt</b> (carried). Grey rows are placeholders only.'
 }
-], [892,2111,2116,18488,21535]);
+], [892,2117,2122,18494,21541]);
 RPF_REGISTER("g|490", [
 {
 partId: 'engine-oil', make: 'Jeep', model: 'Cherokee', engine: '2.4L', y0: 2014, y1: 2023,
@@ -345,7 +345,7 @@ rows: [
 ],
 companion: 'Spec entry — the Compass owner\'s manual (2020 read) prescribes <b>SAE 0W-20 API Certified oil meeting FCA MS-6395</b> for the 2.4L, <b>5.5 qt with the filter</b>; the manual names Mopar, Pennzoil and Shell Helix as examples. Check the filler cap for the grade. <b>Not this car:</b> 2023–2024 Compasses take the 2.0L Turbo oil in the next entry — a different grade and spec. No verified specific listing yet — grey rows.'
 }
-], [2999,3598]);
+], [3005,3604]);
 RPF_REGISTER("g|747", [
 {
 partId: 'key-fob-battery', make: 'Dodge', model: 'Journey', y0: 2011, y1: 2020,
@@ -367,7 +367,7 @@ rows: [
 ],
 companion: 'Verified from the Dart\'s own manuals at both ends of the run: the Transmitter Battery Replacement sections of the <b>2014 manual</b> and the <b>2016 manual</b> both state <b>\"The recommended replacement battery is CR2032\"</b> (2016: \'one CR2032 battery\'), fitted with the <b>+ sign matched to the + on the inside of the battery clip</b>. The manuals put expected battery life at a minimum of three years, and a swap does not unpair the transmitter. Skin oils shorten cell life — the books say to avoid touching the new battery, or clean it with rubbing alcohol if you do. No verified specific listing yet — grey rows.'
 }
-], [4753,5022]);
+], [4759,5028]);
 RPF_REGISTER("g|831", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -579,8 +579,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Capacities and Recommended Fluids table (pp.601-602) lists <b>no power steering fluid of any kind</b> for this truck — the steering is electric. There is <b>no fluid to buy, top up or flush</b> and no reservoir under the hood; heavy or dead steering is EPS electrical/mechanical diagnosis. <b>Trap:</b> any page selling power steering fluid for a 2026 Armada is working from a pre-electric chart. Grey rows mark honest absence.'
 }
-], [6310,6330,6354,6411,6428,6494,6557,6588,6596,6618,6659,6679,6856,8080,17256,18039,18247,18434,18458,19245,19485]);
-RPF_REGISTER("g|1005", [
+], [6316,6336,6360,6417,6434,6500,6563,6594,6602,6624,6665,6685,6862,8086,17262,18045,18253,18440,18464,19251,19491]);
+RPF_REGISTER("g|1006", [
 {
 partId: 'power-steering-fluid', make: 'GMC', model: 'Sierra 2500HD', motor: 'Gas', engine: '6.6L V8 (L8T)', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Sierra 2500HD Gas (Hydraulic, GM Fluid, 2.1 qt — Not Electric Steering)',
@@ -631,8 +631,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (p.373) lists the <b>Hydraulic Power Steering System: GM Power Steering Fluid — see your dealer</b>, and its Capacities table (p.377) prints <b>Hydraulic Power Steering Fluid 2.0 L / 2.1 qt</b>; the 2026 Duramax supplement prints the same fluid and capacity for diesel trucks (pp.61, 64). This HD truck keeps hydraulic steering — there IS a reservoir and a fluid to service, unlike GM\'s electric-steering half-tons. Grey rows.'
 }
-], [11465,11662,11734,19652,19834]);
-RPF_REGISTER("g|1045", [
+], [11471,11668,11740,19658,19840]);
+RPF_REGISTER("g|1046", [
 {
 partId: 'ac-compressor-oil', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'A/C Compressor Oil — 2024 Ford F-350 (PAG YN-12-D, 3.7 fl oz System)',
@@ -653,8 +653,8 @@ rows: [
 ],
 companion: 'Manual Air Conditioning section, variant All: refrigerant oil <b>3.7 fl oz (110 ml), Motorcraft PAG WSH-M1C231-B, YN-12-D</b>, paired with R-134a 27 oz. System quantity, not automatically a top-off after every component change — oil balance HELD to service procedure. Grey rows.'
 }
-], [11711,11759]);
-RPF_REGISTER("g|1095", [
+], [11717,11765]);
+RPF_REGISTER("g|1096", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Chevrolet Silverado 1500 (5.3L V8, 87; E85 Only If Yellow Sticker)',
@@ -695,8 +695,8 @@ rows: [
 ],
 companion: 'Verified for 2024 from primary sources read first-hand this run. The <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.304 prints, for the <b>2.7L L4 and 5.3L V8: regular unleaded ASTM D4814, 87 or greater</b>, and (pp.304-306) <b>E85/FlexFuel only if the truck has the yellow sticker on the fuel door — E85-capable 5.3L engine only</b>, up to 85% ethanol meeting ASTM D5798, unsuitable below -18 C (0 F); no sticker means <b>15% ethanol max</b>. Equipment by VIN <b>NEEDS CONFIRMATION</b>. <b>EPA gate:</b> the EPA\'s 2024 2WD class page lists 2024 Sierra 2WD 5.3L 10-spd cars at <b>18 MPG combined (16/20)</b> on Regular (13 combined on E85) with further 5.3L configurations at 18 (16/21) and 16 (15/19) — splits exist, so no single MPG is headlined as universal. Tank (manual): <b>24.0 gal standard/short, 28.3 gal long box</b>. Nothing to order. Grey rows by design.'
 }
-], [12059,12205,18204,24994]);
-RPF_REGISTER("g|1127", [
+], [12065,12211,18210,25000]);
+RPF_REGISTER("g|1128", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Trailblazer (1.3L Turbo, SAE 0W-20 dexos1, 4.8 qt)',
@@ -737,8 +737,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: same 2026 book — <b>SAE 0W-20, full synthetic dexos1</b> (pp.216/293), and Capacities (p.296) print <b>4.8 qt (4.5 L) with filter</b> for the 1.3L — over half a quart more than the 1.2L, so a 1.2L oil order leaves this car short. Change on the Oil Life System, at least yearly, within 600 mi of the message. Same grade as the 1.2L does NOT prove the same oil filter — filter interchange is <b>NEEDS CONFIRMATION</b> and the filter entry is held. Grey rows.'
 }
-], [12256,12401,20525,20609]);
-RPF_REGISTER("g|1311", [
+], [12262,12407,20531,20615]);
+RPF_REGISTER("g|1312", [
 {
 partId: 'exhaust-manifold', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Exhaust Manifolds — 2025 Honda Pilot V6 (Bank 1 And Bank 2 Held)',
@@ -759,8 +759,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no exhaust manifolds part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> this is a twin-turbo engine (Ford 2025 tech specs, batch 1311 run): manifold and turbo mounting split by bank; confirm by bank and VIN and match the manifold removed. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13766,25673]);
-RPF_REGISTER("g|1349", [
+], [13772,25684]);
+RPF_REGISTER("g|1350", [
 {
 partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Valve Cover Gasket — 2025 Chevrolet Equinox 1.5L Turbo LSD (Set, By VIN)',
@@ -801,8 +801,8 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — gasket material, bolt-hole count and any integrated ventilation/cover design are <b>not printed</b> in the 2025 owner book — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book valve-cover page was read first-hand this run</b> (the 2024 pages read this run print no gasket figure). If the cover carries integrated crankcase-ventilation functions on this engine (see the PCV entry — NEEDS CONFIRMATION), that is confirmed from Kia service information before a gasket-only sale. Spark plug tube seals and every disturbed seal join the audit; plugs are 96,000 mi schedule items in the 2024 book, so cover work and plug work are planned together. Number HELD by VIN. Grey rows.'
 }
-], [14188,14219,20754,25593]);
-RPF_REGISTER("g|1357", [
+], [14194,14225,20760,25604]);
+RPF_REGISTER("g|1358", [
 {
 partId: 'key-fob', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Remote Key — 2025 GMC Yukon (Key Pocket Backup Start; Programming By Dealer)',
@@ -833,8 +833,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> key and remote part numbers and programming are not printed in the owner\'s book and no 2026 Ford line pinning a remote number was verified this run — HELD by VIN / dealer; a replacement remote is never sold as a self-program part on this book. The fob battery is the key-fob-battery entry (CR2450, carried). Grey rows.'
 }
-], [14325,14568,18441]);
-RPF_REGISTER("g|1915", [
+], [14331,14574,18447]);
+RPF_REGISTER("g|1916", [
 {
 partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
@@ -865,8 +865,8 @@ rows: [
 ],
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
-], [25207,25233,25246]);
-RPF_REGISTER("g|1935", [
+], [25213,25239,25252]);
+RPF_REGISTER("g|1941", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1107,8 +1107,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the belt tensioner form differs by engine fitted (automatic spring/hydraulic tensioner on the accessory drive); it is condemned on proven weak tension, bearing noise or pulley wobble evidence, never on belt age alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25856,26216,26455,26675,26865,27082,27304,27514,27735,27945,28155,28575,28754,28969,29357,29710,29916,30131,30352,30749,30981,31322,31519,31827]);
-RPF_REGISTER("g|2096", [
+], [25867,26237,26481,26706,26901,27118,27345,27555,27781,27991,28201,28631,28810,29025,29418,29771,29977,30192,30413,30810,31042,31383,31580,31893]);
+RPF_REGISTER("g|2110", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1129,8 +1129,8 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is gasoline-only with no hybrid system fitted in the US range catalogued here - there is no hybrid traction battery pack fitted on this range to buy; the 12V battery is listed under its own car-battery entry. Confirm by VIN before ordering.'
 }
-], [31054,31332]);
-RPF_REGISTER("g|2209", [
+], [31115,31393]);
+RPF_REGISTER("g|2223", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1151,8 +1151,8 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32297,32501]);
-RPF_REGISTER("g|2216", [
+], [32363,32567]);
+RPF_REGISTER("g|2230", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',
@@ -1193,4 +1193,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> this car is a trunk coupe - there is no liftgate or hatch on the 1995-1999 Monte Carlo; the trunk lid entry carries this slot. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32638,32842,32945,33047]);
+], [32704,32908,33011,33113]);

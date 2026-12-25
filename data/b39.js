@@ -70,7 +70,7 @@ rows: [
 ],
 companion: 'Porsche <b>00004321082</b> DOT 4 LV. Disclosure: the number stands on this catalog\'s earlier CAYENNE-BY-NAME verification (live 2019-2024 brake-fluid entry: Porsche\'s own ATI bulletin for the Cayenne E3/9Y0 states this generation should only use the new Porsche AfterSales brake fluid and that all E3 cars are factory-filled with it); the 2025 car is the E3.2 facelift of the same generation. The OLDER Porsche fluid 00004330552 is explicitly not the E3 fill — do not substitute it, and do not use DOT 5 silicone. Change every <b>2 years</b>. Grey rows.'
 }
-], [2525,2626,2914,3075,3089,15444,15514]);
+], [2531,2632,2920,3081,3095,15450,15520]);
 RPF_REGISTER("g|481", [
 {
 partId: 'key-fob-battery', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
@@ -144,7 +144,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Nissan Ariya manual was read this run, so this spec is carried from the live 2023–2025 Nissan Ariya layer, where the Owner\'s Manual\'s Intelligent Key battery replacement procedure ends: \'Recommended battery: <b>CR2032 or equivalent</b>\', fitted with the + side facing the bottom of the case; hold the cell by its edges only (holding it across the contact points seriously depletes it, per the manual), and there is a danger of explosion if the battery is incorrectly replaced — same or equivalent type only. <b>Trap:</b> do NOT carry this cell across to the Leaf in this same catalog — the ZE1 Leaf\'s own manual specifies a different, thinner cell (see the Leaf key entry). Grey rows.'
 }
-], [2877,2883,3110,3129,16042,16160,24064]);
+], [2883,2889,3116,3135,16048,16166,24070]);
 RPF_REGISTER("g|543", [
 {
 partId: 'coolant-antifreeze', make: 'Mercedes-Benz', model: 'EQS', motor: 'Electric', y0: 2022, y1: 2025,
@@ -176,7 +176,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQS manual was read this run, so this spec is carried from the live 2022–2025 Mercedes-Benz EQS layer, where the EQS Operator\'s Manual states: only use coolant <b>premixed with the required antifreeze protection</b> and approved for Mercedes-Benz, per the <b>Mercedes-Benz Specifications for Operating Fluids 320.1</b>; the antifreeze concentrate proportion is a <b>minimum of 50%</b> (protection to about -35°F / -37°C) and a <b>maximum of 55%</b> (to about -49°F / -45°C). This EV has TWO coolant circuits, filled separately in the sedan book: <b>drive system — EQS 450+ 11.6 US qt (11.0 L), all other models 12.7 US qt (12.0 L); high-voltage battery — all models 15.9 US qt (15.0 L)</b>. <b>Traps:</b> the Mercedes-AMG EQS 53 supplement lists the HV circuit at 13.0 L — a different book; and the smaller EQE\'s HV circuit is also 13.0 L — a different car. Neither 13.0 L figure is this sedan\'s. There is no engine coolant circuit separate from these two. Have coolant replaced regularly at a qualified specialist workshop per the manual. Grey rows.'
 }
-], [3293,3302,24056]);
+], [3299,3308,24062]);
 RPF_REGISTER("g|613", [
 {
 partId: 'brake-fluid', make: 'Honda', model: 'Fit', y0: 2015, y1: 2020,
@@ -465,7 +465,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual Specifications (printed p.557, read first-hand this run) print <b>Honda Heavy Duty Brake Fluid DOT 3</b>. Maintenance Minder sub item 7 — replace every 3 years regardless of mileage. DOT 3 only as printed; never DOT 5 silicone. Grey rows.'
 }
-], [3724,4116,4285,4550,4885,4896,5863,6236,7434,7554,7674,7713,7765,7904,8130,8252,8263,8416,11362,15145,15177,17063,17078,17245,17785,17953,18534]);
+], [3730,4122,4291,4556,4891,4902,5869,6242,7440,7560,7680,7719,7771,7910,8136,8258,8269,8422,11368,15151,15183,17069,17084,17251,17791,17959,18540]);
 RPF_REGISTER("g|615", [
 {
 partId: 'transmission-fluid', make: 'Nissan', model: 'Murano', y0: 2015, y1: 2024,
@@ -507,7 +507,7 @@ rows: [
 ],
 companion: 'Manual p.480: <b>Genuine NISSAN CVT Fluid NS-3 (or equivalent) ONLY, do not mix</b>, capacity printed as dashes. P.420: <b>never ATF or manual transmission fluid</b>; checking/replacement recommended at retailer. Fill quantity and filter/pan numbers HELD. Grey rows.'
 }
-], [3733,3743,8685,11819]);
+], [3739,3749,8691,11825]);
 RPF_REGISTER("g|656", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 350', y0: 2016, y1: 2025,
@@ -592,7 +592,7 @@ rows: [
 ],
 companion: 'AWD cars only — FWD RX 350s have no transfer case or rear differential. Spec <b>carried</b> from the verified 2023–2025 layer: <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5</b>, transfer <b>0.48 qt (0.45 L)</b>, rear differential <b>0.5 qt (0.5 L)</b>, per the 2024 RX manual (the LX oil listed for the earlier V6 cars is not listed here). <b>Trap:</b> the V6 transfer figure was 0.8 qt — do not carry that figure forward. This is driveline gear oil only; the transmission takes ATF WS. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [4047,4163,5628,5629,13130,13131,21118]);
+], [4053,4169,5634,5635,13136,13137,21124]);
 RPF_REGISTER("g|737", [
 {
 partId: 'washer-fluid', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
@@ -945,7 +945,7 @@ rows: [
 ],
 companion: 'Fluid <b>verified for 2026</b> in the genuine 2026 owner\'s manual: Recommended Fluids (printed p.310) calls for <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>, and Washer Fluid (p.253) warns <b>never use engine coolant (antifreeze), water-repellent washer fluid, or plain water mixed with ready-to-use fluid</b>, and to fill the tank only three-quarters full in very cold weather. Grey rows.'
 }
-], [4684,4695,4730,4805,4806,4834,4874,4949,5036,5057,5118,5140,5151,5192,5235,5249,5317,6311,6329,8216,9647,14193,16088,16197,16277,16314,16353,16395,16438,16743,17358,17510,17907,18213,20159]);
+], [4690,4701,4736,4811,4812,4840,4880,4955,5042,5063,5124,5146,5157,5198,5241,5255,5323,6317,6335,8222,9653,14199,16094,16203,16283,16320,16359,16401,16444,16749,17364,17516,17913,18219,20165]);
 RPF_REGISTER("g|850", [
 {
 partId: 'wheel-rim', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2024, y1: 2025,
@@ -997,7 +997,7 @@ rows: [
 ],
 companion: '<b>Sizes verified, numbers held:</b> Kia service specification data pairs this car\'s tires with <b>7.5J x 19 and 8.0J x 20 alloy wheels</b> (GT cars run 21 in). No Kia catalog line pinning a wheel part number or offset to the 2022–2025 EV6 was verified this pass, so none is printed. Aftermarket fitment data for this car (EV Sportline test-fit data — aftermarket, not a Kia claim) lists a <b>5x114.3 bolt pattern and 67.1 mm hub bore</b> — verify against the markings on YOUR wheel before relying on either figure. There is <b>no spare wheel</b> — the car carries a Tire Mobility Kit (see that entry). Wheel nuts torque to the manual\'s <b>79–94 lb-ft range</b> (see the lug-nuts entry). Grey rows are placeholders only.'
 }
-], [6794,6817,6853,6894,6897]);
+], [6800,6823,6859,6900,6903]);
 RPF_REGISTER("g|894", [
 {
 partId: 'power-steering-fluid', make: 'Buick', model: 'Encore GX', y0: 2020, y1: 2024,
@@ -1019,8 +1019,8 @@ rows: [
 ],
 companion: 'Verified-context entry — do not buy power steering fluid for this car. Chevrolet pressroom 2024 specifications list <b>electric power-assisted rack-and-pinion</b> steering, and the manual fluids table carries no steering fluid line. Heavy steering is electrical/alignment/tire/rack diagnosis — check the AGM battery and tires first. <b>Trap:</b> GMT360 TrailBlazer hydraulic steering fluid/pumps belong to a different vehicle. No verified specific listing — grey rows.'
 }
-], [8855,9069]);
-RPF_REGISTER("g|1030", [
+], [8861,9075]);
+RPF_REGISTER("g|1031", [
 {
 partId: 'front-differential-fluid', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Front Differential Oil — 2026 Genesis G90 AWD (GL-5 75W/85, 0.67 L)',
@@ -1041,8 +1041,8 @@ rows: [
 ],
 companion: 'Manual p.2-16: front differential (AWD) <b>0.71 ± 0.026 US qt (0.67 ± 0.025 L), Hypoid Gear Oil API GL-5 SAE 75W/85 (SK HK SYN Gear Oil 75W-85 FM plus or equivalent)</b>. Under one quart — 75W-90 is not what the book prints. P.9-14 severe: front/rear differential oil every <b>72,000 miles</b>; p.2-17: submerged means replace. Normal-schedule inspection columns HELD (alignment not legible). Plugs/washers HELD. Grey rows.'
 }
-], [11681,11799]);
-RPF_REGISTER("g|1256", [
+], [11687,11805]);
+RPF_REGISTER("g|1257", [
 {
 partId: 'radiator-cap', make: 'Subaru', model: 'Outback', y0: 2025, y1: 2025,
 title: 'Radiator Cap — 2025 Subaru Outback (Pressure Not Printed)',
@@ -1063,8 +1063,8 @@ rows: [
 ],
 companion: 'Specifications: <b>Honda Long Life Type 2, 50/50, 1.56 US gal (5.91 L) including 0.16 gal in reserve tank</b> (hybrid 1.51/0.19 differs). Cap pressure and number not printed in topics read, HELD — no generic pressure guessed. Grey rows.'
 }
-], [13477,13531]);
-RPF_REGISTER("g|1304", [
+], [13483,13537]);
+RPF_REGISTER("g|1305", [
 {
 partId: 'wheel-hub-assembly', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Wheel Hubs / Bearings — 2025 Hyundai Tucson Gas',
@@ -1205,8 +1205,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no wheel hub or bearing part number for any corner of the 2025 Yukon was verified from a primary GM/ACDelco catalog source in this run, so no number is printed for any corner. Hubs are sold <b>each, by corner</b> — never quote a single-corner price as a pair or axle job. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, prints <b>wheel nut torque 140 lb ft (190 N·m)</b> — the torque every hub job on this truck finishes at, in a star sequence (the wide-range 2021-2025 lug-nuts entry carries the same figure live). <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same hub numbers on this same basis and records, carried here as corroboration only, that front and rear hubs are different parts and 2WD/4WD fronts differ — confirm by corner, drivetrain and VIN and match the hub removed, including the ABS sensor provision. Do NOT borrow a Tahoe/Suburban or Silverado/Sierra hub number for this truck. Grey rows are placeholders only.'
 }
-], [13716,13815,13884,13919,13953,13987,14055,20598,20842,20889,20928,21051,21227,25646]);
-RPF_REGISTER("g|1336", [
+], [13722,13821,13890,13925,13959,13993,14061,20604,20848,20895,20934,21057,21233,25657]);
+RPF_REGISTER("g|1337", [
 {
 partId: 'ac-refrigerant', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Mazda CX-5 2.5L (Type And Charge On Underhood Label Only)',
@@ -1247,8 +1247,8 @@ rows: [
 ],
 companion: 'P.9-41 Air Conditioner Maintenance: <b>refrigerant specifications are on a label inside the engine compartment; the wrong type could result in a serious malfunction, and service requires a professional, government certified repairer with a special device</b>. The book prints <b>no type and no charge weight for either engine</b> — both are <b>HELD to the label on the car</b>, never carried forward from earlier CX-50 years as 2025-verified. Grey rows.'
 }
-], [14099,14116,14235,14253]);
-RPF_REGISTER("g|1441", [
+], [14105,14122,14241,14259]);
+RPF_REGISTER("g|1442", [
 {
 partId: 'headlight-bulb', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Headlights — 2025 Volvo XC90 (LED Lamp Units, No Replaceable Bulb — Assembly by VIN)',
@@ -1339,8 +1339,8 @@ rows: [
 ],
 companion: 'Volvo Car USA 2026 XC40 Specifications page (volvocars.com/us/cars/xc40/specifications, read first-hand this run) lists <b>Pixel Technology Headlights</b> and fog lights among the 2026 car\'s features first-hand, and Volvo Car USA 2026 XC40 model page (volvocars.com/us/cars/xc40, read first-hand this run) shows <b>LED headlights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level, exactly as this catalog\'s live XC40 headlight entries found (low beam, high beam, daytime running lights and fog lamps all LED). Assembly numbers split by side and equipment and stay HELD by VIN. <b>Trap:</b> a halogen bulb bought for an LED car fits nothing. Note the REAR of this car is different — see the exterior bulbs entry. Grey rows are placeholders only.'
 }
-], [15382,15557,15903,15974,16018,16049,16167,21625,22743]);
-RPF_REGISTER("g|1456", [
+], [15388,15563,15909,15980,16024,16055,16173,21631,22749]);
+RPF_REGISTER("g|1457", [
 {
 partId: 'engine-specs', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 BMW X7 M60i (4.4L Twin-Turbo V8, S68, 4,395 cm3, 523 hp, 553 lb-ft)',
@@ -1371,8 +1371,8 @@ rows: [
 ],
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 523 hp, 553 lb-ft, 8-speed automatic, all-wheel drive, 8 cylinders, 4,395 cm3, tank 83 L</b>. bmwusa.com All BMW Models page, read first-hand this run lists the 2026 X7 M60i alongside the xDrive40i. <b>Trap:</b> the M60i is a separate picker model (\'X7 M60i\') elsewhere in this catalog for its service parts — this entry sits under model X7 per this depth build\'s convention, and the engine field is what separates it. Grey rows, reference entry.'
 }
-], [15467,15689,22880]);
-RPF_REGISTER("g|1503", [
+], [15473,15695,22886]);
+RPF_REGISTER("g|1504", [
 {
 partId: 'serpentine-belt', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Drive Belt / Timing — 2025 Mercedes-Benz E-Class (Timing Chain Engines — Belt Number HELD, Order by VIN)',
@@ -1403,8 +1403,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run ties a belt number to the 2026 G60, so none is printed — the same hold as the 2025 layer. Routing and length follow the engine (B48 four and B58 six are two different front-end layouts). Carried G60 context from the 2025 layer: timing is by chain on these engines — there is no timing belt on this car. Order by VIN and engine, and compare the new belt\'s length and rib count against the belt removed before fitting. Grey rows.'
 }
-], [15878,22996,23035]);
-RPF_REGISTER("g|1672", [
+], [15884,23002,23041]);
+RPF_REGISTER("g|1673", [
 {
 partId: 'fuel-filler-cap', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 Ford F-250 Super Duty (Conventional Screw Cap Verified in the 2026 Owner\'s Manual; Gasoline Lifetime In-Tank Fuel Filter; Number HELD)',
@@ -1435,8 +1435,8 @@ rows: [
 ],
 companion: 'Filler fact <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Refueling procedure is written around a removable <b>fuel filler cap — turn it to remove, turn it clockwise until it clicks to replace</b> — a conventional tethered screw cap, not a capless filler. This diesel truck\'s cap seals a DIESEL tank (ULSD/B20 — see the fuel entry); the DEF filler is a separate, smaller filler and takes DEF only. Cap and tether part numbers HELD by VIN. Grey rows.'
 }
-], [19710,19752,19918]);
-RPF_REGISTER("g|1835", [
+], [19716,19758,19924]);
+RPF_REGISTER("g|1836", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Audi Q3 (Set of 4; 2026 Number and Gap HELD)',
@@ -1457,8 +1457,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run names a plug, gap or interval for the 2026 car, so none is headlined. This catalog held even the 2019-2020 A3 plugs for lack of an A3-by-name primary source — that hold continues. CARRIED CONTEXT (labelled, not 2026 verification): the live 2015-2018 A3 layer verifies NGK PLFER7A8EG for the 8V cars only. Job quantity <b>set of 4</b>, never a single headline. Order by VIN and match a plug removed. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
-], [22844,23182]);
-RPF_REGISTER("g|1876", [
+], [22850,23188]);
+RPF_REGISTER("g|1877", [
 {
 partId: 'cabin-air-filter', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Honda Civic Si (Number HELD For 2026, Order By VIN)',
@@ -1499,8 +1499,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The live 2025 entry is held on the same discipline and is named here only as context: the 2025 GMC Savana owner manual (GMNA-18528035) mentions a passenger compartment air filter only in its inspection list as <b>if equipped</b> and prints no part number, and no live Savana entry in this catalog names one for this van — so no number is headlined and no absence is asserted as fact. Dealer service pages that speak generically of a cabin filter if equipped are template copy, not a GMC fitment. Confirm by VIN whether the actual van is fitted before ordering anything. Grey rows are placeholders only.'
 }
-], [23454,23524,23534,23544]);
-RPF_REGISTER("g|1907", [
+], [23460,23530,23540,23550]);
+RPF_REGISTER("g|1908", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Oil Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, Order By VIN — See Companion)',
@@ -1521,8 +1521,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2022: no primary source read this run prints a 2022 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
-], [24595,24615]);
-RPF_REGISTER("g|2194", [
+], [24601,24621]);
+RPF_REGISTER("g|2208", [
 {
 partId: 'tire-inflator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Portable Tire Inflator - 2017-2022 Honda CR-V (HELD)',
@@ -1612,5 +1612,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a portable inflator is a universal 12V accessory matched to this truck\'s tire size and pressure (load-range truck tires run high pressures) - a car-duty inflator that cannot reach truck pressures is the wrong unit. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Portable Tire Inflator - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a portable inflator is an accessory - the worthwhile form is a quality 12V inflator with a true gauge; it tops a spare and a slow leak, it does not fix a flat. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31730,32184,32286,32490,32592,32694,32796,32898,33001]);
+], [31796,32250,32352,32556,32658,32760,32862,32964,33067,33169]);

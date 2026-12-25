@@ -407,4 +407,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> FCA specs verify this is a <b>belt-driven MultiAir</b> engine and the 2017 schedule carries a 1.4L-only timing-belt replacement item, but the extracted schedule column was not unambiguous enough to headline an interval, and no Mopar belt/tensioner/water-pump kit number was verified in a primary catalog this pass. <b>Metal-over-plastic note:</b> when a kit is sourced, prefer metal-impeller/metal-housing water-pump and quality tensioner options where a maker documents them for this exact engine, with OEM below — do not claim a metal version exists until documented. Replace belt, tensioner/idlers and disturbed seals as a system per service procedure; 2.4L/1.3L parts do not carry over. Grey rows are placeholders only.'
 }
-], [403,404,405,406,3606,3607,3608,3609,3610,3611,3612,3613,3614,3615,9021,9022,9023,9024,9025,9026,9027,9028,9029,9030,9031,9032,9033,9034,9035,9036,9037,9038,9039,9040]);
+], [403,404,405,406,3612,3613,3614,3615,3616,3617,3618,3619,3620,3621,9027,9028,9029,9030,9031,9032,9033,9034,9035,9036,9037,9038,9039,9040,9041,9042,9043,9044,9045,9046]);

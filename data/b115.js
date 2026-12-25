@@ -29,7 +29,7 @@ rows: [
 ],
 companion: 'Set of 4, iridium — <b>GM 12627160 / ACDelco 41-115</b>, identical in the 2014 and 2019 manual tables, with the 2014 engine-spec table giving the 2.5L gap at <b>0.037–0.043 in</b> (preset — re-gapping is not recommended and can damage the plug, per the manuals). <b>Trap:</b> 41-109 is the 3.6L V6 plug (existing entry) — the two engines do not share plugs. No verified specific listing yet — grey rows.'
 }
-], [298,300,4741]);
+], [298,300,4747]);
 RPF_REGISTER("g|365", [
 {
 partId: 'rear-brake-pads', make: 'Volvo', model: 'V60', y0: 2019, y1: 2024,
@@ -61,7 +61,7 @@ rows: [
 ],
 companion: '<b>Both designs:</b> two rear pad families are verified for this SPA wagon generation and do NOT interchange — Brembo <b>P 86 029</b> (OE family <b>31471265 / 31471266</b>, FMSI D1821), whose Brembo fit list names the <b>V90, 2016–…</b> directly, and Brembo <b>P 86 030</b> (OE family <b>31423653 / 31423654</b>), the second family verified across the S60/V60/S90 cars that share this rear brake. Compare the shape against your old pads, or order by VIN, before buying. <b>Service note:</b> electric parking brake — put the rear calipers in service mode with a scan tool before pushing pistons back; never force them. No verified specific listing yet — grey rows.'
 }
-], [2130,2466,2477]);
+], [2136,2472,2483]);
 RPF_REGISTER("g|370", [
 {
 partId: 'brake-fluid', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
@@ -103,7 +103,7 @@ rows: [
 ],
 companion: 'The SAME spec as the V6 car, verified in the 2025 QX60 Owner\'s Manual fluids table (read directly): <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b> — bottle <b>999MP-A4100P</b> per Nissan bulletins, as carried on the 2022–2024 entry in this catalog. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
 }
-], [2170,2691,2702,5949]);
+], [2176,2697,2708,5955]);
 RPF_REGISTER("g|501", [
 // Batch 282: Cadillac Lyriq + GMC Hummer EV Pickup (18) — built 2026-12-08.
 {
@@ -126,7 +126,7 @@ rows: [
 ],
 companion: 'From the Owner\'s Manual\'s Maintenance Replacement Parts table: <b>Passenger Compartment Air Filter — GM 13540923, ACDelco CF206C</b>. Replace <b>every 36,000 km (22,500 mi) or every 24 months</b>, whichever comes first — more often in heavy traffic, poor air quality, high dust or high-allergen driving, and whenever airflow drops, windows fog or odors appear. There is NO engine air filter on this car (no combustion engine). <b>Traps:</b> this is NOT the Silverado EV\'s filter (that car takes 13508023 / CF185 — a different number, verified from its own manual), and it is not verified by the gas Blazer\'s filter either — this number comes from the Blazer EV\'s own manual. <b>Scope note:</b> the number is verified from the 2024 manual; the 2025 manual\'s fluids table was verified identical but its parts table was not separately retrieved this pass — spot-check at merge. No verified specific listing yet — grey rows.'
 }
-], [3056,3169]);
+], [3062,3175]);
 RPF_REGISTER("g|513", [
 {
 partId: 'wiper-blades', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
@@ -148,7 +148,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly: neither a blade length nor a part number is printed for this car yet.</b> Polestar\'s own service plan for this car includes fitting new wiper blades inside its scheduled maintenance, and the manual covers wiper-blade replacement as a service procedure — but no Polestar page or manual section retrieved this pass publishes the blade lengths or a part number, so the sizes on wiper-size aggregator sites are NOT printed here as fact. The fastback has <b>no rear wiper</b>. Measure the blades coming off the car (or read the size printed on them) before ordering. <b>Trap:</b> do not assume the Volvo XC40\'s blade sizes carry over on platform logic — unverified for this car by name. No verified specific listing yet — grey rows.'
 }
-], [3115,3125]);
+], [3121,3131]);
 RPF_REGISTER("g|523", [
 {
 partId: 'front-brake-pads', make: 'Chevrolet', model: 'Bolt EV', motor: 'Electric', y0: 2017, y1: 2023,
@@ -180,7 +180,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly: no pad number is printed for this truck yet.</b> What GM\'s order-guide spec data for the 2025 Escalade IQ verifies: \' <b>Brakes, 18" front and rear rotors with regenerative braking capability</b>\', with <b>FNC (Ferritic Nitrocarburizing) brake rotors</b> and an electronic parking brake — hardware sized for a roughly 9,000 lb electric truck. No GM source retrieved this pass publishes a pad part number, and no pad maker\'s own catalog naming the Escalade IQ was verified this pass. <b>Held with it:</b> rotor diameters in millimetres — GM\'s own data states the 18-in figure only, and the precise mm diameters on spec-aggregator sites were NOT verified from a GM source, so they are not printed. <b>Trap:</b> ICE Escalade brake parts do not carry over — the gasoline truck is a different, much lighter vehicle on different brakes, whatever the shared nameplate suggests. Regenerative braking does most of the slowing — inspect the friction brakes for corrosion as well as wear, and replace pads as complete axle sets. No verified specific listing yet — grey rows.'
 }
-], [3155,3164,3272]);
+], [3161,3170,3278]);
 RPF_REGISTER("g|762", [
 {
 partId: 'water-pump', make: 'Kia', model: 'K5', engine: '1.6L Turbo', y0: 2021, y1: 2024,
@@ -202,7 +202,7 @@ rows: [
 ],
 companion: 'Held-number entry — the G20\'s B46/B48 and B58 coolant pumps are <b>mechanical pumps paired with the Heat Management Module</b> (not the electric pump of the older N-series cars — secondary sources conflict even on that basic point, which is itself a warning). No G20-specific pump number was verified from a BMW ETK/RealOEM page this pass, so <b>none is printed: confirm by VIN before ordering</b>, and budget the heat management module inspection at the same time — the two live together and fail in the same mileage window. Grey rows are placeholders only.'
 }
-], [5242,5265]);
+], [5248,5271]);
 RPF_REGISTER("g|781", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Suburban', engine: '6.2L V8', y0: 2021, y1: 2024,
@@ -296,8 +296,8 @@ rows: [
 ],
 companion: 'Plug entry — <b>number carried, service verified for 2026</b>: <b>ACDelco 41-114 / GM 12622441</b>, carried from this catalog\'s live GMC Sierra 3500HD spark-plug entry verified at 2020-2024 scope; basis stated plainly — it is labelled carried, NOT 2026-verified, because <b>the genuine 2026 manual prints no Maintenance Replacement Parts table and no plug number</b>. What IS verified for 2026 in that book: the <b>gap 0.95-1.10 mm (0.037-0.043 in), preset, re-gapping not recommended</b> (Engine Specifications, p.378), and the schedule line at <b>every 156 000 km (97,500 mi)</b>. Price any hunt as a <b>set of 8</b>; counterfeit risk on iridium plugs is judged on seller evidence, never price alone. The Duramax has no spark plugs. Grey rows.'
 }
-], [5487,5887,16269,19232,19233,19398,19632,19800,19811]);
-RPF_REGISTER("g|1031", [
+], [5493,5893,16275,19238,19239,19404,19638,19806,19817]);
+RPF_REGISTER("g|1032", [
 {
 partId: 'rear-differential-fluid', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Rear Differential Oil — 2026 Genesis G90 (GL-5 75W/85, 1.2 L; e-LSD Not Stated)',
@@ -318,8 +318,8 @@ rows: [
 ],
 companion: 'Manual p.2-16: rear differential <b>1.27 ± 0.05 US qt (1.2 ± 0.05 L)</b>, same <b>GL-5 75W/85 SK HK SYN 75W-85 FM plus or equivalent</b> as the front — nearly double the front volume, so price the job quantity. <b>Trap:</b> the electronic limited-slip differential has its own 410 mL SHELL TF0870 C line (separate entry); this gear oil is not a substitute for it. P.9-14 severe every <b>72,000 miles</b>; submerged means replace (p.2-17). Which cars carry e-LSD and hardware HELD. Grey rows.'
 }
-], [11682,11800]);
-RPF_REGISTER("g|1224", [
+], [11688,11806]);
+RPF_REGISTER("g|1225", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'Bronco Sport', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Ford Bronco Sport (Under-Hood + BCM Boxes)',
@@ -370,8 +370,8 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the two-box structure — <b>under-hood fuse box and body control module fuse box</b>, with printed charts — is carried from this catalog\'s live 2025 Bronco Sport entry (2025 manual pp.293-300) and labelled carried for 2026; the 2026 chart pages were not read first-hand this run. Always replace a fuse with one of the <b>specified amperage rating</b> for its position, read from the book chart and box label — never sold as a generic assortment — and disconnect the battery before servicing high-current fuses. Auxiliary-switch ratings, if equipped, are by the book chart for YOUR car. Grey rows.'
 }
-], [13178,13344,17301,17356,18436]);
-RPF_REGISTER("g|1607", [
+], [13184,13350,17307,17362,18442]);
+RPF_REGISTER("g|1608", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 Ram 2500 6.4L HEMI (87 Octane Regular, Premium No Benefit, E15 Max, No E-85, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -392,8 +392,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Fuel Requirements (pp.345-346 and the 6.4L line on p.349) state this engine is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2</b>, that <b>premium provides no benefit</b> in this engine, and <b>do NOT use E-85, methanol blends, or over 15% ethanol</b>. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [19518,19560]);
-RPF_REGISTER("g|1628", [
+], [19524,19566]);
+RPF_REGISTER("g|1629", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Chevrolet Silverado 2500HD Duramax (15W-40 API CK-4/CJ-4, 10.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -414,8 +414,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement\'s own pages</b> (pp.46-48): <b>API CJ-4 or CK-4 oils are required, SAE 15W-40</b>; below -18 degrees C (0 degrees F) use <b>SAE 5W-40</b> for cold starting. The wrong oil can damage the DPF. Capacities (p.64): <b>9.5 L / 10.0 qt with filter</b>. Oil Life System rules match the gas book (within 600 miles, at least once a year; PTO/extended idle counts one hour as 33 miles — PTO matters on this chassis-cab truck). <b>Never dexos1</b> — that is the gas engine\'s oil. Grey rows.'
 }
-], [19601,19769]);
-RPF_REGISTER("g|1795", [
+], [19607,19775]);
+RPF_REGISTER("g|1796", [
 {
 partId: 'radiator', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 Genesis GV70 (Number HELD)',
@@ -436,8 +436,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run pins a radiator part number to the 2026 GTI. No number is printed rather than guessed; confirm by VIN, and note the charge-air and auxiliary cooling hardware on this turbo car are separate parts again from the main radiator. Grey rows are placeholders only.'
 }
-], [22388,22669]);
-RPF_REGISTER("g|1838", [
+], [22394,22675]);
+RPF_REGISTER("g|1839", [
 {
 partId: 'spare-tire', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 Audi Q3 (2026 Fitment and Size HELD)',
@@ -458,8 +458,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run states whether the 2026 US car carries a spare, a mobility kit, or neither, and no size is printed, so none is asserted. CARRIED CONTEXT (labelled, not 2026 verification): the live 2020 A3 layer records a compact spare on some 8V cars and a mobility kit on others — check what the actual 2026 car carries under the floor before ordering anything. Grey rows are placeholders only.'
 }
-], [22857,23194]);
-RPF_REGISTER("g|1926", [
+], [22863,23200]);
+RPF_REGISTER("g|1932", [
 {
 partId: 'lower-radiator-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Lower Radiator Hose — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -480,8 +480,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no lower radiator hose part number, diameter or routing naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer lists <b>hoses under Systems, Fluids and Visible Leak Inspection</b> at Multi-Point Inspection and specifies the coolant they carry as <b>50/50 DEX-COOL meeting GMW3420</b>, with the diesel also running a separate low-temperature circuit, and the live 2025 layer\'s coolant entry records <b>DEX-COOL only, 50/50, gas cooling system 15.4 qt</b> for 2025 — both carried as context only, never as a 2025 hose source. The lower hose differs gas L8T vs Duramax L5P; confirm by engine and VIN, and match the hose removed. Grey rows are placeholders only.'
 }
-], [25785,25803]);
-RPF_REGISTER("g|1928", [
+], [25796,25814]);
+RPF_REGISTER("g|1934", [
 {
 partId: 'radiator-cap', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Coolant Surge Tank Pressure Cap — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -502,8 +502,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no surge tank pressure cap part number or pressure rating naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed — a rating is never guessed from a generic cap chart. <b>Carried, labelled:</b> the live 2026 layer records, from the 2026 owner\'s manual, that this truck uses a <b>coolant surge tank pressure cap, not an old-style radiator-neck cap</b> — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur — and that the book prints no cap rating or number; the live 2025 layer\'s coolant entry records the system the cap seals as <b>DEX-COOL 50/50 only, gas cooling system 15.4 qt</b>, with diesel cooling held to the Duramax supplement there. Both carried as context only, never as a 2025 cap source. Confirm by VIN; a Duramax truck also has a separate low-temperature circuit to identify before ordering. Grey rows are placeholders only.'
 }
-], [25790,25808]);
-RPF_REGISTER("g|1984", [
+], [25801,25819]);
+RPF_REGISTER("g|1990", [
 {
 partId: 'dipstick-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Dipstick O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -534,8 +534,52 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on both engines in this range; no O-ring number was verified in this build, so none is printed - a tube-base oil weep is proven to the O-ring joint before the tube itself is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26092,29794,31041]);
-RPF_REGISTER("g|2098", [
+], [26108,29855,31102]);
+RPF_REGISTER("g|2015", [
+{
+partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Magnetic Oil Drain Plug — 2016 Honda CR-V (2.4L K24W9)',
+oemBrand: 'Honda', oemPart: '90009-R70-A00',
+rows: [
+{ brand: 'Votex', part: 'DP001 (M14x1.5, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07SMPN7B3?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'MP-02 (M14x1.5, stainless, magnetic)', price: '$24.00', where: 'eBay',
+url: 'https://www.ebay.com/itm/156660127140?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Gold Plug', part: 'MP-02', price: '—', where: 'Amazon', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00</b> (Honda DreamShop), washer 94109-14000. Torque 29 ft-lb (39 Nm) — secondary service-data value; Honda does not print it in the catalog. The Votex DP001 Amazon interchange list names this OE number directly; Gold Plug MP-02 is the maker-listed magnetic plug for this Honda plug (its OEM equivalents include the superseded 90009-PY3-000). Do not confuse Gold Plug AP-04 — that is M12x1.75 for GM cars.',
+companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Magnetic Oil Drain Plug — 2013–2017 Honda Accord (2.4L K24W)',
+oemBrand: 'Honda', oemPart: '90009-R70-A00',
+rows: [
+{ brand: 'Votex', part: 'DP001 (M14x1.5, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07SMPN7B3?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'MP-02 (M14x1.5, stainless, magnetic)', price: '$24.00', where: 'eBay',
+url: 'https://www.ebay.com/itm/156660127140?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Gold Plug', part: 'MP-02', price: '—', where: 'Amazon', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00</b> (Honda DreamShop), washer 94109-14000. Torque 29 ft-lb (39 Nm) — secondary service-data value; Honda does not print it in the catalog. The Votex DP001 Amazon interchange list names this OE number directly; Gold Plug MP-02 is the maker-listed magnetic plug for this Honda plug (its OEM equivalents include the superseded 90009-PY3-000). Do not confuse Gold Plug AP-04 — that is M12x1.75 for GM cars.',
+companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Magnetic Oil Drain Plug — 2017–2022 Honda CR-V (1.5L L15)',
+oemBrand: 'Honda', oemPart: '90009-R70-A00',
+rows: [
+{ brand: 'Votex', part: 'DP001 (M14x1.5, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07SMPN7B3?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'MP-02 (M14x1.5, stainless, magnetic)', price: '$24.00', where: 'eBay',
+url: 'https://www.ebay.com/itm/156660127140?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Gold Plug', part: 'MP-02', price: '—', where: 'Amazon', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00</b> (Honda DreamShop), washer 94109-14000. Torque 29 ft-lb (39 Nm) — secondary service-data value; Honda does not print it in the catalog. The Votex DP001 Amazon interchange list names this OE number directly; Gold Plug MP-02 is the maker-listed magnetic plug for this Honda plug (its OEM equivalents include the superseded 90009-PY3-000). Do not confuse Gold Plug AP-04 — that is M12x1.75 for GM cars.',
+companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
+}
+], [26382,27197,31660]);
+RPF_REGISTER("g|2112", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Fan Filter - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -556,4 +600,4 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: with no hybrid traction battery or cooling fan fitted on this range, there is no hybrid battery fan filter fitted on this range to buy. Confirm by VIN before ordering.'
 }
-], [31056,31334]);
+], [31117,31395]);

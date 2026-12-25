@@ -487,4 +487,4 @@ rows: [
 ],
 companion: '2016 manual: <b>3.6L oil with filter 6 quarts / 5.6 liters, SAE 5W-20 API Certified</b>; cooling <b>13.1 qt (12.4 L) single/dual-zone, 14.5 qt (13.7 L) three-zone</b>; fuel <b>FWD 20.5 gal, AWD 21 gal</b>. Pressurized coolant bottle level between COLD and FULL when cold. Earlier 3.6L oil viscosity differs in existing entries — this 2016 table is not back-stretched. No verified specific listing yet — grey rows.'
 }
-], [723,724,725,726,727,4742,4743,4744,4745,4746,4747,4748,4749,4750,4751,4752,4753,4754,4755,4756,4757,4758,4759,4760,4761,9395,9396,9397,9398,9399,9400,9401,9402,9403,9404,9405,9406,9407,9408,9409,9410,9411,9412,9413,9414]);
+], [723,724,725,726,727,4748,4749,4750,4751,4752,4753,4754,4755,4756,4757,4758,4759,4760,4761,4762,4763,4764,4765,4766,4767,9401,9402,9403,9404,9405,9406,9407,9408,9409,9410,9411,9412,9413,9414,9415,9416,9417,9418,9419,9420]);

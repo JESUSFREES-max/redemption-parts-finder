@@ -69,7 +69,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Motorcraft <b>FA-1948</b>, carried from this catalog\'s live 2025 Maverick hybrid entry (2025 manual Motorcraft Parts table — unchanged there from 2022-2024) and labelled carried for 2026, confirm by VIN. The EcoBoost element is a different number (FA-2064) — do not cross the two. Grey rows.'
 }
-], [537,1795,5602,14406,14717,14894,18254]);
+], [537,1801,5608,14412,14723,14900,18260]);
 RPF_REGISTER("g|393", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
@@ -91,8 +91,8 @@ rows: [
 ],
 companion: 'Rear pad set <b>58302-GIA60</b> — manufacturer brake catalog cross data (Brembo P 30 152 / P 30 153 family) lists this OE number for the EV6 (CV) / Ioniq 5 (NE) rear axle with electric parking brake, FMSI D2394 shape (aftermarket catalogs confirm the D2394 fitment for 2022–2026 EV6). Kia service data: rear disc 325 mm (12.79 in) solid, 12 mm thick, pad service limit 2 mm. Put the EPB in service mode before pushing the pistons back. <b>Trap:</b> not for the EV6 GT. No verified specific listing yet — grey rows.'
 }
-], [2281,2290]);
-RPF_REGISTER("g|911", [
+], [2287,2296]);
+RPF_REGISTER("g|912", [
 {
 partId: 'timing-cover-gasket', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2020,
 title: 'Timing Cover Gasket Set — 2015–2020 Dodge Charger 3.6L V6',
@@ -129,8 +129,8 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/FEL-PRO lists <b>TCS 46162, Challenger 2011–2020 3.6L V6</b>, qty 1. <b>2021–2023 not claimed</b> — the manufacturer line ends in 2020. Crank-seal inclusion not itemized in the source; confirm contents and one-time hardware before teardown. No verified specific listing yet — grey rows.'
 }
-], [9322,9399,9483]);
-RPF_REGISTER("g|934", [
+], [9328,9405,9489]);
+RPF_REGISTER("g|935", [
 {
 partId: 'key-fob-battery', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
 title: 'Key Fob Battery — 2020–2024 Lincoln Aviator (CR2450, Not CR2032)',
@@ -161,8 +161,8 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 manual (Keys and Remote Controls, p.71): <b>the remote control uses one coin-type 3-volt lithium battery CR2450 or equivalent</b> — unchanged from the live 2020–2024 entry, now confirmed for 2025 itself despite the new Phone as a Key standard equipment. <b>Trap carried:</b> CR2032 is the common wrong guess. Replacement does not erase the programmed key. Grey rows.'
 }
-], [10009,10224,16241]);
-RPF_REGISTER("g|957", [
+], [10015,10230,16247]);
+RPF_REGISTER("g|958", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Honda Prologue (No Water-Repellent Coating; 3/4 Full When Very Cold)',
@@ -213,8 +213,8 @@ rows: [
 ],
 companion: 'Spec <b>carried</b> from the verified 2025 Prologue layer: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>; <b>do not use fluid with any water repellent coating</b> (blade chatter/skip), no engine coolant, do not dilute ready-to-use fluid, and <b>fill only three-quarters full when very cold</b> for freeze expansion. Reservoir capacity was not printed in the pages read in any year — HELD. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [10877,11004,11048,11150,21209]);
-RPF_REGISTER("g|1018", [
+], [10883,11010,11054,11156,21215]);
+RPF_REGISTER("g|1019", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant \u2014 2025 Lexus NX 350h (Hood Label Governs; Type HELD)',
@@ -255,8 +255,8 @@ rows: [
 ],
 companion: 'Manual pp.294-295: refrigerant label on the hood shows system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols — the pages read print no refrigerant name or charge, so both HELD rather than assumed. A/C part repair/replacement by the dealer per the book, replaced evaporator must be new. Read your hood label. Grey rows.'
 }
-], [11577,11601,11624,11862]);
-RPF_REGISTER("g|1051", [
+], [11583,11607,11630,11868]);
+RPF_REGISTER("g|1052", [
 {
 partId: 'turn-signal-bulb', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Turn Signal Bulbs — 2024 Ford F-350 (Front 4257NA Low; Rear 3175K Pickup Low/Mid)',
@@ -277,8 +277,8 @@ rows: [
 ],
 companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one-digit trap), high LED. Position and series decide. Grey rows.'
 }
-], [11720,11768]);
-RPF_REGISTER("g|1217", [
+], [11726,11774]);
+RPF_REGISTER("g|1218", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel Tank Cap — 2025 Toyota 4Runner 2.4L Turbo (Has a Cap — Not Capless)',
@@ -309,8 +309,8 @@ rows: [
 ],
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
-], [13121,14371,14436]);
-RPF_REGISTER("g|2064", [
+], [13127,14377,14442]);
+RPF_REGISTER("g|2078", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Turbo-to-Catalyst Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -401,4 +401,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this gasket applies to the 1.5L turbocharged forms only - the 2.4L naturally aspirated and 2.0L hybrid forms have no turbocharger and no turbo-to-catalyst joint; it is a single-use seal, replaced whenever the turbo-to-catalyst joint is opened. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28544,28965,30308,30525,30712,30906,31109,31473,31788]);
+], [28600,29021,30369,30586,30773,30967,31170,31534,31854]);

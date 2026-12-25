@@ -62,7 +62,7 @@ rows: [
 ],
 companion: 'Set of 4 — the verified plug for the early S3 (CJXC engine) is the NGK <b>PLFER7A8EG</b> (stock <b>94833</b>): NGK\'s own catalogue S3 row assigns it to the S3 TFSI CJXC cars (production 05/2013–04/2017), and NGK US fitment data names the S3 2.0L 2015–2017 for this plug. The Audi box number is <b>06K905601B</b>, superseded by <b>06K905601D</b> (confirm by VIN). Factory gap 0.032 in (0.8 mm), preset — do not re-gap. Yes, this coincides with the A3\'s plug — it was verified for the S3 separately, and it does NOT carry through the whole run: the later cars take a different plug (see the 2019 entry). <b>Scope note:</b> 2018 S3 plugs are NOT published yet — NGK\'s catalogue has no S3 row covering that production window, so they are held rather than guessed. <b>Trap:</b> the B8-era plug PFR7S8EG / 06H905601A does NOT fit the 8V.'
 }
-], [1153,1255,1308,1312,1321,1423]);
+], [1159,1261,1314,1318,1327,1429]);
 RPF_REGISTER("g|322", [
 {
 partId: 'rear-brake-pads', make: 'Toyota', model: 'Venza', motor: 'Hybrid', y0: 2021, y1: 2024,
@@ -148,7 +148,7 @@ rows: [
 ],
 companion: 'Verified — from Toyota\'s parts catalog (the owner manuals print no pad numbers; their brake content is the fluid spec and the 0.04 in. / 1.0 mm pad wear limit in the brake-fluid entry): rear pads <b>04466-42080</b> for the 2021–2024 Venza, already verified in this catalog at the motor scope. This car has an <b>electric parking brake</b> — the rear calipers must be put into service mode before the pistons are retracted; forcing them back without the procedure damages the actuators. Compare pad shape and hardware against the pads coming off YOUR car and confirm by VIN if in doubt. No verified specific listing in this entry — grey rows.'
 }
-], [1902,1917,1936,4325,8001]);
+], [1908,1923,1942,4331,8007]);
 RPF_REGISTER("g|324", [
 {
 partId: 'rear-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
@@ -206,7 +206,7 @@ note: 'North America-built cars take rear rotor <b>42431-06180</b>, paired with 
 },
 companion: 'Japan-built rear rotor <b>42431-78010</b>, a SOLID rear disc — Toyota\'s FMPC brake chart row for the 04466-42080 pad family, identical for Hybrid and gas. <b>Trap:</b> the RAV4 Prime\'s rear rotor 42431-42080 is a 317 mm VENTED disc for a different brake and does NOT fit the Hybrid; 42431-42060 / 42431-0R010 / 42431-0R020 are previous-generation (XA40) discs. No verified specific listing yet — grey rows.'
 }
-], [1919,4327,5528]);
+], [1925,4333,5534]);
 RPF_REGISTER("g|408", [
 {
 partId: 'wiper-blades', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2025,
@@ -248,7 +248,7 @@ rows: [
 ],
 companion: 'Sizes: <b>driver 26 in, passenger 18 in</b> — TRICO fitment data (via the NAPA catalog) lists TRICO\'s 26 in blades (Tech 19-260, Ice 35-260) and its 18 in Ice blade (35-180) for the <b>ZDX 2024–2025</b> specifically. <b>Traps:</b> do not use the 2010–2013 gas ZDX\'s sizes (a different car that shares only the name), and do not copy the platform-mate Prologue\'s 20 in passenger blade — the ZDX windshield takes an 18. The car also has a rear wiper — size not verified, none published. <b>Held:</b> no Acura blade part number was verified. No verified specific listing yet — grey rows.'
 }
-], [2318,2425,2437,2455]);
+], [2324,2431,2443,2461]);
 RPF_REGISTER("g|433", [
 {
 partId: 'cabin-air-filter', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
@@ -296,7 +296,7 @@ rows: [
 ],
 companion: 'The in-cabin filter is a PAIR — two stacked elements (Tesla <b>1107681-00-A</b>, revisions -00-B/-00-C) in the passenger-footwell HVAC module; ordering one filter is half a job. Number <b>carried</b> from the verified 2020–2024 Model Y layer (MANN FP 25 015 / FRAM CF12774 cross data names Model 3 AND Model Y). Tesla\'s own Model Y Do It Yourself guide, read first-hand this run, still prescribes <b>cabin air filter replacement every 2 years</b> and the two-filter footwell procedure for the current car. <b>2025 caution:</b> the 2025 model year spans the pre-refresh car and the refreshed car built from about February 2025, whose HVAC trim changed — read the number on the filters removed before ordering. <b>Warning:</b> orange high-voltage cables sit on the filter cover — Tesla\'s own procedure carries an injury warning. Carried, labelled carried, not dressed as 2025-verified. Grey rows are placeholders only.'
 }
-], [2535,2536,21152,24999]);
+], [2541,2542,21158,25005]);
 RPF_REGISTER("g|549", [
 {
 partId: 'lug-nuts', make: 'BMW', model: 'i5', motor: 'Electric', y0: 2024, y1: 2025,
@@ -318,7 +318,7 @@ rows: [
 ],
 companion: 'Spec entry — this car uses wheel BOLTS, not lug nuts. The i7 Owner\'s Manual\'s After the wheel change procedure (p.350): \' <b>Tighten the lug bolts crosswise. The tightening torque is 101 lbs ft/140 Nm</b>\', then check the tire pressure, re-initialize/reset the tire pressure system as fitted, and \' <b>Check to make sure the lug bolts are tight with a calibrated torque wrench</b>.\' The manual\'s bolt rule is part of the fitment: \' <b>Use only two-section wheel studs [bolts] that have been categorized as suitable for the respective wheel type by the manufacturer of the vehicle</b>\' — single-section bolts can loosen. <b>Trap:</b> 140 Nm is the figure in THIS car\'s manual — do not torque this roughly 6,000 lb EV to an older, lighter BMW\'s number from memory. The bolt\'s own BMW part number is not published in the owner\'s literature retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
 }
-], [3316,3325]);
+], [3322,3331]);
 RPF_REGISTER("g|644", [
 // Batch 329: Toyota Corolla Cross depth (10) + Acura Integra depth (10) — built 2026-12-08.
 {
@@ -352,7 +352,7 @@ rows: [
 ],
 companion: 'Spec entry — the NX 250\'s owner\'s manual (Lubrication system, NX250) specifies <b>Toyota Genuine Motor Oil SAE 0W-16</b>, ILSAC GF-6B, capacity <b>4.8 qt (4.5 L) with filter</b> / 4.4 qt without. If 0W-16 is unavailable, 0W-20 may be used once and must be replaced with 0W-16 at the next change. <b>The turbo car differs:</b> the NX 350 takes 0W-20 and MORE of it (5.6 qt) — do not swap the two cars\' oil specs. Filter: spin-on 90915-YZZN1 (entry in this catalog). No verified specific listing yet — grey rows.'
 }
-], [3956,4250,5781]);
+], [3962,4256,5787]);
 RPF_REGISTER("g|693", [
 {
 partId: 'transfer-case-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -414,7 +414,7 @@ rows: [
 ],
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.557 names the transfer oil directly: <b>Hypoid Super-S GL-5 synthetic 75W-90</b> or equivalent. Note the book\'s wording differs from the rear differential\'s semi-synthetic 75W-90 on the same page — <b>similar names, separately specified; do not conflate the bottles</b>. No capacity printed; the 2026 schedule (p.543) inspects transfer case oil at 60,000 mi on AWD. AWD only. Grey rows.'
 }
-], [4382,6131,12812,17202,18324,21854]);
+], [4388,6137,12818,17208,18330,21860]);
 RPF_REGISTER("g|711", [
 {
 "partId": "power-steering-fluid",
@@ -512,7 +512,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2025 Pathfinder entry — <b>electric power steering, and no steering fluid appears in the fluids table</b>; the 2026 fluids table read first-hand this run (p.660) likewise lists no steering fluid (fuel, oil, coolant, Matic R, differential, coupling, transfer, brake DOT 3, NLGI No.2 grease, A/C, washer only). ATF or steering fluid sold as a 2026 Pathfinder steering service is a wrong-part trap. Grey rows.'
 }
-], [4488,4498,12567,13846,14046,18342]);
+], [4494,4504,12573,13852,14052,18348]);
 RPF_REGISTER("g|839", [
 {
 partId: 'brake-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
@@ -584,8 +584,8 @@ rows: [
 ],
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.278, direct: <b>Brake Master Cylinder: Mopar DOT 3 Brake Fluid, SAE J1703</b> — the only brake-fluid line read in the 2026 chassis table. The 2025 book\'s SRT DOT 4 fallback wording was NOT re-read in the 2026 book this run, so it is not printed as 2026 fact. Pads/rotors by trim (R/T 392 wears Brembos) HELD. Grey rows.'
 }
-], [6487,8072,8440,18033,19082,19360,21989]);
-RPF_REGISTER("g|990", [
+], [6493,8078,8446,18039,19088,19366,21995]);
+RPF_REGISTER("g|991", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2025, y1: 2025,
 title: 'Lug Nuts — 2025 Silverado 2500HD (Wheel Nut Torque 140 lb ft)',
@@ -626,8 +626,8 @@ rows: [
 ],
 companion: 'Torque entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Capacities table (p.378) prints a single line — <b>Wheel Nut Torque 190 Nm / 140 lb ft</b> — with <b>no separate dual-rear-wheel figure</b>; the same 140 lb ft governs SRW and DRW trucks. <b>DRW-specific service:</b> the manual\'s schedule directs, for <b>vehicles with dual wheels, check dual wheel nut torque at 100, 1,000 and 6,000 miles</b> of driving when the vehicle is new or a wheel is serviced, and its tire section covers dual-wheel tightening sequence and clean mounting surfaces. Thread, seat and nut part numbers HELD. Grey rows.'
 }
-], [11328,11471,11742,19844]);
-RPF_REGISTER("g|1166", [
+], [11334,11477,11748,19850]);
+RPF_REGISTER("g|1167", [
 {
 partId: 'coolant-antifreeze', make: 'Mazda', model: 'Mazda3', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Mazda3 2.5L Turbo (FL-22, Engine 8.3 qt + Separate Charge-Air Cooler)',
@@ -658,8 +658,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) pp.10-64/10-65: coolant is <b>FL-22 type</b>; the 2.5T takes <b>7.9 L (8.3 US qt) for the engine</b>, plus a separately listed water-cooled charge-air cooler quantity (own entry) — do not quote 8.3 US qt as the whole job if both circuits are drained. Circuit and bleed procedure is HELD for Mazda service data. Interval p.9-7: first <b>120,000 mi/120 months, then 60,000 mi/60 months</b>. No bottle number is printed, so none is stated. Grey rows.'
 }
-], [12496,12837,18115]);
-RPF_REGISTER("g|1616", [
+], [12502,12843,18121]);
+RPF_REGISTER("g|1617", [
 {
 partId: 'brake-fluid', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Ram 2500 (Mopar DOT 3 SAE J1703, Verified for 2026 in Both Chassis Tables of the 2026 Owner\'s Manual)',
@@ -680,8 +680,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: BOTH chassis tables of the genuine 2026 manual (6.4L p.352, 6.7L p.353) recommend <b>Mopar DOT 3 SAE J1703</b> for the brake master cylinder, so this entry is unscoped, following the live 2025 convention. Not DOT 4 and not DOT 5. Bottle number is this catalog\'s older HD line and is not headlined at 2026 scope. Grey rows.'
 }
-], [19531,19573]);
-RPF_REGISTER("g|1792", [
+], [19537,19579]);
+RPF_REGISTER("g|1793", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake Actuators — 2026 Genesis GV70 (Number HELD)',
@@ -702,8 +702,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an EPB actuator number for the 2026 N car. Rear brake service on this car is done in the EPB service mode for the actual car — never force a piston back. Actuator numbers HELD by side and VIN; a standard-car actuator is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
-], [22374,22452]);
-RPF_REGISTER("g|1851", [
+], [22380,22458]);
+RPF_REGISTER("g|1852", [
 {
 partId: 'brake-fluid', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 BMW 5 Series (2026 Grade HELD — See Companion)',
@@ -724,8 +724,8 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 brake-fluid grade or bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records <b>DOT 4 LV (low-viscosity DOT 4, ISO 4925 Class 6), bottle BMW 83132405977</b> at BMW-product level — carried only; confirm by VIN before buying. <b>Traps:</b> plain non-LV DOT 4 is not the carried spec for this DSC generation, and silicone DOT 5 is never acceptable. Only new fluid from a sealed container. Grey rows.'
 }
-], [23012,23166]);
-RPF_REGISTER("g|1856", [
+], [23018,23172]);
+RPF_REGISTER("g|1857", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Lexus NX 350 (Spin-On — Number HELD For 2026, See Companion)',
@@ -756,8 +756,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
-], [23121,23221,23222]);
-RPF_REGISTER("g|2131", [
+], [23127,23227,23228]);
+RPF_REGISTER("g|2145", [
 {
 partId: 'rear-quarter-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Quarter Panel - 2017-2022 Honda CR-V (HELD)',
@@ -888,8 +888,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> rear quarter panels split by side and are structural weld-on panels on this coupe; quarter work is body-shop work, counted with the inner structure before a panel is ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31665,31902,32011,32119,32221,32323,32425,32527,32629,32731,32833,32936,33038]);
-RPF_REGISTER("g|2210", [
+], [31731,31968,32077,32185,32287,32389,32491,32593,32695,32797,32899,33002,33104]);
+RPF_REGISTER("g|2224", [
 {
 partId: 'grille-shutter', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Grille Shutter - 2024-2026 Lexus TX 350 (HELD)',
@@ -910,4 +910,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> active grille shutter fitment varies by trim and year on this generation; a shutter fault is the actuator, its linkage and the commanded position proven before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32313,32601]);
+], [32379,32667]);

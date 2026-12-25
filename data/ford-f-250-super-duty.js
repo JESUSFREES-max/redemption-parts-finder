@@ -1816,6 +1816,63 @@ rows: [
 companion: '<b>Verified in Ford\'s 2000 7.3L Diesel Supplement, read first-hand this run:</b> the cooling system contains an engine oil cooler mounted to the side of the cylinder block, and its function is to regulate engine oil temperature; the supplement\'s oil-filter procedure also places the oil filter on the oil cooler fitting. So the cooler is a real, common service item on this truck — but <b>no gasket, O-ring, or reseal-kit number for it was verified</b> in a primary Ford source this run, and the number stays HELD. Job shape for the eventual hunt (secondary): a reseal is a multi-piece job — inner and outer O-rings plus front and rear header-to-block gaskets — so a kit must be confirmed as the complete set for the whole job, not a single gasket, before any live row merges. Confirm by VIN in the Ford catalog. Grey rows are placeholders only.'
 },
 {
+partId: 'magnetic-oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Magnetic Oil Drain Plug — 2000 Ford F-250 Super Duty (7.3L Power Stroke)',
+oemBrand: 'Ford', oemPart: 'F6TZ-6730-AA',
+rows: [
+{ brand: 'Dorman', part: '090-149.1 (Magnetic, M14x1.25)', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2F64th5rg-ford-f250-super-duty-oil-drain-plug.html' },
+{ brand: 'Dorman', part: '090-149.1 (Magnetic, M14x1.25)', price: '$13.99', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Foil-drain-plug%2Fdorman%2Frb0901491' },
+{ brand: 'Mishimoto', part: 'MMODP-14125B (Magnetic, aluminum)', price: '—', where: 'Amazon', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M14 x 1.25 — Dorman catalog, Gold Plug and Fumoto (F-111) all agree for the 7.3L plug <b>F6TZ-6730-AA</b>. Torque 28 lb-ft (DieselHub, stated as the factory spec; no Ford manual page was retrieved, so the torque is labelled secondary). <b>TRAP:</b> F75Z-6730-BA circulates as a 7.3 plug — Dorman data proves it is the M14x<b>1.5</b> GAS-engine plug. Do not fit it to the diesel. Gold Plug AP-06 is the maker-listed magnetic plug for this number (maker store $22 class; tracked rows owed). The Mishimoto plug is aluminum — its maker caps torque at 15 lb-ft, well under this engine spec, which is why the steel Dorman leads.',
+companion: 'The magnetic upgrade for the 7.3 oil drain plug. The Dorman 090-149.1 is a steel magnetic plug in the exact M14x1.25 thread (Dorman own catalog calls it out as magnetic) and takes full factory torque — that is why it leads over the aluminum alternatives. Gold Plug AP-06 is the premium stainless option from the maker store.'
+},
+{
+partId: 'dipstick', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Engine Oil Dipstick — 2000 Ford F-250 Super Duty (7.3L Power Stroke)',
+oemBrand: 'Ford', oemPart: 'F81Z-6750-DA',
+rows: [
+{ brand: 'Ford', part: 'F81Z-6750-DA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'F81Z-6750-DA', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory engine oil dipstick for the 7.3L (Ford OE listings). This truck shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
+},
+{
+partId: 'transmission-dipstick', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Transmission Dipstick (4R100) — 2000 Ford F-250 Super Duty (7.3L Power Stroke)',
+oemBrand: 'Ford', oemPart: 'F81Z-7A020-BA',
+rows: [
+{ brand: 'Ford', part: 'F81Z-7A020-BA', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford', part: 'F81Z-7A020-BA', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'One of the last of the real transmission dipsticks: the 4R100 in this truck has a factory dipstick, <b>F81Z-7A020-BA</b>, in tube XC3Z-7A228-AA. Check ATF hot, in Park, on level ground. Tracked buy rows are owed for this entry.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Magnetic Transmission Drain Plug (4R100) — 2000 Ford F-250 Super Duty (7.3L Power Stroke)',
+oemBrand: 'Ford', oemPart: 'F81Z-6730-AA',
+rows: [
+{ brand: 'Mag-Hytec', part: 'E4OD/4R100 Transmission Pan (with magnetic drain plug)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mag-Hytec', part: 'E4OD/4R100 Transmission Pan (with magnetic drain plug)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Mishimoto', part: 'MMTP-F2D-89 (pan with magnetic drain plug)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mishimoto', part: 'MMTP-F2D-89 (pan with magnetic drain plug)', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Pan plug:</b> the stock 4WD deep pan (F81Z-7A194-BA) has a drain plug — Ford <b>F81Z-6730-AA</b>, M10x1.5, 13 mm hex (Auveco fastener-catalog OE cross + DieselHub 4R100 guide). <b>Conflict, stated plainly:</b> Ford own listing describes this number as an oil drain plug while Auveco/DieselHub assign it to the 4R100 pan — verify on the truck before buying one as a transmission part. No plug-only magnetic plug is verified for the M10x1.5 pan hole from Gold Plug, Votex or Dimple. <b>Transfer case (NV271/NV273 — New Venture, not BorgWarner):</b> drain and fill plugs are F81Z-7A010-AA, superseded by 6C3Z-7A010-A (2 per case), M22x1.5, 10 mm hex bit, 20 lb-ft; Gold Plug AP22 thread-matches but its external-hex form differs from the OE internal-hex plug — a thread match, not a verified application.',
+companion: 'The honest magnetic route for the 4R100 is a <b>pan with a magnetic drain plug</b> — Mag-Hytec E4OD/4R100 or Mishimoto MMTP-F2D-89 — because no plug-only magnetic plug is verified for the stock pan hole. The pans also add capacity and cooling. If you keep the stock pan, renew the plug and rely on the pan magnet at service.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Magnetic Differential Drain Plug — 2000 Ford F-250 Super Duty (7.3L, 4WD)',
+oemBrand: 'Ford', oemPart: 'Differential Drain Plug — NOT EQUIPPED (neither axle has a drain plug; service is cover-off)',
+rows: [
+{ brand: 'Mag-Hytec', part: '60-FF Front Cover / F12-10.25-A Rear Cover (magnetic drain + dipstick)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mag-Hytec', part: '60-FF Front Cover / F12-10.25-A Rear Cover (magnetic drain + dipstick)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Honest negative:</b> neither axle on this truck has a drain plug. The rear Sterling 10.5 and the front Dana 50 (the 2000 F-250 front axle is a Dana 50, not a 60) are both <b>cover-off service</b>; the Sterling fill plug is magnetic from the factory, but its number and thread were not verified, so nothing prints for it. The magnetic route is a replacement cover: Mag-Hytec 60-FF fits the Dana 50 front and adds a magnetic drain plug and a magnetic dipstick; Mag-Hytec and PPE rear covers do the same for the Sterling. That is the upgrade path — there is no plug to swap.'
+},
+{
 partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Drain Plug — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
 oemBrand: 'Ford', oemPart: 'Oil Drain Plug — number HELD',
@@ -4087,4 +4144,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a cover for this truck is matched to the cab and bed form (regular / SuperCab / Crew Cab, short or long bed) - a car cover does not fit this truck; the cover is matched to the truck\'s full length. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [908,909,910,911,912,913,947,948,949,950,951,952,953,954,955,11746,11747,11748,11749,11750,11751,11752,11753,11754,11755,11756,11757,11758,11759,11760,11761,11762,11763,11764,11765,11766,11767,11768,11769,19682,19683,19684,19685,19686,19687,19688,19689,19690,19691,19692,19693,19694,19695,19696,19697,19698,19699,19700,19701,19702,19703,19704,19705,19706,19707,19708,19709,19710,19711,19712,19713,19714,19715,19716,19717,19718,19719,19720,19721,19722,19723,25818,25819,25820,25821,25822,25823,25824,25825,25826,25827,25828,25829,25830,25831,25832,25833,25834,25835,25836,25837,25838,25839,25840,25841,25842,25843,25844,25845,25846,25847,25848,25849,25850,25851,25852,25853,25854,25855,25856,25857,25858,25859,25860,25861,25862,25863,25864,25865,25866,25867,25868,25869,25870,25871,25872,25873,25874,25875,25876,25877,25878,25879,25880,25881,25882,25883,25884,25885,25886,25887,25888,25889,25890,25891,25892,25893,25894,25895,25896,25897,25898,25899,25900,25901,25902,25903,25904,25905,25906,25907,25908,25909,25910,25911,25912,25913,25914,25915,25916,25917,25918,25919,25920,25921,25922,25923,25924,25925,25926,25927,25928,25929,25930,25931,25932,25933,25934,25935,25936,25937,25938,25939,25940,25941,25942,25943,25944,25945,25946,25947,25948,25949,25950,25951,25952,25953,25954,25955,25956,25957,25958,25959,25960,25961,25962,25963,25964,25965,25966,25967,25968,25969,25970,25971,25972,25973,25974,25975,25976,25977,25978,25979,25980,25981,25982,25983,25984,25985,25986,25987,25988,25989,25990,25991,25992,25993,25994,25995,25996,25997,25998,25999,26000,26001,26002,26003,26004,26005,26006,26007,26008,26009,26010,26011,26012,26013,26014,26015,26016,26017,26018,26019,26020,26021,26022,26023,26024,26025,26026,26027,26028,26029,26030,26031,26032,26033,26034,26035,26036,26037,26038,26039,32904,32905,32906,32907,32908,32909,32910,32911,32912,32913,32914,32915,32916,32917,32918,32919,32920,32921,32922,32923,32924,32925,32926,32927,32928,32929,32930,32931,32932,32933,32934,32935,32936,32937,32938,32939,32940,32941,32942,32943,32944,32945,32946,32947,32948,32949,32950,32951,32952,32953,32954,32955,32956,32957,32958,32959,32960,32961,32962,32963,32964,32965,32966,32967,32968,32969,32970,32971,32972,32973,32974,32975,32976,32977,32978,32979,32980,32981,32982,32983,32984,32985,32986,32987,32988,32989,32990,32991,32992,32993,32994,32995,32996,32997,32998,32999,33000,33001,33002,33003,33004,33005,33006]);
+], [908,909,910,911,912,913,947,948,949,950,951,952,953,954,955,11752,11753,11754,11755,11756,11757,11758,11759,11760,11761,11762,11763,11764,11765,11766,11767,11768,11769,11770,11771,11772,11773,11774,11775,19688,19689,19690,19691,19692,19693,19694,19695,19696,19697,19698,19699,19700,19701,19702,19703,19704,19705,19706,19707,19708,19709,19710,19711,19712,19713,19714,19715,19716,19717,19718,19719,19720,19721,19722,19723,19724,19725,19726,19727,19728,19729,25829,25830,25831,25832,25833,25834,25835,25836,25837,25838,25839,25840,25841,25842,25843,25844,25845,25846,25847,25848,25849,25850,25851,25852,25853,25854,25855,25856,25857,25858,25859,25860,25861,25862,25863,25864,25865,25866,25867,25868,25869,25870,25871,25872,25873,25874,25875,25876,25877,25878,25879,25880,25881,25882,25883,25884,25885,25886,25887,25888,25889,25890,25891,25892,25893,25894,25895,25896,25897,25898,25899,25900,25901,25902,25903,25904,25905,25906,25907,25908,25909,25910,25911,25912,25913,25914,25915,25916,25917,25918,25919,25920,25921,25922,25923,25924,25925,25926,25927,25928,25929,25930,25931,25932,25933,25934,25935,25936,25937,25938,25939,25940,25941,25942,25943,25944,25945,25946,25947,25948,25949,25950,25951,25952,25953,25954,25955,25956,25957,25958,25959,25960,25961,25962,25963,25964,25965,25966,25967,25968,25969,25970,25971,25972,25973,25974,25975,25976,25977,25978,25979,25980,25981,25982,25983,25984,25985,25986,25987,25988,25989,25990,25991,25992,25993,25994,25995,25996,25997,25998,25999,26000,26001,26002,26003,26004,26005,26006,26007,26008,26009,26010,26011,26012,26013,26014,26015,26016,26017,26018,26019,26020,26021,26022,26023,26024,26025,26026,26027,26028,26029,26030,26031,26032,26033,26034,26035,26036,26037,26038,26039,26040,26041,26042,26043,26044,26045,26046,26047,26048,26049,26050,26051,26052,26053,26054,26055,32970,32971,32972,32973,32974,32975,32976,32977,32978,32979,32980,32981,32982,32983,32984,32985,32986,32987,32988,32989,32990,32991,32992,32993,32994,32995,32996,32997,32998,32999,33000,33001,33002,33003,33004,33005,33006,33007,33008,33009,33010,33011,33012,33013,33014,33015,33016,33017,33018,33019,33020,33021,33022,33023,33024,33025,33026,33027,33028,33029,33030,33031,33032,33033,33034,33035,33036,33037,33038,33039,33040,33041,33042,33043,33044,33045,33046,33047,33048,33049,33050,33051,33052,33053,33054,33055,33056,33057,33058,33059,33060,33061,33062,33063,33064,33065,33066,33067,33068,33069,33070,33071,33072]);

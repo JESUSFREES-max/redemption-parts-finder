@@ -246,7 +246,7 @@ url: 'https://www.amazon.com/dp/B08XPWBJYZ?tag=redemptionm06-20' },
 ],
 companion: 'Cartridge filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run) (Motorcraft Parts - 2.7L table): <b>FL-2062-A</b>, the same cartridge this catalog\'s live 2021-2024 entry carries (the 2021 book printed FL-2062, superseded to FL-2062-A). <b>Trap:</b> every other 2026 F-150 engine takes the spin-on FL-500-S — the 2.7L cartridge does NOT interchange with it. No verified specific listing yet — grey rows.'
 }
-], [268,522,1704,1721,4300,6210,6211,6459,16224,16448,17267,17516]);
+], [268,522,1710,1727,4306,6216,6217,6465,16230,16454,17273,17522]);
 RPF_REGISTER("g|227", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'F-250 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
@@ -322,7 +322,7 @@ rows: [
 ],
 companion: 'Set of 4 — ACDelco <b>41-106-IP</b> (GM 12688094), unchanged 2019–2024 in the GMC Sierra\'s own manual tables (GMNA 11698638 / 13337776 / 14632426 / 15664242 / 15883563 / 16515120 / 17382743). Gap 0.026–0.030 in (0.65–0.75 mm), preset — do not re-gap; 60,000-mile replacement interval (much shorter than the V8s\'). NGK 94956 (ILNFR9B7G) is the maker-catalog cross for this identical GM plug on this same L3B engine (verified in-catalog on the Colorado/Canyon 2.7L entries). The 2024 truck badges this engine \'TurboMax\' — same L3B, same plug. <b>Traps: plain 41-106 (no -IP) is a DIFFERENT plug, and its NGK 92085 cross does not fit here either; 41-114 is the V8 plug, never the 2.7L\'s.</b> No verified Amazon listing for either plug was found, so the store slots are shown grey.'
 }
-], [1183,1193]);
+], [1189,1199]);
 RPF_REGISTER("g|579", [
 {
 partId: 'coolant-antifreeze', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2024, y1: 2025,
@@ -344,7 +344,7 @@ rows: [
 ],
 companion: 'Spec entry — the Wagoneer S book recommends \' <b>Mopar® Antifreeze/Coolant 10 Year/150,000 Mile (240,000 km) Formula OAT (Organic Additive Technology)</b>\', and its Fluid Capacities table gives the cooling system at <b>14.5 qt (13.9 L)</b> in both years. The Maintenance Plan: \' <b>Flush and replace the coolant at 10 years or 150,000 miles (240,000 km) whichever comes first</b>\'. The caution is part of the spec: \' <b>Mixing of coolant (antifreeze) other than specified Organic Additive Technology (OAT) coolant (antifreeze), may result in vehicle damage</b>\' — OAT must not be mixed with HOAT or any \'globally compatible\' coolant, a non-OAT emergency fill must be drained, flushed and refilled with OAT conforming to <b>MS.90032</b> as soon as possible, and propylene glycol-based coolant is not recommended for this vehicle. The manual also warns that continued loss of coolant can damage the high-voltage battery and create a fire risk — a dropping coolant level on this car is a stop-and-check item, not a top-up-and-forget one. No verified specific listing yet — grey rows.'
 }
-], [3455,3464]);
+], [3461,3470]);
 RPF_REGISTER("g|741", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Acadia', engine: '3.6L V6', y0: 2017, y1: 2023,
@@ -412,8 +412,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Canyon manual specifies <b>SAE 5W-30 viscosity grade</b> (Engine Oil section; SAE 0W-30 below -29 C / -20 F), <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b> (Recommended Fluids, p.319), and <b>engine oil with filter 5.7 L / 6.0 qt</b> (Capacities, p.323). Change on the Oil Life System, at least once a year. Turbo bearings live on this oil — dexos1 is not a formality. The oil FILTER is the live 2023-2026 PF66 entry and is not rebuilt here. Grey rows.'
 }
-], [4692,4863,5144,8332,19012,20271]);
-RPF_REGISTER("g|915", [
+], [4698,4869,5150,8338,19018,20277]);
+RPF_REGISTER("g|916", [
 {
 partId: 'transmission-fluid', make: 'Dodge', model: 'Charger', y0: 2020, y1: 2020,
 title: 'Transmission Fluid — 2020 Dodge Charger 8-Speed (Mopar ZF 8&9 Speed ATF Only)',
@@ -434,8 +434,8 @@ rows: [
 ],
 companion: '2020 Challenger owner manual 20_LA_OM_EN_USC pp.301/304 (non-SRT and SRT): <b>8-speed automatic — Mopar ZF 8&amp;9 Speed ATF or equivalent only</b>. <b>Not ATF+4</b> — on this car ATF+4 is the 6-speed MANUAL fluid (separate entry), a real mix-up risk. No capacity printed in the manual, so none guessed; pan/filter not verified here. Scoped to the 2020 book read. No verified specific listing yet — grey rows.'
 }
-], [9330,9490]);
-RPF_REGISTER("g|1086", [
+], [9336,9496]);
+RPF_REGISTER("g|1087", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', motor: 'Diesel', engine: '3.0L Diesel', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Silverado 1500 (Duramax Diesel — Supplement HELD)',
@@ -466,8 +466,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the 2026 main manual sends every diesel engine, fuel, fluid and capacity question to the <b>separate Duramax diesel supplement, which was NOT obtained this run</b> — so the diesel engine code, output and specs are HELD, never borrowed from the 2020–2024 diesel entries, the Silverado, or dealer pages. The main book proves only the tank split (2WD diesel 22.0 gal — fuel-tank entry). Engine string 3.0L Diesel and motor Diesel are the live catalog existing labels. Grey rows.'
 }
-], [12048,12194,18227]);
-RPF_REGISTER("g|1173", [
+], [12054,12200,18233]);
+RPF_REGISTER("g|1174", [
 {
 partId: 'cooling-fan', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Engine Cooling Fan — 2025 Buick Envista (Electric, Can Start With Engine Off)',
@@ -718,8 +718,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no fan, motor, module or shroud part number naming the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. Diagnose the fan circuit and module before condemning the assembly, and confirm by VIN. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, gives the system this fan serves — <b>engine cooling system 5.3L V8 14.8 L (15.6 qt); 6.2L V8 14.3 L (15.1 qt)</b> — and the live 2025 coolant-antifreeze entries carry the DEX-COOL 50/50 (GMW3420) spec from the same book. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same fan number on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [12558,13488,13695,13729,13869,13897,13931,13996,14031,14066,14144,14165,17625,17752,17930,20582,20740,20831,20861,20901,20997,21067,22191,25551,25630]);
-RPF_REGISTER("g|1174", [
+], [12564,13494,13701,13735,13875,13903,13937,14002,14037,14072,14150,14171,17631,17758,17936,20588,20746,20837,20867,20907,21003,21073,22197,25562,25641]);
+RPF_REGISTER("g|1175", [
 {
 partId: 'ac-desiccant', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 Buick Envista (Every Seven Years)',
@@ -750,8 +750,8 @@ rows: [
 ],
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s schedule (p.387) states <b>replace the Air Conditioning Desiccant every seven years</b> — the system requires this maintenance for longevity and efficiency, and the book calls the service complex and dealer-level. No desiccant part number or form (separate vs condenser-integral) was verified in a 2026 GM source this run, so none is printed; seals and form are by VIN, <b>NEEDS CONFIRMATION</b>. This is scheduled maintenance, not a failure part. Grey rows are placeholders only.'
 }
-], [12560,12634,19294]);
-RPF_REGISTER("g|1190", [
+], [12566,12640,19300]);
+RPF_REGISTER("g|1191", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'XT6', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Cadillac XT6 (DEXRON-VI, Severe 45,000 mi)',
@@ -772,8 +772,8 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 manual Recommended Fluids table (p.309): <b>DEXRON-VI Automatic Transmission Fluid</b> for the Hydra-Matic 9T50 nine-speed (Cadillac Pressroom 2025). This matches this catalog live 2019-2024 XT4 transmission entry exactly. <b>Trap, carried:</b> DEXRON ULV (GM 10-speed and Ford co-developed 8-speed logic) does not transfer here. Severe-service change every 45,000 miles per the live schedule record. <b>Capacity HELD</b> — no drain or total capacity was verified in GM primary data for 2025; set the level by the service procedure, do not buy by a chart guess. Grey rows.'
 }
-], [12878,16191]);
-RPF_REGISTER("g|1561", [
+], [12884,16197]);
+RPF_REGISTER("g|1562", [
 {
 partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Honda Accord Hybrid (2.0L Hybrid: HFO-1234yf, 15.3–17.1 oz — Oil ND-OIL 11, Verified in the 2026 Owner Manual)',
@@ -794,8 +794,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications, Air Conditioning (Honda TechInfo, read first-hand this run): refrigerant <b>HFO-1234yf (R-1234yf), charge 15.3–17.1 oz (435–485 g)</b>, lubricant <b>ND-OIL 11 (POE), 7.32–8.24 cu-in (120–135 cm3)</b>. The hybrid\'s electric compressor is why its oil differs from the gas car\'s ND-OIL 14 — wrong oil in an electric compressor is a compressor failure, not a shortcut. Grey rows.'
 }
-], [17783,17951]);
-RPF_REGISTER("g|1647", [
+], [17789,17957]);
+RPF_REGISTER("g|1648", [
 {
 partId: 'intercooler-coolant', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Low-Temperature Cooling Circuit Coolant — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 2.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -816,8 +816,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement (pp.53-54) explains this second circuit — it <b>maintains the correct working temperature for the diesel fuel and the diesel exhaust fluid (DEF) injector</b> — is filled with the same <b>DEX-COOL 50/50 mixture</b>, and its Capacities table (p.64) prints <b>Low Temperature Cooling Circuit 1.9 L / 2.0 qt</b>. It is a SEPARATE circuit from the 29.0 qt engine system — do not lump the two capacities together. Grey rows.'
 }
-], [19647,19825]);
-RPF_REGISTER("g|1731", [
+], [19653,19831]);
+RPF_REGISTER("g|1732", [
 {
 partId: 'cv-axle', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'CV Axles — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -838,8 +838,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> front CV axles exist only on <b>4WD models</b> — Ford\'s 2026 Order Guide (read first-hand this run) sells the Active in <b>4x2 and 4x4</b>, with 4x4 standard on the upper series; a 4x2 Expedition has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
 }
-], [20884,20923]);
-RPF_REGISTER("g|1889", [
+], [20890,20929]);
+RPF_REGISTER("g|1890", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi SQ7 (4M, 4.0L V8 TFSI — VW 511 00, SAE 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',
@@ -870,8 +870,8 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
-], [24124,24134,24164]);
-RPF_REGISTER("g|2143", [
+], [24130,24140,24170]);
+RPF_REGISTER("g|2157", [
 {
 partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cowl Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1002,8 +1002,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the cowl panel splits by year form; cowl work counts its clips and the wiper linkage access before the panel is ordered, and cowl drains are cleared while it is off. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31679,31916,32025,32133,32235,32337,32439,32541,32643,32745,32847,32950,33052]);
-RPF_REGISTER("g|2175", [
+], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118]);
+RPF_REGISTER("g|2189", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fender / Wheel Arch Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1123,9 +1123,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wheel arch moldings (flares) split by single vs dual rear wheel form and by side; the molding is matched to the fender/bedside fitted. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Fender / Wheel Arch Molding - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wheel arch moldings split by side and front vs rear; molding work counts its clips, which break on removal. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31711,31954,32063,32165,32267,32366,32471,32573,32675,32777,32876,32982]);
-RPF_REGISTER("g|2187", [
+], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150]);
+RPF_REGISTER("g|2201", [
 {
 partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Seal - 2017-2022 Honda CR-V (HELD)',
@@ -1245,5 +1255,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> hood seals split by position (cowl-side vs front); a hood-area water or dust complaint is the seals and the cowl drains proven before a seal is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Hood Seal - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hood seals split by position (front vs cowl side); a seal is matched to the position fitted. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31723,31966,32075,32177,32279,32378,32483,32585,32687,32789,32888,32994]);
+], [31789,32032,32141,32243,32345,32444,32549,32651,32753,32855,32954,33060,33162]);

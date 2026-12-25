@@ -32,7 +32,7 @@ rows: [
 ],
 companion: 'The 2017–2019 Ridgeline has Honda\'s <b>6-speed</b> automatic, and its owner\'s manuals (2017, 2018 and 2019 read directly) specify <b>Honda ATF DW-1</b>, quart <b>08200-9008</b>, change capacity <b>3.3 US qt</b>. <b>Year split:</b> the 2020+ Ridgeline switched to the ZF 9-speed and takes ATF Type 3.1 instead (separate entry) — the two fluids are <b>not interchangeable</b>. Honda-fluid rows only: no maker equivalent has been verified for DW-1 in this truck. No verified specific listing yet — grey rows.'
 }
-], [432,1975]);
+], [432,1981]);
 RPF_REGISTER("g|157", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', y0: 2023, y1: 2025,
@@ -240,7 +240,7 @@ rows: [
 ],
 companion: 'The 350e takes the <b>same M274 cartridge filter as the GLC 300: A2701800109</b> — the number already verified in this catalog for the 2016–2022 GLC 300, carried to the 350e on its shared M274 engine (the plug-in\'s electric drive adds no second engine-oil filter). Renew the housing O-ring that comes with the element at every change. <b>Trap:</b> the AMG GLC 43\'s filter (A2761800009, V6) and the GLC 63\'s (A2781800009) do not fit this four-cylinder. No verified specific listing yet — grey rows.'
 }
-], [1225,1235,1241,1339,1347,1359,1363,1436,1444,1448,1459,4104,5282]);
+], [1231,1241,1247,1345,1353,1365,1369,1442,1450,1454,1465,4110,5288]);
 RPF_REGISTER("g|275", [
 {
 partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'GLA', y0: 2021, y1: 2023,
@@ -350,7 +350,7 @@ rows: [
 ],
 companion: 'Activated-carbon combination filter — the EQB shares its cabin filter with the rest of the MFA2 family (A-Class, GLA, GLB, EQA): Genuine Mercedes <b>A2478300800</b>, in the OE family 2478300800 / 2478301702 / 2478307203. Febi Bilstein\'s own application data names the <b>EQB (243)</b> for its <b>107833</b> charcoal filter against OE 247 830 08 00 (256 x 231 x 39 mm element). Same filter on the EQB 250+, 300 and 350 — there is no engine variant to split. <b>Trap:</b> the earlier MFA1 cars (2013–2018 A/CLA/GLA) take a different, smaller element — do not let a first-generation A-Class listing sell it to an EQB. No verified specific listing yet — grey rows.'
 }
-], [1333,1341,1361,1365,1438,1446,1450,1461,3101]);
+], [1339,1347,1367,1371,1444,1452,1456,1467,3107]);
 RPF_REGISTER("g|306", [
 {
 partId: 'brake-fluid', make: 'Jeep', model: 'Wagoneer', y0: 2022, y1: 2023,
@@ -372,7 +372,7 @@ rows: [
 ],
 companion: 'Spec entry — the Pacifica owner\'s-manual chassis-fluids spec is <b>Mopar DOT 3 (SAE J1703)</b> for both the gas van and the Hybrid, and the manuals set no fixed replacement interval (pads, rotors and hoses are inspected at every oil-change service). The bottle is Mopar\'s single DOT 3 / J1703 product, <b>04318080AD</b> — the same bottle this catalog carries for the Wagoneer. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
 }
-], [1673,2013]);
+], [1679,2019]);
 RPF_REGISTER("g|360", [
 {
 partId: 'brake-fluid', make: 'Genesis', model: 'G80', y0: 2017, y1: 2020,
@@ -434,7 +434,7 @@ rows: [
 ],
 companion: 'Manual p.575 Brakes and p.465 DIY table: <b>FMVSS No.116 DOT 3 or SAE J1703, or DOT 4 or SAE J1704</b>. P.574: pedal clearance 4.8 in. (121 mm) min. depressed at 67.5 lbf with hybrid system operating, free play 0.04-0.24 in. (1-6 mm). Capacity and bleed sequence HELD — hybrid brake service is not a generic pump-and-hold assumption. Grey rows.'
 }
-], [2093,3798,3819,3893,3908,11415]);
+], [2099,3804,3825,3899,3914,11421]);
 RPF_REGISTER("g|685", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
@@ -456,7 +456,7 @@ rows: [
 ],
 companion: 'Spec entry — the CR-V Hybrid manual\'s Specifications list the washer reservoir at <b>1.6 US qt (1.5 L)</b> on U.S. models and <b>4.8 US qt (4.5 L)</b> on Canadian models, the same tank figures as the gas car. Honda prints no proprietary washer-fluid part number — any quality ready-to-use washer fluid is the fill; use a winter-rated fluid where it freezes. This entry exists so the Hybrid\'s tank size is on record on its own page. No verified specific listing yet — grey rows.'
 }
-], [4336,5517]);
+], [4342,5523]);
 RPF_REGISTER("g|730", [
 // Batch 361: Subaru Outback + Legacy 2020-25 depth — built 2026-12-08.
 {
@@ -479,7 +479,7 @@ rows: [
 ],
 companion: 'Spec entry — the Legacy\'s own book (the manual shared with the Outback) specifies <b>0W-20 synthetic</b> for BOTH engines, capacity with filter <b>4.4 US qt (4.2 L)</b> for the 2.5L and <b>4.8 US qt (4.5 L)</b> for the 2.4L Turbo. <b>Traps:</b> the WRX\'s FA24 takes 5W-30 — a different tune of the engine, not this car; and there is no six-cylinder in this generation at all. Change interval is 6,000 miles / 6 months in Subaru\'s maintenance booklet. No verified specific listing yet — grey rows.'
 }
-], [4638,4652]);
+], [4644,4658]);
 RPF_REGISTER("g|736", [
 // Batch 363: Chevrolet Traverse + GMC Acadia depth — built 2026-12-08.
 {
@@ -513,8 +513,8 @@ rows: [
 ],
 companion: '2022 GMC Savana manual GMNA-15555961 (84785080 B) Engine Oil p.179ff 5W-30, capacities p.256 4.3L 5.7 L (6.0 qt); 2024 GMC Savana manual GMNA-17498911 (85140586 B) p.180ff 5W-30, p.252 same 6.0 qt. Bracketed — 2023 book not independently read this pass; 2021 held out rather than assumed. No verified specific listing yet — grey rows.'
 }
-], [4682,4722,9954]);
-RPF_REGISTER("g|1264", [
+], [4688,4728,9960]);
+RPF_REGISTER("g|1265", [
 {
 partId: 'brake-hose', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Brake Lines and Cables — 2025 Nissan Rogue',
@@ -555,8 +555,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no hose or line number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Inspection standard carried from the live entry (owner\'s manual):</b> inspect brake lines and cables for proper installation, chafing, cracks, deterioration and leaking, and replace deteriorated or damaged parts immediately. Corner lengths, brackets, sealing washers and hard-line sections all split by position and are held by VIN. The fluid is DOT 3 only (Batch 870 entry) — a hose job is finished with a full bleed from a fresh sealed bottle. Grey rows are placeholders only.'
 }
-], [13504,13571,13644,17750]);
-RPF_REGISTER("g|1548", [
+], [13510,13577,13650,17756]);
+RPF_REGISTER("g|1549", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'Highlander', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Toyota Highlander, Both Powertrains (Lengths HELD — Not Printed In The 2026 Books)',
@@ -577,8 +577,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no wiper blade length for the 2027 car was printed in the manual pages read this run, and no Kia catalog line was verified, so no length is headlined. Measure the blades on YOUR car and match the attachment before ordering — do not borrow the prior generation\'s lengths silently. Grey rows are placeholders only.'
 }
-], [17342,17468]);
-RPF_REGISTER("g|1634", [
+], [17348,17474]);
+RPF_REGISTER("g|1635", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Chevrolet Silverado 2500HD Duramax (DEX-COOL GMW3420 50/50, 29.0 qt for 2026 — Verified in the 2026 Duramax Supplement)',
@@ -599,8 +599,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement</b>: its fluids table (p.61) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant</b>, its cooling chapter (p.52) requires the mix to meet <b>GM Standard GMW3420</b> (freeze protection to -37 degrees C, boil to 129 degrees C), and its Capacities table (p.64) prints the <b>engine cooling system at 27.5 L / 29.0 qt</b>. <b>2026 change, stated plainly:</b> this catalog\'s verified 2025 layer printed 30.1 qt (28.5 L) from the 2025 supplement — the 2026 supplement prints 29.0 qt, and the 2026 figure governs at 2026 scope. Drain and fill at 150,000 miles or six years (p.60). The separate 2.0 qt low-temperature circuit has its own entry. Grey rows.'
 }
-], [19610,19778]);
-RPF_REGISTER("g|1685", [
+], [19616,19784]);
+RPF_REGISTER("g|1686", [
 {
 partId: 'lug-nuts', make: 'Buick', model: 'Enclave', y0: 2026, y1: 2026,
 title: 'Lug Nuts / Wheel Nut Torque — 2026 Buick Enclave (140 lb ft / 190 Nm, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -621,8 +621,8 @@ rows: [
 ],
 companion: 'Torque <b>verified for 2026</b> in the genuine 2026 Canyon manual (Capacities and Specifications, p.323): <b>Wheel Nut Torque 190 Nm / 140 lb ft</b>. That figure applies to road wheels and the spare alike. The manual prints no lug nut part number, so none is headlined — confirm thread and seat by VIN / the fitted wheel before ordering a set. Grey rows.'
 }
-], [20111,20298]);
-RPF_REGISTER("g|1724", [
+], [20117,20304]);
+RPF_REGISTER("g|1725", [
 {
 partId: 'oxygen-sensor', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Oxygen Sensors — 2026 GMC Yukon — HELD (No Number Verified for 2026)',
@@ -653,8 +653,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no oxygen sensor part number for the 2025 Expedition was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual prints no sensor data — so no number is printed for any position. Upstream and downstream sensors are different parts, and bank matters: confirm by bank, position and VIN; never order by engine size alone. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 Expedition\'s only configurations as the 3.5 L 6-cyl Turbo on Regular Gasoline with the Automatic (S10) (2WD 19 combined mpg; 4WD 18 combined) — the exhaust/emissions hardware below serves that one engine family, in both its standard and High-Output forms, and no other. <b>Carried, labelled:</b> the live 2026 Expedition layer holds these same sensor numbers on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [20849,25622,25656]);
-RPF_REGISTER("g|1761", [
+], [20855,25633,25667]);
+RPF_REGISTER("g|1762", [
 {
 partId: 'tail-light-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Tail Light Assemblies — 2026 Toyota Tacoma 2.4L Turbo (LED Assembly, No Bulb in the 2026 Chart — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -786,8 +786,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no tail light assembly part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Verified context for 2025:</b> Toyota USA Newsroom\'s 2025 bZ4X release, read first-hand this run, lists <b>LED taillights and stop lights as standard equipment on every grade (XLE grade-by-grade list)</b> — rear lamps on this car are LED assemblies, not bulb holders, so never sell incandescent bulbs for it by habit from older Toyotas. Assembly numbers are held by side and VIN. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on the same verified-context basis; carried as corroboration only, never as a 2025 source — never borrow a Solterra rear lamp on platform similarity. Grey rows are placeholders only.'
 }
-], [22009,22063,22115,22152,22206,22291,22319,22376,22406,22469,22512,22634,25726]);
-RPF_REGISTER("g|1804", [
+], [22015,22069,22121,22158,22212,22297,22325,22382,22412,22475,22518,22640,25737]);
+RPF_REGISTER("g|1805", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'ABS Wheel Speed Sensors — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -828,4 +828,4 @@ rows: [
 ],
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): <b>DSC including ABS, DTC, Cornering Brake Control and Dynamic Brake Control</b> is standard on both models, networked with xDrive — every one of those systems reads wheel speed, so one sensor fault surfaces across several systems at once. <b>HELD:</b> no source read this run prints a sensor number; diagnose the corner before selling parts, and buy by corner and VIN. Grey rows.'
 }
-], [22501,22541,22581,22624]);
+], [22507,22547,22587,22630]);

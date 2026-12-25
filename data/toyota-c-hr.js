@@ -318,4 +318,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no blade lengths are printed — the manuals read cover wiper/washer operation (OM10569U windshield p.205, rear p.211) without a size table, and Toyota FMPC wiper chart row for this car was not re-read this pass, so secondary size guides are not promoted to fact. Measure driver, passenger and rear blades on the car and match the connector by photo; the rear is a dedicated short blade. Grey rows are placeholders only.'
 }
-], [82,83,84,85,86,137,165,9081,9082,9083,9084,9085,9086,9087,9088,9089,9090,9091,9092,9093,9094,9095,9096,9097,9098,9099,9100]);
+], [82,83,84,85,86,137,165,9087,9088,9089,9090,9091,9092,9093,9094,9095,9096,9097,9098,9099,9100,9101,9102,9103,9104,9105,9106]);

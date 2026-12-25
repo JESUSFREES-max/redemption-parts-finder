@@ -561,6 +561,60 @@ rows: [
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted; its size/number was not verified in this build - the O-ring size is measured on the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
+partId: 'magnetic-oil-drain-plug', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Magnetic Oil Drain Plug — 2024–2026 Lexus TX 350 (2.4L T24A-FTS Turbo)',
+oemBrand: 'Lexus', oemPart: '90341-A0007',
+rows: [
+{ brand: 'Votex', part: 'DP006 (M12x1.25, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07YVKL6DQ?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03 (M12x1.25, stainless, magnetic)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M12 x 1.25 — verified for BOTH candidate factory plugs. The dealer catalog lists two plugs for this car: <b>90341-A0007</b> (US-built) and 90341-12012 (Japan-built). The TX is US-built (Toyota Motor Manufacturing Indiana), which points to 90341-A0007, but the catalog text does not tie either number to the 2.4L by name — so A0007 is carried as <b>probable</b>, and the thread is the same either way. Gold Plug AP-03 lists both numbers in its OEM equivalents, and Votex names its DP006 for the 2024–2026 TX 350 2.4L directly. Torque 30 ft-lb (41 Nm) — secondary service-data value.',
+companion: 'The magnetic upgrade for this engine oil drain plug — stainless body, strong magnet, fresh gasket at every change. The magnet catches the fine ferrous wear metal the filter passes; what it collects is a wear trend you can read at every oil change. Because the thread is verified for both candidate OE plugs, the magnetic plugs above fit regardless of which side of the catalog split your car is on.'
+},
+{
+partId: 'dipstick', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Engine Oil Dipstick — 2024–2026 Lexus TX 350 (2.4L T24A-FTS Turbo)',
+oemBrand: 'Lexus', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> this car has an engine oil dipstick (the owner manual covers it) and its dipstick tube is verified as 11452-F0050 — but the stick own number was not verified on a TX-specific catalog line in this build. The same T24A-FTS engine in the Grand Highlander / Crown / Highlander takes 15301-F0010, which is a candidate only until a TX line or VIN lookup confirms it. Confirm by VIN before ordering.'
+},
+{
+partId: 'transmission-dipstick', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Transmission Dipstick — 2024–2026 Lexus TX 350 (8-Speed Automatic)',
+oemBrand: 'Lexus', oemPart: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The UA81F 8-speed in this car has <b>no transmission dipstick</b> — level is set at the overflow plug at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Magnetic Transmission Drain Plug (UA81F 8-Speed) — 2024–2026 Lexus TX 350',
+oemBrand: 'Lexus', oemPart: 'Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Transmission Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Transmission Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the UA81F has drain and fill plugs, but their numbers and threads were not verified for the TX in a primary Lexus source in this build — the GF1A transfer-case family pattern from other Toyota models is a lead, not a TX verification, and it is not printed. No magnetic plug is matched yet. Confirm by VIN before ordering.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Magnetic Differential Drain Plug (Transfer Case + Rear Differential) — 2024–2026 Lexus TX 350 AWD',
+oemBrand: 'Lexus', oemPart: 'Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Lexus', part: 'Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus', part: 'Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the AWD transfer case and rear differential have drain and fill plugs, but none of their numbers or threads were verified for the TX in a primary Lexus source in this build, so nothing prints and no magnetic plug is matched yet. Confirm by VIN before ordering.'
+},
+{
 partId: 'oil-drain-plug', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Oil Drain Plug & Washer - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
 oemBrand: 'Lexus', oemPart: 'Oil Drain Plug & Washer - number HELD',
@@ -3282,4 +3336,4 @@ rows: [
 ],
 companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: a cover for this car is custom-fit by body form (the TX is a long 3-row SUV) - a universal cover sized for this body class is the honest fit claim, and a cover goes only on a clean car or it scratches the paint it protects. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [87,5621,5622,5623,5624,5625,5626,5627,5628,5629,5630,5631,5632,5633,5634,5635,5636,5637,5638,5639,5640,28406,28407,28408,28409,28410,28411,28412,28413,28414,28415,28416,28417,28418,28419,28420,28421,28422,28423,28424,28425,28426,28427,28428,28429,28430,28431,28432,28433,28434,28435,28436,28437,28438,28439,28440,28441,28442,28443,28444,28445,28446,28447,28448,28449,28450,28451,28452,28453,28454,28455,28456,28457,28458,28459,28460,28461,28462,28463,28464,28465,28466,28467,28468,28469,28470,28471,28472,28473,28474,28475,28476,28477,28478,28479,28480,28481,28482,28483,28484,28485,28486,28487,28488,28489,28490,28491,28492,28493,28494,28495,28496,28497,28498,28499,28500,28501,28502,28503,28504,28505,28506,28507,28508,28509,28510,28511,28512,28513,28514,28515,28516,28517,28518,28519,28520,28521,28522,28523,28524,28525,28526,28527,28528,28529,28530,28531,28532,28533,28534,28535,28536,28537,28538,28539,28540,28541,28542,28543,28544,28545,28546,28547,28548,28549,28550,28551,28552,28553,28554,28555,28556,28557,28558,28559,28560,28561,28562,28563,28564,28565,28566,28567,28568,28569,28570,28571,28572,28573,28574,28575,28576,28577,28578,28579,28580,28581,28582,28583,28584,28585,28586,28587,28588,28589,28590,28591,28592,28593,28594,28595,28596,28597,28598,28599,28600,28601,28602,28603,28604,28605,28606,28607,28608,32292,32293,32294,32295,32296,32297,32298,32299,32300,32301,32302,32303,32304,32305,32306,32307,32308,32309,32310,32311,32312,32313,32314,32315,32316,32317,32318,32319,32320,32321,32322,32323,32324,32325,32326,32327,32328,32329,32330,32331,32332,32333,32334,32335,32336,32337,32338,32339,32340,32341,32342,32343,32344,32345,32346,32347,32348,32349,32350,32351,32352,32353,32354,32355,32356,32357,32358,32359,32360,32361,32362,32363,32364,32365,32366,32367,32368,32369,32370,32371,32372,32373,32374,32375,32376,32377,32378,32379,32380,32381,32382,32383,32384,32385,32386,32387,32388,32389,32390,32391,32392,32393]);
+], [87,5627,5628,5629,5630,5631,5632,5633,5634,5635,5636,5637,5638,5639,5640,5641,5642,5643,5644,5645,5646,28457,28458,28459,28460,28461,28462,28463,28464,28465,28466,28467,28468,28469,28470,28471,28472,28473,28474,28475,28476,28477,28478,28479,28480,28481,28482,28483,28484,28485,28486,28487,28488,28489,28490,28491,28492,28493,28494,28495,28496,28497,28498,28499,28500,28501,28502,28503,28504,28505,28506,28507,28508,28509,28510,28511,28512,28513,28514,28515,28516,28517,28518,28519,28520,28521,28522,28523,28524,28525,28526,28527,28528,28529,28530,28531,28532,28533,28534,28535,28536,28537,28538,28539,28540,28541,28542,28543,28544,28545,28546,28547,28548,28549,28550,28551,28552,28553,28554,28555,28556,28557,28558,28559,28560,28561,28562,28563,28564,28565,28566,28567,28568,28569,28570,28571,28572,28573,28574,28575,28576,28577,28578,28579,28580,28581,28582,28583,28584,28585,28586,28587,28588,28589,28590,28591,28592,28593,28594,28595,28596,28597,28598,28599,28600,28601,28602,28603,28604,28605,28606,28607,28608,28609,28610,28611,28612,28613,28614,28615,28616,28617,28618,28619,28620,28621,28622,28623,28624,28625,28626,28627,28628,28629,28630,28631,28632,28633,28634,28635,28636,28637,28638,28639,28640,28641,28642,28643,28644,28645,28646,28647,28648,28649,28650,28651,28652,28653,28654,28655,28656,28657,28658,28659,28660,28661,28662,28663,28664,32358,32359,32360,32361,32362,32363,32364,32365,32366,32367,32368,32369,32370,32371,32372,32373,32374,32375,32376,32377,32378,32379,32380,32381,32382,32383,32384,32385,32386,32387,32388,32389,32390,32391,32392,32393,32394,32395,32396,32397,32398,32399,32400,32401,32402,32403,32404,32405,32406,32407,32408,32409,32410,32411,32412,32413,32414,32415,32416,32417,32418,32419,32420,32421,32422,32423,32424,32425,32426,32427,32428,32429,32430,32431,32432,32433,32434,32435,32436,32437,32438,32439,32440,32441,32442,32443,32444,32445,32446,32447,32448,32449,32450,32451,32452,32453,32454,32455,32456,32457,32458,32459]);

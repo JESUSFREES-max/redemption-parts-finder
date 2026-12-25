@@ -113,7 +113,7 @@ url: 'https://www.amazon.com/dp/B00ESTFM8Y?tag=redemptionm06-20' },
 ],
 companion: '<b>Carried, stated plainly:</b> Nissan <b>15208-9E01A</b> (superseding 15208-9E000), carried from this catalog\'s live 2022-2025 Frontier entry, where WIX application data names its 57356 for this exact truck and engine and maker fit lists name the Frontier 3.8L for this filter — the 2026 book read this run prints no filter number (it directs using a Genuine NISSAN oil filter and prints the 11-15 ft-lb filter torque, see the drain-plug entry), so the number is labelled carried for 2026, confirm by VIN. <b>Traps:</b> the smaller car filter 15208-65F0E does NOT fit this truck despite generic listings lumping the Frontier in, and 15208-65F1A/65F1B are not substitutes (Nissan bulletin NPSB/24-808). Changed with the oil (0W-20 SP, 5-1/4 qt with filter — own entry). Grey rows.'
 }
-], [282,621,883,2696,18833]);
+], [282,621,883,2702,18839]);
 RPF_REGISTER("g|316", [
 {
 partId: 'wiper-blades', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2024, y1: 2026,
@@ -157,8 +157,8 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'Front pair — <b>driver 24 in, passenger 20 in</b>. Bosch application data (ICON fitment tables) names the Enclave 2018–2026 for the <b>ICON 24A</b> driver blade and <b>ICON 20A</b> passenger blade, so the sizes carry into this generation unchanged. The owner manual prints no blade sizes (it refers you to the dealer). No verified ICON listing exists in this catalog yet — grey rows.'
 }
-], [1801,1806,1811]);
-RPF_REGISTER("g|937", [
+], [1807,1812,1817]);
+RPF_REGISTER("g|938", [
 {
 partId: 'spare-tire', make: 'Cadillac', model: 'XT6', y0: 2020, y1: 2024,
 title: 'Compact Spare Tire — 2020–2024 Cadillac XT6 If Equipped (60 psi; Size Held)',
@@ -179,8 +179,8 @@ rows: [
 ],
 companion: 'Disclosure: the equipment split and pressure are carried from this catalog live 2019-2024 XT4 spare entry — the car may come with jack and spare OR with the sealant and compressor kit; the manuals recorded there give the compact spare at <b>420 kPa (60 psi)</b>, temporary use only, one at a time, no TPMS sensor, do not include in rotation. The 2025 spare pages were not independently extracted this run. <b>Size HELD, as in the live entry:</b> owner books read do not print the spare size, and dealer order-guide reproductions were not GM-primary verified — check what is under the load floor of the actual car before ordering anything. Grey rows are placeholders only.'
 }
-], [10121,16203]);
-RPF_REGISTER("g|978", [
+], [10127,16209]);
+RPF_REGISTER("g|979", [
 {
 partId: 'coolant-reservoir', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
 title: 'Coolant Reservoir — 2024–2025 Tesla Cybertruck (Do Not Open Casually; Lifetime Coolant)',
@@ -201,8 +201,8 @@ rows: [
 ],
 companion: 'Held honestly: no Tesla catalog line pinning a reservoir or cap number to the 2025 Model Y was verified this run. <b>Verified owner-book context (2025 Model Y Owner\'s Manual, read first-hand):</b> battery coolant <b>does not need to be replaced for the life of the vehicle under most circumstances</b>, levels should only be checked by Tesla or a professional shop, and <b>any damage caused by opening the battery coolant reservoir is excluded from the warranty</b> — do not remove the filler cap and do not add fluid; a low-level touchscreen warning means stop and contact Tesla. The coolant spec itself (G-48 vs Texas-built HTF-LS) is in the coolant-antifreeze entry and governs here. Grey rows.'
 }
-], [11088,25482]);
-RPF_REGISTER("g|1007", [
+], [11094,25493]);
+RPF_REGISTER("g|1008", [
 {
 partId: 'turbocharger', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Turbocharger — 2025 Honda Civic Si (Oil Lubricated/Cooled, Over 100,000 rpm; Number HELD)',
@@ -343,8 +343,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a turbocharger IS fitted on the 1.5L forms only in this range; the 2.4L and the 2.0L hybrid have no turbocharger; no turbo number was verified in this build, so none is printed - a turbo is condemned on proven shaft-play, boost or oil-evidence at that turbo, never on an underboost code alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11476,12132,25514,25851,28422,28826,29781,30194,30427,30607,30807,31096,31361,31582]);
-RPF_REGISTER("g|1156", [
+], [11482,12138,25525,25862,28473,28882,29842,30255,30488,30668,30868,31157,31422,31643]);
+RPF_REGISTER("g|1157", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Cadillac CT5 3.0L LGY (91+ Premium REQUIRED)',
@@ -385,8 +385,8 @@ rows: [
 ],
 companion: 'Manual pp.279-280: LF4 shares L3B requirement — <b>91+ premium required</b>, no regular fallback, no E85/over 15% ethanol. Track octane not in pages read, HELD not borrowed. Grey rows.'
 }
-], [12439,12440,12589,12590]);
-RPF_REGISTER("g|1218", [
+], [12445,12446,12595,12596]);
+RPF_REGISTER("g|1219", [
 {
 partId: 'hybrid-battery-pack', make: 'Toyota', model: '4Runner', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Hybrid Battery Pack — 2025 Toyota 4Runner i-FORCE MAX (288 V NiMH)',
@@ -417,8 +417,8 @@ rows: [
 ],
 companion: '<b>Verified in part, carried in part:</b> that the 2026 car stores energy in a <b>sealed nickel-metal hydride (NiMH) traction battery</b> is verified for 2026 in Toyota\'s 2026 Sienna specification material read this run — there is no lithium version and no plug. <b>Carried in-field:</b> the module figures — <b>7.2 V per module, 6.5 Ah (3HR), 40 modules, 288 V nominal</b> — are carried from the 2025 book (p.689) on the unchanged hybrid system; the 2026 book\'s hybrid battery section sits at the same place in its specifications (contents read this run) but its table was not read line by line this run. Pack and module part numbers are not printed — HELD by VIN. High-voltage work is qualified-workshop work. Grey rows.'
 }
-], [13126,14972,18995]);
-RPF_REGISTER("g|1370", [
+], [13132,14978,19001]);
+RPF_REGISTER("g|1371", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'Maverick', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Ford Maverick 2.5L Hybrid (SP-530-X, Set of 4)',
@@ -449,8 +449,8 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Motorcraft <b>SP-530-X</b> and the gap <b>1.25-1.35 mm (0.049-0.053 in)</b> are carried from this catalog\'s live 2025 Maverick hybrid entry (2025 manual pp.369-370) and labelled carried for 2026, confirm by VIN. The hybrid gap is roughly DOUBLE the EcoBoost gap — never gap hybrid plugs to the EcoBoost figure, or the reverse. Job quantity is a <b>set of 4</b>. Grey rows.'
 }
-], [14409,14719,18252]);
-RPF_REGISTER("g|1436", [
+], [14415,14725,18258]);
+RPF_REGISTER("g|1437", [
 {
 partId: 'ev-system-coolant', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Traction Battery Coolant — 2025 Volvo XC90 T8 Plug-in Hybrid (Separate Container, Workshop Only — Fluid HELD)',
@@ -471,8 +471,8 @@ rows: [
 ],
 companion: '2025 XC60 Plug-in Hybrid User Manual, printed p.369, read first-hand this run: <b>there is a separate container in the engine compartment for the traction battery cooling system, and refilling the traction battery cooling fluid should only be done by authorised technicians</b>; section 13.6.1.2 describes the system actively regulating battery temperature while parked, charging or driving. <b>Held honestly:</b> the book prints no fluid type or capacity for this circuit, so neither is guessed and it is NOT assumed to be the engine coolant — workshop service only. T8 cars only; the mild cars have no such circuit. Grey rows are placeholders only.'
 }
-], [15362,15543]);
-RPF_REGISTER("g|1730", [
+], [15368,15549]);
+RPF_REGISTER("g|1731", [
 {
 partId: 'oxygen-sensor', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Oxygen Sensors — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -493,8 +493,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no sensor number for any position on the 2026 Expedition was verified this run. Upstream air-fuel and downstream oxygen sensors are different parts — order by bank and position, confirmed by VIN. Grey rows are placeholders only.'
 }
-], [20883,20922]);
-RPF_REGISTER("g|1773", [
+], [20889,20928]);
+RPF_REGISTER("g|1774", [
 {
 partId: 'brake-booster', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Booster — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -515,8 +515,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a booster type or number. Brake actuation on this dual-motor EV is integrated with the regenerative/ABS system — never substitute a vacuum booster from a gas Cadillac. HELD by VIN. Grey rows.'
 }
-], [22048,22323]);
-RPF_REGISTER("g|1924", [
+], [22054,22329]);
+RPF_REGISTER("g|1930", [
 {
 partId: 'fuel-injector', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Fuel Injector — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -537,8 +537,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
-], [25781,25799]);
-RPF_REGISTER("g|1987", [
+], [25792,25810]);
+RPF_REGISTER("g|1996", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -599,8 +599,40 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> radiator hose joints on this car seal by the hose and clamp on the neck, with O-ring seals only at specific quick-connect joints that split by engine and position; no seal number was verified in a primary Honda catalog in this build. A seep at a hose neck is checked for a cracked neck and a tired clamp before a seal is assumed. (2017-2022 Honda CR-V, 5th generation - 2.4L K24W9 on 2017-2019 LX, 1.5L turbo on other trims and all 2020-2022 gas cars; the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26125,26385,29823,30853,31201,31982]);
-RPF_REGISTER("g|2045", [
+], [26146,26411,29884,30914,31262,32048]);
+RPF_REGISTER("g|2017", [
+{
+partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Dipstick — 2016 Honda CR-V (2.4L K24W9)',
+oemBrand: 'Honda', oemPart: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
+},
+{
+partId: 'transmission-dipstick', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
+title: 'Transmission Dipstick — 2013–2017 Honda Accord (2.4L K24W)',
+oemBrand: 'Honda', oemPart: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
+},
+{
+partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Transmission Dipstick — 2017–2022 Honda CR-V (1.5L L15)',
+oemBrand: 'Honda', oemPart: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
+}
+], [26384,27199,31662]);
+RPF_REGISTER("g|2058", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -671,8 +703,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a high-voltage hybrid traction battery pack of the hybrid-car form is NOT fitted in this range; eTorque forms carry a small 48V battery module for the belt starter-generator system only - no number for either was verified in this build, so none is printed. The system fitted to the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26661,29182,29373,29732,30157,30378,30772]);
-RPF_REGISTER("g|2139", [
+], [26692,29243,29434,29793,30218,30439,30833]);
+RPF_REGISTER("g|2153", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -753,8 +785,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the liftgate splits by manual vs power gate fitment and by glass/camera build; power-gate faults are the struts/actuator, the latch and the hinge wiring proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2014). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31674,32020,32128,32230,32332,32434,32536,32740]);
-RPF_REGISTER("g|2202", [
+], [31740,32086,32194,32296,32398,32500,32602,32806]);
+RPF_REGISTER("g|2216", [
 {
 partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Parking Brake Cable - 2010-2015 Toyota Prius (HELD)',
@@ -855,4 +887,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> parking brake cables split by section (front, intermediate, rear left/right); a stretched or seized cable is proven at the pedal and at the rear brakes before cables are ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31875,31987,32093,32195,32399,32603,32705,32807,32909,33013]);
+], [31941,32053,32159,32261,32465,32669,32771,32873,32975,33079]);

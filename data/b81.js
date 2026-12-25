@@ -97,7 +97,7 @@ rows: [
 ],
 companion: 'Behind the glove box — <b>Motorcraft FP-79</b> (Ford FL3Z-19N619-A), the number in the 2018, 2019 (first printing), 2020 and 2021 Navigator manual tables. Maker crosses cover the whole 2018–2024 run: <b>WIX WP10266</b> (WIX application data names "Lincoln Navigator (2018–2026)"), <b>FRAM CF12150</b>. <b>Split:</b> 2022–2024 trucks take FP-92 — see that entry; Ford presents this as a year split, not a proven supersession, so both numbers stay listed with their years.'
 }
-], [47,295,303,904,910,1004,1172,1658]);
+], [47,295,303,904,910,1004,1178,1664]);
 RPF_REGISTER("g|62", [
 {
 partId: 'engine-air-filter', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2020,
@@ -167,7 +167,7 @@ rows: [
 ],
 companion: 'Panel filter — Kia <b>28113-A9100</b>, <b>carried</b> from the verified 2020–2025 Telluride layer: verified for the Telluride by name in maker application data (checked separately from its Hyundai Palisade twin — same number, confirmed twice; the twin\'s figure was never used as this car\'s verification). No 2026-specific catalog line was read this run. <b>Warning:</b> 28113-A9200 is a different-dimension filter. Carried from the verified 2020–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [160,198,453,456,21086]);
+], [160,198,453,456,21092]);
 RPF_REGISTER("g|77", [
 {
 partId: 'oil-filter', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
@@ -346,7 +346,7 @@ url: 'https://www.amazon.com/dp/B0BQX1RDFK?tag=redemptionm06-20' },
 ],
 companion: '<b>Carried, stated plainly:</b> spin-on filter <b>15208AA21A</b> (superseding 15208AA15A / 15208AA160 / 15208AA20A), carried from this catalog\'s live 2019–2025 / 2023–2025 Ascent entries — labelled carried for 2026, confirm by VIN. Change the crush washer <b>803916010</b> with the filter. <b>Warning:</b> 15208AA170 is the WRX/BRZ filter — NOT this car\'s filter despite \'turbo\' listings; the FRAM 7317 family runs a bypass well under Subaru\'s ~23 psi spec in the live entry\'s caution, so no FRAM number is headlined. Grey rows.'
 }
-], [188,434,442,460,563,651,5966,6912,8203,8578,8700,8803,17159,18154]);
+], [188,434,442,460,563,651,5972,6918,8209,8584,8706,8809,17165,18160]);
 RPF_REGISTER("g|338", [
 // Batch 211: Volvo XC60 (11) — built 2026-12-07.
 {
@@ -461,7 +461,7 @@ rows: [
 ],
 companion: 'Disclosure — CARRIED, not 2026-verified: Volvo <b>31372212 / 32140029</b> stands on this catalog\'s live 2019-2024 XC40 oil-filter entry, verified for the XC40 by name there, and carried at the 2025 scope; no Volvo primary source read this run prints a 2026 filter number, so the number is pointed at from the earlier scope and explicitly NOT re-dressed as 2026 verification — the 2026 car runs the same B420T engine family, confirm by VIN before ordering. <b>Trap (from the live entry):</b> 30788490 is the older P3-era Volvo filter and does not fit this car. Grey rows are placeholders only.'
 }
-], [2017,2055,2077,2099,2123,2458,2469,15357,15881,22721]);
+], [2023,2061,2083,2105,2129,2464,2475,15363,15887,22727]);
 RPF_REGISTER("g|565", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'e-tron GT', motor: 'Electric', y0: 2022, y1: 2025,
@@ -503,7 +503,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — the part number is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2022–2025 Audi e-tron GT entry records that Audi of America\'s MY2022 Electric Vehicles Maintenance Intervals verify the service fact for this car: \'<b>Dust and Pollen filter — Replace — Every 20,000 miles or 2 years, whichever occurs first</b>\'. There is no engine air filter on this car (no combustion engine). No Audi source behind the live layer publishes the filter\'s part number, and no filter maker\'s own catalog naming the e-tron GT was verified there, so none is printed. Grey rows are placeholders only.'
 }
-], [3385,3519,21345,24048]);
+], [3391,3525,21351,24054]);
 RPF_REGISTER("g|571", [
 {
 partId: 'reduction-gear-fluid', make: 'Volvo', model: 'C40 Recharge', motor: 'Electric', y0: 2022, y1: 2024,
@@ -545,7 +545,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — no drive-unit fluid type or capacity is printed, exactly as the live 2025 layer holds them. Carried context, labelled: the live 2025 Volvo EX40 entry records what the EX40 User Manual\'s Powertrain specifications (§15.2.1) verify — the Single Motor Extended Range car is powered by one rear electric motor (synchronous permanent-magnet, model CCJDG, 185 kW / 420 Nm in the 2025 manual, the metric form of the 248 hp / 310 lb-ft Volvo Car USA prints for the US 2026 Single Motor car in engine-specs above), and Twin Motor cars add a front motor, each motor driving through its own reduction unit — and that no Volvo source retrieved there publishes a fluid type, a fill quantity, or a change interval for those units in the owner\'s literature. No 2026 primary source read this run publishes one either. There is no conventional transmission and no ATF on this car; a generic ATF or gear oil chosen by analogy is not this car\'s spec. Grey rows are placeholders only.'
 }
-], [3420,3429,3474,24027]);
+], [3426,3435,3480,24033]);
 RPF_REGISTER("g|587", [
 {
 partId: 'lug-nuts', make: 'Infiniti', model: 'QX80', y0: 2025, y1: 2025,
@@ -567,7 +567,7 @@ rows: [
 ],
 companion: 'Spec entry — the manual\'s Changing wheels and tires section (2022 and 2023 books read) prints <b>wheel nut tightening torque: 98 ft-lb (133 N·m)</b> — a single value, not a range — with the instruction to tighten with a torque wrench as soon as possible after hand-tightening, and the flat-tire section adds <b>retighten the wheel nuts after the vehicle has been driven 620 miles (1,000 km)</b>. <b>Conflict disclosed:</b> a secondary lug-torque website claims 100 ft-lb (135 N·m) for every 2023 Frontier trim — that figure contradicts the owner\'s manual in both years checked and is NOT used; 98 ft-lb is the book figure. Tighten evenly in a star sequence and never oil the studs. The lug nut\'s own Nissan part number is not published in the owner manuals, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
 }
-], [3542,7831]);
+], [3548,7837]);
 RPF_REGISTER("g|665", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2026,
@@ -602,7 +602,7 @@ rows: [
 ],
 companion: 'Spec entry — the GX manuals (2012-book wording carried through the 2018 manual, identical) specify <b>Toyota Genuine Transfer Gear Oil LF, SAE 75W</b> for the full-time 4WD transfer case, capacity <b>1.5 qt (1.4 L)</b>. <b>Held honestly:</b> the oil\'s can part number (commonly cited as 08885-02505) could not be confirmed in any Toyota primary document, so the verified spec and capacity carry this entry and no can number is printed. This is NOT the LT 75W-85 the differentials take, and NOT ATF. No verified specific listing yet — grey rows.'
 }
-], [4128,4140]);
+], [4134,4146]);
 RPF_REGISTER("g|699", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2020, y1: 2025,
@@ -644,7 +644,7 @@ rows: [
 ],
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this car — <b>carried</b> from the verified 2020–2025 Telluride layer: steering is <b>motor-driven power steering (MDPS)</b>, an electric motor, not a hydraulic pump, and no steering fluid appears in the car\'s lubricants tables (the 2026 table read this run likewise lists none). There is no steering reservoir under the hood. Heavy steering or a steering warning is an electrical/MDPS diagnosis, never a fluid top-up. Carried from the verified 2020–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [4418,5035,14005,21098]);
+], [4424,5041,14011,21104]);
 RPF_REGISTER("g|702", [
 {
 "partId": "lug-nuts",
@@ -761,7 +761,7 @@ rows: [
 ],
 companion: 'Spec entry — the nut NUMBER is held (thread and seat must be matched to YOUR wheel), but the torque is verified in the owner manual, twice over: the Specifications tire tables and the flat-tire procedure both state <b>wheel nut torque 76 ft·lbf (103 N·m, 10.5 kgf·m)</b>, and the manual directs that nuts be tightened with a torque wrench to that figure as soon as possible after a wheel change, in the illustrated star order, two or three passes. <b>Trap:</b> only use wheel nuts designed for that wheel — conical-seat aftermarket nuts on a Toyota flat-seat (mag-style) wheel, or the reverse, will not clamp correctly at any torque. No verified specific listing yet — grey rows.'
 }
-], [4465,4542,5537,5538,5539,6299,6300,7137]);
+], [4471,4548,5543,5544,5545,6305,6306,7143]);
 RPF_REGISTER("g|782", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Suburban', y0: 2015, y1: 2020,
@@ -783,7 +783,7 @@ rows: [
 ],
 companion: 'Spec entry — read directly from the 2025 Yukon/Yukon XL manual: the Recommended Fluids table (p.407) specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and the capacities table (p.411) prints the cooling-system capacities <b>by engine, not by wheelbase</b> — <b>5.3L V8: 15.6 US qt (14.8 L); 6.2L V8: 15.1 US qt (14.3 L)</b> — so the long-wheelbase XL takes the same fill as the short truck with the same engine, and the 6.2L holds about half a quart LESS than the 5.3L. Drain and fill every 150,000 mi or six years (schedule p.404). <b>Trap:</b> green conventional coolant is not interchangeable with DEX-COOL. Diesel trucks: the manual defers diesel cooling figures to the Duramax supplement — none is claimed here. No verified specific listing yet — grey rows.'
 }
-], [5488,6432]);
+], [5494,6438]);
 RPF_REGISTER("g|785", [
 {
 partId: 'rear-brake-pads', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
@@ -815,7 +815,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Ford <b>SZ6Z-2200-A</b> rear pad kit with clips, carried from this catalog\'s live rear-brake-pads entry scoped 2021-2025 (a TSB service kit, verified there) and labelled carried for 2026 — no 2026 Ford line extending or superseding the kit was read this run, so confirm by VIN before ordering. Complete <b>axle set</b>. The rear calipers work with the <b>electric parking brake</b> — use the Ford brake-service mode procedure, never force a piston back. Grey rows.'
 }
-], [5613,5650,18431]);
+], [5619,5656,18437]);
 RPF_REGISTER("g|795", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Tahoe', engine: '6.2L V8', y0: 2021, y1: 2024,
@@ -839,7 +839,7 @@ rows: [
 ],
 companion: 'Engine-scoped view of this catalog\'s Yukon oil-filter entries: the Yukon manuals\' Maintenance Replacement Parts tables are <b>not engine-split</b> — the same PF63 family serves the 6.2L L87 as the 5.3L, in the Yukon\'s own books (2021 GMNA 13690468; 2022 GMNA 15555988; 2023 GMNA 16417394; 2024 GMNA 17746371): <b>2021 = PF63E (GM 12690385); 2022–2024 = PF63 (GM 12707246)</b>. Scoped to 2024 honestly: the 2025 Yukon book carries no parts table in the text read, so no 2025 filter number is headlined. <b>Trap:</b> PF48/PF48E does NOT fit — GM bulletin 17-NA-157 puts this engine family on the 22 psi bypass PF63 spec, and the PF48 is a 15 psi part. No verified specific listing yet — grey rows.'
 }
-], [5886,6113]);
+], [5892,6119]);
 RPF_REGISTER("g|817", [
 {
 partId: 'lug-nuts', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2025,
@@ -881,7 +881,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2025 Yukon/Yukon XL manual\'s Capacities and Specifications table (p.411) prints <b>Wheel Nut Torque 190 N·m (140 lb-ft)</b> for this truck, read directly in the XL\'s own book — the long-wheelbase truck torques exactly like the short one, but that is verified here rather than assumed from the Yukon entry. Tighten firmly in a crisscross sequence when refitting a wheel. <b>Not claimed:</b> the manual does not print the nut thread size, and retail listings conflict on it — match the nuts on the truck before ordering replacements. No verified specific listing yet — grey rows.'
 }
-], [6118,6306,6327,6436]);
+], [6124,6312,6333,6442]);
 RPF_REGISTER("g|865", [
 {
 partId: 'lug-nuts', make: 'Subaru', model: 'Crosstrek', engine: '2.5L', y0: 2021, y1: 2023,
@@ -913,8 +913,8 @@ rows: [
 ],
 companion: 'Spec entry — the Tires table in the 2024 Impreza manual (Specifications) prints <b>wheel nut tightening torque 89 lbf·ft (120 N·m, 12 kgf·m)</b> for this car. The manual\'s footnote equates it to roughly 88–110 lbf applied at the end of the wheel nut wrench and directs you to have the torque checked at a service facility as soon as possible after tightening by hand. Tighten evenly in a star sequence. The lug nut\'s own Subaru part number is not published in the owner manuals, so none is printed — match thread, seat style and length to the nut and wheel coming off. No verified specific listing yet — grey rows.'
 }
-], [7752,8711,8813]);
-RPF_REGISTER("g|946", [
+], [7758,8717,8819]);
+RPF_REGISTER("g|947", [
 // Batch 663 entries — Cadillac CT4 depth: 23 entries, all NEW (existing Batch 181 x7: 2020-2024 PF66 oil filter, A3245C air, CF185 cabin, 2.0/2.7 plugs, coolant, brake fluid — untouched; picker labels '2.0L Turbo'/'2.7L Turbo' only, Blackwing scoped by title, no new engine label). Single years READ: 2020 x4 + 2024 x19 — see research. Not stretched.
 // VERIFIED: 2020 GM CT4 manual GMNA 13183937 / 84186799 A pp.313-319 + 2024 GM manual GMNA 17287300 / 85525037 B (GM contentdelivery PDF) pp.12,182-185,275,294-297,309-321,329-332,342-347,369-377. KEY TRAPS: 8-speed DEXRON-HP vs 10-speed DEXRON ULV vs Blackwing manual DEXRON III; LSY 0W-20/91-recommended vs L3B+LF4 5W-30/91-required; M12 100 lb-ft vs Blackwing M14 140; CR2450 not CR2032; PF63/A3235C x2/41-147 Blackwing vs PF66/A3245C fours; high-speed tire pressures are NOT placard pressures; LSY VIN K (2020) vs 4 (2024).
 // CORRECTION FLAG (not duplicated here): 2020 manual p.313 prints DOT 3 brake fluid, contradicting existing 'DOT 4 2020-2024 all years' entry (2024 book pp.309/369 is DOT 4). Existing entry needs year-split fix by integrator.
@@ -940,8 +940,8 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 GMC Savana owner manual (GMNA-18528035) Recommended Fluids table (p.244): a single Automatic Transmission line, <b>DEXRON-HP Automatic Transmission Fluid</b> — the same position as this catalog live 2024 Savana entry, now confirmed for 2025 itself. Both 2025 engines pair with an 8-speed automatic (MTH behind the V6, N8X behind the V8, per the GM Authority 2025 table). <b>Flag:</b> two secondary spec grids pair the 6.6L with a 6-speed — treated as stale copy against GMC own fluids table and the 8-speed evidence, and flagged here rather than followed; do not pour DEXRON-VI into a 2025 van on that copy. <b>Capacity HELD</b> — no drain or total capacity is printed in the 2025 capacities table; set the level by the service procedure. Grey rows.'
 }
-], [10701,16274]);
-RPF_REGISTER("g|948", [
+], [10707,16280]);
+RPF_REGISTER("g|949", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Equinox EV', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Remote Key Battery — 2025 Chevrolet Equinox EV (CR2450 Lithium, Not CR2032)',
@@ -992,8 +992,8 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b>: the genuine 2026 Terrain manual\'s Remote Key battery procedure (Keys section, read first-hand this run) states: <b>insert the new battery with the positive side facing up; replace with a CR2450 Lithium or equivalent battery</b>. <b>Trap:</b> the CR2032 habit from other GM fobs does not apply — this fob takes the larger CR2450. Confirm against the cell that comes out of YOUR fob. No programming is needed after the swap. Grey rows.'
 }
-], [10751,19020,19108,20279,20474]);
-RPF_REGISTER("g|1024", [
+], [10757,19026,19114,20285,20480]);
+RPF_REGISTER("g|1025", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
 title: 'Brake Fluid — 2025 Lexus IS 500 (DOT 3 or DOT 4; Pad and Parking Limit 1 mm)',
@@ -1014,8 +1014,8 @@ rows: [
 ],
 companion: 'Manual p.445: <b>SAE J1703 or FMVSS No.116 DOT 3, SAE J1704 or FMVSS No.116 DOT 4</b>; pad wear limit <b>1.0 mm</b>, parking lining 1.0 mm, pedal free play 1.0-6.0 mm, clearance 5.2 in. minimum at 500 N. Disclosed tension: the DIY list p.346 names DOT 3 and <b>DOT 4 (Convertible)</b> — match body style and reservoir cap before a flush. Newly opened fluid only; never DOT 5 silicone. Pad/rotor/caliper hardware and packages HELD. Grey rows.'
 }
-], [11611,11849]);
-RPF_REGISTER("g|1036", [
+], [11617,11855]);
+RPF_REGISTER("g|1037", [
 {
 partId: 'fuel', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Fuel — 2024 Ford F-350 (6.8L Flex E85, 7.3L E15 Max, Diesel ULSD B20 Max)',
@@ -1036,8 +1036,8 @@ rows: [
 ],
 companion: 'Manual Fuel Quality pp.209-213, engine-stated: <b>6.8L flex-fuel 87 minimum or up to 85% ethanol E85</b> (yellow identifiers); <b>7.3L 87 minimum, NO more than 15% ethanol, no E85</b> — the big gas trap. 91+ recommended best performance/towing both. Diesel: <b>ultra-low sulfur 1-D/2-D, 15 ppm max, up to B20</b> ASTM D975/D7467; DEF complete vehicle 7.5 gal WSS-M99C130-A PM-27-GAL/JUG. No methanol/MMT, no alcohol diesel additives. Grey rows.'
 }
-], [11700,11748]);
-RPF_REGISTER("g|1200", [
+], [11706,11754]);
+RPF_REGISTER("g|1201", [
 {
 partId: 'complete-transmission', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Buick Enclave (Automatic; Speed Count Not Printed)',
@@ -1130,8 +1130,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Cadillac Pressroom 2026 Escalade specifications print the <b>Hydra-Matic 10-speed automatic</b> with final drive ratio <b>3.23</b> for the 6.2L (the V pressroom page prints the same 10-speed for the LT4). The 2026 owner manual itself says automatic and prints no speed count — the count here rests on Pressroom, stated openly. No dipstick; dealer check/change procedure. Assembly by VIN; L87/LT4 and 2WD/4WD interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12964,13124,13296,13327,13421,14025,14304,18909,19404]);
-RPF_REGISTER("g|1213", [
+], [12970,13130,13302,13333,13427,14031,14310,18915,19410]);
+RPF_REGISTER("g|1214", [
 {
 partId: 'fuel', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Nissan Frontier (87 AKI Regular, Max 15% Ethanol)',
@@ -1152,8 +1152,8 @@ rows: [
 ],
 companion: 'Manual pp.518-520: <b>87 AKI (91 RON) regular; do NOT use E-15 or E-85</b> — no more than 10% oxygenate (MTBE to 15%), methanol max 5%, no MMT/leaded, aftermarket additives not recommended. Stricter than many 15%-ethanol cars. Grey rows.'
 }
-], [13089,13255]);
-RPF_REGISTER("g|1430", [
+], [13095,13261]);
+RPF_REGISTER("g|1431", [
 {
 partId: 'spare-tire', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Toyota Grand Highlander (Compact T165/90D18 107M, 60 psi)',
@@ -1174,8 +1174,8 @@ rows: [
 ],
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.577, read first-hand: the hybrid book\'s tire table lists the <b>compact spare T165/90D18 107M at 60 psi (420 kPa)</b> on an 18 x 4T wheel alongside the 255/65R18 fitment; the gas book (printed p.526) lists the same spare for both its 18-inch and 20-inch fitments. The live 2025 Hybrid MAX tire entry carries the road tires and stands unchanged — this entry adds the spare scope it does not carry. Grey rows.'
 }
-], [15259,15279]);
-RPF_REGISTER("g|1461", [
+], [15265,15285]);
+RPF_REGISTER("g|1462", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 BMW X7 (Activated-Charcoal Set of 2, BMW 64115A1BDB6)',
@@ -1196,8 +1196,8 @@ rows: [
 ],
 companion: 'Cabin microfilter SET of TWO activated-charcoal cartridges — BMW <b>64115A1BDB6</b> (maker cross MANN CUK 23 014-2, verified in the live entry). Disclosure: the number stands on this catalog\'s earlier X6-BY-NAME verification (live 2020-2024 cabin entry: febi and MANN data name the X6 G06 for this set, and BMW ETK fitment runs a single row <b>X6 40iX (B58C/B58N) 2019-2028</b> under this set — spanning the 2025 car on its face — and the live X6 M60i entry carries the same set, verified with literal G06N M60iX ETK rows); the 2025 book confirms the interior filter as a service item but prints no number. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same housing — check by VIN. <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set, and 64119382886 is the X3/X4/3 Series set. Grey rows.'
 }
-], [15475,15696]);
-RPF_REGISTER("g|1463", [
+], [15481,15702]);
+RPF_REGISTER("g|1464", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 BMW X7 M60i (S68, Set of 8, BMW 12120057704)',
@@ -1228,8 +1228,8 @@ rows: [
 ],
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
-], [15477,15698,25014]);
-RPF_REGISTER("g|1575", [
+], [15483,15704,25020]);
+RPF_REGISTER("g|1576", [
 {
 partId: 'fuel-filter', make: 'Toyota', model: 'Grand Highlander', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Toyota Grand Highlander (Number HELD — No Primary Source Read This Run)',
@@ -1482,8 +1482,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the fuel filter on this range is integrated in the in-tank fuel pump module rather than a separate inline canister, so it is serviced with the module, not as a routine standalone filter swap. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [18318,26158,26802,27034,27251,27460,27683,27894,28119,28320,28510,28677,28912,29110,29320,29536,29663,29865,30066,30287,30691,31103,31218,31504,31767]);
-RPF_REGISTER("g|2111", [
+], [18324,26179,26838,27070,27292,27501,27729,27940,28165,28371,28566,28733,28968,29171,29381,29597,29724,29926,30127,30348,30752,31164,31279,31565,31833]);
+RPF_REGISTER("g|2125", [
 {
 partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear View Camera - 2017-2022 Honda CR-V (HELD)',
@@ -1594,8 +1594,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the rear camera was fitted only on navigation-equipped trims; a dark or flickering image is the camera, its harness at the trunk hinge and the head unit proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31644,31881,31993,32099,32201,32302,32404,32507,32609,32711,32813]);
-RPF_REGISTER("g|2180", [
+], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879]);
+RPF_REGISTER("g|2194", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Antenna Mast - 2017-2022 Honda CR-V (HELD)',
@@ -1715,5 +1715,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the antenna mast is the fender-mounted fixed mast form; poor reception is the mast, the cable and the radio ground proven in that order before a mast is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Antenna Mast - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> antennas split by fixed-mast vs power form and by fender vs glass form across the years; poor reception is the mast, the cable and the ground proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31716,31959,32068,32170,32272,32371,32476,32578,32680,32782,32881,32987]);
+], [31782,32025,32134,32236,32338,32437,32542,32644,32746,32848,32947,33053,33155]);

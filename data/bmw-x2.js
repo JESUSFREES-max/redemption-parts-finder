@@ -45,4 +45,4 @@ rows: [
 ],
 companion: 'Set of 4 — BMW <b>12120040551</b> is the plug specified for the X2 xDrive28i by name in its service-schedule data (2018 car, B46 engine), and its paired number <b>12120041666</b> is published alongside it (no BMW source confirming the supersession direction was found): DENSO\'s own manufacturer-number cross list ties 12120041666 directly to NGK <b>SILZKGR8B8S</b> (stock <b>94201</b>). <b>Gap — sources conflict, disclosed:</b> cross data gives 0.8 mm while NGK-derived figures give about 0.75–0.76 mm; buy the plug pre-gapped and do not re-gap it on either figure. <b>Traps:</b> BMW 12122455258 / NGK 96206 is the later B58TU plug and does NOT fit; NGK 97506 is the older N20-era plug.'
 }
-], [1343,1344,1345,1346]);
+], [1349,1350,1351,1352]);

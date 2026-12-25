@@ -51,4 +51,4 @@ rows: [
 ],
 companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE A 35 AMG BY NAME: NGK\'s own catalogue assigns this plug to the <b>2.0 A35 AMG M260.920</b>, and NGK 97566 fitment data lists BOTH the A-Class (W177) AMG A 35 4-matic (177.051) and the A-Class Saloon (V177) AMG A 35 4-matic (177.151, 306 hp) — so the AMG-tuned M260 takes the SAME plug as the A 220, verified for the AMG by name rather than carried over on a guess. <b>The Mercedes OE plug number is held:</b> the only M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the CLA 250 / CLA 35 / GLA / GLB / GLE entries. <b>Traps:</b> some marketplace listings claim NGK 90654 fits this car — NGK\'s own catalogue says 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug; the A 45 (M139) plug is different.'
 }
-], [1444,1445,1446,1447]);
+], [1450,1451,1452,1453]);

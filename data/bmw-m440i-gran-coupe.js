@@ -50,4 +50,4 @@ rows: [
 ],
 companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>, verified for the G26 B58TU by name (same documented chain as the M440i coupe / M340i entries). <b>Traps:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F-chassis cars — it does NOT fit this car; <b>12125A523E0 is the 2025+ plug</b> — do not use this number on a 2025+ car.'
 }
-], [1486,1487,1488,1489]);
+], [1492,1493,1494,1495]);

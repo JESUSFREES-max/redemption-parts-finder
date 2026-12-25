@@ -186,7 +186,7 @@ url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 ],
 companion: 'Spin-on filter — <b>GM 12640445 / ACDelco PF64</b>, identical in the Maintenance Replacement Parts tables of the 2014 and 2019 Impala manuals. Scoped 2014–2019 with the 2.5L itself (dropped for 2020). <b>Traps:</b> PF63/PF63E is the 3.6L V6 filter (see the existing 3.6L entry) — the two engines do not share a filter — and the 2.4L eAssist takes the PF457G cartridge, a third design. No verified specific listing yet — grey rows.'
 }
-], [182,297,299,350,351,729,759,770,774,781,800,806,4739]);
+], [182,297,299,350,351,729,759,770,774,781,800,806,4745]);
 RPF_REGISTER("g|303", [
 // Batch 177 (Volkswagen Taos 1.5L Turbo x5 — NEW picker model 'Taos' + Jeep Wagoneer (WS) 2022-2023 5.7L V8 x4 — NEW picker model 'Wagoneer'; research in batch177-research-taos.md / batch177-research-wagoneer.md: Taos numbers verified BY NAME from Volkswagen Group of America's own chart (2022 Taos 1.5L DNKA page, NHTSA TSB MC-10193927-0001) — oil filter 04E 115 561 H -> current 04E 115 561 AC (spin-on, NOT a cartridge; MANN W 712/95, MAHLE OC 977/1), oil VW 508 00 0W-20 4.5 qt; cabin 5Q0 819 669 charcoal (MANN CUK 26 009) — both scoped 2022 ONLY, the year the chart names; plugs 05E 905 602 C scoped 2024 ONLY per VW TSB 287R whose applicable-vehicles table names USA 2024 Taos (NGK ILKER7A8EGS 95929, torque 22 Nm; the cracked original plug 05E 905 626 warned, never the pick; the 1.4L plug 04E 905 601 B rejected); coolant G12evo TL-VW 744 L + brake fluid VW 501 14 from the Taos owner's manuals (2022 + 2024), scoped 2022-2024. HELD ENTIRELY: Taos engine air filter (VW chart lists two conflicting numbers, no ETKA/VIN read). Wagoneer scoped 2022-2023 ONLY — the 2024 Wagoneer dropped the 5.7L (manual lists 3.0L/6.4L only): oil filter WIX 57060 / Mopar MO-339 04892339 family (AMSOIL's 2022 Wagoneer 5.7L lookup names WIX 57060; FCA GPOP 9004509 lists 04892339 for the application; MO-349 Pentastar cartridge trap warned), oil Mopar 0W-20 MS-6395 7 qt from the WS manuals; cabin FRAM CF11671 family headline (aFe 35-10030C fitment names Wagoneer Series I/II by name; Mopar 68406048AA), coolant Mopar OAT MS.90032 68163848AB/68163849AB (WS manuals, 17 qt), brake fluid Mopar DOT 3 04318080AD (WS manual verbatim). HELD ENTIRELY: Wagoneer spark plugs (no maker catalog names the WS 5.7 — the SP143877AB/NGK 92145 candidate is Grand Cherokee WL data, NOT transferred) and Wagoneer engine-air OEM number (WIX WA11526 retailer-only). Live rows reuse ONLY verified listings already carried for these exact numbers (04E 115 561 H Amazon B00K3KTMRO, G12evo premix Amazon B0GZ4XNX32 + eBay itm/406192844454, Mopar coolant Amazon B017DP43ZC premix + B017DP433O concentrate); all other rows grey nolisting, ZERO new search links) built 2026-12-07.
 {
@@ -212,7 +212,7 @@ rows: [
 ],
 companion: 'Spin-on filter — VW <b>04E 115 561 AC</b> (current), with <b>04E 115 561 H</b> noted: both are listed in VWGoA\'s 2022 Taos Service Xpress for the same DNKA engine the 2022+ Jetta carries, and the MANN W 712/95 family cross covers AC/B/D/H/T; a PartsGeek MANN listing for the 2023 Jetta 1.5L shows OE 04E 115 561 AC. This is a supersession pair, not two different filters. <b>Caveat:</b> this rests on the Taos DNKA document plus maker data, not a Jetta-specific VWGoA document — check by VIN. No verified specific listing yet — grey rows.'
 }
-], [1665,2360]);
+], [1671,2366]);
 RPF_REGISTER("g|629", [
 {
 partId: 'rear-brake-pads', make: 'Honda', model: 'Ridgeline', engine: '3.5L', y0: 2017, y1: 2025,
@@ -240,7 +240,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'Maker-catalog entry — unlike the front, the Passport\'s REAR pad IS shared with the Pilot and Ridgeline: NiBK\'s <b>PN0646</b> verifies <b>FMSI D1724</b> (113.3 x 48.4 x 15.5 mm) for the Passport 2019–2025 and crosses Honda <b>43022-TZ5-A00 / -A01 and 43022-TG7-A00</b> to it; Bosch\'s QuietCast manual lists <b>BC1724</b> rear for the Passport (table caps at 2023 — catalog coverage). The parking brake is a <b>mechanical drum-in-hat</b>, NOT electronic — do not order 2018+ Odyssey rear pads. <b>Held:</b> the Akebono ProACT number (not inferred). No verified specific listing yet — grey rows.'
 }
-], [3852,3861]);
+], [3858,3867]);
 RPF_REGISTER("g|853", [
 {
 partId: 'power-steering-fluid', make: 'Toyota', model: 'Highlander', engine: '3.5L V6 / 2.4L Turbo / 2.5L Hybrid', y0: 2020, y1: 2024,
@@ -282,7 +282,7 @@ rows: [
 ],
 companion: 'Spec entry — this generation is <b>electric power steering</b>: there is no pump, no reservoir and no fluid to buy or top off, and no power-steering line appears in the 2023–2024 Recommended Fluids tables. A heavy or intermittent wheel is an electrical/rack diagnosis (battery voltage, EPS motor, steering gear), not a fluid level. <b>Trap:</b> do not pour ATF or power-steering fluid anywhere under this hood on a steering complaint. No verified specific listing — grey rows.'
 }
-], [7142,7417,7535,8549]);
+], [7148,7423,7541,8555]);
 RPF_REGISTER("g|902", [
 // Batch 593: Ram 1500 DT depth — built 2026-12-10.
 {
@@ -315,8 +315,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Fuel Requirements (pp.281-282) and Fluids table (p.283) state the 3.6L is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2, 0-15% ethanol</b>; <b>premium provides no benefit</b> in this engine; <b>do NOT use E-85, gasoline containing methanol, or blends over 15% ethanol</b>; TOP TIER Detergent Gasoline is recommended and MMT is not recommended. Heavy knock means a dealer visit immediately. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [9201,19068,19350]);
-RPF_REGISTER("g|1410", [
+], [9207,19074,19356]);
+RPF_REGISTER("g|1411", [
 {
 partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Kia Sorento 2.5L (Replace Every 96,000 Miles) — Number HELD From The Book',
@@ -357,8 +357,8 @@ rows: [
 ],
 companion: 'Set of 4 — the quantity the job needs. Schedule reporting of the 2027 books (read this run) puts Hybrid plug replacement at the same <b>48,000 mi</b> as the gas car. <b>Held honestly:</b> no plug number or gap for the G2.5 T-GDi HEV was verified from a Kia primary source this run, so none is printed, and the gas car\'s held status is not borrowed as a number. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
-], [15000,15001,17430,17447]);
-RPF_REGISTER("g|1432", [
+], [15006,15007,17436,17453]);
+RPF_REGISTER("g|1433", [
 {
 partId: 'washer-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Toyota Grand Highlander Hybrid (Washer Fluid Only — Capacity HELD)',
@@ -399,8 +399,8 @@ rows: [
 ],
 companion: 'Washer fluid only in the washer reservoir (under the hood, item 6 in the 2025 manual\'s engine-compartment overview) — never engine coolant additive or antifreeze. The manual covers the windshield washer system and its heated jets but prints no tank capacity for the 2025 car in the sections read this run, so the capacity stays HELD rather than borrowed from secondary web figures. Fill to the neck and check whenever the oil level is checked. Grey rows.'
 }
-], [15275,15349,15609,15762]);
-RPF_REGISTER("g|1473", [
+], [15281,15355,15615,15768]);
+RPF_REGISTER("g|1474", [
 {
 partId: 'headlight-bulb', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Headlights / Exterior Lights — 2025 BMW X7 (All LED, Book p.392 — No Replaceable Bulb)',
@@ -441,8 +441,8 @@ rows: [
 ],
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), Lights and bulbs, p.381</b> — <b>all headlights and other lights use at least LED technology</b>, and in the event of a fault the manufacturer recommends having the work performed by an authorized or qualified service partner — there is <b>no replaceable bulb</b> to order for this car. The same section covers the headlight glass: the inside can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held (see the headlight-assembly entry), order by VIN. Grey rows are placeholders only.'
 }
-], [15500,15721,16599,25116]);
-RPF_REGISTER("g|1557", [
+], [15506,15727,16605,25122]);
+RPF_REGISTER("g|1558", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Honda Pilot (Number HELD)',
@@ -463,8 +463,8 @@ rows: [
 ],
 companion: 'Held honestly: the live 2025 CX-5 entry held the TPMS sensor number and this run verified none for the 2026 car, so none is printed. One sensor per wheel; stems, seals and nuts are serviced with the sensor, and a sensor swap is finished with the car\'s relearn procedure. A light that flashes at start-up before staying on is a system/sensor fault, not low pressure. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [17720,17899]);
-RPF_REGISTER("g|1757", [
+], [17726,17905]);
+RPF_REGISTER("g|1758", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Toyota Tacoma 2.4L Turbo (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -565,8 +565,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
 }
-], [22004,22050,22088,22132,22175,22250,22294,22321,25748,25768]);
-RPF_REGISTER("g|1933", [
+], [22010,22056,22094,22138,22181,22256,22300,22327,25759,25779]);
+RPF_REGISTER("g|1939", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -767,8 +767,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness, runout or scoring evidence measured at that rotor. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25849,26114,26323,26504,26765,27050,27267,27476,27698,27910,28806,28879,29290,29603,29828,30029,30249,30654,31416,31630]);
-RPF_REGISTER("g|2155", [
+], [25860,26135,26344,26530,26801,27086,27308,27517,27744,27956,28862,28935,29351,29664,29889,30090,30310,30715,31477,31696]);
+RPF_REGISTER("g|2169", [
 // Batch1929 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -880,5 +880,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat belts split by cab form, seating position and belt colour, and the retractor and webbing are one assembly; a belt that will not retract or locks falsely is replaced as an assembly, never repaired - belts are life-safety parts. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Seat Belt Assembly - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat belts split by side and by door-mounted vs pillar-mounted form across the years; a belt that will not retract or latch is replaced as an assembly, never repaired. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31691,32043,32145,32247,32346,32451,32553,32655,32757,32856,32962]);
+], [31757,32109,32211,32313,32412,32517,32619,32721,32823,32922,33028,33130]);

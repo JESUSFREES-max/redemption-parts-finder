@@ -248,7 +248,7 @@ rows: [
 ],
 companion: 'Element behind the glove box — Toyota/Lexus <b>87139-0E040</b>, <b>carried</b> from the verified 2023–2025 RX 350 layer: FRAM application data lists the RX350 through 2023–2025 for CF12157, and Service Pro names the 2023–2025 RX350 2.4L with 87139-0E040 and WIX WP10322 (carbon) in its cross list. 87139-58010 is the alternate OE number in the same cross list. <b>Trap:</b> CF10285 / 87139-07020 is the 2010–2015 RX size. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [18,466,479,595,602,634,679,1353,1386,1411,1417,1507,1527,1624,2321,7999,8245,18569,21112]);
+], [18,466,479,595,602,634,679,1359,1392,1417,1423,1513,1533,1630,2327,8005,8251,18575,21118]);
 RPF_REGISTER("g|32", [
 {
 partId: 'spark-plugs', make: 'Jeep', model: 'Grand Cherokee', y0: 2014, y1: 2015,
@@ -358,7 +358,7 @@ url: 'https://www.amazon.com/dp/B01MTYKPJF?tag=redemptionm06-20' },
 ],
 companion: 'Cartridge fuel filter on the frame rail — ACDelco <b>TP1015</b> from the Chevrolet/GMC 3.0L Duramax diesel supplements (GMNA 13336148 for 2020 / 13811215 for 2021 / 15664254 for 2022 / 16417414 for 2023 / 17382976 for 2024): the supplements print <b>GM 23304096 for 2020–2022</b> and <b>GM 13539108 for 2023–2024</b> (the 2023–2024 books leave the ACDelco column blank; 13539108 is the current GM number for this same TP1015 cartridge — it supersedes 23304096 in GM\'s dealer catalog, and WIX\'s own lookup resolves both GM numbers to its WF10451 cross). Change it when the CHANGE FUEL FILTER message shows, or every two years, whichever comes first, and reset the fuel filter life monitor afterwards. The gas engines have no serviceable fuel filter like this — this part is diesel-only. <b>Trap: the older 6.6L spin-on TP3018 does not fit this housing.</b> No verified Amazon listing for TP1015 was found, so the store slots are shown grey.'
 }
-], [1199,1202]);
+], [1205,1208]);
 RPF_REGISTER("g|250", [
 {
 partId: 'engine-air-filter', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
@@ -390,7 +390,7 @@ rows: [
 ],
 companion: 'Panel element — BMW <b>13718580428</b>. Verified FOR THE 230i BY NAME: maker/dealer fitment data for this number lists <b>G42 2-Series, 230i Coupe 2022–2024</b> explicitly. <b>Aftermarket crosses are HELD:</b> the MAHLE LX 3985/3 / WIX WA9909 / FRAM CA12932-family candidates rest on aggregator data only — no maker catalog naming the G42 was read, so this entry is OEM-only rather than guessed (the same hold this catalog applies to the G22 430i). <b>Traps:</b> 13718580429 is the DIESEL filter and 13718635102 is the B58 M240i filter — neither fits the 230i.'
 }
-], [1222,1375,1394]);
+], [1228,1381,1400]);
 RPF_REGISTER("g|581", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'Q6 e-tron', motor: 'Electric', y0: 2025, y1: 2025,
@@ -422,7 +422,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2027 verification. Carried from the live 2025 Audi Q6 e-tron layer, where the Q6\'s own book lists exactly ONE permitted coolant additive: <b>G12evo — specification TL 774 L</b>, mixed with distilled water; warm regions min. 40% / max. 45% (freeze protection to -13 F / -25 C), cold regions min. 50% / max. 55% (to -40 F / -40 C), and the factory fill must not be changed routinely. <b>Held, as in the live layer:</b> the book publishes NO coolant capacity, so none is printed. No 2027 manual was read this run. Coolant work is authorized-dealer / qualified EV workshop work. Grey rows.'
 }
-], [3482,16412,24217]);
+], [3488,16418,24223]);
 RPF_REGISTER("g|680", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
@@ -454,7 +454,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no front rotor number is printed for this car yet, on purpose:</b> no Subaru dealer catalog page or brake-maker catalog page tying a front rotor number (or a verified diameter) to the 2019–2024 SK Forester was retrieved this pass; retailer rotor listings are not primary-verified, and previous-generation Forester rotors must not be borrowed. <b>Confirm the rotor number and diameter by VIN at a Subaru dealer and measure your old rotor before ordering.</b> No verified specific listing yet — grey rows.'
 }
-], [4312,4344,4412]);
+], [4318,4350,4418]);
 RPF_REGISTER("g|749", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Cruze', engine: '1.4L Turbo', y0: 2018, y1: 2019,
@@ -476,7 +476,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2020 manual (GMNA-13555849) is explicit: <b>\"Use SAE 0W-20 viscosity grade engine oil for the LFV 1.5L L4 turbo engine\"</b>, full synthetic meeting the <b>dexos1</b> specification, at <b>4.0 L (4.2 qt) with filter</b>. <b>Traps:</b> the 2016 1.5L car takes 5W-30 — the grade changed somewhere in between (see the held 2017–2019 entry; do not assume your mid-run car either way, check the cap); the 2.0L in this same 2020 book still takes 5W-30. Range is held to 2020, the year actually verified — the 2021–2022 books were not read this pass. No verified specific listing yet — grey rows.'
 }
-], [4803,4823]);
+], [4809,4829]);
 RPF_REGISTER("g|867", [
 {
 partId: 'washer-fluid', make: 'Mazda', model: 'Mazda3', engine: '2.5L', y0: 2021, y1: 2024,
@@ -498,8 +498,8 @@ rows: [
 ],
 companion: 'Spec entry — the manuals treat washer fluid as an owner-maintenance level check (the washer fluid tank is a pictured item in the engine-compartment layout and its level is on the Do-it-yourself inspection list) and print <b>no reservoir capacity and no Mazda part number</b>, so neither is stated as a manual figure here — fill to the mark on YOUR car\'s tank. Use a winter-rated washer fluid where temperatures freeze, keep the reservoir topped up, and never run the washers dry against a frozen windshield. No verified specific listing — grey rows.'
 }
-], [7874,8099]);
-RPF_REGISTER("g|919", [
+], [7880,8105]);
+RPF_REGISTER("g|920", [
 {
 partId: 'valve-cover-gasket', make: 'Acura', model: 'TLX', engine: '2.4L', y0: 2015, y1: 2020,
 title: 'Valve Cover Gasket Set — 2015–2020 Acura TLX 2.4L',
@@ -520,8 +520,8 @@ rows: [
 ],
 companion: 'DRiV/FEL-PRO maker line: <b>ILX 2016-2022, 2.4L L4 2356cc, qty 1</b>. DRiV form is VS 50953 R-1 (retailers shorten to R — confirm base number). 2356cc direct-injected car, not 2013-15 2354cc. No verified specific listing yet — grey rows.'
 }
-], [9504,9592]);
-RPF_REGISTER("g|938", [
+], [9510,9598]);
+RPF_REGISTER("g|939", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'GS', y0: 2013, y1: 2019,
 title: 'Key Fob Battery — 2013–2019 Lexus GS (CR2032; Card Key Is Dealer-Only)',
@@ -542,8 +542,8 @@ rows: [
 ],
 companion: '2025 ES gas Owner Manual pp.329-330, read first-hand (the hybrid book carries the same electronic key section): replace with a <b>CR2032 lithium battery</b>, same or equivalent type recommended by the manufacturer, new battery inserted with the <b>+ terminal facing up</b>; a depleted key shows reduced range and smart access faults before it dies completely. <b>Exception:</b> the optional card key battery is available <b>only at Lexus dealers</b> and the book prints no type for it — none is claimed. Grey rows.'
 }
-], [10149,14874]);
-RPF_REGISTER("g|984", [
+], [10155,14880]);
+RPF_REGISTER("g|985", [
 {
 partId: 'spare-tire', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Dodge Charger Daytona (Service Kit Instead Where Equipped; Size Held)',
@@ -574,8 +574,8 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Durango in this catalog\'s Batch 717 from the 2025 manual 25_WD_OM_EN_E2, same WD generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book: cable winch under the rear if equipped, jack-wrench extension only (power tools can damage the winch), SRT run-flat note. Whether a given 2026 car carries a spare NEEDS CONFIRMATION on the car. Size/wheel/winch numbers HELD. Grey rows.'
 }
-], [11225,11998,21996]);
-RPF_REGISTER("g|1080", [
+], [11231,12004,22002]);
+RPF_REGISTER("g|1081", [
 {
 partId: 'transmission-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Automatic Transmission Fluid — 2025 Ford F-150 (p.268; Fluid/Capacity HELD)',
@@ -606,8 +606,8 @@ rows: [
 ],
 companion: 'Ford 2026 Transit Technical Specifications (Ford media site, fromtheroad.ford.com, read first-hand this run) verify the gearbox: <b>electronically controlled hydraulic 10-speed automatic overdrive with Selectable Drive Modes, ratios 4.696 / 2.985 / 2.146 / 1.769 / 1.520 / 1.275 / 1.1 / 0.854 / 0.689 / 0.636, reverse -4.866</b> — the same ratio set Ford printed for 2025. The sheet names no fluid and no 10R80 code for 2026, so fluid specification and capacity are HELD — the earlier MERCON ULV evidence in the live 2020-2024 entry is pointed at, not silently extended. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
-], [12027,12318,22688]);
-RPF_REGISTER("g|1176", [
+], [12033,12324,22694]);
+RPF_REGISTER("g|1177", [
 {
 partId: 'brake-master-cylinder', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Brake Master Cylinder — 2025 Buick Envista (DOT 4 Reservoir, Do Not Top Off)',
@@ -638,8 +638,8 @@ rows: [
 ],
 companion: 'DOT 3 only per Brake Fluid topic (DOT 3/4 sealed container temporary only, flush to Honda DOT 3 ASAP; level between MIN/MAX on reserve tank). Honda Sensing CMBS/low-speed braking (EX-L) equipment may split booster/master hardware — <b>NEEDS CONFIRMATION</b>, reservoir integration HELD. Grey rows.'
 }
-], [12565,13409,13529]);
-RPF_REGISTER("g|1348", [
+], [12571,13415,13535]);
+RPF_REGISTER("g|1349", [
 {
 partId: 'timing-chain', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Timing Chain — 2025 Chevrolet Equinox 1.5L Turbo LSD (Design Not Printed)',
@@ -670,8 +670,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no timing chain kit part number — and no chain, guide, tensioner or phaser number — naming the 2025 Yukon was verified from a primary GM/ACDelco catalog source in this run, and the genuine 2025 Owner Manual (GMNA-17942154) prints no timing data, so no number and no kit contents are asserted. The quantity label is <b>set</b>: a timing job is priced and ordered as one complete kit/set for the engine, never as a bare chain alone. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Engine Specifications, p.412), read first-hand this run, scopes this truck\'s gasoline engines as the <b>5.3L V8 (L84), VIN code D, and the 6.2L V8 (L87), VIN code L</b> — confirm which engine is in front of you by the eighth VIN character before ordering any timing parts. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same kit number on this same basis and records, carried here as corroboration only, that both V8s are overhead-valve with variable valve timing and that this is a full front-of-engine job — plan every seal and one-time-use fastener it touches, all by VIN. A specific torque-to-yield (TTY) bolt claim for this job was NOT verified for 2025 in this run, so none is printed as a fact; treat every fastener the job disturbs as confirm-by-VIN in GM service data before reuse. Do NOT borrow an earlier-generation GM V8 timing kit (L83/L86-era listings were seen this run and rejected). Grey rows are placeholders only.'
 }
-], [14187,20853,25643]);
-RPF_REGISTER("g|1363", [
+], [14193,20859,25654]);
+RPF_REGISTER("g|1364", [
 {
 partId: 'radiator-cap', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Coolant Pressure Cap — 2025 Honda HR-V (2.0L, Rating By Label) — HELD',
@@ -692,8 +692,8 @@ rows: [
 ],
 companion: '2025 Chevrolet Blazer Owner Manual 87844715 B pp.261-263: the coolant surge tank pressure cap is removed only when the system is cool — <b>never turn the cap when the cooling system is hot</b>; turn slowly a quarter turn and wait for any hiss to stop, and p.262 warns coolant loss and engine damage if the cap is not tightly installed. No cap pressure rating is printed in the pages read, so none is claimed — match the rating on the original cap and confirm by VIN. Number HELD. Grey rows.'
 }
-], [14352,14554]);
-RPF_REGISTER("g|1446", [
+], [14358,14560]);
+RPF_REGISTER("g|1447", [
 {
 partId: 'ignition-coils', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Porsche Macan (Coil-on-Plug, All Gas Engines — Coil Number HELD, Order by VIN)',
@@ -724,8 +724,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no coil part number is printed for the 2026 car — no Porsche primary source read this run names one. Both 2026 gasoline engines use individual coil-on-plug ignition (4 coils on the 2.0L, 6 on the 2.9L; engine counts verified for 2026 in the engine-specs entries). Porsche has revised these coils repeatedly and a superseded number is a misfire waiting to happen (carried warning from the 2025 layer). Order by VIN and match the number on the coil removed. Grey rows are placeholders only.'
 }
-], [15439,15512,23089]);
-RPF_REGISTER("g|1592", [
+], [15445,15518,23095]);
+RPF_REGISTER("g|1593", [
 {
 partId: 'spare-tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 GMC Yukon (Full-Size Spare Provision Verified for 2026 in the 2026 Owner\'s Manual — Spare Size HELD)',
@@ -746,8 +746,8 @@ rows: [
 ],
 companion: '<b>Held on the size, stated plainly:</b> no spare size is printed for the 2026 XL — the short Yukon\'s 2025-layer spare figure (P265/70R17) is a SHORT-wheelbase figure and is <b>never used as XL verification</b> in this batch; no 2026 GM source read this run pins the XL\'s spare size. What IS <b>verified for 2026</b>: the 2026 manual\'s full-size spare provision on the under-frame carrier. Read the size on YOUR spare before ordering anything. Grey rows are placeholders only.'
 }
-], [19112,21277]);
-RPF_REGISTER("g|1678", [
+], [19118,21283]);
+RPF_REGISTER("g|1679", [
 {
 partId: 'alternator', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Alternator — 2026 Ford F-250 Super Duty (Output Ladder Verified for 2026 in Ford Media Specifications; Part Numbers HELD)',
@@ -778,8 +778,8 @@ rows: [
 ],
 companion: '<b>Outputs verified for 2026, numbers held:</b> Ford Media\'s 2026 Technical Specifications print the diesel alternator ladder: <b>250-amp (diesel) optional on XL/XLT and standard on Lariat, King Ranch and Platinum; 410-amp dual alternators (250 + 160) optional across the line</b> — the gasoline 160/190-amp units never apply to this diesel-only truck. The 2026 book\'s belt-routing sections split by single-generator vs dual-generator fitment, so the count fitted changes the belts too. No alternator part number was read in a primary source this run, so none is printed — confirm output and number by VIN. Grey rows are placeholders only.'
 }
-], [19722,19764,19930]);
-RPF_REGISTER("g|1714", [
+], [19728,19770,19936]);
+RPF_REGISTER("g|1715", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Trax (EPB Verified for 2026 in the 2026 Manual — Actuator Numbers HELD)',
@@ -800,8 +800,8 @@ rows: [
 ],
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
-], [20570,20818]);
-RPF_REGISTER("g|2021", [
+], [20576,20824]);
+RPF_REGISTER("g|2034", [
 {
 partId: 'rear-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -972,8 +972,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the AWD rear differential fluid specification and capacity are specific to the rear unit fitted, and FWD cars have no rear differential; the fluid is changed on proven service-interval or contamination evidence, and the exact specification is confirmed by VIN before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26536,26837,26991,27641,27854,28484,28936,29424,29653,30101,30322,30535,30725,30918,31304,31487,31805]);
-RPF_REGISTER("g|2046", [
+], [26562,26873,27027,27687,27900,28540,28992,29485,29714,30162,30383,30596,30786,30979,31365,31548,31871]);
+RPF_REGISTER("g|2059", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1054,4 +1054,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> verified as an existing named component - Honda\'s 2022 CR-V Hybrid emissions-warranty parts list names the Intelligent Power Unit Module Fan and the IPU air ducts - but no Honda part number for the fan was read in a Honda catalog in this build, so no number is printed. The owner\'s manual\'s instruction is to keep the IPU air intake clear: a covered intake overheats the battery and limits output, which is the first check on a Hybrid power-limit complaint before any fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26662,29183,29374,29733,30158,30379,30773,31854]);
+], [26693,29244,29435,29794,30219,30440,30834,31920]);

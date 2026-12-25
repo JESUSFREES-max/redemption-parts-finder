@@ -1168,6 +1168,64 @@ sizeNote: '<b>Size:</b> 12 × 2 mm (ID × cross-section), OD 16 mm — from an E
 companion: 'The small O-ring that seals the bottom of the dipstick guide tube into the engine. A hardened ring here weeps oil mist around the tube base and can leave the tube sitting loose. Cheap insurance whenever the tube is out.'
 },
 {
+partId: 'magnetic-oil-drain-plug', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Magnetic Oil Drain Plug — 2009–2016 Audi A4 (2.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'N91167901',
+rows: [
+{ brand: '034Motorsport', part: '034-110-2000 (Billet Magnetic)', price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'ECS Tuning', part: '001196ECS01AKT2 (Magnetic, with washers)', price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Rein', part: 'HWU1053 (Magnetic, aluminum)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Rein', part: 'HWU1053 (Magnetic, aluminum)', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M14 x 1.5 — the factory plug N91167901 (crosses N0160276 and the earlier N90813202 in the Oil Drain Plug entry) torques to <b>30 Nm</b> with a fresh crush washer. <b>Benchmarks (2026-12-24):</b> 034Motorsport billet stainless/neodymium kit 034-110-2000 — $19.80 sale / $22.00 list at ECS Tuning (ES#4499602, in stock) and Turner Motorsport; ECS house magnetic plug with 10 copper washers 001196ECS01AKT2 — $17.04 (ES#2804343, in stock); Rein aluminum magnetic HWU1053 — $12.99 at ECS (ES#5341303), $13.99–15.99 at Summit Racing. ECS buy rows need pre-generated Impact links that do not exist yet for these ES numbers, so the ECS items are named here as benchmarks and the tracked-row hunt stays open — Gold Plug AP08 (M14x1.5, the maker cross-references it to N91167901/N90813202) is the tracked-row target.',
+companion: 'The magnetic version of this engine oil drain plug: a strong neodymium magnet in the plug tip catches the fine ferrous wear metal that passes the oil filter, and what the magnet collects at each oil change is an early-warning read on engine wear. House pick is the <b>034Motorsport billet plug</b> — CNC-machined 304 stainless with a permanently attached neodymium magnet and 10 aluminum crush washers in the kit. The cheaper Rein HWU1053 is aluminum-bodied; the ECS house plug ships with copper washers. Whichever you fit, a fresh washer goes on at every oil change and the plug torques to 30 Nm — do not lean on an aluminum plug past spec.'
+},
+{
+partId: 'dipstick', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Engine Oil Dipstick (Retrofit — This Car Shipped Without One) — 2009–2016 Audi A4 (2.0T)',
+oemBrand: 'Genuine VW/Audi', oemPart: '06J115611E',
+rows: [
+{ brand: 'MTC', part: '06J115611E', price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '06J115611E', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: '06J115611E', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Benchmarks (2026-12-24):</b> MTC dipstick at ECS Tuning (ES#2973108) $11.99; Genuine VW/Audi 06J115611E about $30; ECS billet B8 dipsticks (ES#3138258 black / ES#3138260 silver) about $60. Tracked buy rows are owed for this entry.',
+companion: 'The B8 2.0T shipped from the factory with <b>no dipstick</b> — the tube is capped with a plug and the oil level is read electronically on the dash (MMI). The stick that fits the tube and reads correctly is <b>06J115611E</b>: owners have verified its readings against the MMI electronic level. One caveat — the stick handle can rub the hood insulation on some cars, so treat it as a <b>check tool</b>: dip, read, and store it in the shop rather than leaving it in the tube full-time if it touches. A physical stick is the ground truth the electronic sensor cannot give you — it also shows oil condition and fuel smell, not just level.'
+},
+{
+partId: 'transmission-dipstick', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Transmission Dipstick — 2009–2016 Audi A4 (2.0T, 0BK 8-Speed)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'Transmission Dipstick — NOT EQUIPPED on the 0BK (sealed for life; level is set at the fill/level plug, and no verified dipstick retrofit exists)',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'Transmission Dipstick — NOT EQUIPPED (0BK sealed)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'Transmission Dipstick — NOT EQUIPPED (0BK sealed)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'The ZF 8-speed (0BK) in this car has <b>no transmission dipstick</b> and Audi sells no retrofit stick for it. Fluid level is set the factory way: fill through the M22x1.5 fill/level plug (supplied in plug set 0BL398048) until fluid runs from the level hole at the specified temperature, with the engine running and the gearbox cycled through its gears. Any listing claiming a dipstick for the 0BK should be treated as unverified until a maker catalog names this gearbox.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Magnetic Transmission Drain Plug — 2009–2016 Audi A4 (2.0T, 0BK / ZF 8HP55A)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'WHT004072',
+rows: [
+{ brand: 'Genuine VW/Audi', part: 'WHT004072 (M10x1)', price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Genuine VW/Audi', part: 'WHT004072 (M10x1)', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M10x1, 5 mm internal hex, <b>12 Nm</b> — ZF service information (doc 1087.754.107c, Table 3) for the 0BK pan drain; the plug is ETKA position 13 on the 0BK diagram. The 0BK pan is <b>sheet steel</b> (OE 0BK321359) with a separate filter (0BK398009A) — not the plastic BMW-style 8HP pan. <b>Fill/level plug:</b> M22x1.5, 30 Nm, no individual Audi number — supplied in plug set <b>0BL398048</b>. <b>Front differential (inside the 0BK):</b> fill plug M18x1.5, 27 Nm (same set); the front-diff and centre/distributor drain plugs exist, but ZF lists both M12x1.5 and M10x1 drains for the AWD sections without binding them unambiguously — <b>measure the plug on the car before ordering either</b>, so no thread is printed for those two drains.',
+companion: '<b>Magnetic verdict — honest negative:</b> no verified magnetic plug exists for this pan drain. Gold Plug M10 plug is M10x<b>1.5</b> — the wrong pitch, do not use it. ECS sells a stainless magnetic M10x1 plug (010974ECS01, ES#2992215), but its stated OE cross is N90281802, not WHT004072, so its fit here is <b>unverified</b>. The factory filter (0BK398009A) is sold as having magnets in the filter itself. The drain plug is a one-time-use seal bolt per ZF/Audi practice — renew it at every fluid change.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
+title: 'Magnetic Differential Drain Plug (Rear) — 2009–2016 Audi A4 Quattro (2.0T, 0BC Rear Final Drive)',
+oemBrand: 'Genuine VW/Audi', oemPart: 'N10037105',
+rows: [
+{ brand: 'ECS Tuning', part: 'Magnetic Drain/Fill Plug 22x1.5 (in ECS B8 rear-diff kit)', price: '—', where: 'ECS Tuning', nolisting: true },
+{ brand: 'Gold Plug', part: 'AP-22 (M22x1.5, thread match)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Gold Plug', part: 'AP-22 (M22x1.5, thread match)', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M22x1.5 — the same plug, <b>N10037105</b>, is used for both rear-diff positions (2 per car) and torques to <b>30 Nm</b> (Audi factory manual, rear final drive 0BC). Thread verified from genuine-part catalogue data; the B8 rear-diff assignment is catalogue-verified (FCP Euro / ECS / NGP all build their B8 rear-diff kits with 2x N10037105) — the rear-drive ETKA diagram page itself was not retrieved, and that limit is stated rather than papered over. <b>CONFLICT:</b> ECS also lists 0AA409057 (M16x1.5) as a B8 differential plug — the two data sets conflict, so <b>measure the plug on the car before ordering</b>.',
+companion: 'The factory manual treats the plain 0BC rear final drive as <b>check/top-up only</b> — it publishes an inspection-plug procedure (30 Nm) and no drain procedure (draining is written only for the sport differentials); the aftermarket services it through the bottom plug, which is the same N10037105. <b>Magnetic option — the strongest case on this car:</b> ECS Tuning sells magnetic 22x1.5 drain and fill plugs in its own B8 A4 rear-differential service kit (kit built around 0AR409399B), a position-specific fitment for this exact car; Gold Plug AP-22 is the same M22x1.5 thread as a second source (thread match). The factory plug is plain steel — not magnetic in any source found.'
+},
+{
 partId: 'oil-drain-plug', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Oil Drain Plug & Crush Washer — 2009–2016 Audi A4 (2.0T)',
 oemBrand: 'Genuine VW/Audi', oemPart: 'N90813202',
@@ -4378,4 +4436,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a car cover is matched to the sedan or Avant form fitted (mirror and antenna pockets) in a breathable outdoor fabric; a non-breathable cover traps moisture against the paint and is never the pick. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [1060,1061,1062,1063,1064,1065,1066,1067,1068,1069,1070,1071,1072,1073,1074,1075,1076,1077,1078,1079,1080,1081,1082,1083,1084,1085,1086,1087,1088,1089,1090,1091,1092,1093,1094,1095,1096,1097,1098,1099,1100,1101,1102,1103,1104,1105,1106,1107,1108,1109,1110,1111,1112,1113,1114,1115,1116,1117,1118,1119,1120,1121,1122,1123,1124,1125,1126,1127,1128,1129,1130,1131,1132,1133,1134,1135,1136,1137,1138,1139,1140,1141,1142,1143,1144,1145,1146,1147,1148,1149,1150,1151,1152,1153,1154,1155,1156,1157,1158,15319,15320,15321,15322,15323,15324,15325,15326,15327,15328,15329,15330,15331,15332,15333,15334,15335,15336,15337,15338,15339,15340,15341,15342,15343,15344,15345,15346,15347,15348,15349,15350,15351,15352,15353,15354,15355,29396,29397,29398,29399,29400,29401,29402,29403,29404,29405,29406,29407,29408,29409,29410,29411,29412,29413,29414,29415,29416,29417,29418,29419,29420,29421,29422,29423,29424,29425,29426,29427,29428,29429,29430,29431,29432,29433,29434,29435,29436,29437,29438,29439,29440,29441,29442,29443,29444,29445,29446,29447,29448,29449,29450,29451,29452,29453,29454,29455,29456,29457,29458,29459,29460,29461,29462,29463,29464,29465,29466,29467,29468,29469,29470,29471,29472,29473,29474,29475,29476,29477,29478,29479,29480,29481,29482,29483,29484,29485,29486,29487,29488,29489,29490,29491,29492,29493,29494,29495,29496,29497,29498,29499,29500,29501,29502,29503,29504,29505,29506,29507,29508,29509,29510,29511,29512,29513,29514,29515,29516,29517,29518,29519,29520,29521,29522,29523,29524,29525,29526,29527,29528,29529,29530,29531,29532,29533,29534,29535,29536,29537,29538,29539,29540,29541,32497,32498,32499,32500,32501,32502,32503,32504,32505,32506,32507,32508,32509,32510,32511,32512,32513,32514,32515,32516,32517,32518,32519,32520,32521,32522,32523,32524,32525,32526,32527,32528,32529,32530,32531,32532,32533,32534,32535,32536,32537,32538,32539,32540,32541,32542,32543,32544,32545,32546,32547,32548,32549,32550,32551,32552,32553,32554,32555,32556,32557,32558,32559,32560,32561,32562,32563,32564,32565,32566,32567,32568,32569,32570,32571,32572,32573,32574,32575,32576,32577,32578,32579,32580,32581,32582,32583,32584,32585,32586,32587,32588,32589,32590,32591,32592,32593,32594,32595,32596,32597,32598]);
+], [1060,1061,1062,1063,1064,1065,1066,1067,1068,1069,1070,1071,1072,1073,1074,1075,1076,1077,1078,1079,1080,1081,1082,1083,1084,1085,1086,1087,1088,1089,1090,1091,1092,1093,1094,1095,1096,1097,1098,1099,1100,1101,1102,1103,1104,1105,1106,1107,1108,1109,1110,1111,1112,1113,1114,1115,1116,1117,1118,1119,1120,1121,1122,1123,1124,1125,1126,1127,1128,1129,1130,1131,1132,1133,1134,1135,1136,1137,1138,1139,1140,1141,1142,1143,1144,1145,1146,1147,1148,1149,1150,1151,1152,1153,1154,1155,1156,1157,1158,1159,1160,1161,1162,1163,15324,15325,15326,15327,15328,15329,15330,15331,15332,15333,15334,15335,15336,15337,15338,15339,15340,15341,15342,15343,15344,15345,15346,15347,15348,15349,15350,15351,15352,15353,15354,15355,15356,15357,15358,15359,15360,29456,29457,29458,29459,29460,29461,29462,29463,29464,29465,29466,29467,29468,29469,29470,29471,29472,29473,29474,29475,29476,29477,29478,29479,29480,29481,29482,29483,29484,29485,29486,29487,29488,29489,29490,29491,29492,29493,29494,29495,29496,29497,29498,29499,29500,29501,29502,29503,29504,29505,29506,29507,29508,29509,29510,29511,29512,29513,29514,29515,29516,29517,29518,29519,29520,29521,29522,29523,29524,29525,29526,29527,29528,29529,29530,29531,29532,29533,29534,29535,29536,29537,29538,29539,29540,29541,29542,29543,29544,29545,29546,29547,29548,29549,29550,29551,29552,29553,29554,29555,29556,29557,29558,29559,29560,29561,29562,29563,29564,29565,29566,29567,29568,29569,29570,29571,29572,29573,29574,29575,29576,29577,29578,29579,29580,29581,29582,29583,29584,29585,29586,29587,29588,29589,29590,29591,29592,29593,29594,29595,29596,29597,29598,29599,29600,29601,32562,32563,32564,32565,32566,32567,32568,32569,32570,32571,32572,32573,32574,32575,32576,32577,32578,32579,32580,32581,32582,32583,32584,32585,32586,32587,32588,32589,32590,32591,32592,32593,32594,32595,32596,32597,32598,32599,32600,32601,32602,32603,32604,32605,32606,32607,32608,32609,32610,32611,32612,32613,32614,32615,32616,32617,32618,32619,32620,32621,32622,32623,32624,32625,32626,32627,32628,32629,32630,32631,32632,32633,32634,32635,32636,32637,32638,32639,32640,32641,32642,32643,32644,32645,32646,32647,32648,32649,32650,32651,32652,32653,32654,32655,32656,32657,32658,32659,32660,32661,32662,32663]);

@@ -106,7 +106,7 @@ rows: [
 ],
 companion: 'CARRIED from the verified 2022–2024 Santa Cruz entry — <b>not re-verified for 2026 in a 2026 primary source this batch, so it is labelled carried, not 2026-verified:</b> CARTRIDGE filter kit (element + seals) — Hyundai <b>26350-2S000</b>, one cartridge serves both Santa Cruz engines (2.5L and 2.5L Turbo). <b>Not the old spin-on 26300-35505</b> — the Smartstream 2.5 uses a cartridge housing; a spin-on can will not fit. Confirm by VIN before ordering. No verified specific listing yet — grey rows.'
 }
-], [541,544,583,588,865,870,1158,21762]);
+], [541,544,583,588,865,870,1164,21768]);
 RPF_REGISTER("g|225", [
 {
 partId: 'cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y1: 2024,
@@ -299,7 +299,7 @@ rows: [
 ],
 companion: 'Spec entry — every Terrain manual (2018–2024, read year by year) says the same: <b>50/50 clean drinkable water + DEX-COOL coolant meeting GM standard GMW3420</b> — nothing else. Capacities: <b>1.5L 7.0 qt, 1.6L diesel 7.9 qt, 2.0L 8.2 qt</b> (2018–2020); <b>1.5L 7.0 qt</b> (2021–2023); <b>2024 drops to 6.4 qt</b> — retailer tables printing one figure for the whole run are wrong for 2024. Drain-and-fill at 150,000 miles (the year books say every 5 years, the 2023 book 6 years). GM jugs: premix ACDelco 10-5027 (GM 12378390), concentrate 10-101 (GM 12346290). <b>Traps:</b> never green/universal coolant, never mix chemistries; the Zerex Asian-vehicle jugs elsewhere in this catalog are the WRONG chemistry here — the correct aftermarket jug is Zerex DEX-COOL (orange OAT). No verified specific listing yet — grey rows.'
 }
-], [1681,1700,1718,1734,1744,1746,1753,1754,1763,1770,1771,1798,1803,1808,1953]);
+], [1687,1706,1724,1740,1750,1752,1759,1760,1769,1776,1777,1804,1809,1814,1959]);
 RPF_REGISTER("g|522", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Bolt EV', motor: 'Electric', y0: 2017, y1: 2023,
@@ -371,7 +371,7 @@ rows: [
 ],
 companion: 'Spec entry — Capacities in both books prints <b>wheel nut torque 140 (N·m), 100 lb ft</b> (2023 GMNA 16263960 Technical Data; 2024 GMNA 16898395 p.290). Tighten evenly in a crisscross sequence; improperly torqued nuts can cause brake pulsation. <b>Conflict disclosed:</b> some secondary guides print 103 lb-ft by converting 140 N·m — the manual itself prints 100 lb ft, and the manual figure is headlined. Nut part number/thread/seat are not in the owner manuals, so none is printed; match the nut coming off and never borrow GMT360 hardware. No verified specific listing yet — grey rows.'
 }
-], [3154,3163,7597,8849,8887,8973,9064]);
+], [3160,3169,7603,8855,8893,8979,9070]);
 RPF_REGISTER("g|632", [
 {
 partId: 'serpentine-belt', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
@@ -403,8 +403,8 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no belt number is printed for this car yet, on purpose:</b> the Versa manual shows the drive belt\'s location and inspection only and names no part number, and no Nissan catalog or belt-maker catalog application for the N18 Versa was retrieved this pass. <b>Confirm the belt number by VIN at a Nissan dealer before ordering</b>, and compare rib count and length against the old belt. One belt drives the accessories on the HR16DE — there is no separate A/C belt. No verified specific listing yet — grey rows.'
 }
-], [3866,3932,3944]);
-RPF_REGISTER("g|920", [
+], [3872,3938,3950]);
+RPF_REGISTER("g|921", [
 // Batch 610: Buick Envision Gen1 2016-2020 depth — built 2026-12-10.
 {
 partId: 'engine-oil', make: 'Buick', model: 'Envision', engine: '2.0L Turbo', y0: 2016, y1: 2018,
@@ -427,8 +427,8 @@ rows: [
 ],
 companion: 'Genuine manuals by GMNA (2017 9659146, 2018 11349110, 2019 12146119): <b>SAE 5W-30 dexos1, 5.7 L/6.0 qt with filter</b>; 0W-30 may be used below -29C/-20F. <b>Disclosed:</b> 2017 recommended ACDelco dexos1 Synthetic Blend, 2019 says full synthetic — dexos1 spec governs. 3.6L was the only U.S. engine these years; no 2.0L Turbo before 2020. No verified specific listing yet — grey rows.'
 }
-], [9541,9561]);
-RPF_REGISTER("g|947", [
+], [9547,9567]);
+RPF_REGISTER("g|948", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2020,
 title: 'Transmission Fluid — 2020 Cadillac CT4 10-Speed Automatic (DEXRON ULV, NOT HP)',
@@ -499,8 +499,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> for the diesel truck\'s Allison 10-speed automatic. <b>Trap:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI — and this truck\'s transfer case takes DEXRON-VI (own entry), so the two cases on the same truck take two different fluids. Capacity and filter numbers HELD. Grey rows.'
 }
-], [10702,10928,19612,19648,19780,19815,19826]);
-RPF_REGISTER("g|1178", [
+], [10708,10934,19618,19654,19786,19821,19832]);
+RPF_REGISTER("g|1179", [
 {
 partId: 'fuel-tank', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Fuel Tank — 2025 Chevrolet Suburban (Book: Long Wheelbase 28.0 gal vs Short 24.0 gal)',
@@ -551,8 +551,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.398) prints <b>short wheelbase 90.8 L / 24.0 gal, long wheelbase 106.0 L / 28.0 gal</b> — this one book covers Escalade and Escalade ESV, and wheelbase decides capacity, so tank, pump, sender and seals are by VIN and HELD. <b>Disclosed:</b> Cadillac Pressroom Arabia prints the ESV tank as 28.3 gal — the Escalade own manual 28.0 gal governs here and the pressroom figure is not scoped. Short/long and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12623,13295,13660,14303,19403]);
-RPF_REGISTER("g|2086", [
+], [12629,13301,13666,14309,19409]);
+RPF_REGISTER("g|2100", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Wiper Blades (general view) - 2016-2021 Honda Civic (HELD)',
@@ -573,4 +573,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the wiper blades on this car are covered in the wiper-blades-front and wiper-blades-rear entries - order from those entries. This general view exists so the blades are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29929,30144]);
+], [29990,30205]);

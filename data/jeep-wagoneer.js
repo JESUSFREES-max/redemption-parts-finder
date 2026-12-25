@@ -249,4 +249,4 @@ rows: [
 ],
 companion: '<b>Held honestly — no water-pump number is published for this truck yet.</b> No Mopar dealer-catalog or primary source naming a WS Wagoneer pump was verified this pass; secondary data treats the 5.7L eTorque pump as shared with the DT Ram 1500 eTorque family, but that was not confirmed against a WS-by-name source, so no number is headlined. Same status for the two companions this job always raises, also held: the <b>thermostat</b> (no WS-verified Mopar number; do not order a Ram thermostat on engine-family logic alone) and the <b>serpentine belt</b> — the eTorque truck\'s belt drives the 48V motor-generator unit and is NOT a standard 5.7L belt, so a non-eTorque Ram belt listing must never be ordered for this truck. Confirm all three by VIN at a Mopar counter. Grey rows.'
 }
-], [1670,1671,1672,1673,5661,5662,5663,5664,5665,5666,5667,5668,5669,5670,5671,5672,5673,5674,5675,5676,5677,5678,5679,5680]);
+], [1676,1677,1678,1679,5667,5668,5669,5670,5671,5672,5673,5674,5675,5676,5677,5678,5679,5680,5681,5682,5683,5684,5685,5686]);

@@ -24,7 +24,7 @@ rows: [
 ],
 companion: 'Panel filter (269 × 213 × 41 mm) — BMW <b>13718581691</b>, verified FOR THE X4 M40i BY NAME: Dinan\'s maker fitment for its cross <b>D401-0049</b> lists the <b>2020–2025 X4 M40i</b> year by year with this OEM number as its cross, for the G01/G02 B58 stock air box. It does NOT differ from the X3 M40i element — that was checked, not assumed. Maker cross: <b>MANN C 27 331</b>. <b>Traps:</b> 13718577171 / C 28 038 is the X4 30i (B48) element, and the M340i\'s 13718635102 does NOT fit the G02 airbox.'
 }
-], [1538,1558]);
+], [1544,1564]);
 RPF_REGISTER("g|533", [
 {
 partId: 'key-fob-battery', make: 'Fiat', model: '500e', motor: 'Electric', y0: 2024, y1: 2025,
@@ -56,7 +56,7 @@ rows: [
 ],
 companion: 'One <b>CR2032</b> coin cell — the Renegade owner\'s manuals state it verbatim in "Replacing The Battery In The Key Fob" (checked at both ends of the run: the 2016 and 2021 Mopar manuals, same wording: "The replacement battery is one CR2032 battery"). Any name-brand CR2032 is the same size and voltage. No verified specific listing yet — grey rows.'
 }
-], [3228,3605,3612]);
+], [3234,3611,3618]);
 RPF_REGISTER("g|712", [
 {
 "partId": "ac-refrigerant",
@@ -114,7 +114,7 @@ RPF_REGISTER("g|712", [
 ],
 "companion": "Type verified from Toyota's NX repair-manual refrigerant precautions: <b>always use HFO-1234yf (R1234yf)</b> — its parts and service ports are <b>not compatible with R134a</b>. On this hybrid the A/C compressor is electrically driven from the hybrid system — high-voltage work, not a belt-driven compressor job. <b>Held:</b> the exact charge weight is not printed in the owner's manual read this pass, so no gram figure is claimed — read the under-hood A/C label on your car before charging. No verified specific listing yet — grey rows."
 }
-], [4489,4499]);
+], [4495,4505]);
 RPF_REGISTER("g|783", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Suburban', y0: 2021, y1: 2025,
@@ -136,7 +136,7 @@ rows: [
 ],
 companion: 'From the Tahoe/Suburban manual\'s Capacities table, read directly for 2021 and again for 2025 (identical figures): <b>engine cooling system — 5.3L V8 15.6 qt (14.8 L); 6.2L V8 15.1 qt (14.3 L)</b>, filled with a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>. The diesel supplement specifies the same 50/50 DEX-COOL mixture for the Duramax cars. Capacities are for the entire system and its components (a drain-and-fill takes less). <b>Never mix in conventional green coolant.</b> No verified specific listing yet — grey rows.'
 }
-], [5489,5888]);
+], [5495,5894]);
 RPF_REGISTER("g|856", [
 {
 partId: 'tire', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2019, y1: 2024,
@@ -158,8 +158,8 @@ rows: [
 ],
 companion: 'Spec entry — new partId for this generation. The 2.3L cars\' factory fitments across 2020–2024 are <b>255/65R18</b> (Base / XLT), <b>255/55R20</b> (XLT / Limited / King Ranch) and <b>265/65R18</b> (Timberline, 2021–2024); the 2024 owner\'s manual itself prints the 20/21-inch fitments in its At a Glance chassis notes (P255/55R20, optional P275/45R21). That list is not exhaustive for every package and year, so the authority for YOUR car is the <b>Tire and Loading Information label</b> on the driver door jamb (size and cold pressures) plus the tire coming off: match size, load index and speed rating to them. <b>Trap:</b> the 275/45R21 fitment belongs to the 3.0L ST / Platinum cars, not the 2.3L — and the previous-generation Explorer (2011–2019) ran different sizes (245/60R18 / 255/50R20), so a generic all-Explorer size chart mixes two generations. Pressures are read off the label, not printed here, because they vary by size and load. No verified specific listing — grey rows.'
 }
-], [7179,7323]);
-RPF_REGISTER("g|930", [
+], [7185,7329]);
+RPF_REGISTER("g|931", [
 {
 partId: 'washer-fluid', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
 title: 'Windshield Washer Fluid — 2019–2024 Cadillac XT4 (Regional Freeze Protection)',
@@ -210,8 +210,8 @@ rows: [
 ],
 companion: 'Spec <b>verified for 2026</b> in the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) Recommended Fluids table (p.369): <b>Windshield Washer — automotive windshield washer fluid that meets regional freeze protection requirements</b>. No brand or part number is claimed — any washer fluid meeting that freeze-protection requirement satisfies the manual. Washer-fluid was NOT in the first 2026 layer (batch 935 swapped in tpms-sensor instead), so this is a new second-layer entry with zero overlap. Grey rows.'
 }
-], [9982,10115,10205,20117,20240]);
-RPF_REGISTER("g|1064", [
+], [9988,10121,10211,20123,20246]);
+RPF_REGISTER("g|1065", [
 {
 partId: 'engine-oil', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Ram 2500 6.4L HEMI (0W-40 Full Synthetic MS-A0921, 7 qt)',
@@ -242,8 +242,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Engine Fluids table (p.349) recommends <b>Mopar API Certified SAE 0W-40 Full Synthetic meeting MS-A0921</b> (equivalent full synthetic 0W-40 must carry the API Donut), and its Capacities table (p.353) prints <b>Engine Oil With Filter — 6.4L Engine: 7 qt (6.6 L)</b>. The 2026 gas Maintenance Plan (p.288) caps oil-change intervals at <b>8,000 miles / 12 months / 350 hours</b>, whichever comes first. <b>Not 0W-20</b> — that is the Ram 1500 HEMI\'s oil, a different truck. Grey rows.'
 }
-], [11921,19516,19558]);
-RPF_REGISTER("g|1177", [
+], [11927,19522,19564]);
+RPF_REGISTER("g|1178", [
 {
 partId: 'tail-light-assembly', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Tail Light Assembly — 2025 Buick Envista (LED Tail, W21W/W16W Bulbs)',
@@ -294,8 +294,8 @@ rows: [
 ],
 companion: 'Manual p.414 lists <b>tail lights/stop lights and tail lights among the dealer-replaced lights</b>, built from multiple LEDs — if any LED burns out the vehicle goes to the dealer for the light to be replaced. Temporary condensation inside the lens is not a malfunction p.414. Side, trim and number splits are not printed — HELD by VIN. The owner-replaceable rear wedge bulbs (turn, back-up, license) are separate entries. Grey rows.'
 }
-], [12577,13342,14314,14364,14392]);
-RPF_REGISTER("g|1193", [
+], [12583,13348,14320,14370,14398]);
+RPF_REGISTER("g|1194", [
 {
 partId: 'fuses-relays', make: 'Chevrolet', model: 'Corvette', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Corvette (Instrument Panel + Rear Compartment Blocks)',
@@ -446,8 +446,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 book covers the engine compartment, instrument panel and rear compartment fuse blocks; replace with the <b>identical size and rating</b> to GM original fuse specifications, using the puller and spares provided. Ratings are read from the blocks and covers on YOUR truck — no chart figure is headlined here. Grey rows.'
 }
-], [12923,12982,13312,14316,14340,14430,14447,14475,14562,14585,18150,18180,18248,18481,19423]);
-RPF_REGISTER("g|1197", [
+], [12929,12988,13318,14322,14346,14436,14453,14481,14568,14591,18156,18186,18254,18487,19429]);
+RPF_REGISTER("g|1198", [
 {
 partId: 'engine-air-filter', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Volkswagen Tiguan (60,000 Miles or 6 Years)',
@@ -478,8 +478,8 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31: <b>air filter replaced and screen cleaned every 60,000 miles or 6 years</b>, all vehicles; sooner in excessive dust. No element number printed — <b>HELD</b> by VIN; 5Q0-family numbers verified here for 2018–2021 do not transfer, <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12935,14267,21899]);
-RPF_REGISTER("g|1302", [
+], [12941,14273,21905]);
+RPF_REGISTER("g|1303", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Exhaust Pipe — 2025 Hyundai Tucson Gas',
@@ -520,8 +520,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>the inspection duty is verified for 2024:</b> Kia\'s own 2024 Sportage owner\'s manual (ownersmanual.kia.com, 24MY en_US), read first-hand this run, lists the Exhaust system in its Explanation of scheduled maintenance items: <b>visually inspect the exhaust pipes, muffler and hangers for cracks, deterioration, or damage; start the engine and listen carefully for any exhaust gas leakage; tighten connections or replace parts as necessary</b>. <b>Carried, labelled:</b> the live 2025 Sportage entry records that the AWD propeller shaft shares the tunnel (2025 book ch.8), so <b>FWD/AWD routing is NEEDS CONFIRMATION, never assumed same</b> — carried across and labelled. <b>Held honestly:</b> every pipe-section part number stays HELD — no primary Kia catalog line pinning one to the 2024 car was read this run. Hangers, gaskets and hardware audited with the job. Grey rows are placeholders only.'
 }
-], [13706,13742,13764,25566]);
-RPF_REGISTER("g|1345", [
+], [13712,13748,13770,25577]);
+RPF_REGISTER("g|1346", [
 {
 partId: 'sway-bar-link', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Sway Bar Links — 2025 Chevrolet Equinox 1.5L Turbo LSD (By Corner)',
@@ -552,8 +552,8 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — suspension mounting bolts are a named ch.8 inspection item in the 2025 book (p.8-13); bar, link design and numbers are <b>not printed</b> in that owner book — carried across to the 2024 car of the same generation and labelled carried. The 2024 book read this run likewise names only the generic <b>suspension mounting bolts</b> check (check the suspension connections for looseness or damage; retighten to the specified torque) and prints no link design or number — so no 2024-specific link fact is promoted here. Front and rear link sameness is <b>NEEDS CONFIRMATION</b>, never assumed; replace links in axle pairs and check joint play with the suspension loaded. <b>Overlap disclosed:</b> a wide engine-less 2023-2024 sway-bar-link HELD entry already exists in this catalog — it also holds the number; nothing conflicts. Numbers HELD by corner and VIN. Grey rows.'
 }
-], [14179,14201,25586]);
-RPF_REGISTER("g|1591", [
+], [14185,14207,25597]);
+RPF_REGISTER("g|1592", [
 {
 partId: 'wheel-rim', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Wheels — 2026 GMC Yukon (20-in Standard, 22-in Available, 24-in Denali Ultimate — Verified for 2026 in GMC Pressroom Specifications)',
@@ -574,8 +574,8 @@ rows: [
 ],
 companion: 'Fitment entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>20-in aluminum standard, 22-in aluminum available, 24-in standard on Denali Ultimate</b>. No GM wheel part number or offset was verified for 2026, so none is printed — confirm by VIN and match the size stamped on the wheel coming off. Grey rows are placeholders only.'
 }
-], [19111,21254]);
-RPF_REGISTER("g|1679", [
+], [19117,21260]);
+RPF_REGISTER("g|1680", [
 {
 partId: 'complete-transmission', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Complete Transmission — 2026 Toyota Sequoia (10-Speed Automatic With Bell-Housing Motor Generator, Verified for 2026 in Toyota Pressroom; Assembly Number HELD)',
@@ -596,8 +596,8 @@ rows: [
 ],
 companion: 'Unit <b>verified for 2026, number held</b>: Toyota\'s 2026 Tundra release material (read in search extract this run) describes the i-FORCE MAX hybrid\'s <b>10-speed automatic with the motor generator within the bell housing between the twin-turbo engine and the transmission</b> — a conventional automatic, not an e-CVT; the genuine 2026 hybrid manual (OM0C085U) verifies its fluid as Toyota Genuine ATF WS, 12.4 qt. reference (printed p.572) — the hybrid figure, not the gas book\'s 11.7 qt. <b>Held honestly: no primary source read this run printed a complete-transmission assembly number for the 2026 hybrid Tundra, so none is printed — a complete unit is priced by VIN.</b> The gas truck\'s complete transmission has its own live entry. Grey rows.'
 }
-], [19866,19978]);
-RPF_REGISTER("g|1763", [
+], [19872,19984]);
+RPF_REGISTER("g|1764", [
 {
 partId: 'inverter-radiator', make: 'Toyota', model: 'Tacoma', motor: 'Hybrid', engine: '2.4L Hybrid', y0: 2026, y1: 2026,
 title: 'Inverter / Power Control Unit Radiator — 2026 Toyota Tacoma Hybrid i-FORCE MAX (Separate PCU Circuit — Number HELD) (CARRIED — Verified for 2026 in Batch 886, Same Generation)',
@@ -618,8 +618,8 @@ rows: [
 ],
 companion: 'The PCU cooling circuit rejects its heat through its own low-temperature radiator, distinct from the heater-circuit radiator — but the 2026 car sits on a <b>new platform</b> (Subaru U.S. Media Center 2026 Solterra press kit (read first-hand this run)) and no PCU radiator number was verified from a Subaru catalog line this run: HELD by VIN. Hoses and seals in the audit with any listing.'
 }
-], [22017,22091]);
-RPF_REGISTER("g|1918", [
+], [22023,22097]);
+RPF_REGISTER("g|1924", [
 {
 partId: 'washer-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Windshield Washer Pump — 2010–2015 Toyota Prius (Number HELD)',
@@ -650,8 +650,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the washer pump is a single reservoir-mounted pump on most forms of this range (front/rear switching by polarity/valve arrangement); it is condemned on proven electrical evidence at the pump and a confirmed-clear nozzle and hose path, never on a no-spray complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25438,26466,31843]);
-RPF_REGISTER("g|1982", [
+], [25449,26492,31909]);
+RPF_REGISTER("g|1988", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oil Filter Housing Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -712,8 +712,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an oil filter housing sealing arrangement IS fitted in this range - the 3.5L V6 uses a cartridge filter housing whose seals are renewed with the element, and housing-to-engine sealing follows the engine fitted; no gasket number was verified in this build, so none is printed - a housing leak is proven by cleaning and re-checking the leak path before parts are ordered, because a pinched element O-ring mimics a housing gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26086,29792,30436,30817,31036,31175]);
-RPF_REGISTER("g|2159", [
+], [26102,29853,30497,30878,31097,31236]);
+RPF_REGISTER("g|2173", [
 {
 partId: 'headrest', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Headrest - 2017-2022 Honda CR-V (HELD)',
@@ -833,5 +833,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headrests split by seat form (bench vs buckets) and by trim/cloth; a headrest is matched to the seat fitted, never by outline alone. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Headrest - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Headrest - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> headrests split by seat form and trim material; a headrest is matched to the seat fitted, never by colour alone. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31695,31935,32047,32149,32251,32350,32455,32557,32659,32761,32860,32966]);
+], [31761,32001,32113,32215,32317,32416,32521,32623,32725,32827,32926,33032,33134]);

@@ -34,7 +34,7 @@ rows: [
 ],
 companion: 'Verified — behind the glove box. <b>Read this before ordering:</b> the SK Forester takes <b>72880FL000</b> — NOT the 72880FL00A this site lists for the Outback/Crosstrek/Ascent. The numbers look interchangeable and are not; maker data (Baldwin bulletin Form 560-24, FRAM-group catalog) puts the 2019+ Forester under FL000 only, as verified in this catalog\'s Batch 48 pass. The old car\'s 72880FG000 does not fit either. A clogged element cuts HVAC airflow before it smells — replace on the maintenance schedule and sooner in dusty or smoky use. No verified specific listing in this entry — grey rows.'
 }
-], [462,513,8205]);
+], [462,513,8211]);
 RPF_REGISTER("g|154", [
 {
 partId: 'engine-air-filter', make: 'Volkswagen', model: 'Jetta', engine: '1.4T', y0: 2019, y1: 2021,
@@ -98,7 +98,7 @@ rows: [
 ],
 companion: 'Bosch product data lists <b>26 in driver, 16 in passenger</b> for the Accent across the RB and HC runs (two Bosch-sourced listings agree) — carried from this catalog\'s existing verified Accent wiper entry. <b>Conflict disclosed there and kept here:</b> one secondary size site claims an 18 in passenger blade — rejected against the Bosch data. The HC Accent sold in the US is a sedan with no rear wiper, so no rear blade is listed. Lift the arm gently, note the hook orientation, and confirm the new blade clicks locked before lowering it onto the glass. No verified specific listing yet — grey rows.'
 }
-], [2098,4187,5800,8833]);
+], [2104,4193,5806,8839]);
 RPF_REGISTER("g|476", [
 {
 partId: 'wiper-blades', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
@@ -130,7 +130,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> a pair of two different sizes — <b>24 in driver side, 18 in passenger side</b>, hook fitting — carried from this catalog\'s live 2022-2025 Frontier entry, where Bosch application data for the 2022 Frontier lists a 24 in front-left and an 18 in front-right beam blade and set listings agree on 24+18; the Frontier owner\'s manuals print no blade sizes, and no 2026 blade source was read this run, so both sizes are labelled carried for 2026. Measure the blade coming off YOUR truck if in doubt. No rear wiper (pickup). No Nissan wiper part number is printed. Grey rows.'
 }
-], [2838,3698,18839]);
+], [2844,3704,18845]);
 RPF_REGISTER("g|557", [
 {
 partId: 'lug-nuts', make: 'BMW', model: 'i4', motor: 'Electric', y0: 2022, y1: 2025,
@@ -152,7 +152,7 @@ rows: [
 ],
 companion: 'Spec entry — this SUV uses wheel BOLTS, not lug nuts. The iX Owner\'s Manual\'s wheel-change procedure states: \' <b>Tighten the lug bolts crosswise. The tightening torque is 101 lbs ft/140 Nm</b>\'. That figure was verified in the iX\'s own manual for this entry — it happens to match the i4\'s figure, but neither car\'s entry borrows the other\'s, and an X5 torque from a generic BMW chart is not this SUV\'s spec. The bolt\'s own BMW part number is not published in the owner\'s literature retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
 }
-], [3352,3361]);
+], [3358,3367]);
 RPF_REGISTER("g|573", [
 // Batch 303: Kia Niro EV + Hyundai Kona Electric (18) — built 2026-12-08.
 {
@@ -208,7 +208,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2027 verification. No 2027 owner\'s manual was read this run, so this cell is carried from the live 2025 Audi Q6 e-tron layer, where the Q6\'s own North American owner\'s book (85H012721BB) verifies: <b>the replacement battery in the vehicle key must meet the same specifications as the original battery (battery type CR 2032)</b>, one 3 V lithium cell, \'+\' facing up. Read the number printed on the cell coming out of the fob before ordering if yours differs. Grey rows.'
 }
-], [3435,3480,3516,3534,24215]);
+], [3441,3486,3522,3540,24221]);
 RPF_REGISTER("g|679", [
 {
 partId: 'washer-fluid', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
@@ -240,7 +240,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2020, 2022 and 2024 Escape manuals all name <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant, ZC-32-B2 (U.S.), spec WSS-M14P19-A</b>, quantity <b>fill as required</b> (existing unscoped 2020–2024 entry, verified from those three prints). Any ready-to-use washer fluid meeting the same spec is the practical fill; this entry exists so the spec is on record for this engine scope. Dilute the concentrate per its label for your climate — never fill the reservoir with plain water in freezing weather. No verified specific listing — grey rows.'
 }
-], [4310,4373,7455]);
+], [4316,4379,7461]);
 RPF_REGISTER("g|738", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
@@ -362,7 +362,7 @@ rows: [
 ],
 companion: 'Spec entry — verified from the car\'s own book: the 2018 manual\'s Battery Replacement section for the Remote Keyless Entry transmitter specifies a <b>CR2032 or equivalent</b> battery, fitted with the <b>positive side facing the back cover</b>, and the same transmitter procedure is carried through this generation\'s manuals. The cell is not rechargeable, a weak cell brings up the REPLACE BATTERY IN REMOTE KEY message in the DIC, and a swap does not unpair the transmitter. This engine-scoped entry carries the same verified cell as this catalog\'s general-scope Traverse key entry. <b>Always read the old cell before buying</b> — a CR2025 is the same diameter but thinner and is not what this fob\'s book calls for. No verified specific listing — grey rows.'
 }
-], [4685,4696,4712,4731,4807,4808,4835,4852,4875,4950,5139,8214]);
+], [4691,4702,4718,4737,4813,4814,4841,4858,4881,4956,5145,8220]);
 RPF_REGISTER("g|740", [
 {
 partId: 'tire', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
@@ -454,8 +454,8 @@ rows: [
 ],
 companion: 'Held-spec entry on exactly the basis the book gives — no more: the 2024 Colorado book prints <b>no trim-level size/pressure table</b> (WT, LT, Trail Boss, Z71 and ZR2 wear different tires) and sends you to the truck\'s <b>Tire and Loading Information label</b> for the original tire sizes and the recommended cold pressures. Retailer trim tables were not printed as verified. Match the placard and the tires on the truck before ordering. Grey rows are placeholders only.'
 }
-], [4688,4734,4760,4774,4812,4858,4878,4917,5160]);
-RPF_REGISTER("g|945", [
+], [4694,4740,4766,4780,4818,4864,4884,4923,5166]);
+RPF_REGISTER("g|946", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Ford', model: 'F-150 Lightning', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Electric Parking Brake — 2025 Ford F-150 Lightning (Dead 12V = No Release)',
@@ -486,8 +486,8 @@ rows: [
 ],
 companion: 'P.245 park brake check: on a fairly steep hill facing downhill, foot on regular brake, set EPB; check holding with propulsion active and drive unit in N, slowly releasing regular brake until held by EPB only; separately check P mechanism with EPB released. Room in front, ready to brake — vehicle could move. DC charging procedure p.226 also calls for EPB applied, manually disengaged before driving. Rear-brake service mode, actuator and caliper numbers HELD — do not force pistons on owner-book evidence. Grey rows.'
 }
-], [10678,11163,11209]);
-RPF_REGISTER("g|964", [
+], [10684,11169,11215]);
+RPF_REGISTER("g|965", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Blazer EV', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Electric Cooling Fan — 2025 Chevrolet Blazer EV (Power-Electronics Loop)',
@@ -508,8 +508,8 @@ rows: [
 ],
 companion: 'Manual p.217 warning: cooling fan <b>may start at any time, including during charging</b>; when working near it disconnect fan motor lead and place start button OFF; temperature-controlled. Fuse <b>F07 100 Amp RAD FAN</b> (p.223). Keep radiator/condenser front clean, gently spray condenser vertically if dirty (pp.217/219). Active grille shutter shares F69 10 A among loads (p.227). Fan diameter, motor/module, shroud and part numbers HELD; 100 A fuse is circuit protection, not a motor rating to shop by. Grey rows.'
 }
-], [10895,11235]);
-RPF_REGISTER("g|1145", [
+], [10901,11241]);
+RPF_REGISTER("g|1146", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Blazer 3.6L V6 (LGX, VIN S, Automatic)',
@@ -540,8 +540,8 @@ rows: [
 ],
 companion: '2025 GM Cadillac XT6 Owner Manual 87847590 C (GMNA-Localizing-U.S./Canada-18213716, 2024 GM LLC, GM contentdelivery) p.366 lists <b>3.6L V6 (LGX), VIN code S, Automatic</b>, plug gap 0.80-0.90 mm. P.364: eighth VIN character is the engine code. Belt routing p.367. Towing p.276 is equipment-split: <b>without Trailer Package 1,000 lb, GCWR 6,001 lb, tongue 100 lb; with Trailer Package 4,000 lb (1,814 kg), GCWR 9,094 lb, tongue 400 lb</b> — verify the package by VIN/RPO, never by engine alone. Output, trims and gear count HELD; earlier-year interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12369,12641,12863]);
-RPF_REGISTER("g|1226", [
+], [12375,12647,12869]);
+RPF_REGISTER("g|1227", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Sonata', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Hyundai Sonata 2.5L (Set Of 4, Number Held)',
@@ -572,8 +572,8 @@ rows: [
 ],
 companion: 'Plan pp.323-326: <b>replace spark plugs — 2.0L, mileage-based only, yearly intervals do not apply</b> (footnote). Set of 4. No plug number, gap, heat range or torque in this book — HELD; never borrow the live 3.6L plug or a Wrangler 4xe plug, interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [13220,13358,13361]);
-RPF_REGISTER("g|1293", [
+], [13226,13364,13367]);
+RPF_REGISTER("g|1294", [
 {
 partId: 'tail-light-assembly', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
 title: 'Rear Lamp Assemblies — 2025 Ford Bronco (By Side/Equipment)',
@@ -604,8 +604,8 @@ rows: [
 ],
 companion: 'P.392 rear turn 21 W amber, back-up 16 W, rear marker (bulb type) 5 W; stop/tail not in the bulb table and LED per pp.334-335. Trunk-lid sedan lamps — hatchback lamps <b>NEEDS CONFIRMATION</b> at best. Positions HELD by VIN. Grey rows.'
 }
-], [13684,13771,13820]);
-RPF_REGISTER("g|1681", [
+], [13690,13777,13826]);
+RPF_REGISTER("g|1682", [
 {
 partId: 'fuses-relays', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Toyota Sequoia (Engine-Compartment Type A and Type B Boxes Plus Passenger-Side Panel — Verified for 2026 in the 2026 Owner\'s Manual; Ratings Held to the Box Covers)',
@@ -626,8 +626,8 @@ rows: [
 ],
 companion: 'Boxes and rule <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Checking and replacing fuses, printed p.506): replace a blown fuse with a <b>new fuse of an appropriate amperage rating — the rating is found on the fuse box lid</b> — and <b>always use a genuine Lexus fuse or equivalent</b>; only a type A fuse is removed with the pullout tool. The do-it-yourself list (p.478) repeats the rule: a fuse <b>with the same amperage rating as the original</b>. Individual circuit ratings are HELD to the box lids of the truck in front of you rather than printed from another source. Grey rows.'
 }
-], [19881,20021]);
-RPF_REGISTER("g|1710", [
+], [19887,20027]);
+RPF_REGISTER("g|1711", [
 {
 partId: 'tpms-sensor', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Chevrolet Trailblazer (System With Tire Fill Alert Verified for 2026 — Sensor Number HELD)',
@@ -658,8 +658,8 @@ rows: [
 ],
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [20551,20574,20636]);
-RPF_REGISTER("g|2074", [
+], [20557,20580,20642]);
+RPF_REGISTER("g|2088", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -680,8 +680,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29652,30100]);
-RPF_REGISTER("g|2214", [
+], [29713,30161]);
+RPF_REGISTER("g|2228", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',
@@ -722,4 +722,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> this generation has a fixed open grille - no active air flap / grille shutter was fitted to the 1995-1999 Monte Carlo; active grille shutters arrived on GM cars well over a decade later. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32415,32805,32907,33008]);
+], [32481,32871,32973,33074]);

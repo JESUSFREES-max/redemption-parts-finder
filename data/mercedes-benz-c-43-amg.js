@@ -64,4 +64,4 @@ rows: [
 ],
 companion: 'Spec: <b>MB 331.0 — DOT 4 Plus</b> (low-viscosity DOT 4, ISO 4925 Class 6), from the W206 car\'s own manual wording (\'Use only brake fluid approved to MB-Approval 331.0\'). The genuine bottle is <b>A0009890807</b> (DOT 4 Plus, 1 L family), named in Mercedes-Benz\'s chemical-products document. Replace every <b>2 years</b> (with Service B). No aftermarket cross row is printed — no maker page retrieved this pass prints MB 331.0 approval for a named bottle against the W206, so the spec + genuine number carry the entry. Plain non-LV DOT 4 does NOT meet 331.0.'
 }
-], [1531,1532,1533,1534,1535,1536]);
+], [1537,1538,1539,1540,1541,1542]);

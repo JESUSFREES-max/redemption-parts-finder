@@ -190,4 +190,4 @@ rows: [
 ],
 companion: '<b>Held honestly for 2026</b> — no pad number is printed for this SUV, exactly as the live prior-year layer holds it. No primary source read this run publishes a front pad part number for the 2026 iX, and the LCI makes guessing worse, not better: the press release records that the M70 carries <b>M Sport brakes with red-painted brake callipers</b> as standard (optional on xDrive45/xDrive60) — different brake hardware exists inside the 2026 lineup, and no number from any pre-LCI car, X5 or pad-maker catalog is printed here. Carried context, labelled: the live 2022–2025 iX entry records that this SUV runs four-wheel disc brakes with regenerative braking doing most of the slowing in daily driving, which is why the friction brakes on this heavy EV need inspection for <b>corrosion as well as wear</b> — lightly used pads and rotors can deteriorate while plenty of pad material remains. Grey rows are placeholders only.'
 }
-], [3354,3355,3356,3357,3358,3359,3360,3361,3362,23943,23944,23945,23946,23947,23948,23949,23950,23951,23952]);
+], [3360,3361,3362,3363,3364,3365,3366,3367,3368,23949,23950,23951,23952,23953,23954,23955,23956,23957,23958]);

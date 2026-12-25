@@ -69,4 +69,4 @@ rows: [
 ],
 companion: 'Spec: <b>DOT 4 LV</b> (low-viscosity DOT 4, ISO 4925 Class 6) — X4 M40i service data names the DOT 4 spec, and BMW AG\'s own part table identifies <b>83132405977</b> as the 1-litre DOT 4 LV bottle (ISO 4925 Class 6). Maker cross: <b>Pentosin DOT 4 LV</b>. <b>Traps:</b> ordinary non-LV DOT 4 is not the specified fluid for this car\'s DSC/ABS hydraulics, and silicone DOT 5 is never approved by BMW.'
 }
-], [1557,1558,1559,1560,1561,1562]);
+], [1563,1564,1565,1566,1567,1568]);

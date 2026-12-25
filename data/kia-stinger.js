@@ -242,4 +242,4 @@ rows: [
 ],
 companion: 'Spec entry — the Stinger owner\'s manual (CK, 2022 book read directly) instructs: "Replace the battery with a new battery (<b>CR2032</b>)" — the 3-volt lithium coin cell, one per smart key. No verified specific listing yet — grey rows.'
 }
-], [3562,3563,3564,3565,3566,3567,3568,3569,3570,3571,3572,3573,3574,3575,3576,3577,3578,3579,3580,3581]);
+], [3568,3569,3570,3571,3572,3573,3574,3575,3576,3577,3578,3579,3580,3581,3582,3583,3584,3585,3586,3587]);

@@ -133,7 +133,7 @@ url: 'https://www.amazon.com/dp/B0044AZ426?tag=redemptionm06-20' },
 ],
 companion: 'Replaceable CARTRIDGE element <b>04152-YZZA6</b> (04152-37010 family; supersedes 04152-YZZA3) — the XV50 2.5L gas and Hybrid share the 2AR cartridge housing, and the Hybrid\'s 2AR-FXE takes this element. The Amazon row is the verified genuine Toyota element listing for this exact number. <b>Trap:</b> this is a cartridge, NOT the 2018+ XV70 Hybrid\'s spin-on 90915-YZZN1 — do not cross the generations. Evidence note: corroborated by multiple catalogs/listings in the research pass; a direct Toyota catalog-page confirm is flagged for the next verify rotation.'
 }
-], [3,6,1817,1826,1834,1842,1850,2325]);
+], [3,6,1823,1832,1840,1848,1856,2331]);
 RPF_REGISTER("g|17", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -330,7 +330,7 @@ rows: [
 ],
 companion: 'Behind the glove box — switch off, panel out, unlock the cover claws, filter case out, <b>UP marks on filter and case pointing up</b> (procedure verified in the 2026 Hybrid owner\'s manual DIY pages, read first-hand). The number <b>87139-0C010 is carried</b> from this catalog\'s live 2022-2024 Tundra entry; the live 2025 entry held the number and neither 2026 book prints one, so it is labelled carried, confirm by VIN. Never run the system without a filter; replace at 30,000 mi per the 2026 maintenance-guide summaries (earlier in dusty or heavy-traffic use). No verified specific listing yet — grey rows.'
 }
-], [256,1608,17592]);
+], [256,1614,17598]);
 RPF_REGISTER("g|335", [
 {
 partId: 'brake-fluid', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
@@ -362,7 +362,7 @@ rows: [
 ],
 companion: '2025 Mazda CX-90 Owner\'s Manual, Lubricant Quality, printed p.10-64, read first-hand: <b>Mazda Genuine Brake Fluid or equivalent</b> — and the book prints <b>no DOT grade</b>. Scheduled Maintenance (printed pp.9-6 to 9-7; PHEV schedule agrees): brake fluid is replaced at every second maintenance visit, with the level inspected at every visit; keep the level between MAX and MIN (p.9-21). <b>Conflict disclosed, carried from the live entry:</b> secondary guides variously claim DOT 3 or DOT 4 for this car, but Mazda\'s own book names neither — the specification on your reservoir cap is the final word. Never DOT 5 silicone. Grey rows.'
 }
-], [1990,1991,15225]);
+], [1996,1997,15231]);
 RPF_REGISTER("g|372", [
 {
 partId: 'engine-air-filter', make: 'Hyundai', model: 'Kona', y0: 2024, y1: 2025,
@@ -395,7 +395,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Hyundai <b>28113-AA100</b> panel filter, carried from this catalog live 2021–2025 Elantra 2.0L entry (whose record notes maker/listing data naming the 2021–2026 Elantra 2.0L gas car) — labelled carried for 2026, confirm by VIN. <b>Scope from the live record: gas cars only — listings explicitly exclude the Hybrid and the N</b>, and the number is NOT extended to the N Line turbo here. 2026 schedule (CN7 manual via McFarland Hyundai): inspect at the 8,000 mi steps, replace at 24,000 mi and every 24,000 mi thereafter. Grey rows.'
 }
-], [2187,2389,18366]);
+], [2193,2395,18372]);
 RPF_REGISTER("g|421", [
 {
 partId: 'lug-nuts', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
@@ -427,7 +427,7 @@ rows: [
 ],
 companion: 'Torque entry, <b>carried</b> from the verified 2024–2025 Prologue layer: the owner manual\'s Technical Data specifies <b>wheel nut torque 140 lbf·ft (190 N·m)</b> — far above the 80 lbf·ft of a gas Honda, so do not torque this car from Honda habit. <b>Held:</b> the wheel-nut part number and thread size were not verified from a Honda source in any year, so no nut is specified here — match the nuts on the car. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [2448,2457,21202]);
+], [2454,2463,21208]);
 RPF_REGISTER("g|534", [
 {
 partId: 'key-fob-battery', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2025, y1: 2025,
@@ -459,7 +459,7 @@ rows: [
 ],
 companion: 'Verified in THIS car\'s own book: the 2025 Escalade IQ Owner Manual (GM 17925216), Battery Replacement — press the side button and pull the mechanical key out, use the key blade in the slot to remove the battery cover, pull the seal by its tab, remove the old battery without a metal object, and \' <b>Insert the new battery, positive side facing up. Replace with a CR2450 Lithium or equivalent battery.</b>\' Reseat the seal in its groove so the key stays sealed. <b>Trap — a real one, and the reason this entry exists:</b> the ICE Escalade\'s manuals print <b>CR2032</b> for the gasoline truck\'s key, and almost every \'Escalade key battery\' guide online is about that truck. The electric Escalade IQ is a different vehicle with a different key — its own manual says CR2450, and that is what is printed here. No verified specific listing yet — grey rows.'
 }
-], [3246,3255,3264]);
+], [3252,3261,3270]);
 RPF_REGISTER("g|698", [
 {
 partId: 'power-steering-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
@@ -634,7 +634,7 @@ rows: [
 ],
 companion: 'Verified for 2026: <b>Infiniti News (2026 Press Kit, read first-hand this run)</b> describes drive-mode tuning of the <b>electric power steering</b> on every 2026 QX80 — this SUV has <b>no hydraulic pump, reservoir or steering fluid to service</b>; the 2026 Owner\'s Manual capacities section (P.581) lists no steering fluid. Do not sell a power-steering fluid service on this car. Rack and motor numbers are HELD for Infiniti EPC data. No verified specific listing yet — grey rows.'
 }
-], [4406,4475,4533,4545,5955,7118,7360,8322,13015,16895,18519,20956]);
+], [4412,4481,4539,4551,5961,7124,7366,8328,13021,16901,18525,20962]);
 RPF_REGISTER("g|721", [
 {
 "partId": "power-steering-fluid",
@@ -873,8 +873,8 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> every 2026 Corolla uses <b>electric power steering — there is no power steering fluid, reservoir or pump to service</b>, carried from this catalog\'s live 2020–2025 Corolla and Corolla Hybrid entries and consistent with the 2026 manuals\' Steering tables, which list free play only (less than 1.2 in / 30 mm). This entry is shared and unscoped. A listing selling power steering fluid or a pump for this car is a wrong part on its face. Grey rows are placeholders only.'
 }
-], [4558,4575,4619,4635,4681,4683,4694,4710,4729,4804,4833,4850,4873,4887,4912,4948,5150,9225,10332,16886,16888,18015]);
-RPF_REGISTER("g|1116", [
+], [4564,4581,4625,4641,4687,4689,4700,4716,4735,4810,4839,4856,4879,4893,4918,4954,5156,9231,10338,16892,16894,18021]);
+RPF_REGISTER("g|1117", [
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 GMC Terrain CVT (Severe Service 45,000 mi)',
@@ -905,8 +905,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026, number held</b>: the genuine 2026 manual\'s Severe Service schedule (p.283) at <b>45,000 mi</b> is fluid only for the 8-speed but <b>fluid and filter for the CVT</b> — on a FWD car (the CVT pairing is verified in the transmission-fluid entry) the filter is a scheduled job part, not optional. Whether the 8-speed has a serviceable filter is not printed in the book. Filter, gasket/seal and fluid-quantity numbers HELD; seal audit owed with any hunt. Grey rows.'
 }
-], [12231,12413,20449]);
-RPF_REGISTER("g|1208", [
+], [12237,12419,20455]);
+RPF_REGISTER("g|1209", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Carnival', engine: '1.6L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Kia Carnival Hybrid 1.6L Turbo (0W-20 Full Synthetic — 5.07 qt)',
@@ -967,8 +967,8 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>5.07 US qt (4.8 L), full synthetic 0W-20 API SN PLUS/SP or ILSAC GF-6</b>, carried from the live 2025 hybrid entry (2025 KA4KH manual chapter10_8) and labelled carried for 2026. Same grade as the V6, <b>1.38 qt less</b> — grade alone never identifies the fill. Every 8,000 mi / 12 months normal per the 2025 schedule (carried); never oil additives. The hybrid oil FILTER number stays HELD (own entry). Grey rows.'
 }
-], [12991,16944,16985,17028,18391,18487]);
-RPF_REGISTER("g|1230", [
+], [12997,16950,16991,17034,18397,18493]);
+RPF_REGISTER("g|1231", [
 {
 partId: 'wheel-rim', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Wheels — 2025 Nissan Sentra (16/17/18 in, Offsets Printed)',
@@ -989,8 +989,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 wheel size, offset or part number, so none is printed. Wheel fitment splits by trim (Pro through AWD Pro S Plus) and by the mid-model-year change Volkswagen announces for 2026 — buy by trim, VIN and build date, and never borrow an ID. Buzz or earlier-year ID.4 wheel on name similarity. Grey rows are placeholders only.'
 }
-], [13280,22560]);
-RPF_REGISTER("g|1531", [
+], [13286,22566]);
+RPF_REGISTER("g|1532", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda CR-V Hybrid 2.0L (Set of 4 — NGK DILZKAR7G11Y, Honda 12290-6MA-J01 — Verified in the 2026 Hybrid Owner\'s Manual; Gap HELD)',
@@ -1031,8 +1031,8 @@ rows: [
 ],
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run) print <b>NGK DILZKAR7G11Y</b> — the same type as the gas car. The Honda number <b>12290-6MA-J01</b> is <b>carried</b> from this catalog\'s documented number for that NGK type — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b>. Replaced on Maintenance Minder sub item 4. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
 }
-], [17073,17796,17964,17965]);
-RPF_REGISTER("g|1662", [
+], [17079,17802,17970,17971]);
+RPF_REGISTER("g|1663", [
 {
 partId: 'front-axle-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Front Axle Fluid — 2026 Ford F-250 Super Duty 4WD (SAE 80W-90 XY-80W90-QL; 9.25 Axle 2.20 qt / 10.08 Axle 2.75 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1063,8 +1063,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>tables verified for 2026</b> in the genuine 2026 owner\'s manual\'s Front Axle sections: both axles take <b>Motorcraft SAE 80W-90 Premium Rear Axle Lubricant XY-80W90-QL, WSP-M2C197-A</b> — <b>9.25 axle 2.20 qt (2.08 L)</b> (limited-slip total includes 4.4 fl oz of Additive Friction Modifier XL-3, EST-M2C118-A), <b>10.08 axle 2.75 qt (2.6 L)</b>. Ford Media\'s 2026 sheet gives the F-450 its own front-suspension line (mono beam, WIDE front track), but neither source maps a front-axle size to the F-450 — identify the axle on the truck or by VIN first; the mapping stays HELD. 4WD only. Grey rows.'
 }
-], [19690,19732,19900]);
-RPF_REGISTER("g|1846", [
+], [19696,19738,19906]);
+RPF_REGISTER("g|1847", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Mercedes-Benz E-Class (Bolts, Not Lug Nuts — 2026 Torque HELD, See Companion)',
@@ -1095,8 +1095,8 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
-], [22982,23025,23103]);
-RPF_REGISTER("g|1960", [
+], [22988,23031,23109]);
+RPF_REGISTER("g|1966", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Outlet Pipe O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1169,8 +1169,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a turbo outlet pipe O-ring is fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25993,28446,28848,30217,30631,31385,31606]);
-RPF_REGISTER("g|2020", [
+], [26009,28502,28904,30278,30692,31446,31672]);
+RPF_REGISTER("g|2033", [
 {
 partId: 'front-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1401,8 +1401,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> on this car the front differential is integral with the transmission, so its fluid is the transmission fluid of the unit fitted (CVT fluid on gasoline forms, e-CVT fluid on the Hybrid) rather than a separate gear oil; no separate front-differential fluid is printed until the unit fitted is confirmed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26535,26832,26986,27203,27412,27636,27849,28063,28254,28479,28717,28931,29256,29419,29648,30096,30317,30532,30720,30913,31299,31482,31800]);
-RPF_REGISTER("g|2167", [
+], [26561,26868,27022,27244,27453,27682,27895,28109,28300,28535,28773,28987,29317,29480,29709,30157,30378,30593,30781,30974,31360,31543,31866]);
+RPF_REGISTER("g|2181", [
 {
 partId: 'glove-box', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Glove Box Door / Assembly - 2017-2022 Honda CR-V (HELD)',
@@ -1522,5 +1522,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the glove box door splits by latch form; a door that will not stay shut is the latch and the striker proven before the door is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Glove Box Door / Assembly - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the glove box door splits by latch form; a door that will not latch is the latch and the striker proven before the door is blamed. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31703,31943,32055,32157,32259,32358,32463,32565,32667,32769,32868,32974]);
+], [31769,32009,32121,32223,32325,32424,32529,32631,32733,32835,32934,33040,33142]);

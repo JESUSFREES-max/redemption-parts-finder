@@ -292,4 +292,4 @@ rows: [
 ],
 companion: 'HELD honestly for 2025 — no pad number is printed, exactly as the live 2019–2024 layer holds it. Carried context, labelled: that layer records three non-interchangeable front brake systems on the V8 truck — the G 550\'s standard steel brake, the AMG G 63\'s much larger high-performance brake, and the optional AMG carbon-ceramic system (gold calipers, dark marbled discs) — with no primary or Brembo-catalog source scoping a pad shape cleanly to the car by name. For 2025 the split only widens: a new inline-six G 550, a facelifted AMG G 63, and the electric G 580, whose regenerative braking changes pad wear and corrosion behaviour. Identify the system first (read the caliper through the wheel spokes), then order by VIN. Grey rows are placeholders only.'
 }
-], [3092,3093,3094,3095,3096,3097,3098,3099,3100,24083,24084,24085,24086,24087,24088,24089,24090,24091,24092,24423,24424,24425,24426,24427,24428,24429,24430,24431,24432]);
+], [3098,3099,3100,3101,3102,3103,3104,3105,3106,24089,24090,24091,24092,24093,24094,24095,24096,24097,24098,24429,24430,24431,24432,24433,24434,24435,24436,24437,24438]);

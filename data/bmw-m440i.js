@@ -52,4 +52,4 @@ rows: [
 ],
 companion: 'Iridium plugs, <b>set of 6</b> — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE M440i BY NAME: the G22 plug guide names "<b>G22/G23 430i, M440i</b>" for this BMW number with quantity <b>6 for the M440i</b>, and B58 fitment data lists the <b>M440i (G22/G23/G26)</b> among the Gen-2 B58TU cars taking 12122455258 / 96206 — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug from the old F32 440i — marketplace listings wrongly attach it to the G22 via copied Gen-1 content; it does NOT fit this car. <b>Hard scope stop:</b> 2025 and later cars take a different High Power plug — do NOT use this number on a 2025+ car.'
 }
-], [1463,1464,1465,1466]);
+], [1469,1470,1471,1472]);

@@ -198,7 +198,7 @@ rows: [
 ],
 companion: 'The hybrid\'s cartridge is <b>26350-2M000</b>: the Purflux (FRAM-group) maker catalog for its FA6880ECO element names the <b>Kia Sportage V (NQ5) 1.6 T-GDi Hybrid</b> by name and crosses the OE number 26350-2M000 to <b>FRAM CH12782ECO</b> and MAHLE OX 1121D (MANN HU 7070 z in the Febi cross data). <b>Trap:</b> it is a different element from the gas car\'s 26350-2S000 — the two cartridges sit in similar housings and are easy to mix up at the parts counter; order by powertrain, not by model name. No verified specific listing yet — grey rows.'
 }
-], [584,589,645,650,863,866,871,875,1873,1876,2397,5598]);
+], [584,589,645,650,863,866,871,875,1879,1882,2403,5604]);
 RPF_REGISTER("g|300", [
 {
 partId: 'brake-fluid', make: 'Cadillac', model: 'Escalade', y0: 2021, y1: 2025,
@@ -370,7 +370,7 @@ rows: [
 ],
 companion: 'Disclosure: carried from this catalog\'s live 2022-2024 Express brake-fluid entry — the 2022, 2023 and 2024 manuals read there all print <b>DOT 4</b>, after DOT 3 through 2021. The 2025 van is carryover — confirm by VIN, and do not back-apply DOT 4 to a 2019-2021 van or forward-apply the old DOT 3 here on habit. Only new fluid from a sealed container; brake fluid absorbs moisture, and DOT 5 silicone must never go in. Grey rows.'
 }
-], [1655,1683,1702,1720,1745,1748,1756,1765,1773,1799,1804,1809,1955,2192,3111,9855,16115]);
+], [1661,1689,1708,1726,1751,1754,1762,1771,1779,1805,1810,1815,1961,2198,3117,9861,16121]);
 RPF_REGISTER("g|572", [
 {
 partId: 'tire', make: 'Volvo', model: 'C40 Recharge', motor: 'Electric', y0: 2022, y1: 2024,
@@ -392,7 +392,7 @@ rows: [
 ],
 companion: 'Factory fitments from the EX40 User Manual\'s Approved tire pressure table (§15.3.1) — verified in the EX40\'s own manual, not assumed from the XC40 Recharge book it replaces: <b>both fitments are staggered, with a wider rear tire:</b> <b>19-inch:</b> front <b>235/50 R19</b> / rear <b>255/45 R19</b>. <b>20-inch:</b> front <b>235/45 R20</b> / rear <b>255/40 R20</b>. Cold pressures for up to five people are <b>41 psi (280 kPa) front and 42 psi (290 kPa) rear</b> on either fitment; the temporary spare (T125/70 R19) takes 60 psi (420 kPa). The manual is explicit: \' <b>Never swap the front and rear wheels</b>\' — so a \'set of four identical\' listing is the wrong buy for this SUV. The same table is also on the tire pressure label on the driver\'s door pillar; confirm the size against your car before ordering. No verified specific listing yet — grey rows.'
 }
-], [3424,3433]);
+], [3430,3439]);
 RPF_REGISTER("g|752", [
 {
 partId: 'brake-fluid', make: 'Chevrolet', model: 'Sonic', y0: 2020, y1: 2020,
@@ -414,7 +414,7 @@ rows: [
 ],
 companion: '2019 manual p.372. <b>Generation trap, verified both books:</b> 2019 = DOT 3, 2021-on = DOT 4. Do not carry either spec across. No verified specific listing yet — grey rows.'
 }
-], [4946,9698]);
+], [4952,9704]);
 RPF_REGISTER("g|764", [
 {
 partId: 'thermostat', make: 'BMW', model: '3 Series', y0: 2019, y1: 2025,
@@ -436,8 +436,8 @@ rows: [
 ],
 companion: 'Held-number entry — <b>no B58 module number is printed here, on purpose:</b> the sources found this pass put <b>two different OE families</b> on the B58 — 11537642854 on one side and 11538642559 / 11538843406 on the other — with no primary ETK source naming the <b>G30 540i specifically</b> to settle which belongs to this car (the split is likely an early/TU production split, but that is not verified either). The B48 module (11537644811, previous entry) does NOT fit this engine. <b>Confirm the module by VIN in the BMW catalog before ordering.</b> Grey rows are placeholders only.'
 }
-], [5264,5348]);
-RPF_REGISTER("g|963", [
+], [5270,5354]);
+RPF_REGISTER("g|964", [
 {
 partId: 'radiator-cap', make: 'Chevrolet', model: 'Blazer EV', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Cooling System Pressure Caps — 2025 Chevrolet Blazer EV (Tamper-Resistant, Qualified Technician)',
@@ -468,8 +468,8 @@ rows: [
 ],
 companion: '2025 manual pp.330-332: <b>electric vehicle cooling system pressure caps are tamper-resistant and must be fully installed on coolant surge tanks at all times; coolant should only be serviced by a qualified technician</b>. Caps not secured = coolant loss/electrical damage. HV tank+cap and rear HVAC tank under covers (p.330). Not an ICE radiator-cap routine; pressure rating/count/numbers HELD. Grey rows.'
 }
-], [10893,11030,11060]);
-RPF_REGISTER("g|1242", [
+], [10899,11036,11066]);
+RPF_REGISTER("g|1243", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Drive Belt Tensioner — 2025 Ford Explorer (Routings By Engine, p.366)',
@@ -490,8 +490,8 @@ rows: [
 ],
 companion: 'Companion to the drive belt entry: 2025 Mazda3 Owner Manual (8MS8-EA-24E) p.9-6 inspects the drive belts, and the book prints no tensioner number, travel check or replacement interval — HELD by VIN. Replace on measured wear or noise diagnosis, not on a guessed schedule. Grey rows.'
 }
-], [13351,14591]);
-RPF_REGISTER("g|1394", [
+], [13357,14597]);
+RPF_REGISTER("g|1395", [
 {
 partId: 'tire', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Tires — 2025 Mercedes-Benz GLC (Sizes And Pressures On The Vehicle Labels Only) — HELD',
@@ -532,8 +532,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints 2026 tire sizes or pressures, so neither is printed — the same hold as the 2025 layer, which recorded pressures as label-only (Tire and Loading Information placard on the B-pillar and the tire pressure table inside the fuel filler flap; carried X254 context). Equipment context read this run (Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run)): GLC 300 models come standard with 19-inch AMG wheels, with options up to 20 inches — wheel diameter alone does not pin a tire size. Read the size and pressures on the actual car\'s labels. Carried equipment trap: MOExtended run-flat cars carry no TIREFIT kit from the factory. Grey rows are placeholders only.'
 }
-], [14702,15864,22981,23069]);
-RPF_REGISTER("g|1449", [
+], [14708,15870,22987,23075]);
+RPF_REGISTER("g|1450", [
 {
 partId: 'drive-belt', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Porsche Macan (Ribbed Accessory Belt, All Gas Engines — Belt Number HELD, Order by VIN)',
@@ -584,8 +584,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly:</b> the 2025 Owner\'s Manual read this run prints no drive-belt number, routing or length for any engine in this batch, and no maker primary source read this run names a belt for the 2025 G70 — the B58, PHEV and S68 cars do not automatically share one belt, so no number is published rather than borrowed from another BMW model. Order by VIN and engine, lay any candidate against the old belt for rib count and length, and inspect the automatic tensioner and idlers with the belt off. Grey rows are placeholders only.'
 }
-], [15458,15502,15534,15723,16601]);
-RPF_REGISTER("g|1505", [
+], [15464,15508,15540,15729,16607]);
+RPF_REGISTER("g|1506", [
 {
 partId: 'ac-refrigerant', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Jaguar F-Pace (Type and Charge on the Under-Hood Label — Read the Car)',
@@ -636,8 +636,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> this catalog held the refrigerant type and charge at the 2025 scope — <b>NEEDS CONFIRMATION from the underhood label</b> — and no 2026 BMW source read this run prints either, so neither is asserted here and no refrigerant type is headlined on inference from other BMW cars. Charge by weight from the label on the actual car, never by pressure alone. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
-], [16036,16154,22650,22825,22912]);
-RPF_REGISTER("g|1534", [
+], [16042,16160,22656,22831,22918]);
+RPF_REGISTER("g|1535", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Hyundai Santa Fe — HELD',
@@ -678,8 +678,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no Subaru catalog line pinning a front pad number to this generation was verified for the 2025 car in this catalog, and none was verified for 2026, so none is printed — a pad number circulating in secondary roundups for this generation traces to other Subaru applications and is fenced out. Verified context for 2026 (Subaru USA): 4-wheel ventilated disc brakes, <b>12.4 in front / 11.8 in rear rotors</b> on the standard car and <b>12.6 in front</b> on the heavier-duty trims — pad shapes follow the caliper fitted, so compare pad shape, wear-sensor arrangement and hardware against the pads coming off YOUR car and confirm by VIN. The system runs DOT 3 / DOT 4 fluid — see the brake-fluid entry. Grey rows are placeholders only.'
 }
-], [17131,17172,17257,17407]);
-RPF_REGISTER("g|1566", [
+], [17137,17178,17263,17413]);
+RPF_REGISTER("g|1567", [
 {
 partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Honda Accord (Pair, EPB — Numbers HELD)',
@@ -720,8 +720,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> same basis as the front entry, with the electric parking brake at the rear — sizes, minimum thickness and numbers held by VIN. Rotors are a <b>pair</b>. Grey rows are placeholders only.'
 }
-], [17808,17978,18022,18108]);
-RPF_REGISTER("g|1739", [
+], [17814,17984,18028,18114]);
+RPF_REGISTER("g|1740", [
 {
 partId: 'iccu', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'ICCU — Integrated Charging Control Unit — 2026 Kia EV9 — HELD (No Number Verified for 2026)',
@@ -742,8 +742,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an ICCU part number for the 2026 Ioniq 5. Charging context verified this run is the port/charge-time side only (native NACS, CCS adapter times — Hyundai USA and the catalog\'s 2026 battery-charger entry). The ICCU is a high-voltage charging unit: diagnose charging faults with Hyundai service data, never swap in an EV6/Ioniq 6/GV60 unit on E-GMP similarity, and never guess a number from recall-era coverage of earlier cars. Grey rows are placeholders only.'
 }
-], [21041,22076]);
-RPF_REGISTER("g|1746", [
+], [21047,22082]);
+RPF_REGISTER("g|1747", [
 {
 partId: 'ignition-coils', make: 'Acura', model: 'ADX', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Acura ADX — HELD (No Number Verified in Any Year)',
@@ -996,8 +996,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this range uses coil-on-plug ignition with one coil per cylinder (four coils), and coil forms differ between the 2.4L, 1.5L turbo and 2.0L hybrid engines - match the coil to the engine fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [21360,26152,26321,26627,26796,27065,27341,27558,27772,27951,28114,28315,28569,28708,28910,29315,29634,29859,30060,30281,30685,30901,31274,31454,31761]);
-RPF_REGISTER("g|1877", [
+], [21366,26173,26342,26658,26832,27101,27382,27599,27818,27997,28160,28366,28625,28764,28966,29376,29695,29920,30121,30342,30746,30962,31335,31515,31827]);
+RPF_REGISTER("g|1878", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Hyundai Venue 1.6L — HELD (No Plug Type Verified For 2026; Job Quantity Is A Set Of 4)',
@@ -1018,8 +1018,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 Niro plug type, so none is headlined. This catalog\'s Niro research HELD the plugs for BOTH generations on the same evidence gap, and nothing read this run settles it: no Kia dealer-catalog or NGK-catalog application naming the Niro has been retrieved. <b>Lead, aggregator-tier only (disclosed, NOT headlined):</b> DENSO cross data lists the 18846-11070 plug family (= NGK SILZKR7B11 family) among Niro/Ioniq fitments, but 18846-11070 is a generic Hyundai/Kia number shared across many engines, and the twin Ioniq Hybrid\'s plugs were held on exactly this evidence. The job quantity is a <b>set of 4</b> — a single plug is never the job. CARRIED CONTEXT (labelled): the SG2 replacement interval recorded in the live research is 96,000 mi (the DE car\'s is 105,000 mi) — intervals carried, the plug number still owed a Kia dealer VIN-catalog or NGK Part Finder read. Buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
-], [23486,23506]);
-RPF_REGISTER("g|1948", [
+], [23492,23512]);
+RPF_REGISTER("g|1954", [
 {
 partId: 'rear-cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Cabin Air Filter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (NOT EQUIPPED)',
@@ -1050,8 +1050,8 @@ rows: [
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range has a single front cabin air filter behind the glove box - there is no separate rear cabin air filter fitted on this range to buy; the front filter is listed under its own cabin-air-filter entry. Confirm by VIN before ordering.'
 }
-], [25965,31126,31312]);
-RPF_REGISTER("g|2056", [
+], [25981,31187,31373]);
+RPF_REGISTER("g|2069", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1152,8 +1152,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: coolant type and capacity follow the engine fitted, and the coolant colour/spec changed inside this range by model year; no Ford specification line was verified first-hand in this build, so no spec or colour is printed as settled - the owner manual and the coolant reservoir label on the actual vehicle are the referees. Never mix coolant types. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26849,27003,27220,27429,28347,29689,29904,30115,30336,31502]);
-RPF_REGISTER("g|2061", [
+], [26885,27039,27261,27470,28398,29750,29965,30176,30397,31563]);
+RPF_REGISTER("g|2075", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -1194,8 +1194,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> water-cooled charge-air cooling applies only to forms so equipped in this range; no pump number was verified in this build, so none is printed - the cooling package on the actual truck is the referee, and a pump is condemned on proven flow evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28451,28853,30455,30835]);
-RPF_REGISTER("g|2196", [
+], [28507,28909,30516,30896]);
+RPF_REGISTER("g|2210", [
 {
 partId: 'steering-wheel-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Steering Wheel Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1285,5 +1285,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a steering wheel cover is a universal accessory matched to this wheel\'s diameter and must grip without slipping; a loose cover is a safety defect, not a fit. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Steering Wheel Cover - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a steering wheel cover is an accessory fit matched to the wheel diameter; a cover that slips on the wheel is never fitted. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31732,32186,32288,32492,32594,32696,32798,32900,33003]);
+], [31798,32252,32354,32558,32660,32762,32864,32966,33069,33171]);

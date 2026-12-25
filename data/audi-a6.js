@@ -393,4 +393,4 @@ rows: [
 ],
 companion: 'audiusa.com 2026 A6 page (read first-hand this run) names every car read <b>TFSI quattro S tronic</b> and its footer <b>7-Speed Automatic</b>; EPA lists the car as <b>Automatic (AM-S7)</b> — the 7-speed dual-clutch type is verified for 2026. <b>HELD on the fluid:</b> no primary source read this run pins the S tronic fluid number or capacity for 2026, so neither is headlined. <b>CRITICAL trap — nothing is carried here:</b> the live 2019-2025 V6 A6 drove through an 8-speed Tiptronic (0D5) with its own fills; that gearbox and its capacities do NOT apply to this 7-speed car, so no carried figure is offered. Grey rows are placeholders only.'
 }
-], [1281,1282,1283,1284,1285,1286,5318,5319,5320,5321,5322,5323,5324,5325,5326,5327,5328,5329,5330,5331,5332,5333,5334,5335,5336,5337,23247,23248,23249,23250,23251,23252,23253,23254,23255,23256]);
+], [1287,1288,1289,1290,1291,1292,5324,5325,5326,5327,5328,5329,5330,5331,5332,5333,5334,5335,5336,5337,5338,5339,5340,5341,5342,5343,23253,23254,23255,23256,23257,23258,23259,23260,23261,23262]);

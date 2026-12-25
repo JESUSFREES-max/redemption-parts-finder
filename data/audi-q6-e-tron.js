@@ -191,4 +191,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2027 verification. Carried from the live 2025 Audi Q6 e-tron layer, where the Q6\'s own book wheel-change procedure verifies: <b>the wheel bolts must be tightened to 120 ft lbs (160 Nm)</b>, in a diagonal pattern, checked with a torque wrench. <b>Held, as in the live layer:</b> no thread pitch or socket size is published, so neither is printed. No 2027 manual was read this run. Grey rows.'
 }
-], [3480,3481,3482,3483,3484,3485,3486,3487,3488,24213,24214,24215,24216,24217,24218,24219,24220,24221,24222]);
+], [3486,3487,3488,3489,3490,3491,3492,3493,3494,24219,24220,24221,24222,24223,24224,24225,24226,24227,24228]);

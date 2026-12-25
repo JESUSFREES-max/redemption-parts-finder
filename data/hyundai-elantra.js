@@ -1714,6 +1714,61 @@ rows: [
 companion: '<b>Held honestly:</b> an engine oil dipstick IS fitted — the 2013 Owner\'s Manual (§7, Engine Oil) gives the dipstick level-check procedure (level between F and L) — but the manual prints no dipstick O-ring number or size, and whether the O-ring is sold separately from the dipstick/guide assembly was not primary-verified. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 },
 {
+partId: 'magnetic-oil-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Magnetic Oil Drain Plug — 2013 Hyundai Elantra (1.8L Nu)',
+oemBrand: 'Hyundai', oemPart: '21512-23001',
+rows: [
+{ brand: 'Votex', part: 'DP001 (M14x1.5, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07SMPN7B3?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'MP-02 (M14x1.5, stainless, magnetic)', price: '$24.00', where: 'eBay',
+url: 'https://www.ebay.com/itm/156660127140?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Gold Plug', part: 'MP-02', price: '—', where: 'Amazon', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm thread length, 17 mm hex — factory plug <b>21512-23001</b> (Berner OE datasheet; Kia USA lists the one plug for both Sorento engines), gasket 21513-23001. <b>Length warning:</b> the look-alike 21512-27000 family is the same thread but 23 mm long — do not substitute it without checking pan clearance. The Votex DP001 Amazon interchange list names 21512-23001 directly; Gold Plug MP-02 is maker-listed for Kia/Hyundai engines. Torque 25.3–32.5 ft-lb — factory-service-manual republication value (a weaker secondary source prints 22–26 ft-lb; the manual range is the one carried).',
+companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
+},
+{
+partId: 'dipstick', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Engine Oil Dipstick — 2013 Hyundai Elantra (1.8L Nu)',
+oemBrand: 'Hyundai', oemPart: '26611-2E021',
+rows: [
+{ brand: 'Hyundai', part: '26611-2E021', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: '26611-2E021', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Engine oil dipstick for this car. Sourcing stated plainly: 26611-2E021 is a genuine Hyundai number (HyundaiPartsDeal); its Elantra 1.8L application rests on Dorman / A-Premium interchanges rather than a captured Hyundai Elantra diagram, so confirm against the old stick before ordering. This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
+},
+{
+partId: 'transmission-dipstick', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Transmission Dipstick — 2013 Hyundai Elantra (6-Speed Automatic)',
+oemBrand: 'Hyundai', oemPart: 'Transmission Dipstick — NOT EQUIPPED (sealed automatic; level is set at the overflow/level plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Hyundai', part: 'Transmission Dipstick — NOT EQUIPPED (sealed automatic; level is set at the overflow/level plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Transmission Dipstick — NOT EQUIPPED (sealed automatic; level is set at the overflow/level plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This automatic has <b>no transmission dipstick</b> — level is set at the level/overflow plug. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Magnetic Transmission Drain Plug — 2013 Hyundai Elantra (6-Speed Automatic)',
+oemBrand: 'Hyundai', oemPart: '45286-3B010 (level/overflow plug — nylon)',
+rows: [
+{ brand: 'Hyundai', part: 'Transmission Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Transmission Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> level/overflow plug (Auveco OE cross, fits Elantra 2010–2015) — no metal magnetic equivalent exists for it. <b>Drain plug:</b> an M14x1.5 drain thread appears only in a replacement-pan catalog (Spectra) — that is not a primary verification, so no thread is printed for the drain and no magnetic plug is matched yet.',
+companion: '<b>Honest position:</b> the verified plug on this gearbox is the nylon level plug, and a magnet does not belong in it. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Magnetic Differential Drain Plug — 2013 Hyundai Elantra (1.8L Nu)',
+oemBrand: 'Hyundai', oemPart: 'Differential Drain Plug — NOT EQUIPPED (front-wheel drive; the differential is internal to the transaxle and shares its fluid — there is no separate differential drain or fill plug)',
+rows: [
+{ brand: 'Hyundai', part: 'Differential Drain Plug — NOT EQUIPPED (FWD, internal to transaxle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai', part: 'Differential Drain Plug — NOT EQUIPPED (FWD, internal to transaxle)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. See the transmission entries in this catalog for the fluid-service hardware that does exist.'
+},
+{
 partId: 'oil-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oil Drain Plug — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
 oemBrand: 'Hyundai', oemPart: 'Oil Drain Plug — number HELD',
@@ -4437,4 +4492,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a car cover is matched to body form (sedan vs coupe) and mirror/antenna form; a cover goes only on a clean car - a cover on grit grinds the paint it was bought to protect. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [388,389,390,391,2389,2390,2391,2392,2393,2394,2395,2396,2397,2398,2399,2879,2880,2881,2882,2883,2884,2885,7053,7054,7055,7056,7057,7058,7059,7060,7061,7062,7063,7064,7065,7066,7067,7068,7069,7070,7071,7072,13992,13993,13994,13995,13996,13997,13998,13999,14000,14001,14002,14003,14004,14005,14006,14007,14008,14009,14010,14011,14012,14013,14014,14015,14016,14017,14018,14019,14020,14021,14022,14023,14024,18362,18363,18364,18365,18366,18367,18368,18369,18370,18371,18372,18373,18374,18375,18376,18377,18378,18379,18380,18381,18382,18383,18384,18385,18386,18387,18388,18389,18390,18391,18392,18393,18394,18395,18396,18397,18398,18399,18400,18401,18402,18403,26040,26041,26042,26043,26044,26045,26046,26047,26048,26049,26050,26051,26052,26053,26054,26055,26056,26057,26058,26059,26060,26061,26062,26063,26064,26065,26066,26067,26068,26069,26070,26071,26072,26073,26074,26075,26076,26077,26078,26079,26080,26081,26082,26083,26084,26085,26086,26087,26088,26089,26090,26091,26092,26093,26094,26095,26096,26097,26098,26099,26100,26101,26102,26103,26104,26105,26106,26107,26108,26109,26110,26111,26112,26113,26114,26115,26116,26117,26118,26119,26120,26121,26122,26123,26124,26125,26126,26127,26128,26129,26130,26131,26132,26133,26134,26135,26136,26137,26138,26139,26140,26141,26142,26143,26144,26145,26146,26147,26148,26149,26150,26151,26152,26153,26154,26155,26156,26157,26158,26159,26160,26161,26162,26163,26164,26165,26166,26167,26168,26169,26170,26171,26172,26173,26174,26175,26176,26177,26178,26179,26180,26181,26182,26183,26184,26185,26186,26187,26188,26189,26190,26191,26192,26193,26194,26195,26196,26197,26198,26199,26200,26201,26202,26203,26204,26205,26206,26207,26208,26209,26210,26211,26212,26213,26214,26215,26216,26217,26218,26219,26220,26221,26222,26223,26224,26225,26226,26227,26228,26229,26230,26231,26232,26233,26234,26235,26236,26237,26238,26239,26240,26241,26242,26243,26244,26245,26246,26247,26248,26249,26250,26251,26252,26253,26254,26255,26256,26257,26258,26259,26260,26261,32802,32803,32804,32805,32806,32807,32808,32809,32810,32811,32812,32813,32814,32815,32816,32817,32818,32819,32820,32821,32822,32823,32824,32825,32826,32827,32828,32829,32830,32831,32832,32833,32834,32835,32836,32837,32838,32839,32840,32841,32842,32843,32844,32845,32846,32847,32848,32849,32850,32851,32852,32853,32854,32855,32856,32857,32858,32859,32860,32861,32862,32863,32864,32865,32866,32867,32868,32869,32870,32871,32872,32873,32874,32875,32876,32877,32878,32879,32880,32881,32882,32883,32884,32885,32886,32887,32888,32889,32890,32891,32892,32893,32894,32895,32896,32897,32898,32899,32900,32901,32902,32903]);
+], [388,389,390,391,2395,2396,2397,2398,2399,2400,2401,2402,2403,2404,2405,2885,2886,2887,2888,2889,2890,2891,7059,7060,7061,7062,7063,7064,7065,7066,7067,7068,7069,7070,7071,7072,7073,7074,7075,7076,7077,7078,13998,13999,14000,14001,14002,14003,14004,14005,14006,14007,14008,14009,14010,14011,14012,14013,14014,14015,14016,14017,14018,14019,14020,14021,14022,14023,14024,14025,14026,14027,14028,14029,14030,18368,18369,18370,18371,18372,18373,18374,18375,18376,18377,18378,18379,18380,18381,18382,18383,18384,18385,18386,18387,18388,18389,18390,18391,18392,18393,18394,18395,18396,18397,18398,18399,18400,18401,18402,18403,18404,18405,18406,18407,18408,18409,26056,26057,26058,26059,26060,26061,26062,26063,26064,26065,26066,26067,26068,26069,26070,26071,26072,26073,26074,26075,26076,26077,26078,26079,26080,26081,26082,26083,26084,26085,26086,26087,26088,26089,26090,26091,26092,26093,26094,26095,26096,26097,26098,26099,26100,26101,26102,26103,26104,26105,26106,26107,26108,26109,26110,26111,26112,26113,26114,26115,26116,26117,26118,26119,26120,26121,26122,26123,26124,26125,26126,26127,26128,26129,26130,26131,26132,26133,26134,26135,26136,26137,26138,26139,26140,26141,26142,26143,26144,26145,26146,26147,26148,26149,26150,26151,26152,26153,26154,26155,26156,26157,26158,26159,26160,26161,26162,26163,26164,26165,26166,26167,26168,26169,26170,26171,26172,26173,26174,26175,26176,26177,26178,26179,26180,26181,26182,26183,26184,26185,26186,26187,26188,26189,26190,26191,26192,26193,26194,26195,26196,26197,26198,26199,26200,26201,26202,26203,26204,26205,26206,26207,26208,26209,26210,26211,26212,26213,26214,26215,26216,26217,26218,26219,26220,26221,26222,26223,26224,26225,26226,26227,26228,26229,26230,26231,26232,26233,26234,26235,26236,26237,26238,26239,26240,26241,26242,26243,26244,26245,26246,26247,26248,26249,26250,26251,26252,26253,26254,26255,26256,26257,26258,26259,26260,26261,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,32868,32869,32870,32871,32872,32873,32874,32875,32876,32877,32878,32879,32880,32881,32882,32883,32884,32885,32886,32887,32888,32889,32890,32891,32892,32893,32894,32895,32896,32897,32898,32899,32900,32901,32902,32903,32904,32905,32906,32907,32908,32909,32910,32911,32912,32913,32914,32915,32916,32917,32918,32919,32920,32921,32922,32923,32924,32925,32926,32927,32928,32929,32930,32931,32932,32933,32934,32935,32936,32937,32938,32939,32940,32941,32942,32943,32944,32945,32946,32947,32948,32949,32950,32951,32952,32953,32954,32955,32956,32957,32958,32959,32960,32961,32962,32963,32964,32965,32966,32967,32968,32969]);

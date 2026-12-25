@@ -48,4 +48,4 @@ rows: [
 ],
 companion: 'Iridium plugs, set of 4 — BMW <b>12122455258</b> (also carried as 12125A4EF60) is the NGK <b>SILZKGR8E8S</b>, current NGK stock <b>96206</b>. Verified FOR THE 230i BY NAME: NGK fitment data for the <b>2 Coupe (G42) 230i, B48</b> names this plug family — the earlier NGK stock 95248 (SILZKGR8C8S) is superseded by 96206 for this same BMW number, so 96206 is the buy. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the OLDER F22-generation plug — marketplace listings wrongly attach it to the 2022 G42; it does NOT fit this car.'
 }
-], [1393,1394,1395,1396]);
+], [1399,1400,1401,1402]);

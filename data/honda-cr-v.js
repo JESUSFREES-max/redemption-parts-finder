@@ -2964,6 +2964,63 @@ rows: [
 companion: '<b>Held honestly:</b> the engine oil dipstick IS fitted (the Owners Manual describes inserting it fully into its guide). No primary Honda number for a dipstick tube/guide O-ring was read in this build. Trap stated: 91301-R40-A01 is identified in Honda SB 12-089 as the OIL PUMP O-ring for 2010-11 CR-Vs - it is not carried here as a dipstick O-ring. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSBs 99-030 / 12-089 / 18-114 / 19-032, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
+partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Magnetic Oil Drain Plug — 2016 Honda CR-V (2.4L K24W9)',
+oemBrand: 'Honda', oemPart: '90009-R70-A00',
+rows: [
+{ brand: 'Votex', part: 'DP001 (M14x1.5, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07SMPN7B3?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'MP-02 (M14x1.5, stainless, magnetic)', price: '$24.00', where: 'eBay',
+url: 'https://www.ebay.com/itm/156660127140?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Gold Plug', part: 'MP-02', price: '—', where: 'Amazon', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00</b> (Honda DreamShop), washer 94109-14000. Torque 29 ft-lb (39 Nm) — secondary service-data value; Honda does not print it in the catalog. The Votex DP001 Amazon interchange list names this OE number directly; Gold Plug MP-02 is the maker-listed magnetic plug for this Honda plug (its OEM equivalents include the superseded 90009-PY3-000). Do not confuse Gold Plug AP-04 — that is M12x1.75 for GM cars.',
+companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
+},
+{
+partId: 'dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Engine Oil Dipstick — 2016 Honda CR-V (2.4L K24W9)',
+oemBrand: 'Honda', oemPart: '15650-5A2-A04',
+rows: [
+{ brand: 'Honda', part: '15650-5A2-A04', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '15650-5A2-A04', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory engine oil dipstick for this car (Honda DreamShop catalog number). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
+},
+{
+partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Transmission Dipstick — 2016 Honda CR-V (2.4L K24W9)',
+oemBrand: 'Honda', oemPart: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Magnetic Transmission Drain Plug (CVT) — 2016 Honda CR-V (2.4L K24W9)',
+oemBrand: 'Honda', oemPart: '90081-PX4-003',
+rows: [
+{ brand: 'Gold Plug', part: 'AP-05 / AP-05S (M18x1.5 candidate)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Gold Plug', part: 'AP-05 / AP-05S (M18x1.5 candidate)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Votex', part: 'DP007 (M18x1.5 candidate)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Votex', part: 'DP007 (M18x1.5 candidate)', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Plug:</b> Honda 90081-PX4-003, catalogued as BOLT, PLUG (18MM), washer 90471-PX4-000 (Honda DreamShop). Honda publishes the 18 mm diameter but <b>not the thread pitch</b> for this plug, so no magnetic plug is claimed as an OE cross: Gold Plug AP-05 / AP-05S and Votex DP007 are M18x1.5 <b>thread-matched candidates only</b> — confirm the pitch on the old plug before ordering one.',
+companion: 'The CVT drain plug on this car. A magnetic plug here is worthwhile — CVT wear metal is fine and the factory plug is plain — but Redemption will not print a pitch Honda does not publish. Measure the old plug (an M18 thread gauge reading settles it in seconds) and the M18x1.5 magnetic candidates above become a verified fit. Level is set at the check plug; there is no dipstick (see Transmission Dipstick in this catalog).'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Magnetic Differential Drain Plug (Rear) — 2016 Honda CR-V AWD (2.4L)',
+oemBrand: 'Honda', oemPart: 'Rear Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the rear differential drain and fill plugs exist, but the sources conflict — the PartSouq diagram shows 90081-PWT-000 (20 mm) in both positions while a service table shows an 18 mm drain and a 20 mm fill. A VIN-specific diagram pull is owed before any number or thread prints here, and no magnetic plug can be matched responsibly until that lands. Confirm by VIN before ordering.'
+},
+{
 partId: 'oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oil Drain Plug & Washer - 2016 Honda CR-V 2.4L K24W9',
 oemBrand: 'Honda', oemPart: 'Drain plug washer 94109-14000 (14 mm) verified - plug number HELD; torque 29 lb-ft',
@@ -4543,6 +4600,63 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Dipstick Tube O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on forms in this range that carry a conventional dipstick tube; no O-ring number was verified in this build, so none is printed - O-ring form follows the engine fitted, and a disturbed tube O-ring is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Magnetic Oil Drain Plug — 2017–2022 Honda CR-V (1.5L L15)',
+oemBrand: 'Honda', oemPart: '90009-R70-A00',
+rows: [
+{ brand: 'Votex', part: 'DP001 (M14x1.5, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07SMPN7B3?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'MP-02 (M14x1.5, stainless, magnetic)', price: '$24.00', where: 'eBay',
+url: 'https://www.ebay.com/itm/156660127140?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Gold Plug', part: 'MP-02', price: '—', where: 'Amazon', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00</b> (Honda DreamShop), washer 94109-14000. Torque 29 ft-lb (39 Nm) — secondary service-data value; Honda does not print it in the catalog. The Votex DP001 Amazon interchange list names this OE number directly; Gold Plug MP-02 is the maker-listed magnetic plug for this Honda plug (its OEM equivalents include the superseded 90009-PY3-000). Do not confuse Gold Plug AP-04 — that is M12x1.75 for GM cars.',
+companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
+},
+{
+partId: 'dipstick', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Engine Oil Dipstick — 2017–2022 Honda CR-V (1.5L L15)',
+oemBrand: 'Honda', oemPart: '15650-59B-000',
+rows: [
+{ brand: 'Honda', part: '15650-59B-000', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: '15650-59B-000', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory engine oil dipstick for this car (Honda DreamShop catalog number). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
+},
+{
+partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Transmission Dipstick — 2017–2022 Honda CR-V (1.5L L15)',
+oemBrand: 'Honda', oemPart: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Transmission Dipstick — NOT EQUIPPED (Honda CVT is sealed; level is set at the check plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Magnetic Transmission Drain Plug (CVT) — 2017–2022 Honda CR-V (1.5L L15)',
+oemBrand: 'Honda', oemPart: '90081-PX4-003',
+rows: [
+{ brand: 'Gold Plug', part: 'AP-05 / AP-05S (M18x1.5 candidate)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Gold Plug', part: 'AP-05 / AP-05S (M18x1.5 candidate)', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Votex', part: 'DP007 (M18x1.5 candidate)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Votex', part: 'DP007 (M18x1.5 candidate)', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Plug:</b> Honda 90081-PX4-003, catalogued as BOLT, PLUG (18MM), washer 90471-PX4-000 (Honda DreamShop). Honda publishes the 18 mm diameter but <b>not the thread pitch</b> for this plug, so no magnetic plug is claimed as an OE cross: Gold Plug AP-05 / AP-05S and Votex DP007 are M18x1.5 <b>thread-matched candidates only</b> — confirm the pitch on the old plug before ordering one.',
+companion: 'The CVT drain plug on this car. A magnetic plug here is worthwhile — CVT wear metal is fine and the factory plug is plain — but Redemption will not print a pitch Honda does not publish. Measure the old plug (an M18 thread gauge reading settles it in seconds) and the M18x1.5 magnetic candidates above become a verified fit. Level is set at the check plug; there is no dipstick (see Transmission Dipstick in this catalog).'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
+title: 'Magnetic Differential Drain Plug (Rear) — 2017–2022 Honda CR-V AWD (1.5L)',
+oemBrand: 'Honda', oemPart: 'Rear Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Rear Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Rear Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Held honestly:</b> the AWD rear differential has drain and fill plugs, but their numbers and threads were not verified in a primary Honda source in this build, so nothing prints and no magnetic plug is matched yet. The CVT drain plug research for this car (see Magnetic Transmission Drain Plug) shows the pattern to verify against. Confirm by VIN before ordering.'
 },
 {
 partId: 'oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -8420,4 +8534,4 @@ rows: [
 ],
 companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: a cover for this car is a generic size class or a custom-fit cover cut to the 2016 CR-V shape (mirror pockets and the roof antenna are the fit points). Indoor dust cover and outdoor weather cover are different products - the use decides the class, not a part number. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29,30,44,46,141,424,425,426,427,4114,4115,4116,4117,4118,4119,4120,4121,4122,4123,4335,4336,4337,4338,4339,4340,4341,4342,4343,4344,4345,4346,4347,4348,4349,4350,5502,5503,5504,5505,5506,5507,5508,5509,5510,5511,6812,6813,6814,6815,6816,6817,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,6831,7431,7432,7433,7434,7435,7436,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7450,7901,7902,7903,7904,7905,7906,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,7920,13519,13520,13521,13522,13523,13524,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,13552,17054,17055,17056,17057,17058,17059,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,17095,26262,26263,26264,26265,26266,26267,26268,26269,26270,26271,26272,26273,26274,26275,26276,26277,26278,26279,26280,26281,26282,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460,26461,26462,26463,26464,26465,26466,26467,26468,26469,26470,26471,26472,26473,26474,26475,26476,26477,26478,26479,26480,26481,26482,26483,31565,31566,31567,31568,31569,31570,31571,31572,31573,31574,31575,31576,31577,31578,31579,31580,31581,31582,31583,31584,31585,31586,31587,31588,31589,31590,31591,31592,31593,31594,31595,31596,31597,31598,31599,31600,31601,31602,31603,31604,31605,31606,31607,31608,31609,31610,31611,31612,31613,31614,31615,31616,31617,31618,31619,31620,31621,31622,31623,31624,31625,31626,31627,31628,31629,31630,31631,31632,31633,31634,31635,31636,31637,31638,31639,31640,31641,31642,31643,31644,31645,31646,31647,31648,31649,31650,31651,31652,31653,31654,31655,31656,31657,31658,31659,31660,31661,31662,31663,31664,31665,31666,31667,31668,31669,31670,31671,31672,31673,31674,31675,31676,31677,31678,31679,31680,31681,31682,31683,31684,31685,31686,31687,31688,31689,31690,31691,31692,31693,31694,31695,31696,31697,31698,31699,31700,31701,31702,31703,31704,31705,31706,31707,31708,31709,31710,31711,31712,31713,31714,31715,31716,31717,31718,31719,31720,31721,31722,31723,31724,31725,31726,31727,31728,31729,31730,31731,31732,31733,31734,31735,31736,31737,31738,31739,31740,31741,31742,31743,31744,31745,31746,31747,31748,31749,31750,31751,31752,31753,31754,31755,31756,31757,31758,31759,31760,31761,31762,31763,31764,31765,31766,31767,31768,31769,31770,31771,31772,31773,31774,31775,31776,31777,31778,31779,31780,31781,31782,31783,31784,31785,31786,31787,31788,31789,31790,31791,31792,31793,31794,31795,31796,31797,31798,31799,31800,31801,31802,31803,31804,31805,31806,31807,31808,31809,31810,31811,31812,31813,31814,31815,31816,31817,31818,31819,31820,31821,31822,31823,31824,31825,31826,31827,31828,31829,31830,31831,31832,31833,31834,31835,31836,31837,31838,31839,31840,31841,31842,31843,31844,31845,31846,31847,31848,31849,31850,31851,31852,31853,31854,31855,31856,31857,31858,31859,31860,31861,31862,31863,31864,31865,31866,31867,31868,31869,31870,31871,31872,31873,31979,31980,31981,31982,31983,31984,31985,31986,31987,31988,31989,31990,31991,31992,31993,31994,31995,31996,31997,31998,31999,32000,32001,32002,32003,32004,32005,32006,32007,32008,32009,32010,32011,32012,32013,32014,32015,32016,32017,32018,32019,32020,32021,32022,32023,32024,32025,32026,32027,32028,32029,32030,32031,32032,32033,32034,32035,32036,32037,32038,32039,32040,32041,32042,32043,32044,32045,32046,32047,32048,32049,32050,32051,32052,32053,32054,32055,32056,32057,32058,32059,32060,32061,32062,32063,32064,32065,32066,32067,32068,32069,32070,32071,32072,32073,32074,32075,32076,32077,32078,32079,32080,32081,32082,32083,32084,32085,32086,32087]);
+], [29,30,44,46,141,424,425,426,427,4120,4121,4122,4123,4124,4125,4126,4127,4128,4129,4341,4342,4343,4344,4345,4346,4347,4348,4349,4350,4351,4352,4353,4354,4355,4356,5508,5509,5510,5511,5512,5513,5514,5515,5516,5517,6818,6819,6820,6821,6822,6823,6824,6825,6826,6827,6828,6829,6830,6831,6832,6833,6834,6835,6836,6837,7437,7438,7439,7440,7441,7442,7443,7444,7445,7446,7447,7448,7449,7450,7451,7452,7453,7454,7455,7456,7907,7908,7909,7910,7911,7912,7913,7914,7915,7916,7917,7918,7919,7920,7921,7922,7923,7924,7925,7926,13525,13526,13527,13528,13529,13530,13531,13532,13533,13534,13535,13536,13537,13538,13539,13540,13541,13542,13543,13544,13545,13546,13547,13548,13549,13550,13551,13552,13553,13554,13555,13556,13557,13558,17060,17061,17062,17063,17064,17065,17066,17067,17068,17069,17070,17071,17072,17073,17074,17075,17076,17077,17078,17079,17080,17081,17082,17083,17084,17085,17086,17087,17088,17089,17090,17091,17092,17093,17094,17095,17096,17097,17098,17099,17100,17101,26283,26284,26285,26286,26287,26288,26289,26290,26291,26292,26293,26294,26295,26296,26297,26298,26299,26300,26301,26302,26303,26304,26305,26306,26307,26308,26309,26310,26311,26312,26313,26314,26315,26316,26317,26318,26319,26320,26321,26322,26323,26324,26325,26326,26327,26328,26329,26330,26331,26332,26333,26334,26335,26336,26337,26338,26339,26340,26341,26342,26343,26344,26345,26346,26347,26348,26349,26350,26351,26352,26353,26354,26355,26356,26357,26358,26359,26360,26361,26362,26363,26364,26365,26366,26367,26368,26369,26370,26371,26372,26373,26374,26375,26376,26377,26378,26379,26380,26381,26382,26383,26384,26385,26386,26387,26388,26389,26390,26391,26392,26393,26394,26395,26396,26397,26398,26399,26400,26401,26402,26403,26404,26405,26406,26407,26408,26409,26410,26411,26412,26413,26414,26415,26416,26417,26418,26419,26420,26421,26422,26423,26424,26425,26426,26427,26428,26429,26430,26431,26432,26433,26434,26435,26436,26437,26438,26439,26440,26441,26442,26443,26444,26445,26446,26447,26448,26449,26450,26451,26452,26453,26454,26455,26456,26457,26458,26459,26460,26461,26462,26463,26464,26465,26466,26467,26468,26469,26470,26471,26472,26473,26474,26475,26476,26477,26478,26479,26480,26481,26482,26483,26484,26485,26486,26487,26488,26489,26490,26491,26492,26493,26494,26495,26496,26497,26498,26499,26500,26501,26502,26503,26504,26505,26506,26507,26508,26509,31626,31627,31628,31629,31630,31631,31632,31633,31634,31635,31636,31637,31638,31639,31640,31641,31642,31643,31644,31645,31646,31647,31648,31649,31650,31651,31652,31653,31654,31655,31656,31657,31658,31659,31660,31661,31662,31663,31664,31665,31666,31667,31668,31669,31670,31671,31672,31673,31674,31675,31676,31677,31678,31679,31680,31681,31682,31683,31684,31685,31686,31687,31688,31689,31690,31691,31692,31693,31694,31695,31696,31697,31698,31699,31700,31701,31702,31703,31704,31705,31706,31707,31708,31709,31710,31711,31712,31713,31714,31715,31716,31717,31718,31719,31720,31721,31722,31723,31724,31725,31726,31727,31728,31729,31730,31731,31732,31733,31734,31735,31736,31737,31738,31739,31740,31741,31742,31743,31744,31745,31746,31747,31748,31749,31750,31751,31752,31753,31754,31755,31756,31757,31758,31759,31760,31761,31762,31763,31764,31765,31766,31767,31768,31769,31770,31771,31772,31773,31774,31775,31776,31777,31778,31779,31780,31781,31782,31783,31784,31785,31786,31787,31788,31789,31790,31791,31792,31793,31794,31795,31796,31797,31798,31799,31800,31801,31802,31803,31804,31805,31806,31807,31808,31809,31810,31811,31812,31813,31814,31815,31816,31817,31818,31819,31820,31821,31822,31823,31824,31825,31826,31827,31828,31829,31830,31831,31832,31833,31834,31835,31836,31837,31838,31839,31840,31841,31842,31843,31844,31845,31846,31847,31848,31849,31850,31851,31852,31853,31854,31855,31856,31857,31858,31859,31860,31861,31862,31863,31864,31865,31866,31867,31868,31869,31870,31871,31872,31873,31874,31875,31876,31877,31878,31879,31880,31881,31882,31883,31884,31885,31886,31887,31888,31889,31890,31891,31892,31893,31894,31895,31896,31897,31898,31899,31900,31901,31902,31903,31904,31905,31906,31907,31908,31909,31910,31911,31912,31913,31914,31915,31916,31917,31918,31919,31920,31921,31922,31923,31924,31925,31926,31927,31928,31929,31930,31931,31932,31933,31934,31935,31936,31937,31938,31939,32045,32046,32047,32048,32049,32050,32051,32052,32053,32054,32055,32056,32057,32058,32059,32060,32061,32062,32063,32064,32065,32066,32067,32068,32069,32070,32071,32072,32073,32074,32075,32076,32077,32078,32079,32080,32081,32082,32083,32084,32085,32086,32087,32088,32089,32090,32091,32092,32093,32094,32095,32096,32097,32098,32099,32100,32101,32102,32103,32104,32105,32106,32107,32108,32109,32110,32111,32112,32113,32114,32115,32116,32117,32118,32119,32120,32121,32122,32123,32124,32125,32126,32127,32128,32129,32130,32131,32132,32133,32134,32135,32136,32137,32138,32139,32140,32141,32142,32143,32144,32145,32146,32147,32148,32149,32150,32151,32152,32153]);

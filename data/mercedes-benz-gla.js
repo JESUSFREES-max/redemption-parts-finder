@@ -137,4 +137,4 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no blade set is printed as settled for this car yet, on purpose:</b> no genuine A-number and no maker\'s-own-catalog size for the H247 was retrieved this pass, and the commonly quoted 26 in / 19 in front pair traces to non-primary sources whose OE cross (A2468201345) belongs to the previous-generation X156 car — it is not carried over. <b>Measure your front and rear blades before ordering</b>, or confirm the genuine blade numbers by VIN at a Mercedes dealer. No verified specific listing yet — grey rows.'
 }
-], [1332,1333,1334,4104,4105,4106,4107,4108,4109,4110,4111,4112,4113]);
+], [1338,1339,1340,4110,4111,4112,4113,4114,4115,4116,4117,4118,4119]);

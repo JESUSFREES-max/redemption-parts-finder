@@ -231,7 +231,7 @@ rows: [
 ],
 companion: 'Set of 4, iridium. The 2026 Plug-in Hybrid manual (OM42F96U, §9-1, p.655) names the same plug as the Hybrid: <b>DENSO FC16HR-Q8, gap 0.031 in. (0.8 mm)</b>, iridium-tipped only, do not adjust the gap. Toyota 90919-01289 is the same plug in a Toyota box (verified on the 2019–2025 entries). The plug is one of the few service parts the two 2026 powertrains genuinely share — their oils and transaxle fills do NOT match, see those entries. No verified specific listing yet — grey rows.'
 }
-], [19,441,480,596,616,628,648,861,1412,1418,1528,1862,1887,2003,2322,5707,6289,6290]);
+], [19,441,480,596,616,628,648,861,1418,1424,1534,1868,1893,2009,2328,5713,6295,6296]);
 RPF_REGISTER("g|458", [
 {
 partId: 'front-brake-pads', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
@@ -263,8 +263,8 @@ rows: [
 ],
 companion: 'Verified for 2025 from Tesla\'s own book, read first-hand this run: the Model X Owner\'s Manual (2021+ book, Subsystems — Brakes) prints <b>front brake pad thickness new 0.41 in / 10.5 mm, service limit 0.09 in / 2.3 mm (excluding back plate)</b>, and the same table prints the rear pads at <b>new 0.33 in / 8.5 mm, service limit 0.11 in / 2.7 mm</b> (published here as a note, as in the live layer; no standalone rear-pad entry exists in the live layer either). CARRIED from the live layer: front caliper four-piston FIXED (Brembo), and dual-motor and Plaid use the SAME brakes. <b>Both-designs warning:</b> the Model X front rotor is 395 mm where the Model S is 380 mm — do NOT order Model S front brake parts for this car on a shared-platform assumption. <b>Held:</b> the Tesla pad-kit part number — no Tesla source read this run publishes it. Grey rows.'
 }
-], [2655,2656,24750]);
-RPF_REGISTER("g|980", [
+], [2661,2662,24756]);
+RPF_REGISTER("g|981", [
 {
 partId: 'tpms-sensor', make: 'Buick', model: 'Envista', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Buick Envista (Direct, Spare Has None, Relearn Tool)',
@@ -285,8 +285,8 @@ rows: [
 ],
 companion: 'Pp.263-265: non-approved sealant can damage sensors and is not warranty — <b>GM approved tire sealant only</b>; malfunction light flashes about one minute then stays on. Each sensor has a unique ID matched after rotation/replacement with a <b>TPMS relearn tool</b>, order driver-front, passenger-front, passenger-rear, driver-rear; <b>two minutes for first position, five overall</b>. Tire Fill Alert if equipped: one honk at pressure, multiple honks if over by more than 35 kPa (5 psi). Number/frequency HELD. Grey rows.'
 }
-], [11154,11202]);
-RPF_REGISTER("g|1563", [
+], [11160,11208]);
+RPF_REGISTER("g|1564", [
 {
 partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Honda Accord (Axle Set, By VIN — Number HELD)',
@@ -337,8 +337,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> JL front pads split by brake package (the live entries document a heavy-duty package number for 2019–2023 and hold the rest), and no Mopar line pinning a pad number to the 2026 car was verified this run — so none is printed. Pads are an <b>axle set</b>. Confirm package and number by VIN and compare the shape against the pads coming off. Grey rows are placeholders only.'
 }
-], [17805,17934,17975,18019,18105]);
-RPF_REGISTER("g|1624", [
+], [17811,17940,17981,18025,18111]);
+RPF_REGISTER("g|1625", [
 {
 partId: 'fuel-filler-cap', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filler — 2026 Ram 2500 6.7L Cummins (Capless Diesel Filler, Separate DEF Cap — Carried From the Verified 2025 Layer, Numbers HELD)',
@@ -359,8 +359,8 @@ rows: [
 ],
 companion: '<b>Carried, basis stated plainly:</b> the capless diesel filler and separate DEF cap are carried from this catalog\'s verified 2025 Ram 3500 diesel layer. What IS 2026-verified in this batch: the DEF fluid standard (ISO 22241) and the 7.5 gal DEF tank (fuel and fuel-tank entries). The 2026 book\'s filler section was not read first-hand this run, so the hardware fact stays labelled carried. Never put the gasoline cap or a diesel nozzle guard from another Ram line on this filler by analogy. Grey rows.'
 }
-], [19542,19586]);
-RPF_REGISTER("g|1660", [
+], [19548,19592]);
+RPF_REGISTER("g|1661", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Transmission Filter — 2026 Ford F-250 Super Duty (FT-202 TorqShift-G 10R100 / FT-221 Heavy-Duty TorqShift 10R140, Verified for 2026 in the 2026 Owner\'s Manual Motorcraft Tables)',
@@ -381,8 +381,8 @@ rows: [
 ],
 companion: 'Numbers <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Motorcraft Parts tables (printed pp.491-493), engine-stated: <b>6.8L table: transmission fluid filter FT-202. Diesel table: ten-speed automatic transmission fluid filter (10R140) FT-221. 7.3L table lists BOTH — FT-221 for its 10R140 fitment and FT-202 for its 10R100 fitment</b> — because Ford Media\'s 2026 sheet pairs the 7.3L with either gearbox (TorqShift-G 10R100 or Heavy-Duty TorqShift 10R140) while the 6.8L takes the 10R100 and the diesels take the 10R140. <b>Identify the gearbox before ordering — never order FT-221 for every F-350.</b> Pan gasket and bolts HELD; fluid MERCON ULV. Grey rows.'
 }
-], [19688,19730]);
-RPF_REGISTER("g|1852", [
+], [19694,19736]);
+RPF_REGISTER("g|1853", [
 {
 partId: 'fuel', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 BMW 5 Series (Premium Gasoline — EPA 31 Combined 530i / 30 xDrive / 28 540i / 25 + 68 MPGe 550e)',
@@ -403,8 +403,8 @@ rows: [
 ],
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
-], [23019,23176]);
-RPF_REGISTER("g|2031", [
+], [23025,23182]);
+RPF_REGISTER("g|2044", [
 {
 partId: 'steering-rack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rack & Pinion Steering Gear - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -655,8 +655,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the steering gear on this car is an electric-assist rack and pinion unit; the rack is condemned on internal play or notchiness proven after the inner and outer tie rods are eliminated, assist faults traced to the rack motor/sensors, or crash damage - never on a tie-rod fault alone; state the evidence, and steering angle/EPS calibration and an alignment follow replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26619,26787,27031,27248,27457,27664,27877,28105,28307,28507,28699,28901,29097,29307,29458,29850,30051,30271,30492,30676,30876,31100,31269,31438,31752]);
-RPF_REGISTER("g|2033", [
+], [26650,26823,27067,27289,27498,27710,27923,28151,28358,28563,28755,28957,29158,29368,29519,29911,30112,30332,30553,30737,30937,31161,31330,31499,31818]);
+RPF_REGISTER("g|2046", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuses & Relays - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -899,4 +899,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> fuses and relays for this range live in the under-hood fuse/relay box and the cabin fuse box, and blade ratings and relay forms differ by circuit - match the rating and form printed on the part removed, never up-rate a fuse. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26624,26793,27062,27298,27508,27729,27941,28111,28312,28566,28809,28907,29103,29462,29631,29856,30057,30277,30496,30682,31102,31273,31444,31758]);
+], [26655,26829,27098,27339,27549,27775,27987,28157,28363,28622,28865,28963,29164,29523,29692,29917,30118,30338,30557,30743,31163,31334,31505,31824]);

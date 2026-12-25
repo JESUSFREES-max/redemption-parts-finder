@@ -70,7 +70,7 @@ rows: [
 ],
 companion: 'Activated-charcoal element — <b>MANN CUK 31 003</b> (FreciousPlus version <b>FP 31 003</b>), the SAME element as the 2019–2024 A8 entry in this catalog: MANN-FILTER\'s own FreciousPlus model overview lists <b>A8 (4N) 09/17-</b> against CUK 31 003 / FP 31 003 with no end date, so the facelift 2025 car takes the same insert. The plain CU 31 003 row is NOT published for the A8 (the maker\'s overview names only the CUK/FP versions for the 4N), and the Audi-box number for this insert remains unpinned from a primary source — confirm by VIN. No verified specific listing yet — grey rows.'
 }
-], [1389,1549,1588,5841]);
+], [1395,1555,1594,5847]);
 RPF_REGISTER("g|314", [
 {
 partId: 'fuel-filter', make: 'Cadillac', model: 'Escalade', motor: 'Diesel', y0: 2021, y1: 2024,
@@ -135,8 +135,8 @@ rows: [
 ],
 companion: 'Fuel filter — ACDelco <b>TP1015 (GM 23304096)</b>, <b>carried</b> from the verified 2021-2025 Duramax record in this catalog. <b>Flagged open, as in the Yukon entries:</b> this catalog notes the TP1015 application against the updated LZ0 diesel as an open flag — the number is carried, not settled for the LZ0, so confirm by VIN before ordering. Diesel trucks only; the gasoline V8s have no service fuel filter entry here. Grey rows are placeholders only.'
 }
-], [1789,5884,6111,19136,19237,21264]);
-RPF_REGISTER("g|1421", [
+], [1795,5890,6117,19142,19243,21270]);
+RPF_REGISTER("g|1422", [
 {
 partId: 'cabin-air-filter', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Honda Passport (3.5L V6, Honda Service Part 80292-SDA-407)',
@@ -167,8 +167,8 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>80292-SDA-407</b> (service part; factory element 80292-TZ5-A41), carried from this catalog\'s live 2017-2025 / 2025 Ridgeline entries, where the Honda dealer-catalog supersession was verified for the Ridgeline by name — the 2026 book read this run confirms the dust and pollen filter is still a Maintenance Minder sub item 2 service (15,000 mi in heavy-soot urban use) but prints no element number, so the number is labelled carried for 2026, confirm by VIN. Grey rows.'
 }
-], [15138,15172,18542]);
-RPF_REGISTER("g|1701", [
+], [15144,15178,18548]);
+RPF_REGISTER("g|1702", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 Chevrolet Trailblazer (1.3L L3 L3T, VIN L — 155 hp / 174 lb-ft Verified for 2026 in Chevrolet Pressroom and the 2026 Manual)',
@@ -189,8 +189,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Buick Pressroom\'s 2026 specifications rate the <b>ECOTEC 1.3L Turbo I-3 at 155 hp @ 5600 rpm and 174 lb-ft @ 1600 rpm</b> (79 x 91 mm), and the genuine <b>2026 manual (p.297)</b> names it <b>1.3L L3 Gas Engine (L3T), VIN code L</b>, plug gap <b>0.65-0.75 mm</b>. Pressroom\'s transmission table fixes the pairings: <b>CVT on FWD cars (1.2L and 1.3L), 9-speed automatic on 1.3L AWD only</b> — so engine alone never picks a transmission fluid, and AWD means the 1.3L/9-speed car. Same RPO code as earlier years does NOT prove part interchange — <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [20523,20607]);
-RPF_REGISTER("g|1894", [
+], [20529,20613]);
+RPF_REGISTER("g|1895", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Audi SQ8 (4M, 4.0L V8 TFSI — 4M0133843D Family — CARRIED From The Live 2025 Entry)',
@@ -211,8 +211,8 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — engine airbox element, Audi <b>4M0133843D</b> (the <b>D/E/G suffix family; exact suffix by VIN</b>), verified FOR THE RS Q8 BY NAME there — MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DHUB</b>, this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (the plain Q8 car) and does NOT fit the V8. Grey rows.'
 }
-], [24141,24171]);
-RPF_REGISTER("g|2125", [
+], [24147,24177]);
+RPF_REGISTER("g|2139", [
 {
 partId: 'hood-latch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Latch - 2017-2022 Honda CR-V (HELD)',
@@ -333,8 +333,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the latch splits by the release-cable form; a hood that will not latch or release is the latch, the cable and the striker proven in that order. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31659,32004,32112,32214,32316,32418,32520,32622,32724,32826,32928,33031]);
-RPF_REGISTER("g|2152", [
+], [31725,32070,32178,32280,32382,32484,32586,32688,32790,32892,32994,33097]);
+RPF_REGISTER("g|2166", [
 {
 partId: 'sunroof-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Glass Panel - 2017-2022 Honda CR-V (HELD)',
@@ -444,5 +444,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a sunroof was optional equipment on this generation and many trucks have none - the glass exists only on sunroof-equipped trucks and splits by the roof form fitted; glass work counts the seal and the drains before glass is ordered. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Sunroof Glass Panel - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the sunroof was an option on this generation - glass splits by the sunroof form fitted; a car with no sunroof takes no glass panel, and glass work counts the seal and drain tubes with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31688,32040,32142,32244,32380,32448,32550,32652,32754,32890,32959]);
+], [31754,32106,32208,32310,32446,32514,32616,32718,32820,32956,33025,33127]);

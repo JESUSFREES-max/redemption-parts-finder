@@ -194,4 +194,4 @@ rows: [
 ],
 companion: 'Held-spec entry — the Veloster takes a common Hyundai <b>spin-on</b> oil filter, but the OEM number is <b>not printed as verified</b>: retailer catalogs conflict — Baldwin (via PartsGeek) crosses the 2013 Veloster 1.6L to OE <b>26300-35503</b>, while WIX (via the same PartsGeek page) prints OE <b>26300-11100</b> — and no Hyundai OEM catalog page naming the Veloster was retrieved this pass to settle it. The 26300-3550x family is Hyundai\'s standard spin-on line (current number 26300-35505 elsewhere in this catalog), so a dealer VIN lookup will land in that family — but <b>confirm the exact number by VIN before ordering</b> rather than trusting either retailer cross. Grey rows are placeholders only.'
 }
-], [5025,5026,5027,5028,5029,5030,5031,5032,5033,5034,5035,5036,5037,5038,5039,5040,5041,5042,5043]);
+], [5031,5032,5033,5034,5035,5036,5037,5038,5039,5040,5041,5042,5043,5044,5045,5046,5047,5048,5049]);

@@ -303,4 +303,4 @@ rows: [
 ],
 companion: 'Infiniti 2024 trim specifications: <b>Rack Electric Power Steering (Rack EPS) included across trims</b>, steering ratio 15.3 in press specifications, MacPherson front/multi-link rear. EPS primary-read in 2024 specs; no power-steering fluid appears in the capacities tables read (2019-2021, 2023, 2025), consistent with electric steering, but EPS was not independently confirmed for every year. <b>Any QX50 power steering fluid listing is the old hydraulic car or a generic chart.</b> Steering faults are electrical/rack diagnosis, not a fluid flush. Grey rows placeholders only.'
 }
-], [2166,2167,2168,2169,2170,2171,2172,2173,10018,10019,10020,10021,10022,10023,10024,10025,10026,10027,10028,10029,10030,10031,10032,10033,10034,10035,10036,10037,10038,10039]);
+], [2172,2173,2174,2175,2176,2177,2178,2179,10024,10025,10026,10027,10028,10029,10030,10031,10032,10033,10034,10035,10036,10037,10038,10039,10040,10041,10042,10043,10044,10045]);

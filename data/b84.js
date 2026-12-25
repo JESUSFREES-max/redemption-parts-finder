@@ -173,7 +173,7 @@ url: 'https://www.ebay.com/itm/940087215203?mkcid=1&mkrid=711-53200-19255-0&site
 ],
 companion: 'Set of 6 — Aviator manuals name <b>Motorcraft SP-578</b> for 2020–2021; gap <b>0.028–0.031 in</b>. NGK cross <b>ILTR6S8 / 95927</b> (NGK table naming the Aviator, via NAPA). 2022–2024 cars take SP-594 (separate entry).'
 }
-], [73,108,272,422,532,907,1174,1661,1690,1708,1709,1725]);
+], [73,108,272,422,532,907,1180,1667,1696,1714,1715,1731]);
 RPF_REGISTER("g|207", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2024, y1: 2026,
@@ -260,7 +260,7 @@ url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 ],
 companion: '2024 manual p.298: <b>GM number changed again</b> (12640445 to 12696048 to 12706595) while ACDelco stays PF64. 2016-2017 1.5L UPF64R rule is separate. No verified specific listing yet — grey rows.'
 }
-], [812,816,820,824,8965,9723]);
+], [812,816,820,824,8971,9729]);
 RPF_REGISTER("g|231", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
@@ -531,7 +531,7 @@ url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
 ],
 companion: 'Panel filter — ACDelco <b>A3244C (GM 84121219)</b>, <b>carried</b> from the verified Yukon/Yukon XL record: the XL\'s own 2021-2024 manuals list TWO filters by air-cleaner option — <b>A3244C (high-capacity)</b> and A3246C (standard) — so confirm which air cleaner YOUR truck carries before ordering; the number headlined here is the high-capacity element, carried, with that split disclosed rather than hidden. No 2026-specific catalog line was read this run. <b>Trap:</b> A3181C from the 2015-2020 truck does NOT fit this housing. Grey rows are placeholders only.'
 }
-], [966,972,978,984,1651,1788,5885,6112,6422,19095,19230,19629,19630,19797,19798,19813,21265]);
+], [966,972,978,984,1657,1794,5891,6118,6428,19101,19236,19635,19636,19803,19804,19819,21271]);
 RPF_REGISTER("g|378", [
 {
 partId: 'front-brake-rotors', make: 'Acura', model: 'MDX', y0: 2022, y1: 2024,
@@ -553,7 +553,7 @@ rows: [
 ],
 companion: 'Front rotors, sold each — brake maker MAGMA\'s own catalog names the <b>Honda Pilot 2023–2024</b> (with the 2022–2024 Acura MDX) for its <b>PMR265126</b> Premium rotor — the same maker line this catalog already carries for the MDX. Scoped to 2023–2024 because that is the range the maker verifies; the 2025 car is not carried without a source naming it. <b>Held:</b> the Honda-box disc number — no Honda catalog page pinned it this pass. <b>Trap:</b> the previous Pilot\'s front disc family (45251-TK8-A02 and relatives in dealer listings) belongs to the old car — do not order it for this generation. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
 }
-], [2202,5871]);
+], [2208,5877]);
 RPF_REGISTER("g|453", [
 {
 partId: 'rear-brake-pads', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
@@ -581,7 +581,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'Rear pads <b>34216859917</b> (febi/Brembo P 06 094 cross data names this chassis; TRW GDB2063 / Textar 2533101 carry the same OE group) — for base and S cars. <b>Traps:</b> JCW cars and any car with the larger rear brake option do NOT take this pad — verify by VIN/brake code. The wear sensor is a separate part, not in the pad box in most crosses. No verified specific listing yet — grey rows.'
 }
-], [2605,2606]);
+], [2611,2612]);
 RPF_REGISTER("g|655", [
 {
 partId: 'brake-fluid', make: 'Toyota', model: 'Tundra', y0: 2022, y1: 2024,
@@ -623,7 +623,7 @@ rows: [
 ],
 companion: '2011 OM76004U p.660, 2014 p.628, 2017 p.583. No capacity is printed. Same pages: brake pad wear limit 0.04 in (1.0 mm), parking brake lining limit 0.04 in, pedal free play 0.04-0.24 in. <b>House pick (De, 2026-12-20): DOT 4 exceeds the DOT 3 spec and is the preferred fill on DOT 3 cars</b> — one-way rule, never DOT 3 where DOT 4 is specified; this car specifies DOT 3, so the DOT 4-class Bosch ESI6-32N row is the live pick. Stocked 2026-12-20: Bosch ESI6-32N (CarParts page fitnotes print DOT 3, DOT 4, DOT 5.1; Guaranteed to Fit 2015 CT200h).'
 }
-], [4039,4613,7297,10065]);
+], [4045,4619,7303,10071]);
 RPF_REGISTER("g|774", [
 {
 partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2025,
@@ -655,7 +655,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no brake-maker primary catalog application naming an Expedition front pad shape/OE number was verified this pass — retailer fitment pages for this truck conflict and mix F-150 applications in with Expedition ones, and the two trucks\' brake packages are not assumed identical. <b>Match the FMSI shape stamped on your old pads and confirm by VIN</b> before ordering. The Expedition runs an electric parking brake at the rear and four-wheel discs; front pad wear is inspected at every oil service per the scheduled maintenance. Grey rows are placeholders only.'
 }
-], [5432,5454,5481]);
+], [5438,5460,5487]);
 RPF_REGISTER("g|805", [
 {
 partId: 'brake-fluid', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
@@ -677,7 +677,7 @@ rows: [
 ],
 companion: 'The 2024 Crosstrek owner\'s manual Fluids table (p.506) specifies <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and do not mix DOT 3 and DOT 4. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Service Bulletin 01-167-08R. No verified specific listing yet — grey rows.'
 }
-], [5975,6920]);
+], [5981,6926]);
 RPF_REGISTER("g|862", [
 {
 partId: 'transfer-case-fluid', make: 'Mazda', model: 'CX-50', engine: '2.5L', y0: 2023, y1: 2024,
@@ -729,8 +729,8 @@ rows: [
 ],
 companion: 'Book figures carried from the first-hand-verified CX-50 book tables (Batch 789, 2025 book) with the carry disclosed — the AWD hardware is unchanged for 2026: <b>Lubricant Quality: transfer case oil — Mazda Long Life Hypoid Gear Oil SG1</b>, footnoted <b>replacement is necessary when the component is submerged in water</b>; <b>Capacity 0.40 L (0.42 US qt)</b> — one fill for both gas engines on the CX-50; the CX-5 book\'s per-engine transfer split is a different car and is never copied here. US 2026 CX-50 is an all-wheel-drive line-up, so the transfer case is real hardware, but no printed interval exists to sell fluid against. The Hybrid has no transfer case — its eAWD is a different scope. Grey rows.'
 }
-], [7515,14122,14241,14259,16693]);
-RPF_REGISTER("g|973", [
+], [7521,14128,14247,14265,16699]);
+RPF_REGISTER("g|974", [
 {
 partId: 'ac-refrigerant', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 GMC Hummer EV Pickup (Underhood Label Type and Amount Only)',
@@ -761,8 +761,8 @@ rows: [
 ],
 companion: 'Capacities p.299: <b>for air conditioning refrigerant charge type and amount, see the refrigerant label under the hood</b>; dealer for more information. Cooling p.240 adds why it matters: the A/C compressor also cools HV battery coolant when pack temperature rises. Book names no refrigerant, grams or oil, so none assumed. Read your car label before recovery/charging. Grey rows.'
 }
-], [11028,11149,11198]);
-RPF_REGISTER("g|1027", [
+], [11034,11155,11204]);
+RPF_REGISTER("g|1028", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Full-Size Spare — 2025 Silverado 3500HD (If Equipped; No TPMS Sensor)',
@@ -793,8 +793,8 @@ rows: [
 ],
 companion: '<b>Held on size:</b> no spare size or pressure was read as a verified 2026 record for this truck this run, so none is headlined. The spare and its hoist live under the rear of the truck; a dually\'s spare position and wheel finish differ from a single-rear-wheel truck\'s — confirm what YOUR truck carries, and its pressure, against the door-jamb placard before a trip. Grey rows are placeholders only.'
 }
-], [11671,11743,19845]);
-RPF_REGISTER("g|1480", [
+], [11677,11749,19851]);
+RPF_REGISTER("g|1481", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '2.0L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Audi Q7 45 TFSI (Set of 4 — Plug Number HELD, Order by VIN)',
@@ -825,8 +825,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly:</b> the 45 TFSI is a different tune of the same engine, and a plug verified for an early car or for the 40 tune is not asserted for this tune in 2025. This catalog held the 2022-2024 US Q3 plugs for lack of a Q3-by-name primary source, nothing read this run supplies one for 2025, and the 2025 Owner\'s Manual prints no plug number — so <b>no plug number is headlined</b>. Set of 4. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
-], [15626,15773,15774]);
-RPF_REGISTER("g|1582", [
+], [15632,15779,15780]);
+RPF_REGISTER("g|1583", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Chevrolet Colorado (NONE — Electric Power-Assisted Rack-and-Pinion Steering, Verified for 2026)',
@@ -857,8 +857,8 @@ rows: [
 ],
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this truck, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the steering type as <b>electric power-assisted rack-and-pinion</b>. There is no steering reservoir under the hood; heavy steering or a steering warning is an electrical/EPS diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [19022,19107,21252]);
-RPF_REGISTER("g|1690", [
+], [19028,19113,21258]);
+RPF_REGISTER("g|1691", [
 {
 partId: 'radiator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Radiator — 2026 GMC Sierra 3500HD (DEX-COOL System Verified in the 2026 Owner\'s Manual; Radiator Number HELD)',
@@ -879,8 +879,8 @@ rows: [
 ],
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
-], [20196,20231]);
-RPF_REGISTER("g|2005", [
+], [20202,20237]);
+RPF_REGISTER("g|2014", [
 {
 partId: 'crankshaft-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Crankshaft Front Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1121,4 +1121,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a crankshaft front seal IS fitted on every form in this range; no seal number was verified in this build, so none is printed - a seal is condemned on proven leak evidence at that seal after the PCV system is checked, since a plugged PCV pushes oil past good seals. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26356,26608,26722,26939,27156,27373,27590,27804,28016,28271,28434,28637,28836,29040,29234,29569,29986,30205,30438,30619,30819,31171,31373,31594]);
+], [26377,26634,26753,26975,27192,27414,27631,27850,28062,28317,28485,28693,28892,29096,29295,29630,30047,30266,30499,30680,30880,31232,31434,31655]);

@@ -78,7 +78,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> panel element <b>68257030AA</b>, carried from this catalog\'s live JL entries — the 2.0L and 3.6L share this element there — labelled carried for 2026, confirm by VIN. Grey rows.'
 }
-], [110,496,500,8307,8629,18091,18092]);
+], [110,496,500,8313,8635,18097,18098]);
 RPF_REGISTER("g|397", [
 {
 partId: 'reduction-gear-fluid', make: 'Kia', model: 'EV6', motor: 'Electric', y0: 2022, y1: 2026,
@@ -100,7 +100,7 @@ rows: [
 ],
 companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the EV9 owner manual names the approved fluids directly: <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1, or Kia Genuine ATF SP4M-1</b>. Capacities differ from the smaller E-GMP cars: the EV9 rear unit takes <b>4.1–4.2 L</b>; AWD adds a front unit at <b>3.2–3.3 L</b>. Normal-use schedule is inspect every 32,000 miles / 48 months. Do not substitute a generic ATF or gear oil. No Kia bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
 }
-], [2288,2417]);
+], [2294,2423]);
 RPF_REGISTER("g|512", [
 {
 partId: 'cabin-air-filter', make: 'Lucid', model: 'Air', motor: 'Electric', y0: 2022, y1: 2025,
@@ -122,7 +122,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly: no cabin filter part number is printed for this SUV yet.</b> The Lucid Gravity Owner\'s Manual (p.221) verifies the service facts: \'Your vehicle has <b>two installed cabin air filters</b> that prevent pollen, industrial fall-out, road dust, and other particles from entering the vehicle via the vents\', and \'the cabin air filters should be replaced <b>every year or every 12,000 miles (19,310 km)</b>, whichever comes first\' — sooner in dusty or sandy country, and ideally just before pollen season; skipping the change reduces airflow into the cabin. Order a PAIR for this car, not a single filter. There is no engine air filter (no combustion engine). No Lucid source retrieved this pass publishes the filters\' part number, and no filter maker\'s own catalog naming the Gravity was verified this pass, so none is printed. No verified specific listing yet — grey rows.'
 }
-], [3114,3340]);
+], [3120,3346]);
 RPF_REGISTER("g|547", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: 'i5', motor: 'Electric', y0: 2024, y1: 2025,
@@ -154,7 +154,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — spec name and capacity are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2023–2025 BMW i7 entry records the i7 Owner\'s Manual\'s Operating materials wording (p.354): \' <b>The cooling system is maintenance-free. Have coolant topped up by an authorized service center or another qualified service center or repair shop</b>\', with a <b>Check Control message displayed when the coolant level is low</b> — that coolant serves the electric drives and the high-voltage battery thermal system; there is no separate engine coolant circuit on this EV. No BMW owner\'s source behind the live layer prints the coolant chemistry or a capacity for the i7, and no 2026 primary source read this run publishes either. <b>Trap:</b> the gasoline G70 7 Series\' coolant book is a different car\'s book, and BMW coolant names/colours attached to G70 cars by dealer and aggregator pages were not verified from a BMW source naming the i7. A low-coolant message is a fault to have diagnosed, not a routine top-up. Grey rows are placeholders only.'
 }
-], [3311,3320,24006]);
+], [3317,3326,24012]);
 RPF_REGISTER("g|652", [
 {
 partId: 'coolant-antifreeze', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
@@ -205,7 +205,7 @@ rows: [
 ],
 companion: 'The 2022 and 2024 Escape manuals both specify <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G, meeting WSS-M97B57-A2</b> for the 2.0L. <b>Capacity conflict disclosed, not merged:</b> the 2022 manual prints <b>8.7 qt (8.2 L)</b> total system; the 2024 manual prints <b>2.25 gal (8.5 L)</b>. Use your own year\'s figure; a drain-and-fill takes less. <b>Held:</b> the 2020 2.0L coolant page was not retrieved this pass, so this entry starts at the verified yellow-coolant print (2022) — a 2020–2021 car should be checked against its own manual/reservoir color before assuming yellow. Ford publishes no 2023 manual; the span rests on the two prints agreeing. No verified specific listing yet — grey rows.'
 }
-], [4023,4304,4360,4361]);
+], [4029,4310,4366,4367]);
 RPF_REGISTER("g|722", [
 {
 partId: 'washer-fluid', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2025,
@@ -227,7 +227,7 @@ rows: [
 ],
 companion: 'Spec entry — washer fluid is a check-and-fill item in the hybrid owner\'s manual\'s do-it-yourself maintenance list (the manual\'s winter-driving section names washer fluid among the fluids that must suit the prevailing outside temperatures), front and rear washers drawing on the one reservoir. No Toyota washer-concentrate part number was verified this pass, so none is claimed — a quality ready-to-use washer fluid (winter-rated where it freezes) is the practical fill, and never engine coolant in the washer reservoir. No verified specific listing yet — grey rows.'
 }
-], [4574,5807]);
+], [4580,5813]);
 RPF_REGISTER("g|816", [
 {
 partId: 'lug-nuts', make: 'Ford', model: 'Transit', y0: 2020, y1: 2024,
@@ -249,8 +249,8 @@ rows: [
 ],
 companion: 'Spec entry — the 2025 Bronco manual\'s Wheel Nuts – Raptor page (p.464), read directly: <b>bolt size M14 x 1.5, torque 204 Nm (150 lb-ft)</b> — half again the non-Raptor figure, on a bigger stud. Re-torque to spec within 100 miles (160 km) after any wheel disturbance, threads clean and dry, Ford-recommended fasteners only. <b>Trap:</b> a non-Raptor Bronco takes M12 x 1.5 at 100 lb-ft (own entry) — the two trucks\' wheel hardware is not interchangeable and neither torque applies to the other. Scoped to 2025, the manual read for this batch. No verified specific listing yet — grey rows.'
 }
-], [6101,6226]);
-RPF_REGISTER("g|912", [
+], [6107,6232]);
+RPF_REGISTER("g|913", [
 {
 partId: 'oil-drain-plug-gasket', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2020,
 title: 'Oil Drain Plug Gasket — 2015–2020 Dodge Charger 3.6L V6',
@@ -291,8 +291,8 @@ rows: [
 ],
 companion: 'Separate DRiV line 2.4L 2360cc qty 1. No verified specific listing yet — grey rows.'
 }
-], [9324,9409,9687,9688]);
-RPF_REGISTER("g|1139", [
+], [9330,9415,9693,9694]);
+RPF_REGISTER("g|1140", [
 {
 partId: 'transmission-filter', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Buick Envision (Changed With Fluid, Severe 45,000 mi)',
@@ -433,8 +433,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no primary source read this run names a transmission filter, pan or gasket for the 2024 Sportage, or pins a filter part number to it — the 2024 manual pages read this run (specifications and lubricants tables) specify the ATF itself (SP4-M1, 6.87 US qt, verified in the complete-transmission entry) but never a filter. <b>The basis is carried, labelled:</b> the live 2025 Sportage entry records that the 2025 book\'s ch.8 schedules the ATF (normal no service, severe 56,000 mi) but <b>never names a transmission filter, pan or gasket</b> — serviceability without splitting the case is <b>NEEDS CONFIRMATION</b> from Kia service information before selling one, and that basis is carried to the same-generation 2024 car. No generic filter kit on schedule evidence. Seals and hardware are audited with the job. Grey rows are placeholders only.'
 }
-], [12351,13297,13328,13389,13690,13724,14026,14305,14380,14812,17287,19406,20490,25547]);
-RPF_REGISTER("g|1233", [
+], [12357,13303,13334,13395,13696,13730,14032,14311,14386,14818,17293,19412,20496,25558]);
+RPF_REGISTER("g|1234", [
 {
 partId: 'front-axle-fluid', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
 title: 'Front Axle Fluid (4WD) — 2025 Cadillac Escalade (Dealer Fluid)',
@@ -465,8 +465,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 as a deferral</b>: the 2026 manual Recommended Fluids table (p.395) lists <b>Front Axle (4WD Only) and Rear Axle — See your dealer</b>. No viscosity, spec, capacity or change interval is printed, and none is invented from Tahoe/Yukon or earlier Escalades. Check only if there is a leak or unusual noise; high-pressure water can overcome the seals. Grey rows.'
 }
-], [13299,14306,19408]);
-RPF_REGISTER("g|1327", [
+], [13305,14312,19414]);
+RPF_REGISTER("g|1328", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'TPMS — 2025 Honda Civic 2.0L (Calibration, Sensor Design Held)',
@@ -637,8 +637,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>the system is verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, TPMS page, read first-hand this run: <b>the system detects the pressure of the vehicle\'s tires and displays it on the LCD display, tire pressure displayed 1~2 minutes after driving starts</b>, with a low tire pressure telltale / TPMS malfunction indicator and a low-pressure position telltale; cold pressure for the fitted road tires is <b>35 psi</b> front and rear from the same book\'s Tires and wheels table (door label governs). <b>Held honestly:</b> sensor frequency, valve type, relearn procedure and the sensor part number are not printed in the 2024 book — HELD by VIN. Valve seals and caps with every tire job. Grey rows.'
 }
-], [13991,14109,14126,14196,14245,14263,14495,14528,14567,14667,14796,14840,17558,18192,19513,20977,25581]);
-RPF_REGISTER("g|1471", [
+], [13997,14115,14132,14202,14251,14269,14501,14534,14573,14673,14802,14846,17564,18198,19519,20983,25592]);
+RPF_REGISTER("g|1472", [
 {
 partId: 'washer-fluid', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 BMW X7 (Tap Water + Washer Concentrate, One Tank — Book p.386)',
@@ -659,8 +659,8 @@ rows: [
 ],
 companion: '2025 Owner\'s Manual, printed p.370, read first-hand this run (mirror — see batch header): <b>all spray nozzles are supplied from one tank; use a mixture of tap water and windshield washer concentrate</b> (a concentrate with antifreeze where winter protection is wanted, per the book\'s washer section). <b>Held:</b> the reservoir capacity — the 2025 book prints none, so none is published; fill to the neck. Never engine coolant in this tank. Grey rows.'
 }
-], [15498,15719]);
-RPF_REGISTER("g|1645", [
+], [15504,15725]);
+RPF_REGISTER("g|1646", [
 {
 partId: 'fuel-filter', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 GMC Sierra 2500HD Duramax (Frame-Rail Filter, Replace Every 22,500 mi / 2 Years — Number HELD, Service Verified for 2026 in the 2026 Duramax Supplement)',
@@ -681,8 +681,8 @@ rows: [
 ],
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) replaces the fuel filter <b>every 36 000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message appears</b>, whichever comes first. Its Fuel Filter Replacement section (p.24) places <b>the filter on the driver side, inside the frame rail</b>, with a water drain valve and a priming procedure after every change; the DIC carries a Fuel Filter Life Remaining display. <b>No filter part number is printed in the 2026 supplement or the 2026 owner\'s manual</b>, so none is headlined — confirm by VIN at a GM parts counter. Grey rows are placeholders only.'
 }
-], [19643,19821]);
-RPF_REGISTER("g|1711", [
+], [19649,19827]);
+RPF_REGISTER("g|1712", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Chevrolet Trailblazer (Type and Charge on the Underhood Label, Verified Deferral for 2026 — HELD)',
@@ -703,8 +703,8 @@ rows: [
 ],
 companion: 'Deferral <b>verified for 2026</b>: the 2026 manual\'s Capacities (p.296) state, for the air conditioning refrigerant type and charge amount, <b>see the refrigerant label under the hood — see your dealer</b>. Neither figure is claimed from siblings or aggregators. This is weighed, licensed recover-and-charge work; seals, oil and the desiccant (own entry, seven-year service) are separate lines. Grey rows are placeholders only.'
 }
-], [20555,20640]);
-RPF_REGISTER("g|1919", [
+], [20561,20646]);
+RPF_REGISTER("g|1925", [
 {
 partId: 'ac-refrigerant', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Toyota bZ4X (Electric — Type and Charge HELD, Hood Label Governs)',
@@ -735,8 +735,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no R-1234yf/R-134a name or gram figure is borrowed from secondary guides or another model year. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records that the 2026 manual\'s Capacities table defers refrigerant type and charge to <b>the refrigerant label under the hood</b> — carried as corroboration of the label-governs rule only, never as a 2025 source. Read the label on YOUR truck before any A/C service; do not top up from a generic chart. Grey rows are placeholders only.'
 }
-], [25701,25741,25761]);
-RPF_REGISTER("g|1968", [
+], [25712,25752,25772]);
+RPF_REGISTER("g|1974", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -947,8 +947,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted on every form in this range in the heater coolant run; no connector number was verified in this build, so none is printed - connector form follows the hose run fitted, and a connector is condemned on proven brittleness or leak evidence at that connector. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26005,26578,26760,26977,27194,27502,27628,27842,28054,28471,28674,28872,29075,29286,29442,29698,30024,30244,30512,31145,31411]);
-RPF_REGISTER("g|1998", [
+], [26021,26604,26796,27013,27235,27543,27674,27888,28100,28527,28730,28928,29136,29347,29503,29759,30085,30305,30573,31206,31472]);
+RPF_REGISTER("g|2007", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1171,8 +1171,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this car uses an upstream air/fuel ratio sensor and a downstream oxygen sensor - they are not interchangeable; a sensor is condemned on proven signal evidence (live data, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26631,26815,27070,27275,27706,27918,28132,28333,28536,28731,28957,29144,29333,29475,30300,30519,30704,30896,31290,31465,31780]);
-RPF_REGISTER("g|2067", [
+], [26192,26662,26851,27106,27316,27752,27964,28178,28384,28592,28787,29013,29205,29394,29536,30361,30580,30765,30957,31351,31526,31846]);
+RPF_REGISTER("g|2081", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1203,4 +1203,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the radiator hoses on this car are covered in the upper-radiator-hose and lower-radiator-hose entries - order from those entries. This general view exists so the hoses are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29591,29804,30009]);
+], [29652,29865,30070]);

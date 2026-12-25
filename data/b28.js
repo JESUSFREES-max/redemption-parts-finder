@@ -377,7 +377,7 @@ rows: [
 ],
 companion: 'Disclosure: carried from this catalog live 2022-2024 Golf GTI cabin-filter entry. Behind the glove box, split by equipment: the standard pollen element is <b>5Q0 819 644 A</b> and cars with electronic climate-control regulation take the upgraded <b>5Q0 819 669</b> element instead — same housing, same size, better media. Maker crosses recorded there: <b>MANN CU 26 009</b> (standard) / CUK 26 009 (charcoal) / FP 26 009, named for the GTI in MANN own guide. If unsure which the car takes, the standard element is the safe default or match the old filter. <b>Warning:</b> MANN CUK 2939 is the Mk6 GTI filter — wrong generation. Confirm by VIN / old filter for a 2025 car. Grey rows.'
 }
-], [312,470,473,483,517,520,639,741,1307,1422,1517,5448,5825,16147]);
+], [312,470,473,483,517,520,639,741,1313,1428,1523,5454,5831,16153]);
 RPF_REGISTER("g|140", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'Escape', engine: '2.0L EcoBoost', y0: 2024, y1: 2025,
@@ -469,7 +469,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b>: the 2026 Owner\'s Manual, Motorcraft Parts - 2.0L EcoBoost (viewer p.524, read first-hand this run), lists <b>air filter element FA-2064</b> — one digit from the 1.5L FA-2065 and a different element; order by engine, never by model alone. Grey rows.'
 }
-], [419,1687,13157,14405,14716,14893,18253,18412,18742]);
+], [419,1693,13163,14411,14722,14899,18259,18418,18748]);
 RPF_REGISTER("g|173", [
 {
 partId: 'cabin-air-filter', make: 'Toyota', model: 'Crown', y0: 2023, y1: 2025,
@@ -541,7 +541,7 @@ url: 'https://www.amazon.com/dp/B0DY8RVBT9?tag=redemptionm06-20' },
 ],
 companion: 'Toyota FMPC Air Filters 2024 lists both hybrid frames: <b>AXXH50 2019-2020 and AXXH51 2021-, A25A-FXS, 17801-F0020 / 17801-YZZ16</b>. Frame change at 2021 (battery chemistry also changed) but element did not. Not V6 17801-F0050. No verified specific listing yet — grey rows.'
 }
-], [859,5702,9243]);
+], [859,5708,9249]);
 RPF_REGISTER("g|342", [
 {
 partId: 'coolant-antifreeze', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
@@ -573,7 +573,7 @@ rows: [
 ],
 companion: 'Spec entry — Volvo\'s own XC40 support pages prescribe <b>ready-mixed coolant approved by Volvo</b>; if you use concentrate, mix it <b>50% with water of approved quality</b>. The Genuine concentrate is <b>31439721</b>. Never mix in a universal coolant: Volvo warns non-approved coolant can impair the cooling system and damage the engine. (The plug-in hybrid XC40 has additional cooling circuits — it is not covered by this entry.) No verified specific listing yet — grey rows.'
 }
-], [2021,2059,2103]);
+], [2027,2065,2109]);
 RPF_REGISTER("g|420", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
@@ -605,7 +605,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried</b> from the verified 2024–2025 Prologue layer: there is no automatic transmission and no ATF — the owner manual\'s Recommended Fluids table specifies <b>BEVF – Type PZ</b> for the electric drive unit(s). <b>No change interval under normal service</b> in the live layer\'s reading; change every <b>45,000 mi under severe service only</b> (heavy city traffic in hot weather, mountainous terrain, frequent towing, taxi/police/delivery use). Capacity is not published in the manual, so none is shown. <b>Trap:</b> never substitute ATF, CVT fluid, or a GM DEXRON product on platform logic — GM sibling drive-unit fluid names and capacities (e.g. DEXRON ULV on a GM book) are NOT Prologue verification; the Honda spec name is BEVF – Type PZ. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [2443,2452,21197]);
+], [2449,2458,21203]);
 RPF_REGISTER("g|435", [
 {
 partId: 'brake-fluid', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2017, y1: 2024,
@@ -687,7 +687,7 @@ rows: [
 ],
 companion: 'Verified for 2025 from Tesla\'s own book, read first-hand this run: the <b>2025 Model Y Service Manual, Fluids and Capacities</b> states <b>DOT 4 BASF Hydraulan 404 (part number 1012041-10-C) is the approved brake fluid</b>, and warns the trap in Tesla\'s own words — the filler cap is marked \'DOT 3\', which is the <b>minimum requirement</b> and does not state to only use DOT 3. The same table gives the brake-fluid capacity as <b>1,000 mL</b>. Only use new fluid from sealed containers. Tesla\'s DIY guide, read first-hand this run: <b>brake fluid health check every 4 years (replace if necessary)</b> — heavy brake use (towing, mountain descents, performance driving, hot/humid climates) may need more frequent checks — and <b>do NOT top up brake fluid</b>; levels are checked by Tesla or a professional shop. Never DOT 5 silicone. Grey rows are placeholders only.'
 }
-], [2544,2545,2651,2652,2928,15400,21156,25003]);
+], [2550,2551,2657,2658,2934,15406,21162,25009]);
 RPF_REGISTER("g|497", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2023,
@@ -709,7 +709,7 @@ rows: [
 ],
 companion: 'Spec entry from the manual\'s A/C capacity table — this truck has TWO refrigerant charges to keep straight: the <b>cabin system takes 27 oz (0.765 kg) of R-1234yf</b> (Motorcraft <b>YN-33-A</b>, spec WSS-M17B21-A) with 6.1 fl oz (180 ml) of POE oil — <b>21.5 oz (0.61 kg) on Max Trailer Tow trucks</b> — and the separate <b>battery cooling system takes 11 oz (0.312 kg)</b> with 4.7 fl oz (140 ml) of oil. The oil for both is <b>Motorcraft R-1234yf POE oil YN-34</b> (spec WSS-M2C31-B2). <b>Traps:</b> quoting one charge for the whole truck underfills it; R-134a never substitutes for R-1234yf; and a battery-cooling charge problem shows up as charging and power limits, not just warm cabin air. Qualified-personnel service only — the manual carries a high-pressure warning. No verified specific listing yet — grey rows.'
 }
-], [3026,3034]);
+], [3032,3040]);
 RPF_REGISTER("g|551", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RZ', motor: 'Electric', y0: 2023, y1: 2025,
@@ -853,7 +853,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the HV book</b>: OM35C08U section 8-1, p.624 prints <b>brake fluid type FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b>, and the <b>brake pad wear limit 0.04 in. (1 mm)</b> — read in the hybrid manual, not assumed from the gas truck. <b>Book-difference note:</b> the same table gives the hybrid’s minimum pedal clearance as 5.0 in. (128 mm) against the gas book’s 3.7 in. (95 mm) — the books genuinely differ there; use the figure from YOUR truck’s book. Hybrid brake bleeding can require a scan-tool procedure — service information governs; no procedure is claimed here. Never DOT 5 silicone. Grey rows.'
 }
-], [3328,4480,4491,4526,4538,10974,18921]);
+], [3334,4486,4497,4532,4544,10980,18927]);
 RPF_REGISTER("g|610", [
 {
 partId: 'key-fob-battery', make: 'Kia', model: 'Soul', y0: 2020, y1: 2025,
@@ -895,7 +895,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>CR2032</b> is carried from this catalog’s live 2023–2025 Sportage entry, where the 2023 manual’s smart-key section prints the replacement battery as CR2032 verbatim — labelled carried for 2026. Procedure: detach the mechanical key, pry open the key cover, replace watching polarity. A dead fob still starts the car by pressing the fob itself against the start button. Grey rows.'
 }
-], [3719,5593,8751,17045]);
+], [3725,5599,8757,17051]);
 RPF_REGISTER("g|636", [
 {
 partId: 'rear-brake-rotors', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
@@ -957,7 +957,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no rear disc number is printed for this car yet, on purpose:</b> no Mazda primary source names a CX-90 rear disc this pass (aggregator data consistently shows about a 13.8 in diameter, but that is not a primary source and no part number accompanies it). The rear PAD set is verified (K1YT-26-43ZA) — the disc is not. <b>Confirm the rear disc number by VIN at a Mazda dealer and measure your disc before ordering.</b> Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
 }
-], [3923,3931,3951,4008,4020,4069]);
+], [3929,3937,3957,4014,4026,4075]);
 RPF_REGISTER("g|728", [
 {
 partId: 'transmission-fluid', make: 'Toyota', model: 'Camry', motor: 'Hybrid', y0: 2025, y1: 2026,
@@ -979,8 +979,8 @@ rows: [
 ],
 companion: 'Spec entry — the 2026 Hybrid manual\'s Hybrid Transmission table (§8-1, p.597), read directly: <b>fluid type Toyota Genuine e-Transaxle fluid TE, capacity 3.88 US qt (3.67 L)</b>, with Toyota\'s warning that any other fluid type may cause noise, vibration or damage. <b>MAJOR TRAP:</b> the 2019–2025 RAV4 Hybrid\'s front transaxle took ATF WS — this generation does NOT. ATF WS survives on the 2026 car only in the rear electric motor (own entry). The manual names the fluid but prints no bottle part number, so none is headlined. No verified specific listing yet — grey rows.'
 }
-], [4623,6293]);
-RPF_REGISTER("g|956", [
+], [4629,6299]);
+RPF_REGISTER("g|957", [
 {
 partId: 'ac-refrigerant', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Honda Prologue (Type and Amount on Underhood Label Only)',
@@ -1041,8 +1041,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the 2024–2025 layer verified the owner book prints <b>no refrigerant name, gram charge or compressor oil</b> — Technical Data defers to <b>the refrigerant label under the hood</b>, and refrigerants must be reclaimed, never vented. That position is carried to 2026 unchanged: <b>R-1234yf is NOT stated in the Honda manual and is not published here</b>, however confidently GM sibling books state it — a Blazer EV / Equinox EV / Lyriq charge figure is never Prologue verification. Read YOUR car\'s underhood label. Certified-technician A/C work. Grey rows are placeholders only.'
 }
-], [10876,10930,10937,11003,11047,21214]);
-RPF_REGISTER("g|979", [
+], [10882,10936,10943,11009,11053,21220]);
+RPF_REGISTER("g|980", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Ioniq 9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Brake Pads — 2026 Hyundai Ioniq 9 (Disc + EPB, Service Mode Required)',
@@ -1063,8 +1063,8 @@ rows: [
 ],
 companion: 'Manual p.429: front and rear <b>disc-type self-adjusting brakes</b>, audible wear indicators heard in motion whether pedal depressed or not. Rear pad/FMSI/rotor numbers not printed and HELD by VIN — <b>QX50 D2191/D4060-5NA0A NOT borrowed</b>. Parking brake uses shoes (next entry). Price axle set. Grey rows.'
 }
-], [11095,11825]);
-RPF_REGISTER("g|1010", [
+], [11101,11831]);
+RPF_REGISTER("g|1011", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Lexus RX 500h (Unleaded Only; Octane Table HELD)',
@@ -1085,8 +1085,8 @@ rows: [
 ],
 companion: 'Manual p.240: tank opening <b>only accommodates the special nozzle on unleaded fuel pumps</b>; pressurized tank needs several seconds after opener switch, finish within <b>30 minutes</b> or internal valve closes and fuel may overflow, do not top off. Octane/ethanol tables pp.566/575 were not retrieved and are HELD — do not borrow RX 500h premium requirement or other years. Grey rows.'
 }
-], [11525,11580]);
-RPF_REGISTER("g|1091", [
+], [11531,11586]);
+RPF_REGISTER("g|1092", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Chevrolet Silverado 1500 (2.7L Turbo, DEX-COOL, 12.4 qt)',
@@ -1107,8 +1107,8 @@ rows: [
 ],
 companion: 'Manual 87855280 B p.353 only <b>50/50 DEX-COOL meeting GMW3420</b> and clean drinkable water; p.431 repeats; p.435 entire system <b>12.4 qt (11.8 L)</b>. P.354 L3B <b>own automatic coolant service-fill/air-removal</b> (charger, service mode, accelerator+brake, about 15 min); p.356 2.7L shuts down automatically on ENGINE OVERHEATED STOP ENGINE. <b>Conflict disclosed:</b> p.353 designed to remain 5 years or 150,000 mi vs p.428 drain/fill every 150,000 mi <b>or six years</b> — follow schedule/dealer, do not silently pick one. Surge tank driver side p.353; numbers HELD. Grey rows.'
 }
-], [12055,12201]);
-RPF_REGISTER("g|1159", [
+], [12061,12207]);
+RPF_REGISTER("g|1160", [
 {
 partId: 'transmission-fluid-manual', make: 'Cadillac', model: 'CT5', engine: '6.2L V8 LT4 (V-Series Blackwing)', y0: 2025, y1: 2025,
 title: 'Manual Transmission Fluid — 2025 Cadillac CT5-V Blackwing 6-Speed (DEXRON III ATF)',
@@ -1129,8 +1129,8 @@ rows: [
 ],
 companion: 'Manual p.375: <b>manual transmission — DEXRON III Automatic Transmission Fluid</b>. 6-speed manual (plate code 6 p.377) takes neither gear oil nor HP/ULV. P.302 check not necessary absent leak; p.372 severe <b>45,000 mi</b> if equipped. Capacity/gearbox/clutch/seals HELD. Grey rows.'
 }
-], [12445,12596]);
-RPF_REGISTER("g|1272", [
+], [12451,12602]);
+RPF_REGISTER("g|1273", [
 {
 partId: 'head-gasket-set', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Head Gasket Set — 2025 Honda CR-V 1.5L Turbo',
@@ -1151,8 +1151,8 @@ rows: [
 ],
 companion: 'P.780 3,471 cm3 V6 displacement and plugs; p.691 sub item 4 timing belt and water pump inspection, with footnote <b>60,000 miles in very high/low temperatures or towing</b>. The book prints no gasket material, head-bolt reuse rule or set contents — a complete set vs base set plus missing seals is priced only after Honda contents are confirmed, never two overlapping sets. Grey rows.'
 }
-], [13536,13782]);
-RPF_REGISTER("g|1904", [
+], [13542,13788]);
+RPF_REGISTER("g|1905", [
 {
 partId: 'engine-air-filter', make: 'Buick', model: 'Envision', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Buick Envision (Number HELD For 2024, Order By VIN, See Companion)',
@@ -1173,8 +1173,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2024 on the number and on the interval: no Audi primary source read first-hand this run prints an air element number or a 2024 interval for the 8Y car, so neither is headlined — the same hold the live 2026 A3 layer carries for this partId. <b>SECONDARY (labelled, not 2024 verification):</b> a dealer-compiled reproduction of the MY2024 Audi schedule prints the air filter at 60,000 miles for all models except the RS 6 / RS 7 — the same interval the live 2022 layer verified from the MY2022 schedule — recorded here as a lead only, not as a verified 2024 fact. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V cars — a different airbox generation; do not assume it fits the 8Y car. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [24516,24827]);
-RPF_REGISTER("g|1908", [
+], [24522,24833]);
+RPF_REGISTER("g|1909", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Engine Air Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, By Engine/VIN — See Companion)',
@@ -1195,8 +1195,62 @@ rows: [
 ],
 companion: 'HELD honestly for 2022: no primary source read first-hand this run prints an air element number for either 2022 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2022; how many elements a 2022 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [24596,24797]);
-RPF_REGISTER("g|1958", [
+], [24602,24803]);
+RPF_REGISTER("g|1919", [
+{
+partId: 'magnetic-oil-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Magnetic Oil Drain Plug — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
+oemBrand: 'Toyota', oemPart: '90341-12012',
+rows: [
+{ brand: 'Votex', part: 'DP006 (M12x1.25, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07YVKL6DQ?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03 (M12x1.25, stainless, magnetic)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M12 x 1.25, 14 mm hex — factory plug <b>90341-12012</b> (Toyota/Lexus catalog), gasket 90430-12031. Thread verified from the Berner OE datasheet and Febi 30264 cross for this number. One eBay listing prints M12-1.5 for this number — that is a listing error; the verified thread is M12x<b>1.25</b>. Gold Plug AP-03 lists 90341-12012 in its own OEM equivalents; Votex DP006 is the same M12x1.25 size. Torque 37 Nm (27 ft-lb) — secondary service-data value; Toyota does not print it in the catalog.',
+companion: 'The magnetic upgrade for this engine oil drain plug — stainless body, strong magnet, fresh gasket at every change. The magnet catches the fine ferrous wear metal the filter passes; what it collects is a wear trend you can read at every oil change.'
+},
+{
+partId: 'oil-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Oil Drain Plug — 2010–2015 Toyota Prius (1.8L Hybrid)',
+oemBrand: 'Toyota (OEM)', oemPart: '90341-12012',
+rows: [
+{ brand: 'Dorman', part: '090-049CD (each, M12-1.25)', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B07QNLNDKV?tag=redemptionm06-20' },
+{ brand: 'Toyota (OEM)', part: '90341-12012', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Oil pan drain plug, PNC 12101A, quantity <b>1</b>: <b>90341-12012</b>. Its gasket is a separate, replace-every-oil-change part: <b>90430-12031</b>, quantity <b>1</b> — never reuse the old drain plug gasket. Source: ToyoDIY US diagram 11-05 Cylinder Block, 2012 Prius.',
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
+title: 'Magnetic Oil Drain Plug — 2011 Lexus RX 450h (3.5L 2GR-FXE Hybrid)',
+oemBrand: 'Lexus', oemPart: '90341-12012',
+rows: [
+{ brand: 'Votex', part: 'DP006 (M12x1.25, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07YVKL6DQ?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03 (M12x1.25, stainless, magnetic)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M12 x 1.25, 14 mm hex — factory plug <b>90341-12012</b> (Toyota/Lexus catalog), gasket 90430-12031. Thread verified from the Berner OE datasheet and Febi 30264 cross for this number. One eBay listing prints M12-1.5 for this number — that is a listing error; the verified thread is M12x<b>1.25</b>. Gold Plug AP-03 lists 90341-12012 in its own OEM equivalents; Votex DP006 is the same M12x1.25 size. Torque about 39–40 Nm — secondary Toyota-family service-data value; Lexus does not print it in the catalog.',
+companion: 'The magnetic upgrade for this engine oil drain plug — stainless body, strong magnet, fresh gasket at every change. The magnet catches the fine ferrous wear metal the filter passes; what it collects is a wear trend you can read at every oil change.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Magnetic Oil Drain Plug — 2011–2017 Lexus CT 200h (1.8L 2ZR-FXE Hybrid)',
+oemBrand: 'Lexus', oemPart: '90341-12012',
+rows: [
+{ brand: 'Votex', part: 'DP006 (M12x1.25, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07YVKL6DQ?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03 (M12x1.25, stainless, magnetic)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M12 x 1.25, 14 mm hex — factory plug <b>90341-12012</b> (Toyota/Lexus catalog), gasket 90430-12031. Thread verified from the Berner OE datasheet and Febi 30264 cross for this number. One eBay listing prints M12-1.5 for this number — that is a listing error; the verified thread is M12x<b>1.25</b>. Gold Plug AP-03 lists 90341-12012 in its own OEM equivalents; Votex DP006 is the same M12x1.25 size. Torque about 39–40 Nm — secondary Toyota-family service-data value; Lexus does not print it in the catalog.',
+companion: 'The magnetic upgrade for this engine oil drain plug — stainless body, strong magnet, fresh gasket at every change. The magnet catches the fine ferrous wear metal the filter passes; what it collects is a wear trend you can read at every oil change.'
+}
+], [25284,25289,26639,29101]);
+RPF_REGISTER("g|1964", [
 {
 partId: 'turbo-coolant-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1267,8 +1321,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo coolant banjo washers are fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25991,28444,28846,30215,30629,31383,31604]);
-RPF_REGISTER("g|2077", [
+], [26007,28500,28902,30276,30690,31444,31670]);
+RPF_REGISTER("g|2091", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1299,8 +1353,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29711,29917,30132]);
-RPF_REGISTER("g|2132", [
+], [29772,29978,30193]);
+RPF_REGISTER("g|2146", [
 {
 partId: 'front-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Door Shell - 2017-2022 Honda CR-V (HELD)',
@@ -1421,4 +1475,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this is a 2-door coupe - the front doors are the only side doors, long coupe doors that split by side; door work counts the hinges, latch, regulator and glass with the shell. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31666,32012,32120,32222,32324,32426,32528,32630,32732,32834,32937,33039]);
+], [31732,32078,32186,32288,32390,32492,32594,32696,32798,32900,33003,33105]);

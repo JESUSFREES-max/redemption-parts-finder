@@ -197,4 +197,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 BMW i7 manual was read this run, so this is carried from the live 2023–2025 BMW i7 layer, where the i7 Owner\'s Manual\'s Operating materials section (pp.354-355) states: \' <b>All spray nozzles are supplied from one tank. Use a mixture of tap water and windshield washer concentrate. If desired, a windshield washer concentrate containing antifreeze can be used. Recommended minimum fill quantity: 0.4 US gal/2 liters</b>\', and use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended. The manual\'s two prohibitions are part of the spec: <b>do NOT add silicon-containing additives</b> and <b>do not mix different windshield washer concentrates or antifreeze</b>. No BMW bottle part number is published in the owner\'s literature behind the live layer, so none is printed. Grey rows.'
 }
-], [3318,3319,3320,3321,3322,3323,3324,3325,3326,24003,24004,24005,24006,24007,24008,24009,24010,24011,24012]);
+], [3324,3325,3326,3327,3328,3329,3330,3331,3332,24009,24010,24011,24012,24013,24014,24015,24016,24017,24018]);

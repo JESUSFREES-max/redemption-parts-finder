@@ -68,7 +68,7 @@ rows: [
 ],
 companion: 'Panel filter — VW <b>3QF-129-620</b>, year extension of this catalog\'s verified 2020–2021 Cross Sport entries. Verified FOR THE CROSS SPORT for these years: maker catalog data for the <b>MAHLE LX 3795</b> cross lists \'Volkswagen Atlas, Atlas Cross Sport, 2.0L, 3.6L\' across 2018–2025 against OE 3QF129620 (the same OE cross is carried by the WIX WA10778 and Baldwin PA10101 maker data), and the element is unchanged on the 2024+ Gen4 car. One element serves both engines, which is why this extension entry is not engine-scoped. <b>Trap:</b> the Tiguan\'s 5Q0-129-620-B does NOT fit. No verified specific listing yet — grey rows.'
 }
-], [469,482,516,519,5447,5824]);
+], [469,482,516,519,5453,5830]);
 RPF_REGISTER("g|251", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
@@ -210,7 +210,7 @@ rows: [
 ],
 companion: 'Cabin microfilter — the headline service part is the <b>activated-charcoal</b> BMW <b>64119382886</b>, verified FOR THE Z4 M40i BY NAME: the genuine-BMW listing for this number names the <b>G29 Z4</b> among its models, and TecDoc fitment data for this OE includes the Z4 (G29). Maker crosses: <b>MANN CUK 30 007</b> (charcoal), <b>CU 30 007</b> (particle), MAHLE LAK 1398. The whole 2020–2024 scope takes this filter. <b>Note:</b> a later nanoparticle set (64115A2AD31) appears as an alternate on some spec sheets — it is not the headlined service part here.'
 }
-], [1223,1233,1357,1376,1395,1430,1442,1465,1539,1559,1565]);
+], [1229,1239,1363,1382,1401,1436,1448,1471,1545,1565,1571]);
 RPF_REGISTER("g|398", [
 {
 partId: 'engine-air-filter', make: 'Dodge', model: 'Hornet', engine: '2.0L Turbo', y0: 2023, y1: 2025,
@@ -232,7 +232,7 @@ rows: [
 ],
 companion: 'Panel filter — WIX\'s catalog data names their <b>WA11508</b> for the <b>2023–2025 Compass 2.0L Turbocharged</b> and gives the original-equipment number as <b>Mopar 68469692AA</b> (the same element also serves the Dodge Hornet / Alfa Tonale 2.0L platform-mates). <b>Engine-change trap:</b> this is a DIFFERENT filter from the 2.4L car\'s — the 2017–2022 Compass takes 68247339AA (WIX WA10337, see that entry); retailer listings that run \'2017–2025 Compass air filter\' as one part are wrong across the 2023 engine change. The owner\'s manual\'s maintenance plan replaces the engine air cleaner filter on its mileage rows and sooner in dusty/off-road use. No verified specific listing yet — grey rows.'
 }
-], [2293,6638]);
+], [2299,6644]);
 RPF_REGISTER("g|416", [
 {
 partId: 'key-fob-battery', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
@@ -424,7 +424,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>carried</b> from this catalog\'s live 2021-2025 K5 entries: the K5 smart key takes a <b>CR2032</b> button battery. Kia\'s 2026 pages confirm the car still uses a Smart Key with push-button start (and Digital Key 2.0 on the GT1 package), but no 2026-dated source printing the fob cell was read this run, so CR2032 is labelled carried for 2026 — the cell that comes out of YOUR fob is the final word. Grey rows.'
 }
-], [2427,2438,3073,3652,3667,3688,3729,3739,3749,3762,3772,3803,3826,3875,3914,6135,8694,18340,18679]);
+], [2433,2444,3079,3658,3673,3694,3735,3745,3755,3768,3778,3809,3832,3881,3920,6141,8700,18346,18685]);
 RPF_REGISTER("g|440", [
 {
 partId: 'spark-plugs', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
@@ -459,7 +459,7 @@ rows: [
 ],
 companion: 'Set of 4. <b>LR091617</b> — Land Rover\'s Trade Parts Catalogue lists \'2.0TP LR091617\' for the Discovery 5; the plug is the 12 mm NGK <b>SILZKAR8G7Y</b> (factory gap 0.7 mm per NGK spec data). The V6 below takes a completely different plug. No verified specific listing yet — grey rows.'
 }
-], [2559,2577,2738]);
+], [2565,2583,2744]);
 RPF_REGISTER("g|473", [
 {
 partId: 'transmission-fluid', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
@@ -491,7 +491,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>the fluid spec changed with the new car\'s 9-speed automatic.</b> The 2025 QX80 Owner\'s Manual (P.572) specifies \' <b>Genuine NISSAN Matic P ATF or equivalent</b>\' and warns: \' <b>INFINITI recommends using Genuine NISSAN Matic P ATF (or equivalent) ONLY in INFINITI automatic transmissions. Do not mix with other fluids.</b>\' Using a non-equivalent fluid may damage the transmission. <b>Trap:</b> the old QX80\'s 7-speed took Matic S — Matic S is NOT the fluid for this gearbox, and neither is Matic J, Matic R or any CVT fluid. The manual\'s capacities table prints no ATF capacity (shown as —), so no fill volume is printed here. No verified specific listing yet — grey rows.'
 }
-], [2834,2849,3537]);
+], [2840,2855,3543]);
 RPF_REGISTER("g|544", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQS', motor: 'Electric', y0: 2022, y1: 2025,
@@ -543,7 +543,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQS manual was read this run, so this spec is carried from the live 2022–2025 Mercedes-Benz EQS layer, where the EQS manuals prescribe a two-stage diagonal tightening in the order 1 to 5: first pass to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This car uses wheel BOLTS, not lug nuts. Never oil or grease the bolt threads, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap:</b> a spec-aggregator page claims EQ sedans take 125 Nm — that figure appears in NEITHER EQS book; the EQS books say 150 Nm, and 150 Nm is what is printed. Note the hub-cap / wheel-trim socket torque in the same chapter (25 Nm) is for the trim cap only, not the wheel bolts. The bolt\'s own Mercedes-Benz part number is not published in the owner\'s literature behind the live layer, so none is printed. Grey rows.'
 }
-], [3295,3305,5376,5437,24058]);
+], [3301,3311,5382,5443,24064]);
 RPF_REGISTER("g|624", [
 {
 partId: 'coolant-antifreeze', make: 'Kia', model: 'Optima', y0: 2019, y1: 2019,
@@ -597,8 +597,8 @@ note: '2.0 T-GDI coolant capacity: <b>7.61 US qt (7.2 L)</b> per the 2020 manual
 },
 companion: 'Spec entry — 2.4L capacity <b>8.24 US qt (7.8 L)</b>; the manual\'s printed classification is a <b>mixture of antifreeze and water (ethylene-glycol with phosphate-based coolant)</b>. No bottle part number or "long life" branding is printed — none is published here. Scoped to the verified 2020 table like the other Sportage fluid entries. No verified specific listing yet — grey rows.'
 }
-], [3796,3817]);
-RPF_REGISTER("g|1366", [
+], [3802,3823]);
+RPF_REGISTER("g|1367", [
 {
 partId: 'radiator-cap', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Radiator Cap — 2025 Toyota Highlander 2.4L Turbo (Rating By Label, HELD)',
@@ -619,8 +619,8 @@ rows: [
 ],
 companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A), Specifications chapter, verifies the cooling system (SUBARU SUPER COOLANT, 11.7 US qt) but prints no cap pressure rating in the pages read, so none is claimed. Match the rating printed on the original cap and confirm by VIN. Number HELD. Grey rows.'
 }
-], [14368,14487]);
-RPF_REGISTER("g|1560", [
+], [14374,14493]);
+RPF_REGISTER("g|1561", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Honda Accord Hybrid (2.0L Hybrid: 0W-20 — 4.2 US qt With Filter, Verified in the 2026 Owner Manual)',
@@ -651,8 +651,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
 }
-], [17777,17944,17945]);
-RPF_REGISTER("g|1776", [
+], [17783,17950,17951]);
+RPF_REGISTER("g|1777", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -683,8 +683,8 @@ rows: [
 ],
 companion: 'Live wiper-blades entry already covers front+rear together for 2026; this front-specific scope records the same verified facts: <b>Rainsense automatic front wipers and a heated wiper park / Windshield Wiper Deicer</b>, with the manual deferring type/length to the dealer — sizes HELD, measure the blades coming off. Job label <b>pair</b>. <b>Trap:</b> aggregator lengths for this new model are not printed as fact. Grey rows.'
 }
-], [22066,22227,22345]);
-RPF_REGISTER("g|2150", [
+], [22072,22233,22351]);
+RPF_REGISTER("g|2164", [
 {
 partId: 'side-mirror-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Side Mirror Glass - 2017-2022 Honda CR-V (HELD)',
@@ -815,8 +815,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> mirror glass splits by side and by heated vs plain form; a glass is matched to the mirror fitted, never by outline alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31686,31923,32032,32140,32242,32344,32446,32548,32650,32752,32854,32957,33059]);
-RPF_REGISTER("g|2193", [
+], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125]);
+RPF_REGISTER("g|2207", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Portable Jump Starter - 2017-2022 Honda CR-V (HELD)',
@@ -906,5 +906,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a portable jump starter is a universal 12V accessory - on this diesel the starter draw is high (two batteries, glow plugs), so the unit must be rated for large diesel cranking; the truck jump-starts at its 12V batteries, never at any other point. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Portable Jump Starter - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a portable jump starter is an accessory - the worthwhile form is a quality lithium pack rated for a V6 gasoline engine, kept charged; it lives in the trunk, not as a battery replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31729,32183,32285,32489,32591,32693,32795,32897,33000]);
+], [31795,32249,32351,32555,32657,32759,32861,32963,33066,33168]);

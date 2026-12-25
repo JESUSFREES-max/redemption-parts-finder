@@ -46,4 +46,4 @@ rows: [
 ],
 companion: 'Set of 4 — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), factory gap <b>0.7 mm</b>, preset — do not re-gap. Verified FOR THE CLA 250 BY NAME: CLA250 fitment data lists this NGK Laser Iridium plug for the CLA250, the CLA 250\'s engine is the <b>M260.920</b> (fitment data names the CLA250 with engine 260.920, chassis 118.346 / 118.347), and NGK\'s own catalogue assigns this plug to the M260.920 applications. <b>The Mercedes OE plug number is held:</b> the only CLA/M260-by-name source for a Mercedes A-number (A0001590500) is a secondary marketplace listing, so no Mercedes-box number is printed — the same hold as the GLA / GLB / GLE entries. <b>Traps:</b> NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug.'
 }
-], [1359,1360,1361,1362]);
+], [1365,1366,1367,1368]);

@@ -48,7 +48,7 @@ rows: [
 ],
 companion: 'Panel filter in the engine airbox. <b>04861756AA</b> is carried from this catalog\'s existing verified Durango entries (2014–2020 3.6L and 2016–2024 5.7L — one airbox serves both engines in this generation), and Mopar catalog fitment read this pass lists 04861756AA for the Durango 3.6L for both 2011–2021 and 2022–2026, covering every year of this entry. No FRAM number is shown — FRAM crosses conflict in the older entry\'s research, so none is guessed here. No verified specific listing yet — grey rows.'
 }
-], [49,373,3627,8641]);
+], [49,373,3633,8647]);
 RPF_REGISTER("g|87", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'Ranger', y0: 2019, y1: 2023,
@@ -210,7 +210,7 @@ url: 'https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20' },
 ],
 companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): Motorcraft Parts - 2.7L table prints <b>SP-594</b>, and the engine-spec table prints <b>gap 0.028 in (0.7 mm) to 0.031 in (0.8 mm)</b>. <b>History, disclosed:</b> this catalog\'s live entries show the 2021-2022 books printed SP-578 for this engine and the 2023 book already moved to SP-594 — the 2026 book keeps SP-594. Scheduled replacement at 100,000 mi per the 2026 book. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
-], [226,236,525,526,533,539,1726,1791,4301,6216,6217,6464,17271,17517]);
+], [226,236,525,526,533,539,1732,1797,4307,6222,6223,6470,17277,17523]);
 RPF_REGISTER("g|94", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'Edge', y0: 2019, y1: 2022,
@@ -295,7 +295,7 @@ rows: [
 ],
 companion: 'Set of 4 — <b>Motorcraft SP-550</b> from the 2021 Corsair manual (Motorcraft Parts – 2.3L table); gap <b>0.028–0.031 in</b>. <b>Year split, as printed:</b> the 2022 manual moves the 2.3L to SP-594 (separate entry) — the two years genuinely take different headline numbers, so match the plug to the model year. The 2020 2.3L plug is held: the 2020 manual table could not be read cleanly, and no number is published for 2020 rather than guessed. No verified SP-550 listing exists in this catalog yet — grey rows.'
 }
-], [235,329,366,421,906,1660,1707,1790]);
+], [235,329,366,421,906,1666,1713,1796]);
 RPF_REGISTER("g|148", [
 {
 partId: 'coolant-antifreeze', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
@@ -377,7 +377,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2023 Pilot manual specifies <b>Honda Long Life Antifreeze/Coolant Type 2</b>, 50/50 with distilled water, change capacity <b>2.03 US gal (7.67 L)</b> including the 0.223 US gal (0.845 L) remaining in the reserve tank. The 1-gallon premixed blue bottle is <b>OL999-9011</b> — the same Type 2 bottle this catalog already verifies for the 2016–2022 Pilot, Passport, Ridgeline and Odyssey (bottle number named in American Honda bulletin 17-009). The spec carries over to this generation; the capacity does NOT — the old car took about 1.9 gal. Never mix in green or universal coolant. No verified specific listing yet — grey rows.'
 }
-], [433,493,1969,1974,2376,2382,2386,5862]);
+], [433,493,1975,1980,2382,2388,2392,5868]);
 RPF_REGISTER("g|261", [
 {
 partId: 'spark-plugs', make: 'BMW', model: '5 Series', y0: 2018, y1: 2020,
@@ -425,7 +425,7 @@ rows: [
 ],
 companion: 'Plug <b>12120040551</b> with NGK <b>SILZKBR8D8S</b> / Bosch ZR5TPP330 equivalents, from NGK/Bosch cross data compiled for this car\'s B38/B46/B48 engines (source-strength note: found in NGK-application compilations, not an NGK page fetched directly — the rows stay grey until re-confirmed in NGK\'s catalog). A 14 mm bi-hex thin-wall socket is required — a normal 5/8 plug socket will not fit. Gap/torque figures in compilations are single-source and are NOT printed. The R56 N14/N18 plug family is a different plug — never cross-list. Verify by VIN on late cars. <b>Held:</b> the same plug for the Countryman — no source naming the F60 for it was fetched, so it is not copied across. No verified specific listing yet — grey rows.'
 }
-], [1250,1338,1346,2613]);
+], [1256,1344,1352,2619]);
 RPF_REGISTER("g|460", [
 {
 partId: 'oil-filter', make: 'Land Rover', model: 'Defender', engine: '3.0L Ingenium I6 (P400)', y0: 2020, y1: 2024,
@@ -480,7 +480,7 @@ rows: [
 ],
 companion: 'Disclosure: CARTRIDGE element <b>LR133455</b> is carried from this catalog live entries for the same 3.0L Ingenium I6 — the Range Rover (2022–2025), Defender P400 and Range Rover Sport entries, where the number comes from JLR own Safety Recall N908 parts list (NHTSA 24V-450) naming the Ingenium I6 and this exact element. The Velar P400 uses that same I6, but no Velar-specific primary page was read this run, so the carry is stated plainly. <b>Trap:</b> the P250 four takes LR073669 (own entry). No verified specific listing yet — grey rows.'
 }
-], [2666,2676,2725,15660,16488]);
+], [2672,2682,2731,15666,16494]);
 RPF_REGISTER("g|592", [
 {
 partId: 'brake-fluid', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2024,
@@ -502,7 +502,7 @@ rows: [
 ],
 companion: 'K2XX-generation entry (corrected 2026-12-09): the 2015–2020 Tahoe/Suburban manuals state it plainly — <b>"when you do need brake fluid, use only DOT-3 brake fluid. Use new brake fluid from a sealed container only."</b> <b>GENERATION SPLIT:</b> the 2021+ T1XX Suburban takes DOT 4 (see the T1XX entry) — DOT 3 is the previous generation\'s spec and must not be carried forward. The maintenance schedule calls for a brake-fluid replacement every five years. Do not top up with DOT 5 (silicone) under any circumstances. No verified specific listing yet — grey rows.'
 }
-], [3602,5493]);
+], [3608,5499]);
 RPF_REGISTER("g|635", [
 {
 partId: 'rear-brake-pads', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
@@ -584,7 +584,7 @@ rows: [
 ],
 companion: '<b>Held honestly, with the wear limit verified for 2026:</b> no rear pad kit number is printed for the 2026 car, on purpose. This catalog verifies <b>04466-02380 for the 2023 car only</b> (live entries): Toyota changed the rear pad for 2024, and the replacement number was not verified from a primary source in that pass or this one — carrying 02380 forward to 2026 would be a guess. What IS <b>verified for 2026</b>: the rear pad wear limit is <b>2.0 mm</b> (2026 Owner\'s Manual, Brakes p.445 — different from the 1.5 mm front limit). The rear calipers carry the electric parking brake — put the EPB in service mode before retracting the pistons. <b>Trap:</b> 04466-58021 / D1805 kits sold online as \'Corolla Cross front + rear sets\' are NOT verified for this car. <b>Confirm the pad kit number by VIN at a Toyota dealer and match the shape against your old pads before ordering.</b> Grey rows are placeholders only.'
 }
-], [3922,3930,3950,3997,4007,4019,4411,18595]);
+], [3928,3936,3956,4003,4013,4025,4417,18601]);
 RPF_REGISTER("g|876", [
 {
 partId: 'key-fob-battery', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
@@ -606,8 +606,8 @@ rows: [
 ],
 companion: 'Spec entry — OM10634U p.383 (2020) and OM10684U p.397 (2021): <b>lithium battery CR2032</b>, including the vehicles-without-smart-key procedure, plus terminal facing up. <b>Trap:</b> a 2018 non-smart key takes CR1620 per its own book — year matters. 2019 and 2022 key pages were not read this pass, so they are not claimed. No verified specific listing yet — grey rows.'
 }
-], [8238,9093]);
-RPF_REGISTER("g|1428", [
+], [8244,9099]);
+RPF_REGISTER("g|1429", [
 {
 partId: 'rear-brake-pads', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Honda Passport (FMSI D1724)',
@@ -628,8 +628,8 @@ rows: [
 ],
 companion: 'Rear pads to <b>FMSI D1724</b> — the fitment already verified for the 2017-2025 Ridgeline in this catalog\'s depth build (Honda 43022-TG7-A00 / 43022-TZ5-A00 family). Service trigger from the 2025 book: inspect front and rear brakes and check parking brake adjustment at every <b>B service</b> (read first-hand); the book prints no pad number (disclosed). This truck has an electric parking brake — follow the service procedure for the rear calipers rather than forcing the pistons back. Grey rows.'
 }
-], [15162,15195]);
-RPF_REGISTER("g|1604", [
+], [15168,15201]);
+RPF_REGISTER("g|1605", [
 // Batch 929: Ram 2500 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
@@ -652,8 +652,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>6.4L HEMI V8 at 405 maximum horsepower and 429 lb-ft</b>, with <b>maximum gas towing 18,150 lb and maximum gas payload 7,590 lb, properly equipped</b>. The genuine 2026 Owner\'s Manual (E5, vehicleinfo.mopar.com, read first-hand this run) carries full 6.4L gasoline sections — fuel (p.345), fluids (pp.348-349), capacities (p.353) and its own Maintenance Plan (p.288). <b>Two engines only for 2026</b> — this HEMI and the High-Output 6.7L Cummins (own entry). <b>2500 fence:</b> the Ram 2500\'s maximum gas payload is 3,930 lb — that is the smaller truck\'s figure, never this one-ton\'s. <b>Trap:</b> Ram 1500 HEMI figures (395 hp) and Ram 3500 Chassis Cab figures are different trucks and are NOT used here. Grey rows.'
 }
-], [19514,19556]);
-RPF_REGISTER("g|1650", [
+], [19520,19562]);
+RPF_REGISTER("g|1651", [
 {
 partId: 'serpentine-belt', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Drive Belts — 2026 GMC Sierra 2500HD Duramax (Engine Belt Routing Single/Dual Generator Plus Separate Fan Drive Belt, Verified for 2026 — Belt Numbers HELD)',
@@ -674,8 +674,8 @@ rows: [
 ],
 companion: '<b>Routing verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement\'s Engine Drive Belt Routing page (p.65) prints <b>single-generator and dual-generator routings plus a separate Fan Drive Belt Routing</b> — this diesel runs TWO belts, and which engine belt a truck takes depends on its generator fitment. No belt part number is printed in the supplement or the owner\'s manual, so none is headlined. Match generator count and belt length off YOUR truck and confirm by VIN. Grey rows.'
 }
-], [19656,19829]);
-RPF_REGISTER("g|1740", [
+], [19662,19835]);
+RPF_REGISTER("g|1741", [
 {
 partId: 'front-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Kia EV9 (14.2 in Vented Disc — Rotor Number HELD)',
@@ -716,8 +716,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no front brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (spec data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>4-wheel antilock, 4-wheel disc brakes with DURALIFE rotors</b> for this truck. <b>Carried, labelled:</b> the live 2026 layer prints no rotor diameter, thickness or number either — it warns that improperly torqued wheel nuts can lead to brake pulsation and rotor damage and sets wheel nut torque at <b>140 lb ft (190 Nm)</b> — and the live 2025 layer\'s front-brake-pads entry records pads replaced as complete axle sets under a Brake Pad Life system; both carried as context only, never as a 2025 rotor source. Rotor fitment splits by SRW vs DRW and front axle rating; confirm by VIN, and never borrow a Silverado 3500HD rotor figure for this GMC. Grey rows are placeholders only.'
 }
-], [21046,21218,25779,25798]);
-RPF_REGISTER("g|2126", [
+], [21052,21224,25790,25809]);
+RPF_REGISTER("g|2140", [
 {
 partId: 'front-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Bumper Cover - 2017-2022 Honda CR-V (HELD)',
@@ -848,8 +848,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the front bumper cover splits by LS vs Z34 trim form and by year styling; cover work counts the reinforcement, brackets, guides and fasteners with it. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31660,31897,32005,32113,32215,32317,32419,32521,32623,32725,32827,32929,33032]);
-RPF_REGISTER("g|2158", [
+], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098]);
+RPF_REGISTER("g|2172", [
 {
 partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Seat Motor - 2017-2022 Honda CR-V (HELD)',
@@ -969,5 +969,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> power seat motors exist only on power-seat forms and split by function (fore/aft, recline, height); a dead function is the switch, the wiring under the seat and the motor proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Power Seat Motor - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> power seat motors split by function (fore/aft, recline, height) on equipped cars; a dead function is the switch, the wiring and the motor proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31694,31934,32046,32148,32250,32349,32454,32556,32658,32760,32859,32965]);
+], [31760,32000,32112,32214,32316,32415,32520,32622,32724,32826,32925,33031,33133]);

@@ -74,7 +74,7 @@ url: 'https://www.amazon.com/dp/B07VG3FDPH?tag=redemptionm06-20' },
 ],
 companion: 'Activated-charcoal element — Mercedes <b>A 167 835 04 00</b>, the SAME number as the 2020–2023 GLS entry in this catalog: the facelift did not change the cabin filter. The number is platform-specific, not engine-specific — Hengst E5967LC TecDoc cross data lists A 167 835 04 00 with GLS among its fit vehicles, and a cabin-filter kit listing names the <b>GLS450 and GLS 580</b> against interior filter 1678350400, so this element also covers the GLS 580 inside its 2020–2023 years. Maker crosses <b>MANN CUK 26 023</b> (charcoal) and <b>FP 26 023</b> (FreciousPlus). The Amazon row reuses the verified CUK 26 023 listing already carried in this catalog for this exact number. <b>Companion lead, kit-verified only:</b> X167 cars also carry a separate under-hood dust prefilter, <b>A1678350200 / MANN CU 19 014</b> — paired with this filter in a kit listing for the GLS, but not verified on a maker/dealer page for this car, so it is disclosed here rather than rowed; replace it alongside when fitted.'
 }
-], [1349,1373,1576,1582,1614,5730]);
+], [1355,1379,1582,1588,1620,5736]);
 RPF_REGISTER("g|339", [
 {
 partId: 'engine-air-filter', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
@@ -146,7 +146,7 @@ rows: [
 ],
 companion: 'Volvo <b>31370089</b> panel element — already verified for the XC90 by name in this catalog (live 2016-2024 entry: Volvo US parts catalog lists 31370089 as the air filter insert for the 2016-2025 XC90, MANN C 29 021 against the same OE number). Disclosure: the 2025 books print no element number, so the number stands on that catalog verification, which itself names the XC90 through 2025. <b>Trap:</b> 8638600 is the first-generation XC90 element — it does not fit this car. Grey rows.'
 }
-], [2018,2056,2078,2124,2459,2470,15358]);
+], [2024,2062,2084,2130,2465,2476,15364]);
 RPF_REGISTER("g|403", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2017, y1: 2023,
@@ -178,7 +178,7 @@ rows: [
 ],
 companion: 'The Outback manuals specify <b>SUBARU SUPER COOLANT</b> (the blue long-life coolant) — capacities <b>9.5 US qt</b> (2.5L) / <b>9.2 US qt</b> (2.4L Turbo). Bottles per Subaru Bulletin 01-167-08R: <b>SOA868V9270</b> (1 gal 50/50) and SOA868V9260 (1 qt concentrate). First factory change is not due until 11 years / 137,500 miles per the maintenance booklet — top up with the same blue coolant, never green. No verified specific listing yet — grey rows.'
 }
-], [2306,2313,4639]);
+], [2312,2319,4645]);
 RPF_REGISTER("g|466", [
 {
 partId: 'spark-plugs', make: 'Jaguar', model: 'F-Pace', y0: 2021, y1: 2024,
@@ -202,7 +202,7 @@ rows: [
 ],
 companion: 'Plug <b>JDE38685</b> — Jaguar\'s Trade Parts Catalogue, E-PACE spark plug: \'2017– 2.0TP — JDE38685\'. NGK cross <b>SILZKAR8G7Y</b> (stock 93710, Laser Iridium, 0.7 mm gap, M12x1.25) rests on TecDoc fitment data for the E-Pace (X540) 2.0 P200 — NGK\'s own product page was not retrievable this pass, so treat the cross as cross-data grade until re-confirmed. Set of 4. No verified specific listing yet — grey rows.'
 }
-], [2708,2718]);
+], [2714,2724]);
 RPF_REGISTER("g|496", [
 {
 partId: 'brake-fluid', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
@@ -284,7 +284,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Brake Fluid Specification: <b>Motorcraft DOT 4 LV High Performance Brake Fluid PM-20, WSS-M6C65-A2 (ISO 4925 Class 6)</b>, fill as required. Plain DOT 4 and DOT 3 do not meet the low-viscosity specification — the bottle must say DOT 4 LV / Class 6. Grey rows.'
 }
-], [3025,3033,5936,15118,19452,19692,19734,19902]);
+], [3031,3039,5942,15124,19458,19698,19740,19908]);
 RPF_REGISTER("g|539", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'Q4 e-tron', motor: 'Electric', y0: 2022, y1: 2025,
@@ -316,8 +316,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — the part number is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2022–2025 Audi Q4 e-tron entry records that Audi of America\'s published maintenance schedule puts the <b>dust and pollen filter replacement at every 20,000 miles or 2 years</b> on this car. There is NO engine air filter on this car (no combustion engine). <b>Held:</b> the filter\'s Audi part number — no Audi source behind the live layer publishes it for the Q4 e-tron, and aggregator pages attaching VW ID.4 or Golf-family filter numbers to this car were NOT verified from an Audi source naming the Q4 e-tron, so none is printed. <b>Trap:</b> the Q4 shares its MEB platform with the ID.4, but platform kinship is not a part-number verification — do not order an ID.4 cabin filter for this car on platform logic alone. Grey rows are placeholders only.'
 }
-], [3277,3286,24018]);
-RPF_REGISTER("g|1042", [
+], [3283,3292,24024]);
+RPF_REGISTER("g|1043", [
 {
 partId: 'brake-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Brake Fluid — 2024 Ford F-350 (DOT 4 LV High Performance PM-20)',
@@ -338,8 +338,8 @@ rows: [
 ],
 companion: 'Manual Brake Fluid section, variant All fill as required: <b>DOT 4 Low Viscosity High Performance, WSS-M6C65-A2 or ISO 4925 Class 6, PM-20</b>. Other fluid could cause reduced brake performance; keep clean/dry. Pads/rotors/calipers HELD by VIN — not borrowed from F-350. Grey rows.'
 }
-], [11708,11756]);
-RPF_REGISTER("g|1157", [
+], [11714,11762]);
+RPF_REGISTER("g|1158", [
 {
 partId: 'fuel-filler-cap', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Fuel Filler and Tank — 2025 Cadillac CT5 (Capless, No Cap; Tank 17.5 gal)',
@@ -360,8 +360,8 @@ rows: [
 ],
 companion: 'Manual p.281: <b>capless system does not have a fuel cap — no cap to sell</b>; portable container needs latched capless funnel adapter. P.380: <b>tank 17.5 gal (66.0 L)</b>, one line, no engine/drivetrain split printed — tank/pump/sender interchange still <b>NEEDS CONFIRMATION</b> by VIN. Numbers/seals HELD. Grey rows.'
 }
-], [12441,12591]);
-RPF_REGISTER("g|1317", [
+], [12447,12597]);
+RPF_REGISTER("g|1318", [
 {
 partId: 'steering-rack', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Steering Rack (EPS) — 2025 Toyota Corolla Gas',
@@ -412,8 +412,8 @@ rows: [
 ],
 companion: 'Electric Power Steering p.165: <b>the vehicle has electric power steering and no power steering fluid</b>; assist can reduce after extended holding at full lock and returns as the system cools. Rack ratio, motor and module integration and any trim tuning are not printed and are HELD. Never a hydraulic rack or pump. Alignment and driver-assistance camera checks ride with the job. Grey rows.'
 }
-], [13808,13876,13912,13946,14045]);
-RPF_REGISTER("g|1347", [
+], [13814,13882,13918,13952,14051]);
+RPF_REGISTER("g|1348", [
 {
 partId: 'oil-drain-plug', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Oil Drain Plug — 2025 Chevrolet Equinox 1.5L Turbo LSD (Thread Held)',
@@ -474,8 +474,8 @@ rows: [
 ],
 companion: '<b>Verified for 2024:</b> the 2024 Sportage book read first-hand this run specifies the oil this plug seals — <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6, drain-and-refill 6.13 US qt (5.8 L)</b> for the Smartstream G2.5 GDi — and its schedule replaces engine oil and filter at every 8,000-mile interval normal use (5,000 mi / 6 months severe). Plug thread, head, torque and integrated-seal or separate-gasket design are <b>not printed</b> in that book — HELD by VIN; match the plug coming out, and replace the sealing washer/gasket with every change per Kia service information. A drain-plug torque figure circulating on third-party spec sites was <b>not</b> verified from a primary source this run and is not printed here. Grey rows.'
 }
-], [14186,14220,14381,17629,21954,25594]);
-RPF_REGISTER("g|1386", [
+], [14192,14226,14387,17635,21960,25605]);
+RPF_REGISTER("g|1387", [
 {
 partId: 'rear-shock-absorber', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Rear Shock Absorbers — 2025 Volkswagen ID.4 (Pair) — HELD',
@@ -506,8 +506,8 @@ rows: [
 ],
 companion: 'No rear shock, mount or bushing number is printed in the 2024 Venza pages read — HELD by VIN. Replace in pairs and audit the mounts on the same job. Do not borrow RAV4 Hybrid rear hardware numbers for this car without VIN confirmation — shared platform is not shared part numbers. Grey rows.'
 }
-], [14637,14811,14844]);
-RPF_REGISTER("g|1498", [
+], [14643,14817,14850]);
+RPF_REGISTER("g|1499", [
 {
 partId: 'transmission-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Transmission Filter / Pan Kit — 2025 Mercedes-Benz E-Class (9-Speed — Kit Number HELD, Order by VIN)',
@@ -538,8 +538,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 pan/filter kit number, so none is printed — the same hold as the 2025 layer and as this catalog\'s other 9-speed entries. Confirm the kit number by VIN in the Mercedes EPC before ordering, and pair the service with the VIN-specified fluid (entry above). Grey rows are placeholders only.'
 }
-], [15858,16540,22975]);
-RPF_REGISTER("g|1615", [
+], [15864,16546,22981]);
+RPF_REGISTER("g|1616", [
 {
 partId: 'transfer-case-fluid', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 Ram 2500 6.4L HEMI (Mopar Transfer Case Lubricant for Borg Warner 44-44 and 44-45, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -560,8 +560,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L chassis table (p.352) recommends <b>Mopar Transfer Case Lubricant for Borg Warner 44-44 and 44-45</b>. 4WD trucks only — a 4x2 has no transfer case. The gas Maintenance Plan (p.289) carries the inspect/change lines (change at the stated intervals and for police/taxi/fleet/frequent-towing use). Capacity HELD. Grey rows.'
 }
-], [19527,19569]);
-RPF_REGISTER("g|1720", [
+], [19533,19575]);
+RPF_REGISTER("g|1721", [
 {
 partId: 'mass-air-flow-sensor', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Mass Air Flow Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -622,8 +622,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no mass air flow sensor part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 book\'s Motorcraft Parts table (p.416, batch 1311 run) pins the air filter as FA-1883 (the live 2025 engine-air-filter entry) but prints no MAF number; confirm by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [20761,20874,20913,21006,21953,25679]);
-RPF_REGISTER("g|1781", [
+], [20767,20880,20919,21012,21959,25690]);
+RPF_REGISTER("g|1782", [
 {
 partId: 'wheel-rim', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheels / Rims — 2026 Extension — 2026 Subaru Solterra Electric AWD (Number HELD — No Subaru Catalog Line Verified)',
@@ -644,8 +644,8 @@ rows: [
 ],
 companion: 'Cadillac Pressroom 2026 OPTIQ Specifications (read first-hand this run): <b>US wheel size 20 in standard, 21 in optional</b>, matched to the 245/50R20 / 275/40R21 self-sealing fitments, and the turning circle changes with the fitment — <b>37 ft (11.25 m) with the 20 in tire, 37.5 ft (11.44 m) with the 21 in</b>. A replacement wheel must match the original\'s load rating, diameter, width and offset; this is a 5,121-5,342 lb car (Pressroom curb weights), so a light-duty crossover wheel is not a substitute. Wheel part numbers by design/trim HELD by VIN. Grey rows.'
 }
-], [22102,22124]);
-RPF_REGISTER("g|1833", [
+], [22108,22130]);
+RPF_REGISTER("g|1834", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -696,8 +696,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V car — do not assume it fits the 8Y car; confirm by VIN or match the element removed. Grey rows are placeholders only.'
 }
-], [22842,22886,22920,22942,23180]);
-RPF_REGISTER("g|1866", [
+], [22848,22892,22926,22948,23186]);
+RPF_REGISTER("g|1867", [
 {
 partId: 'cabin-air-filter', make: 'Subaru', model: 'WRX', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Subaru WRX (Number HELD For 2026 — Glove Box / Damper Shaft Carried In Companion)',
@@ -728,8 +728,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
-], [23334,23624,23645]);
-RPF_REGISTER("g|2059", [
+], [23340,23630,23651]);
+RPF_REGISTER("g|2073", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -830,4 +830,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: the AWD system on this range takes drive to the rear through a transfer arrangement integral with the transmission rather than a separately serviced transfer case on most forms, so no separate transfer-case fluid is printed until a primary Honda source for the exact driveline is read. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27642,27855,28485,28937,29425,29654,30102,30323,31488,31806]);
+], [27688,27901,28541,28993,29486,29715,30163,30384,31549,31872]);

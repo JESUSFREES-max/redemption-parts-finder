@@ -223,7 +223,7 @@ url: 'https://www.amazon.com/dp/B09X37ZCDQ?tag=redemptionm06-20' },
 ],
 companion: 'CARTRIDGE element — verified FOR THE RS 6 AVANT BY NAME: MAHLE application data for <b>OX 1184D</b> names the <b>Audi A6 Avant (4A5, C8) RS6 Mild Hybrid quattro, 2019-09–, 3996 cc</b> and gives OE refs 06M115561E / 06M115561H / kit 06M198405F, with MANN <b>HU 7049 z</b> as its cross — AUTODOC\'s HU 7049 z compatibility names the RS6 600 hp car too. Yes — the RS V8 element IS in the 06M family shared with the EA839 V6; that was verified for this car itself, not assumed. <b>Not printed:</b> the oil spec and capacity — RS 6-specific pages conflict on both (the sibling V8 entries\' VW 511 00 pattern vs other claims), so check your owner\'s manual rather than a guessed figure. <b>Conflicts disclosed:</b> MAHLE North America also lists an OX1348 for this car — it conflicts with the TecDoc-verified OX 1184D, so OX1348 is not published; the FRAM cross is not printed either (CH12288 vs CH12129ECO conflict, carried from the SQ7 research). <b>Traps:</b> 079… numbers are the old 4.2 V8, 06E… is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge — none fits this engine.'
 }
-], [1318,1326,1378,1388,1452,1467,1499,1520,1547,1586,1639]);
+], [1324,1332,1384,1394,1458,1473,1505,1526,1553,1592,1645]);
 RPF_REGISTER("g|448", [
 {
 partId: 'spark-plugs', make: 'Alfa Romeo', model: 'Giulia', engine: '2.9L V6 Quadrifoglio', y0: 2017, y1: 2024,
@@ -245,7 +245,7 @@ rows: [
 ],
 companion: 'Set of 6. NGK <b>LKAR8AP7JDS</b> (stock 96748) — NGK\'s 2024 catalogue new-additions list names \'ALFA ROMEO 2.9 (2016 on)\' for it. Interval 30,000 mi per owner\'s-manual summaries. <b>Rejected:</b> blog-cited SILKAR8C6DS for the Quadrifoglio is NOT in the NGK catalogue evidence — unverified, do not order it. The Mopar plug number is held (see the 2.0 entry). No verified specific listing yet — grey rows.'
 }
-], [2588,2589]);
+], [2594,2595]);
 RPF_REGISTER("g|601", [
 {
 partId: 'coolant-antifreeze', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
@@ -287,7 +287,7 @@ rows: [
 ],
 companion: 'Spec entry — the CX-9 manuals specify <b>FL-22 type</b> coolant, capacity <b>10.5 US qt (9.9 L)</b> USA/Canada, first replacement at 120,000 mi / 10 years, then every 60,000 mi / 5 years. Mazda\'s FL-22 pre-mix product is <b>0000-77-508E-20</b> (1-gal, green) per Mazda TSB 01-002/16 — verified as Mazda\'s FL-22 product, not from a CX-9-specific catalog page. <b>Note:</b> no separate charge-air-cooler coolant circuit or second capacity is stated in any CX-9 manual spec table checked — the manuals list a single coolant system, so no separate intercooler-coolant entry is built. Do not mix coolant types. No verified specific listing yet — grey rows.'
 }
-], [3660,3681,3692,3702]);
+], [3666,3687,3698,3708]);
 RPF_REGISTER("g|792", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'NX 350', engine: '2.4L Turbo (T24A-FTS)', y0: 2022, y1: 2025,
@@ -319,7 +319,7 @@ rows: [
 ],
 companion: '2026 Lexus NX 350 Owner\'s Manual OMF6051U (Toyota Motor Corporation, read first-hand this run), Tires and wheels pp.703-704, read first-hand this run: <b>wheel bolt torque 103 ft·lbf (140 N·m, 14.3 kgf·m)</b> on BOTH wheel types (18 in Type A and 20 in Type B). This car uses wheel <b>BOLTS, not lug nuts</b>. <b>Trap:</b> the familiar Toyota lug-NUT figure of 76 ft·lbf from the RAV4/Camry world is WRONG here — it under-torques these bolts by more than a quarter. Torque in a star pattern and re-check after 50-100 miles. Bolt part number HELD by VIN. Grey rows.'
 }
-], [5798,10977,23131]);
+], [5804,10983,23137]);
 RPF_REGISTER("g|900", [
 {
 partId: 'lug-nuts', make: 'Kia', model: 'Rio', y0: 2018, y1: 2023,
@@ -391,8 +391,8 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>79-94 lbf-ft (11-13 kgf-m, 107-127 N-m)</b> — a RANGE as printed, not a single number — carried from the live 2025 entry (both 2025 tire tables agree) and labelled carried for 2026. Pick a value in range and torque evenly in sequence; retighten after any wheel disturbance per good practice. Thread, seat, hex and nut part number are not in either book: <b>HELD</b>. Grey rows.'
 }
-], [9144,9827,11275,13009,15011,16963,18513]);
-RPF_REGISTER("g|1083", [
+], [9150,9833,11281,13015,15017,16969,18519]);
+RPF_REGISTER("g|1084", [
 // Batch 720: Chevrolet Silverado 1500 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
@@ -448,8 +448,8 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>2.7L L4 (L3B), VIN code K</b>, spark plug gap <b>0.65-0.75 mm (0.026-0.030 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. The 2024 truck badges this engine <b>TurboMax</b> — same L3B, same record. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined, following this catalog\'s Sierra convention. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12045,12191,12671,18194,24973]);
-RPF_REGISTER("g|1090", [
+], [12051,12197,12677,18200,24979]);
+RPF_REGISTER("g|1091", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Silverado 1500 (5.3L V8, Set of 8, Gap 0.95-1.10 mm)',
@@ -540,8 +540,8 @@ rows: [
 ],
 companion: '<b>Held on the number, verified on the service data:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s Engine Specifications table (p.394) prints for the <b>6.2L V8 (L87, VIN code L)</b> a <b>spark plug gap of 0.95-1.10 mm (0.037-0.043 in), preset — re-gapping is not recommended</b>, and its schedule (p.386) replaces plugs at <b>156 000 km (97,500 mi)</b>, inspecting wires and boots. The 2026 book prints <b>no plug number</b>: the 41-114 / GM 12622441 verified in this catalog at 2021-2024 scope was held at 2025 and is NOT stretched onto 2026. A Suburban V8 takes <b>eight plugs — a set of 8</b>; never buy a single as the headline quantity. Counterfeit floor is judged on seller/listing evidence at hunt, never price alone. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [12053,12054,12199,12200,12435,12612,12613,19284,19285]);
-RPF_REGISTER("g|1164", [
+], [12059,12060,12205,12206,12441,12618,12619,19290,19291]);
+RPF_REGISTER("g|1165", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '3500', motor: 'Diesel', engine: '6.7L Diesel', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Ram 3500 Cummins (Max 30,000 mi/24 Months)',
@@ -572,8 +572,8 @@ rows: [
 ],
 companion: 'Compartment p.329 item air cleaner/filter; plan pp.323-326 replaces the engine air cleaner filter on the mileage chart and inspects it at oil changes in dusty/off-road use. Exact chart mileage is not restated here because the digital table columns must be read on the printed page. Number HELD; 3.6L and other-2.0L interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12473,13357,13360]);
-RPF_REGISTER("g|1466", [
+], [12479,13363,13366]);
+RPF_REGISTER("g|1467", [
 {
 partId: 'fuel', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 BMW X7 (AKI 91 Recommended, M Performance AKI 93, Minimum AKI 87, E10 Max — Tank 21.9 US gal / 83.0 L)',
@@ -594,8 +594,8 @@ rows: [
 ],
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): p.366 — <b>Recommended gas quality: BMW recommends AKI 91; M Performance model: BMW recommends AKI 93. Minimum fuel grade: BMW recommends AKI 87</b>, with knocking possible at that minimum at high outside temperatures and no effect on engine life; p.365 — <b>fuels with a maximum ethanol content of 10%, i.e. E10, may be used</b>, the power and consumption specifications refer to operating with <b>RON 98 E10</b> fuel, fuels marked as containing metal must not be used, and leaded gasoline and metallic additives are prohibited; p.396 (Filling capacities) — <b>fuel tank approx 21.9 US gal / 83.0 liters</b> for the X6 range, confirmed independently by EPA fueleconomy.gov for both 2025 cars (read this run). Buy from Top Tier retailers per the book\'s recommendation (p.365). Grey rows.'
 }
-], [15487,15708]);
-RPF_REGISTER("g|1538", [
+], [15493,15714]);
+RPF_REGISTER("g|1539", [
 {
 partId: 'drive-belt', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Drive Belt — 2026 Subaru Outback 2.5L (Number HELD)',
@@ -666,8 +666,8 @@ rows: [
 ],
 companion: '<b>Verified for 2026:</b> the 2026 owner\'s manual prints the <b>Engine Drive Belt Routing diagram for the 1.5L L4 Engine (LSD) at p.291</b>, read first-hand this run — the routing exists in the book, but a diagram does not prove belt length, rib count or tensioner/idler interchange. <b>Held honestly:</b> belt, tensioner and idler numbers for the 2026 car are HELD by VIN — the same hold as this catalog\'s live 2025 entry — and interchange with 2023-2024 LSD cars or between FWD and AWD is NEEDS CONFIRMATION, never assumed. Grey rows are placeholders only.'
 }
-], [17143,17154,17188,17227,17410,17834,17917]);
-RPF_REGISTER("g|1547", [
+], [17149,17160,17194,17233,17416,17840,17923]);
+RPF_REGISTER("g|1548", [
 {
 partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Highlander', y0: 2026, y1: 2026,
 title: 'Exterior Light Bulbs — 2026 Toyota Highlander, Both Powertrains (Front Turn / Parking 7444NA — Chart Verified for 2026)',
@@ -688,4 +688,4 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1 bulb chart and DIY pages, OM0C085U, read first-hand): the one owner-serviceable exterior bulb is <b>front turn signal / parking 7444NA, 28/8 W, wedge base amber (bulb type only)</b>. Everything else — headlights, DRL, LED-type front turn, fog, side marker and turn, tail, stop, back-up, rear turn, high-mount stop / cargo, bed and trailering lamps — is on the book\'s <b>dealer-replacement LED list</b>. <b>Trap:</b> bulb-type vs LED-type front turn is a real split — confirm which your truck has before buying a 7444NA. Grey rows.'
 }
-], [17339,17597]);
+], [17345,17603]);

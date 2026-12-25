@@ -352,4 +352,4 @@ rows: [
 ],
 companion: 'Spec entry — the facelift car\'s 3.0L Ingenium straight-six PETROL (P360 MHEV) takes <b>SAE 0W-20 meeting STJLR.03.5006</b> — the same approval as the Range Rover L460 P400 with this engine family (Batch 261, from the L460 Owner\'s Handbook), and Discovery 5 lubricant tables name .03.5006 for the 3.0 six-cylinder petrol MHEV. Scoped to the 2021 petrol six ONLY: the 3.0 I6 DIESEL (D300, not sold in the US) is held — sources conflict on its spec. <b>Capacity:</b> not printed — fill to the level check. No verified specific listing yet — grey rows.'
 }
-], [2733,2734,2735,2736,2737,2738,2739,2740,2741,2742,2743,2744,2745,2746,2747,2748,2749,2750,2751,2752,2753,2754]);
+], [2739,2740,2741,2742,2743,2744,2745,2746,2747,2748,2749,2750,2751,2752,2753,2754,2755,2756,2757,2758,2759,2760]);

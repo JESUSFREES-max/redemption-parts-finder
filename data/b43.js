@@ -58,7 +58,7 @@ rows: [
 ],
 companion: 'Set of 4, iridium — the Corolla Hybrid owner\'s manual (OM12K81U) specifies <b>DENSO FC16HR-CY9</b> by name for the 2ZR-FXE, gap <b>0.035 in. (0.9 mm)</b>, do not adjust; Toyota\'s parts catalog pairs it with <b>90919-01298</b> for this car — the same Toyota number as the Gen4 Prius in this catalog, whose later cars take this same CY9 type. Replace at 120,000 miles. <b>Traps:</b> the gas 1.8L\'s FC16HR-Q8 / 90919-01289 and the 2.0L\'s FC20HR-Q8 / 90919-01297 are different plugs. No verified listing yet — grey rows.'
 }
-], [1829,1845,1882]);
+], [1835,1851,1888]);
 RPF_REGISTER("g|380", [
 {
 partId: 'oil-filter', make: 'Mazda', model: 'CX-50', engine: '2.5L', y0: 2025, y1: 2025,
@@ -92,7 +92,7 @@ rows: [
 ],
 companion: 'Spin-on filter — <b>WIX manufacturer catalog data lists OE number PE01-14-302B for the CX-50 2.5L</b>, the current step of the PE01-14-302 chain (PE01-14-302A / 1WPE-14-302 are its superseded predecessors on the 2023-2024 cars), verified for the 2025 car in this catalog and carried to 2026 with the carry disclosed: the 2.5L powertrain is unchanged for 2026 in Mazda\'s own release, and the owner book prints no filter number for any year. Confirm by VIN before ordering. <b>Traps:</b> the Hybrid takes CWA1-14-302 (Toyota-pattern — see its entry) and the 2.5 Turbo filter number is held unverified — neither is this filter. No verified specific listing yet — grey rows.'
 }
-], [2216,2805,16686]);
+], [2222,2811,16692]);
 RPF_REGISTER("g|519", [
 {
 partId: 'coolant-antifreeze', make: 'Nissan', model: 'Ariya', motor: 'Electric', y0: 2023, y1: 2025,
@@ -173,7 +173,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Nissan Ariya manual was read this run, so this spec is carried from the live 2023–2025 Nissan Ariya layer, where the Owner\'s Manual\'s Recommended fluids table names \'<b>Pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue) or equivalent</b>\' — pre-mixed 50/50 (freeze protection to -34°F / -37°C), so do NOT add water and do NOT buy a concentrate expecting to dilute it. This car has <b>TWO coolant circuits</b>: the electric-powertrain loop holds <b>3.8 L (4 qt) on 2WD cars and 5.8 L (6-1/8 qt) on e-4ORCE AWD cars</b>, and the separate Li-ion battery loop holds <b>2.9 L (3-1/8 qt)</b> — both fill from the same blue jug. <b>Traps:</b> the older Nissan GREEN long-life coolant is a different product — color-match to BLUE only; and a single-circuit top-up mindset underfills an AWD car by two litres. No bottle part number is printed in the live layer, so none is printed here. Grey rows.'
 }
-], [3131,3140,3833,4194,5746,24066]);
+], [3137,3146,3839,4200,5752,24072]);
 RPF_REGISTER("g|563", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2023, y1: 2025,
@@ -195,7 +195,7 @@ rows: [
 ],
 companion: 'Spec entry — this SUV uses wheel BOLTS, not lug nuts. The EQE SUV Operator\'s Manual\'s wheel-change procedure: slide the wheel onto the centering pin, tighten the bolts evenly in a <b>diagonal pattern in the order 1 to 5 until hand-tight</b>, then with an <b>initial maximum force of 59 lb-ft (80 Nm)</b>, lower the vehicle and finish \' <b>with the specified tightening torque of 111 lb-ft (150 Nm)</b>\' in the same order. The manual\'s rules around it: <b>never oil or grease the threads</b>, tighten fully only with the vehicle on the ground (a jack can tip if bolts are torqued while raised), use only wheel bolts approved by Mercedes-Benz for the wheel in question, and check the newly installed wheel\'s tire pressure afterwards. <b>Trap:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. The bolt\'s own Mercedes-Benz part number is not published in the owner\'s literature retrieved this pass, so none is printed. No verified specific listing yet — grey rows.'
 }
-], [3370,3379]);
+], [3376,3385]);
 RPF_REGISTER("g|659", [
 {
 partId: 'front-brake-pads', make: 'BMW', model: 'X3', y0: 2018, y1: 2024,
@@ -237,7 +237,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no front pad number is printed for this car yet, on purpose:</b> no Nissan dealer-catalog page and no Akebono/Brembo maker-catalog page tying a front pad number to the T33 Rogue was retrieved this pass, and retailer pad listings are not primary-verified. <b>Traps:</b> the pads that surface for "Rogue" searches are usually the Rogue SPORT\'s or the 2014–2020 T32\'s (D1060-4BA0A family) — different cars, different brakes; do not order them for a T33. <b>Confirm the pad number by VIN at a Nissan dealer and match the pad shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
 }
-], [4079,4089,4111,4392]);
+], [4085,4095,4117,4398]);
 RPF_REGISTER("g|688", [
 {
 partId: 'thermostat', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
@@ -286,7 +286,7 @@ companion: 'Held-spec entry — <b>no thermostat number is printed for this car 
 ],
 "companion": "Held-spec entry — <b>no thermostat number is printed for this car yet, on purpose:</b> Honda's own 2022 Civic emissions parts list confirms the Si has a covered thermostat as its own Si-listed part, but <b>no Honda parts-catalog page tying a 19301-series number to the FE1 Si was retrieved this pass</b>, and older Civic thermostat numbers in circulation belong to other generations. <b>Confirm the number by VIN at a Honda parts counter before ordering</b>, and expect the job to need coolant (see the coolant entry) and a bleed afterwards. No verified specific listing yet — grey rows."
 }
-], [4347,4423,4560]);
+], [4353,4429,4566]);
 RPF_REGISTER("g|790", [
 {
 partId: 'fuel-filter', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2025, y1: 2026,
@@ -308,7 +308,7 @@ rows: [
 ],
 companion: 'There is <b>no serviceable inline fuel filter</b> on this van: the filter lives <b>inside the fuel tank as part of the fuel pump module</b>, and the owner\'s manual\'s maintenance schedule lists <b>no fuel-filter replacement interval</b> for the XL40 — the same in-tank arrangement this catalog already records for the Crown Signia\'s 2.5L hybrid system. A fuel-delivery problem here is diagnosed at the pump module, not cured with a filter swap. <b>Trap:</b> universal inline filters and the old van\'s service parts do not belong on this hybrid\'s fuel system. Grey rows are placeholders only.'
 }
-], [5705,6938]);
+], [5711,6944]);
 RPF_REGISTER("g|889", [
 {
 partId: 'chassis-lubrication', make: 'Nissan', model: 'Titan', engine: '5.6L V8', y0: 2020, y1: 2024,
@@ -340,8 +340,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual (p.602) specifies <b>multi-purpose grease NLGI No. 2 (lithium soap base)</b>. The 2026 schedule includes lubricating the propeller shaft. Grey rows.'
 }
-], [8665,14783,19486]);
-RPF_REGISTER("g|907", [
+], [8671,14789,19492]);
+RPF_REGISTER("g|908", [
 {
 partId: 'tie-rod-inner', make: 'Dodge', model: 'Charger', y0: 2015, y1: 2023,
 title: 'Front Inner Tie Rod Ends — 2015–2023 Dodge Charger RWD (3.6L; 5.7L Lines Noted)',
@@ -366,8 +366,8 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/MOOG Challenger lines, qty 2: <b>3.6L 2015–2016 and 2017–2019 RWD, 5.7L and 6.4L 2015–2019, 6.2L 2018–2019 only, 2020–2021 drive/engine blank, 2022–2023 RWD engine blank</b>; 18 mm and 16 mm male ends. <b>2015–2017 6.2L Hellcat and AWD fitment were NOT read</b> — verify those cars by VIN/catalog before ordering; this is not a smoothed all-engines claim. Inspect rack and boots, alignment required. No verified specific listing yet — grey rows.'
 }
-], [9318,9478]);
-RPF_REGISTER("g|916", [
+], [9324,9484]);
+RPF_REGISTER("g|917", [
 {
 partId: 'lug-nuts', make: 'Dodge', model: 'Charger', y0: 2020, y1: 2020,
 title: 'Lug Nuts & Torque — 2020 Dodge Charger (M14 x 1.50, 22 mm; Base 130 ft-lb, SRT 111)',
@@ -388,8 +388,8 @@ rows: [
 ],
 companion: '2020 manual p.292: <b>base 130 ft-lb (176 N·m), SRT 111 ft-lb (150 N·m)</b>, both M14 x 1.50, 22 mm socket. <b>SRT torque is LOWER</b> — do not use one all-Challenger number. Clean dirt/oil off fasteners, star pattern, each nut twice, calibrated wrench, recheck after 25 miles. Scoped to 2020; seat style must match your wheels. No verified specific listing yet — grey rows.'
 }
-], [9334,9493]);
-RPF_REGISTER("g|1448", [
+], [9340,9499]);
+RPF_REGISTER("g|1449", [
 {
 partId: 'headlight-bulb', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Headlights — 2025 Porsche Macan (LED — No Replaceable Bulb, Assembly by VIN)',
@@ -410,8 +410,8 @@ rows: [
 ],
 companion: 'The 2025 Cayenne\'s headlights are <b>LED units</b> (full-LED headlights appear in the 2025 trim data read this run) — there is <b>no replaceable bulb</b> to order: a failed unit is a complete assembly, ordered by VIN, and aim/leveling is set with Porsche test equipment. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide — none fits. Grey rows.'
 }
-], [15457,15533]);
-RPF_REGISTER("g|1474", [
+], [15463,15539]);
+RPF_REGISTER("g|1475", [
 {
 partId: 'fuses-relays', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 BMW X7 (No Table in the Book — Layout at fusecard.bmw.com, Book p.394)',
@@ -452,8 +452,8 @@ rows: [
 ],
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), Fuses, p.383</b> — <b>the fuses are located at different positions in the vehicle, and information on fuse assignment, as well as the positions of the fuse boxes, is available on the Internet: fusecard.bmw.com</b> — the book prints NO fuse table, so no fuse assignment or rating is published here. The book\'s warning governs every replacement: <b>incorrect or repaired fuses can overload electrical cables and components — there is a risk of fire; do not repair blown fuses or replace them with fuses with a different colour or amp rating</b>, and the manufacturer recommends having fuses changed by an authorized or qualified service partner or a specialist workshop. Pull the layout for your VIN before pulling a fuse. Grey rows are placeholders only.'
 }
-], [15501,15722,16600,25118]);
-RPF_REGISTER("g|1668", [
+], [15507,15728,16606,25124]);
+RPF_REGISTER("g|1669", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Ford F-250 Super Duty (Flip Key One CR2032 / Push-Button Start One CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -484,8 +484,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Keys and Remote Controls chapter (Changing the Remote Control Battery, printed pp.76-77): the <b>flip key uses one coin-type 3-volt lithium battery CR2032</b> and the <b>push-button-start remote uses one CR2450</b>, fitted with the + side up. Same year, key type decides — open YOUR fob before buying. Changing the cell does not erase the programmed key. Grey rows.'
 }
-], [19701,19743,19911]);
-RPF_REGISTER("g|1702", [
+], [19707,19749,19917]);
+RPF_REGISTER("g|1703", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Chevrolet Trailblazer (1.2L Turbo, DEX-COOL 50/50, 6.7 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -506,8 +506,8 @@ rows: [
 ],
 companion: 'Spec <b>verified for 2026</b>: the 2026 manual\'s Recommended Fluids (p.293) specify a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and Capacities (p.296) print the <b>1.2L cooling system at 6.7 qt (6.3 L)</b>; the schedule drains and fills at <b>150,000 mi or six years</b> (p.289). The GMW3420 standard named in this catalog\'s live 2020-2025 Encore GX coolant verification is <b>CARRIED</b> on that basis — the 2026 fluids table read this run names DEX-COOL without re-printing the standard number. Never mix green conventional coolant into DEX-COOL. Check level cold, on a level surface. Grey rows.'
 }
-], [20530,20614]);
-RPF_REGISTER("g|1722", [
+], [20536,20620]);
+RPF_REGISTER("g|1723", [
 {
 partId: 'ignition-coils', make: 'Acura', model: 'MDX', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Acura MDX 3.5L — HELD (No Number Verified for 2026)',
@@ -538,8 +538,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no coil number was verified for 2026 in a primary source this run. Verified context only: the manual (p.698) specifies <b>DENSO EC22HPR-D7 iridium-tipped plugs, gap 0.027 in. (0.7 mm), do not adjust the gap</b> (live spark-plugs entry) — the V6 job quantity is a <b>set of 6</b> where coils are replaced as a set. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [20802,20803,20869]);
-RPF_REGISTER("g|1859", [
+], [20808,20809,20875]);
+RPF_REGISTER("g|1860", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLE', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Mercedes-Benz GLE (Number HELD For 2026, See Companion)',
@@ -570,8 +570,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined and none is carried as a headline. This catalog\'s live 2025 S-Class layer HELD this same scope for both engines: no Mercedes source read there prints a W223 oil filter number. The W222 numbers in this catalog (A2761800009 for the M276 V6 car; A1761800800 for the W222 V8 car) appear here ONLY as a do-not-carry warning — both were verified for W222 installations only and are not carried across the generation change or forward a year on habit. Whether the \'3.0L I6 (M256)\' and \'4.0L V8 (M176)\' share one cartridge on this car is NEEDS CONFIRMATION by VIN. The filter is replaced with the oil at every Service A and B. Match the number on the cartridge removed. Grey rows are placeholders only.'
 }
-], [23239,23289,23339]);
-RPF_REGISTER("g|1865", [
+], [23245,23295,23345]);
+RPF_REGISTER("g|1866", [
 {
 partId: 'engine-air-filter', make: 'Cadillac', model: 'CT5', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Cadillac CT5 (Numbers HELD For 2026 — Life System And Housing Split Carried In Companion)',
@@ -602,8 +602,8 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number for either engine, so none is headlined. CARRIED CONTEXT (labelled, not 2026 headlines): this catalog\'s live 2025 X6 layer carries the LCI B58 element as BMW <b>13715A24FB2</b> (single panel filter) and the S68 car as a PAIR of two different elements, <b>13718091495 (cyl 1-4) + 13718091496 (cyl 5-8)</b> — both standing there on earlier X6-by-name ETK verification; neither is asserted for 2026 here. <b>Traps:</b> the pre-LCI element 13718577171 does NOT fit the LCI airbox; the B58 car\'s single element does not fit the V8, the N63 pair 13718613250/251 does not carry over, and a V8 job needs BOTH bank elements, never one. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [23315,23325,23355]);
-RPF_REGISTER("g|1993", [
+], [23321,23331,23361]);
+RPF_REGISTER("g|2002", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Steering Rack — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -624,8 +624,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a steering rack IS fitted, and it is the EPS gear: Honda Newsroom 2016 CR-V Specifications & Features lists Motion-Adaptive Electric Power-Assisted Rack-and-Pinion Steering (EPS) on every 2016 trim - there is no hydraulic rack, pump or fluid on this car (see the verified-negative power-steering-pump entry, batch 1371). In Honda terminology the rack is the BOX COMP., POWER STEERING GEAR, with the EPS motor/control unit on the gear. Honda parts catalog diagrams read in this build show that gear box for CR-V, but only on non-US (including right-hand-drive) model types, and remanufactured-gear listings conflict on the US gear number, so no number is printed - confirm by VIN, as EPS gears are build-specific. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26143,26398]);
-RPF_REGISTER("g|2042", [
+], [26164,26424]);
+RPF_REGISTER("g|2055", [
 {
 partId: 'reduction-gear-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Reduction Gear Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -696,8 +696,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a reduction-gear fluid call applies only where a form carries a separate reduction gear unit (Hybrid e-CVT arrangement); its specification differs from the gasoline CVT fluid, and no fluid is printed until the unit fitted and its specification are verified in a primary Honda source. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26648,29156,29347,29701,30119,30340,31817]);
-RPF_REGISTER("g|2063", [
+], [26679,29217,29408,29762,30180,30401,31883]);
+RPF_REGISTER("g|2077", [
 {
 partId: 'e-lsd-fluid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'e-LSD Fluid - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -748,4 +748,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: no electronic limited-slip differential fluid call is printed for this range until a primary Honda source confirms such a unit and its fluid on the exact driveline fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28486,28938,29426,30103,31807]);
+], [28542,28994,29487,30164,31873]);

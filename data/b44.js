@@ -207,7 +207,7 @@ rows: [
 ],
 companion: 'Iridium plugs, set of 6 — BMW <b>12122455258</b> (also 12125A4EF60) = NGK <b>SILZKGR8E8S</b> (stock <b>96206</b>), verified FOR THE X6 xDrive40i BY NAME: B58 plug fitment data compiled from NGK/BMW listing data names the <b>G05/G06/G07 40i</b> for this plug; the 96206 SUPERSEDES the earlier NGK 95248 (SILZKGR8C8S) — a supersession, not a year split. The G06 was TU-generation from its first 2020 cars — there is no Gen-1 year in this model. <b>Trap:</b> NGK 94201 / BMW 12120040551 is the Gen-1 B58 plug for the F-chassis cars and the 2018–2019 X3/X4 M40i — it is WRONG for every G06. <b>2024 LCI held:</b> the LCI car is a newer B58 generation and no primary source names its plug — check by VIN.'
 }
-], [1224,1234,1266,1358,1377,1396,1408,1431,1443,1466,1489,1540,1560,1566,1595,1602]);
+], [1230,1240,1272,1364,1383,1402,1414,1437,1449,1472,1495,1546,1566,1572,1601,1608]);
 RPF_REGISTER("g|263", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'Q5', y0: 2018, y1: 2024,
@@ -477,7 +477,7 @@ rows: [
 ],
 companion: 'Below the glove compartment — one housing serves all three variants. Disclosure: carried forward from this catalog\'s live Q8-family entries, verified FOR THE Q8 BY NAME there — MANN-FILTER\'s own FreciousPlus model overview lists the Q8 (4M) for this family: basic dust-and-pollen <b>CU 31 003</b>, activated-charcoal <b>CUK 31 003</b>, premium anti-allergen FP 31 003, all in the <b>4M0819439</b> housing (311 x 220 x 31 mm per the live SQ8 entry). Same size and slot — the charcoal version is simply the better filter. <b>Trap:</b> the older Q7 (4L) and B8 cabin families are different sizes and do NOT fit the 4M cars. Grey rows.'
 }
-], [1254,1283,1311,1320,1328,1380,1469,1501,1522,1641,15586,15625,15737]);
+], [1260,1289,1317,1326,1334,1386,1475,1507,1528,1647,15592,15631,15743]);
 RPF_REGISTER("g|391", [
 {
 partId: 'reduction-gear-fluid', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
@@ -509,7 +509,7 @@ rows: [
 ],
 companion: 'No transmission in the usual sense — each drive unit has a single-speed reduction gear, and the GV60 owner manual specifies <b>HK ATF 65 SP4M-1</b> for it. Capacities: <b>2WD rear 3.4–3.5 L; AWD front 3.2–3.3 L, rear 3.4–3.5 L</b>. Do NOT substitute ordinary gear oil or a generic ATF — the spec is SP4M-1 only. Normal use is inspect-only; severe-use replacement every 80,000 mi. No Genesis bottle part number was verified — none is published here. No verified specific listing yet — grey rows.'
 }
-], [2279,2409,2424]);
+], [2285,2415,2430]);
 RPF_REGISTER("g|589", [
 // Batch 311: Kia Seltos depth (9) + Nissan Kicks depth (7) — built 2026-12-08.
 {
@@ -533,7 +533,7 @@ rows: [
 ],
 companion: 'Set of 4. The 2.0L Nu MPI plug is NGK Laser Iridium <b>ILZKR8C8G</b> (NGK stock no. <b>90909</b> per NGK\'s own catalog), pre-gapped <b>0.032 in (0.8 mm)</b>, replaced every <b>96,000 miles</b> per the 2024 Soul manual\'s maintenance schedule. <b>Held:</b> the Kia OEM plug number was not verified on a Kia primary source this pass and is not printed. <b>Trap:</b> NGK SILZKR7B11 (gap 0.044 in) is the 2012–2019 2.0L GDI plug — it does NOT fit this MPI engine. The 1.6L Turbo plug is a different part, already in this catalog as its own entry. No verified specific listing yet — grey rows.'
 }
-], [3582,3720]);
+], [3588,3726]);
 RPF_REGISTER("g|647", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'BRZ', y0: 2022, y1: 2024,
@@ -555,7 +555,7 @@ rows: [
 ],
 companion: 'The manuals\' Engine coolant table (2019 p.492; 2022 p.516) specifies <b>SUBARU Super Coolant</b> — the blue long-life fill — at <b>9.0 US qt (8.5 L)</b> total system capacity (a drain-and-fill takes less; the manual calls the figure a guideline). Subaru\'s schedule gives the factory fill an 11-year / 137,500-mile first life; mixing in a different coolant shortens that life, so top up with Super Coolant or the same blue Subaru-spec coolant only — never the old green. <b>Not printed:</b> the gallon-jug number (SOA868V9272 in retailer data) rests on retailer/mirror evidence only and is held until a Subaru catalog page confirms it. No verified specific listing yet — grey rows.'
 }
-], [3988,4398]);
+], [3994,4404]);
 RPF_REGISTER("g|776", [
 {
 partId: 'coolant-antifreeze', make: 'Volkswagen', model: 'Atlas', y0: 2018, y1: 2025,
@@ -578,7 +578,7 @@ url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
 ],
 companion: 'Spec entry — from the Atlas-family Owner\'s Manual coolant section (2023 manual, verified in this catalog for the Atlas): the system is factory-filled with <b>G12evo additive (TL 774-L)</b>, recognisable by its <b>violet</b> colour; the mixture must always contain <b>at least 40%</b> additive and <b>never more than 55%</b>, and top-ups are a blend of <b>distilled water and at least 40% G12evo</b>. The Cross Sport shares this cooling specification across both engines and the Gen4 car; no Cross Sport-specific coolant document stating a different fill was found. Early cars were filled in the G13 (TL 774-J) era — G12evo is VW\'s current service coolant. Never use green/universal coolant, and never judge by colour alone — the TL 774-L specification on the bottle is the ordering key. No system capacity is printed because the verified manual section gives the mixture, not a litre figure (a secondary guide\'s \'20 L\' figure was not used). The Amazon row reuses the verified G12evo premix listing already carried in this catalog for this exact part number.'
 }
-], [5449,5830]);
+], [5455,5836]);
 RPF_REGISTER("g|826", [
 {
 partId: 'water-pump', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
@@ -630,8 +630,8 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> water pump <b>19200-RDV-J01</b> (comes with its gasket), carried from this catalog\'s live 2018-2025 Odyssey entry (verified there from the Honda Dream Shop-derived 2019 Odyssey parts list and the genuine-parts timing kit listing with explicit Odyssey 2018-2023 fitment; the same pump is headlined for the SOHC Pilot / Ridgeline) and labelled carried for 2026, confirm by VIN. The pump is <b>timing-belt driven</b> and sits behind the belt — the 2026 manual\'s Maintenance Minder sub item 4 pairs the belt with \'inspect water pump\' (verified for 2026 this run), and the standard job replaces it with the belt, tensioner and idler rather than paying the labor twice. Coolant is Honda Type 2 (see that entry; 2026 change capacity 1.70 US gal including the reserve tank). No verified specific listing yet — grey rows.'
 }
-], [6200,6604,15160,15192,18471]);
-RPF_REGISTER("g|1148", [
+], [6206,6610,15166,15198,18477]);
+RPF_REGISTER("g|1149", [
 {
 partId: 'differential-fluid', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 Chevrolet Blazer AWD (See Dealer; 150,000 Normal / 75,000 Severe)',
@@ -672,8 +672,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the 2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) Recommended Fluids table (p.324) lists the rear axle (all-wheel drive) only as <b>see your dealer</b> — no grade or capacity is printed, so none is printed here. Verified schedule context (p.320): change rear axle fluid if equipped with AWD every <b>150,000 mi normal service / 75,000 mi severe service</b>, with the power-wash warning for the axle output seals quoted on the transfer case entry. FWD cars have no rear axle to service. Grey rows are placeholders only.'
 }
-], [12384,12415,12658,22817]);
-RPF_REGISTER("g|1212", [
+], [12390,12421,12664,22823]);
+RPF_REGISTER("g|1213", [
 {
 partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Oil Drain Plug Washer \u2014 2025 Frontier (New Washer Every Change)',
@@ -724,8 +724,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no R53 owner-book page read this run states the drain-plug washer or its torque, so neither a washer number nor a torque is printed — unlike the Murano, whose 2026 book prints both (Batch 985); that car\'s washer practice is <b>not borrowed</b> across models. Treat the washer as a replace-at-service audit item and confirm its number by VIN. Grey rows are placeholders only.'
 }
-], [13088,13254,14782,21842,21955]);
-RPF_REGISTER("g|1583", [
+], [13094,13260,14788,21848,21961]);
+RPF_REGISTER("g|1584", [
 {
 partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Chevrolet Colorado (13.3 in / 337 mm, Verified for 2026 in Chevrolet Pressroom — Rotor Number HELD)',
@@ -746,8 +746,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>dimensions read for 2026, number held</b>: 2026 Canyon specification data read first-hand this run prints <b>rear brake rotor diameter 13.3 in</b> on the same 4-wheel disc / DuraLife system verified in GM order data. The rear rotor part number was not verified in a GMC catalog line this run, so it stays HELD — measure the disc coming off and confirm by VIN. The rear calipers work with the <b>electric parking brake</b> (the 2026 manual\'s Electric Parking Brake section) — use the service procedure, never force a piston back. Axle pairs. Grey rows.'
 }
-], [19026,20285]);
-RPF_REGISTER("g|1590", [
+], [19032,20291]);
+RPF_REGISTER("g|1591", [
 {
 partId: 'tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Tires by Size — 2026 GMC Yukon (275/60R20, 275/50R22, 285/40R24 — Verified for 2026 in GMC Pressroom Specifications)',
@@ -768,8 +768,8 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>275/60R20, 275/50R22 and 285/40R24</b> for the combined Yukon/Yukon XL line. <b>XL note:</b> the sheet does not split tire sizes by wheelbase, but the XL\'s longer wheelbase DOES change the turning circle (13.2 m on 20/22-in, 13.6 m on 24-in, against 12.0/12.4 m short) — a wheelbase effect, disclosed rather than hidden. The Tire and Loading Information placard on YOUR driver\'s door jamb governs size and cold pressure. Grey rows are placeholders only.'
 }
-], [19110,21253]);
-RPF_REGISTER("g|1796", [
+], [19116,21259]);
+RPF_REGISTER("g|1797", [
 {
 partId: 'coolant-reservoir', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Genesis GV70 (Number HELD)',
@@ -790,8 +790,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a reservoir part number for the 2026 N car. Reservoir numbers HELD by VIN; cap pressure and tank shape are read from the part on the car, never from the standard car book. Grey rows are placeholders only.'
 }
-], [22390,22474]);
-RPF_REGISTER("g|1888", [
+], [22396,22480]);
+RPF_REGISTER("g|1889", [
 {
 partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Mercedes-Benz EQS SUV (CR2032 3 V — CARRIED From The Live 2023–2025 Layer)',
@@ -812,8 +812,8 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this cell is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s \'Replacing the key battery\' section states its Requirements plainly: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, use it to open the cover, tap the old cell out, and fit the new cell with the <b>positive pole facing upwards</b>, handled with a lint-free cloth. Mercedes-Benz recommends replacement at a qualified specialist workshop, and the manual\'s danger warning is not decoration: a swallowed button cell can cause severe internal burns within two hours — keep cells away from children and get medical help immediately if one is swallowed. <b>Asymmetry trap, stated plainly:</b> this SUV\'s book names CR2032, so this entry carries it; the EQE SEDAN\'s book retrieved in its own layer never names a cell, so the sedan\'s key entry stays HELD — do not harmonise the two entries in either direction, and do not treat a family claim (\'all EQ keys take CR2032\') as a source for either car. Grey rows.'
 }
-], [24104,24144]);
-RPF_REGISTER("g|1911", [
+], [24110,24150]);
+RPF_REGISTER("g|1912", [
 {
 partId: 'washer-fluid', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
 title: 'Windshield Washer Fluid — 2024 BMW X7 (BMW Windshield Washer Concentrate Or Equivalent, One Tank — Minimum Fill 0.4 US gal / 2 Liters, Book pp.376-377 — Verified For 2024)',
@@ -834,8 +834,8 @@ rows: [
 ],
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
-], [25079,25108]);
-RPF_REGISTER("g|2017", [
+], [25085,25114]);
+RPF_REGISTER("g|2030", [
 {
 partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -886,8 +886,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a separate inverter radiator IS fitted on the 2020-2022 Hybrid forms only in this range, cooling the two-motor hybrid inverter circuit; the gasoline forms have no inverter and no such radiator; no number was verified in this build, so none is printed - whether one exists follows the powertrain fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26495,29055,29583,30221,31609]);
-RPF_REGISTER("g|2044", [
+], [26521,29116,29644,30282,31675]);
+RPF_REGISTER("g|2057", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1028,8 +1028,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a key fob battery IS fitted in every fob in this range; no battery size was verified first-hand in this build, so no size is printed as settled - the size printed inside the fob for the actual vehicle is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26657,26886,27103,27325,27535,27748,27974,28177,28380,29178,29493,30153,30374,31540]);
-RPF_REGISTER("g|2055", [
+], [26688,26922,27139,27366,27576,27794,28020,28223,28431,29239,29554,30214,30435,31601]);
+RPF_REGISTER("g|2068", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Electric Parking Brake Actuator - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1220,8 +1220,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an electric parking brake actuator IS fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven motor or gear evidence at that corner, and the EPB service mode is used before rear pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26771,27056,27273,27482,27704,27916,28560,28886,29296,29449,29609,29834,30035,30255,30513,30660,31098,31422,31636]);
-RPF_REGISTER("g|2179", [
+], [26807,27092,27314,27523,27750,27962,28616,28942,29357,29510,29670,29895,30096,30316,30574,30721,31159,31483,31702]);
+RPF_REGISTER("g|2193", [
 {
 partId: 'license-plate-bracket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'License Plate Bracket - 2017-2022 Honda CR-V (HELD)',
@@ -1341,5 +1341,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> plate brackets split by front bumper form (many trucks were delivered without a front bracket) and rear step-bumper form; the bracket is matched to the bumper fitted. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'License Plate Bracket - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> plate brackets split by front vs rear form; a bracket is matched to the bumper form fitted. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31715,31958,32067,32169,32271,32370,32475,32577,32679,32781,32880,32986]);
+], [31781,32024,32133,32235,32337,32436,32541,32643,32745,32847,32946,33052,33154]);

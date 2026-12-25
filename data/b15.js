@@ -81,7 +81,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'Set of <b>6</b>, iridium. The owner\'s manual specifies <b>DENSO FK20HR11</b> (stock 3426), gap <b>0.043 in. (1.1 mm) — do NOT adjust</b>; Toyota 90919-01247 is the same plug in a Toyota box. Replace at <b>120,000 miles</b> per the Lexus service schedule. The DENSO Amazon listing above is verified live for this exact plug. <b>Trap — the big one on this car:</b> DENSO FK20HBR8 / 90919-01263 (2016–2022 RX 450h, 0.8 mm gap) does NOT fit this generation. <b>Held:</b> no NGK plug could be verified for the 2GR-FXE by name, so no NGK row is guessed.'
 }
-], [92,217,699,1290]);
+], [92,217,699,1296]);
 RPF_REGISTER("g|78", [
 {
 partId: 'engine-air-filter', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
@@ -272,7 +272,7 @@ url: 'https://www.amazon.com/dp/B072YV45X1?tag=redemptionm06-20' },
 ],
 companion: '<b>Carried, stated plainly:</b> panel filter <b>16546AA16A</b>, carried from this catalog\'s live 2019–2025 / 2023–2025 Ascent entries — labelled carried for 2026, confirm by VIN. <b>Warnings carried from the live entry:</b> 16546AA12A is the previous-generation element and does NOT fit, and combo-kit listings have swapped this number with the cabin number 72880FL00A — copy numbers from here, never from a kit listing. Grey rows.'
 }
-], [189,435,443,461,512,564,652,5967,6913,8204,8591,8713,8804,18167]);
+], [189,435,443,461,512,564,652,5973,6919,8210,8597,8719,8810,18173]);
 RPF_REGISTER("g|103", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2025,
@@ -329,7 +329,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> single panel behind the glove box (glove box comes out) — <b>WIX 24479</b>, carried from this catalog\'s live 2022-2025 Frontier entry, where WIX\'s catalog lists 24479 for the 2022-2026 Frontier and FRAM CF10743 appears in WIX\'s own cross list; no 2026 cabin-filter source was read this run, so the fitment is labelled carried for 2026. <b>Nissan\'s own catalog number for this filter is HELD</b> — it was not published at live scope until verified in the Nissan catalog, and it is not published here either. The 2005-2021 Frontier used a different two-piece filter — it does not fit this truck. Grey rows.'
 }
-], [254,623,2698,2853,18834]);
+], [254,623,2704,2859,18840]);
 RPF_REGISTER("g|149", [
 {
 partId: 'spark-plugs', make: 'Subaru', model: 'Ascent', y0: 2019, y1: 2025,
@@ -383,7 +383,7 @@ rows: [
 ],
 companion: 'Mitsubishi brake fluid <b>MZ311987</b> — the 2023 Outlander PHEV PDI TSB lists Brake Fluid (DOT3 or DOT4) MZ311987, and the 2023 manual specifies Mitsubishi Genuine Brake Fluid Super4 (DOT 4) or a DOT 3/DOT 4 conforming fluid. Never DOT 5 silicone. Scoped to 2023 — 2024–2025 not yet verified. No verified specific listing yet — grey rows.'
 }
-], [2147,2156,2164]);
+], [2153,2162,2170]);
 RPF_REGISTER("g|470", [
 {
 partId: 'key-fob-battery', make: 'Hyundai', model: 'Palisade', y0: 2020, y1: 2025,
@@ -473,7 +473,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the smart-key battery page of the 2026 books was not among the pages read first-hand this run, so <b>CR2032</b> is carried from this catalog\'s live MQ4 Sorento entries (2021-2025 and the 2025 depth batch, where it was verified in the 2025 book\'s Features chapter) — labelled carried for 2026. Open the fob on the car and match the cell stamped in it before buying; a wrong-thickness cell causes intermittent no-start complaints. The fob also carries a detachable mechanical key for a dead-battery door entry. Grey rows.'
 }
-], [2782,3046,3590,4506,5515,8421,16965]);
+], [2788,3052,3596,4512,5521,8427,16971]);
 RPF_REGISTER("g|517", [
 {
 partId: 'cabin-air-filter', make: 'Polestar', model: '2', motor: 'Electric', y0: 2021, y1: 2025,
@@ -665,7 +665,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026, exactly as the live layer holds it: no Genesis source read this run or in the live 2023-2025 layer publishes this sedan\'s cabin filter part number, so none is printed. The service facts carried from the live layer\'s Electrified G80 Owner\'s Manual: \'The cabin air filter should be replaced according to the Maintenance Schedule\', and it lives <b>behind the glove box</b> — open the glove box and remove the support rod, remove the stoppers on both sides to allow the glove box to hang freely on its hinges, press and hold the lock on the left side of the cover, pull out the cover, and replace the cabin air filter, reassembling in the reverse order. There is no engine air filter on this car (no combustion engine). Match the element removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
-], [3124,3188,3197,3205,3214,3233,3394,3404,3413,3422,3431,3467,3476,3494,23879,23919,23958,24029,24289]);
+], [3130,3194,3203,3211,3220,3239,3400,3410,3419,3428,3437,3473,3482,3500,23885,23925,23964,24035,24295]);
 RPF_REGISTER("g|575", [
 {
 partId: 'lug-nuts', make: 'Kia', model: 'Niro EV', motor: 'Electric', y0: 2019, y1: 2025,
@@ -687,7 +687,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2024 owner manual\'s Tires and Wheels table prints <b>Wheel lug nut torque 79 ~ 94 lbf·ft (11 ~ 13 kgf·m, 107 ~ 127 N·m)</b> for this car, in the same table as the tire sizes (see the tire entry). Tighten evenly in a star / criss-cross sequence with a torque wrench after any wheel refit, and re-check after the first miles — uneven or loose nuts are a named cause of brake pulsation and rotor damage. The wheel nut\'s own Kia part number is not published in the owner manual, so none is printed — match thread and seat style to the nut and wheel coming off (steel spare vs alloy). No verified specific listing — grey rows.'
 }
-], [3443,7394]);
+], [3449,7400]);
 RPF_REGISTER("g|777", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Atlas', y0: 2018, y1: 2025,
@@ -709,8 +709,8 @@ rows: [
 ],
 companion: 'The Cross Sport runs <b>DOT 4</b> brake fluid — the same Atlas-family specification verified in this catalog for the Atlas, on the shared brake system. VW\'s maintenance schedule rule is time-based, not mileage-based: for 2021+ cars the first change is <b>3 years after registration, then every 2 years</b> regardless of mileage. Use only fresh fluid from a sealed container — DOT 4 absorbs moisture in the bottle as well as in the car. No verified specific listing yet — grey rows.'
 }
-], [5450,5831]);
-RPF_REGISTER("g|1034", [
+], [5456,5837]);
+RPF_REGISTER("g|1035", [
 // Batch 706: Ford F-350 Super Duty 2024 depth — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -733,8 +733,8 @@ rows: [
 ],
 companion: '2024 Ford Super Duty manual pp.520-522, engine-stated tables in the shared Super Duty book: diesel <b>6.7L V8, 406 in3 (6,651 cm3), 15.2:1, firing 1-3-7-2-6-5-4-8</b>; <b>6.8L V8 415 ci, 10.8:1, coil on plug, plug gap 0.051 in</b>; <b>7.3L V8 445 in3 (7,293 cm3), 10.5:1, coil near plug with wire, gap 0.049-0.053 in</b>, both gas firing 1-5-4-8-6-3-7-2. Horsepower/torque and standard-vs-high-output diesel rating HELD — not printed here, never borrow marketing. Grey rows.'
 }
-], [11698,11746]);
-RPF_REGISTER("g|1229", [
+], [11704,11752]);
+RPF_REGISTER("g|1230", [
 {
 partId: 'timing-chain', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Timing Chain — 2025 Nissan Sentra MR20DD (Chain, No Belt)',
@@ -756,8 +756,8 @@ rows: [
 ],
 companion: 'Maintenance Minder p.653 lists oil, filters, drive-belt inspection (sub 2), plugs (sub 4), transmission fluid (sub 3), coolant (sub 5) and brake fluid (sub 7) — <b>there is no timing belt item anywhere in the Minder</b>, and no belt is named in the specs pp.762-763: this 2.0L runs a timing chain. Chain, guides, tensioner and sprocket numbers are not printed in the owner book and are HELD by VIN; a timing-belt kit listing for this car is a wrong part. <b>Fence:</b> 2025 US gas Civics are LX/Sport sedan and Sport hatchback, 2.0L CVT only; the Si is a separate sedan-only 1.5L turbo with a 6-speed manual, the Sport Hybrid / Sport Touring Hybrid are a separate hybrid powertrain (their own book, 31T50600), and the Type R is a separate 2.0L turbo hatchback — none of their parts, fluids or figures are sold here. Grey rows.'
 }
-], [13253,13958]);
-RPF_REGISTER("g|1415", [
+], [13259,13964]);
+RPF_REGISTER("g|1416", [
 {
 partId: 'water-pump', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Water Pump — 2025 Lexus GX 550 — HELD (No Lexus Pump Number Verified)',
@@ -778,8 +778,8 @@ rows: [
 ],
 companion: 'Held entry: no water-pump part number was verified in a 2026 primary source this run, so none is printed, and no Expedition or F-150 pump is borrowed across — the Expedition twin trap applies to hardware exactly as it does to figures. Match by VIN. Grey rows are placeholders only.'
 }
-], [15085,21524]);
-RPF_REGISTER("g|1467", [
+], [15091,21530]);
+RPF_REGISTER("g|1468", [
 {
 partId: 'spare-tire', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Spare Tire / Emergency Wheel — 2025 BMW X7 (T 155/80 R 19 114 M, 60 psi, Max 50 mph)',
@@ -830,8 +830,8 @@ rows: [
 ],
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23)</b> tire-pressure tables (pp.333-334) close with the same emergency-wheel line in both tables read — <b>T 155/80 R 19 114 M at 4.2 bar / 60 psi, speed up to a max. of 50 mph / 80 km/h</b> — in the <b>sDrive40i / xDrive40i</b> table and in the <b>M60i xDrive</b> table. <b>Agreement, disclosed:</b> the live 2024 X7 layer headlines the identical emergency wheel from the X7\'s own 2024 book — an agreement, not a carry; the figure here was read from the X5 book itself. <b>Scope discipline:</b> the xDrive50e tire table was not separately read this run, so no 50e-specific spare claim is made. The emergency wheel is an <b>optional fitment</b> — the standard cars run run-flat tires and not every 2024 X5 carries a spare; check the underfloor compartment of the actual car before ordering, fit no more than one emergency wheel, and check its pressure regularly. This upgrades the live 2026 layer\'s held spare record for the 2024 car only. Grey rows are placeholders only.'
 }
-], [15490,15711,16589,25076,25107]);
-RPF_REGISTER("g|1606", [
+], [15496,15717,16595,25082,25113]);
+RPF_REGISTER("g|1607", [
 {
 partId: 'engine-oil', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Ram 2500 6.7L Cummins (10W-30 MS-10902 CK-4 Above 0°F, 5W-40 Synthetic Below, 12 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -852,8 +852,8 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s own diesel fluids table</b> (p.350): above 0°F, <b>10W-30 meeting MS-10902 and API CK-4</b> (Cummins CES 20081 products may also be used); below 0°F, <b>5W-40 synthetic</b> to the same standards. Capacities (p.354): <b>12 qt (11.4 L) with filter</b>. The diesel Maintenance Plan (p.291) sets oil changes at <b>15,000 miles / 12 months / 500 hours</b> or sooner if the indicator prompts — and with biodiesel over 5% the interval must never exceed 15,000 miles / 500 hours / 6 months (p.348). Grey rows.'
 }
-], [19517,19559]);
-RPF_REGISTER("g|1680", [
+], [19523,19565]);
+RPF_REGISTER("g|1681", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 Toyota Sequoia (Conventional Removable Cap on a Pressurized Tank — Verified for 2026 in the 2026 Owner\'s Manual; Number HELD)',
@@ -884,8 +884,8 @@ rows: [
 ],
 companion: 'Filler fact <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Refueling, printed pp.219-220): <b>hold the grips on the fuel tank cap and turn it slowly to remove it</b> — a whooshing sound on loosening is normal on this pressurized tank — and the book warns to <b>use only a genuine Lexus fuel tank cap designed for this vehicle</b> when replacing it. A conventional removable cap, not a capless filler. Cap and tether numbers HELD by VIN. Grey rows.'
 }
-], [19877,20008,20020]);
-RPF_REGISTER("g|1923", [
+], [19883,20014,20026]);
+RPF_REGISTER("g|1929", [
 {
 partId: 'engine-mount', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Engine Mounts — 2025 Chevrolet Silverado 3500HD (HELD — Numbers Not Verified for 2025; Mounts Split by Engine)',
@@ -906,8 +906,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no engine mount part number, durometer or torque naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Mounts carry very different loads by engine — the <b>gas 6.6L and the Duramax 6.6L mounts are not assumed interchangeable</b> — hold by VIN, engine and position. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 manuals contain no mount specification — carried as corroboration only, never as a 2025 source. Grey rows are placeholders only.'
 }
-], [25757,25776]);
-RPF_REGISTER("g|1990", [
+], [25768,25787]);
+RPF_REGISTER("g|1999", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1138,4 +1138,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the front suspension on this car is MacPherson strut, left and right handed by side; a strut assembly is condemned on damper leakage or lost damping, a bent strut body, a worn upper mount or bearing (noise or notchiness on steering), or a sagging/broken spring on a loaded assembly - state which side and which failure before ordering, and an alignment follows any strut replacement. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26129,26390,26511,26773,27017,27234,27443,27650,27863,28091,28293,28493,28685,28888,29084,29298,30257,30478,30662,30862,31223,31424,31738]);
+], [26150,26416,26537,26809,27053,27275,27484,27696,27909,28137,28344,28549,28741,28944,29145,29359,30318,30539,30723,30923,31284,31485,31804]);

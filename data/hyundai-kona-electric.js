@@ -330,4 +330,4 @@ rows: [
 ],
 companion: "2025 US manual pp.9-39 to 9-47: instrument and motor-compartment panels, blade/cartridge replacement with the motor-panel puller, and <b>if the multi fuse is blown, contact an authorized dealer</b> (p.9-41) — stricter than Gen1 owner removal steps. Printed EV-relevant ratings p.9-47: <b>B+4 60A, A/C 1 15A, CHARGER 2 10A, CHARGER 1 15A, EWP 1 20A, E-SHIFTER 2 10A, AMS 10A 12V battery sensor, HEAD LAMP LH/RH 15A each, heated mirror 15A, charge door lamp 10A</b>. <b>Trap:</b> CHARGER 1 was 10A on 2023, 15A here — never carry fuse ratings across generations. Physical sizes HELD. Grey rows."
 }
-], [3444,3445,3446,3447,3448,3449,3450,3451,3452,10794,10795,10796,10797,10798,10799,10800,10801,10802,10803,10804,10805,10806,10807,10808,10809,10810,10811,10812,10813,10814,10815,10816,10817]);
+], [3450,3451,3452,3453,3454,3455,3456,3457,3458,10800,10801,10802,10803,10804,10805,10806,10807,10808,10809,10810,10811,10812,10813,10814,10815,10816,10817,10818,10819,10820,10821,10822,10823]);

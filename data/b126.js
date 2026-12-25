@@ -60,7 +60,7 @@ rows: [
 ],
 companion: 'PHEV only — this is the SEPARATE EV-system cooling circuit, not the engine circuit in the existing coolant entry. The PHEV book gives its capacity as <b>≈6.5 L (6.9 US qt)</b> of <b>FL-22 type</b> coolant (pre-mixed bottle 0000-77-508E-20, do NOT add water), first replacement at <b>120,000 miles / 180 months</b>, then every 60,000 miles / 60 months — note the EV circuit\'s first-change clock (180 months) is LONGER than the engine coolant\'s (120 months). High-voltage system: leave service to a qualified shop. No verified specific listing yet — grey rows.'
 }
-], [1988,1989,6079]);
+], [1994,1995,6085]);
 RPF_REGISTER("g|375", [
 {
 partId: 'brake-fluid', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
@@ -82,7 +82,7 @@ rows: [
 ],
 companion: 'The RDX owner\'s manual specifies <b>Acura Heavy Duty Brake Fluid DOT 3</b> — Honda service information names the DOT 3 bottle as <b>08798-9008</b>. DOT 4 from a sealed container is a temporary top-up only; never DOT 5 silicone. No verified specific listing yet — grey rows.'
 }
-], [2197,2205]);
+], [2203,2211]);
 RPF_REGISTER("g|427", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Land Cruiser', y0: 2024, y1: 2025,
@@ -104,7 +104,7 @@ rows: [
 ],
 companion: 'Spec entry — the owner\'s manual specifies <b>Toyota Genuine Transfer Gear Oil LF, SAE 75W</b> for the full-time 4WD transfer case, capacity <b>1.88 qt</b>. This is a dedicated transfer-case oil — do NOT substitute differential gear oil or ATF. <b>Held:</b> the bottle part number was not verified, so none is published. No verified specific listing yet — grey rows.'
 }
-], [2499,2509]);
+], [2505,2515]);
 RPF_REGISTER("g|468", [
 {
 partId: 'engine-oil', make: 'Land Rover', model: 'Range Rover', engine: '4.4L V8', y0: 2022, y1: 2025,
@@ -126,7 +126,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2.0L Ingenium DIESEL (Td4/Sd4) takes <b>SAE 0W-30 meeting STJLR.03.5007</b>, a low-ash oil the DPF requires — Discovery 5 lubricant tables name this exact spec for this engine. Where .03.5007 is genuinely unavailable, JLR\'s approved fallback is a 5W-30 meeting STJLR.03.5005 — not a generic diesel oil. This engine is known for oil dilution on short-trip DPF cycles: shorter change intervals than the book maximum are cheap insurance (mechanic\'s note, not a spec). <b>Capacity:</b> not printed (conflicting figures) — fill to the level check. No verified specific listing yet — grey rows.'
 }
-], [2729,2751]);
+], [2735,2757]);
 RPF_REGISTER("g|521", [
 // Batch 287 — built 2026-12-08.
 {
@@ -309,7 +309,7 @@ rows: [
 ],
 companion: 'Disclosure: <b>CR2032</b> is carried from this catalog live 2019-2024 XT4 key-fob entry (XT4 manuals there: separate the transmitter halves with a flat tool, remove the old battery without a metal object, new CR2032 positive side facing down on the back housing). The 2025 fob page was not independently extracted this run, so the carry is stated plainly — the 2025 car uses the same rounded smart key family, and key references for that family agree on CR2032. <b>Trap:</b> a CR2025 found inside is the wrong, thinner cell fitted by a previous owner. No reprogramming is needed after a battery change. Grey rows.'
 }
-], [3147,3156,3831,7520,7582,7598,7702,8380,8867,8996,9550,9580,9703,9987,10035,10119,11828,16201]);
+], [3153,3162,3837,7526,7588,7604,7708,8386,8873,9002,9556,9586,9709,9993,10041,10125,11834,16207]);
 RPF_REGISTER("g|531", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'ID. Buzz', motor: 'Electric', y0: 2025, y1: 2025,
@@ -331,7 +331,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly: no cabin filter part number is printed for this car yet.</b> The i4 Owner\'s Manual verifies the filter and its service frame: \' <b>The interior filter cleans the incoming fresh air or the circulated interior air in recirculation mode</b>\', and \'the manufacturer of the vehicle recommends having the interior filter changed during vehicle maintenance\' — it is also one of the time-dependent <b>microfilter/activated-charcoal filter</b> checks BMW calls out under Condition Based Service. There is no engine air filter on this car (no combustion engine). No BMW source retrieved this pass publishes the filter\'s part number, so none is printed — do not order a petrol 4 Series Gran Coupe filter on platform logic and call it verified for the i4. No verified specific listing yet — grey rows.'
 }
-], [3223,3349]);
+], [3229,3355]);
 RPF_REGISTER("g|554", [
 {
 partId: 'brake-fluid', make: 'Lucid', model: 'Gravity', motor: 'Electric', y0: 2025, y1: 2025,
@@ -373,8 +373,8 @@ rows: [
 ],
 companion: '<b>Held honestly for 2026</b> — the headline itself is held, exactly as the live prior-year layer holds it. No primary source read this run — not the BMW press release, not BMW USA\'s pages, not EPA — publishes a DOT grade or a bottle part number for the 2026 iX, and no 2026 owner\'s manual was read, so none is printed; generic \'all BMWs take DOT 4 LV\' service-guide claims are NOT printed here as this SUV\'s spec. Carried context, labelled: the live 2022–2025 iX entry records from the iX Owner\'s Manual that brake fluid is a <b>time-dependent maintenance procedure</b> under BMW\'s Condition Based Service system — after stationary periods with the vehicle battery disconnected, BMW directs owners to have a service center update the time-dependent procedures, such as checking brake fluid. Read the grade on your reservoir cap or confirm with a BMW service center before buying fluid. Grey rows are placeholders only.'
 }
-], [3337,3346,3355,23945]);
-RPF_REGISTER("g|1012", [
+], [3343,3352,3361,23951]);
+RPF_REGISTER("g|1013", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Engine Oil \u2014 2025 Lexus NX 350h (0W-16 ILSAC GF-6B, 4.5 qt With Filter)',
@@ -395,8 +395,8 @@ rows: [
 ],
 companion: 'Manual p.567 RX350h: <b>4.5 qt. (4.3 L) with filter, 4.2 qt. (4.0 L) without</b>, reference. P.568: <b>ILSAC GF-6B, SAE 0W-16</b>; 0W-20 may be used if 0W-16 unavailable but <b>must be replaced with 0W-16 at next change</b>. P.472: low to refill-upper <b>1.6 qt. (1.5 L)</b>, reset oil maintenance in center display. TRAP: RX500h same pages is 5.6 qt 0W-20. Grey rows.'
 }
-], [11554,11579]);
-RPF_REGISTER("g|1137", [
+], [11560,11585]);
+RPF_REGISTER("g|1138", [
 {
 partId: 'fuel-tank', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Fuel Tank — 2025 Buick Envision (FWD 15.9 gal vs AWD 16.1 gal)',
@@ -477,8 +477,8 @@ rows: [
 ],
 companion: 'Capacity <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) Capacities p.10-65: U.S.A./Canada/Israel <b>FWD 50.0 L (13.2 US gal), AWD 48.0 L (12.7 US gal)</b> (the Mexico FWD 51.0 L line is a different market). For 2026 every turbo and the Carbon Edition are AWD, the rest FWD (Mazda Newsroom). The tank part number itself is <b>HELD</b> — no number is printed in the book — and pump, sender and seal numbers are held with it; sedan/hatch and FWD/AWD interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12346,12378,12500,12653,12738,12875,12962,18123]);
-RPF_REGISTER("g|1332", [
+], [12352,12384,12506,12659,12744,12881,12968,18129]);
+RPF_REGISTER("g|1333", [
 {
 partId: 'fuel-pump', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel Pump — 2025 Toyota Camry Hybrid (Number Held)',
@@ -499,8 +499,8 @@ rows: [
 ],
 companion: 'Manual p.428 documents the <b>fuel pump shut off system</b>: when the engine stalls or an airbag inflates in a collision, the system <b>stops the supply of fuel to the engine</b>; restart by turning the switch to ACC or OFF and restarting — and if fuel has leaked on the ground the fuel system is damaged and must be repaired, do not restart. Pump module, sender and seal numbers HELD by VIN; tank is the live fuel-tank entry. Grey rows.'
 }
-], [14069,14384]);
-RPF_REGISTER("g|1398", [
+], [14075,14390]);
+RPF_REGISTER("g|1399", [
 {
 partId: 'coolant-reservoir', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Coolant Reservoirs — 2025 Lexus UX 300h (Two Reservoirs: Engine MAX/MIN, PCU F/L) — HELD',
@@ -521,8 +521,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> No reservoir number was verified for 2026 this run. This hybrid has more than one coolant circuit (engine and power control unit, live coolant entry) — identify which reservoir is on the car before ordering, and confirm by VIN. Grey rows are placeholders only.'
 }
-], [14755,20742]);
-RPF_REGISTER("g|1493", [
+], [14761,20748]);
+RPF_REGISTER("g|1494", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Audi Q3 (Type and Charge on the Engine-Compartment Sticker — HELD)',
@@ -543,8 +543,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> as in the 2025 layer, the manual line for this car does NOT print a refrigerant type or charge — the <b>sticker in the engine compartment provides the type and amount</b>, and the refrigerant is flammable, so the system is serviced by qualified technicians only. No 2026 source read this run changes that. <b>Trap:</b> the live catalog\'s 2017 Q7 entry is an <b>R134a</b> car with gram charges — <b>none of that carries to 2026</b>. Read the sticker before any A/C work; this is a recover-and-charge-by-weight job, not a top-off can. Grey rows are placeholders only.'
 }
-], [15797,20381]);
-RPF_REGISTER("g|1532", [
+], [15803,20387]);
+RPF_REGISTER("g|1533", [
 {
 partId: 'thermostat', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Thermostat — 2026 Hyundai Santa Fe 2.5L Turbo (Number HELD)',
@@ -605,8 +605,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no thermostat number, opening temperature, housing design or integrated-module form for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed, and no conventional thermostat or housing is sold on habit for this generation. The cooling context IS verified for 2026 (own coolant entry): DEX-COOL 50/50 only, system 6.4 qt (6.1 L). Seal and gasket audit with any cooling work. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [17106,17177,17225,17411,17841,17926]);
-RPF_REGISTER("g|1825", [
+], [17112,17183,17231,17417,17847,17932]);
+RPF_REGISTER("g|1826", [
 {
 partId: 'turbocharger', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Turbocharger — 2026 Chevrolet Blazer 2.0L Turbo (LSY Only; Number HELD)',
@@ -627,8 +627,8 @@ rows: [
 ],
 companion: 'audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run): the one 2026 engine is <b>Turbocharged</b> (I-4 DOHC / 16V / Direct Injection / Turbocharged) — the turbo exists on every 2026 US car. <b>HELD on the number:</b> no Audi primary source read this run pins a turbocharger unit number to the 2026 car, so none is printed and no prior-generation unit is carried forward. Confirm by VIN, and plan the oil/coolant feed seals the job disturbs once the number is confirmed. Grey rows are placeholders only.'
 }
-], [22814,22878]);
-RPF_REGISTER("g|1932", [
+], [22820,22884]);
+RPF_REGISTER("g|1938", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -809,4 +809,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> front brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness, runout or scoring evidence measured at that rotor, never on appearance alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25848,26113,26322,26764,27049,27266,27475,27909,28079,28805,29289,29602,29827,30028,30248,30653,31415,31629]);
+], [25859,26134,26343,26800,27085,27307,27516,27955,28125,28861,29350,29663,29888,30089,30309,30714,31476,31695]);

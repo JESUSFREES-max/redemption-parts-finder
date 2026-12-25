@@ -330,4 +330,4 @@ rows: [
 ],
 companion: 'Pp.239-241 identify <b>three separate reservoirs</b>: cabin heating, high voltage battery, and SPIM/APM/charger module. HV loop uses A/C compressor to cool and an external HV heater to warm; power electronics loop uses electric cooling fan; cabin loop heated by Coolant Heater Control Module. <b>Tamper resistant pressure caps; coolant should only be serviced by a qualified technician.</b> Check cold fill marks after complete cooling; if level not visible or needs adjustment, contact dealer. Capacities p.299: HV 7.0 L, power electronics 3.8 L, heater 2.0 L; schedule p.293 drain/fill circuits every 150,000 mi or five years. Reservoir/cap numbers HELD. Grey rows.'
 }
-], [3156,3157,3158,3159,3160,3161,3162,3163,3164,11189,11190,11191,11192,11193,11194,11195,11196,11197,11198,11199,11200,11201,11202,11203,11204,11205,11206,11207,11208,11209,11210,11211,11212]);
+], [3162,3163,3164,3165,3166,3167,3168,3169,3170,11195,11196,11197,11198,11199,11200,11201,11202,11203,11204,11205,11206,11207,11208,11209,11210,11211,11212,11213,11214,11215,11216,11217,11218]);

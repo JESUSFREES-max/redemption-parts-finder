@@ -641,7 +641,7 @@ url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 ],
 companion: 'SPIN-ON canister filter — Toyota/Lexus <b>90915-YZZN1</b> (supersedes 90915-YZZF2), <b>carried</b> from the verified 2023–2025 RX 350 layer: a Lexus dealer oil guide citing Lexus manual/catalog specs names the T24A-FTS RX 350 for this spin-on, with oil SAE 0W-20, 5.6 qt (5.3 L) with filter. Maker crosses of this OE number: WIX WL10332 and FRAM PH4967. <b>Trap:</b> the 04152-YZZA1 CARTRIDGE is the 2016–2022 V6 filter — this car has no cartridge housing, and hybrid-sibling filters were never borrowed. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [1,4,74,165,439,450,464,477,593,609,613,625,629,842,846,854,858,1351,1384,1409,1415,1478,1506,1525,1623,1812,1859,1879,1886,2002,2320,4624,5621,5701,6501,9241,15029,15246,15266,17305,17320,18003,18004,18286,18567,21110]);
+], [1,4,74,165,439,450,464,477,593,609,613,625,629,842,846,854,858,1357,1390,1415,1421,1484,1512,1531,1629,1818,1865,1885,1892,2008,2326,4630,5627,5707,6507,9247,15035,15252,15272,17311,17326,18009,18010,18292,18573,21116]);
 RPF_REGISTER("g|294", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC 63 AMG', y0: 2018, y1: 2022,
@@ -684,7 +684,7 @@ rows: [
 ],
 companion: 'CARTRIDGE element — Mercedes <b>A2781800009</b> (element A2781840125), verified FOR THE GLS 63 BY NAME: AUTODOC\'s compatibility data for the <b>MANN HU 6008 z</b> lists the <b>GLS (X167) AMG 63 4Matic+ EQ Boost (167.989)</b>, 612 hp, verbatim, MAHLE\'s data for its cross <b>OX 1162D</b> lists the OE numbers A2781800009, A2781840125 and A1771800110, and a GLS 63 AMG-specific service guide names filter 2781800009 for each of the 2021–2024 GLS 63 AMG cars. Maker crosses: <b>MANN HU 6008 z</b>, <b>MAHLE OX 1162D</b> and <b>Hengst E155H D122</b>. The genuine cartridge number <b>A1771800110</b> crosses to this same element. Oil: MB 229.5, <b>9.5 US qt (9.0 L)</b> with filter (Mercedes-AMG GLS supplement). <b>Trap:</b> the GLS 450\'s A2561840000 / HU 6028 z (M256 inline-6) and the X166 GLS 63\'s M157-era fitment do NOT fit this car.'
 }
-], [1569,1574,1580]);
+], [1575,1580,1586]);
 RPF_REGISTER("g|442", [
 {
 partId: 'brake-fluid', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
@@ -765,7 +765,7 @@ rows: [
 ],
 companion: 'Spec entry — verified in the Velar Owner Handbook lubricants table (handbook mirror, read first-hand this run): <b>Land Rover brake fluid is recommended; if unavailable, non-petroleum based brake fluid meeting DOT 4 ISO 4925 Class 6 may be used</b>. That Class 6 (low-viscosity) requirement is the point — a plain DOT 4 without the Class 6 rating is not the handbook fill. Use only freshly opened fluid. No verified specific listing yet — grey rows.'
 }
-], [2562,2563,2671,2681,2731,2749,15667,16495]);
+], [2568,2569,2677,2687,2737,2755,15673,16501]);
 RPF_REGISTER("g|668", [
 {
 partId: 'rear-brake-pads', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
@@ -817,8 +817,8 @@ rows: [
 ],
 companion: 'Number <b>carried</b> from the verified 2023–2025 layer: <b>04466-48170</b> per Lexus EPC catalogue 521160 — a single number for the whole TALA range, no F SPORT split at the rear. <b>Trap:</b> 04466-48160 is the 2016–2022 V6 rear pad; the 04466-0E010 / 48130 / 48140 cross-list numbers do not match the EPC assignment. Match the shape against your old pads. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [4167,6516,15262,18302,21122]);
-RPF_REGISTER("g|923", [
+], [4173,6522,15268,18308,21128]);
+RPF_REGISTER("g|924", [
 {
 partId: 'rear-main-seal', make: 'Buick', model: 'Envision', y0: 2016, y1: 2020,
 title: 'Rear Crankshaft Seal Kit — 2016–2020 Buick Envision (Both Engines)',
@@ -843,8 +843,8 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/FEL-PRO: <b>BS 40739 rear, Terrain 2018-2020 2.0L, qty 1</b> (same page lists 2010-17 2.4L separately — not merged). Transmission-out job; diagnose PCV crankcase pressure first. 1.5L rear seal held unverified. No verified specific listing yet — grey rows.'
 }
-], [9559,9661]);
-RPF_REGISTER("g|1109", [
+], [9565,9667]);
+RPF_REGISTER("g|1110", [
 {
 partId: 'spare-tire', make: 'Ram', model: '1500', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Ram 1500 (Collapsible, Compact or Full Size by Equipment)',
@@ -865,8 +865,8 @@ rows: [
 ],
 companion: 'Manual spare location/removal p.233; pp.285-286 list <b>matching original, compact, full size and limited use, each if equipped</b>. Do not assume matching full size; size/pressure per placard, equipment <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12129,12305]);
-RPF_REGISTER("g|1391", [
+], [12135,12311]);
+RPF_REGISTER("g|1392", [
 {
 partId: 'rear-brake-pads', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Mercedes-Benz GLC (By Variant/VIN) — HELD',
@@ -927,8 +927,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a pad set number to the 2026 U11, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines rear pad set <b>34216860403</b> from BMW NA\'s F48 bulletin — carried only; confirm by VIN and match the shape against your old pads. Pads are replaced as an <b>axle set</b>. <b>Service note (carried):</b> the rear calipers carry the electric parking brake — put them in service mode with a scan tool before pushing pistons back, never force them. Grey rows are placeholders only.'
 }
-], [14688,15871,22988,23016,23054,23170]);
-RPF_REGISTER("g|1504", [
+], [14694,15877,22994,23022,23060,23176]);
+RPF_REGISTER("g|1505", [
 {
 partId: 'washer-fluid', make: 'Mazda', model: 'MX-5 Miata', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Mazda MX-5 Miata (Windshield Washer Only — Book Prints No Reservoir Capacity)',
@@ -949,8 +949,8 @@ rows: [
 ],
 companion: 'Spec entry: the 2025 books cover the windshield washer in the DIY maintenance items but print <b>no reservoir capacity and no fluid specification</b> beyond ordinary windshield washer fluid (with antifreeze protection where winters require it) — so no litre figure is asserted here rather than borrowed from another Lexus. One reservoir serves the windshield only: this coupe has <b>no rear wiper and no rear washer</b>. Fill to the neck. Grey rows.'
 }
-], [15962,16007]);
-RPF_REGISTER("g|1880", [
+], [15968,16013]);
+RPF_REGISTER("g|1881", [
 {
 partId: 'transmission-fluid', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 MINI Countryman Gas (Automatic AM-S7 Gearbox Verified For 2026 — Fluid HELD, As In The Live 2025 U25 Layer)',
@@ -971,8 +971,8 @@ rows: [
 ],
 companion: 'Verified for 2026: the gearbox assignment — EPA FuelEconomy.gov lists every 2026 Cooper Hardtop configuration read this run as <b>Automatic (AM-S7)</b>; there is no manual 2026 car in the EPA list, and the live manual-transmission entry ends at 2022, so no manual entry is built for 2026. HELD honestly: the fluid itself — no 2026 primary source read this run prints a fluid name, number or capacity, and the live Cooper Hardtop layer already HELD the dedicated dual-clutch fluid number for its 2019-on DCT cars. <b>Critical trap carried from the live layer:</b> the F56 Aisin Steptronic ATF 6 bottle (83222355599) in the live automatic entry is for those Aisin cars only and must never be poured into a dual-clutch car on a shared listing — resolve by the transmission code on the car, never by model name. Identify by VIN/unit at a MINI counter. Grey rows are placeholders only.'
 }
-], [23602,24301]);
-RPF_REGISTER("g|1986", [
+], [23608,24307]);
+RPF_REGISTER("g|1995", [
 {
 partId: 'pump-union-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Pump Union O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — pump pipe-union sealing not proven either way)',
@@ -993,8 +993,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a water pump O-ring IS fitted on this car - American Honda TSB 17-063 for the 2013-16 CR-V directs installing the water pump (verified 19200-5A2-A01 for 2015-16, batch 1369) with a new O-ring and torquing the bolts to 12 N·m (9 lb-ft). The TSB names the pump and the drive belt but gives NO O-ring part number, and no Honda dealer catalog page confirming a separate pump union O-ring number for the 2016 car was read in this build, so no number is printed - the O-ring may be supplied with the pump or as the verified mounting gasket in this batch (19222-5LA-A01); confirm by VIN before ordering a separate O-ring. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, American Honda TSB 17-063, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26123,26383]);
-RPF_REGISTER("g|2076", [
+], [26144,26409]);
+RPF_REGISTER("g|2090", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1025,4 +1025,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt on this car is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29708,29914,30129]);
+], [29769,29975,30190]);

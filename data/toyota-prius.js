@@ -2277,6 +2277,61 @@ rows: [
 companion: 'O-ring for the oil level gage (dipstick) guide, PNC 11452B, quantity <b>1</b>: <b>96721-19010</b>. This seals the dipstick guide tube where it seats — a hardened, flattened O-ring here weeps oil down the front of the engine and is often mistaken for a pan or cover leak. Sources: PartSouq ZVW30 Cylinder Block diagram, ToyoDIY diagram 11-05.',
 },
 {
+partId: 'magnetic-oil-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Magnetic Oil Drain Plug — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
+oemBrand: 'Toyota', oemPart: '90341-12012',
+rows: [
+{ brand: 'Votex', part: 'DP006 (M12x1.25, stainless, magnetic)', price: '$24.99', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B07YVKL6DQ?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03 (M12x1.25, stainless, magnetic)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B000JWKMA2?tag=redemptionm06-20' },
+{ brand: 'Gold Plug', part: 'AP-03', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M12 x 1.25, 14 mm hex — factory plug <b>90341-12012</b> (Toyota/Lexus catalog), gasket 90430-12031. Thread verified from the Berner OE datasheet and Febi 30264 cross for this number. One eBay listing prints M12-1.5 for this number — that is a listing error; the verified thread is M12x<b>1.25</b>. Gold Plug AP-03 lists 90341-12012 in its own OEM equivalents; Votex DP006 is the same M12x1.25 size. Torque 37 Nm (27 ft-lb) — secondary service-data value; Toyota does not print it in the catalog.',
+companion: 'The magnetic upgrade for this engine oil drain plug — stainless body, strong magnet, fresh gasket at every change. The magnet catches the fine ferrous wear metal the filter passes; what it collects is a wear trend you can read at every oil change.'
+},
+{
+partId: 'dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Engine Oil Dipstick — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
+oemBrand: 'Toyota', oemPart: '15301-37010',
+rows: [
+{ brand: 'Toyota', part: '15301-37010', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: '15301-37010', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Factory engine oil dipstick for this car (Toyota catalog, via PartSouq). This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
+},
+{
+partId: 'transmission-dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Transmission Dipstick — 2010–2015 Toyota Prius (Hybrid eCVT)',
+oemBrand: 'Toyota', oemPart: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)',
+rows: [
+{ brand: 'Toyota', part: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Transmission Dipstick — NOT EQUIPPED (sealed transaxle; level is set at the overflow plug, and B&M / Lokar catalogs list no dipstick kit for this gearbox)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'This transaxle has <b>no transmission dipstick</b> — fluid level is set at the overflow plug with the fluid at the specified temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Magnetic Transaxle Drain Plug (eCVT) — 2010–2015 Toyota Prius (Hybrid)',
+oemBrand: 'Toyota', oemPart: '90341-18016',
+rows: [
+{ brand: 'Gold Plug', part: 'AP-05 (M18x1.5, OE-cross verified)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Gold Plug', part: 'AP-05 (M18x1.5, OE-cross verified)', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: '<b>Thread:</b> M18 x 1.5 — the eCVT drain and filler plugs are the same plug, <b>90341-18016</b> (Toyota EPC fig. 39-01 via ToyoDIY/PartSouq), gasket 90430-18008. Gold Plug AP-05 is <b>OE-cross verified</b>: the maker catalog lists 90341-18016 by number. Do not confuse it with housing plug 90341-18060 — that is not a service plug, despite retailer listings calling it a differential filler.',
+companion: 'The hybrid transaxle drain plug. Gold Plug AP-05 is the verified magnetic replacement — the maker cross-references this exact Toyota number. Tracked buy rows are owed (the maker store listing is the benchmark, $22 class). Fresh gasket at every fluid change.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Magnetic Differential Drain Plug — 2010–2015 Toyota Prius (Hybrid)',
+oemBrand: 'Toyota', oemPart: 'Differential Drain Plug — NOT EQUIPPED (front-wheel drive; the final drive is internal to the hybrid transaxle and shares its fluid — there is no separate differential drain or fill plug)',
+rows: [
+{ brand: 'Toyota', part: 'Differential Drain Plug — NOT EQUIPPED (FWD, internal to transaxle)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Differential Drain Plug — NOT EQUIPPED (FWD, internal to transaxle)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
+},
+{
 partId: 'oil-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Oil Drain Plug — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '90341-12012',
@@ -5116,4 +5171,4 @@ rows: [
 ],
 companion: '<b>Verified specification:</b> this is a universal-accessory entry, labelled as such: a cover for this car is a generic size class or a custom-fit cover cut to the Gen 3 hatchback shape (mirror pockets and the rear spoiler / antenna are the fit points). Indoor dust cover and outdoor weather cover are different products - the use decides the class, not a part number. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [0,6,7,8,20,126,127,335,336,337,338,339,340,341,342,343,344,345,346,347,348,1812,1813,1814,1815,1816,1817,1818,1819,1820,1821,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1842,1843,1844,1845,1846,1847,1848,1849,1850,1851,1852,1853,1854,1855,1856,1857,1858,1859,1860,1861,1862,1863,1864,1865,1866,1867,1868,1869,1870,1871,1872,1904,1905,1906,1907,1908,1909,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1950,1951,1997,1998,1999,2000,2001,2002,2003,2004,2005,2330,2331,2332,2333,2334,2335,2336,2337,2338,2339,2340,2341,2959,2960,2961,2962,2963,2964,2965,2966,2967,2968,2969,2970,2971,2972,2973,2974,2975,2976,2977,2978,2979,2980,2981,2982,4241,4242,4243,4244,4245,4246,4247,4248,4249,4250,4251,4252,4253,4254,4255,4256,4257,4258,25252,25253,25254,25255,25256,25257,25258,25259,25260,25261,25262,25263,25264,25265,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,25277,25278,25279,25280,25281,25282,25283,25284,25285,25286,25287,25288,25289,25290,25291,25292,25293,25294,25295,25296,25297,25298,25299,25300,25301,25302,25303,25304,25305,25306,25307,25308,25309,25310,25311,25312,25313,25314,25315,25316,25317,25318,25319,25320,25321,25322,25323,25324,25325,25326,25327,25328,25329,25330,25331,25332,25333,25334,25335,25336,25337,25338,25339,25340,25341,25342,25343,25344,25345,25346,25347,25348,25349,25350,25351,25352,25353,25354,25355,25356,25357,25358,25359,25360,25361,25362,25363,25364,25365,25366,25367,25368,25369,25370,25371,25372,25373,25374,25375,25376,25377,25378,25379,25380,25381,25382,25383,25384,25385,25386,25387,25388,25389,25390,25391,25392,25393,25394,25395,25396,25397,25398,25399,25400,25401,25402,25403,25404,25405,25406,25407,25408,25409,25410,25411,25412,25413,25414,25415,25416,25417,25418,25419,25420,25421,25422,25423,25424,25425,25426,25427,25428,25429,25430,25431,25432,25433,25434,25435,25436,25437,25438,25439,25440,25441,25442,25443,25444,25445,25446,25447,25448,25449,25450,25451,25452,25453,25454,25455,25456,31874,31875,31876,31877,31878,31879,31880,31881,31882,31883,31884,31885,31886,31887,31888,31889,31890,31891,31892,31893,31894,31895,31896,31897,31898,31899,31900,31901,31902,31903,31904,31905,31906,31907,31908,31909,31910,31911,31912,31913,31914,31915,31916,31917,31918,31919,31920,31921,31922,31923,31924,31925,31926,31927,31928,31929,31930,31934,31935,31936,31937,31938,31939,31940,31941,31942,31943,31944,31945,31946,31947,31948,31949,31950,31951,31952,31953,31954,31955,31956,31957,31958,31959,31960,31961,31962,31963,31964,31965,31966,31967,31968,31969,31970,31971,31972,31973,31974,31975,31976,31977,31978]);
+], [0,6,7,8,20,126,127,335,336,337,338,339,340,341,342,343,344,345,346,347,348,1818,1819,1820,1821,1822,1823,1824,1825,1826,1827,1828,1829,1830,1831,1832,1833,1834,1835,1836,1837,1838,1839,1848,1849,1850,1851,1852,1853,1854,1855,1856,1857,1858,1859,1860,1861,1862,1863,1864,1865,1866,1867,1868,1869,1870,1871,1872,1873,1874,1875,1876,1877,1878,1910,1911,1912,1913,1914,1915,1916,1917,1918,1919,1920,1921,1922,1923,1924,1925,1956,1957,2003,2004,2005,2006,2007,2008,2009,2010,2011,2336,2337,2338,2339,2340,2341,2342,2343,2344,2345,2346,2347,2965,2966,2967,2968,2969,2970,2971,2972,2973,2974,2975,2976,2977,2978,2979,2980,2981,2982,2983,2984,2985,2986,2987,2988,4247,4248,4249,4250,4251,4252,4253,4254,4255,4256,4257,4258,4259,4260,4261,4262,4263,4264,25258,25259,25260,25261,25262,25263,25264,25265,25266,25267,25268,25269,25270,25271,25272,25273,25274,25275,25276,25277,25278,25279,25280,25281,25282,25283,25284,25285,25286,25287,25288,25289,25290,25291,25292,25293,25294,25295,25296,25297,25298,25299,25300,25301,25302,25303,25304,25305,25306,25307,25308,25309,25310,25311,25312,25313,25314,25315,25316,25317,25318,25319,25320,25321,25322,25323,25324,25325,25326,25327,25328,25329,25330,25331,25332,25333,25334,25335,25336,25337,25338,25339,25340,25341,25342,25343,25344,25345,25346,25347,25348,25349,25350,25351,25352,25353,25354,25355,25356,25357,25358,25359,25360,25361,25362,25363,25364,25365,25366,25367,25368,25369,25370,25371,25372,25373,25374,25375,25376,25377,25378,25379,25380,25381,25382,25383,25384,25385,25386,25387,25388,25389,25390,25391,25392,25393,25394,25395,25396,25397,25398,25399,25400,25401,25402,25403,25404,25405,25406,25407,25408,25409,25410,25411,25412,25413,25414,25415,25416,25417,25418,25419,25420,25421,25422,25423,25424,25425,25426,25427,25428,25429,25430,25431,25432,25433,25434,25435,25436,25437,25438,25439,25440,25441,25442,25443,25444,25445,25446,25447,25448,25449,25450,25451,25452,25453,25454,25455,25456,25457,25458,25459,25460,25461,25462,25463,25464,25465,25466,25467,31940,31941,31942,31943,31944,31945,31946,31947,31948,31949,31950,31951,31952,31953,31954,31955,31956,31957,31958,31959,31960,31961,31962,31963,31964,31965,31966,31967,31968,31969,31970,31971,31972,31973,31974,31975,31976,31977,31978,31979,31980,31981,31982,31983,31984,31985,31986,31987,31988,31989,31990,31991,31992,31993,31994,31995,31996,32000,32001,32002,32003,32004,32005,32006,32007,32008,32009,32010,32011,32012,32013,32014,32015,32016,32017,32018,32019,32020,32021,32022,32023,32024,32025,32026,32027,32028,32029,32030,32031,32032,32033,32034,32035,32036,32037,32038,32039,32040,32041,32042,32043,32044]);

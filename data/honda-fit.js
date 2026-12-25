@@ -402,4 +402,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no coil number is printed — GE Fit 30520-RB0-family and HR-V/Civic coils dominate results and none was verified for the GK direct-injected engine on a Honda or coil-maker primary page. <b>Verified context:</b> four coils over NGK DILZKAR7C11S / DENSO DXE22HCR11S plugs (live spark-plug entry), <b>IG Coil 15 A</b> fuse in the 2018–2019 maps, plugs plus valve-clearance inspection at Maintenance Minder sub-item 4. Swap-test a coil between cylinders before buying a set. Grey rows are placeholders only.'
 }
-], [713,714,715,716,3721,3722,3723,3724,3725,3726,3727,3728,3729,3730,9041,9042,9043,9044,9045,9046,9047,9048,9049,9050,9051,9052,9053,9054,9055,9056,9057,9058,9059,9060]);
+], [713,714,715,716,3727,3728,3729,3730,3731,3732,3733,3734,3735,3736,9047,9048,9049,9050,9051,9052,9053,9054,9055,9056,9057,9058,9059,9060,9061,9062,9063,9064,9065,9066]);

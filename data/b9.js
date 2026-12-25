@@ -30,8 +30,8 @@ rows: [
 ],
 companion: 'Behind the glove box. <b>72880FN00A</b> is carried from this catalog\'s existing verified GU Impreza cabin-filter entry — the number documented from the fitted element in a 2024–2026 Impreza, with FRAM\'s <b>CF12157</b> fit list naming the Impreza 2024–2026 as its cross; the owner manuals do not print its number. <b>Generation traps:</b> the GK car\'s <b>72880FL00A</b> does NOT fit the GU — and note the CF12157 cross that was a listing error on the GK car is the CORRECT cross here; the two generations swap which claim is the trap. 72880FG000 is older still. Note the airflow arrow on the old filter before it comes out and match it on the new one. No verified specific listing yet — grey rows.'
 }
-], [5968,6914,8805]);
-RPF_REGISTER("g|982", [
+], [5974,6920,8811]);
+RPF_REGISTER("g|983", [
 {
 partId: 'headlight-assembly', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Headlight Assemblies — 2026 Cadillac Vistiq (All-LED, No Serviceable Bulbs)',
@@ -82,8 +82,8 @@ rows: [
 ],
 companion: 'Equipment <b>verified for 2026</b>: the <b>2026 Press Kit</b> lists <b>LED low beam, LED high beam, LED daytime running lights and LED rear combination lights as standard on S/SV/SR</b> (SR adds the LED signature lamp) — there is <b>no serviceable headlight bulb to sell</b> on this car, and halogen H11/9005 listings for a 2026 Kicks are wrong-body (Play/old-gen) red flags. Assembly numbers differ by trim and side and are HELD — order by VIN and side. <b>2026 SPLIT: this is the NEW-generation Kicks only. Kicks Play is a SEPARATE old-generation (1.6L) car — Nissan published a separate Kicks Play owner\'s manual for 2025 and no 2026 Kicks Play book was found this run; Play is fenced/HELD and never covered here — never use this entry for a Kicks Play, and interchange with 2018-2024 Kicks or Kicks Play NEEDS CONFIRMATION</b> by VIN in Nissan catalog data. Grey rows, hunts owed.'
 }
-], [11178,11489,12092,12537,20669]);
-RPF_REGISTER("g|1180", [
+], [11184,11495,12098,12543,20675]);
+RPF_REGISTER("g|1181", [
 {
 partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Chevrolet Suburban (Pair, Button-Release; Sizes HELD)',
@@ -134,8 +134,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no front blade length or number for the 2026 Suburban was verified in a GM source this run, so none is printed — continuing the 2025 hold. Carried fitment context, basis stated: this catalog\'s 2025 entry records the book\'s <b>button-release</b> front attachment (press the button in the middle of the arm connector, pull the blade away; never let a bare arm touch the glass) and its proper-type-and-size, see-dealer wording. Sold as a <b>pair</b>. Measure YOUR truck\'s blades before ordering. Grey rows are placeholders only.'
 }
-], [12636,14361,14496,14532,19300]);
-RPF_REGISTER("g|1211", [
+], [12642,14367,14502,14538,19306]);
+RPF_REGISTER("g|1212", [
 {
 partId: 'key-fob', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
 title: 'Vehicle Key — 2025 Volkswagen Atlas (Keyless Access, Equipment-Dependent)',
@@ -176,8 +176,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 key or transmitter number, so none is printed — the same hold as the 2025 layer. A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
-], [13049,14624,15869,22986]);
-RPF_REGISTER("g|1334", [
+], [13055,14630,15875,22992]);
+RPF_REGISTER("g|1335", [
 {
 partId: 'complete-transmission', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Mazda CX-5 2.5L (Automatic Transaxle Assembly, By VIN)',
@@ -218,8 +218,8 @@ rows: [
 ],
 companion: 'Mazda\'s 2025 CX-50 Specification Deck names the gearbox a <b>SKYACTIV-Drive 6-speed automatic</b>; the owner book gives the turbo transaxle its own fluid and fill — <b>Mazda Genuine ATF FZ, 8.0 L (8.5 US qt)</b> at pp.10-64/10-65 (see the scoped transmission-fluid entry). <b>No assembly or converter number is printed</b> — no assembly number is published, and turbo/non-turbo assemblies are never assumed interchangeable: the 2025 non-turbo car takes a different fluid (ATF A7) and Mazda sells separate converters across that split. An assembly sale is a failure diagnosis by VIN. <b>Fence:</b> the Hybrid\'s e-CVT is a different powertrain. Grey rows.'
 }
-], [14097,14114,14232,14250]);
-RPF_REGISTER("g|1930", [
+], [14103,14120,14238,14256]);
+RPF_REGISTER("g|1936", [
 {
 partId: 'shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Front Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -240,8 +240,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that front shocks differ by drive (2WD/4WD), cab and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, drive and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
-], [25796,25812]);
-RPF_REGISTER("g|2022", [
+], [25807,25823]);
+RPF_REGISTER("g|2035", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -292,4 +292,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: on this range the AWD rear drive is a conventional mechanical rear differential (including on the Hybrid, whose rear wheels are driven through the propeller shaft), so a rear e-motor fluid call is not printed until a primary Honda source for the exact driveline is read. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26538,29421,29650,30098,31802]);
+], [26564,29482,29711,30159,31868]);

@@ -192,4 +192,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 manual was read this run, so this torque is carried from the live 2025 Volvo EX30 layer, where the EX30 User Manual\'s Changing wheels procedure (section 13.4.3) verifies: this car uses wheel BOLTS, not lug nuts; fasten the bolts <b>crosswise</b> (finishing with the lockable bolts if fitted) and \'<b>Tighten to 140 Nm (103 lb-ft). Check the tightening torque with a torque wrench.</b>\' Two more of Volvo\'s own rules for this car, carried from the same entry: <b>never use lubricant on the wheel fastener threads</b> — it can let the fasteners loosen after tightening — and the fasteners \'may need to be re-tightened a few days after the wheel has been changed\'. <b>Held:</b> the bolt\'s Volvo part number — not published in the owner\'s literature in the live layer, so none is printed. Grey rows.'
 }
-], [3183,3184,3185,3186,3187,3188,3189,3190,3191,23993,23994,23995,23996,23997,23998,23999,24000,24001,24002]);
+], [3189,3190,3191,3192,3193,3194,3195,3196,3197,23999,24000,24001,24002,24003,24004,24005,24006,24007,24008]);

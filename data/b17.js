@@ -31,7 +31,7 @@ rows: [
 ],
 companion: 'Set of 4. Mopar <b>68292346AA</b> (Fiat cross 50051491) is the 2.0L Hurricane plug — cross data names the <b>Jeep Cherokee 2.0 L4</b> for this number alongside the Wrangler JL 2.0L, where this catalog already verifies it as the <b>NGK ILZKR7G7G (stock 90219)</b>, pre-gapped 0.026 in. The Cherokee owner\'s manual puts the 2.0L plug interval at <b>60,000 miles</b> (the 2.4L/3.2L run 100,000). <b>Traps:</b> the 3.2L plug SP149125AE and the 2.4L plug SP148183AB do NOT fit this engine. No verified specific listing yet — grey rows.'
 }
-], [498,2296,2990]);
+], [498,2302,2996]);
 RPF_REGISTER("g|182", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'IS', y0: 2014, y1: 2017,
@@ -83,7 +83,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'Set of <b>8</b>, iridium. The owner\'s manual specifies <b>DENSO FK20HBR11</b> (stock 3473), gap <b>0.043 in. (1.1 mm) — do NOT adjust</b>; Lexus 90919-01249 is the same plug in a Lexus box (the Lexus Fast Moving Parts Catalog names that pairing). Lexus\'s schedule calls for the first replacement at <b>60,000 miles</b>. The DENSO Iridium TT (4705) is DENSO\'s own listed performance alternative for this car — a sharper spark, but a shorter service life than the long-life OE plug, so the OE-spec plug leads. <b>Buy genuine:</b> this plug is one of the most counterfeited DENSO numbers — the grey rows below mean we have not verified a listing we trust yet, and a too-cheap set of 8 is the classic fake. <b>Traps:</b> 90919-01247 / FK20HR11 (the V6 2GR plug) and SK20HR11 do NOT fit this direct-injection V8. <b>Held:</b> no NGK plug could be verified for the 1UR-FSE by name, so no NGK row is guessed. All rows grey for now — verified listings are the follow-up hunt.'
 }
-], [692,700,1303]);
+], [692,700,1309]);
 RPF_REGISTER("g|240", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'A4', y0: 2017, y1: 2024,
@@ -155,7 +155,7 @@ rows: [
 ],
 companion: 'One element serves the FY Q5 family — Audi <b>8W0133843C</b>, maker cross <b>MANN C 17 013</b>. Disclosure: verified for the Q5 FY by name in this catalog twice over (live 2018-2024 Q5 entry: MANN fitment data listing the Q5 2018-2024 and dealer-catalog Q5 pages; live SQ5-scoped entry: MANN\'s C 17 013 list names the Q5, Q5 PHEV and SQ5 2018-2025 on the one element — the FY platform shares the airbox). <b>Traps:</b> 4M0133843C is the Q7 filter; the B8 numbers 8R0133843K / 8K0133843M do NOT fit the FY. If the old element carries a different number, trust the old element and confirm by VIN. Grey rows.'
 }
-], [1151,1253,1310,1500,15323,15585]);
+], [1157,1259,1316,1506,15329,15591]);
 RPF_REGISTER("g|498", [
 {
 partId: 'reduction-gear-fluid', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
@@ -237,7 +237,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>Motorcraft MERCON ULV, XT-12-QULV, specification WSS-M2C949-A</b>, carried from this catalog\'s live 2025 Maverick EcoBoost entry (2025 manual p.175) and labelled carried for 2026 — the 2026 book\'s Automatic Transmission Fluid Capacity and Specification section sits at p.179 (table of contents read this run) but its contents were not read first-hand. MERCON LV and MERCON V are different fluids and are not substitutes for ULV. The 2026 schedule (as reproduced in dealer material read this run) puts the automatic transmission fluid change at 150,000 mi. The Lobo\'s 7-speed is a distinct gearbox — its fluid is <b>NEEDS CONFIRMATION</b> by VIN before service. No refill capacity is claimed. Grey rows.'
 }
-], [3027,3036,5464,5991,6094,14412,15289,18258]);
+], [3033,3042,5470,5997,6100,14418,15295,18264]);
 RPF_REGISTER("g|611", [
 // Batch 318: Honda Fit 2015-2020 depth (10) + Nissan Murano 2015-2024 depth (10) — built 2026-12-08.
 {
@@ -287,7 +287,7 @@ note: 'V6 cars: <b>SAE 0W-20</b>, capacity <b>4.5 US qt (4.3 L) with filter</b> 
 },
 companion: 'Spec entry — the TLX owner\'s manual (2018 manual, Specifications) recommends <b>Genuine Acura Motor Oil 0W-20</b> or API Premium-grade 0W-20 detergent oil. Capacities with filter: <b>2.4L — 4.4 US qt (4.2 L); 3.5L V6 — 4.5 US qt (4.3 L)</b>. <b>Held:</b> the 2021–2025 TLX (2.0T / Type S 3.0T) oil grade and capacity could not be verified from the manual this pass — aggregator figures conflict (4.6 vs 5.1 qt for the 2.0T), so no 2021+ oil figure is printed anywhere in this catalog yet. No verified specific listing yet — grey rows.'
 }
-], [3721,3763]);
+], [3727,3769]);
 RPF_REGISTER("g|642", [
 {
 partId: 'wiper-blades', make: 'Nissan', model: 'Versa', y0: 2020, y1: 2025,
@@ -309,7 +309,7 @@ rows: [
 ],
 companion: 'Front sizes <b>26 in driver / 18 in passenger</b> from Bosch product data for the Taos (Bosch front-left 26 in and 18 in blade data as published on retailer Bosch listings; Bosch\'s own fitment page did not load this pass — the same evidence tier as this catalog\'s Ascent wiper entry). <b>Rear blade HELD:</b> retailer Bosch-data listings give an 11.0 in rear size while other wiper-set data claims 12 in — the conflict is unresolved on primary sources, so no rear size is printed as settled; measure the old rear blade before ordering. VW\'s manual prints no blade lengths. No verified specific listing yet — grey rows.'
 }
-], [3943,3954]);
+], [3949,3960]);
 RPF_REGISTER("g|657", [
 {
 partId: 'wiper-blades', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
@@ -341,8 +341,8 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no blade set is printed as settled for this car yet, on purpose:</b> no genuine A-number and no maker\'s-own-catalog size for the H247 was retrieved this pass, and the commonly quoted 26 in / 19 in front pair traces to non-primary sources whose OE cross (A2468201345) belongs to the previous-generation X156 car — it is not carried over. <b>Measure your front and rear blades before ordering</b>, or confirm the genuine blade numbers by VIN at a Mercedes dealer. No verified specific listing yet — grey rows.'
 }
-], [4066,4091,4113]);
-RPF_REGISTER("g|1278", [
+], [4072,4097,4119]);
+RPF_REGISTER("g|1279", [
 {
 partId: 'ac-condenser', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'A/C Condenser — 2025 Toyota RAV4 Gas',
@@ -363,8 +363,8 @@ rows: [
 ],
 companion: 'Middle core of the radiator/condenser/intercooler stack pp.522/526. Manual and automatic A/C systems pp.442/447; refrigerant type/charge are a live held entry (underhood label only) — no charge figure invented here. Desiccant integration and seals HELD. Grey rows.'
 }
-], [13579,13617]);
-RPF_REGISTER("g|1429", [
+], [13585,13623]);
+RPF_REGISTER("g|1430", [
 // Batch 818: Toyota Grand Highlander 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
@@ -396,8 +396,8 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>engine model T24A-FTS, 4-cylinder in line, 4-cycle gasoline with turbocharger, bore and stroke 3.44 x 3.92 in (87.5 x 99.5 mm), displacement 146.0 cu in (2393 cm3), valve clearance automatic adjustment, drive belt tension automatic adjustment</b> — carried from this catalog live 2025 Grand Highlander gas entry (2025 gas book OM0E111U, Specifications p.521); the 2026 gas book pages read this run did not include its engine table, so the table is labelled carried for 2026, confirm by VIN. No output figure is headlined — the owner books print none on this page. This is the Grand Highlander — do NOT use regular Highlander figures. Grey rows.'
 }
-], [15244,15276,18284]);
-RPF_REGISTER("g|1465", [
+], [15250,15282,18290]);
+RPF_REGISTER("g|1466", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 BMW X7 (8-Speed Steptronic — Fluid Spec and Capacity HELD)',
@@ -458,8 +458,8 @@ rows: [
 ],
 companion: 'Verified existence, held specification — the same posture as the Batch 1258 S68 entry and the live 2025/2026 engine-null layers. The gearbox itself is verified for the 2024 xDrive40i: <b>EPA FuelEconomy.gov certifies the 2024 xDrive40i with an Automatic (S8)</b> and BMW\'s technical data prints an <b>8-speed automatic</b> for the car. But <b>no 2024 primary source names an ATF specification, a fluid number or a capacity</b> — the 2024 Owner\'s Manual contains no transmission-fluid specification — so none is headlined and none is carried from 2025, 2026 or any other year. Service is by VIN through BMW channels; do not fill on a generic ATF claim. Grey rows are placeholders only.'
 }
-], [15480,15701,16578,22893,25016,25032]);
-RPF_REGISTER("g|1588", [
+], [15486,15707,16584,22899,25022,25038]);
+RPF_REGISTER("g|1589", [
 {
 partId: 'transfer-case-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 GMC Yukon 4WD (Capacity 1.6 qt / 1.5 L Verified for 2026 — Fluid Spec HELD, Manual Defers to Dealer)',
@@ -500,8 +500,8 @@ rows: [
 ],
 companion: '<b>4WD trucks only. Split verdict, stated plainly:</b> the 2026 combined Yukon/Yukon XL manual verifies the <b>capacity — 1.6 US qt (1.5 L)</b> — but its Recommended Fluids table lists the transfer case as <b>see your dealer</b>: GM names no fluid specification in this book, so <b>none is printed here</b>. Do not pour a generic ATF or gear oil on a forum\'s say-so; confirm the fluid by VIN at a GM parts counter. Grey rows are placeholders only.'
 }
-], [19106,19242,19291,21248]);
-RPF_REGISTER("g|1712", [
+], [19112,19248,19297,21254]);
+RPF_REGISTER("g|1713", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'A/C Desiccant — 2026 Chevrolet Trailblazer (Seven-Year Replacement Verified for 2026 in the 2026 Owner\'s Manual — Number HELD)',
@@ -532,8 +532,8 @@ rows: [
 ],
 companion: 'Service <b>verified for 2026, number held</b>: the 2026 manual\'s Owner Checks (p.290) order <b>Air Conditioning Desiccant replacement every seven years</b> — the system requires it for longevity and efficient operation, and the book calls the service complex (dealer). The headlamp-fogging desiccant mentioned elsewhere in the book is a DIFFERENT part — do not merge them. No desiccant number was printed in a 2026 source read this run. Grey rows are placeholders only.'
 }
-], [20556,20573,20641]);
-RPF_REGISTER("g|1794", [
+], [20562,20579,20647]);
+RPF_REGISTER("g|1795", [
 {
 partId: 'blower-motor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Genesis GV70 (Number HELD)',
@@ -554,8 +554,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
-], [22386,22433]);
-RPF_REGISTER("g|1994", [
+], [22392,22439]);
+RPF_REGISTER("g|2003", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Alternator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -776,8 +776,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the alternator on this car is engine-specific in output and mounting across the 2.4L, 1.5L turbo, and hybrid forms (the hybrid charging arrangement differs - confirm by VIN); an alternator is condemned on a tested charging failure - low or no output, failed diode ripple, or bearing noise - after the battery and cable connections are proven good, never on a dead battery alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26144,26295,26788,27057,27293,27503,27724,27936,28106,28308,28561,28808,28902,29308,29626,29851,30052,30272,30677,31270,31439,31753]);
-RPF_REGISTER("g|2171", [
+], [26165,26316,26824,27093,27334,27544,27770,27982,28152,28359,28617,28864,28958,29369,29687,29912,30113,30333,30738,31331,31500,31819]);
+RPF_REGISTER("g|2185", [
 {
 partId: 'shift-knob', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Shift Knob - 2017-2022 Honda CR-V (HELD)',
@@ -897,5 +897,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> shift knobs split by transmission - the ZF 6-speed manual knob carries its shift pattern, the automatic carries the column lever with its overdrive switch; the knob is matched to the shifter fitted. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Shift Knob - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Shift Knob - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> shift knobs split by floor-shift vs column-shift form; a knob is matched to the shifter fitted. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31707,31947,32059,32161,32263,32362,32467,32569,32671,32773,32872,32978]);
+], [31773,32013,32125,32227,32329,32428,32533,32635,32737,32839,32938,33044,33146]);

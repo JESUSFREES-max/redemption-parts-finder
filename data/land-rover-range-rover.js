@@ -184,4 +184,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this catalog\'s live Range Rover layer has NO spark-plug entry at any scope, and no primary source read this run names a plug for the 2026 (or any L460) Range Rover, so no plug is headlined rather than guessed — for either engine. <b>Do NOT borrow</b> the Range Rover Sport layer\'s plug records (LR032080 / NGK ILKAR7C10 for the old supercharged V6/V8, or the NGK SILZKAR8G7Y named there for the Sport\'s P400 MHEV): the Sport is a separate picker model, the L460\'s V8 is the BMW-derived 4.4L (not the AJ133 family those records describe), and even the shared Ingenium six is not pinned to a plug in a Range Rover primary source read this run. Job quantities when a number is verified: set of 6 for the 3.0L six, set of 8 for the 4.4L V8 — stated as quantities only, not as part numbers. Order by VIN at a Land Rover retailer and match the plugs removed. Grey rows are placeholders only.'
 }
-], [2725,2726,2727,2728,2729,2730,2731,2732,23747,23748,23749,23750,23751,23752,23753,23754,23755,23756]);
+], [2731,2732,2733,2734,2735,2736,2737,2738,23753,23754,23755,23756,23757,23758,23759,23760,23761,23762]);

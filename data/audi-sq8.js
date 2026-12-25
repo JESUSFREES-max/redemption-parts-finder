@@ -239,4 +239,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi SQ8 manual was read this run, so these figures are carried from the live 2025 Audi SQ8 entry, where the record states: from the 2025 manual\'s tire pressure table SQ8 rows — factory sizes <b>285/45R21, 285/40R22 and 285/35R23</b>, square fitments; normal-load pressures differ from the V6 car\'s — for the 285/45R21 113Y the SQ8 row reads <b>35 psi front / 38 psi rear</b> (the V6 car on the same size is 32 / 35), and the 285/35R23 row runs 44 / 44 — <b>never borrow the V6 car\'s pressures for an SQ8</b>; the B-pillar placard on the individual car governs. Grey rows.'
 }
-], [1547,1548,1549,1550,1551,15726,15729,15732,15735,15739,15750,24133,24134,24135,24136,24137,24138,24139,24140,24141,24142]);
+], [1553,1554,1555,1556,1557,15732,15735,15738,15741,15745,15756,24139,24140,24141,24142,24143,24144,24145,24146,24147,24148]);

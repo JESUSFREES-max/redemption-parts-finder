@@ -159,7 +159,7 @@ rows: [
 ],
 companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): Motorcraft Parts - 3.5L Full Hybrid table prints <b>SP-596</b>, gap <b>0.028 in (0.7 mm) to 0.031 in (0.8 mm)</b>. Scheduled replacement at 100,000 mi per the 2026 book. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
-], [934,1175,1662,6253,15286,17522,17532]);
+], [934,1181,1668,6259,15292,17528,17538]);
 RPF_REGISTER("g|723", [
 {
 partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2021, y1: 2025,
@@ -181,7 +181,7 @@ rows: [
 ],
 companion: 'Held-spec entry — this catalog\'s Pacifica bulb entries (headlight / brake-light / fog-light) are verified only through 2020, and the 2021 refresh changed the van\'s lamps, so <b>no 2021–2025 bulb sizes are printed:</b> no 2021+ owner\'s-manual bulb table was retrieved this pass, and carrying the 2017–2020 chart (9005 / H11 / D3S by housing) across the refresh is exactly how the wrong bulb gets ordered. <b>Match the bulb that comes out of YOUR van, or confirm by VIN.</b> No verified specific listing yet — grey rows.'
 }
-], [4576,4586]);
+], [4582,4592]);
 RPF_REGISTER("g|848", [
 {
 partId: 'wheel-rim', make: 'Hyundai', model: 'Palisade', y0: 2023, y1: 2025,
@@ -203,8 +203,8 @@ rows: [
 ],
 companion: 'Fitment entry — the 2024 manual\'s Tires and wheels table pairs the tires with <b>7.5J×18 and 7.5J×20</b> wheels; the compact spare rides a 4.0B×18 steel wheel. The facelift changed the DESIGNS, not the sizes: Kia Media\'s launch release lists <b>exclusive 20-inch wheels on X-Line</b> and <b>exclusive 18-inch black wheels on X-Pro</b>, so a pre-facelift (2020–2022) wheel is the right size but the wrong look — and a bent-wheel replacement should be matched by design as well as size. No Kia wheel part number was verified this pass, so none is printed — confirm a replacement by VIN and match the size stamped on the wheel coming off. Wheel torque on refitting is 79–94 lbf·ft (see the lug-nuts entry). Grey rows are placeholders only.'
 }
-], [6757,6773]);
-RPF_REGISTER("g|974", [
+], [6763,6779]);
+RPF_REGISTER("g|975", [
 {
 partId: 'tire-repair-kit', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Sealant and Compressor Kit — 2026 GMC Hummer EV Pickup (6 mm Tread, 25-Minute Limit)',
@@ -225,8 +225,8 @@ rows: [
 ],
 companion: '2025 manual pp.370-373: may come with sealant/compressor kit; temporarily seals punctures <b>up to 6 mm (0.25 in) in tread</b>, <b>only enough sealant for one tire</b>, canister replaced before expiry and after use, do not remove penetrating objects, vehicle must be running. <b>If recommended pressure cannot be reached after approximately 25 minutes, do not drive farther.</b> Sidewall/large puncture = roadside. Canister number HELD. Grey rows.'
 }
-], [11039,11052]);
-RPF_REGISTER("g|993", [
+], [11045,11058]);
+RPF_REGISTER("g|994", [
 {
 partId: 'fuel-tank', make: 'Honda', model: 'Civic Type R', engine: '2.0L Turbo', y0: 2019, y1: 2019,
 title: 'Fuel Tank — 2019 Honda Civic Type R (12.39 US gal / 46.9 L)',
@@ -247,8 +247,8 @@ rows: [
 ],
 companion: 'Manual, Fuel Information and Specifications (1.5 L): fuel tank capacity <b>12.39 US gal (46.9 L)</b>. How to Refuel: filler on the left rear, add at least <b>1.3 US gal (5 L)</b> if not filling full, wait about five seconds before removing nozzle, do not top off after automatic stop; repeated under-minimum fills may turn on the malfunction lamp. Tank, pump, sender and EVAP numbers HELD by VIN. Grey rows.'
 }
-], [11365,11478]);
-RPF_REGISTER("g|1028", [
+], [11371,11484]);
+RPF_REGISTER("g|1029", [
 {
 partId: 'fuel-filter', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Genesis G90 (Maintenance-Free; Replace on Symptoms)',
@@ -269,8 +269,8 @@ rows: [
 ],
 companion: 'Manual pp.9-13 and 9-16: the fuel filter is <b>maintenance free but periodic inspection is recommended</b>, need depends on fuel quality — <b>fuel flow restriction, surging, loss of power or hard starting means replace it immediately</b> regardless of schedule and consult a Genesis retailer. Separate line, p.9-13: <b>fuel tank air filter inspect every 16,000 miles or 24 months</b> — that is not the fuel filter. Do not sell a routine inline filter by habit. Location/numbers HELD. Grey rows.'
 }
-], [11678,11796]);
-RPF_REGISTER("g|1209", [
+], [11684,11802]);
+RPF_REGISTER("g|1210", [
 {
 partId: 'torque-converter', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
 title: 'Torque Converter — 2025 Volkswagen Atlas 8-Speed Automatic',
@@ -431,8 +431,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no torque converter part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the one gearbox is the 10-speed automatic (Ford 2025 tech specs, batch 1311 run); converter call is by VIN and calibration — the live complete-transmission entry (batch 1314) carries the same hold. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13032,13390,13691,13758,13826,13867,13927,13961,14027,20578,20846,20899,20936,21936,25644,25693]);
-RPF_REGISTER("g|1247", [
+], [13038,13396,13697,13764,13832,13873,13933,13967,14033,20584,20852,20905,20942,21942,25655,25704]);
+RPF_REGISTER("g|1248", [
 {
 partId: 'throttle-body', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Throttle Body — 2025 Hyundai Palisade 3.8L GDI',
@@ -553,8 +553,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no throttle body part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 book\'s Motorcraft Parts table (p.416) prints no throttle-body number; confirm by VIN and calibration. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13395,14190,14222,20762,20850,20873,20912,21005,22031,25606,25641,25690]);
-RPF_REGISTER("g|1271", [
+], [13401,14196,14228,20768,20856,20879,20918,21011,22037,25617,25652,25701]);
+RPF_REGISTER("g|1272", [
 {
 partId: 'brake-hose', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
 title: 'Brake Hoses and Lines — 2025 Honda CR-V',
@@ -585,8 +585,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> No brake hose number for the 2026 Land Cruiser was verified in a primary source this run. Order by corner and VIN and match each hose removed — front and rear hoses are separate lines. Grey rows are placeholders only.'
 }
-], [13528,13611,20771]);
-RPF_REGISTER("g|1546", [
+], [13534,13617,20777]);
+RPF_REGISTER("g|1547", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Highlander', engine: '2.5L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Hybrid Battery Cooling Fan Filter — 2026 Toyota Highlander Hybrid (Clean / Inspect — Number HELD)',
@@ -607,8 +607,8 @@ rows: [
 ],
 companion: 'The 2026 Hybrid owner\'s manual (OM0C085U, DIY pages read first-hand this run) gives the full clean-it-yourself procedure for the <b>traction battery cooling intake filter</b> under the rear seat: hold the removed filter to the light, vacuum with plastic brushes if dust or sand will not clear, refit flat and un-deformed, and if the \'Maintenance Required for Traction Battery Cooling Parts\' message was showing, it may take about 20 minutes of running to clear. The 2026 maintenance-guide summaries read this run schedule <b>inspection every 5,000 mi and cleaning every 20,000 mi</b>. No filter part number was verified from a Toyota primary source this run, so none is printed. A clogged intake overheats the pack — clean it on schedule. Grey rows are placeholders only.'
 }
-], [17328,17587]);
-RPF_REGISTER("g|1688", [
+], [17334,17593]);
+RPF_REGISTER("g|1689", [
 {
 partId: 'alternator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Alternator (Generator) — 2026 GMC Sierra 3500HD (Single vs Dual Generator Routing Verified in the 2026 Owner\'s Manual; Rating and Number HELD)',
@@ -629,8 +629,8 @@ rows: [
 ],
 companion: 'Configuration <b>verified for 2026, number and rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) prints <b>two different gas drive-belt routings — 6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> (Engine Drive Belt Routing, pp.373-374), and the 6.6L Duramax supplement (86595977 C, read first-hand this run) prints <b>single-generator, dual-generator and fan drive belt routings for the L5P diesel</b> (p.65). The manuals print <b>no alternator amp rating or part number</b>, so none is claimed — do not import a rating from a dealer listing or a Sierra page. Held by VIN, engine (L8T gas vs L5P diesel) and single/dual fitment. Grey rows.'
 }
-], [20192,20229]);
-RPF_REGISTER("g|1842", [
+], [20198,20235]);
+RPF_REGISTER("g|1843", [
 {
 partId: 'wiper-blades-front', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -651,8 +651,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints 2026 front blade sizes or numbers, so neither is headlined rather than copied from a retailer fitment chart. Blades are a <b>pair</b> — the two sides are not assumed the same length. Match the blades coming off the car or confirm by VIN. Grey rows are placeholders only.'
 }
-], [22875,23189]);
-RPF_REGISTER("g|1884", [
+], [22881,23195]);
+RPF_REGISTER("g|1885", [
 {
 partId: 'oil-filter', make: 'Nissan', model: 'Leaf', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Unit Oil Filter — 2026 Nissan Leaf (Filter Existence And Number HELD For 2026)',
@@ -693,8 +693,8 @@ rows: [
 ],
 companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
 }
-], [23643,23713,23809,23869]);
-RPF_REGISTER("g|2082", [
+], [23649,23719,23815,23875]);
+RPF_REGISTER("g|2096", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Temperature Sensor Seal - 2016-2021 Honda Civic (HELD)',
@@ -735,4 +735,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the coolant temperature sensor seal is a small single-use O-ring/washer at the sensor\'s threaded or push-in joint; it is replaced whenever the sensor is removed and is never reused to chase a coolant weep. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29819,30847,31195,31791]);
+], [29880,30908,31256,31857]);

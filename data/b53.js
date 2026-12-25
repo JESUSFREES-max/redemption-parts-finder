@@ -31,7 +31,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2022 manual\'s Brakes table (§8-1, p.550) verifies the fluid for this truck: <b>FMVSS No.116 DOT 3 or SAE J1703</b> — DOT 3 only in these books. The genuine Toyota DOT 3 bottle is <b>00475-1BF03</b>, the number this catalog verifies across the Toyota family. The same page prints the service limits that belong with any brake-fluid job on this truck: <b>brake pad wear limit 0.04 in. (1.0 mm)</b> and <b>brake lining (rear shoe) wear limit 0.04 in. (1.0 mm)</b>. <b>Trap:</b> DOT 4 wording belongs to the 2024+ redesign\'s book — it is not printed for this truck; never use DOT 5 (silicone) in either. No capacity is printed in the owner manual, so none is stated. No verified specific listing — grey rows.'
 }
-], [2244,2253,7296]);
+], [2250,2259,7302]);
 RPF_REGISTER("g|456", [
 // Batch 257: Tesla Model S 2021-24 (11) + Model X 2021-24 (11) — built 2026-12-07.
 {
@@ -56,7 +56,7 @@ rows: [
 ],
 companion: 'ONE single in-cabin filter — Tesla <b>1688910-00-C</b> — in the passenger-footwell HVAC module (Febi\'s own catalog crosses its 197874 activated-carbon filter, 230 × 208 × 30 mm, to this number for Model X 2021+ AND Model S 2021+; Tesla Shop sells the same filter for both 2021+ cars, one required, replace every 2 years). Tool-free swap on the refresh cars; airflow arrows point to the rear. <b>Traps:</b> the Model 3/Y in-cabin PAIR (1107681-00-A) does not fit, and the pre-refresh Model X filter is a different part. The frunk HEPA + carbon filters are a separate service (separate entry). No verified specific listing yet — grey rows.'
 }
-], [2643,2644]);
+], [2649,2650]);
 RPF_REGISTER("g|670", [
 {
 partId: 'engine-air-filter', make: 'Acura', model: 'ILX', y0: 2016, y1: 2022,
@@ -108,7 +108,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no rear pad number is printed as verified, on purpose:</b> every Accord of this generation shares the <b>11.1 in (282 mm) rear disc</b> per Honda specification sheets, but the candidate Honda number (43022-TVA-A03 family) appears only in aftermarket cross/manufacturer-clone data — no Honda DreamShop/dealer page and no Brembo-own Accord rear listing was retrieved. <b>Confirm by VIN at a Honda dealer and match the old pad shape.</b> No verified specific listing yet — grey rows.'
 }
-], [4179,4191,4192,4204,4287]);
+], [4185,4197,4198,4210,4293]);
 RPF_REGISTER("g|725", [
 // Batch 359: Hyundai Santa Fe + Kia Sorento depth — built 2026-12-08.
 {
@@ -131,7 +131,7 @@ rows: [
 ],
 companion: 'Spec entry — verified from Kia\'s own books across the run: the 2021, 2024 and later Sorento manuals all print the same table — drain and refill <b>6.13 US qt (5.8 L)</b> for both Smartstream 2.5 engines, with the grade split by engine: <b>2.5L = SAE 0W-20, 2.5L Turbo = SAE 0W-30</b>, both <b>full synthetic, API SN PLUS/SP or ILSAC GF-6</b>. The 2024 facelift changed the face, not the engines, so one entry covers 2021–2025. <b>Trap:</b> identical fill volume, different grades — a turbo Sorento on 0W-20 is out of spec even with the level perfect. The Hybrid takes a smaller 0W-20 fill — see its own entry. Uses the 26350-2S000 cartridge in this catalog. No verified specific listing yet — grey rows.'
 }
-], [4589,4600]);
+], [4595,4606]);
 RPF_REGISTER("g|754", [
 {
 partId: 'brake-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
@@ -183,8 +183,8 @@ rows: [
 ],
 companion: 'Spec entry — the 2019 CX-5 owner manual\'s Lubricant Quality table verifies <b>Brake fluid/Clutch fluid — SAE J1703 or FMVSS116 DOT-3</b> for this car, turbo included. That is the whole spec: Mazda does <b>not</b> call for DOT 4 on this generation, so do not \'upgrade\' to DOT 4 or use silicone DOT 5 on the strength of a generic chart. No system capacity is printed in the owner manual, so none is stated — fill to the reservoir MAX line. No verified specific listing — grey rows.'
 }
-], [5061,7354,7514,8090,8315]);
-RPF_REGISTER("g|983", [
+], [5067,7360,7520,8096,8321]);
+RPF_REGISTER("g|984", [
 {
 partId: 'power-steering-fluid', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Cadillac Vistiq (NONE; Electric Power Steering)',
@@ -205,8 +205,8 @@ rows: [
 ],
 companion: 'Manual p.659: <b>Electric Power Steering (EPS) system</b> — if the indicator comes on, stop in a safe place and restart; if it stays on, have the car inspected. Repeated accelerator blips at idle can also light it and make steering harder. There is no hydraulic pump, reservoir or power steering fluid to buy for this car; heavy steering is an EPS, voltage or alignment diagnosis. Rack numbers HELD. Grey rows.'
 }
-], [11185,11380]);
-RPF_REGISTER("g|1039", [
+], [11191,11386]);
+RPF_REGISTER("g|1040", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Transmission Filter — 2024 Ford F-350 (6.8L FT-202; 7.3L/Diesel 10R140 FT-221)',
@@ -227,8 +227,8 @@ rows: [
 ],
 companion: 'Manual Motorcraft Parts tables pp.523-525, engine-stated: <b>6.8L transmission fluid filter FT-202</b>; <b>7.3L and 6.7L diesel ten-speed 10R140 filter FT-221</b>. Engine decides — never order FT-221 for every F-250. Pan gasket, bolts, fluid quantity HELD; fluid MERCON ULV. Grey rows.'
 }
-], [11704,11752]);
-RPF_REGISTER("g|1322", [
+], [11710,11758]);
+RPF_REGISTER("g|1323", [
 {
 partId: 'fuses-relays', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 Subaru Crosstrek 2.5L',
@@ -259,8 +259,8 @@ rows: [
 ],
 companion: 'Fuse ratings are read from the exact-year panels and covers on the car, never guessed or uprated, and never copied from the Hybrid book (separate 540-page book) or the Elantra N book. Panel locations follow the 2025 CN7_PE book for this car only. Grey rows.'
 }
-], [13920,13954,14010]);
-RPF_REGISTER("g|1600", [
+], [13926,13960,14016]);
+RPF_REGISTER("g|1601", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (6.2L V8 L87 — DEX-COOL 50/50, 15.1 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -281,8 +281,8 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual prints <b>6.2L V8 cooling system 15.1 US qt (14.3 L)</b> of <b>DEX-COOL 50/50</b> — the 6.2L holds about half a quart LESS than the 5.3L, a split that is easy to get backwards, so check which engine your XL carries before filling. Grey rows are placeholders only.'
 }
-], [19130,21242]);
-RPF_REGISTER("g|1797", [
+], [19136,21248]);
+RPF_REGISTER("g|1798", [
 {
 partId: 'steering-rack', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Steering Rack — 2026 Genesis GV70 (Number HELD)',
@@ -303,8 +303,8 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
-], [22391,22457]);
-RPF_REGISTER("g|1967", [
+], [22397,22463]);
+RPF_REGISTER("g|1973", [
 {
 partId: 'radiator-hose-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Radiator Hose O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -515,8 +515,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> radiator hose O-ring seals ARE fitted on forms in this range at quick-connect hose joints; no seal number was verified in this build, so none is printed - a disturbed hose seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26004,26577,26759,26976,27193,27501,27627,27841,28053,28245,28470,28673,28871,29074,29285,29697,30023,30243,30511,31146,31410]);
-RPF_REGISTER("g|1973", [
+], [26020,26603,26795,27012,27234,27542,27673,27887,28099,28291,28526,28729,28927,29135,29346,29758,30084,30304,30572,31207,31471]);
+RPF_REGISTER("g|1979", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Differential Fluid — LSD — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -657,8 +657,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: the AWD rear differential on this range is an open differential serviced with Honda\'s specified rear differential fluid, and no limited-slip-specific fluid call is printed until a primary Honda source for the exact rear unit is read. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26014,27637,27850,28480,28932,29420,30097,30318,30533,30721,30914,31300,31483,31801]);
-RPF_REGISTER("g|2068", [
+], [26030,27683,27896,28536,28988,29481,30158,30379,30594,30782,30975,31361,31544,31867]);
+RPF_REGISTER("g|2082", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
@@ -679,8 +679,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29598,29816]);
-RPF_REGISTER("g|2084", [
+], [29659,29877]);
+RPF_REGISTER("g|2098", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',
@@ -701,8 +701,8 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: front axle fluid on this car is covered in the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29891,30099]);
-RPF_REGISTER("g|2154", [
+], [29952,30160]);
+RPF_REGISTER("g|2168", [
 {
 partId: 'washer-nozzles', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Washer Nozzles - 2017-2022 Honda CR-V (HELD)',
@@ -812,9 +812,19 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the washer nozzles sit in the cowl panel and split by count/form across the cowl; a weak spray pattern is the nozzles, the hose and the pump proven in that order before nozzles are blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Windshield Washer Nozzles - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> washer nozzles split by hood vs cowl mounting form; a weak spray is the nozzles, the hose check valves and the pump proven in that order. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31690,32042,32144,32246,32382,32450,32552,32654,32756,32892,32961]);
-RPF_REGISTER("g|2186", [
+], [31756,32108,32210,32312,32448,32516,32618,32720,32822,32958,33027,33129]);
+RPF_REGISTER("g|2200", [
 {
 partId: 'windshield-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Seal / Weatherstrip - 2017-2022 Honda CR-V (HELD)',
@@ -934,5 +944,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the windshield seal is counted with the glass - glass work on this truck counts the seal and molding before the windshield is ordered (see the Windshield entry). (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Windshield Seal / Weatherstrip - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the windshield seal splits by molding form; glass work counts the molding/seal with the glass, and a leak is proven by water test before glass is pulled. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31722,31965,32074,32176,32278,32377,32482,32584,32686,32788,32887,32993]);
+], [31788,32031,32140,32242,32344,32443,32548,32650,32752,32854,32953,33059,33161]);
