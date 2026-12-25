@@ -20,6 +20,8 @@ partId: 'water-pump-drive-belt', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Water Pump Drive Belt — 2009–2016 Audi A4 (2.0T)',
 oemBrand: 'Genuine VW/Audi', oemPart: '06H121605E',
 rows: [
+{ brand: 'Continental (ContiTech)', part: 'TB915', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fdrive-belt%2Fcontitech%2Fctttb915' },
 { brand: 'Continental (ContiTech)', part: 'TB915', price: 'See today\'s price', where: 'PartsGeek',
 url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3DTB915' },
 { brand: 'Continental (ContiTech)', part: 'TB915', price: '—', where: 'Amazon', nolisting: true },
@@ -29,7 +31,7 @@ url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.part
 { brand: 'Genuine Volkswagen Audi', part: '06H121605E', price: 'See today\'s price', where: 'ECS Tuning',
 url: 'https://enthusiastautoholdingseah.onepath.io/3k4LbB' }
 ],
-sizeNote: '<b>Value record (2026-12-24):</b> the Continental TB915 is the stocked tracked row (PartsGeek, CJ deeplink — PartsGeek lists TB915 explicitly for the 2009–2016 A4 2.0T water-pump drive). Benchmarks: Genuine VW/Audi belt at FCP Euro $33.05–$36.74 in stock (unmonetized); TB915 runs about $34–$39 across sellers; the tracked ECS Tuning row below is the Genuine belt. PartsGeek does not print its price on the catalog surface, so the delivered total is checkable only at checkout — the same standing PartsGeek flag as the other PartsGeek rows in this catalog.',
+sizeNote: '<b>Value record (2026-12-24):</b> the Continental TB915 at <b>CarParts.com</b> leads — $14.99, In Stock, checked 2026-12-24 (CarParts product page: TB 915 Belt for Water Pump, Replaces OE 06H-121-605 E; Rakuten tracked). It beats the PartsGeek TB915 row below ($23.97 + Ground shipping) by about 37% on price and ships faster (est. Dec 30 – Jan 2 to Portland vs ~Dec 31 – Jan 7). Also checked 2026-12-24: ECS Tuning Febi 36227 $21.99 In Stock and Genuine $34.76 In Stock (tracked ECS row below is the Genuine belt); FCP Euro TB915 $27.09 in stock and Genuine $33.05–$36.74 (unmonetized benchmarks); RockAuto Febi 36227 $15.18 + shipping; AutohausAZ Febi $16.69. Cross verified: ECS\'s own Continental page for 06H121605E cross-references TB915 — PartsGeek\'s \'Timing Belt\' title is ContiTech\'s product-line name; this engine is chain-driven and the TB915 is its water-pump drive belt (54 teeth, 270 mm, 12 mm, Position: Water Pump).',
 companion: 'The short toothed belt that drives the water pump — it lives behind the pump module and is replaced WITH the pump, never reused. Crosses: Continental / ContiTech <b>TB915</b>, Febi 36227, Gates 5698XS, Dayco 941024.'
 },
 {
