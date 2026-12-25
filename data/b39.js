@@ -1632,5 +1632,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a portable inflator is a worthwhile accessory only from a quality brand with an honest duty cycle; the unit is verified before any row goes live. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Portable Tire Inflator - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> a portable inflator is an accessory pick - no unit is printed until a verified listing passes the best-value gate. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31796,32250,32352,32556,32658,32760,32862,32964,33067,33169,33278]);
+], [31796,32250,32352,32556,32658,32760,32862,32964,33067,33169,33278,33386]);

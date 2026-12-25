@@ -1114,8 +1114,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> seat tracks split by manual vs power form and by the Stow \'n Go form fitted - the second-row Stow \'n Go seats fold into the floor and their tracks are not the front-seat form. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Seat Track / Adjuster - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> seat tracks split by side and by manual adjuster form fitted on this car; a seat that rocks or will not slide is the track rails and adjuster proven before the seat is blamed. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31759,32111,32213,32315,32414,32519,32621,32723,32825,32924,33030,33132,33241]);
+], [31759,32111,32213,32315,32414,32519,32621,32723,32825,32924,33030,33132,33241,33349]);
 RPF_REGISTER("g|2177", [
 {
 partId: 'center-console', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1256,5 +1266,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> consoles split by the form fitted - this van was offered with different console forms between the front seats across trims and years; the console is matched to the van before ordering. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Center Console - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Center Console - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the console splits by transmission form (manual vs automatic shifter surround) and interior colour; console work counts the shifter trim and storage box with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31764,32004,32116,32218,32320,32419,32524,32626,32728,32830,32929,33035,33137,33246]);
+], [31764,32004,32116,32218,32320,32419,32524,32626,32728,32830,32929,33035,33137,33246,33354]);

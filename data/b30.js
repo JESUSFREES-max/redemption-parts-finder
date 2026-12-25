@@ -488,5 +488,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> window motors split by door; a slow or dead window is the motor, the regulator and the switch proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Window Motor - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> window motors fit the power-window form only and split by door; a dead window is the switch, the door-jamb wiring and the motor proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31750,31987,32096,32204,32306,32408,32510,32612,32714,32816,33021,33123,33232]);
+], [31750,31987,32096,32204,32306,32408,32510,32612,32714,32816,33021,33123,33232,33340]);

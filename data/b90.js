@@ -373,5 +373,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> visors split by side and by lighted-mirror form fitted; a visor that will not stay up is the visor pivot, replaced as the visor. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Sun Visor - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> visors split by side and by mirror form fitted; a visor that will not stay up is the visor pivot/clip proven before the visor is blamed. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31768,32008,32120,32222,32324,32423,32528,32630,32732,32834,32933,33039,33141,33250]);
+], [31768,32008,32120,32222,32324,32423,32528,32630,32732,32834,32933,33039,33141,33250,33358]);

@@ -900,5 +900,15 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> belts split by seating position, row and side, and by the pretensioner form fitted - belts are safety parts: match the exact position and never substitute a belt from another position. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Seat Belt Assembly - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> belts split by seating position and are safety parts - a frayed, cut or crash-loaded belt is replaced as the complete assembly matched to that position, never repaired. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31757,32109,32211,32313,32412,32517,32619,32721,32823,32922,33028,33130,33239]);
+], [31757,32109,32211,32313,32412,32517,32619,32721,32823,32922,33028,33130,33239,33347]);

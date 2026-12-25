@@ -1646,8 +1646,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> headliners split by the rear A/C duct and sunroof forms fitted; a sagging headliner is the board and fabric as one piece. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Headliner - 1998 Toyota Corolla (1.8L) (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the headliner splits by sunroof vs no-sunroof roof form and interior colour; a sagging liner is the board and fabric replaced together. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31767,32007,32119,32221,32323,32422,32527,32629,32731,32833,32932,33038,33140,33249]);
+], [31767,32007,32119,32221,32323,32422,32527,32629,32731,32833,32932,33038,33140,33249,33357]);
 RPF_REGISTER("g|2238", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
