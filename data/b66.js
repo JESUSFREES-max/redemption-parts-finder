@@ -743,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22053,22104,22137,22216,22299,22416,22502,22542,25716,25758,25778]);
-RPF_REGISTER("g|1980", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Magnetic Transmission Drain Plug — 2013 Hyundai Elantra (6-Speed Automatic)',
@@ -767,7 +767,7 @@ sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> lev
 companion: '<b>Honest position:</b> the one plug on this gearbox that is fully verified is the nylon level plug — and a magnet does not belong in a nylon plug. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
 }
 ], [26112,27639]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'control-arm', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Control Arm — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1019,7 +1019,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26151,26538,26810,27054,27276,27485,27697,27910,28138,28345,28550,28742,28945,29146,29360,30319,30540,30724,30924,31324,31486,31805,33871,33951,33972]);
-RPF_REGISTER("g|2218", [
+RPF_REGISTER("g|2217", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',

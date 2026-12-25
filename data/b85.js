@@ -977,7 +977,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 375 hp, 398 lb-ft, 8-speed automatic, all-wheel drive, 6 cylinders, 2,998 cm3 displacement, tank capacity 83 L</b>; length 5,172 mm, wheelbase 3,105 mm. bmwusa.com All BMW Models page, read first-hand this run lists the <b>2026 X7 xDrive40i, 3.0-liter BMW TwinPower Turbo inline 6-cylinder, xDrive, starting MSRP $87,500</b> — the 2026 car and this powertrain are confirmed by BMW itself. Same output tune as the 2025 LCI car in this catalog, but these figures were read on BMW pages this run, not carried. Grey rows, reference entry.'
 }
 ], [15472,15694,16569,22885]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2028", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1120,7 +1120,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: on the 4.3L V6 the ignition module lives in/on the distributor; the coil-near-plug V8s have their coil drivers integral to the coils and PCM - there is no separate V8 module to buy. A no-spark is module power, ground and signal proven before the module is condemned. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26661,26835,27104,27385,27602,27821,28000,28163,28368,29379,30749,30945,31136,34215]);
-RPF_REGISTER("g|2055", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'spark-plug-wires', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Spark Plug Wire Set - 1998 Toyota Corolla 1.8L (HELD)',
@@ -1152,7 +1152,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. GAS engines only: the coil-near-plug leads are short and split by engine/coil form. The Duramax DIESEL has no spark plug wires. A lead is judged by resistance and by a misfire that moves with the lead, never by age alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28161,34213,34350]);
-RPF_REGISTER("g|2129", [
+RPF_REGISTER("g|2128", [
 {
 partId: 'exhaust-hanger', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Exhaust Hanger / Insulator - 2017-2022 Honda CR-V (HELD)',

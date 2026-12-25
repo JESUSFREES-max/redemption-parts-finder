@@ -736,7 +736,7 @@ rows: [
 companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no R-1234yf/R-134a name or gram figure is borrowed from secondary guides or another model year. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records that the 2026 manual\'s Capacities table defers refrigerant type and charge to <b>the refrigerant label under the hood</b> — carried as corroboration of the label-governs rule only, never as a 2025 source. Read the label on YOUR truck before any A/C service; do not top up from a generic chart. Grey rows are placeholders only.'
 }
 ], [25712,25752,25772]);
-RPF_REGISTER("g|1965", [
+RPF_REGISTER("g|1964", [
 {
 partId: 'heater-hose-connector', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Heater Hose Connector & Clip — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -968,7 +968,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the heater hoses meet the heater core with quick-connect fittings - the plastic connectors are the known brittle failure on GMT800 trucks and metal replacements are the house-preferred direction where one is verified; the connector is matched to the hose and core stub fitted before ordering. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8 GAS, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26021,26604,26796,27013,27235,27543,27674,27888,28100,28527,28730,28928,29136,29347,29503,29759,30085,30305,30573,31206,31472,34533,34562]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1994", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1192,7 +1192,7 @@ rows: [
 companion: '<b>Held honestly:</b> this car uses an upstream air/fuel ratio sensor and a downstream oxygen sensor - they are not interchangeable; a sensor is condemned on proven signal evidence (live data, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26192,26662,26851,27106,27316,27752,27964,28178,28384,28592,28787,29013,29205,29394,29536,30361,30580,30765,30957,31351,31526,31846]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',

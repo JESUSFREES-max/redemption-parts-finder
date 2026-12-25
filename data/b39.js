@@ -1522,7 +1522,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read this run prints a 2022 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24601,24621]);
-RPF_REGISTER("g|2203", [
+RPF_REGISTER("g|2202", [
 {
 partId: 'tire-inflator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Portable Tire Inflator - 2017-2022 Honda CR-V (HELD)',
@@ -1664,3 +1664,25 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2106-2109). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a tire inflator is an accessory buy: the pick is a quality name-brand compressor rated for full-size truck tires - no no-name inflator is listed. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31796,32250,32352,32556,32658,32760,32862,32964,33067,33169,33278,33386,34117,34522]);
+RPF_REGISTER("g|2264", [
+{
+partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Turbo Outlet Pipe O-Ring — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this vehicle has no turbocharger and no turbo outlet pipe - all engines in this range are naturally aspirated, so there is no outlet O-ring to buy. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Turbo Outlet Pipe O-Ring — 2001–2006 Chevrolet Silverado 3500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no separate turbo outlet O-ring is catalogued for this slot as a standalone verified buy - outlet sealing rides with the turbocharger / exhaust entries; the gasoline engines have no turbo at all. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [34190,34604]);

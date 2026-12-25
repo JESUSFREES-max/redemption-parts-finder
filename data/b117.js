@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22755,22804]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -894,7 +894,7 @@ rows: [
 companion: 'SPLIT: NOT EQUIPPED on non-hybrid trucks. The 2004-2006 Parallel Hybrid Truck (RPO HP2, 5.3L only) has the functional equivalent under GM naming - the SGCM coolant pump (GM Hybrid Manual / TechLink Oct 2005). Held as hybrid-only under SGCM naming: no number was verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Confirm by VIN / RPO HP2 before ordering. Grey rows - live rows owed.'
 }
 ], [26528,29334,29649,30067,30287,31680,34013]);
-RPF_REGISTER("g|2034", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1126,7 +1126,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. engine specifications are a reference slot, not a part: capacities, torque figures and clearances split by the exact engine fitted (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL, and by Duramax code LB7 / LLY / LBZ) - a figure is only used when it is verified for that engine code, and no figure is printed here unverified. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26676,26884,27038,27260,27469,27714,27927,28397,28580,28798,29001,29405,29593,29964,30175,30396,30796,31184,31374,31562,31912,34143,34543]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2122", [
 {
 partId: 'ac-expansion-valve', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'A/C Expansion Valve / Orifice Tube - 2017-2022 Honda CR-V (HELD)',
@@ -1288,7 +1288,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. these trucks meter refrigerant with an orifice tube form rather than a thermostatic expansion valve in most forms - the tube is cheap, lives in the liquid line, and is renewed whenever the system is opened; the form fitted is the referee. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31713,32062,32174,32276,32377,32479,32582,32684,32786,32888,32990,33093,33202,33310,34126,34434]);
-RPF_REGISTER("g|2200", [
+RPF_REGISTER("g|2199", [
 {
 partId: 'sunshade', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Sunshade - 2017-2022 Honda CR-V (HELD)',

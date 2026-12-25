@@ -885,7 +885,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. power steering pump split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25934,27709,27922,28150,28357,28754,28956,29518,31293,34031,34338]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'u-joint', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Universal Joint (U-Joint) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1067,7 +1067,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. U-joints split by shaft position and joint series/size, which differ by drive, cab/bed and engine; a joint is judged by play and rust dust at the caps, and joints on one shaft are renewed together with the carrier bearing judged at the same time. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26453,26866,27020,27680,27893,28534,28986,29479,30155,30376,30592,30780,30973,31359,31541,31865,34049,34383]);
-RPF_REGISTER("g|2151", [
+RPF_REGISTER("g|2150", [
 {
 partId: 'fuel-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fuel Filler Door - 2017-2022 Honda CR-V (HELD)',
@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the filler door splits by bed form and side of the filler fitment; a door that will not stay shut is its spring/hinge proven before the door is bought. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31744,32090,32198,32300,32402,32504,32606,32708,32810,32912,33015,33117,33226,33334,34069,34470]);
-RPF_REGISTER("g|2154", [
+RPF_REGISTER("g|2153", [
 // Batch1928 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1393,7 +1393,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door glass splits by door, side and cab form; glass is matched in person by the glass shop against the truck - a regulator job is when chipped glass edges and run channels are judged. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31747,32093,32201,32303,32405,32507,32609,32711,32813,32915,33018,33120,33229,33337,34072,34473]);
-RPF_REGISTER("g|2191", [
+RPF_REGISTER("g|2190", [
 {
 partId: 'spoiler', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Spoiler - 2017-2022 Honda CR-V (HELD)',

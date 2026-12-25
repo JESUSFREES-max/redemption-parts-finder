@@ -727,7 +727,7 @@ rows: [
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The tensioner follows the belt routing: gas vs Duramax diesel and single- vs dual-generator fitments are separate applications. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 books print belt routings only, with no tensioner specification — carried as corroboration only, never as a 2025 source. Confirm by engine, generator fitment and VIN. Grey rows are placeholders only.'
 }
 ], [25755,25775]);
-RPF_REGISTER("g|2026", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'oil-drain-plug', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Oil Drain Plug & Washer - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -957,9 +957,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. oil drain plug & washer split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Oil Drain Plug & Washer — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Oil Drain Plug & Washer - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2114-2117). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26644,26783,26980,27202,27419,27641,27855,28067,28327,28495,28698,28897,29106,29300,29635,30052,30271,30685,31304,31439,31665,34001,34287]);
-RPF_REGISTER("g|2177", [
+], [26644,26783,26980,27202,27419,27641,27855,28067,28327,28495,28698,28897,29106,29300,29635,30052,30271,30685,31304,31439,31665,34001,34287,34596]);
+RPF_REGISTER("g|2176", [
 {
 partId: 'steering-wheel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Steering Wheel - 2017-2022 Honda CR-V (HELD)',

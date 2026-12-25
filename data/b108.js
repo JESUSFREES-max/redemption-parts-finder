@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20756,21018]);
-RPF_REGISTER("g|1989", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26158,26422,29680,29905,31064,31288]);
-RPF_REGISTER("g|2094", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

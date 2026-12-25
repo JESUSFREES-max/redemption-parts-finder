@@ -1398,7 +1398,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25891,26153,26812,27056,27278,27487,27699,27912,28140,28347,28552,28744,28947,30321,30542,30726,30926,31160,31326,31488,31807,33872,33952,33973]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'lug-nuts', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Lug Nuts - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

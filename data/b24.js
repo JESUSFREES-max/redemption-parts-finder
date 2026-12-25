@@ -886,7 +886,7 @@ rows: [
 companion: 'Inner tie rod (rack end) PNC 45503; Moog EV433 is the catalog cross in the Moog 6-lug package deal (2x EV433, 4WD 1995-2004 / PreRunner 1998-2004). Toyota lead 45503-39075 family appears in steering-gear cross lists (44250-04010 gear cross mentions 45503-39065/39066/39085 variants by year) — exact year number HELD. Count threads / mark the outer end position before removal, then align. Worn inners show as play at 3-and-9 with the boot pulled back. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25935,26154,29901,33536]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1129,7 +1129,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the spare is a full-size tire on a steel wheel carried under the bed on a winch - the size matches the placard, and the winch is exercised and the spare\'s age/pressure checked at every service, because a seized winch or a flat spare is no spare at all. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26701,26944,27161,27379,27589,27807,28033,28245,28453,28662,28858,29575,29807,30016,30236,30457,30649,30849,31035,31201,31402,31623,34251,34445]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1363,7 +1363,7 @@ rows: [
 companion: 'Discovery only: GMT800 headlight applications split by year/trim (sealed-beam vs composite) - the LED-everything pick is owed once the verified bulb size for the exact year is read in a primary source; no LED row is printed until then. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26906,27123,27350,27560,27786,28001,28206,28417,28636,28835,29038,29776,29982,30197,30418,30619,30815,31001,31149,31272,31585,31898,33859]);
-RPF_REGISTER("g|2185", [
+RPF_REGISTER("g|2184", [
 {
 partId: 'mud-guards', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Mud Guards / Splash Guards - 2017-2022 Honda CR-V (HELD)',

@@ -527,7 +527,7 @@ rows: [
 companion: 'Discovery only: front crankshaft seal 90311-40022 appears consistently in FSM-based 5VZ timing belt parts lists and OEM kit contents (one per job, with cam seals 90311-38051 x2). Not read on a genuine-part page in this pass, so held - but it is a mandatory companion part at every 90k timing belt service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25924,26104,31084,33437]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -569,7 +569,7 @@ rows: [
 companion: 'Positive/negative cable assemblies differ by engine and cab; OE cable numbers not read in a primary source this pass - held. Trap: 5VZ ground and starter cable routing differs from 4-cylinder; corroded ends mimic starter/alternator failure - voltage-drop test before replacing components. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26167,26425,29689,33556]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',
