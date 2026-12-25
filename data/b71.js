@@ -847,7 +847,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Porsche primary source read this run prints a 2026 lamp assembly number or lighting type, so neither is printed. The assembly splits by side and by lighting equipment, so confirm by VIN and by the lamp fitted to the actual car before ordering. Carried context from the 2025 layer, labelled as such: that layer records LED units serviced at the assembly level. This scope is new in the 2026 layer (the 2025 layer carried lighting under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23043,23123]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2122", [
 {
 partId: 'brake-lines', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Steel Brake Line / Line Kit - 2017-2022 Honda CR-V (HELD)',
@@ -987,9 +987,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed.  Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Steel Brake Line / Line Kit — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. steel brake line / line kit split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31705,32054,32160,32262,32364,32466,32568,32772,32874,32976,33080,33185,33293,34019]);
-RPF_REGISTER("g|2223", [
+], [31705,32054,32160,32262,32364,32466,32568,32772,32874,32976,33080,33185,33293,34019,34317]);
+RPF_REGISTER("g|2222", [
 {
 partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Trunk / Liftgate Weatherstrip - 2010-2015 Toyota Prius (HELD)',

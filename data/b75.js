@@ -1362,7 +1362,7 @@ rows: [
 companion: 'Duplicate part-type alias of camshaft-position-sensor in the Finder tree - held for the same reason: secondary sources conflict (90919-05026 is cited as both crank and cam sensor for the 5VZ-FE) and no number was read in a primary Toyota source in this pass. Verify by VIN before stocking either alias. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25921,31095,31234,33433]);
-RPF_REGISTER("g|2052", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1544,7 +1544,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tire size is the size on the door-jamb placard fitted to the truck - that placard is the referee (load range matters on a truck: a passenger-rated tire under a load rating is the wrong buy at any price); tires are matched by axle and renewed in pairs at minimum. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26696,26939,27156,27374,27584,27802,28028,28240,28448,28658,29570,30231,30452,30845,31031,31154,31618,34247]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'rocker-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rocker Panel - 2017-2022 Honda CR-V (HELD)',

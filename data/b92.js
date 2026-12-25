@@ -1091,7 +1091,7 @@ rows: [
 companion: 'Held honestly: no number was verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Note the 2004-2006 Parallel Hybrid Truck (RPO HP2) has an SGCM coolant pump circuit - hybrid-only, under GM SGCM naming; non-hybrid trucks have no auxiliary electric water pump. Confirm by VIN / RPO before ordering. Grey rows - live rows owed behind the best-value gate.'
 }
 ], [25969,26123,28079,28506,28709,28908,29117,29331,29492,29646,30064,30284,30515,30697,30895,31113,31451,31677,34011]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2113", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1113,7 +1113,7 @@ rows: [
 companion: '<b>Verified negative:</b> this vehicle has no rear wiper - a pickup cab has no rear wiper on the backlite; there is no rear blade to buy. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31266,34172]);
-RPF_REGISTER("g|2186", [
+RPF_REGISTER("g|2185", [
 {
 partId: 'clock-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Clock Spring (SRS) - 2017-2022 Honda CR-V (HELD)',

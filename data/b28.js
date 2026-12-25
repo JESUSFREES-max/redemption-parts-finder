@@ -1350,9 +1350,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> turbo coolant banjo washers are fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Turbo Coolant Banjo Washer (14 mm) — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. turbo coolant banjo washer (14 mm) split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,28500,28902,30276,30690,31444,31670]);
-RPF_REGISTER("g|2084", [
+], [26007,28500,28902,30276,30690,31444,31670,34293]);
+RPF_REGISTER("g|2082", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1384,7 +1394,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29772,29978,30193]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'front-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Door Shell - 2017-2022 Honda CR-V (HELD)',

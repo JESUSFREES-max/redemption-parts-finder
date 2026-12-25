@@ -736,7 +736,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971819429</b> (later forms 971819429B / 976819429 / 9A7819429) is verified in this catalog for the 971 at 2017-2024, with MANN-FILTER FP 32 007 (FreciousPlus) recorded there as the maker cross for the biofunctional carbon element. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s cabin filter (97057362300, MANN CUK 22 005) is a different size and does not fit the 971. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23129,23231,23248,23590,24273,24313,24323]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2133", [
 {
 partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Light Bulbs - 2017-2022 Honda CR-V (HELD)',
@@ -888,7 +888,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. interior bulbs split by position (dome, map, courtesy, glovebox) and the LED-everything standard applies: a verified LED upgrade in the correct bulb size is De Pick once a gate-passing listing is verified - until then this slot is HELD and the stock bulb size is matched from the bulb chart for the position fitted. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31718,32067,32171,32273,32374,32476,32579,32681,32783,32885,32987,33090,33199,33307,34161]);
-RPF_REGISTER("g|2193", [
+RPF_REGISTER("g|2192", [
 // Batch1931 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {

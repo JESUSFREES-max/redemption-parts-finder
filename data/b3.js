@@ -539,9 +539,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Front Suspension Strut - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no front suspension strut on this vehicle - see the strut-assembly verified negative: wishbones, torsion bars or coils, and separate shocks do the work a strut does on other vehicles. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-suspension-strut', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Front Suspension Strut — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Front Suspension Strut - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Front Suspension Strut - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Front Suspension Strut - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no front suspension strut - wishbones, torsion bars and separate shocks do that work. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [25985,34201]);
-RPF_REGISTER("g|2107", [
+], [25985,34201,34335]);
+RPF_REGISTER("g|2105", [
 {
 partId: 'shift-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Shift Cable / Linkage - 2021-2025 Nissan Rogue (HELD)',
@@ -563,7 +573,7 @@ rows: [
 companion: '<b>Held honestly:</b> shift actuation in this range is by cable or electronic rotary shifter by year and trim (later forms are shift-by-wire with no service cable run to the transmission); no cable number was verified in this build, so none is printed - whether a cable exists at all follows the shifter form fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31144,31552]);
-RPF_REGISTER("g|2162", [
+RPF_REGISTER("g|2161", [
 {
 partId: 'quarter-window-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Quarter Window Glass - 2017-2022 Honda CR-V (HELD)',

@@ -758,7 +758,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed — no dimension is borrowed from the 2026 layer, the Silverado, or any other year. <b>Carried, labelled:</b> the live 2026 layer records that its manual prints no rear rotor diameter, thickness or part number, that rear rotors differ SRW vs DRW, and the related wheel-nut torque of <b>140 lb ft</b> with a warning that uneven wheel-nut torque causes pulsation and rotor damage; the live 2025 layer\'s brake-fluid entry records the system fluid as <b>GM approved DOT 4 only</b>. Both carried as context only, never as a 2025 rotor source. Rotors are replaced in axle pairs with pads as a set; confirm by axle, SRW/DRW and VIN, and measure the rotor coming off. Grey rows are placeholders only.'
 }
 ], [21053,21225,25803,25821]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Oil - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -910,7 +910,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: engine oil grade and capacity follow the engine fitted; no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual and the oil filler cap on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26675,26883,27037,27259,27468,27713,27926,28396,29592,29748,29963,30174,30395,30795,31561]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Drain Plug Gasket (general view) - 2016-2021 Honda Civic (HELD)',
@@ -932,7 +932,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drain plug sealing washer on this car is covered in the oil-drain-plug entry - order from that entry. This general view exists so the washer is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29837,30053]);
-RPF_REGISTER("g|2124", [
+RPF_REGISTER("g|2123", [
 {
 partId: 'steering-shaft', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Intermediate Steering Shaft - 2017-2022 Honda CR-V (HELD)',
@@ -1082,9 +1082,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. A known GMT800 wear item (steering clunk) - the verified GM number and any supersession are owed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Intermediate Steering Shaft — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. intermediate steering shaft split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31706,32055,32161,32263,32365,32467,32569,32671,32773,32875,32977,33081,33186,33294,34024]);
-RPF_REGISTER("g|2143", [
+], [31706,32055,32161,32263,32365,32467,32569,32671,32773,32875,32977,33081,33186,33294,34024,34325]);
+RPF_REGISTER("g|2142", [
 {
 partId: 'rear-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Bumper Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1246,7 +1256,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. most GMT800 1500s run a steel step bumper, not a painted cover - the cover form applies only where the truck was built with one; the bumper fitted is the referee. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31727,31964,32072,32180,32282,32384,32486,32588,32690,32792,32894,32996,33099,33208,33316,34057]);
-RPF_REGISTER("g|2153", [
+RPF_REGISTER("g|2152", [
 {
 partId: 'door-check', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Check Strap - 2017-2022 Honda CR-V (HELD)',

@@ -603,7 +603,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number for either engine, so none is headlined. CARRIED CONTEXT (labelled, not 2026 headlines): this catalog\'s live 2025 X6 layer carries the LCI B58 element as BMW <b>13715A24FB2</b> (single panel filter) and the S68 car as a PAIR of two different elements, <b>13718091495 (cyl 1-4) + 13718091496 (cyl 5-8)</b> — both standing there on earlier X6-by-name ETK verification; neither is asserted for 2026 here. <b>Traps:</b> the pre-LCI element 13718577171 does NOT fit the LCI airbox; the B58 car\'s single element does not fit the V8, the N63 pair 13718613250/251 does not carry over, and a V8 job needs BOTH bank elements, never one. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23321,23331,23361]);
-RPF_REGISTER("g|1997", [
+RPF_REGISTER("g|1996", [
 {
 partId: 'steering-rack', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Steering Rack — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -625,7 +625,7 @@ rows: [
 companion: '<b>Held honestly:</b> a steering rack IS fitted, and it is the EPS gear: Honda Newsroom 2016 CR-V Specifications & Features lists Motion-Adaptive Electric Power-Assisted Rack-and-Pinion Steering (EPS) on every 2016 trim - there is no hydraulic rack, pump or fluid on this car (see the verified-negative power-steering-pump entry, batch 1371). In Honda terminology the rack is the BOX COMP., POWER STEERING GEAR, with the EPS motor/control unit on the gear. Honda parts catalog diagrams read in this build show that gear box for CR-V, but only on non-US (including right-hand-drive) model types, and remanufactured-gear listings conflict on the US gear number, so no number is printed - confirm by VIN, as EPS gears are build-specific. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, Honda dealer catalog pages via AutoNation Parts, and Honda parts catalog diagrams via PartSouq, catalog HONDA202406, non-US model types only) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26164,26424]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'reduction-gear-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Reduction Gear Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -697,7 +697,7 @@ rows: [
 companion: '<b>Held honestly:</b> a reduction-gear fluid call applies only where a form carries a separate reduction gear unit (Hybrid e-CVT arrangement); its specification differs from the gasoline CVT fluid, and no fluid is printed until the unit fitted and its specification are verified in a primary Honda source. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26679,29217,29408,29762,30180,30401,31883]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'e-lsd-fluid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'e-LSD Fluid - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20871,20911,20999]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Strut Assembly (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -703,7 +703,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front strut assemblies on this car are covered in the front-suspension-strut entry - order from that entry. This general view exists so the assembly is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29672,29897,30098]);
-RPF_REGISTER("g|2256", [
+RPF_REGISTER("g|2255", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Oil Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',

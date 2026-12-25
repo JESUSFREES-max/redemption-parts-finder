@@ -882,7 +882,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the serpentine belt splits by engine and by A/C and alternator-output form (belt length differs); the belt routing diagram under the hood is the referee, and a belt is renewed with the tensioner and idler read as a system - a new belt on a rough idler is a comeback. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25866,26234,26898,27115,27342,27552,27778,27988,28198,28807,29022,29415,29768,29974,30189,30410,30807,31577,31890,34235]);
-RPF_REGISTER("g|2188", [
+RPF_REGISTER("g|2187", [
 {
 partId: 'pedal-pads', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Pedal Pads - 2017-2022 Honda CR-V (HELD)',
@@ -1055,7 +1055,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. pedal pads split by automatic vs manual (clutch pad) and by adjustable-pedal fitment on later trucks; a worn pad is a slip hazard and is replaced, not glued. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31774,32014,32126,32228,32330,32429,32534,32636,32738,32840,32939,33045,33147,33256,33364,33791,34097]);
-RPF_REGISTER("g|2252", [
+RPF_REGISTER("g|2251", [
 {
 partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 1500 (HELD)',

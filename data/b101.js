@@ -1092,7 +1092,7 @@ rows: [
 companion: 'HELD honestly for 2023: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2023 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2023 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24461,24782]);
-RPF_REGISTER("g|2260", [
+RPF_REGISTER("g|2259", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2004, y1: 2005,
 title: 'Glow Plugs — 2004–2005 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LLY)',

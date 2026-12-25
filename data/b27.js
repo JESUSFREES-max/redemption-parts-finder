@@ -795,7 +795,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. connectors are identified by cavity count, keying and the circuit they serve - the connector fitted is the referee; a repair pigtail is soldered/sealed or crimped with sealed splices, never twisted and taped. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25990,26656,26830,27099,27340,27550,27776,28018,28158,28364,28623,28762,28964,29165,29524,29918,30119,30339,30558,30744,30941,31131,31506,31825,34209]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Spark Plug Wire Set - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -817,7 +817,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines in this range use coil-on-plug ignition with one coil per cylinder mounted directly on the plug - there are no separate spark plug wires fitted on this range to buy. Confirm by VIN before ordering.'
 }
 ], [31133,31336]);
-RPF_REGISTER("g|2167", [
+RPF_REGISTER("g|2166", [
 {
 partId: 'rearview-mirror', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Rearview Mirror - 2017-2022 Honda CR-V (HELD)',
