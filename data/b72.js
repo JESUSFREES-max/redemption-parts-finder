@@ -919,7 +919,7 @@ sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyo
 companion: 'Hood lock assembly on the radiator support with cable release. No primary-source number retrieved - held. Lubricate and check secondary catch; a stretched release cable mimics a failed latch. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31962,33734]);
-RPF_REGISTER("g|2260", [
+RPF_REGISTER("g|2261", [
 {
 partId: 'pump-union-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Water Pump Union O-Ring — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
