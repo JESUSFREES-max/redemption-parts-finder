@@ -946,8 +946,28 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted on every form in this range in the heater coolant run; no connector number was verified in this build, so none is printed - connector form follows the hose run fitted, and a connector is condemned on proven brittleness or leak evidence at that connector. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Heater Hose Connector & Clip — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the heater hoses meet the heater core with quick-connect fittings - the plastic connectors are the known brittle failure on GMT800 trucks and metal replacements are the house-preferred direction where one is verified; the connector is matched to the hose and core stub fitted before ordering, and both sides are proven before one side is bought. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Heater Hose Connector & Clip — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the heater hoses meet the heater core with quick-connect fittings - the plastic connectors are the known brittle failure on GMT800 trucks and metal replacements are the house-preferred direction where one is verified; the connector is matched to the hose and core stub fitted before ordering. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8 GAS, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26021,26604,26796,27013,27235,27543,27674,27888,28100,28527,28730,28928,29136,29347,29503,29759,30085,30305,30573,31206,31472]);
+], [26021,26604,26796,27013,27235,27543,27674,27888,28100,28527,28730,28928,29136,29347,29503,29759,30085,30305,30573,31206,31472,34533,34562]);
 RPF_REGISTER("g|1995", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,

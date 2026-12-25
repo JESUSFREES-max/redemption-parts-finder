@@ -1424,8 +1424,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: automatic transmission fluid specification follows the transmission fitted (6R80 vs 10R80 take different specifications - they are NOT interchangeable); no Ford specification line was verified first-hand in this build, so no spec is printed as settled - the owner manual and the transmission dipstick/tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Transmission Fluid — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Transmission Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. transmission fluid is a specification and splits hard by the transmission fitted: the gasoline trucks’ 4-speed automatic and the Duramax trucks’ Allison 1000 follow different fluid specifications - the Allison follows its own TES specification list; the transmission is identified first and the fluid bought to its specification, never the other way round. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26887,27041,27263,27472,27716,27929,28400,29751,30178,30399,31566]);
+], [26887,27041,27263,27472,27716,27929,28400,29751,30178,30399,31566,34544]);
 RPF_REGISTER("g|2118", [
 {
 partId: 'coil-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

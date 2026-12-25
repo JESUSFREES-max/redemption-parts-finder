@@ -514,8 +514,28 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> radiator hose O-ring seals ARE fitted on forms in this range at quick-connect hose joints; no seal number was verified in this build, so none is printed - a disturbed hose seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Radiator Hose O-Ring — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative as a separate part:</b> GMT800 radiator hoses seal on barbed / beaded necks with clamps - there is no separate replaceable radiator-hose O-ring sold as a service part for this truck; a weeping joint is the hose, the neck and the clamp proven together. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative as a separate service part - counts as covered for this slot: there is no separate part to buy here. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Radiator Hose O-Ring — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative as a separate part:</b> GMT800 radiator hoses seal on barbed / beaded necks with clamps - there is no separate replaceable radiator-hose O-ring sold as a service part for this truck; a weeping joint is the hose, the neck and the clamp proven together. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8 GAS, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative as a separate service part - counts as covered for this slot: there is no separate part to buy here. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [26020,26603,26795,27012,27234,27542,27673,27887,28099,28291,28526,28729,28927,29135,29346,29758,30084,30304,30572,31207,31471]);
+], [26020,26603,26795,27012,27234,27542,27673,27887,28099,28291,28526,28729,28927,29135,29346,29758,30084,30304,30572,31207,31471,34532,34561]);
 RPF_REGISTER("g|1969", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

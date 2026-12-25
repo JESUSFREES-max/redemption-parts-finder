@@ -1548,5 +1548,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. lug nuts are verified by thread size and seat form for the wheel fitted - thread and seat are stated on the row before ordering, nuts are torqued in star pattern to the figure in the owner information for the truck, and chrome-capped nuts that have swollen are renewed as a set. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Lug Nuts — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Lug Nuts - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. these are 8-lug wheels: the nut form (cone seat, thread and hex) is matched to the wheel fitted - steel and alloy wheels and any aftermarket wheel take their own seat form, a nut is never mixed across seat forms, and torque is set with a wrench to the specification for the truck, in a star pattern, and re-checked after the first miles. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26698,26941,27158,27376,27586,27804,28030,28242,28450,29572,30233,30454,31620,31933,34249]);
+], [26698,26941,27158,27376,27586,27804,28030,28242,28450,29572,30233,30454,31620,31933,34249,34557]);

@@ -1027,5 +1027,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the umbrella bulb record for this truck: every exterior position (headlight, turn, brake, reverse, marker, plate) is matched from the bulb chart for the year fitted - positions carry their own entries, and the LED-everything standard applies position by position once listings are gate-verified. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Exterior Light Bulbs — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. exterior bulbs are covered position-by-position in this catalog (headlight, turn signal, brake, fog and license entries carry their own slots, each with the LED upgrade as De’s Pick where a verified LED row exists) - this summary slot prints no bulb number of its own rather than guess one number for every position. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26488,26717,26913,27130,27357,27567,27793,28008,28213,28422,28643,29584,30425,30463,30822,31008,31592,31914,34168]);
+], [26488,26717,26913,27130,27357,27567,27793,28008,28213,28422,28643,29584,30425,30463,30822,31008,31592,31914,34168,34551]);

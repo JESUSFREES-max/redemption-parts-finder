@@ -839,8 +839,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. 4WD applications only. The fluid spec splits by transfer case type (part-time vs AutoTrac) - the verified spec per case is owed; do not substitute one spec for the other. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Transfer Case Fluid — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Transfer Case Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. transfer case fluid is a specification and splits by the case fitted (manual-shift vs electric-shift cases take the fluid their own specification calls for) - the case is identified by its tag / RPO before fluid is bought, and ATF is never poured on assumption. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27688,27901,28541,28993,29486,29715,30163,30384,31549,31872,34052]);
+], [27688,27901,28541,28993,29486,29715,30163,30384,31549,31872,34052,34541]);
 RPF_REGISTER("g|2056", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,

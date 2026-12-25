@@ -776,8 +776,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Applies to rear-disc applications only; rear-drum trucks take brake drums and shoes instead. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Rear Brake Rotors — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear rotors split by GVWR and axle, and the parking brake is a drum-in-hat inside the rear rotor - a scored inner drum surface condemns the rotor even when the disc faces look serviceable; rotors are replaced as an axle pair with pads and the parking-brake shoes inspected at the same time. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25860,26135,26344,26530,26801,27086,27308,27517,27744,27956,28862,28935,29351,29664,29889,30090,30310,30715,31477,31696,34020]);
+], [25860,26135,26344,26530,26801,27086,27308,27517,27744,27956,28862,28935,29351,29664,29889,30090,30310,30715,31477,31696,34020,34535]);
 RPF_REGISTER("g|2164", [
 // Batch1929 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 

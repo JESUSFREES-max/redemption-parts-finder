@@ -1080,8 +1080,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. VERIFIED SPEC: commercial windshield washer fluid only, rated for the temperatures the truck sees - never plain water in freezing country and never antifreeze/coolant in the washer bottle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Windshield Washer Fluid — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. washer fluid is a specification, not a part number: a winter-rated fluid is the pick in freezing markets; a dead wash is the pump, nozzles and reservoir proven before parts are bought (the washer pump and reservoir carry their own entries). (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26475,26684,26894,27048,27270,27479,27723,27936,28194,28407,28587,29008,29221,29411,29595,30185,30406,30803,31378,31573,34157]);
+], [26475,26684,26894,27048,27270,27479,27723,27936,28194,28407,28587,29008,29221,29411,29595,30185,30406,30803,31378,31573,34157,34548]);
 RPF_REGISTER("g|2208", [
 {
 partId: 'car-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

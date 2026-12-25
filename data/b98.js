@@ -1273,5 +1273,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: no Ford brake-fluid specification line was verified first-hand in this build, so no DOT grade is printed as settled for this vehicle - the reservoir cap and owner manual on the actual vehicle are the referees. House rule (De, 2026-12-20): DOT 4 is the preferred pick on cars that call for DOT 3 - one way only; never put DOT 3 in a system that specifies DOT 4. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Brake Fluid — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Brake Fluid - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Brake Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. this truck specifies DOT 3 brake fluid. Redemption’s preferred pick on a DOT 3 vehicle is DOT 4 (one-way rule: DOT 4 may replace DOT 3, DOT 3 never goes where DOT 4 is specified) - fresh sealed fluid only, and dark fluid is a flush-and-inspect finding, not just a top-up. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26680,26890,27044,27266,27475,27719,27932,28403,29752,30181,30402,31569]);
+], [26680,26890,27044,27266,27475,27719,27932,28403,29752,30181,30402,31569,34545]);
