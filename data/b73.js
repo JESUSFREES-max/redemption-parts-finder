@@ -1602,5 +1602,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2106-2109). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the glove box door splits by dash form and colour; a door that drops is its latch and damper proven before the door is bought. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Glove Box Door / Assembly — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the glove box door splits by dash form and colour; a door that drops is its latch and damper proven before the door is bought. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31769,32009,32121,32223,32325,32424,32529,32631,32733,32835,32934,33040,33142,33251,33359,34092,34495]);
+], [31769,32009,32121,32223,32325,32424,32529,32631,32733,32835,32934,33040,33142,33251,33359,34092,34495,34791]);
