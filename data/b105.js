@@ -1042,8 +1042,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the intermediate shaft links the column to the steering gear and its U-joints are a known play source on this generation; steering play is the shaft joints, the gear adjustment and the track bar proven in that order before a shaft is ordered. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Intermediate Steering Shaft - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the intermediate shaft links the column to the rack and its U-joints are a known play source on this generation; steering play is the shaft joints, the tie rods and the rack proven in that order before a shaft is ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31640,31989,32095,32197,32299,32401,32503,32605,32707,32809,32911]);
+], [31640,31989,32095,32197,32299,32401,32503,32605,32707,32809,32911,33015]);
 RPF_REGISTER("g|2127", [
 {
 partId: 'rear-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1164,8 +1174,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear is a steel step bumper with a plastic step pad rather than a bumper cover on this truck; the pad, the bumper brackets and the steel bumper are separate pieces and are identified before ordering. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Rear Bumper Cover - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear bumper cover splits by LS vs Z34 trim form; cover work counts the reinforcement, brackets and fasteners with it. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31661,31898,32006,32114,32216,32318,32420,32522,32624,32726,32828,32930]);
+], [31661,31898,32006,32114,32216,32318,32420,32522,32624,32726,32828,32930,33033]);
 RPF_REGISTER("g|2137", [
 {
 partId: 'door-check', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1276,5 +1296,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the door check controls the door\'s open positions; a door that swings free or pops loudly is the check and its mounting proven before the check is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Door Check Strap - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door checks split by side; a door that swings free or pops is the check strap proven before it is blamed - the coupe doors are long and catch the wind. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31671,32017,32125,32227,32329,32431,32533,32635,32737,32839,32942]);
+], [31671,32017,32125,32227,32329,32431,32533,32635,32737,32839,32942,33044]);

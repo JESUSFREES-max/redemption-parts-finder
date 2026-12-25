@@ -776,5 +776,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the 7.3L runs two oil systems - the crank-driven low-pressure pump feeding the bearings and the HPOP (high-pressure oil pump) feeding the injectors; low power / no-start complaints are the HPOP pressure (ICP/IPR) proven before either pump is condemned. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Oil Pump - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the oil pump is driven off the crank at the front of the block; low oil pressure is the pressure, the pickup screen and bearing wear proven before the pump is condemned. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31651,31888,32000,32089,32191,32295,32397,32497,32599,32701,32803,32905]);
+], [31651,31888,32000,32089,32191,32295,32397,32497,32599,32701,32803,32905,33010]);

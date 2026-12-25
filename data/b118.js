@@ -781,5 +781,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Trunk Lid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the trunk lid is the sedan/coupe closing panel on this car and is matched to that form, with or without spoiler and lamp forms; hinges, torsion bars/struts and the seal are counted with it. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Trunk Lid - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Trunk Lid - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Trunk Lid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Trunk Lid - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the trunk lid splits by spoiler vs no-spoiler form; lid work counts the hinges, torsion bars / struts, latch and seal with it. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32535,32637,32841]);
+], [32535,32637,32841,33046]);

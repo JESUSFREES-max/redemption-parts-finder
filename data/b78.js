@@ -579,8 +579,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the form splits by transmission - ZF 6-speed manual trucks take a flywheel (dual-mass on this generation), 4R100 automatic trucks take a flexplate; the part is matched to the transmission fitted, and starter ring-gear damage is checked before either is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Flywheel / Flexplate - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
+oemBrand: 'GM (OEM)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'GM (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> this car is automatic-only in this entry - the engine drives through a flexplate, not a flywheel; flexplate damage is the ring gear teeth and cracks at the crank flange proven with the transmission out. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31648,31997,32305,32407,32510,32612,32714,32816,32918]);
+], [31648,31997,32305,32407,32510,32612,32714,32816,32918,33021]);
 RPF_REGISTER("g|2192", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

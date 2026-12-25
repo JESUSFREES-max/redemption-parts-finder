@@ -1025,5 +1025,15 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this car rides on coil springs front and rear (front struts, rear torsion beam with coils) - no leaf springs are fitted anywhere on it. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
+title: 'Leaf Spring - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (NOT EQUIPPED)',
+oemBrand: 'GM (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this W-body car rides on coil springs at all four corners (MacPherson struts front, strut/coil rear) - no leaf spring is fitted in any position. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32293,32395,32505,32607,32709,32811]);
+], [32293,32395,32505,32607,32709,32811,33009]);
