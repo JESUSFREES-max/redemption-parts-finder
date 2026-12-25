@@ -1612,5 +1612,15 @@ rows: [
 { brand: 'Audi (OEM)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this car has disc brakes front and rear with an electromechanical parking brake acting on the rear calipers - there is no service brake drum and no drum-in-hat parking brake on the B8 A4. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Brake Drum — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this car is four-wheel disc - there is no service brake drum; the rear disc lives on the rear-brake entries and the drum-in-hat parking-brake shoes are on the rear-brake-shoes entry. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32360,32462,32566]);
+], [32360,32462,32566,34830]);

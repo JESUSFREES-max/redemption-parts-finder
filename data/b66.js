@@ -1109,5 +1109,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this car has coil springs on struts at all four corners - there are no leaf springs anywhere on it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Leaf Spring — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this car is independent coil-spring suspension at both ends - there are no leaf springs fitted. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32359,32461,32571,32673,32775,32877,33075,33188,33296]);
+], [32359,32461,32571,32673,32775,32877,33075,33188,33296,34835]);

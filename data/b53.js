@@ -943,8 +943,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. washer nozzles split by form and mount (hood vs cowl forms differ); a weak spray is the nozzles, hoses and pump proven in that order. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Windshield Washer Nozzles — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. washer nozzles split by form and mount; a weak spray is the nozzles, hoses and pump proven in that order. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31756,32108,32210,32312,32448,32516,32618,32720,32822,32958,33027,33129,33238,33346,33772,34080,34482,34778]);
+], [31756,32108,32210,32312,32448,32516,32618,32720,32822,32958,33027,33129,33238,33346,33772,34080,34482,34778,34885]);
 RPF_REGISTER("g|2192", [
 {
 partId: 'windshield-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

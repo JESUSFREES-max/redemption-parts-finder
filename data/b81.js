@@ -1359,8 +1359,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. No factory rear-view camera was offered on GMT800 1500 trucks; any camera on a surviving truck is aftermarket - a verified aftermarket listing is owed, no OE number exists to print. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Rear View Camera — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. cameras split by year and trim/display form; a dark or lined picture is the camera, its harness at the trunk hinge and the display proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034]);
+], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837]);
 RPF_REGISTER("g|2186", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

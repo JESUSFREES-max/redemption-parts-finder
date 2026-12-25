@@ -845,8 +845,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'No diesel engine was offered in the US GMT800 Silverado 1500 - all 1500 engines (4.3L V6, 4.8L, 5.3L, 6.0L V8) are gasoline, so no glow plugs exist on this model. The 6.6L Duramax diesel lives in the 2500HD/3500HD. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'glow-plugs', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Glow Plugs — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> every Q50 engine is gasoline - there are no glow plugs on this car; ignition is by spark plugs (see the spark-plugs entry). (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32358,32460,32562,32664,32766,32868,33073,33176,33284,33392,33837]);
+], [32358,32460,32562,32664,32766,32868,33073,33176,33284,33392,33837,34824]);
 RPF_REGISTER("g|2229", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

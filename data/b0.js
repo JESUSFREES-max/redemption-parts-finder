@@ -890,6 +890,10 @@ partId: 'dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'H
 title: 'Engine Oil Dipstick — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
 oemBrand: 'Toyota', oemPart: '15301-37010',
 rows: [
+{ brand: 'Dorman', part: '(each) - PartsGeek 138236-02536456', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D138236-02536456' },
+{ brand: 'Autopart Premium', part: '(each, free ground shipping) - PartsGeek 138236-03471041', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D138236-03471041' },
 { brand: 'Toyota', part: '15301-37010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota', part: '15301-37010', price: '—', where: 'eBay', nolisting: true }
 ],

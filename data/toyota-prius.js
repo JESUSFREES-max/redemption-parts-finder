@@ -250,7 +250,9 @@ url: 'https://www.amazon.com/dp/B009B4A19Q?tag=redemptionm06-20' },
 { brand: 'Standard Motor Products', part: 'V512', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FStandard%2FPCV_Valve%2F2010%2FSIV512.html' },
 { brand: 'Toyota', part: '12204-37010', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/itm/315240577489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
+url: 'https://www.ebay.com/itm/315240577489?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'Aisan', part: '(each, OEM supplier) - PartsGeek W0133-1811308', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3DW0133-1811308' }
 ],
 companion: 'Toyota <b>12204-37010</b>. It screws into the valve-cover ventilation case under the intake manifold — easiest to reach with the manifold off (the EGR-service moment); 20 N·m with thread adhesive. A sticking PCV feeds this engine\'s known oil-use and EGR carbon problems, so it is cheap insurance on a high-mile car. The same valve is sold as <b>Standard Motor Products V512</b>, <b>Beck/Arnley 045-0433</b> and <b>Gates EMH930</b>; GM\'s number for it is <b>19185487</b>.'
 },
@@ -2299,6 +2301,10 @@ partId: 'dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'H
 title: 'Engine Oil Dipstick — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
 oemBrand: 'Toyota', oemPart: '15301-37010',
 rows: [
+{ brand: 'Dorman', part: '(each) - PartsGeek 138236-02536456', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D138236-02536456' },
+{ brand: 'Autopart Premium', part: '(each, free ground shipping) - PartsGeek 138236-03471041', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D138236-03471041' },
 { brand: 'Toyota', part: '15301-37010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota', part: '15301-37010', price: '—', where: 'eBay', nolisting: true }
 ],
@@ -2574,6 +2580,10 @@ partId: 'radiator-cap', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor
 title: 'Radiator Cap (Reserve Tank Cap — No Cap on the Radiator Itself) — 2010–2015 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '16475-51010',
 rows: [
+{ brand: 'Gates', part: '31541 (each) - PartsGeek 138236-07946273', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D138236-07946273' },
+{ brand: 'Motorad', part: 'W0133-4722239 (each) - PartsGeek W0133-4722239', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3DW0133-4722239' },
 { brand: 'Toyota (OEM)', part: '16475-51010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: '16475-51010', price: '—', where: 'eBay', nolisting: true },
 ],
