@@ -871,7 +871,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
 ], [24130,24140,24170]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2158", [
 {
 partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cowl Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1001,9 +1001,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the cowl panel splits by year form; cowl work counts its clips and the wiper linkage access before the panel is ordered, and cowl drains are cleared while it is off. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Cowl Panel - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the cowl panel splits by wiper and washer form; a cracked cowl lets water into the cabin air intake - the seal is counted with it. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118]);
-RPF_REGISTER("g|2189", [
+], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227]);
+RPF_REGISTER("g|2190", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fender / Wheel Arch Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1135,7 +1145,7 @@ rows: [
 companion: '<b>Held honestly:</b> wheel arch moldings split by side and front vs rear; molding work counts its clips, which break on removal. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150]);
-RPF_REGISTER("g|2201", [
+RPF_REGISTER("g|2202", [
 {
 partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Seal - 2017-2022 Honda CR-V (HELD)',

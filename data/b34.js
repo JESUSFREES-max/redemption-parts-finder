@@ -1520,7 +1520,7 @@ rows: [
 companion: '<b>Held honestly:</b> the water pump mounting gasket form differs by engine on this range; it is a single-use seal - replace it whenever the pump is removed, and never reuse a compressed gasket to chase a coolant leak. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26019,26602,26794,27011,27233,27541,27672,27886,28098,28290,28525,28728,29134,29345,29757,29883,30083,30303,30531,30911,31125,31259,31470,31860]);
-RPF_REGISTER("g|2198", [
+RPF_REGISTER("g|2199", [
 {
 partId: 'trunk-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Trunk / Liftgate / Tailgate Weatherstrip - 2017-2022 Honda CR-V (HELD)',

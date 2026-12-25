@@ -704,7 +704,7 @@ rows: [
 companion: '<b>Held honestly:</b> a high-voltage hybrid traction battery pack of the hybrid-car form is NOT fitted in this range; eTorque forms carry a small 48V battery module for the belt starter-generator system only - no number for either was verified in this build, so none is printed. The system fitted to the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26692,29243,29434,29793,30218,30439,30833]);
-RPF_REGISTER("g|2153", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -784,9 +784,19 @@ rows: [
 { brand: 'Kia (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the liftgate splits by manual vs power gate fitment and by glass/camera build; power-gate faults are the struts/actuator, the latch and the hinge wiring proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2014). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Liftgate / Hatch - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the liftgate splits by power vs manual form and by rear-camera/window form fitted; the struts and latch are counted with the job. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31740,32086,32194,32296,32398,32500,32602,32806]);
-RPF_REGISTER("g|2216", [
+], [31740,32086,32194,32296,32398,32500,32602,32806,33222]);
+RPF_REGISTER("g|2217", [
 {
 partId: 'parking-brake-cable', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Parking Brake Cable - 2010-2015 Toyota Prius (HELD)',
@@ -886,5 +896,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> parking brake cables split by section (front, intermediate, rear left/right); a stretched or seized cable is proven at the pedal and at the rear brakes before cables are ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'parking-brake-cable', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Parking Brake Cable - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> parking brake cables split by side and by the rear brake form fitted; a stretched or seized cable is replaced, never adjusted past its travel. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31941,32053,32159,32261,32465,32669,32771,32873,32975,33079]);
+], [31941,32053,32159,32261,32465,32669,32771,32873,32975,33079,33184]);

@@ -1109,7 +1109,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: EGR provision and valve form differ by engine and year on this range, so no equipped/not-equipped call is printed until a primary Honda source for the exact engine is read; where an EGR valve is fitted it is condemned on proven flow and electrical evidence, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26666,26857,27112,27322,27531,27758,27970,28184,28390,28598,28793,29019,29400,29743,29940,30146,30367,30584,30771,30965,31139,31299,31532,31852]);
-RPF_REGISTER("g|2143", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
@@ -1239,9 +1239,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear reinforcement (impact bar) is a crash part - a bent bar is replaced, never straightened for reuse. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Rear Bumper Reinforcement - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear reinforcement bar splits by year form; a bent bar is replaced, never straightened - it is a crash part. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102]);
-RPF_REGISTER("g|2209", [
+], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211]);
+RPF_REGISTER("g|2210", [
 {
 partId: 'cargo-organizer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cargo Organizer / Net - 2017-2022 Honda CR-V (HELD)',

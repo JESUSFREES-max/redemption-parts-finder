@@ -1125,7 +1125,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: the front (4WD) and rear differentials in this range take gear fluid whose grade and any friction-modifier need follow the axle fitted (the electronic locking rear axle has its own guidance); no Ford specification line was verified first-hand in this build, so no grade figure is printed as settled - the owner manual and the axle tag on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26560,26867,27021,27243,27452,27681,27894,28108,28299,28772,29316,30377,31173,31542]);
-RPF_REGISTER("g|2142", [
+RPF_REGISTER("g|2143", [
 {
 partId: 'front-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
@@ -1255,9 +1255,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the reinforcement (impact bar) splits by year form and is a crash part - a bent bar is replaced, never straightened for reuse. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Front Bumper Reinforcement - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the front reinforcement bar splits by year form; a bent bar is replaced, never straightened - it is a crash part. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31728,31965,32073,32181,32283,32385,32487,32589,32691,32793,32895,32997,33100]);
-RPF_REGISTER("g|2187", [
+], [31728,31965,32073,32181,32283,32385,32487,32589,32691,32793,32895,32997,33100,33209]);
+RPF_REGISTER("g|2188", [
 {
 partId: 'body-side-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Body Side Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1389,7 +1399,7 @@ rows: [
 companion: '<b>Held honestly:</b> body side moldings split by side, position and LS vs Z34 trim form; molding work counts its clips and adhesive form with it. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31775,32018,32127,32229,32331,32430,32535,32637,32739,32841,32940,33046,33148]);
-RPF_REGISTER("g|2188", [
+RPF_REGISTER("g|2189", [
 {
 partId: 'window-trim-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Surround / Belt Molding - 2017-2022 Honda CR-V (HELD)',

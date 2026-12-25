@@ -910,7 +910,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: engine oil grade and capacity follow the engine fitted; no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual and the oil filler cap on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26675,26883,27037,27259,27468,27713,27926,28396,29592,29748,29963,30174,30395,30795,31561]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Drain Plug Gasket (general view) - 2016-2021 Honda Civic (HELD)',
@@ -932,7 +932,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drain plug sealing washer on this car is covered in the oil-drain-plug entry - order from that entry. This general view exists so the washer is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29837,30053]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2123", [
 {
 partId: 'steering-shaft', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Intermediate Steering Shaft - 2017-2022 Honda CR-V (HELD)',
@@ -1052,9 +1052,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the intermediate shaft links the column to the rack and its U-joints are a known play source on this generation; steering play is the shaft joints, the tie rods and the rack proven in that order before a shaft is ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Intermediate Steering Shaft - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the intermediate shaft splits by the joint form fitted; a clunk over bumps is the shaft joints, the column and the rack proven in that order. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31706,32055,32161,32263,32365,32467,32569,32671,32773,32875,32977,33081]);
-RPF_REGISTER("g|2141", [
+], [31706,32055,32161,32263,32365,32467,32569,32671,32773,32875,32977,33081,33186]);
+RPF_REGISTER("g|2142", [
 {
 partId: 'rear-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Bumper Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1184,9 +1194,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear bumper cover splits by LS vs Z34 trim form; cover work counts the reinforcement, brackets and fasteners with it. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Rear Bumper Cover - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear cover splits by park-sensor holes and trim form; sensor holes are confirmed on the van before ordering. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31727,31964,32072,32180,32282,32384,32486,32588,32690,32792,32894,32996,33099]);
-RPF_REGISTER("g|2151", [
+], [31727,31964,32072,32180,32282,32384,32486,32588,32690,32792,32894,32996,33099,33208]);
+RPF_REGISTER("g|2152", [
 {
 partId: 'door-check', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Check Strap - 2017-2022 Honda CR-V (HELD)',
@@ -1306,5 +1326,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> door checks split by side; a door that swings free or pops is the check strap proven before it is blamed - the coupe doors are long and catch the wind. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Door Check Strap - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> door checks split by door; a door that swings free or pops is a worn check, replaced as an assembly. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31737,32083,32191,32293,32395,32497,32599,32701,32803,32905,33008,33110]);
+], [31737,32083,32191,32293,32395,32497,32599,32701,32803,32905,33008,33110,33219]);

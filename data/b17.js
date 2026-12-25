@@ -777,7 +777,7 @@ rows: [
 companion: '<b>Held honestly:</b> the alternator on this car is engine-specific in output and mounting across the 2.4L, 1.5L turbo, and hybrid forms (the hybrid charging arrangement differs - confirm by VIN); an alternator is condemned on a tested charging failure - low or no output, failed diode ripple, or bearing noise - after the battery and cable connections are proven good, never on a dead battery alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26165,26316,26824,27093,27334,27544,27770,27982,28152,28359,28617,28864,28958,29369,29687,29912,30113,30333,30738,31331,31500,31819]);
-RPF_REGISTER("g|2185", [
+RPF_REGISTER("g|2186", [
 {
 partId: 'shift-knob', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Shift Knob - 2017-2022 Honda CR-V (HELD)',

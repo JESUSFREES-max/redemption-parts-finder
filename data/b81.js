@@ -1483,7 +1483,7 @@ rows: [
 companion: '<b>Held honestly:</b> the fuel filter on this range is integrated in the in-tank fuel pump module rather than a separate inline canister, so it is serviced with the module, not as a routine standalone filter swap. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [18324,26179,26838,27070,27292,27501,27729,27940,28165,28371,28566,28733,28968,29171,29381,29597,29724,29926,30127,30348,30752,31164,31279,31565,31833]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear View Camera - 2017-2022 Honda CR-V (HELD)',
@@ -1593,9 +1593,19 @@ rows: [
 { brand: 'Hyundai (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the rear camera was fitted only on navigation-equipped trims; a dark or flickering image is the camera, its harness at the trunk hinge and the head unit proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Rear View Camera - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the rear camera splits by the liftgate handle/mounting form and the radio/display form fitted; a black screen is the camera, the liftgate harness flex point and the display proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879]);
-RPF_REGISTER("g|2194", [
+], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190]);
+RPF_REGISTER("g|2195", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Antenna Mast - 2017-2022 Honda CR-V (HELD)',

@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22874,23194]);
-RPF_REGISTER("g|2152", [
+RPF_REGISTER("g|2153", [
 {
 partId: 'grille', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Grille - 2017-2022 Honda CR-V (HELD)',
@@ -925,9 +925,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the grille splits by LS vs Z34 trim and by year styling; grille work counts its clips and fasteners, which break on removal. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Grille - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the grille splits by trim finish form across the years; the grille is matched to the trim on the van before ordering. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111]);
-RPF_REGISTER("g|2161", [
+], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111,33220]);
+RPF_REGISTER("g|2162", [
 {
 partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Regulator - 2017-2022 Honda CR-V (HELD)',
@@ -1059,7 +1069,7 @@ rows: [
 companion: '<b>Held honestly:</b> window regulators split by door and by power vs manual form; a slow or dropped window is the regulator, the motor and the guides proven together before either is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31749,31986,32095,32203,32305,32407,32509,32611,32713,32815,32917,33020,33122]);
-RPF_REGISTER("g|2215", [
+RPF_REGISTER("g|2216", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',
@@ -1119,5 +1129,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rear brake form splits by year/trim on this platform - many cars are rear-disc; where a drum form is fitted, the drum is matched to that form and the shoes, hardware and cylinders are counted with it. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Brake Drum - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Brake Drum - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Brake Drum - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rear brakes on this van split by year and trim - most of the run is rear disc, and drum forms apply only where fitted; the brake form on the van is the referee. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31940,32668,32770,32872,32974,33078]);
+], [31940,32668,32770,32872,32974,33078,33183]);

@@ -989,7 +989,7 @@ rows: [
 companion: '<b>Held honestly:</b> control arms on this car are handed left and right and differ front to rear; an arm is condemned on a worn or torn ball-joint boot with play, cracked or perished bushings with measurable movement, or accident/bend damage - bushing wear alone is judged by pry-bar movement and clunk evidence, not by surface cracking alone; an alignment follows replacement. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26151,26538,26810,27054,27276,27485,27697,27910,28138,28345,28550,28742,28945,29146,29360,30319,30540,30724,30924,31324,31486,31805]);
-RPF_REGISTER("g|2221", [
+RPF_REGISTER("g|2222", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1059,5 +1059,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this W-body car rides on coil springs at all four corners (MacPherson struts front, strut/coil rear) - no leaf spring is fitted in any position. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Leaf Spring - 2011-2020 Dodge Grand Caravan (3.6L V6) (NOT EQUIPPED)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this van has a coil-spring twist-beam rear suspension and front struts - there are no leaf springs anywhere on it. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32359,32461,32571,32673,32775,32877,33075]);
+], [32359,32461,32571,32673,32775,32877,33075,33188]);

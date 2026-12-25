@@ -1311,7 +1311,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26612,29148,29675,29900,30101]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'emblems', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Emblems & Nameplates - 2017-2022 Honda CR-V (HELD)',
@@ -1431,9 +1431,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> emblems split by position and by LS vs Z34 trim script; emblem work is matched to the badge fitted, never by model name alone. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Emblems & Nameplates - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> emblems split by position and trim name fitted; an emblem is matched to the exact badge the van carries. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31743,32089,32197,32299,32401,32503,32605,32707,32809,32911,33014,33116]);
-RPF_REGISTER("g|2225", [
+], [31743,32089,32197,32299,32401,32503,32605,32707,32809,32911,33014,33116,33225]);
+RPF_REGISTER("g|2226", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1473,5 +1483,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> a pickup truck has no trunk lid - cargo rides in the open bed under the tailgate entry; no trunk lid exists for this vehicle in any form. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Trunk Lid - 2011-2020 Dodge Grand Caravan (3.6L V6) (NOT EQUIPPED)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this minivan has a liftgate, not a trunk lid - see the Liftgate / Hatch entry. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32397,32499,32805,33010]);
+], [32397,32499,32805,33010,33221]);

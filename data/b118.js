@@ -751,7 +751,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 front blade sizes or numbers, so neither is printed rather than carried from the G30 or a size aggregator — the same hold as the 2025 layer\'s wiper-blades entry, which this scope splits out for the front pair. Match the blades coming off the car (length per side and connector type) or confirm by VIN; the two sides are not assumed to be the same length. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22835,23003,23036,23044]);
-RPF_REGISTER("g|2229", [
+RPF_REGISTER("g|2230", [
 {
 partId: 'trunk-lid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Trunk Lid - 2009-2016 Audi A4 (2.0T) (HELD)',

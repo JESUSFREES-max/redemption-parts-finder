@@ -966,7 +966,7 @@ rows: [
 companion: '<b>Held honestly:</b> front brake pads ARE fitted on every form in this range; no pad number was verified in this build, so none is printed - pad form follows the caliper fitted, and pads are condemned on proven thickness or uneven-wear evidence at that axle. This car calls for DOT 3 brake fluid; DOT 4 is the preferred pick (never the reverse). (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26797,27082,27304,27513,27741,27952,28122,29660,29885,30086,30306,30711,31473,31692]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -988,7 +988,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: the rear differential lock and traction control on this range work through the standard differential and the brake system - there is no separate electronic limited-slip unit with its own fluid fitted on this range, so there is no e-LSD fluid to buy. Confirm by VIN before ordering.'
 }
 ], [31179,31366]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1010,7 +1010,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is a conventional truck with a transfer case on 4WD forms - there is no separate reduction-gear / e-motor sump fitted on this range, so there is no reduction gear fluid to buy; transfer case fluid is listed under its own entry. Confirm by VIN before ordering.'
 }
 ], [31185,31376]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2136", [
 {
 partId: 'wheel-center-cap', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Wheel Center Cap - 2017-2022 Honda CR-V (HELD)',
@@ -1140,5 +1140,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> center caps split by wheel form (steel vs alloy, by wheel design); a cap is matched to the wheel fitted, never by diameter alone. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Wheel Center Cap - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> center caps split by the wheel form fitted (steel vs alloy and wheel size); the cap is matched to the wheel on the van, never by diameter alone. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31721,31958,32105,32175,32277,32378,32480,32583,32685,32787,32889,32991,33094]);
+], [31721,31958,32105,32175,32277,32378,32480,32583,32685,32787,32889,32991,33094,33203]);

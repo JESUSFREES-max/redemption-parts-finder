@@ -877,7 +877,7 @@ rows: [
 companion: '<b>Held honestly:</b> the AWD transfer case and rear differential have drain and fill plugs, but none of their numbers or threads were verified for the TX in a primary Lexus source in this build, so nothing prints and no magnetic plug is matched yet. Confirm by VIN before ordering.'
 }
 ], [27640,28494]);
-RPF_REGISTER("g|2104", [
+RPF_REGISTER("g|2105", [
 {
 partId: 'oil-gallery-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
 title: 'Oil Gallery Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
@@ -1037,9 +1037,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the oil gallery plugs and passages on the 3100 block seal with plugs and O-rings rather than a flat gallery gasket set on most forms; a gallery leak is the plug seals proven before parts are ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Oil Gallery Gasket - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> gallery sealing on this engine splits by the oil filter/cooler housing form fitted (the 2011-2013 housing differs from the 2014+ housing); the housing seals are counted with the cooler job, never guessed. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31017,31089,31221,31639,32016,32100,32156,32258,32362,32464,32564,32666,32768,32870,32972,33077]);
-RPF_REGISTER("g|2204", [
+], [31017,31089,31221,31639,32016,32100,32156,32258,32362,32464,32564,32666,32768,32870,32972,33077,33178]);
+RPF_REGISTER("g|2205", [
 {
 partId: 'seat-covers', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Seat Covers - 2017-2022 Honda CR-V (HELD)',

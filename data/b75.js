@@ -1524,7 +1524,7 @@ rows: [
 companion: '<b>Held honestly:</b> tires ARE fitted on every form in this range; no tire size was verified first-hand in this build, so no size is printed as settled - size, load and speed ratings follow the tire label on the driver door jamb for the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26696,26939,27156,27374,27584,27802,28028,28240,28448,28658,29570,30231,30452,30845,31031,31154,31618]);
-RPF_REGISTER("g|2154", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'rocker-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rocker Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1656,5 +1656,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> rocker panels split by side and are structural on this unibody coupe; rocker rust is cut out and welded, never covered - the panel is matched by side before it is ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rocker-panel', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Rocker Panel - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> rocker panels split by side; rust here is structural - the panel form and the repair extent are confirmed before ordering. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31742,31979,32088,32196,32298,32400,32502,32604,32706,32808,32910,33013,33115]);
+], [31742,31979,32088,32196,32298,32400,32502,32604,32706,32808,32910,33013,33115,33224]);

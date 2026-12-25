@@ -1118,7 +1118,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front lower control arms on this car are handed left and right; an arm is condemned on ball-joint play at its outer end, cracked/perished bushings with pry-bar movement, or bend damage - the fitted side and the failure evidence are stated before ordering, and an alignment follows replacement. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26617,26818,27062,27284,27493,27705,27918,28146,28353,28558,28750,28952,29153,29514,29681,29906,30107,30327,30548,30732,30932,31128,31328,31494,31813]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',

@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry: the headline specifications of each engine on this range (2.4L 2017-2019 LX, 1.5L turbo, 2.0L hybrid system) are read from the Honda owner\'s manual Specifications section for the exact engine fitted - no specification figure is printed on this entry until that manual page for the engine fitted is the one being read, because figures differ by engine and a figure for the wrong engine is worse than none. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26676,26884,27038,27260,27469,27714,27927,28397,28580,28798,29001,29405,29593,29964,30175,30396,30796,31184,31374,31562,31912]);
-RPF_REGISTER("g|2128", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'ac-expansion-valve', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'A/C Expansion Valve / Orifice Tube - 2017-2022 Honda CR-V (HELD)',
@@ -1216,9 +1216,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this system meters refrigerant with a fixed orifice tube form on most years - the tube is cheap and is replaced whenever the system is opened; the exact metering form fitted is the referee. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'A/C Expansion Valve / Orifice Tube - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the metering device splits by front and rear units on rear-A/C vans; the valve form fitted is verified before ordering, and the receiver/drier is counted with the job. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31713,32062,32174,32276,32377,32479,32582,32684,32786,32888,32990,33093]);
-RPF_REGISTER("g|2205", [
+], [31713,32062,32174,32276,32377,32479,32582,32684,32786,32888,32990,33093,33202]);
+RPF_REGISTER("g|2206", [
 {
 partId: 'sunshade', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Sunshade - 2017-2022 Honda CR-V (HELD)',

@@ -1108,7 +1108,7 @@ rows: [
 companion: '<b>Held honestly:</b> the belt tensioner form differs by engine fitted (automatic spring/hydraulic tensioner on the accessory drive); it is condemned on proven weak tension, bearing noise or pulley wobble evidence, never on belt age alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25867,26237,26481,26706,26901,27118,27345,27555,27781,27991,28201,28631,28810,29025,29418,29771,29977,30192,30413,30810,31042,31383,31580,31893]);
-RPF_REGISTER("g|2110", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: this range is gasoline-only with no hybrid system fitted in the US range catalogued here - there is no hybrid traction battery pack fitted on this range to buy; the 12V battery is listed under its own car-battery entry. Confirm by VIN before ordering.'
 }
 ], [31115,31393]);
-RPF_REGISTER("g|2223", [
+RPF_REGISTER("g|2224", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1152,7 +1152,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32363,32567]);
-RPF_REGISTER("g|2230", [
+RPF_REGISTER("g|2231", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',

@@ -62,6 +62,8 @@ partId: 'cabin-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius', m
 title: 'Cabin Air Filter — 2010–2014 Toyota Prius (1.8L Hybrid)',
 oemBrand: 'Toyota (OEM)', oemPart: '87139-30040',
 rows: [
+{ brand: 'EPAuto', part: 'CP285 (CF10285)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B014TYRQUY?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: '87139-30040', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/356299641621?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'FRAM', part: 'CF10285', price: 'See today\'s price', where: 'eBay',
@@ -71,7 +73,7 @@ url: 'https://www.amazon.com/dp/B001CEG90I?tag=redemptionm06-20' },
 { brand: 'WIX', part: '24483', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/168044034239?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' }
 ],
-companion: 'The filter sits behind the glove box and swaps out in minutes with no tools.'
+companion: 'The filter sits behind the glove box and swaps out in minutes with no tools. <b>EPAuto CP285</b> is the verified value row for this element (crosses FRAM CF10285 / Toyota 87139-30040 family) - the FRAM CF10285 Amazon listing currently shows no featured offers, so the EPAuto row leads on Amazon.'
 },
 {
 partId: 'car-battery-12v', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,

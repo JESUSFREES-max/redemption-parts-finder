@@ -684,7 +684,7 @@ rows: [
 companion: 'Live wiper-blades entry already covers front+rear together for 2026; this front-specific scope records the same verified facts: <b>Rainsense automatic front wipers and a heated wiper park / Windshield Wiper Deicer</b>, with the manual deferring type/length to the dealer — sizes HELD, measure the blades coming off. Job label <b>pair</b>. <b>Trap:</b> aggregator lengths for this new model are not printed as fact. Grey rows.'
 }
 ], [22072,22233,22351]);
-RPF_REGISTER("g|2164", [
+RPF_REGISTER("g|2165", [
 {
 partId: 'side-mirror-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Side Mirror Glass - 2017-2022 Honda CR-V (HELD)',
@@ -816,7 +816,7 @@ rows: [
 companion: '<b>Held honestly:</b> mirror glass splits by side and by heated vs plain form; a glass is matched to the mirror fitted, never by outline alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125]);
-RPF_REGISTER("g|2207", [
+RPF_REGISTER("g|2208", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Portable Jump Starter - 2017-2022 Honda CR-V (HELD)',

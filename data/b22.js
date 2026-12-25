@@ -1043,7 +1043,7 @@ rows: [
 companion: '<b>Held honestly:</b> the half shaft / drive axle arrangement on this car differs by side, engine/transmission form and FWD/AWD driveline - including the intermediate shaft arrangement where fitted; length, splines and support bearing form must match the vehicle fitted before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26202,26451,26551,26861,27015,27237,27446,27676,27890,28102,28293,28529,28766,28981,29174,29310,29475,30371,30588,30775,30969,31171,31286,31536,31856]);
-RPF_REGISTER("g|2150", [
+RPF_REGISTER("g|2151", [
 {
 partId: 'door-hinge', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Hinge - 2017-2022 Honda CR-V (HELD)',
@@ -1173,9 +1173,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the long coupe doors are heavy - hinges split by side and upper vs lower; a sagging door is the hinge pins/bushings and the hinges proven before the door is adjusted. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Door Hinge - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> front door hinges split by side and upper/lower; the sliding doors run on rollers and tracks instead of hinges - a sagging front door is the hinge pins and bushings counted first. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31736,31973,32082,32190,32292,32394,32496,32598,32700,32802,32904,33007,33109]);
-RPF_REGISTER("g|2158", [
+], [31736,31973,32082,32190,32292,32394,32496,32598,32700,32802,32904,33007,33109,33218]);
+RPF_REGISTER("g|2159", [
 {
 partId: 'rear-window-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Window Glass (Backlite) - 2017-2022 Honda CR-V (HELD)',
@@ -1295,5 +1305,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the backlite is a bonded glass part matched to the coupe roof form and defroster form; glass work counts the molding/seal and the defroster connectors with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Rear Window Glass (Backlite) - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> the liftgate glass splits by defroster and wiper form fitted; glass work counts the seal and the defroster connections with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31746,32092,32200,32302,32404,32506,32608,32710,32812,32914,33017,33119]);
+], [31746,32092,32200,32302,32404,32506,32608,32710,32812,32914,33017,33119,33228]);

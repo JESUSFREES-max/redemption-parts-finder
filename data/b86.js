@@ -962,7 +962,7 @@ rows: [
 companion: '<b>Held honestly:</b> A/C line O-rings ARE fitted at the refrigerant line joints in this range (sizes follow the joint fitted); no O-ring number / size set was verified in this build, so none is printed - O-rings are renewed whenever a joint is opened, lubricated with the correct refrigerant oil, and a leak is proven by electronic / dye evidence at the joint. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26509,31030,31302]);
-RPF_REGISTER("g|2105", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -994,7 +994,7 @@ rows: [
 companion: '<b>Not equipped:</b> NOT EQUIPPED: every engine in this range is timing-CHAIN driven - there is no timing belt fitted on this range to buy; the chain and its kit are listed under their own timing-chain entries. Confirm by VIN before ordering.'
 }
 ], [31086,31208,31405]);
-RPF_REGISTER("g|2214", [
+RPF_REGISTER("g|2215", [
 // Batch1933 entries - 2017-2022 Honda CR-V ONLY. CURRENT CAR continuation build. Grey only unless noted.
 
 {

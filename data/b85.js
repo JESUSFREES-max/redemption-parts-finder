@@ -1361,7 +1361,7 @@ rows: [
 companion: '<b>Held honestly:</b> ignition control on both engines in this range is handled by the ECM driving coil-on-plug coils (a separate module, where the catalog splits one out, follows the engine fitted); no module number was verified in this build, so none is printed - a module is condemned on proven coil-driver / signal evidence after coils, wiring and grounds are ruled out, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26661,26835,27104,27385,27602,27821,28000,28163,28368,29379,30749,30945,31136]);
-RPF_REGISTER("g|2134", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'exhaust-hanger', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Exhaust Hanger / Insulator - 2017-2022 Honda CR-V (HELD)',
@@ -1491,5 +1491,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> exhaust hangers split by position along the system; a sagging or droning exhaust is the hangers and insulators proven position by position before parts are ordered. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Exhaust Hanger / Insulator - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> hangers split by position along the system; a torn insulator lets the exhaust knock - replace the failed insulator, and count the whole set when several are cracked. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31720,31957,32102,32167,32269,32370,32472,32575,32677,32779,32881,32983,33086]);
+], [31720,31957,32102,32167,32269,32370,32472,32575,32677,32779,32881,32983,33086,33192]);

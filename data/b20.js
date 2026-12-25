@@ -920,7 +920,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuel specification for this range is unleaded gasoline - regular 87 octane is the specified grade for the gasoline and hybrid forms catalogued here; use the grade on the fuel-filler label on the vehicle fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26620,26836,27068,27290,27727,27938,28369,28564,28815,29596,29722,29924,30125,30346,30750,31831]);
-RPF_REGISTER("g|2133", [
+RPF_REGISTER("g|2134", [
 {
 partId: 'wiper-arm', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Wiper Arm - 2017-2022 Honda CR-V (HELD)',
@@ -1050,5 +1050,15 @@ rows: [
 { brand: 'GM (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> wiper arms split by driver vs passenger side; a chattering or lifting blade is the arm spring and the blade proven together before the arm is blamed. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Wiper Arm - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> wiper arms split by front driver/passenger and the rear liftgate arm; a chattering blade on a bent arm is the arm, not another blade. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31719,31956,32104,32172,32274,32375,32477,32580,32682,32784,32886,32988,33091]);
+], [31719,31956,32104,32172,32274,32375,32477,32580,32682,32784,32886,32988,33091,33200]);

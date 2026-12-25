@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> a battery charger / maintainer is a shop tool used on this truck, not a fitted part of it; no charger is catalogued as a vehicle part here - charger choice follows the 12V battery fitted, and the battery entry for this range is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26695,26929,27146,27373,27583,27801,28027,28230,28438,28657,28855,29059,29246,29437,29561,29796,30004,30221,30442,30639,30836,31023,31396,31608]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

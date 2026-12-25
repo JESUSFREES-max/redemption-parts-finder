@@ -1072,7 +1072,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a consumable specification entry, not a single buyable part: washer fluid is a generic consumable and no Ford part number applies; use a fluid rated for the temperatures the vehicle will see and never plain water in freezing weather. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26475,26684,26894,27048,27270,27479,27723,27936,28194,28407,28587,29008,29221,29411,29595,30185,30406,30803,31378,31573]);
-RPF_REGISTER("g|2213", [
+RPF_REGISTER("g|2214", [
 {
 partId: 'car-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Car Cover - 2017-2022 Honda CR-V (HELD)',

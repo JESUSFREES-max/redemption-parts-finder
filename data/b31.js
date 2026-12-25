@@ -984,7 +984,7 @@ rows: [
 companion: '<b>Held honestly:</b> the downstream oxygen sensor on this car monitors catalyst efficiency behind the catalytic converter and is not interchangeable with the upstream air/fuel ratio sensor; it is condemned on proven signal evidence (live data compared with the upstream sensor, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26194,26445,26853,27108,27318,27527,27754,27966,28180,28386,28594,28789,29015,29207,29396,29538,29739,29936,30142,30363,30767,30959,31278,31528,31848]);
-RPF_REGISTER("g|2220", [
+RPF_REGISTER("g|2221", [
 {
 partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Glow Plugs - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1056,9 +1056,19 @@ rows: [
 { brand: 'GM (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> the 3.1L 3100 is a gasoline engine - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'glow-plugs', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
+title: 'Glow Plugs - 2011-2020 Dodge Grand Caravan (3.6L V6) (NOT EQUIPPED)',
+oemBrand: 'Mopar (OEM)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Mopar (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Verified negative:</b> this gasoline V6 uses spark plugs, not glow plugs - glow plugs are a diesel part and no diesel was offered in this van. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32358,32460,32562,32664,32766,32868,33073]);
-RPF_REGISTER("g|2232", [
+], [32358,32460,32562,32664,32766,32868,33073,33176]);
+RPF_REGISTER("g|2233", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear View Camera - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',
