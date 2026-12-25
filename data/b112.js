@@ -932,8 +932,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. parking sensors split by position (front vs rear bumpers) and colour form; a system fault is the single failed sensor identified by scan, not the set replaced at random. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Park Assist Sensor — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. sensors split by position (corner vs centre) and bumper form, and are colour-matched on painted forms; a sensor fault is the sensor and its bumper harness proven before replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31711,31948,32060,32166,32268,32369,32471,32574,32676,32778,32880,33191,34838]);
+], [31711,31948,32060,32166,32268,32369,32471,32574,32676,32778,32880,33191,34838,34944]);
 RPF_REGISTER("g|2221", [
 {
 partId: 'hood-support-strut', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
@@ -1026,8 +1036,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Verified negative:</b> this is a front-wheel-drive transaxle car - drive goes through the CV half-shafts (their own entries); there is no longitudinal prop shaft. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'driveshaft', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Driveshaft / Prop Shaft — 2017–2022 Hyundai Ioniq Hybrid (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this is a front-wheel-drive transaxle car - there is no longitudinal driveshaft or prop shaft; drive reaches the front wheels through the half-shafts (see the half-shaft-drive-axle entry). (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33088,33194,33302]);
+], [33088,33194,33302,34947]);
 RPF_REGISTER("g|2269", [
 {
 partId: 'strut-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

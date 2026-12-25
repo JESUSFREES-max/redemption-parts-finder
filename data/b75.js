@@ -1757,5 +1757,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rocker panels split by side; a rocker is judged by the metal around it - the repair section is matched to the car fitted. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rocker-panel', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Rocker Panel — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rocker panels split by side; a rocker is matched by side - rust or crush at the rocker is structural evidence judged with the pinch weld behind it. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31742,31979,32088,32196,32298,32400,32502,32604,32706,32808,32910,33013,33115,33224,33332,33758,34067,34468,34764,34871]);
+], [31742,31979,32088,32196,32298,32400,32502,32604,32706,32808,32910,33013,33115,33224,33332,33758,34067,34468,34764,34871,34975]);

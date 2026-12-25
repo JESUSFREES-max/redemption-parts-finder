@@ -1194,8 +1194,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. seat tracks split by side, seat form and manual vs power form; a seat that rocks or will not slide is the track, its mounts and floor proven together before a track is bought. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Seat Track / Adjuster — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. seat tracks split by seat (driver vs passenger) and by manual vs power form; a track is matched by seat and form fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31759,32111,32213,32315,32414,32519,32621,32723,32825,32924,33030,33132,33241,33349,34082,34485,34781,34888]);
+], [31759,32111,32213,32315,32414,32519,32621,32723,32825,32924,33030,33132,33241,33349,34082,34485,34781,34888,34992]);
 RPF_REGISTER("g|2168", [
 {
 partId: 'center-console', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1397,5 +1407,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. consoles split by trim form and by dual-display content; a console part is matched by the trim fitted. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Center Console — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. consoles split by trim form and content; a console piece is matched by the trim code fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31764,32004,32116,32218,32320,32419,32524,32626,32728,32830,32929,33035,33137,33246,33354,33780,34087,34490,34786,34893]);
+], [31764,32004,32116,32218,32320,32419,32524,32626,32728,32830,32929,33035,33137,33246,33354,33780,34087,34490,34786,34893,34997]);

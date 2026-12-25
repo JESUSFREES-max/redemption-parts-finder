@@ -2510,7 +2510,7 @@ oemBrand: 'Toyota (OEM)', oemPart: '16031-37010',
 rows: [
 { brand: 'Toyota (OEM)', part: '16031-37010', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'AISIN', part: 'THT-017 (thermostat with housing, each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FAISIN%2FThermostat%2F2012%2FBase%2F4_Cyl_1-dot-8L%2FASCTHT017.html' }, { brand: 'Toyota (OEM)', part: '16031-37010', price: '—', where: 'eBay', nolisting: true },
-],
+ { brand: 'AISIN', part: 'THT-017 (thermostat with housing, each) - PartsGeek 123336-03364412', price: 'See today\'s price', where: 'PartsGeek', url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D123336-03364412' }, { brand: 'MotoRad', part: '700-180 (thermostat with housing, each) - PartsGeek 123336-02927773', price: 'See today\'s price', where: 'PartsGeek', url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D123336-02927773' }, ],
 companion: 'Toyota does not sell a bare thermostat cartridge for this car in the EPC — it is the <b>water inlet sub-assembly with thermostat, 16031-37010</b>, quantity <b>1</b>, read on the PartSouq Radiator & Water Outlet diagram and confirmed on Toyota and Lexus dealer pages. Opening temperature is about <b>82°C</b>. Fit a new water inlet housing gasket (see thermostat-o-ring entry) whenever it is opened. Sources: PartSouq ZVW30 diagram 1603, autoparts.toyota.com, parts.lexus.com.',
 },
 {
@@ -2996,7 +2996,7 @@ oemBrand: 'Toyota (OEM)', oemPart: '42607-33011',
 rows: [
 { brand: 'Toyota (OEM)', part: '42607-33011', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Denso', part: '550-0103 (each; 4 for a full set)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Ftpms-sensor%2Fdenso%2Fnp5500103' }, { brand: 'Toyota (OEM)', part: '42607-33011', price: '—', where: 'eBay', nolisting: true },
-],
+ { brand: 'Denso', part: '550-0103 (each; 4 for a full set) - PartsGeek 123336-07245340', price: 'See today\'s price', where: 'PartsGeek', url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D123336-07245340' }, ],
 companion: 'Tire pressure monitor valve sub-assembly <b>42607-33011</b>, <b>4 per car (1 per road wheel)</b>, in the Toyota EPC disc wheel diagram read first-hand (2012 ZVW30, diagram 41-03); the valve fitting kit in the same diagram is <b>04423-33030</b>. The compact spare is <b>not</b> fitted with a TPMS valve (owner’s manual). Sensor IDs must be registered/relearned to the car after replacement — a new sensor alone does not clear the warning light. Aftermarket listings name the same sensor family as PMV-107J / 42607-33021; the number headlined here is the one in the Toyota diagram read. Source: Toyota EPC mirror (ToyoDIY), ZVW30.'
 },
 {
@@ -3508,7 +3508,7 @@ oemBrand: 'Toyota (OEM)', oemPart: '90919-02258',
 rows: [
 { brand: 'Toyota (OEM)', part: '90919-02258', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'DENSO', part: '673-1310 (each — buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FDenso%2FIgnition_Coil%2F2012%2FBase%2F4_Cyl_1-dot-8L%2FNP6731310.html' }, { brand: 'Delphi', part: 'GN10341 (set of 4)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FDelphi%2FIgnition_Coil%2F2012%2FSET-DELGN10341-4.html' }, { brand: 'Delphi', part: 'GN10341 (each; job takes 4)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FDelphi%2FIgnition_Coil%2F2012%2FDELGN10341.html' }, { brand: 'Toyota (OEM)', part: '90919-02258', price: '—', where: 'eBay', nolisting: true },
-],
+ { brand: 'DENSO', part: '673-1310 (each — buy 4 for the job) - PartsGeek 123336-02379974', price: 'See today\'s price', where: 'PartsGeek', url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D123336-02379974' }, ],
 companion: 'Toyota name: <b>COIL ASSEMBLY, IGNITION (PNC 19500)</b> — one coil-on-plug unit per cylinder, <b>quantity 4 per car</b>, sold each. Number <b>90919-02258</b> verified on the Toyota dealer-channel fitment page read first-hand this run: fits <b>2010–2015 Prius, 2ZR-FXE, ZVW30 US model codes</b>, and <b>replaces 90919-02252</b> — an older car may still carry 02252 coils; 02258 is the current service number for all four positions (all four are the same part). Each coil carries its own integrated igniter (see the ignition-control-module negative entry). Misfire diagnosis: swap the suspect coil to another cylinder and see whether the code follows it before buying. Grey rows.'
 },
 {
