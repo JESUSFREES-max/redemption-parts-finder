@@ -1361,7 +1361,7 @@ var cur = yr.value;
 var make = document.getElementById('selMake').value;
 var model = document.getElementById('selModel').value;
 var yh = '<option value="">Year</option>';
-for (var y = 2027; y >= 1980; y--) {
+for (var y = 2027; y >= 1960; y--) {
 var cov = yearCovered(y, make, model);
 yh += '<option value="' + y + '"' + (cov ? ' class="cov"' : '') + '>' + y + (cov ? ' \u2713' : '') + '</option>';
 }
