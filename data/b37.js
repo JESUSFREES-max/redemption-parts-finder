@@ -785,7 +785,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a disc number or diameter to the 2026 U11, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front disc <b>34116865713</b> at 330 mm (cross-reference level there) — carried only. Discs split by trim and brake option: measure the disc diameter and thickness on the car (minimum thickness is stamped on the disc) and order by VIN. Rotors are replaced in <b>pairs</b>. Grey rows are placeholders only.'
 }
 ], [15878,22995,23023,23177]);
-RPF_REGISTER("g|1802", [
+RPF_REGISTER("g|1801", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Ford Mustang Mach-E (Cell HELD for 2026)',
@@ -857,7 +857,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 fob cell, so none is printed as 2026 verification — the 2026 sources do confirm every 2026 BRZ uses the access key fob with push-button start (press kit and compare sheet, read first-hand this run), so a fob cell exists on every car. This catalog carries <b>CR2032</b> at the <b>2025</b> scope from the live 2022-2024 BRZ manual record (button battery CR2032 or equivalent, positive side facing upward) — that scope is pointed at, not stretched. Match the cell stamped in the fob in hand: the stamp on the cell removed is the final word, and a thinner cell sits loose while a thicker one must never be forced. No reprogramming is needed after a battery change. Grey rows.'
 }
 ], [22496,22536,22576,22623,22663,22709,22783]);
-RPF_REGISTER("g|1814", [
+RPF_REGISTER("g|1813", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -879,7 +879,7 @@ rows: [
 companion: 'Verified for 2026 first-hand this run: the 2026 BRZ Getting Started Guide (Subaru of America, MSA5B2606A) first-service table lists <b>Replace HVAC System A/C filter</b> as a scheduled service item on the 2026 car — the element is a real replacement part on this year, not an if-equipped guess. <b>Number HELD:</b> no source read this run prints the 2026 element number. This catalog headlines <b>Subaru 72880AJ010</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm by VIN or by matching the filter behind the glove box. <b>Warning, carried:</b> the Impreza / Forester / Outback cabin filters (72880FG000 / FL00A / FL000 families) do NOT fit this car. Grey rows.'
 }
 ], [22649,22770]);
-RPF_REGISTER("g|1890", [
+RPF_REGISTER("g|1889", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Audi SQ7 (4M — G12evo Premix G12E0501GRTU — CARRIED From The Live 2020–2024 Layer)',
@@ -911,7 +911,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>G12evo</b> coolant (VW TL 774-L) for every year of this car — Audi TSB 19-19-98 puts model year 2019+ on G12evo and the RS Q8 starts in 2020, so there is no G13 split year here; genuine premix gallon <b>G12E0501GRTU</b> (50/50, ready to use), concentrate G12E100M2. <b>Capacity HELD:</b> no RS Q8 coolant capacity is printed in the live layer, and none is printed here — top up to the reservoir mark. <b>Trap, carried:</b> Zerex G40 is rated TL 774-G (G12++), NOT TL 774-L, so it is not presented as the exact G12evo equivalent. Grey rows.'
 }
 ], [24134,24144,24174]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2088", [
 {
 partId: 'coolant-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Flange Seal - 2016-2021 Honda Civic (HELD)',

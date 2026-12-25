@@ -1021,7 +1021,7 @@ rows: [
 companion: 'Ford 2026 Technical Specifications: front brakes are <b>power anti-lock discs with 12.1 in outer / 6.5 in inner rotors</b> on the 2026 Transit — the dimensions are verified, the rotor part number is HELD (no Ford source read this run prints one). Measure the disc on the actual van (diameter and thickness) and confirm by VIN before ordering; rotors are replaced in <b>pairs</b>, with pads as an axle set. Grey rows, hunts owed.'
 }
 ], [20973,22051,22102,22135,22177,22214,22414,22500,22540,22580,22682,22722]);
-RPF_REGISTER("g|1832", [
+RPF_REGISTER("g|1831", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi Q3 (2026 Grade and Capacity HELD — Sticker Governs)',
@@ -1226,7 +1226,7 @@ rows: [
 companion: '<b>Held honestly:</b> the high-pressure fuel pump is driven off the camshaft through a follower on the direct-injection forms; a worn follower damages both pump and cam, so inspect the follower face and cam lobe whenever the pump is off. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26025,27300,27509,27737,27948,28574,28976,29389,29732,30135,30356,30575,30760,30952,31346,31521,31841]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Magnetic Transmission Drain Plug (CVT) — 2016 Honda CR-V (2.4L K24W9)',
@@ -1267,7 +1267,7 @@ sizeNote: '<b>Plug:</b> Honda 90081-PX4-003, catalogued as BOLT, PLUG (18MM), wa
 companion: 'The CVT drain plug on this car. A magnetic plug here is worthwhile — CVT wear metal is fine and the factory plug is plain — but Redemption will not print a pitch Honda does not publish. Measure the old plug (an M18 thread gauge reading settles it in seconds) and the M18x1.5 magnetic candidates above become a verified fit. Level is set at the check plug; there is no dipstick (see Transmission Dipstick in this catalog).'
 }
 ], [26385,27200,31663]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1299,7 +1299,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26464,29719,31180]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1421,7 +1421,7 @@ rows: [
 companion: '<b>Held honestly:</b> a rear wiper blade IS fitted on this hatchback form; its number was not verified in this build - the blade is condemned on proven streaking or torn rubber evidence, and the rear washer spray is proven with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26719,26916,27133,27811,28010,28645,28843,29233,29425,29586,29992,30207]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2076", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',

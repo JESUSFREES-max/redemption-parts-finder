@@ -190,7 +190,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Buick Pressroom\'s 2026 specifications rate the <b>ECOTEC 1.3L Turbo I-3 at 155 hp @ 5600 rpm and 174 lb-ft @ 1600 rpm</b> (79 x 91 mm), and the genuine <b>2026 manual (p.297)</b> names it <b>1.3L L3 Gas Engine (L3T), VIN code L</b>, plug gap <b>0.65-0.75 mm</b>. Pressroom\'s transmission table fixes the pairings: <b>CVT on FWD cars (1.2L and 1.3L), 9-speed automatic on 1.3L AWD only</b> — so engine alone never picks a transmission fluid, and AWD means the 1.3L/9-speed car. Same RPO code as earlier years does NOT prove part interchange — <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
 ], [20529,20613]);
-RPF_REGISTER("g|1894", [
+RPF_REGISTER("g|1893", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Audi SQ8 (4M, 4.0L V8 TFSI — 4M0133843D Family — CARRIED From The Live 2025 Entry)',

@@ -977,7 +977,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 375 hp, 398 lb-ft, 8-speed automatic, all-wheel drive, 6 cylinders, 2,998 cm3 displacement, tank capacity 83 L</b>; length 5,172 mm, wheelbase 3,105 mm. bmwusa.com All BMW Models page, read first-hand this run lists the <b>2026 X7 xDrive40i, 3.0-liter BMW TwinPower Turbo inline 6-cylinder, xDrive, starting MSRP $87,500</b> — the 2026 car and this powertrain are confirmed by BMW itself. Same output tune as the 2025 LCI car in this catalog, but these figures were read on BMW pages this run, not carried. Grey rows, reference entry.'
 }
 ], [15472,15694,16569,22885]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1107,8 +1107,41 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> ignition control on both engines in this range is handled by the ECM driving coil-on-plug coils (a separate module, where the catalog splits one out, follows the engine fitted); no module number was verified in this build, so none is printed - a module is condemned on proven coil-driver / signal evidence after coils, wiring and grounds are ruled out, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2091: GMT800 Chevrolet Silverado - 2026-12-25 (batches 2090-2093).
+{
+partId: 'ignition-control-module', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Ignition Control Module — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Ignition Control Module - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Ignition Control Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Ignition Control Module - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: on the 4.3L V6 the ignition module lives in/on the distributor; the coil-near-plug V8s have their coil drivers integral to the coils and PCM - there is no separate V8 module to buy. A no-spark is module power, ground and signal proven before the module is condemned. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26661,26835,27104,27385,27602,27821,28000,28163,28368,29379,30749,30945,31136]);
+], [26661,26835,27104,27385,27602,27821,28000,28163,28368,29379,30749,30945,31136,34215]);
+RPF_REGISTER("g|2065", [
+{
+partId: 'spark-plug-wires', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
+title: 'Spark Plug Wire Set - 1998 Toyota Corolla 1.8L (HELD)',
+oemBrand: 'Toyota', oemPart: 'Spark Plug Wire Set - number HELD',
+rows: [
+{ brand: 'Toyota', part: 'Spark Plug Wire Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota', part: 'Spark Plug Wire Set - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> whether this specific car takes a spark plug wire set depends on its ignition arrangement, which was not verified in this build - confirm the arrangement on the engine before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Spark Plug Wire Set — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Spark Plug Wire Set - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Spark Plug Wire Set - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Spark Plug Wire Set - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. wire sets split by engine: short coil wires on the coil-near-plug V8s, a conventional long-lead set on the distributor V6; wires are renewed as a set and routed off the exhaust manifolds - a burned wire is a routing fault fixed with the new set. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [28161,34213]);
 RPF_REGISTER("g|2136", [
 {
 partId: 'exhaust-hanger', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

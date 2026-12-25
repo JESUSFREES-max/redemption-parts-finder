@@ -739,7 +739,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Automatic Transmission Fluid Capacity and Specification section (printed p.236) names <b>Motorcraft MERCON ULV, XT-12-QULV, WSS-M2C949-A</b> and no other fluid — only ULV where ULV is required. Ford Media\'s 2026 Technical Specifications print the gearbox totals: <b>TorqShift-G 10R100 oil capacity 13.2 qt (12.5 L); Heavy-Duty TorqShift 10R140 18.1 qt (17.1 L)</b> — whole-gearbox totals, a drain-and-fill takes less. The transfer case and steering take MERCON LV or HT PSF, different fluids (own entries). Never borrow an F-150 fill figure. Grey rows.'
 }
 ], [19693,19735]);
-RPF_REGISTER("g|1850", [
+RPF_REGISTER("g|1849", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 BMW 5 Series (2026 Spec HELD — See Companion)',
@@ -761,7 +761,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 coolant specification or a canister number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records the split <b>LC-87 blue to Dec 2018 / LC-18 HT-12 green (canister 83192468442) from Jan 2019</b> — F48-era context, carried only; confirm the U11 spec and the colour in your reservoir before any fill, and never mix blue and green coolants. Total system capacity was printed in neither layer. Grey rows.'
 }
 ], [23017,23171]);
-RPF_REGISTER("g|1978", [
+RPF_REGISTER("g|1977", [
 {
 partId: 'drive-belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Drive Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1001,5 +1001,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry is held alongside the belt tensioner entry: the drive-belt tensioner is the same automatic tensioner function on this range, and no second tensioner number is printed until the exact engine\'s drive layout is verified in a primary Honda source. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Drive Belt Tensioner — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the automatic tensioner splits by engine; tensioner condition is proven by arm travel, pulley bearing feel and belt tracking before it is condemned, and it is renewed with the belt where age is even. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26040,26238,26482,26707,26902,27119,27346,27556,27782,27992,28202,28413,28632,28811,29026,29419,29599,30414,30615,30811,30997,31384,31581,31894]);
+], [26040,26238,26482,26707,26902,27119,27346,27556,27782,27992,28202,28413,28632,28811,29026,29419,29599,30414,30615,30811,30997,31384,31581,31894,34236]);

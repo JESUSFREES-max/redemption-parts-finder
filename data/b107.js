@@ -351,7 +351,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a drive shaft / half-shaft number to the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. Layout, verified by the EPA 2025 record in the engine-specs entry: the Long Range RWD car drives the REAR wheels only (single 221 kW ACPM motor); Dual Motor cars add front shafts — a front CV axle order for an RWD car is a part for hardware the car does not have. Shafts mate to the drive units (KAF1 fluid — see the gearbox-fluid entry, verified for 2025 in batch 1257). Confirm by VIN, drivetrain and side. Grey rows are placeholders only.'
 }
 ], [21058,21193,21234,25072]);
-RPF_REGISTER("g|1766", [
+RPF_REGISTER("g|1765", [
 {
 partId: 'tie-rod-end', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Tie Rod Ends — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — EPS Rack, Free Play Verified)',
@@ -453,7 +453,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tie rod end part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> ends are bought by side and VIN, with an alignment budgeted after replacement; the 2025 Owner Manual specifications, read first-hand this run, give the steering check this part is judged against — <b>free play less than 1.2 in. (30 mm)</b> — and excess play is diagnosed across the end, the inner joint and the rack before any one part is sold. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — never borrow a Solterra end on platform similarity. Grey rows are placeholders only.'
 }
 ], [22031,22064,22114,22188,22222,22261,22305,22338,22483,25738]);
-RPF_REGISTER("g|1809", [
+RPF_REGISTER("g|1808", [
 {
 partId: 'lug-nuts', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Genesis Electrified GV70 (Bolts, not nuts; 2026 torque HELD)',
@@ -485,7 +485,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 wheel bolt torque, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer verifies <b>120 Nm (90 ft lbs)</b> for the 8V car — do not assume it carries to 2026; confirm the torque for the actual car. These are bolts, not lug nuts, despite the partId name. Tighten crosswise and re-check with a torque wrench. Grey rows are placeholders only.'
 }
 ], [22527,22861,23198]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1945", [
 {
 partId: 'crankshaft-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Seal (Front) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -767,9 +767,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the mass air flow sensor sits in the intake tract ahead of the turbo on 1.5L forms and meters intake air for fueling; a contaminated element causes lean and drivability faults, and sensor forms differ by engine - match to the engine fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Mass Air Flow (MAF) Sensor — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the MAF sensor splits by engine and year form; a MAF fault is proven by scan-data grams/second against RPM/load and by checking for intake leaks and a dirty sensing element before the sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26023,26622,26842,27074,27296,27505,27733,27944,28169,28375,28570,28972,29196,29385,29533,29728,30352,30566,30756,30949,31060,31342,31517,31837]);
-RPF_REGISTER("g|2001", [
+], [26023,26622,26842,27074,27296,27505,27733,27944,28169,28375,28570,28972,29196,29385,29533,29728,30352,30566,30756,30949,31060,31342,31517,31837,34216]);
+RPF_REGISTER("g|2000", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -811,7 +821,7 @@ rows: [
 companion: 'Positive/negative cable assemblies differ by engine and cab; OE cable numbers not read in a primary source this pass - held. Trap: 5VZ ground and starter cable routing differs from 4-cylinder; corroded ends mimic starter/alternator failure - voltage-drop test before replacing components. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26167,26425,29689,33556]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',

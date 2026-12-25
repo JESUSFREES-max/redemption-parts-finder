@@ -564,7 +564,7 @@ rows: [
 companion: '<b>System verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement covers the <b>Diesel Particulate Filter</b> (p.12 — self-cleaning regeneration, keep-driving and parked-regeneration messages) and the <b>SCR system fed by Diesel Exhaust Fluid</b> (pp.15-18, with the speed-limitation ladder when DEF runs out or goes bad). There is no gasoline-style catalytic converter on this truck — this entry exists so a Duramax owner is not sold one. DPF, SCR catalyst, injector and sensor numbers are not printed in the books read and are HELD by VIN. Grey rows.'
 }
 ], [19661,19834]);
-RPF_REGISTER("g|1793", [
+RPF_REGISTER("g|1792", [
 {
 partId: 'ac-condenser', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'A/C Condenser — 2026 Genesis GV70 (Number HELD)',
@@ -596,7 +596,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a condenser number or dimension for the 2026 N car, whose front fascia and cooling package are redesigned. Numbers HELD by VIN; a standard-car condenser is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
 ], [22391,22438,22478]);
-RPF_REGISTER("g|1800", [
+RPF_REGISTER("g|1799", [
 {
 partId: 'headlight-assembly', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Headlight Assemblies — 2026 Hyundai Ioniq 6 N (Number HELD)',
@@ -628,7 +628,7 @@ rows: [
 companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>GTI S models come standard with performance LED headlights, with Daytime Running Lights (DRLs) and mechanical Adaptive Front-lighting System (AFS) with dynamic cornering lights and integrated static cornering lights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level. Assembly numbers split by side and equipment and are HELD by VIN. <b>Trap:</b> a halogen or HID bulb bought for an LED car fits nothing. Grey rows.'
 }
 ], [22474,22639,22670]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'A/C Refrigerant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -790,7 +790,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. VERIFIED SPEC: this system is charged with R-134a refrigerant only - never R-12 and never a hydrocarbon blend; the exact charge weight is on the underhood A/C label fitted to the truck, and that label is the referee. Refrigerant is recovered and recycled, never vented. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26586,26936,27153,27331,27596,27767,27979,28237,28445,28607,29253,29568,30228,30449,31615,34131]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuel (Spec) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

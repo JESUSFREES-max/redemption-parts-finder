@@ -751,7 +751,7 @@ rows: [
 companion: 'Service <b>verified for 2026, filter number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) requires, under <b>Additional Required Services — Severe Service, every 45,000 mi: change automatic transmission fluid and filter</b> (p.366), and specifies <b>DEXRON ULV automatic transmission fluid</b> (Recommended Fluids, p.368). The 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.61) specifies the same DEXRON ULV for the diesel\'s transmission. Filter number is printed in neither book — held by VIN and transmission. Grey rows.'
 }
 ], [20224,20243]);
-RPF_REGISTER("g|1820", [
+RPF_REGISTER("g|1819", [
 {
 partId: 'water-pump', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 Volvo XC40 B4 / B5 — HELD (No XC40 Primary Number Verified)',
@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a water pump number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering, and plan the coolant and the seals the job disturbs with it. Grey rows are placeholders only.'
 }
 ], [22754,22795]);
-RPF_REGISTER("g|1840", [
+RPF_REGISTER("g|1839", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Audi Q3 (Type and Charge HELD — Sticker Governs)',

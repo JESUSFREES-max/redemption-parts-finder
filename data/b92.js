@@ -899,7 +899,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19705,19747,19915]);
-RPF_REGISTER("g|1951", [
+RPF_REGISTER("g|1950", [
 {
 partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Auxiliary Water Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1091,7 +1091,7 @@ rows: [
 companion: 'Held honestly: no number was verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Note the 2004-2006 Parallel Hybrid Truck (RPO HP2) has an SGCM coolant pump circuit - hybrid-only, under GM SGCM naming; non-hybrid trucks have no auxiliary electric water pump. Confirm by VIN / RPO before ordering. Grey rows - live rows owed behind the best-value gate.'
 }
 ], [25969,26123,28079,28506,28709,28908,29117,29331,29492,29646,30064,30284,30515,30697,30895,31113,31451,31677,34011]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

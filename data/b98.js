@@ -547,7 +547,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: 2026 Expedition specification data read this run lists <b>4-wheel disc brakes with an electric parking brake</b> as standard equipment across the trims — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand (rear pads are held in their own live entry). Actuator, caliper and switch numbers and the service procedure are HELD for Ford service information. Grey rows are placeholders only.'
 }
 ], [20904,20945]);
-RPF_REGISTER("g|1762", [
+RPF_REGISTER("g|1761", [
 {
 partId: 'inverter-water-pump', make: 'Toyota', model: 'Tacoma', motor: 'Hybrid', engine: '2.4L Hybrid', y0: 2026, y1: 2026,
 title: 'Inverter / Power Control Unit Water Pump — 2026 Toyota Tacoma Hybrid i-FORCE MAX (Separate 2.4 qt SLLC Circuit — Number HELD) (CARRIED — Verified for 2026 in Batch 886, Same Generation)',
@@ -569,7 +569,7 @@ rows: [
 companion: 'The power control unit has its own coolant circuit and reservoir under the hood (motor-compartment layout verified in the Solterra manual\'s component list) and an electric pump serving it, but <b>no pump number or 2026 circuit capacity was read in a Subaru primary source this run</b> — HELD. The outgoing car\'s PCU figures are not carried into this new-platform car.'
 }
 ], [22022,22096]);
-RPF_REGISTER("g|1774", [
+RPF_REGISTER("g|1773", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Struts — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -601,7 +601,7 @@ rows: [
 companion: 'Kia Media 2026 K4 Hatchback Specifications (read first-hand this run) and Kia.com sedan material (search-read this run) agree: <b>front suspension is a MacPherson strut design on every 2026 trim</b>, and Kia.com adds that GT-Line cars run a <b>sport-tuned suspension</b> — a GT-Line strut is not assumed identical to a base car strut. Strut numbers HELD by trim/VIN. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22059,22110,22257]);
-RPF_REGISTER("g|1813", [
+RPF_REGISTER("g|1812", [
 {
 partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -855,7 +855,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. on these engines the filter mounts to the oil-pan/bracket form fitted, and its seal is renewed with any bracket/pan work; an oil weep at the filter is the seal and the cooler-line block (where fitted) proven before the pan is blamed. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26000,26375,26632,26751,26973,27190,27412,27629,27848,28060,28315,28483,28691,28890,29094,29293,29628,30045,30264,30678,31432,31653,34182]);
-RPF_REGISTER("g|1989", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'breather-flange-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Breather Flange Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -937,7 +937,7 @@ rows: [
 companion: 'Held: crankcase breathing on these engines routes through the PCV valve (12204-series) and its grommet 90480-18001 in the valve cover - no separate breather flange gasket was identified in a primary Toyota source in this pass. Do not stock a generic breather gasket under this type without an EPC read. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26121,29850,30060,30512,30893,31109,31248,33452]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1989", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Coolant Temp Sensor Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -959,7 +959,7 @@ rows: [
 companion: 'Held: no separate ECT sensor seal/gasket number was readable in the primary Toyota sources retrieved — EPC diagrams in this hunt did not list a standalone sensor seal for Tacoma. Do not invent a 90430- number; verify in EPC electrical/ECT diagram before listing. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26142,33496]);
-RPF_REGISTER("g|2007", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1059,9 +1059,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a clutch kit IS fitted on manual-transmission forms in this range only (automatic forms have no clutch kit); no kit number was verified in this build, so none is printed - a clutch is condemned on proven slip, release or disc-thickness evidence, and the kit is renewed as a set with the release bearing, never as a disc alone. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Clutch Kit — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Clutch Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Clutch Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a clutch kit exists on manual-transmission trucks only (automatics take none); the kit is disc, pressure plate and release bearing counted as one job, the flywheel is inspected/resurfaced with it, and the hydraulic release is proven before the gearbox comes out. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26203,26862,27016,27238,27447,28103,29311,29476,29943,31356]);
-RPF_REGISTER("g|2033", [
+], [26203,26862,27016,27238,27447,28103,29311,29476,29943,31356,34222]);
+RPF_REGISTER("g|2030", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1123,7 +1133,7 @@ rows: [
 companion: '<b>Held honestly:</b> inverter coolant hoses ARE fitted on the 2020-2022 Hybrid forms only in this range; the gasoline forms have no inverter circuit and no such hoses; no hose number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26594,29124,29655,30073,30293,31686]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

@@ -630,7 +630,7 @@ rows: [
 companion: 'Configuration <b>verified for 2026, number and rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) prints <b>two different gas drive-belt routings — 6.6L Engine (Single Generator) and 6.6L Engine (Dual Generator)</b> (Engine Drive Belt Routing, pp.373-374), and the 6.6L Duramax supplement (86595977 C, read first-hand this run) prints <b>single-generator, dual-generator and fan drive belt routings for the L5P diesel</b> (p.65). The manuals print <b>no alternator amp rating or part number</b>, so none is claimed — do not import a rating from a dealer listing or a Sierra page. Held by VIN, engine (L8T gas vs L5P diesel) and single/dual fitment. Grey rows.'
 }
 ], [20198,20235]);
-RPF_REGISTER("g|1842", [
+RPF_REGISTER("g|1841", [
 {
 partId: 'wiper-blades-front', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Audi Q3 (2026 Sizes and Numbers HELD)',
@@ -652,7 +652,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints 2026 front blade sizes or numbers, so neither is headlined rather than copied from a retailer fitment chart. Blades are a <b>pair</b> — the two sides are not assumed the same length. Match the blades coming off the car or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22881,23195]);
-RPF_REGISTER("g|1884", [
+RPF_REGISTER("g|1883", [
 {
 partId: 'oil-filter', make: 'Nissan', model: 'Leaf', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Unit Oil Filter — 2026 Nissan Leaf (Filter Existence And Number HELD For 2026)',
@@ -694,7 +694,7 @@ rows: [
 companion: '<b>Held honestly for 2026.</b> This entry plus the transmission-fluid entry are where the gas set\'s engine-oil slot lives in the EV layers (Batch 1094 treatment): there is no engine on this truck and no engine-oil filter exists for it. Whether the 2026 Silverado EV\'s drive units carry a serviceable oil filter at all is not stated in any primary source read this run — no 2026 owner manual was reachable, and the live Silverado EV layer likewise prints no drive-unit filter (its transmission-fluid entry holds \'any filter\' with the capacities) — so neither the part\'s existence as a service item nor any number is asserted here, and no filter is copied from another GM EV or from an aftermarket cross. If a filter is found on the unit at service time, match the number on the part removed. Grey rows are placeholders only.'
 }
 ], [23649,23719,23815,23875]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2089", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Temperature Sensor Seal - 2016-2021 Honda Civic (HELD)',

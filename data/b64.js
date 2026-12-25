@@ -704,7 +704,7 @@ rows: [
 companion: 'Deferral <b>verified for 2026</b>: the 2026 manual\'s Capacities (p.296) state, for the air conditioning refrigerant type and charge amount, <b>see the refrigerant label under the hood — see your dealer</b>. Neither figure is claimed from siblings or aggregators. This is weighed, licensed recover-and-charge work; seals, oil and the desiccant (own entry, seven-year service) are separate lines. Grey rows are placeholders only.'
 }
 ], [20561,20646]);
-RPF_REGISTER("g|1924", [
+RPF_REGISTER("g|1923", [
 {
 partId: 'ac-refrigerant', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Toyota bZ4X (Electric — Type and Charge HELD, Hood Label Governs)',
@@ -948,7 +948,7 @@ rows: [
 companion: '<b>Held honestly:</b> heater hose connectors and clips ARE fitted on every form in this range in the heater coolant run; no connector number was verified in this build, so none is printed - connector form follows the hose run fitted, and a connector is condemned on proven brittleness or leak evidence at that connector. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26021,26604,26796,27013,27235,27543,27674,27888,28100,28527,28730,28928,29136,29347,29503,29759,30085,30305,30573,31206,31472]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1172,7 +1172,7 @@ rows: [
 companion: '<b>Held honestly:</b> this car uses an upstream air/fuel ratio sensor and a downstream oxygen sensor - they are not interchangeable; a sensor is condemned on proven signal evidence (live data, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26192,26662,26851,27106,27316,27752,27964,28178,28384,28592,28787,29013,29205,29394,29536,30361,30580,30765,30957,31351,31526,31846]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1224,5 +1224,15 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> on this front-wheel-drive car the differential lives inside the transaxle and shares its case - any separate diff drain form is matched to the transaxle actually fitted, and no plug number is printed unverified. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Magnetic Differential Drain Plug — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. an upgrade pick in the house pattern: a magnetic fill/drain plug of the verified thread size for the axle fitted (including the G80 locker axle, which takes no friction modifier) catches wear metal at service; thread is verified against the plug removed. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33196,33304]);
+], [33196,33304,34224]);

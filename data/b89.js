@@ -464,7 +464,7 @@ rows: [
 companion: 'Held honestly: the live 2025 CX-5 entry held the TPMS sensor number and this run verified none for the 2026 car, so none is printed. One sensor per wheel; stems, seals and nuts are serviced with the sensor, and a sensor swap is finished with the car\'s relearn procedure. A light that flashes at start-up before staying on is a system/sensor fault, not low pressure. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17726,17905]);
-RPF_REGISTER("g|1757", [
+RPF_REGISTER("g|1756", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Toyota Tacoma 2.4L Turbo (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -566,7 +566,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
 }
 ], [22010,22056,22094,22138,22181,22256,22300,22327,25759,25779]);
-RPF_REGISTER("g|1938", [
+RPF_REGISTER("g|1937", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

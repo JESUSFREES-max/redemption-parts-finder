@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no shock or strut number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Dampers are trim- and drivetrain-sensitive on a heavy EV; confirm by VIN and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [21069,21240]);
-RPF_REGISTER("g|1855", [
+RPF_REGISTER("g|1854", [
 {
 partId: 'tire', make: 'Porsche', model: 'Macan', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Tires — 2026 Porsche Macan / Macan T (2.0L — 2026 Sizes HELD, See Companion)',

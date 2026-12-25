@@ -370,7 +370,7 @@ rows: [
 companion: 'Torque <b>verified for 2026</b>: the 2026 manual\'s Capacities (p.296) print <b>Wheel Nut Torque 140 Nm / 100 lb ft</b> — road wheels and spare alike, tightened evenly in sequence (uneven torque is a brake-pulsation cause). The book prints no nut part number, thread or seat, so none is headlined — confirm by VIN and the fitted wheel before ordering a set. Grey rows.'
 }
 ], [20556,20641]);
-RPF_REGISTER("g|1913", [
+RPF_REGISTER("g|1912", [
 {
 partId: 'front-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant flange O-ring seals ARE fitted on engines in this range at the coolant flange/outlet joints; no seal number was verified in this build, so none is printed - a disturbed flange seal is renewed, never reused. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26014,26131,26405,26597,26772,27006,27228,27536,27667,27881,28093,28285,28520,28723,28921,29129,29340,29746,30078,30298,30570,31204,31465]);
-RPF_REGISTER("g|2082", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Half Shaft / Drive Axle (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -837,8 +837,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Splits by engine (4.3L V6 vs LS V8) - GM Parts Catalog verification per engine is owed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Oil Pump — 2001–2006 Chevrolet Silverado 2500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. oil pumps split by engine - the gasoline V8 pumps differ from the Duramax pump, and the engine fitted (GAS vs DIESEL in the selector) is the referee; low oil pressure is proven mechanical-gauge first before the pump is condemned. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31717,31954,32066,32155,32257,32361,32463,32563,32665,32767,32869,32971,33076,33177,33285,33393,33394,33981]);
+], [31717,31954,32066,32155,32257,32361,32463,32563,32665,32767,32869,32971,33076,33177,33285,33393,33394,33981,34255]);
 RPF_REGISTER("g|2261", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2006, y1: 2006,

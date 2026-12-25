@@ -791,7 +791,7 @@ rows: [
 companion: '<b>Held honestly:</b> assembly numbers are by drivetrain (FWD/AWD), build and VIN, and none was verified this run — HELD. What IS on record for this car is the fluid (own entry, carried): Toyota Genuine ATF WS, 7.7 qt reference, for the 8-speed automatic. Never substitute the Hybrid MAX 6-speed or the 2.5L Hybrid eCVT unit or their figures. Grey rows.'
 }
 ], [18157,18240,18322]);
-RPF_REGISTER("g|1764", [
+RPF_REGISTER("g|1763", [
 {
 partId: 'ball-joint', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Ball Joints — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',

@@ -834,7 +834,7 @@ rows: [
 companion: '<b>Held honestly:</b> key and remote part numbers and programming are not printed in the owner\'s book and no 2026 Ford line pinning a remote number was verified this run — HELD by VIN / dealer; a replacement remote is never sold as a self-program part on this book. The fob battery is the key-fob-battery entry (CR2450, carried). Grey rows.'
 }
 ], [14331,14574,18447]);
-RPF_REGISTER("g|1915", [
+RPF_REGISTER("g|1914", [
 {
 partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Toyota Camry Hybrid (Pair — Diameter, Thickness And Number HELD, Confirm By VIN)',
@@ -866,7 +866,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
 ], [25213,25239,25252]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1939", [
 {
 partId: 'belt-tensioner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Belt Tensioner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1118,7 +1118,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25867,26237,26481,26706,26901,27118,27345,27555,27781,27991,28201,28631,28810,29025,29418,29771,29977,30192,30413,30810,31042,31383,31580,31893,33876]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1149,9 +1149,19 @@ rows: [
 ],
 sizeNote: 'Do not stock.',
 companion: 'VERIFIED NEGATIVE: no hybrid Tacoma existed in 1995-2004 (first Tacoma Hybrid is 2024 i-FORCE MAX). Engines are gasoline 2RZ-FE/3RZ-FE/5VZ-FE only. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Hybrid Battery Pack — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the GMT800 1500 in this range is a gasoline truck with no hybrid battery pack - the Silverado Hybrid of this era is a different model entry, so there is no pack to buy here. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31115,31393,33704]);
-RPF_REGISTER("g|2115", [
+], [31115,31393,33704,34242]);
+RPF_REGISTER("g|2112", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbocharger - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

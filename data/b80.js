@@ -743,261 +743,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an ICCU part number for the 2026 Ioniq 5. Charging context verified this run is the port/charge-time side only (native NACS, CCS adapter times — Hyundai USA and the catalog\'s 2026 battery-charger entry). The ICCU is a high-voltage charging unit: diagnose charging faults with Hyundai service data, never swap in an EV6/Ioniq 6/GV60 unit on E-GMP similarity, and never guess a number from recall-era coverage of earlier cars. Grey rows are placeholders only.'
 }
 ], [21047,22082]);
-RPF_REGISTER("g|1746", [
-{
-partId: 'ignition-coils', make: 'Acura', model: 'ADX', y0: 2026, y1: 2026,
-title: 'Ignition Coils — 2026 Acura ADX — HELD (No Number Verified in Any Year)',
-oemBrand: 'Acura (OEM)', oemPart: 'Ignition coils (number HELD)',
-rows: [
-{ brand: 'Acura (OEM)', part: 'Ignition coils (number HELD)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Acura (OEM)', part: 'Ignition coils (number HELD)', price: '—', where: 'eBay', nolisting: true }
-],
-companion: '<b>Held honestly:</b> no ignition coil part number was verified for the ADX in any year, so none is printed — coil numbers for the same plug/engine family on other Honda/Acura models were not borrowed. Sold each — four fitted; the verified plug for this car is NGK DILKAR8P8SY (carried, see the spark-plugs entry). Diagnose the misfiring cylinder and swap coils to confirm before buying. Grey rows are placeholders only.'
-},
-{
-partId: 'ignition-coils', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Ignition Coils — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Ignition Coils — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Ignition Coils — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Ignition Coils — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted — FOUR of them, one per cylinder, in a coil-on-plug layout: the MD service manual\'s Fuel System specifications list the Ignition Coil as "Type: Stick type" with primary coil resistance 0.75 ± 15% ohms and secondary coil resistance 5.9 ± 15% k-ohms, both at 20°C (68°F) — a stick coil sits directly on its spark plug (the plugs are Hyundai 18846-11070 = NGK SILZKR7B11, verified in batch 1348/1351) — and the 2013 Owner\'s Manual\'s fuse list carries one fused circuit, "IGN COIL 1 20A — Ignition Coil #1 / #2 / #3 / #4, Condenser," confirming four individually wired coils. Specs are printed as specs only; the manual prints no part number for the coil, and a coil number offered by secondary/retailer sources read in this build is not printed here, because secondary numbers alone do not settle an OE number. Quantity for a full set: 4 (one per cylinder). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for this batch: the 2013 Elantra sedan Owner\'s Manual (US edition) — Fuel Requirements and fuse/relay sections, the 2013 Elantra (MD) Hyundai service manual — Fuel System specifications, Engine Control System and Injector descriptions — as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Ignition Coils - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted - one coil-on-plug per cylinder, four total, over the iridium plugs verified in batch 1369 (NGK DILKAR7H11GS / DILKAR7G11GS or DENSO DXE22HQR-D11S types). Buy the quantity the job needs: a full set is four. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Ignition Coils - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted - one coil-on-plug unit per cylinder, six in total (the spark plugs are already in this catalog); the coil number for the 2GR-FXE in this car was not verified in this build, and a misfire is confirmed to a cylinder and the coil swapped to prove the fault before a coil is ordered. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Ignition Coils - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> individual coil-on-plug ignition coils ARE fitted (one per cylinder); their number was not verified in this build - a coil fault is proven by swapping coils and watching the misfire move before a coil is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Ignition Coils - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted (coil-on-plug, one per cylinder); their number was not verified in this build - a coil fault is proven by swap-testing the misfire to another cylinder and by ruling out plug and injector causes first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Ignition Coils - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted (coil-on-plug, one per cylinder); their number was not verified in this build - a coil fault is proven by swap-testing the misfire to another cylinder and by ruling out plug and injector causes first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Ignition Coils - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted (coil-on-plug, one per cylinder); their number was not verified in this build - a coil fault is proven by swap-testing the misfire to another cylinder and by ruling out plug and injector causes first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Ignition Coils - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted, one coil-on-plug per cylinder (set of 4 on this engine); their number was not verified in this build - a coil fault is proven by swapping the suspect coil to another cylinder and watching the misfire follow it before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Ignition Coils - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted (coil-on-plug, one per cylinder); their number was not verified in this build - a coil fault is proven by swap and signal testing and the failed cylinder identified first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Ignition Coils - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the ignition coil form for this year was not verified in this build - confirm the coil arrangement on the engine before ordering, and a coil fault is proven by spark and signal testing before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Ignition Coils - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted as a distributorless (DIS) coil pack on this engine; the pack number was not verified in this build - a coil fault is proven by spark, resistance and circuit testing, ruling out plugs and wires, before the pack is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Ignition Coils - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted (one per cylinder, coil-on-plug); their number was not verified in this build - a coil fault is proven by swap testing to another cylinder and circuit testing before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Ignition Coils - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted (coil-on-plug); their number was not verified in this build - a coil fault is proven by swap testing and scope/scan data before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Ignition Coils - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted, one per cylinder on this coil-on-plug engine; their number was not verified in this build - a coil fault is proven by swapping the suspect coil to another cylinder and confirming the misfire follows it before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Ignition Coils - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted (one per cylinder, job takes 4); their number was not verified in this build - a coil fault is proven by swap testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Ignition Coils - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder (count and form differ by engine - 4 on the 2.5L, 6 on the V6); their numbers were not verified in this build - a coil is condemned on proven swap/signal testing, never on a misfire code alone, and coils are counted per cylinder before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Ignition Coils - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder (forms differ by engine); their numbers were not verified in this build - a coil is condemned on proven miss evidence moved cylinder-to-cylinder with the miss following the coil, after the plug and injector on that cylinder are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Ignition Coils - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder; their numbers were not verified in this build - a coil is condemned on proven misfire testing (swap to another cylinder and watch the misfire follow) after its plug and wiring are proven, by cylinder. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Ignition Coils - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted, one per cylinder, on every gasoline/hybrid engine in this range; no coil number was verified in this build - a coil is condemned by swapping it to another cylinder and watching the misfire follow it, after plug, power, ground and injector causes are ruled out. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Ignition Coils - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a ignition coils applies on the forms in this range so equipped; no number was verified in this build, so none is printed - the form on the actual truck is proven before a part is ordered. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Ignition Coils - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted on every gasoline engine in this range (coil-on-plug, one coil per cylinder; the diesel has no ignition coils - it uses glow plugs); no coil number was verified in this build, so none is printed - a coil is condemned on proven misfire evidence moved with the coil in a swap test after plug, power, ground and injector causes are ruled out, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1838-1842). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Ignition Coils - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> coil-on-plug ignition coils ARE fitted on both engines in this range (one per cylinder, form follows the engine fitted); no coil number was verified in this build, so none is printed - a coil is condemned on proven swap-test evidence that moves the misfire with the coil, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-// Batch1904 entries - 2015-2020 Ford F-150 ONLY. Whole-car build (CURRENT CAR). Grey only unless noted.
-
-{
-partId: 'ignition-coils', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Ignition Coils - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted on every gasoline form in this range (one coil-on-plug coil per cylinder; the diesel form has no ignition coils); no coil number was verified in this build, so none is printed - coil form follows the engine fitted, and a coil is condemned on proven primary/secondary or swap-test evidence at that cylinder, never on a misfire code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'ignition-coils', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Ignition Coils - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Ignition Coils - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this range uses coil-on-plug ignition with one coil per cylinder (four coils), and coil forms differ between the 2.4L, 1.5L turbo and 2.0L hybrid engines - match the coil to the engine fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [21366,26173,26342,26658,26832,27101,27382,27599,27818,27997,28160,28366,28625,28764,28966,29376,29695,29920,30121,30342,30746,30962,31335,31515,31827]);
-RPF_REGISTER("g|1877", [
+RPF_REGISTER("g|1876", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Venue', engine: '1.6L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Hyundai Venue 1.6L — HELD (No Plug Type Verified For 2026; Job Quantity Is A Set Of 4)',
@@ -1019,7 +765,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 Niro plug type, so none is headlined. This catalog\'s Niro research HELD the plugs for BOTH generations on the same evidence gap, and nothing read this run settles it: no Kia dealer-catalog or NGK-catalog application naming the Niro has been retrieved. <b>Lead, aggregator-tier only (disclosed, NOT headlined):</b> DENSO cross data lists the 18846-11070 plug family (= NGK SILZKR7B11 family) among Niro/Ioniq fitments, but 18846-11070 is a generic Hyundai/Kia number shared across many engines, and the twin Ioniq Hybrid\'s plugs were held on exactly this evidence. The job quantity is a <b>set of 4</b> — a single plug is never the job. CARRIED CONTEXT (labelled): the SG2 replacement interval recorded in the live research is 96,000 mi (the DE car\'s is 105,000 mi) — intervals carried, the plug number still owed a Kia dealer VIN-catalog or NGK Part Finder read. Buy the genuine plug when the number is confirmed for your VIN — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [23492,23512]);
-RPF_REGISTER("g|1952", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'rear-cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Cabin Air Filter — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (NOT EQUIPPED)',
@@ -1061,7 +807,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no rear cabin air filter on this vehicle - GMT800 cabin filtration, where fitted at all (early years, and many trucks have NO cabin filter), is a front HVAC pair only; that is the cabin-air-filter entry. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [25981,31187,31373,34160]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1163,7 +909,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: coolant type and capacity follow the engine fitted, and the coolant colour/spec changed inside this range by model year; no Ford specification line was verified first-hand in this build, so no spec or colour is printed as settled - the owner manual and the coolant reservoir label on the actual vehicle are the referees. Never mix coolant types. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26885,27039,27261,27470,28398,29750,29965,30176,30397,31563]);
-RPF_REGISTER("g|2071", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',

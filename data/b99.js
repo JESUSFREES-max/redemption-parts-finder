@@ -789,7 +789,7 @@ rows: [
 companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications\' F-450 column prints the rear brakes as <b>400 x 20 mm vented rotors, sliding dual-piston calipers, 64 mm pistons</b> — the largest rear brake in the Super Duty pickup line. <b>The F-250/F-350 column\'s 363 x 20 mm rear rotor is NOT claimed here.</b> <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-450, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [19445,19446,19700,19701,19742,19743,19910,19911]);
-RPF_REGISTER("g|1771", [
+RPF_REGISTER("g|1770", [
 {
 partId: 'tire-mobility-kit', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -811,7 +811,7 @@ rows: [
 companion: 'Live spare-tire entry verifies plainly: <b>no spare, no tire-changing equipment, no place to store a tire; self-sealing tires are the factory answer</b>, and TPMS context requires <b>GM approved sealant only</b>. Whether a given car carries a separate inflator/sealant kit, and any kit number, is HELD by VIN — do not sell a generic kit as the factory kit. Grey rows.'
 }
 ], [22049,22357]);
-RPF_REGISTER("g|1785", [
+RPF_REGISTER("g|1784", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Toyota bZ4X (Number HELD)',
@@ -833,7 +833,7 @@ rows: [
 companion: 'Live wiper-blades entry verifies a <b>rear intermittent wiper</b> on this car; the manual prints no rear blade length and defers to the dealer, so the size is HELD — measure the blade coming off. Never borrow a Lyriq rear blade length on Cadillac-EV logic. Grey rows.'
 }
 ], [22234,22352]);
-RPF_REGISTER("g|1786", [
+RPF_REGISTER("g|1785", [
 {
 partId: 'washer-reservoir', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Washer Reservoir — 2026 Toyota bZ4X (Number HELD)',
@@ -875,7 +875,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer reservoir part number or capacity naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so neither is printed. <b>Context:</b> reservoir, cap and any level-sensor splits are by VIN — match the reservoir removed. <b>Carried, labelled:</b> the live 2026 bZ4X washer-reservoir entry holds this same part on this same basis, and the live 2024 washer-fluid entry carries the fluid rule for the system this reservoir serves (washer fluid only); carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22237,22317,22356,25743]);
-RPF_REGISTER("g|1817", [
+RPF_REGISTER("g|1816", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Volkswagen Golf GTI (Rain-Sensing Wipers Verified; Sizes HELD)',

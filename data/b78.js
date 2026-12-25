@@ -465,7 +465,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, with a change</b>: the genuine 2026 owner\'s manual\'s Steering section now recommends <b>Motorcraft High Temperature Power Steering Fluid XL-22, WSS-M2C184-A1</b> to fill or top off the hydraulic system, fill as required, and states <b>MERCON LV ATF is also compatible</b> with it. The 2024 book headlined MERCON LV itself — at 2026 scope HT PSF leads and LV is the compatible alternative, the reverse of the older layer\'s order. Steering is hydraulic power-assisted with a recirculating-ball gear per Ford Media\'s 2026 sheet — there IS a reservoir and fluid on this truck. Pump, gear and hose numbers HELD. Grey rows.'
 }
 ], [19699,19741,19909]);
-RPF_REGISTER("g|1934", [
+RPF_REGISTER("g|1933", [
 {
 partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Rear Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -609,8 +609,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this slot splits by transmission fitted: manual cars take a flywheel, automatic cars take a flexplate - the transmission on the car decides which form, and the ring gear is counted with it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Flywheel / Flexplate — 1999–2006 Chevrolet Silverado 1500',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. automatic trucks take a flexplate, manual trucks take a flywheel - the transmission fitted is the referee; a cracked flexplate is proven by inspection at the converter bolts, and ring-gear damage is read before only the starter is replaced. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301]);
+], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301,34220]);
 RPF_REGISTER("g|2208", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,

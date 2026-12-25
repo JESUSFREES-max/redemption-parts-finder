@@ -335,7 +335,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tensioner number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. A weak tensioner takes the new belt with it: check bearing play and tensioner travel whenever the belt is off, and confirm the part by VIN. Grey rows are placeholders only.'
 }
 ], [14808,17195]);
-RPF_REGISTER("g|1887", [
+RPF_REGISTER("g|1886", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheel Bolts / Lug Torque — 2026 Mercedes-Benz EQE Sedan (150 Nm / 111 lb-ft, After 80 Nm First Pass — CARRIED From The Live 2023–2025 Layer)',

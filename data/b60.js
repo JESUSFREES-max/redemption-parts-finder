@@ -839,7 +839,7 @@ rows: [
 companion: '<b>Held honestly:</b> front CV axles exist only on <b>4WD models</b> — Ford\'s 2026 Order Guide (read first-hand this run) sells the Active in <b>4x2 and 4x4</b>, with 4x4 standard on the upper series; a 4x2 Expedition has no front axles. No axle number was verified for 2026 — confirm by side and VIN and match the axle removed. Grey rows are placeholders only.'
 }
 ], [20890,20929]);
-RPF_REGISTER("g|1889", [
+RPF_REGISTER("g|1888", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi SQ7 (4M, 4.0L V8 TFSI — VW 511 00, SAE 0W-40, 9.5 L With Filter — CARRIED From The Live 2025 Entry)',

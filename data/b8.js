@@ -983,7 +983,7 @@ rows: [
 companion: '<b>Held honestly:</b> this O-ring seals a coolant union joint at the water pump area; its size and section differ by engine form, it is a single-use seal replaced whenever the joint is opened, and the joint faces must be clean and undamaged before it can seal. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26018,26601,26793,27010,27232,27540,27671,27885,28097,28289,28524,28727,28925,29133,29344,29756,29882,30082,30302,30530,30910,31124,31258,31469,31859]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

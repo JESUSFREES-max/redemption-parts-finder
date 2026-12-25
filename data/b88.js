@@ -1423,7 +1423,7 @@ rows: [
 companion: '<b>Held honestly:</b> no stabilizer link number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Front and rear links differ; confirm by end and VIN. Aggregator stabilizer-bar diameters for this car are not verification and are not published. Grey rows are placeholders only.'
 }
 ], [20901,20940,21067,21238]);
-RPF_REGISTER("g|1782", [
+RPF_REGISTER("g|1781", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Optiq (Also Cools the High-Voltage Battery — Verified in the 2026 Owner Manual; Number HELD)',
@@ -1466,7 +1466,7 @@ rows: [
 companion: '<b>Held honestly:</b> no a/c compressor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> EPA FuelEconomy.gov lists the 2025 car as all-electric (Auto A1, Electricity) — its compressor is an electric high-voltage unit, never a belt-driven compressor from a gas Toyota. <b>Carried, labelled:</b> the live 2026 bZ4X layer records, from the Toyota USA release, a heat pump system serving both heating and air-conditioning, and the live 2024 bZ4X entry likewise treats this as a heat-pump EV system — carried as corroboration only, never as a 2025 source; a Solterra compressor is a different car\'s part until Toyota service data proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22149,22227,22345,25709]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2013", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor (Upstream) - 2016 Honda CR-V 2.4L K24W9 (HELD)',

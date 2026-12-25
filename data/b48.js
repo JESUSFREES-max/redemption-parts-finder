@@ -358,7 +358,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Tires and wheels table, read first-hand this run: <b>compact spare tire (steel wheel, if equipped) T135/90D17 on 4B x 17, LI 104, speed M, 60 psi</b>; the <b>compact spare (alloy wheel) size is based on the full-size tire equipped on the vehicle</b>. The same 2024 book carries both flat-tire procedures — with spare tire and with Tire Mobility Kit — so equipment varies by car: what YOUR car carries is read off the cargo floor, never guessed by trim. Spare wheel/tire and TMK part numbers are not printed in the owner book — HELD by VIN. Grey rows.'
 }
 ], [13725,13759,25588]);
-RPF_REGISTER("g|1883", [
+RPF_REGISTER("g|1882", [
 {
 partId: 'wiper-blades', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 MINI Countryman SE ALL4 (Sizes HELD For 2026)',

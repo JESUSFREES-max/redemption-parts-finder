@@ -1245,7 +1245,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s key fob section states <b>\'The replacement battery model is one CR2032 battery\'</b>, positive (+) side facing upward, avoiding finger contact with the new cell. Same cell as the 2025 layer — re-verified in the 2026 book itself, not assumed. Grey rows.'
 }
 ], [19542,19585]);
-RPF_REGISTER("g|1783", [
+RPF_REGISTER("g|1782", [
 {
 partId: 'rear-shock-absorber', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Chrysler Pacifica 3.6L V6 Gas (Numbers HELD — No Primary Source Verified)',
@@ -1277,7 +1277,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a rear shock number for the 2026 car. Buy by VIN; trim and wheel package (19-in. LT vs 21-in. RS) may split the tuning. A Blazer EV shock on the shared Ultium platform is <b>NEEDS CONFIRMATION</b>, never an assumption. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22185,22302,22425]);
-RPF_REGISTER("g|1920", [
+RPF_REGISTER("g|1919", [
 {
 partId: 'transmission-dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Transmission Dipstick — 2010–2015 Toyota Prius (Hybrid eCVT)',
@@ -1319,7 +1319,7 @@ rows: [
 companion: 'This transaxle has <b>no transmission dipstick</b> — fluid level is set at the overflow plug with the fluid at the specified temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
 }
 ], [25286,26641,28492,29103]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1541,7 +1541,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. this is the same service point as the front-differential-fluid entry on 4WD trucks (the front axle IS the front differential housing) - 2WD trucks have no front axle fluid; the entries are kept together so no one buys the same fluid twice. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26670,26871,27025,27247,27456,27685,27898,28112,28303,28538,28776,28990,29320,29483,29712,30381,30784,30977,31363,31546,31869,34152]);
-RPF_REGISTER("g|2095", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',

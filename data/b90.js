@@ -185,7 +185,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 in the 2026 manual\'s diesel specifications</b> (p.354): fuel rows <b>28 gal (Standard Cab Longbed), 31 gal (Crew/Mega Cab Shortbed), 32 gal (Crew Cab Longbed), 50 gal (Crew Cab Longbed — If Equipped)</b> and <b>Diesel Exhaust Fluid Tank 7.5 gal (28.4 L)</b>. Configuration governs — read the truck\'s own build, never the trim badge. Tank and DEF pump/sender numbers HELD by VIN. Grey rows.'
 }
 ], [19528,19570]);
-RPF_REGISTER("g|1916", [
+RPF_REGISTER("g|1915", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
 title: 'Brake Lines and Hoses — 2025 Toyota Camry Hybrid (Numbers HELD, Confirm By Position And VIN)',
@@ -207,7 +207,7 @@ rows: [
 companion: 'Held honestly — a genuine first-coverage gap proved by this run’s audit (no Golf R brake-hose entry exists at any year, and the partId is valid in PARTS): <b>no VW primary source read this run pins a brake hose or line number to the 2025 car</b>, so none is printed rather than borrowed. Inspect hoses for cracking, chafing, swelling and leaks at every brake service, and replace by position: front and rear hoses are different parts, left and right may differ, and a hose is ordered for its exact corner with its banjo and bracket fittings matched to the hose removed. Confirm by VIN. Grey rows are placeholders only.',
 }
 ], [25214,25241]);
-RPF_REGISTER("g|1921", [
+RPF_REGISTER("g|1920", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Magnetic Transaxle Drain Plug (eCVT) — 2010–2015 Toyota Prius (Hybrid)',

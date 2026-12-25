@@ -1214,7 +1214,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the fuse-type set is carried from this catalog\'s verified 2024 Super Duty layer (Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case across the under-hood and interior boxes, with diesel-only circuits such as the DEF heater and glow plugs live on this all-diesel truck). The genuine 2026 owner\'s manual keeps a full Fuses chapter and adds a <b>Battery Fuse Box</b> section the 2024 layer did not headline — but its rating tables were not read line-by-line this run, so individual 2026 ratings are NOT headlined here: match the rating printed in YOUR truck\'s box and in the 2026 book, never fit a higher amperage, and disconnect the batteries (this diesel carries two) before servicing high-current fuses. Relay numbers HELD. Grey rows.'
 }
 ], [19720,19762,19928]);
-RPF_REGISTER("g|1848", [
+RPF_REGISTER("g|1847", [
 {
 partId: 'engine-oil', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 BMW 530i (2026 Approval And Capacity HELD — See Companion)',
@@ -1256,7 +1256,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 oil approval, viscosity grade or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live F48 layer reports <b>BMW Longlife-17 FE+ at SAE 0W-20, 5.25 litres with filter</b> for the earlier B46 car — F48 figures, carried only; the U11 approval and capacity must be confirmed in the 2026 book for your VIN before buying. <b>Generation trap:</b> the live earlier layer is the F48 (2016-2022) — the 2026 car is the U11 generation (in the US since 2023), a different car; no F48 number is headlined here and every F48 figure below is labelled CARRIED context only, confirm by VIN before buying for a 2026 car. Grey rows.'
 }
 ], [23008,23009,23010,23166]);
-RPF_REGISTER("g|1900", [
+RPF_REGISTER("g|1899", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
 title: 'Oil Filter — 2024 Mercedes-Benz GLC (Spec-Compliant Filter Only) — HELD',

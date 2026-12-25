@@ -750,7 +750,7 @@ rows: [
 companion: '<b>Held honestly:</b> no injector number for the 2026 Expedition was verified in a primary source this run. Verified context only: 2026 specification data read this run lists this engine\'s fuel system as <b>port/direct injection</b> — two injector families on one engine — and the V6 job quantity is a <b>set of 6</b> per family where injectors are replaced as a set. Plan injector seals with the job, all by VIN. Grey rows are placeholders only.'
 }
 ], [20877,20916]);
-RPF_REGISTER("g|1812", [
+RPF_REGISTER("g|1811", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -772,7 +772,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [22647,22890]);
-RPF_REGISTER("g|2055", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

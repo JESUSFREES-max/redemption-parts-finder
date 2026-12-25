@@ -1048,7 +1048,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat part number or opening temperature appears in the 2025 owner manual — its Motorcraft Parts table (p.416), read first-hand this run, lists no thermostat — and no Ford/Motorcraft catalog line pinning one to the 2025 Expedition was verified first-hand this run, so neither a number nor a temperature is printed; confirm whether the thermostat is serviced alone or as a housing assembly by VIN before ordering. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (Cooling System Capacity, p.405), read first-hand this run, splits the system this thermostat regulates by tow duty — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b> — filled with Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2 (p.406; the live 2025 coolant-antifreeze entry carries the full spec). <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same thermostat number on this same basis; carried as corroboration only. Do not borrow an F-150 EcoBoost thermostat number on engine-family resemblance. Grey rows are placeholders only.'
 }
 ], [14071,14167,14357,14492,14550,14551,14580,14826,18153,18195,18325,21110,21323,21923,22323,25660]);
-RPF_REGISTER("g|1816", [
+RPF_REGISTER("g|1815", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Volkswagen Golf GTI (2026 Spec HELD)',
@@ -1070,7 +1070,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 brake-fluid specification, so none is printed as 2026 verification — the 2026 Getting Started Guide (read first-hand this run) shows the brake fluid reservoir in the engine-compartment layout but prints no spec. This catalog verifies <b>FMVSS No.116 DOT 3 or DOT 4</b> in the 2025 BRZ manual Fluids table at the <b>2025</b> scope — that scope is pointed at, not stretched; confirm the 2026 spec from the car book or reservoir cap before buying. <b>Carried conflict, as a warning only:</b> the Toyota GR86 manual for the same hardware prints DOT 3 only — the Subaru book is the wider one, and the BRZ follows Subaru. Use only freshly opened fluid; never DOT 5 silicone. Grey rows are placeholders only.'
 }
 ], [22653,22774]);
-RPF_REGISTER("g|1899", [
+RPF_REGISTER("g|1898", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2023, y1: 2023,
 title: 'Oil Filter — 2023 Mercedes-Benz GLC (Spec-Compliant Filter Only) — HELD',

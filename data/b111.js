@@ -548,7 +548,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley part number, and no pulley position count, for the L84/L87 was verified from a primary GM source naming the 2025 Yukon in this run, so neither is printed. Confirm by VIN and match the pulley removed. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, p.412), read first-hand this run, prints the <b>Engine Drive Belt Routing as one diagram headed \'5.3L and 6.2L Engines\'</b> — the routing the idler(s) sit in is a combined-V8 fact in the 2025 book itself (the belt itself is the live drive-belt entry, which records that one shared diagram does not prove one shared belt number — the same discipline applies to the pulleys in that routing). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same pulley number on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [20750,20840,25646]);
-RPF_REGISTER("g|1753", [
+RPF_REGISTER("g|1752", [
 {
 partId: 'radiator-cap', make: 'Nissan', model: 'Murano', y0: 2026, y1: 2026,
 title: 'Radiator / Coolant Reservoir Cap — 2026 Nissan Murano (Pressure Type, Genuine Only — Number HELD) (CARRIED — Verified for 2025, Same Generation)',
@@ -580,7 +580,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2026 book verifies the coolant (OAT to MS.90032, p.310) but prints no cap number or pressure rating, so both stay HELD rather than borrowed from an older Pacifica book or another Pentastar vehicle. Never open a cap hot. Grey rows are placeholders only.'
 }
 ], [21882,22017,22195]);
-RPF_REGISTER("g|1831", [
+RPF_REGISTER("g|1830", [
 {
 partId: 'key-fob', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Remote Key — 2026 Chevrolet Blazer (2026 Number HELD)',

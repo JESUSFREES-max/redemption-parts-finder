@@ -944,7 +944,7 @@ rows: [
 companion: 'Verified for 2023 from the genuine 2023 Malibu Owner Manual fluids table read first-hand this run: <b>Hydraulic Brake System: DOT 4 Hydraulic Brake Fluid</b>, with brake fluid replacement <b>every five years</b> in the Owner Checks and Services schedule. This entry carries NO engine field, matching the live Malibu layers. <b>The DOT trap, now partly settled:</b> the live catalog\'s 2013–2015 and 2016–2020 Malibu entries are DOT 3 per their own books, and the live 2024 layer is DOT 4 with its changeover year unestablished — the 2023 book read this run is DOT 4, so the changeover is no later than 2023; the 2021–2022 books remain unread here, so no exact changeover year is claimed. The 2023 book prints no GM bottle number, so none is headlined. Never DOT 5 silicone. The job quantity label is <b>each bottle</b>. Grey rows — hunts owed.'
 }
 ], [20499,20547,20633,24536]);
-RPF_REGISTER("g|1758", [
+RPF_REGISTER("g|1757", [
 {
 partId: 'rear-shock-absorber', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Toyota Tacoma 2.4L Turbo (Multi-Link Coil Rear on Double Cab — Verified on Toyota.com; Numbers HELD)',
@@ -986,7 +986,7 @@ rows: [
 companion: 'Kia Media 2026 K4 Hatchback Specifications (read first-hand this run): <b>rear suspension splits by trim — Coupled Torsion Beam Axle on EX hatchback, multi-link on GT-Line and GT-Line Turbo — with hydraulic twin-tube gas shock absorbers</b>; Kia.com sedan material shows the same split (base coupled torsion bar, GT-Line multi-link). A torsion-beam car and a multi-link car do not share rear damper assumptions: numbers HELD by trim/VIN. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22012,22060,22111,22258]);
-RPF_REGISTER("g|1801", [
+RPF_REGISTER("g|1800", [
 {
 partId: 'side-mirror', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Hyundai Ioniq 6 N (Number HELD)',
@@ -1008,7 +1008,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a mirror part number or a full mirror equipment split for the 2026 car, so none is claimed. Mirrors on a car with standard blind-spot and camera driver-assistance systems (bmwusa.com lists Active Blind Spot Detection as standard 2026 equipment) can carry indicators/cameras beyond the glass — buy the assembly by side and VIN, never glass-only by shape. Grey rows are placeholders only.'
 }
 ], [22476,22641]);
-RPF_REGISTER("g|1882", [
+RPF_REGISTER("g|1881", [
 {
 partId: 'coolant-antifreeze', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant — 2026 MINI Countryman SE ALL4 (Type + Capacity HELD For 2026 — Level Checked At CBS)',
@@ -1030,7 +1030,7 @@ rows: [
 companion: 'HELD honestly for 2026 — type and capacity are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the i4 Owner\'s Manual\'s Operating materials wording: \' <b>The cooling system is maintenance-free. Have coolant topped up by an authorized service center</b> or another qualified service center or repair shop\', with a <b>Check Control message displayed when the coolant level is low</b> — and that no BMW owner\'s source publishes the coolant chemistry or a system capacity for the i4. No 2026 primary source read this run publishes either. (For the shop\'s reference only, the live layer also records a BMW service bulletin for a G26 i4 drive-unit replacement listing HT-12 antifreeze among its bulk materials — recorded there as a research note; it is not an owner-facing spec and no capacity comes with it, so it is not promoted here.) If the level is low, that is a service-center top-up, not a guess-a-jug fill. Grey rows are placeholders only.'
 }
 ], [23636,23972]);
-RPF_REGISTER("g|1902", [
+RPF_REGISTER("g|1901", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2024, y1: 2024,
 title: 'Oil Filter — 2024 Mercedes-Benz E-Class (Cartridge, Each, By Engine/VIN) — HELD',
@@ -1062,7 +1062,7 @@ rows: [
 companion: 'HELD honestly for 2024: no primary source read this run prints a 2024 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24501,24651,24671]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2082", [
 {
 partId: 'oxygen-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Oxygen (O2) Sensor (general view) - 2018-2024 Toyota Camry (HELD)',

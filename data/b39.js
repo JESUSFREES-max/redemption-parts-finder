@@ -1436,7 +1436,7 @@ rows: [
 companion: 'Filler fact <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Refueling procedure is written around a removable <b>fuel filler cap — turn it to remove, turn it clockwise until it clicks to replace</b> — a conventional tethered screw cap, not a capless filler. This diesel truck\'s cap seals a DIESEL tank (ULSD/B20 — see the fuel entry); the DEF filler is a separate, smaller filler and takes DEF only. Cap and tether part numbers HELD by VIN. Grey rows.'
 }
 ], [19716,19758,19924]);
-RPF_REGISTER("g|1835", [
+RPF_REGISTER("g|1834", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Audi Q3 (Set of 4; 2026 Number and Gap HELD)',
@@ -1458,7 +1458,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run names a plug, gap or interval for the 2026 car, so none is headlined. This catalog held even the 2019-2020 A3 plugs for lack of an A3-by-name primary source — that hold continues. CARRIED CONTEXT (labelled, not 2026 verification): the live 2015-2018 A3 layer verifies NGK PLFER7A8EG for the 8V cars only. Job quantity <b>set of 4</b>, never a single headline. Order by VIN and match a plug removed. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [22850,23188]);
-RPF_REGISTER("g|1876", [
+RPF_REGISTER("g|1875", [
 {
 partId: 'cabin-air-filter', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Honda Civic Si (Number HELD For 2026, Order By VIN)',
@@ -1500,7 +1500,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The live 2025 entry is held on the same discipline and is named here only as context: the 2025 GMC Savana owner manual (GMNA-18528035) mentions a passenger compartment air filter only in its inspection list as <b>if equipped</b> and prints no part number, and no live Savana entry in this catalog names one for this van — so no number is headlined and no absence is asserted as fact. Dealer service pages that speak generically of a cabin filter if equipped are template copy, not a GMC fitment. Confirm by VIN whether the actual van is fitted before ordering anything. Grey rows are placeholders only.'
 }
 ], [23460,23530,23540,23550]);
-RPF_REGISTER("g|1907", [
+RPF_REGISTER("g|1906", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Oil Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, Order By VIN — See Companion)',
