@@ -478,8 +478,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no hybrid battery and therefore no hybrid battery cooling fan on this vehicle - see the hybrid-battery-pack entry. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Hybrid Battery Cooling Fan — 2001–2006 Chevrolet Silverado 3500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no hybrid battery to cool on this range - no hybrid battery fan is fitted. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31394,34243,34430]);
+], [31116,31394,34243,34430,34730]);
 RPF_REGISTER("g|2238", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,

@@ -1270,5 +1270,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. center caps split by the wheel fitted (steel vs alloy forms and lug-cover styles differ); the cap is matched to the wheel on the truck, never to the model name alone. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Wheel Center Cap — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. center caps split by wheel form (steel vs alloy and dually forms differ); caps are matched by the wheel fitted - the cap diameter is measured, never guessed. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31721,31958,32105,32175,32277,32378,32480,32583,32685,32787,32889,32991,33094,33203,33311,34246,34441]);
+], [31721,31958,32105,32175,32277,32378,32480,32583,32685,32787,32889,32991,33094,33203,33311,34246,34441,34739]);

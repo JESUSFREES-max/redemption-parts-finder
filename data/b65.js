@@ -372,8 +372,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the latch and its cable split across the run; a hood that will not latch or release is the latch, cable and striker adjustment proven in that order, and a sticking latch is serviced before it strands the hood shut. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Hood Latch — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the latch splits by form across the run; a hood that pops or will not catch is the latch, its cable and the striker proven together - never just the latch by default. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31725,32070,32178,32280,32382,32484,32586,32688,32790,32892,32994,33097,33206,33314,34054,34450]);
+], [31725,32070,32178,32280,32382,32484,32586,32688,32790,32892,32994,33097,33206,33314,34054,34450,34746]);
 RPF_REGISTER("g|2158", [
 {
 partId: 'sunroof-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -524,5 +534,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a power sunroof was an option on some later crew-cab LT trucks only - most GMT800 1500s have no sunroof; where fitted, the glass is matched to that roof build, and where not fitted there is no glass to buy. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Sunroof Glass Panel — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a sunroof was an option form on part of this range - trucks without the option have no sunroof glass to buy; on fitted trucks the panel splits by sunroof form. The truck fitted is the referee. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31754,32106,32208,32310,32446,32514,32616,32718,32820,32956,33025,33127,33236,33344,34078]);
+], [31754,32106,32208,32310,32446,32514,32616,32718,32820,32956,33025,33127,33236,33344,34078,34776]);

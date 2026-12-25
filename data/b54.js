@@ -958,7 +958,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. sunroof seal applies only to trucks built with the power sunroof option (see the sunroof-glass entry); most GMT800 1500s have no sunroof and no seal to buy. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31790,32033,32142,32244,32346,32445,32550,32652,32754,32856,32955,33061,33163,33272,33380,34113]);
-RPF_REGISTER("g|2249", [
+RPF_REGISTER("g|2250", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2004,
 title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.3L V6 GAS)',

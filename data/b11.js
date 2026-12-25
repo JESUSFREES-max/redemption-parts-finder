@@ -1420,3 +1420,25 @@ rows: [
 companion: '<b>Held honestly:</b> VTC cam adjuster actuators and their sealing parts ARE fitted on every form in this range; no seal number was verified in this build, so none is printed - seal form follows the engine fitted, and cold-start VTC rattle is judged on proven actuator evidence, never on noise alone. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1916-1919). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26001,26636,26775,26977,27194,27416,27633,27852,28064,28487,28695,28894,29098,29297,29632,30049,30268,30501,30682,30882,31657]);
+RPF_REGISTER("g|2257", [
+{
+partId: 'fog-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
+title: 'Fog Light Bulbs — 1999–2006 Chevrolet Silverado 1500 (HELD)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Fog Light Bulbs - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Fog Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Fog Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'No fog-lamp bulb number was read in a GM manual Replacement Bulbs chart in this pass (the 2006 chart read does not list a fog lamp). Secondary sources suggest a year split, but that is discovery only and is NOT printed until a primary chart is read. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Fog Light Bulbs — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Fog Light Bulbs - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Fog Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Fog Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fog lamps were an option form on this range - trucks without the option have no fog bulb to buy; on fitted trucks the bulb splits by lamp form. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matched to this car\'s verified bulb size is owed as the De\'s Pick row for this entry, ahead of the stock bulb - the LED hunt is owed behind the best-value gate. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33938,34716]);

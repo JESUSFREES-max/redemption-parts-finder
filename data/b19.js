@@ -627,7 +627,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2114-2117). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31717,31954,32066,32155,32257,32361,32463,32563,32665,32767,32869,32971,33076,33177,33285,33393,33394,33981,34255,34564]);
-RPF_REGISTER("g|2253", [
+RPF_REGISTER("g|2254", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2006, y1: 2006,
 title: 'Glow Plugs — 2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LBZ)',

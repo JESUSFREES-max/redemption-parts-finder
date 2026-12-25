@@ -889,7 +889,7 @@ rows: [
 companion: '<b>Held honestly:</b> the trunk lid is the sedan deck lid; hinges, latch and the torsion bars are counted with a lid swap. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32601,32703,32907,33112,33329]);
-RPF_REGISTER("g|2255", [
+RPF_REGISTER("g|2256", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
 title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 1500 (CF104 / GM 52485513)',

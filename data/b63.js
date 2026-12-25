@@ -854,8 +854,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. mirror glass splits by side and by the mirror form fitted (heated/signal forms differ); glass alone is the buy when the housing survives - the mirror form fitted is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Side Mirror Glass — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. mirror glass splits by side and mirror form (towing mirror glass differs entirely); glass is matched by the mirror fitted. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125,33234,33342,34076,34478]);
+], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125,33234,33342,34076,34478,34774]);
 RPF_REGISTER("g|2199", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -998,7 +1008,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2106-2109). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a jump starter is an accessory buy: the pick is a quality name-brand pack sized for a big V8 / DIESEL truck engine (dual-battery diesel cranking is the hard case) - no no-name pack is listed, and the gate record is owed before any row goes live. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31795,32249,32351,32555,32657,32759,32861,32963,33066,33168,33277,33385,33887,34521]);
-RPF_REGISTER("g|2257", [
+RPF_REGISTER("g|2259", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
 title: 'Spark Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL) (NOT EQUIPPED)',

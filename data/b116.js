@@ -1419,8 +1419,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a rear wiper blade IS fitted on this hatchback form; its number was not verified in this build - the blade is condemned on proven streaking or torn rubber evidence, and the rear washer spray is proven with it. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Rear Wiper Blade — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a pickup cab has no rear wiper in the standard form - a rear blade exists only where a fitted topper/cap carries its own wiper, matched to that cap; this slot is held honestly for that accessory form rather than marked equipped. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26719,26916,27133,27811,28010,28645,28843,29233,29425,29586,29992,30207]);
+], [26719,26916,27133,27811,28010,28645,28843,29233,29425,29586,29992,30207,34720]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,

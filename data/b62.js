@@ -475,3 +475,26 @@ rows: [
 companion: '<b>Held honestly:</b> the thermostat seal form differs by engine on this range and matches the thermostat housing of the engine fitted; it is a single-use seal - replace it whenever the thermostat housing is opened, and never reuse a flattened seal. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29881,31858]);
+RPF_REGISTER("g|2243", [
+{
+partId: 'tailgate', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Tailgate — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Tailgate - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Tailgate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Tailgate - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Retailer/genuine-reseller listings only in this pass; no primary Toyota EPC/parts.toyota.com page confirming this exact number was retrieved 2026-12-24, so number is held, not verified. Confirm by VIN on partsouq.com / parts.toyota.com before ordering.',
+companion: 'Drop-down tailgate, bed-width specific to Tacoma (not Tundra/T100). Handle and latches are serviceable separately; cables/supports rust and snap. No primary number retrieved in this pass - held (retailer compilations use the 65700 name-code family - do not quote a full number as verified). Check for bow/bend before buying used - a bent tailgate will not latch square. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
+title: 'Tailgate — 2001–2006 Chevrolet Silverado 3500HD',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Tailgate - number HELD',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Tailgate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Tailgate - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tailgates split by bed form (fleetside vs stepside and dually marking forms differ); a tailgate is matched by bed form and judged with its cables, hinges and handle together. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33757,34763]);

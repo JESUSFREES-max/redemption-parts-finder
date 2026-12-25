@@ -1018,7 +1018,7 @@ rows: [
 companion: '<b>Verified negative:</b> this is a front-wheel-drive transaxle car - drive goes through the CV half-shafts (their own entries); there is no longitudinal prop shaft. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33088,33194,33302]);
-RPF_REGISTER("g|2267", [
+RPF_REGISTER("g|2269", [
 {
 partId: 'strut-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Strut / Shock Mount — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
