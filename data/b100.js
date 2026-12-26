@@ -1095,5 +1095,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 6-speed dual-clutch transaxle on this car is a sealed unit with no dipstick - fluid level is set by the level-check procedure at the case plugs, never by a stick; there is no dipstick to buy for this car. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Q50 7-speed automatic is a sealed unit with no factory dipstick fitted - level is checked at the fill/overflow plug at a specified fluid temperature, so there is no dipstick to buy for this car. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34844,34950]);
+], [34844,34950,35124]);

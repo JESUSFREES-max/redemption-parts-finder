@@ -1636,8 +1636,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. coil springs split by front vs rear, side form and trim/weight form; springs are renewed in axle pairs and matched by the spring code fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Coil Spring — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. coil springs split by position (front vs rear), trim and drive form (sport/RWD/AWD rates differ); a spring is matched by position, trim and drive fitted and renewed in axle pairs. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31707,31944,32056,32162,32264,32366,32468,32570,32672,32774,32876,32978,33082,33187,33295,34025,34326,34643,34834,34940]);
+], [31707,31944,32056,32162,32264,32366,32468,32570,32672,32774,32876,32978,33082,33187,33295,34025,34326,34643,34834,34940,35129]);
 RPF_REGISTER("g|2129", [
 // Batch1926 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
@@ -1840,8 +1850,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hoods split by model-year form and are matched by the panel fitted - on this hybrid the hood is a light panel; hinges, latch and alignment are judged with the panel, and paint is matched by the paint code. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Hood — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hoods split by model-year form and are painted by the paint code fitted; a hood is matched by year and paint code - hinge and latch alignment is proven before paint is blamed for a shut-line gap. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31723,31960,32068,32176,32278,32380,32482,32584,32686,32788,32890,32992,33095,33204,33312,33877,34448,34744,34851,34957]);
+], [31723,31960,32068,32176,32278,32380,32482,32584,32686,32788,32890,32992,33095,33204,33312,33877,34448,34744,34851,34957,35036]);
 RPF_REGISTER("g|2169", [
 {
 partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -2042,8 +2062,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door panels split by door, side and trim/colour form; a panel is matched by door, side and trim code fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Interior Door Panel — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door panels split by door, side, trim and colour form; a panel is matched by door, side and trim fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31765,32005,32117,32219,32321,32420,32525,32627,32729,32831,32930,33036,33138,33247,33355,34088,34491,34787,34894,34998]);
+], [31765,32005,32117,32219,32321,32420,32525,32627,32729,32831,32930,33036,33138,33247,33355,34088,34491,34787,34894,34998,35068]);
 RPF_REGISTER("g|2204", [
 {
 partId: 'roadside-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -2214,8 +2244,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). a roadside kit is a universal accessory kit - contents, not a vehicle part number, are the specification; this car also carries its tyre mobility kit (see that entry). (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Roadside Emergency Kit — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). a roadside kit is a universal accessory kit - contents, not a vehicle part number, are the specification. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31800,32254,32356,32560,32662,32764,32866,32968,33071,33173,33282,33390,34121,34526,34822,34929,35034]);
+], [31800,32254,32356,32560,32662,32764,32866,32968,33071,33173,33282,33390,34121,34526,34822,34929,35034,35114]);
 RPF_REGISTER("g|2212", [
 {
 partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
@@ -2419,5 +2459,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. brackets split by side and position and are renewed with the bar they carry after impact damage; a bracket is matched by the bar fitted. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Front Bumper Bracket — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. front bumper brackets split by side and position along the cover; a bracket is matched by side and position fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32015,32046,32074,32182,32284,32386,32488,32590,32692,32794,32896,32999,33101,33210,33318,33740,34056,34454,34750,34857]);
+], [32015,32046,32074,32182,32284,32386,32488,32590,32692,32794,32896,32999,33101,33210,33318,33740,34056,34454,34750,34857,35042]);

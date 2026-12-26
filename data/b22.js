@@ -1002,8 +1002,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door hinges split by door, side and upper vs lower form; a sagging door is the hinges and the check strap judged together. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Door Hinge — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door hinges split by door, side and upper vs lower position; a hinge is matched by door, side and position - sag is the hinge and its pin proven, not the striker adjusted to hide it. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31736,31973,32082,32190,32292,32394,32496,32598,32700,32802,32904,33007,33109,33218,33326,33750,34063,34462,34758,34865,34970]);
+], [31736,31973,32082,32190,32292,32394,32496,32598,32700,32802,32904,33007,33109,33218,33326,33750,34063,34462,34758,34865,34970,35050]);
 RPF_REGISTER("g|2150", [
 {
 partId: 'rear-window-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1194,5 +1204,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the rear glass is the liftgate glass, splitting by content (defroster and wiper forms); glass is matched by the glass code fitted - glass work is matched to the content on the car. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Rear Window Glass (Backlite) — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear glass splits by content (defroster/antenna forms differ); glass is matched by content fitted - glass work is specialist work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31746,32092,32200,32302,32404,32506,32608,32710,32812,32914,33017,33119,33228,33336,34071,34472,34768,34875,34979]);
+], [31746,32092,32200,32302,32404,32506,32608,32710,32812,32914,33017,33119,33228,33336,34071,34472,34768,34875,34979,35078]);

@@ -912,5 +912,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. airbag modules split by position and model-year form; this is a safety system part - matched by VIN only, deployed or fault-coded units are renewed never repaired, and the system is discharged before work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Airbag Module — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. airbag modules split by position and model-year form; this is a safety system part - matched by VIN only, deployed or fault-coded units are renewed never repaired, and the system is discharged before work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31771,32011,32123,32225,32327,32426,32531,32633,32735,32837,32936,33042,33144,33253,33361,34094,34497,34793,34900,35005]);
+], [31771,32011,32123,32225,32327,32426,32531,32633,32735,32837,32936,33042,33144,33253,33361,34094,34497,34793,34900,35005,35074]);

@@ -1122,8 +1122,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. intermediate shafts split by model-year form; a clunk on steering input is the shaft joint, the column and the rack proven in that order before the shaft alone is condemned. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Intermediate Steering Shaft — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. intermediate shafts split by drive form and model-year; a shaft is matched by drive fitted - a clunk over bumps is the shaft joint, column and rack proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31706,32055,32161,32263,32365,32467,32569,32671,32773,32875,32977,33081,33186,33294,34024,34325,34642,34833,34939]);
+], [31706,32055,32161,32263,32365,32467,32569,32671,32773,32875,32977,33081,33186,33294,34024,34325,34642,34833,34939,35128]);
 RPF_REGISTER("g|2133", [
 {
 partId: 'rear-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1314,8 +1324,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear covers split by model-year form and sensor content; a cover is matched by the form fitted and painted by the paint code. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Rear Bumper Cover — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear bumper covers split by facelift form and sensor content; a cover is matched by year and content and painted by the paint code fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31727,31964,32072,32180,32282,32384,32486,32588,32690,32792,32894,32996,33099,33208,33316,34057,34452,34855,34961]);
+], [31727,31964,32072,32180,32282,32384,32486,32588,32690,32792,32894,32996,33099,33208,33316,34057,34452,34855,34961,35040]);
 RPF_REGISTER("g|2143", [
 {
 partId: 'door-check', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1506,5 +1526,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door checks split by door and side; a door that will not hold its detent or cracks loudly is the check strap on that door. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Door Check Strap — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door checks split by door and side; a check is matched by door and side fitted - a popping door is the check strap, not the hinge, on most of these cars. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31737,32083,32191,32293,32395,32497,32599,32701,32803,32905,33008,33110,33219,33327,34064,34463,34759,34866,34971]);
+], [31737,32083,32191,32293,32395,32497,32599,32701,32803,32905,33008,33110,33219,33327,34064,34463,34759,34866,34971,35051]);

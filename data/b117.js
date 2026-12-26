@@ -1316,8 +1316,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. this car meters refrigerant with an expansion valve form splitting by model year; a valve fault is proven by gauge pressures before the valve alone is condemned. The hybrid A/C system uses the correct refrigerant oil only - the wrong oil can damage the electric compressor. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'A/C Expansion Valve / Orifice Tube — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. expansion valves split by model-year form; a valve is matched by year fitted and is condemned on gauge evidence through the system, never on warm air alone. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31713,32062,32174,32276,32377,32479,32582,32684,32786,32888,32990,33093,33202,33310,34126,34434,34734,34849,34955]);
+], [31713,32062,32174,32276,32377,32479,32582,32684,32786,32888,32990,33093,33202,33310,34126,34434,34734,34849,34955,35137]);
 RPF_REGISTER("g|2197", [
 {
 partId: 'sunshade', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1488,5 +1498,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). a sunshade is a universal/custom-fit accessory - no Hyundai OE part number exists for it; a shade is matched by windshield size fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Windshield Sunshade — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). a sunshade is a universal/custom-fit accessory - no Nissan OE part number exists for it; a shade is matched by windshield size fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31793,32247,32349,32553,32655,32757,32859,32961,33064,33166,33275,33383,34115,34519,34815,34922,35027]);
+], [31793,32247,32349,32553,32655,32757,32859,32961,33064,33166,33275,33383,34115,34519,34815,34922,35027,35107]);

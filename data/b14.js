@@ -797,8 +797,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the dipstick is matched by engine form and tube length; a broken or missing stick is read against the tube fitted - the level marks are only honest with the correct stick. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Engine Oil Dipstick — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. dipsticks split by engine form (VQ37 / VR30 / 2.0t sticks differ in length and tube); a stick is matched by engine fitted - a wrong-length stick reads a wrong level. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28491,33179,33287,34000,34286,34595,34826,34934]);
+], [28491,33179,33287,34000,34286,34595,34826,34934,35118]);
 RPF_REGISTER("g|2132", [
 {
 partId: 'front-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -989,8 +999,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. front covers split by model-year facelift form and by sensor/trim content (park-sensor and radar forms differ); a cover is matched by the form and content fitted and painted by the paint code. Cars with automatic emergency braking carry content behind the cover - see the grille entry\'s AEB split before ordering front-end panels. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Front Bumper Cover — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. front bumper covers split by model-year facelift form (2014-2017 vs 2018-2024), trim and sensor content (park sensors / around-view forms differ); a cover is matched by year, trim and sensor content and painted by the paint code fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207,33315,33878,34451,34854,34960]);
+], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207,33315,33878,34451,34854,34960,35039]);
 RPF_REGISTER("g|2164", [
 {
 partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1191,5 +1211,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. power seat motors split by seat and by function (slide, recline, height forms differ); a motor is condemned on power evidence at its connector. Cars with manual seats have no seat motor to buy - the seat fitted is the referee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Power Seat Motor — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. seat motors split by function (slide/recline/lift forms differ); a motor is condemned on circuit evidence - power and ground at the motor proven before it is renewed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31760,32000,32112,32214,32316,32415,32520,32622,32724,32826,32925,33031,33133,33242,33350,34083,34486,34782,34889,34993]);
+], [31760,32000,32112,32214,32316,32415,32520,32622,32724,32826,32925,33031,33133,33242,33350,34083,34486,34782,34889,34993,35063]);

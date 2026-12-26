@@ -1027,8 +1027,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. steel lines split by position and length; a line is matched by the run fitted - corroded lines are renewed in the affected run, never patched, and the system is pressure-tested and bled after. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
+title: 'Steel Brake Line / Line Kit — 2014–2024 Infiniti Q50',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. brake lines split by position along the car; a line is matched by position fitted - a corroded line is renewed in steel, and every disturbed connection is pressure-proven before the car moves. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31705,32054,32160,32262,32364,32466,32568,32772,32874,32976,33080,33185,33293,34019,34317,34627,34832,34938]);
+], [31705,32054,32160,32262,32364,32466,32568,32772,32874,32976,33080,33185,33293,34019,34317,34627,34832,34938,35127]);
 RPF_REGISTER("g|2213", [
 {
 partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
