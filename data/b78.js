@@ -821,8 +821,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a phone mount is a universal accessory - no Infiniti OE part number exists for it; a mount is matched by the dash/vent form of this car. Live rows are owed behind the best-value gate with the quality floor applied. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Phone Mount — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). a phone mount is a universal accessory - no Hyundai OE part number exists for it; a mount is chosen so it never blocks the driver view, airbag zones or controls. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116,34520,34816,34923]);
+], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116,34520,34816,34923,35028]);
 RPF_REGISTER("g|2228", [
 {
 partId: 'leaf-spring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

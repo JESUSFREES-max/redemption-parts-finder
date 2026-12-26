@@ -1313,8 +1313,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. clock springs split by steering form (conventional vs Direct Adaptive Steering cars differ) and switch content; a spring is condemned on horn/switch/airbag circuit evidence at the wheel, and the wheel is centred before the old spring comes off. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Clock Spring (SRS) — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. clock springs split by model-year and content form (steering controls/heating differ); a spring is condemned on circuit evidence through the wheel controls/horn/airbag circuit, and the wheels are centred before removal so the new spring is not pre-wound off-centre. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31772,32012,32124,32226,32328,32427,32532,32634,32736,32838,32937,33043,33145,33254,33362,34095,34498,34794,34901]);
+], [31772,32012,32124,32226,32328,32427,32532,32634,32736,32838,32937,33043,33145,33254,33362,34095,34498,34794,34901,35006]);
 RPF_REGISTER("g|2267", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

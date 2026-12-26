@@ -1682,8 +1682,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a portable tire inflator is a universal 12V accessory - no Infiniti OE part number exists for it; an inflator is matched by its duty rating for this car\'s tire sizes. Live rows are owed behind the best-value gate with the quality floor applied. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Portable Tire Inflator — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). a portable inflator is a universal 12V accessory - no Hyundai OE part number exists for it; tyre pressures are set to the door-jamb placard for the tyre fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31796,32250,32352,32556,32658,32760,32862,32964,33067,33169,33278,33386,34117,34522,34818,34925]);
+], [31796,32250,32352,32556,32658,32760,32862,32964,33067,33169,33278,33386,34117,34522,34818,34925,35030]);
 RPF_REGISTER("g|2265", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

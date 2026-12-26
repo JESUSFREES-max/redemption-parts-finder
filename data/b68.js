@@ -1057,5 +1057,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. seat covers are a fitted accessory matched by seat form - this range has seat airbag content, so a cover must be seat-airbag compatible for the seats fitted; a cover is matched by seat form and airbag content, never by colour alone. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
+title: 'Seat Covers — 2017–2022 Hyundai Ioniq Hybrid',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). seat covers are a custom-fit accessory - matched by seat form and airbag content: covers on seats with seat airbags must be airbag-compatible forms, never a universal cover over a seat-airbag seam. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31792,32035,32144,32246,32348,32552,32654,32756,32858,32960,33063,33165,33274,33382,34114,34518,34814,34921]);
+], [31792,32035,32144,32246,32348,32552,32654,32756,32858,32960,33063,33165,33274,33382,34114,34518,34814,34921,35026]);
