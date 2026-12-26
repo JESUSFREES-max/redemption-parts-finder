@@ -487,7 +487,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that rear shocks differ SRW vs DRW and by rear axle and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, wheel configuration and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25805,25822]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'flywheel-flexplate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Flywheel / Flexplate - 2017-2022 Honda CR-V (HELD)',
@@ -669,9 +669,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. flexplates split by engine and drive form (the 7-speed automatic flexplate differs by engine); a flexplate is matched by engine and drive fitted - a cracked flexplate is proven by inspection, not guessed from a noise. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Flywheel / Flexplate — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Every Rogue in this range is CVT automatic - the engine carries a flexplate (drive plate), not a manual flywheel; ring-gear damage is proven at the starter engagement before the plate is condemned, and the transmission comes out to change it. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301,34220,34372,34680,34840,34946,35120]);
-RPF_REGISTER("g|2198", [
+], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301,34220,34372,34680,34840,34946,35120,35170]);
+RPF_REGISTER("g|2197", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Phone Mount - 2017-2022 Honda CR-V (HELD)',
@@ -851,9 +861,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). a phone mount is a universal accessory - no Nissan OE part number exists for it; a mount is chosen so it never blocks the driver view, airbag zones or controls. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Phone Mount — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: mounts are judged by grip and by not blocking the driver airbag, vent controls or the camera view - a mount that requires drilling the dash is not endorsed. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116,34520,34816,34923,35028,35108]);
-RPF_REGISTER("g|2228", [
+], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116,34520,34816,34923,35028,35108,35253]);
+RPF_REGISTER("g|2227", [
 {
 partId: 'leaf-spring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Leaf Spring - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -895,7 +915,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear leaf packs split by rating and dually vs single-rear-wheel form; a pack is judged by ride height, broken leaves and bushings together, and U-bolts are renewed with the pack, never reused. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32979,34026,34327,34644]);
-RPF_REGISTER("g|2255", [
+RPF_REGISTER("g|2254", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Headlight Bulb — 1999–2006 Chevrolet Silverado 1500 (9006 low / 9005 high)',

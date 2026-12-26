@@ -736,7 +736,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971819429</b> (later forms 971819429B / 976819429 / 9A7819429) is verified in this catalog for the 971 at 2017-2024, with MANN-FILTER FP 32 007 (FreciousPlus) recorded there as the maker cross for the biofunctional carbon element. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s cabin filter (97057362300, MANN CUK 22 005) is a different size and does not fit the 971. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23129,23231,23248,23590,24273,24313,24323]);
-RPF_REGISTER("g|2124", [
+RPF_REGISTER("g|2123", [
 {
 partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Light Bulbs - 2017-2022 Honda CR-V (HELD)',
@@ -936,9 +936,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. interior bulbs split by position (map/dome/trunk forms differ) and the LED upgrade is the house pick where a verified LED row exists - the stock bulb stays listed below it; a bulb is matched by the position fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Interior Light Bulbs — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Interior bulbs are matched to the verified bulb chart for the position (dome, map, cargo) - an LED upgrade is the house pick for this slot once a verified listing passes the gate; the LED hunt is owed and no LED number is printed unverified. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31718,32067,32171,32273,32374,32476,32579,32681,32783,32885,32987,33090,33199,33307,34161,34410,34711,34846,34952,35140]);
-RPF_REGISTER("g|2183", [
+], [31718,32067,32171,32273,32374,32476,32579,32681,32783,32885,32987,33090,33199,33307,34161,34410,34711,34846,34952,35140,35176]);
+RPF_REGISTER("g|2182", [
 // Batch1931 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1070,5 +1080,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. steps split by cab form and mount form and were commonly an accessory fitment; a step is a load part - its brackets and body mounts are proven with it, never the board alone on rusted brackets. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Running Boards / Side Steps — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION/ACCESSORY form: boards are an accessory fit on this crossover, mounted to the rocker structure - brackets are rated parts and are never improvised; a loose board is brackets proven before boards. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31779,32131,32233,32434,32539,32641,32743,32845,33050,33261,34102,34505,34801]);
+], [31779,32131,32233,32434,32539,32641,32743,32845,33050,33261,34102,34505,34801,35238]);

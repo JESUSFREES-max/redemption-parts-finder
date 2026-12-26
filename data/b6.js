@@ -870,7 +870,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 cabin filter number, so none is headlined — the same hold the live 2026 GLB layer carries for this partId. The earlier-year number is named here only as do-not-carry context: <b>A2478300800</b> (later Mercedes numbers A2478301702 and A2478307203 are supersessions of the same filter) is the activated-charcoal element verified in this catalog for the GLB (247) at 2020-2024, with MANN CUK 28 013 / FP 28 013 and Hengst E5965LC recorded there as maker crosses. It is not asserted for 2025 until a 2025 Mercedes source is read. The element sits below the glove compartment. <b>Fence:</b> this filter family is shared across the MFA2 platform in the live layer (A-Class / GLA / EQB entries record the same OE family) — that sharing is live-layer context, not a 2025 verification, and no sibling model\'s entry is a substitute for confirming this car by VIN. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [24423,24553]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2005", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Fluid - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1092,7 +1092,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. washer fluid is a specification, not a part number: a winter-rated fluid is the pick in freezing markets; a dead wash is the pump, nozzles and reservoir proven before parts are bought (the washer pump and reservoir carry their own entries). (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26475,26684,26894,27048,27270,27479,27723,27936,28194,28407,28587,29008,29221,29411,29595,30185,30406,30803,31378,31573,34157,34548]);
-RPF_REGISTER("g|2205", [
+RPF_REGISTER("g|2204", [
 {
 partId: 'car-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Car Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1272,5 +1272,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). a car cover is a universal/custom-fit accessory - no Nissan OE part number exists for it; a cover is matched by body form (sedan) fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Car Cover — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: covers split by indoor versus outdoor (breathable, UV) duty and are sized to this SUV form - a cover on a dirty car grinds the paint, stated plainly; the antenna form is allowed for. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31801,32255,32357,32561,32663,32765,32867,32969,33072,33174,33283,33391,34122,34527,34823,34930,35035,35115]);
+], [31801,32255,32357,32561,32663,32765,32867,32969,33072,33174,33283,33391,34122,34527,34823,34930,35035,35115,35260]);

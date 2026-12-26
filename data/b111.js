@@ -612,7 +612,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 remote key or transmitter number, so none is printed. A replacement remote is a programming / provisioning job, not just a part sale — confirm by VIN and budget the procedure. (The fob BATTERY is its own entry in this batch, held for 2026 with the 2025 CR2032 figure pointed at, not stretched.) Grey rows are placeholders only.'
 }
 ], [22839,22866,22922]);
-RPF_REGISTER("g|2141", [
+RPF_REGISTER("g|2140", [
 // Batch1927 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -824,9 +824,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door latches split by door and side; a latch is condemned on mechanical + electrical evidence through the lock actuator circuit before it is renewed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Door Latch — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Latches split by door and integrate the lock actuator - a door that will not latch or lock is proven to power and the harness boot before the latch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31735,31972,32081,32189,32291,32393,32495,32597,32699,32801,32903,33006,33108,33217,33325,34062,34461,34757,34864,34969,35049]);
-RPF_REGISTER("g|2233", [
+], [31735,31972,32081,32189,32291,32393,32495,32597,32699,32801,32903,33006,33108,33217,33325,34062,34461,34757,34864,34969,35049,35194]);
+RPF_REGISTER("g|2232", [
 {
 partId: 'water-pump-union', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
 title: 'Water Pump Union Pipe - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (NOT EQUIPPED)',

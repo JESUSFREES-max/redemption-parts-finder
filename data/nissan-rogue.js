@@ -3825,5 +3825,1132 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> radiator hose O-rings seal the quick-connect hose joints on this range and are sized per joint; no size or number was verified in this build, so none is printed - O-rings are replaced (never reused) whenever a hose joint is opened. Confirm by VIN / joint before ordering. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batch 1867). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2156: Nissan Rogue 2021-2025 (T33) whole-car build - 2026-12-25
+{
+partId: 'glow-plugs', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Glow Plugs — 2021–2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> both Rogue engines in this range are gasoline - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only, and no diesel Rogue was sold in the US in this range. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Oil Pump — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The oil pump is engine-internal and differs between the 2.5L and the 1.5L VC-Turbo - the engine fitted is the referee, and low oil pressure is proven with a mechanical gauge before the pump is condemned. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Engine Oil Dipstick — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The dipstick is engine-specific (2.5L vs 1.5L VC-Turbo) - match the engine fitted; a broken handle or a hardened tube seal is judged at the tube, not guessed from a listing photo. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Magnetic Oil Drain Plug — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. A magnetic drain plug must match the pan thread exactly - thread size and pitch are measured off the old plug before ordering, never assumed from another Nissan; the crush washer is renewed at every oil change. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Grille Shutter (Active Air Flap) — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Active grille shutter fitment splits by trim and year in this range - a shutter fault is proven to the actuator and its signal before the shutter assembly is condemned, and the shutter is never deleted to clear a code. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Brake Drum — 2021–2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this Rogue uses four-wheel disc brakes with an electronic parking brake acting on the rear calipers - there is no service brake drum on this vehicle; rear braking is the rear pads and rotors entries. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'parking-brake-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Parking Brake Cable — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The parking brake on this range is electronic (EPB) - there is no long hand-brake cable run; what wears is the caliper actuator and its short harness, proven by scan and by actuator operation before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Steel Brake Line / Line Kit — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Steel lines are bent and flared to the car - line kits split by FWD vs AWD routing; a rusted line is replaced in steel or nickel-copper, never with compression fittings, and the whole circuit is bled and leak-proven after. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Intermediate Steering Shaft — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. A steering clunk is proven to the intermediate shaft U-joint versus the rack and the column before the shaft is condemned - shaft fitment splits by year in this range. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Coil Spring — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Springs split by FWD vs AWD and by trim weight - springs are replaced in axle pairs and the ride height is measured before and after; a sagging or broken spring is never matched by eye alone. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Leaf Spring — 2021–2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this Rogue uses coil springs at all four corners (multi-link rear) - there are no leaf springs on this vehicle in any form. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'horn', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Horn — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Horns split by high/low tone pair form; a dead horn is power, ground and the clock-spring path proven before the horn itself is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear View Camera — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The rear camera splits by trim - base view versus the around-view (360) system cameras are not interchangeable; a dark or flickering image is proven to power, ground and the harness at the liftgate hinge before the camera is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Park Assist Sensor — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Park sensors split by position (front/rear and inner/outer) and by painted versus unpainted form - the sensor that reports the fault is swapped side to side to prove sensor versus harness before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Exhaust Hanger / Insulator — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hangers are judged as a set - one torn insulator lets the system hang on the rest; the 2.5L and VC-Turbo exhaust routings differ, so the system fitted is the referee. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Flywheel / Flexplate — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Every Rogue in this range is CVT automatic - the engine carries a flexplate (drive plate), not a manual flywheel; ring-gear damage is proven at the starter engagement before the plate is condemned, and the transmission comes out to change it. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Driveshaft / Prop Shaft — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The prop shaft exists only on AWD cars - FWD Rogues have no driveshaft; a vibration is proven to the shaft U-joints and center bearing versus tires and wheel bearings before the shaft is condemned. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2157: Nissan Rogue 2021-2025 (T33) whole-car build - 2026-12-25
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Magnetic Transmission Drain Plug — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The CVT drain plug thread is measured off the old plug before ordering - CVT fluid level and condition are judged at the same time, and the correct Nissan CVT fluid spec for this unit is never substituted. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Magnetic Differential Drain Plug — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. AWD cars carry a rear differential and a transfer case, FWD cars do not - plug threads are measured off the old plugs, and gear oil condition at the plug is the first wear evidence read. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Transmission Dipstick — 2021–2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the CVT in this range is a sealed design with no owner dipstick - fluid level is set at the filler/overflow plug at a specified fluid temperature with the factory procedure; there is no factory dipstick to buy for this transmission. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hood-support-strut', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Hood Support Strut — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Struts are replaced in pairs and rated for the steel hood on this range - a weak strut is a head-injury risk, never propped; strut ends differ left/right on some years, so the side fitted is the referee. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Interior Light Bulbs — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Interior bulbs are matched to the verified bulb chart for the position (dome, map, cargo) - an LED upgrade is the house pick for this slot once a verified listing passes the gate; the LED hunt is owed and no LED number is printed unverified. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Wiper Arm — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Arms split front left/right and rear (liftgate) - a chattering or lifting blade is proven to the arm spring versus the blade before the arm is condemned; arm splines are indexed before removal so the park position is kept. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'A/C Evaporator Core — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. An evaporator leak is proven by dye/electronic leak detection at the drain and the case joints before the dash comes out - the expansion valve and the receiver/drier side are judged at the same opening, and the system is evacuated and recharged by weight. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'A/C Expansion Valve / Orifice Tube — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This system uses an expansion valve (not a fixed orifice tube) - a valve fault is proven by gauge pressures against a restriction or a failed sensing bulb before replacement; the valve is renewed whenever the evaporator is changed. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Wheel Center Cap — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Caps split by wheel diameter and design (steel vs alloy trims) - cap size is measured off the wheel fitted, never matched from a photo of another trim. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Hood — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hoods are sold unpainted and split by year in this range - panel identity is confirmed by the VIN and the hinge/latch hardware is transferred or renewed at fitting; freight damage is inspected before signing. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Hood Hinges — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hinges split left/right and bend in even light front impacts - a hood that sits high at the cowl is a hinge or latch proof, not an adjustment guess. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Hood Latch — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The latch and its release cable are judged together - a hood that will not latch is never tied down; latch fitment splits by year and the safety catch is function-proven after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Bumper Cover — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers split by trim and by park-sensor / camera provisions - an unprovisioned cover is not drilled to fit; covers ship unpainted and are test-fit before paint. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Bumper Cover — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers split by trim and sensor provisions and ship unpainted - test-fit before paint, and transfer the sensor harness with dielectric grease on every connector. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Bumper Reinforcement — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The reinforcement (impact bar) is a crash part - a bent bar is replaced, never straightened; fitment splits by year and the absorber foam is judged with it. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Bumper Bracket — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Brackets split by side and position and are the cheap part that decides whether a new cover sits flush - bent brackets are replaced with the cover job, not bent back. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Bumper Reinforcement — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The rear impact bar is a crash part - replaced, never straightened, after a rear impact; the absorber and brackets are judged with it. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2158: Nissan Rogue 2021-2025 (T33) whole-car build - 2026-12-25
+{
+partId: 'front-fender', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Fender — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fenders split left/right and ship unpainted - test-fit before paint; the liner and its clips are renewed where they break at removal, which is most of them. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Quarter Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Quarter panels are weld-on structural panels - this is body-shop work, cut and welded, not a bolt-on; identity and cut lines come from the VIN and the factory body manual. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Front Door Shell — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door shells split left/right and ship unpainted, bare - all internals transfer; a shell is judged against repair of the original door on cost and rust before ordering. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Door Shell — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door shells split left/right and ship unpainted, bare - all internals transfer; check the harness boot at the hinge pillar for broken wires whenever a door is apart. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Exterior Door Handle — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Handles split by side, by front/rear, and by smart-key (touch sensor) versus plain form - the form fitted is the referee; a handle that pulls free is usually the bracket behind it, proven before ordering. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Door Latch — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Latches split by door and integrate the lock actuator - a door that will not latch or lock is proven to power and the harness boot before the latch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Door Hinge — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hinges split by door and by upper/lower - a sagging door is proven to hinge pins/bushings versus a bent hinge before parts are ordered; doors are supported before a hinge is unbolted. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Door Check Strap — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Check Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The check strap is what stops the door swinging into the fender - a popping or loose door is the strap or its mounting, both proven by hand before ordering. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Grille — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Grilles split by trim and by front-camera provision - the camera form is not interchangeable with the plain form; clips break at removal and are renewed with the job. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Trunk Lid — 2021–2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this Rogue is a hatchback SUV - it has a liftgate, not a trunk lid; the rear closure panel is the Liftgate / Hatch entry. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Liftgate / Hatch — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The liftgate splits by manual versus power form and by rear-camera / wiper provisions - shells ship unpainted and bare; power-liftgate struts are judged with the shell job. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Tailgate (Truck) — 2021–2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this Rogue is a crossover SUV with a liftgate - it has no truck tailgate; the rear closure is the Liftgate / Hatch entry. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rocker-panel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rocker Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Rocker panels split left/right - covers are cosmetic over a structural rocker; rust in the structure is body work, not a cover, and is judged with the panel off. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Emblems & Nameplates — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Emblems are model/trim-specific adhesive or clip parts - the badge fitted is photographed before removal so the replacement matches font and finish; old adhesive is fully removed before fitting. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fuel Filler Door — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The filler door and its hinge/spring are judged together - a door that will not stay closed is usually the latch/spring, proven by hand before the door itself is ordered. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Cowl Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The cowl grille panel splits by wiper and washer routing - a cabin water leak at the cowl is proven by a water test before the panel is condemned, and the cabin filter is checked for water damage at the same time. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Window Glass (Backlite) — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The backlite is the liftgate glass, with defroster grid and wiper provision - glass is bonded; this is glass-shop work with the defroster connector transferred and proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Door Window Glass — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door glass splits by door and by tempered versus laminated acoustic form on higher trims - the form fitted is the referee, read off the glass bug (maker mark) on the old glass. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2159: Nissan Rogue 2021-2025 (T33) whole-car build - 2026-12-25
+{
+partId: 'quarter-window-glass', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Quarter Window Glass — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Quarter glass splits left/right and is bonded - glass-shop work; the molding is usually destroyed at removal and is renewed with the glass. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Window Regulator — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Regulators split by door and are judged with the motor - a slow or tilted window is proven to regulator cables/guides versus the motor before either is ordered. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Window Motor — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Motors split by door and integrate the anti-pinch module on auto-up forms - after fitting, the auto function is re-initialized per the factory procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Power Window Switch — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The master switch (driver door) and the single switches are different parts - a dead window is proven at the switch, the motor and the door-boot harness before any of them is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Side Mirror Glass — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mirror glass splits by side, by heated versus plain, and by blind-spot form - the glass fitted is the referee; the heating element is proven with a test light before the glass is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Interior Rearview Mirror — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mirrors split by manual dimming versus auto-dimming and by camera-display forms on higher trims - the form fitted is the referee, and a loose mirror is the mount button, not the mirror. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Sunroof Glass Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: only panoramic-roof Rogues carry this panel - the glass and its seal are judged together, and a leak is proven to drains versus seal by a water test before the glass is ordered. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Sunroof Motor — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: panoramic-roof cars only - a dead roof is proven to power, the switch and the motor in that order, and the roof is re-initialized after motor work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Windshield Washer Nozzles — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Nozzles split by hood versus cowl mounting in this range and clog before they fail - a weak spray is proven at the pump and the hose check valve before nozzles are ordered. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Seat Belt Assembly — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Belts are position-specific (front/rear, left/right) safety parts with pretensioners - after any crash deployment the assembly is replaced, never repaired; the VIN decides the exact assembly. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Seat Belt Buckle — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Buckles are position-specific and carry the belt-reminder switch on front seats - a buckle that will not latch is replaced, never opened or lubricated into working. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Seat Track / Adjuster — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Tracks split by manual versus power seats - a rocking seat is proven to the track versus the seat frame mounts before ordering; seat bolts are torqued to spec at fitting. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Power Seat Motor — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Power-seat motors split by function (slide, recline, lift) - a dead function is proven at the switch and motor before either is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Headrest — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Headrests split by seat row and trim material - active head restraints on front seats are safety parts and are never modified; the trim code from the door jamb decides the match. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Dashboard / Instrument Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The dash panel is trim-code specific and its removal is airbag-adjacent work - battery disconnected and airbag procedures followed; squeaks are proven to mounts/clips before a panel is condemned. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Instrument Cluster — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Clusters split by trim (analog versus full digital display in this range) and are mileage/programming parts - a cluster swap is dealer-programming work, arranged before the part is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Center Console — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Console parts split by trim and by electronic-parking-brake / drive-mode switch provisions - the whole console is rarely the part; the lid, bin or trim piece that failed is identified first. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Interior Door Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door panels split by door and trim - clips break at removal and are renewed as a set; a panel-off job is when the latch, regulator and speaker are all judged together. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2160: Nissan Rogue 2021-2025 (T33) whole-car build - 2026-12-25
+{
+partId: 'carpet', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Carpet / Floor Liner — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Carpet is trim/color-code specific and molded to the floor - the trim code from the door jamb decides the match; a soaked carpet is dried and the leak source proven, not just replaced. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Headliner — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Headliners split by sunroof versus plain roof and ship oversize - creasing at install is the common failure, so two people and the factory clip order are the method. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Sun Visor — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Visors split by side and by lighted-mirror form - the form fitted is the referee; a drooping visor is the clip/pivot, proven by hand before the visor is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Glove Box Door / Assembly — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The box door, latch and damper are judged separately - a door that drops is usually the damper or latch, not the whole assembly. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Steering Wheel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Wheels split by trim (heated, control provisions) and are airbag-adjacent work - battery disconnected, clock spring centered, airbag procedures followed exactly. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Airbag Module — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The SRS module is a crash-record safety part - after deployment it is replaced and the system is scanned and proven; modules are VIN/programming specific. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Clock Spring (SRS) — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The clock spring (spiral cable) is centered before fitting and the wheels are never turned with it disconnected - a horn/cruise/airbag-light cluster of faults is the classic proof pattern. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Shift Knob — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Shift Knob - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The CVT shifter knob and its button are judged together - a knob that will not release from Park is the interlock/button proven first, never forced. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Pedal Pads — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Pads are wear items judged by grip - a worn-smooth brake pedal pad is a slip hazard and is replaced, not glued; the accelerator is a pedal assembly, not a pad, on this range. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Body Side Molding — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Body Side Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Moldings split by side/position and are adhesive+clip parts - old adhesive is fully removed and the panel is warm before fitting, or the molding lifts within a season. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Window Surround / Belt Molding — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Belt moldings split by door and carry the glass run seal - a wind whistle at speed is proven to the belt molding versus the door weatherstrip by a tape test before ordering. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Fender / Wheel Arch Molding — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Arch moldings split by corner and break clips at removal - clips are renewed as a set with the molding job. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Mud Guards / Splash Guards — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Guards are sold by axle pair and split by trim (rocker/flare provisions) - the set fitted is the referee; screws and clips are renewed at fitting. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Running Boards / Side Steps — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION/ACCESSORY form: boards are an accessory fit on this crossover, mounted to the rocker structure - brackets are rated parts and are never improvised; a loose board is brackets proven before boards. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Roof Rails & Cross Bars — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Rails are factory-fitted on most trims while cross bars are the accessory part - bar fit splits by rail form; load ratings on the bars are respected, they are not roof structure. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'License Plate Bracket — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Brackets split front (where required) versus rear - the front bracket is a drill-fit part positioned from the bumper marks, never eyeballed. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Antenna Mast — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The roof antenna on this range is a shark-fin form carrying radio/GPS/telematics - a reception fault is proven at the fin and its connectors before the head unit is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Side Mirror Cover / Cap — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Caps split by side, by turn-signal provision, and painted versus textured form - caps ship unpainted in the painted form; test-fit before paint. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2161: Nissan Rogue 2021-2025 (T33) whole-car build - 2026-12-25
+{
+partId: 'spoiler', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Spoiler — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The liftgate spoiler carries the high brake lamp on this range - a lamp fault is proven at the spoiler harness before the spoiler is condemned; spoilers ship unpainted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Door Weatherstrip Seal — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door seals split by door - a water or wind leak is proven by a paper-drag / water test to the exact seal before a set is ordered; seals are fitted without stretching, corners first. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this SUV this is the liftgate seal - a cargo-area water leak is proven to the seal versus the lamp and glass seals by a water test before ordering. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Window Run Channel Seal — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Run channels split by door - a slow or binding window is proven to a dry/swollen channel (silicone care first) versus the regulator before parts are ordered. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Windshield Seal / Weatherstrip — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The windshield is bonded - the visible molding is a finish part, not the seal; a leak at the glass edge is a re-bond (glass-shop) job, not a weatherstrip swap. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Hood Seal — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood seals split front (cowl/radiator support) versus rear - a seal that has taken a flat set is replaced, not shimmed; engine-bay water at the cowl is proven to this seal versus the cowl panel. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Sunroof Seal — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: panoramic-roof cars only - a roof leak is proven to clogged drains (the usual cause) versus the seal by a water test before the seal is ordered; drains are cleared first, every time. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Floor Mats — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: mats are vehicle-specific molded/carpet forms - the driver mat must anchor on the factory retention posts and never ride over the pedals; universal mats that can slide are not a fit for the driver side. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Seat Covers — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: covers must be side-airbag compatible for the front seats (seat-mounted airbags) - a non-airbag cover over a seat airbag is a safety defect, not a style choice; the airbag tag on the seat is the referee. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Windshield Sunshade — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: a fitted shade matches the windshield and the mirror/camera cutout - a shade that fouls the camera housing is the wrong form for this car. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Phone Mount — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: mounts are judged by grip and by not blocking the driver airbag, vent controls or the camera view - a mount that requires drilling the dash is not endorsed. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Portable Jump Starter — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: a lithium jump pack is sized to the engine (gas V6-class packs cover this car) and is kept charged - a pack is a starting aid, not a fix for a dead battery or a bad starter, both proven separately. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Portable Tire Inflator — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: an inflator is judged by duty cycle and gauge accuracy - the placard pressure (door jamb) is the target, and a tire that keeps losing air gets a leak proof, not weekly top-ups. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Cargo Organizer / Net — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: organizers must fit the cargo floor form and not foul the spare-tire well access or the rear seat fold - measured to the car, not bought by a generic size claim. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Steering Wheel Cover — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: a cover must match the wheel diameter and never slip on the rim - a loose cover is removed, not driven on; heated-wheel cars lose the heating benefit under a thick cover, stated plainly. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Key Fob Cover / Case — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: covers must match the fob button layout for this range and never block the mechanical key release - the fob form fitted is the referee. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Roadside Emergency Kit — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: a kit is judged by contents that work - jack/lug tools that fit this car, a real first-aid set, triangles/flares and cables or a jump pack; expired or toy-grade contents are called out. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Car Cover — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: covers split by indoor versus outdoor (breathable, UV) duty and are sized to this SUV form - a cover on a dirty car grinds the paint, stated plainly; the antenna form is allowed for. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2162: Nissan Rogue 2021-2025 (T33) year-scope closers x6 - 2026-12-25
+{
+partId: 'intercooler-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2021,
+title: 'Intercooler Water Pump — 2021–2021 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2021 Rogue 2.5L is naturally aspirated - it has no turbocharger and no intercooler, so there is no intercooler water pump; the 2022-2025 VC-Turbo cars use an air-to-air intercooler, covered in their own scope. (2021 Nissan Rogue, T33 generation, 2.5L PR25DD GAS, CVT, FWD or AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2021,
+title: 'Intercooler Coolant — 2021–2021 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2021 Rogue 2.5L is naturally aspirated with no intercooler circuit - there is no separate intercooler coolant on this car; engine coolant is the Engine Coolant entry. (2021 Nissan Rogue, T33 generation, 2.5L PR25DD GAS, CVT, FWD or AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2021,
+title: 'Drive Belt Tensioner — 2021–2021 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2162). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The 2021 2.5L accessory drive tensioner is judged by belt condition, pulley bearing play and tensioner arm travel - a chirp is proven to the tensioner versus the belt and idlers before parts are ordered. (2021 Nissan Rogue, T33 generation, 2.5L PR25DD GAS, CVT, FWD or AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Nissan', model: 'Rogue', y0: 2024, y1: 2025,
+title: 'Rear Shock Mount — 2024–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2162). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Rear mounts are renewed with the rear shocks as a rule - a clunk over bumps is proven to the mount versus the shock and sway links before ordering; mounts split by FWD vs AWD ride height. (2024-2025 Nissan Rogue, T33 generation, 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Nissan', model: 'Rogue', y0: 2024, y1: 2025,
+title: 'CV Axle — 2024–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2162). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Axles split by side and by FWD vs AWD - a click on turns is the outer joint, a vibration under load is the inner joint or the shaft support bearing on the long side; the axle nut is renewed and torqued to spec, never reused. (2024-2025 Nissan Rogue, T33 generation, 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Nissan', model: 'Rogue', y0: 2024, y1: 2025,
+title: 'Spare Tire & Jack Kit — 2024–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Spare Tire & Jack Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2162). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Kit contents split by trim - some cars carry a temporary spare and tools, others a tire inflator/sealant mobility kit instead; what is in the well of the car fitted is the referee, and a missing jack is replaced as the kit, not pieced from another model. (2024-2025 Nissan Rogue, T33 generation, 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [166,167,168,169,407,408,409,410,411,412,4382,4383,4384,4385,4386,4387,4388,4389,4390,4391,4392,4393,4394,4395,4396,4397,4398,4399,4400,4401,5548,5549,5550,5551,5552,5553,5554,5555,5556,5557,5558,5559,5560,5561,5562,5563,5564,5565,5566,6958,6959,6960,6961,6962,6963,6964,6965,6966,6967,6968,6969,6970,6971,6972,6973,6974,6975,6976,6977,6978,7577,7578,7579,7580,7581,7582,7583,7584,7585,7586,7587,7588,7589,7590,7591,7592,7593,7594,7595,7596,13492,13493,13494,13495,13496,13497,13498,13499,13500,13501,13502,13503,13504,13505,13506,13507,13508,13509,13510,13511,13512,13513,13514,13515,13516,13517,13518,13519,13520,13521,13522,13523,13524,17184,17185,17186,17187,17188,17189,17190,17191,17192,17193,17194,17195,17196,17197,17198,17199,17200,17201,17202,17203,17204,17205,17206,17207,17208,17209,17210,17211,17212,17213,17214,17215,17216,17217,17218,17219,17220,17221,17222,17223,17224,17225,17737,17738,17739,17740,17741,17742,17743,17744,17745,17746,17747,17748,17749,17750,17751,17752,17753,17754,17755,17756,17757,17758,17759,17760,17761,17762,17763,17764,17765,17766,17767,17768,17769,17770,17771,17772,17773,17774,17775,17776,17777,17778,17779,31038,31039,31040,31041,31042,31043,31044,31045,31046,31047,31048,31049,31050,31051,31052,31053,31054,31055,31056,31057,31058,31059,31060,31061,31062,31063,31064,31065,31066,31067,31068,31069,31070,31071,31072,31073,31074,31075,31076,31077,31078,31079,31080,31081,31082,31083,31084,31085,31086,31087,31088,31089,31090,31091,31092,31093,31094,31095,31096,31097,31098,31099,31100,31101,31102,31103,31104,31105,31106,31107,31108,31109,31110,31111,31112,31113,31114,31115,31116,31117,31118,31119,31120,31121,31122,31123,31124,31125,31126,31127,31128,31129,31130,31131,31132,31133,31134,31135,31136,31137,31138,31139,31140,31141,31142,31143,31144,31145,31146,31147,31148,31149,31150,31151,31152,31153,31154,31155,31156,31157,31158,31159,31160,31161,31162,31163,31164,31165,31166,31167,31168,31169,31170,31171,31172,31173,31174,31175,31176,31177,31178,31179,31180,31181,31182,31183,31184,31185,31186,31187,31188,31189,31190,31191,31192,31193,31194,31195,31196,31197,31198,31199,31200,31201,31202,31203,31204,31205,31206,31207]);
+], [166,167,168,169,407,408,409,410,411,412,4382,4383,4384,4385,4386,4387,4388,4389,4390,4391,4392,4393,4394,4395,4396,4397,4398,4399,4400,4401,5548,5549,5550,5551,5552,5553,5554,5555,5556,5557,5558,5559,5560,5561,5562,5563,5564,5565,5566,6958,6959,6960,6961,6962,6963,6964,6965,6966,6967,6968,6969,6970,6971,6972,6973,6974,6975,6976,6977,6978,7577,7578,7579,7580,7581,7582,7583,7584,7585,7586,7587,7588,7589,7590,7591,7592,7593,7594,7595,7596,13492,13493,13494,13495,13496,13497,13498,13499,13500,13501,13502,13503,13504,13505,13506,13507,13508,13509,13510,13511,13512,13513,13514,13515,13516,13517,13518,13519,13520,13521,13522,13523,13524,17184,17185,17186,17187,17188,17189,17190,17191,17192,17193,17194,17195,17196,17197,17198,17199,17200,17201,17202,17203,17204,17205,17206,17207,17208,17209,17210,17211,17212,17213,17214,17215,17216,17217,17218,17219,17220,17221,17222,17223,17224,17225,17737,17738,17739,17740,17741,17742,17743,17744,17745,17746,17747,17748,17749,17750,17751,17752,17753,17754,17755,17756,17757,17758,17759,17760,17761,17762,17763,17764,17765,17766,17767,17768,17769,17770,17771,17772,17773,17774,17775,17776,17777,17778,17779,31038,31039,31040,31041,31042,31043,31044,31045,31046,31047,31048,31049,31050,31051,31052,31053,31054,31055,31056,31057,31058,31059,31060,31061,31062,31063,31064,31065,31066,31067,31068,31069,31070,31071,31072,31073,31074,31075,31076,31077,31078,31079,31080,31081,31082,31083,31084,31085,31086,31087,31088,31089,31090,31091,31092,31093,31094,31095,31096,31097,31098,31099,31100,31101,31102,31103,31104,31105,31106,31107,31108,31109,31110,31111,31112,31113,31114,31115,31116,31117,31118,31119,31120,31121,31122,31123,31124,31125,31126,31127,31128,31129,31130,31131,31132,31133,31134,31135,31136,31137,31138,31139,31140,31141,31142,31143,31144,31145,31146,31147,31148,31149,31150,31151,31152,31153,31154,31155,31156,31157,31158,31159,31160,31161,31162,31163,31164,31165,31166,31167,31168,31169,31170,31171,31172,31173,31174,31175,31176,31177,31178,31179,31180,31181,31182,31183,31184,31185,31186,31187,31188,31189,31190,31191,31192,31193,31194,31195,31196,31197,31198,31199,31200,31201,31202,31203,31204,31205,31206,31207,35155,35156,35157,35158,35159,35160,35161,35162,35163,35164,35165,35166,35167,35168,35169,35170,35171,35172,35173,35174,35175,35176,35177,35178,35179,35180,35181,35182,35183,35184,35185,35186,35187,35188,35189,35190,35191,35192,35193,35194,35195,35196,35197,35198,35199,35200,35201,35202,35203,35204,35205,35206,35207,35208,35209,35210,35211,35212,35213,35214,35215,35216,35217,35218,35219,35220,35221,35222,35223,35224,35225,35226,35227,35228,35229,35230,35231,35232,35233,35234,35235,35236,35237,35238,35239,35240,35241,35242,35243,35244,35245,35246,35247,35248,35249,35250,35251,35252,35253,35254,35255,35256,35257,35258,35259,35260,35261,35262,35263,35264,35265,35266]);

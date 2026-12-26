@@ -772,7 +772,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [22647,22890]);
-RPF_REGISTER("g|2038", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -854,7 +854,7 @@ rows: [
 companion: '<b>Held honestly:</b> held, not marked not equipped: the IPU module fan on the 2020-2022 CR-V Hybrid is verified to exist, but no Honda source read in this build lists a serviceable battery-fan filter part, replacement item or service interval for this car (unlike Toyota hybrids, which do carry serviceable fan filters). No filter number is printed until a Honda catalog shows one; the service action Honda does publish is keeping the IPU air intake clear of obstruction. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26694,29245,29436,29795,30220,30441,30835,31921]);
-RPF_REGISTER("g|2119", [
+RPF_REGISTER("g|2118", [
 // Batch1925 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1066,5 +1066,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. evaporator cores split by model-year form; a core is condemned on leak evidence at the core (dye/electronic detector at the drain/vents), never on low charge alone - low charge is leak-proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'A/C Evaporator Core — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. An evaporator leak is proven by dye/electronic leak detection at the drain and the case joints before the dash comes out - the expansion valve and the receiver/drier side are judged at the same opening, and the system is evacuated and recharged by weight. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31712,31949,32061,32173,32275,32376,32478,32581,32683,32785,32887,32989,33092,33201,33309,34125,34433,34733,34848,34954,35136]);
+], [31712,31949,32061,32173,32275,32376,32478,32581,32683,32785,32887,32989,33092,33201,33309,34125,34433,34733,34848,34954,35136,35178]);

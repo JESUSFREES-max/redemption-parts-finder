@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20611,22510,22550,22590,22633]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'window-switch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Window Switch - 2017-2022 Honda CR-V (HELD)',
@@ -1184,5 +1184,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. switches split by position (master vs single) and content; a switch is condemned on circuit evidence through the window circuit before it is renewed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Power Window Switch — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The master switch (driver door) and the single switches are different parts - a dead window is proven at the switch, the motor and the door-boot harness before any of them is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31751,32097,32205,32307,32409,32511,32613,32715,32817,32919,33022,33124,33233,33341,33767,34075,34477,34773,34880,34984,35083]);
+], [31751,32097,32205,32307,32409,32511,32613,32715,32817,32919,33022,33124,33233,33341,33767,34075,34477,34773,34880,34984,35083,35210]);

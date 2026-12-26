@@ -827,7 +827,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no rear cabin air filter on this truck - a single front cabin filter form (where fitted) lives on the cabin-air-filter entry. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [25981,31187,31373,34160,34397,34700]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -929,7 +929,7 @@ rows: [
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: coolant type and capacity follow the engine fitted, and the coolant colour/spec changed inside this range by model year; no Ford specification line was verified first-hand in this build, so no spec or colour is printed as settled - the owner manual and the coolant reservoir label on the actual vehicle are the referees. Never mix coolant types. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26885,27039,27261,27470,28398,29750,29965,30176,30397,31563]);
-RPF_REGISTER("g|2055", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -971,7 +971,7 @@ rows: [
 companion: '<b>Held honestly:</b> water-cooled charge-air cooling applies only to forms so equipped in this range; no pump number was verified in this build, so none is printed - the cooling package on the actual truck is the referee, and a pump is condemned on proven flow evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28507,28909,30516,30896]);
-RPF_REGISTER("g|2202", [
+RPF_REGISTER("g|2201", [
 {
 partId: 'steering-wheel-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Steering Wheel Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1151,5 +1151,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). a steering wheel cover is a universal accessory - no Nissan OE part number exists for it; a cover is matched by wheel diameter and must never slip on the rim. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Steering Wheel Cover — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: a cover must match the wheel diameter and never slip on the rim - a loose cover is removed, not driven on; heated-wheel cars lose the heating benefit under a thick cover, stated plainly. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31798,32252,32354,32558,32660,32762,32864,32966,33069,33171,33280,33388,34119,34524,34820,34927,35032,35112]);
+], [31798,32252,32354,32558,32660,32762,32864,32966,33069,33171,33280,33388,34119,34524,34820,34927,35032,35112,35257]);

@@ -981,7 +981,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, and this merged scope includes the OCTA, whose element was expressly NOT asserted in this catalog\'s live 2025 layer, so no number is headlined here. CARRIED CONTEXT (labelled, not a 2026 headline): the live 2025 layer carries <b>LR129322</b> for the Ingenium cars and the 5.0L V8 (OCTA excluded) — named here only so the carried context is auditable; it is not asserted for 2026 and never for the OCTA. <b>Trap:</b> the OCTA\'s uprated intake/cooling hardware means a standard Defender element must never be assumed for it. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [23351,23381]);
-RPF_REGISTER("g|1972", [
+RPF_REGISTER("g|1971", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Rear Brake Pads — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1184,7 +1184,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear pads split by rear disc vs rear drum form (both were built in this range) and by cab/bed brake package; the brake form fitted is proven at the wheel before ordering, and pads are renewed per axle with hardware. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26085,26798,27083,27305,27514,27742,27953,28123,28934,29348,29661,29886,30087,30307,30712,31474,31693,33943,33964,34197]);
-RPF_REGISTER("g|2170", [
+RPF_REGISTER("g|2169", [
 {
 partId: 'carpet', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Carpet / Floor Liner - 2017-2022 Honda CR-V (HELD)',
@@ -1394,5 +1394,16 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. carpets split by colour and drive form (RWD vs AWD floor forms differ); a carpet is matched by colour and drive fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2160: Nissan Rogue 2021-2025 (T33) whole-car build - 2026-12-25
+{
+partId: 'carpet', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Carpet / Floor Liner — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Carpet is trim/color-code specific and molded to the floor - the trim code from the door jamb decides the match; a soaked carpet is dried and the leak source proven, not just replaced. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31766,32006,32118,32220,32322,32421,32526,32628,32730,32832,32931,33037,33139,33248,33356,34089,34492,34788,34895,34999,35069]);
+], [31766,32006,32118,32220,32322,32421,32526,32628,32730,32832,32931,33037,33139,33248,33356,34089,34492,34788,34895,34999,35069,35225]);

@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
 ], [22651,22731,22772]);
-RPF_REGISTER("g|2184", [
+RPF_REGISTER("g|2183", [
 {
 partId: 'roof-rack', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Roof Rails & Cross Bars - 2017-2022 Honda CR-V (HELD)',
@@ -834,9 +834,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. this sedan has no factory roof rails; cross bars are an accessory form that clamps to the roof - bars are matched by the accessory form fitted and their load rating is the rating of the system fitted, never assumed. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Roof Rails & Cross Bars — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Rails are factory-fitted on most trims while cross bars are the accessory part - bar fit splits by rail form; load ratings on the bars are respected, they are not roof structure. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31780,32023,32132,32234,32336,32435,32540,32642,32744,32846,32945,33051,33153,33262,33370,34103,34506,34802,34909,35014,35094]);
-RPF_REGISTER("g|2194", [
+], [31780,32023,32132,32234,32336,32435,32540,32642,32744,32846,32945,33051,33153,33262,33370,34103,34506,34802,34909,35014,35094,35239]);
+RPF_REGISTER("g|2193", [
 {
 partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Seal - 2017-2022 Honda CR-V (HELD)',
@@ -1036,9 +1046,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. a sunroof was an option form on this range - cars without the option have no sunroof seal to buy; on fitted cars the seal splits by sunroof form and a leak is the seal and the drains proven together. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Sunroof Seal — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: panoramic-roof cars only - a roof leak is proven to clogged drains (the usual cause) versus the seal by a water test before the seal is ordered; drains are cleared first, every time. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31790,32033,32142,32244,32346,32445,32550,32652,32754,32856,32955,33061,33163,33272,33380,34113,34812,34919,35024,35104]);
-RPF_REGISTER("g|2250", [
+], [31790,32033,32142,32244,32346,32445,32550,32652,32754,32856,32955,33061,33163,33272,33380,34113,34812,34919,35024,35104,35249]);
+RPF_REGISTER("g|2249", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2004,
 title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.3L V6 GAS)',

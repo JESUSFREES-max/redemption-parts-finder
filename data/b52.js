@@ -1319,7 +1319,7 @@ rows: [
 companion: 'This transaxle has <b>no transmission dipstick</b> — fluid level is set at the overflow plug with the fluid at the specified temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
 }
 ], [25286,26641,28492,29103]);
-RPF_REGISTER("g|2027", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'front-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Front Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1561,7 +1561,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. front axle fluid fits 4WD trucks; capacity and grade are stated for the axle fitted - the fill is judged by the axle code, not habit. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26670,26871,27025,27247,27456,27685,27898,28112,28303,28538,28776,28990,29320,29483,29712,30381,30784,30977,31363,31546,31869,34152,34387,34691]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Exterior Light Bulbs (general view) - 2016-2021 Honda Civic (HELD)',
@@ -1583,7 +1583,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the exterior bulbs on this car are covered in their own entries (headlight, turn signal, brake light, license plate, fog) - order from those entries. This general view exists so the bulbs are findable under the tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29989,30204]);
-RPF_REGISTER("g|2264", [
+RPF_REGISTER("g|2263", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

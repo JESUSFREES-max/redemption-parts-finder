@@ -791,7 +791,7 @@ rows: [
 companion: 'Capacities <b>verified for 2026 for the F-350</b>: the genuine 2026 owner\'s manual (Fuel Tank Capacity - Gasoline / - Diesel, printed pp.216-217), complete-vehicle lines only: <b>gas 34.0 gal for every wheelbase except 176-in, which takes 48.0 gal; diesel 29.0 gal (142/148-in wheelbase), 34.0 gal (160/164-in), 48.0 gal (176-in)</b>. Ford Media\'s 2026 Technical Specifications print the same ladder by cab and do NOT split it by model — the F-350 (SRW or DRW) takes these same complete-vehicle tanks; that sameness was read in both sources this run, not assumed from the F-250 layer. The incomplete-vehicle and aft-axle tank lines in the shared Super Duty book are chassis-cab figures and are NOT claimed for an F-350 pickup. Confirm your wheelbase before ordering; tank, pump module and sender numbers HELD by VIN. Grey rows.'
 }
 ], [19691,19733]);
-RPF_REGISTER("g|2142", [
+RPF_REGISTER("g|2141", [
 {
 partId: 'door-hinge', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Hinge - 2017-2022 Honda CR-V (HELD)',
@@ -1012,9 +1012,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. door hinges split by door, side and upper vs lower position; a hinge is matched by door, side and position - sag is the hinge and its pin proven, not the striker adjusted to hide it. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Door Hinge — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hinges split by door and by upper/lower - a sagging door is proven to hinge pins/bushings versus a bent hinge before parts are ordered; doors are supported before a hinge is unbolted. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31736,31973,32082,32190,32292,32394,32496,32598,32700,32802,32904,33007,33109,33218,33326,33750,34063,34462,34758,34865,34970,35050]);
-RPF_REGISTER("g|2150", [
+], [31736,31973,32082,32190,32292,32394,32496,32598,32700,32802,32904,33007,33109,33218,33326,33750,34063,34462,34758,34865,34970,35050,35195]);
+RPF_REGISTER("g|2149", [
 {
 partId: 'rear-window-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Window Glass (Backlite) - 2017-2022 Honda CR-V (HELD)',
@@ -1214,5 +1224,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear glass splits by content (defroster/antenna forms differ); glass is matched by content fitted - glass work is specialist work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Window Glass (Backlite) — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The backlite is the liftgate glass, with defroster grid and wiper provision - glass is bonded; this is glass-shop work with the defroster connector transferred and proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31746,32092,32200,32302,32404,32506,32608,32710,32812,32914,33017,33119,33228,33336,34071,34472,34768,34875,34979,35078]);
+], [31746,32092,32200,32302,32404,32506,32608,32710,32812,32914,33017,33119,33228,33336,34071,34472,34768,34875,34979,35078,35205]);

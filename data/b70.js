@@ -646,7 +646,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) tank tables print All models (not plug-in hybrid) at 16.4 gal, the GLC 350 e at 12.9 gal, and an AMG table naming only the <b>Mercedes-AMG GLC 53 4MATIC+ at 16.4 gal, reserve 1.8 gal</b> — <b>no GLC 63 S E PERFORMANCE tank figure is printed in the 2026 book</b>, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer reports the 2025 book\'s AMG E PERFORMANCE table at <b>17.2 gal (65.0 liters), reserve 2.6 gal (10.0 liters)</b> — labelled carried; do not plan range or order tank hardware off it without confirming by VIN. Part numbers HELD. Grey rows.'
 }
 ], [22986,23063]);
-RPF_REGISTER("g|2203", [
+RPF_REGISTER("g|2202", [
 {
 partId: 'key-fob-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Key Fob Cover / Case - 2017-2022 Honda CR-V (HELD)',
@@ -826,9 +826,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). a fob cover is a universal accessory case for this car smart key - no Nissan OE part number exists for it; a cover is matched by the fob button form fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Key Fob Cover / Case — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: covers must match the fob button layout for this range and never block the mechanical key release - the fob form fitted is the referee. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31799,32253,32355,32559,32661,32763,32865,32967,33070,33172,33281,33389,34120,34525,34821,34928,35033,35113]);
-RPF_REGISTER("g|2252", [
+], [31799,32253,32355,32559,32661,32763,32865,32967,33070,33172,33281,33389,34120,34525,34821,34928,35033,35113,35258]);
+RPF_REGISTER("g|2251", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2004,
 title: 'Glow Plugs — 2001–2004 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LB7)',

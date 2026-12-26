@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23106,23107,23249]);
-RPF_REGISTER("g|2175", [
+RPF_REGISTER("g|2174", [
 {
 partId: 'airbag-module', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Airbag Module - 2017-2022 Honda CR-V (HELD)',
@@ -922,5 +922,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. airbag modules split by position and model-year form; this is a safety system part - matched by VIN only, deployed or fault-coded units are renewed never repaired, and the system is discharged before work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Airbag Module — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The SRS module is a crash-record safety part - after deployment it is replaced and the system is scanned and proven; modules are VIN/programming specific. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31771,32011,32123,32225,32327,32426,32531,32633,32735,32837,32936,33042,33144,33253,33361,34094,34497,34793,34900,35005,35074]);
+], [31771,32011,32123,32225,32327,32426,32531,32633,32735,32837,32936,33042,33144,33253,33361,34094,34497,34793,34900,35005,35074,35230]);

@@ -757,7 +757,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
 ], [23127,23227,23228]);
-RPF_REGISTER("g|2137", [
+RPF_REGISTER("g|2136", [
 {
 partId: 'rear-quarter-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Quarter Panel - 2017-2022 Honda CR-V (HELD)',
@@ -957,9 +957,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear quarter panels split by side; a quarter is matched by side fitted and painted by the paint code - this is welded body work, not a bolt-on. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Quarter Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Quarter panels are weld-on structural panels - this is body-shop work, cut and welded, not a bolt-on; identity and cut lines come from the VIN and the factory body manual. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31731,31968,32077,32185,32287,32389,32491,32593,32695,32797,32899,33002,33104,33213,33321,34254,34457,34860,34965,35045]);
-RPF_REGISTER("g|2218", [
+], [31731,31968,32077,32185,32287,32389,32491,32593,32695,32797,32899,33002,33104,33213,33321,34254,34457,34860,34965,35045,35190]);
+RPF_REGISTER("g|2217", [
 {
 partId: 'grille-shutter', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Grille Shutter - 2024-2026 Lexus TX 350 (HELD)',

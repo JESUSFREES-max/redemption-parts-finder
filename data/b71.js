@@ -847,7 +847,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Porsche primary source read this run prints a 2026 lamp assembly number or lighting type, so neither is printed. The assembly splits by side and by lighting equipment, so confirm by VIN and by the lamp fitted to the actual car before ordering. Carried context from the 2025 layer, labelled as such: that layer records LED units serviced at the assembly level. This scope is new in the 2026 layer (the 2025 layer carried lighting under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23043,23123]);
-RPF_REGISTER("g|2113", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'brake-lines', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Steel Brake Line / Line Kit - 2017-2022 Honda CR-V (HELD)',
@@ -1037,9 +1037,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. brake lines split by position along the car; a line is matched by position fitted - a corroded line is renewed in steel, and every disturbed connection is pressure-proven before the car moves. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Steel Brake Line / Line Kit — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Steel lines are bent and flared to the car - line kits split by FWD vs AWD routing; a rusted line is replaced in steel or nickel-copper, never with compression fittings, and the whole circuit is bled and leak-proven after. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31705,32054,32160,32262,32364,32466,32568,32772,32874,32976,33080,33185,33293,34019,34317,34627,34832,34938,35127]);
-RPF_REGISTER("g|2213", [
+], [31705,32054,32160,32262,32364,32466,32568,32772,32874,32976,33080,33185,33293,34019,34317,34627,34832,34938,35127,35162]);
+RPF_REGISTER("g|2212", [
 {
 partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Trunk / Liftgate Weatherstrip - 2010-2015 Toyota Prius (HELD)',

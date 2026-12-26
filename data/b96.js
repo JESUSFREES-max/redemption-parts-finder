@@ -1223,7 +1223,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front strut mount carries the upper bearing the steering turns on; a mount is condemned on bearing notchiness or grinding felt through the spring on steering, cracked or separated rubber, or clunking over bumps traced to the mount - state front or rear and left or right, and a worn mount found during a strut job is replaced with the strut rather than reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25986,26616,26817,27061,27283,27492,27704,27917,28145,28352,28557,28749,28951,29363,30106,30326,30547,30731,30931,31493,31812]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'driveshaft', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Driveshaft / Prop Shaft - 2017-2022 Honda CR-V (HELD)',
@@ -1363,9 +1363,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. driveshafts split by drive form (RWD one-piece vs AWD forms differ) and engine; a shaft is matched by drive and engine fitted - a vibration is the shaft, its joints and centre bearing proven together. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Driveshaft / Prop Shaft — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The prop shaft exists only on AWD cars - FWD Rogues have no driveshaft; a vibration is proven to the shaft U-joints and center bearing versus tires and wheel bearings before the shaft is condemned. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31715,32064,32372,32474,32577,32679,32781,32883,32985,34047,34373,34681,34841,35121]);
-RPF_REGISTER("g|2128", [
+], [31715,32064,32372,32474,32577,32679,32781,32883,32985,34047,34373,34681,34841,35121,35171]);
+RPF_REGISTER("g|2127", [
 {
 partId: 'hood-support-strut', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Support Strut - 2017-2022 Honda CR-V (HELD)',
@@ -1495,9 +1505,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hood struts split by form and are renewed in pairs; a strut is matched by the hood fitted - a hood that falls is both struts, not one. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Hood Support Strut — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Struts are replaced in pairs and rated for the steel hood on this range - a weak strut is a head-injury risk, never propped; strut ends differ left/right on some years, so the side fitted is the referee. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31722,32170,32272,32373,32578,32782,32884,32986,33089,33198,34845,34951,35139]);
-RPF_REGISTER("g|2230", [
+], [31722,32170,32272,32373,32578,32782,32884,32986,33089,33198,34845,34951,35139,35175]);
+RPF_REGISTER("g|2229", [
 {
 partId: 'park-assist-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Park Assist Sensor - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',

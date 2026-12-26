@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22849,22927,22949,23187]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -996,7 +996,7 @@ rows: [
 companion: 'Brake pads appear in NO GM owner-manual replacement-parts table read (1999-2006); a GM Parts Catalog / ACDelco brake-catalog pull by VIN, cab, GVWR and rear drum-vs-disc is owed - HD pad shapes split too much to publish from secondary listings. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26797,27082,27304,27513,27741,27952,28122,29660,29885,30086,30306,30711,31473,31692,33851,33942,33963]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1048,7 +1048,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no electronic limited-slip differential on this range - the locker form is mechanical (G80); see the rear differential fluid entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31179,31366,34155,34389,34693]);
-RPF_REGISTER("g|2098", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1100,7 +1100,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no reduction gear unit on this conventional drivetrain - transfer case and axle fluids live on their own entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31185,31376,34156,34400,34703]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'wheel-center-cap', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Wheel Center Cap - 2017-2022 Honda CR-V (HELD)',
@@ -1310,5 +1310,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. center caps split by wheel form (diameter and finish differ by wheel); a cap is matched by the wheel fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Wheel Center Cap — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Caps split by wheel diameter and design (steel vs alloy trims) - cap size is measured off the wheel fitted, never matched from a photo of another trim. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31721,31958,32105,32175,32277,32378,32480,32583,32685,32787,32889,32991,33094,33203,33311,34246,34441,34739,34850,34956,35142]);
+], [31721,31958,32105,32175,32277,32378,32480,32583,32685,32787,32889,32991,33094,33203,33311,34246,34441,34739,34850,34956,35142,35180]);

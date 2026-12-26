@@ -897,7 +897,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22668,22781]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2134", [
 {
 partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Bumper Reinforcement - 2017-2022 Honda CR-V (HELD)',
@@ -1118,9 +1118,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear reinforcements split by model-year form; a bent reinforcement is renewed, never straightened - it is a crash-energy part. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Bumper Reinforcement — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The rear impact bar is a crash part - replaced, never straightened, after a rear impact; the absorber and brackets are judged with it. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211,33319,33741,34058,34455,34751,34858,34963,35043]);
-RPF_REGISTER("g|2201", [
+], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211,33319,33741,34058,34455,34751,34858,34963,35043,35188]);
+RPF_REGISTER("g|2200", [
 {
 partId: 'cargo-organizer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cargo Organizer / Net - 2017-2022 Honda CR-V (HELD)',
@@ -1330,9 +1340,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). cargo organizers/nets split by cargo-area form on fitted accessory forms; an organizer is matched by the trunk floor fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Cargo Organizer / Net — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: organizers must fit the cargo floor form and not foul the spare-tire well access or the rear seat fold - measured to the car, not bought by a generic size claim. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31797,32040,32149,32251,32353,32455,32557,32659,32761,32863,32965,33068,33170,33279,33387,34118,34523,34819,34926,35031,35111]);
-RPF_REGISTER("g|2260", [
+], [31797,32040,32149,32251,32353,32455,32557,32659,32761,32863,32965,33068,33170,33279,33387,34118,34523,34819,34926,35031,35111,35256]);
+RPF_REGISTER("g|2259", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rack & Pinion Steering Gear — 1999–2006 Chevrolet Silverado 1500',

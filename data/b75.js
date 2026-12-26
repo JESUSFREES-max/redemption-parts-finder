@@ -1362,7 +1362,7 @@ rows: [
 companion: 'Duplicate part-type alias of camshaft-position-sensor in the Finder tree - held for the same reason: secondary sources conflict (90919-05026 is cited as both crank and cam sensor for the 5VZ-FE) and no number was read in a primary Toyota source in this pass. Verify by VIN before stocking either alias. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25921,31095,31234,33433]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1554,7 +1554,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tire size, load range and pressure are read off the driver-door placard of the truck being serviced - a 2500HD works on load-rated (LT, load range E class) tires matched to its GVWR, never passenger tires substituted for load rating; the placard and the axle weights are the referees, so no single size is printed for every cab / wheel form. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26696,26939,27156,27374,27584,27802,28028,28240,28448,28658,29570,30231,30452,30845,31031,31154,31618,34247,34556]);
-RPF_REGISTER("g|2146", [
+RPF_REGISTER("g|2145", [
 {
 partId: 'rocker-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rocker Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1777,5 +1777,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rocker panels split by side; a rocker is matched by side fitted and painted by the paint code - rust here is cut out, never filled over as a repair. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rocker-panel', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rocker Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Rocker panels split left/right - covers are cosmetic over a structural rocker; rust in the structure is body work, not a cover, and is judged with the panel off. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31742,31979,32088,32196,32298,32400,32502,32604,32706,32808,32910,33013,33115,33224,33332,33758,34067,34468,34764,34871,34975,35056]);
+], [31742,31979,32088,32196,32298,32400,32502,32604,32706,32808,32910,33013,33115,33224,33332,33758,34067,34468,34764,34871,34975,35056,35201]);

@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22755,22804]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -894,7 +894,7 @@ rows: [
 companion: 'SPLIT: NOT EQUIPPED on non-hybrid trucks. The 2004-2006 Parallel Hybrid Truck (RPO HP2, 5.3L only) has the functional equivalent under GM naming - the SGCM coolant pump (GM Hybrid Manual / TechLink Oct 2005). Held as hybrid-only under SGCM naming: no number was verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Confirm by VIN / RPO HP2 before ordering. Grey rows - live rows owed.'
 }
 ], [26528,29334,29649,30067,30287,31680,34013]);
-RPF_REGISTER("g|2031", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'engine-specs', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Engine Specifications - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1126,7 +1126,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. engine specifications are a reference slot, not a part: capacities, torque figures and clearances split by the exact engine fitted (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL, and by Duramax code LB7 / LLY / LBZ) - a figure is only used when it is verified for that engine code, and no figure is printed here unverified. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26676,26884,27038,27260,27469,27714,27927,28397,28580,28798,29001,29405,29593,29964,30175,30396,30796,31184,31374,31562,31912,34143,34543]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'ac-expansion-valve', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'A/C Expansion Valve / Orifice Tube - 2017-2022 Honda CR-V (HELD)',
@@ -1326,9 +1326,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. expansion valves split by model-year form; a valve is matched by year fitted and is condemned on gauge evidence through the system, never on warm air alone. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'A/C Expansion Valve / Orifice Tube — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This system uses an expansion valve (not a fixed orifice tube) - a valve fault is proven by gauge pressures against a restriction or a failed sensing bulb before replacement; the valve is renewed whenever the evaporator is changed. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31713,32062,32174,32276,32377,32479,32582,32684,32786,32888,32990,33093,33202,33310,34126,34434,34734,34849,34955,35137]);
-RPF_REGISTER("g|2197", [
+], [31713,32062,32174,32276,32377,32479,32582,32684,32786,32888,32990,33093,33202,33310,34126,34434,34734,34849,34955,35137,35179]);
+RPF_REGISTER("g|2196", [
 {
 partId: 'sunshade', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Sunshade - 2017-2022 Honda CR-V (HELD)',
@@ -1508,5 +1518,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). a sunshade is a universal/custom-fit accessory - no Nissan OE part number exists for it; a shade is matched by windshield size fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Windshield Sunshade — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: a fitted shade matches the windshield and the mirror/camera cutout - a shade that fouls the camera housing is the wrong form for this car. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31793,32247,32349,32553,32655,32757,32859,32961,33064,33166,33275,33383,34115,34519,34815,34922,35027,35107]);
+], [31793,32247,32349,32553,32655,32757,32859,32961,33064,33166,33275,33383,34115,34519,34815,34922,35027,35107,35252]);

@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23340,23630,23651]);
-RPF_REGISTER("g|2050", [
+RPF_REGISTER("g|2049", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -851,7 +851,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. transfer case fluid is a specification and splits by the case fitted (manual-shift vs electric-shift cases take the fluid their own specification calls for) - the case is identified by its tag / RPO before fluid is bought, and ATF is never poured on assumption. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27688,27901,28541,28993,29486,29715,30163,30384,31549,31872,34052,34541]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Distributor Cap & Rotor - 1998 Toyota Corolla 1.8L (HELD)',
@@ -873,7 +873,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: only the 4.3L V6 in this range has a distributor cap and rotor - the V8s are distributorless coil-near-plug and take none. On the V6, cap and rotor are renewed together and a crossfire/misfire under load is the cap proven by inspection for carbon tracking first. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28162,34214]);
-RPF_REGISTER("g|2094", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Distributor Cap & Rotor - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

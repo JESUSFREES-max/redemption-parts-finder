@@ -892,7 +892,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the drive belt splits by engine and by accessory form (A/C, vacuum-pump and alternator provisions change the routing and length, most of all on the Duramax) - the routing diagram under the hood and the belt in hand are the referees, and a belt is replaced with its tensioner / idler condition proven at the same time. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25866,26234,26898,27115,27342,27552,27778,27988,28198,28807,29022,29415,29768,29974,30189,30410,30807,31577,31890,34235,34550]);
-RPF_REGISTER("g|2178", [
+RPF_REGISTER("g|2177", [
 {
 partId: 'pedal-pads', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Pedal Pads - 2017-2022 Honda CR-V (HELD)',
@@ -1113,9 +1113,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. pedal pads split by pedal (brake vs accelerator forms differ); a pad is matched by pedal fitted - a worn smooth brake pad is a slip hazard and is renewed on sight. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Pedal Pads — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Pads are wear items judged by grip - a worn-smooth brake pedal pad is a slip hazard and is replaced, not glued; the accelerator is a pedal assembly, not a pad, on this range. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31774,32014,32126,32228,32330,32429,32534,32636,32738,32840,32939,33045,33147,33256,33364,33791,34097,34500,34796,34903,35008,35077]);
-RPF_REGISTER("g|2245", [
+], [31774,32014,32126,32228,32330,32429,32534,32636,32738,32840,32939,33045,33147,33256,33364,33791,34097,34500,34796,34903,35008,35077,35233]);
+RPF_REGISTER("g|2244", [
 {
 partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 1500 (HELD)',

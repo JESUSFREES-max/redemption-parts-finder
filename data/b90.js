@@ -231,7 +231,7 @@ sizeNote: '<b>Thread:</b> M18 x 1.5 — the eCVT drain and filler plugs are the 
 companion: 'The hybrid transaxle drain plug — same hardware as the Prius eCVT. Gold Plug AP-05 is the verified magnetic replacement. Tracked buy rows are owed. Fresh gasket at every fluid change.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2172", [
+RPF_REGISTER("g|2171", [
 // Batch1930 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -454,9 +454,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. sun visors split by side and content (illuminated forms differ); a visor is matched by side and content fitted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Sun Visor — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Visors split by side and by lighted-mirror form - the form fitted is the referee; a drooping visor is the clip/pivot, proven by hand before the visor is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31768,32008,32120,32222,32324,32423,32528,32630,32732,32834,32933,33039,33141,33250,33358,33784,34091,34494,34790,34897,35001,35071]);
-RPF_REGISTER("g|2246", [
+], [31768,32008,32120,32222,32324,32423,32528,32630,32732,32834,32933,33039,33141,33250,33358,33784,34091,34494,34790,34897,35001,35071,35227]);
+RPF_REGISTER("g|2245", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Engine Oil — 1999–2006 Chevrolet Silverado 2500HD (VERIFIED SPEC)',

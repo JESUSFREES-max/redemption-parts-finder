@@ -599,7 +599,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Nissan primary source read this run prints a dry-fill capacity for the 2026 car, so none is published. What is verified for 2026, from the press kit: the thermal system serves a <b>liquid-cooled 75 kWh pack</b> (a circuit the ZE1 did not have), captures waste heat from the drive motor and on-board charger to warm the battery, and works with a standard heat pump and a battery heater. <b>Do-not-carry context, labelled:</b> the ZE1\'s 5.3 L with-reservoir figure in this catalog\'s live layer is that car\'s motor/inverter/heater loop only, per its manual — it is not a dry-fill figure for a car with a battery cooling circuit, and it is not carried here even as an estimate. A repair fill follows the Nissan service procedure for this car, never a guessed jug count. Grey rows are placeholders only.'
 }
 ], [23557,23597,23647]);
-RPF_REGISTER("g|2166", [
+RPF_REGISTER("g|2165", [
 {
 partId: 'dashboard', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Dashboard / Instrument Panel - 2017-2022 Honda CR-V (HELD)',
@@ -809,9 +809,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. dashboards split by colour/trim form and model-year; a dash is matched by trim code fitted - dash work disturbs airbag content, so the battery is disconnected and the system discharged first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Dashboard / Instrument Panel — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The dash panel is trim-code specific and its removal is airbag-adjacent work - battery disconnected and airbag procedures followed; squeaks are proven to mounts/clips before a panel is condemned. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31762,32002,32114,32216,32318,32417,32522,32624,32726,32828,32927,33033,33135,33244,33352,34085,34488,34784,34891,34995,35065]);
-RPF_REGISTER("g|2167", [
+], [31762,32002,32114,32216,32318,32417,32522,32624,32726,32828,32927,33033,33135,33244,33352,34085,34488,34784,34891,34995,35065,35221]);
+RPF_REGISTER("g|2166", [
 {
 partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Instrument Cluster - 2017-2022 Honda CR-V (HELD)',
@@ -1032,5 +1042,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. clusters split by engine form and model-year (hybrid clusters differ); a cluster is matched by engine and year fitted and may need configuration after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Instrument Cluster — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Clusters split by trim (analog versus full digital display in this range) and are mileage/programming parts - a cluster swap is dealer-programming work, arranged before the part is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31763,32003,32115,32217,32319,32418,32523,32625,32727,32829,32928,33034,33136,33245,33353,33779,34086,34489,34785,34892,34996,35066]);
+], [31763,32003,32115,32217,32319,32418,32523,32625,32727,32829,32928,33034,33136,33245,33353,33779,34086,34489,34785,34892,34996,35066,35222]);

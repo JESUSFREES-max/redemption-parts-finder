@@ -328,7 +328,7 @@ rows: [
 companion: '<b>Held honestly:</b> injector seal kits ARE fitted (the direct-injected turbo engines use high-pressure injector seals that are one-time-use; the port-injected 2.0L uses conventional O-rings); no kit number was verified in this build - seals are renewed every time an injector comes out, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25946,29856]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Magnetic Oil Drain Plug — 2013 Hyundai Elantra (1.8L Nu)',
@@ -358,7 +358,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm thread length, 17 mm hex — factory 
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26109,27636]);
-RPF_REGISTER("g|2154", [
+RPF_REGISTER("g|2153", [
 {
 partId: 'window-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Motor - 2017-2022 Honda CR-V (HELD)',
@@ -558,5 +558,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. window motors split by door and side; a motor is condemned on circuit evidence - power and ground at the motor proven before it is renewed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Window Motor — 2021–2025 Nissan Rogue',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Motors split by door and integrate the anti-pinch module on auto-up forms - after fitting, the auto function is re-initialized per the factory procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31750,31987,32096,32204,32306,32408,32510,32612,32714,32816,33021,33123,33232,33340,34074,34476,34772,34879,34983,35082]);
+], [31750,31987,32096,32204,32306,32408,32510,32612,32714,32816,33021,33123,33232,33340,34074,34476,34772,34879,34983,35082,35209]);
