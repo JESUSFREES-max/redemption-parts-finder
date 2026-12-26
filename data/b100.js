@@ -801,7 +801,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20576,20824]);
-RPF_REGISTER("g|2004", [
+RPF_REGISTER("g|2005", [
 {
 partId: 'rear-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1043,7 +1043,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26562,26873,27027,27687,27900,28540,28992,29485,29714,30162,30383,30596,30786,30979,31365,31548,31871,34150,34540,36281,36285,36571,36842,36846]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2023", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1166,7 +1166,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26693,29244,29435,29794,30219,30440,30834,31920,36016,36331,36615,36889]);
-RPF_REGISTER("g|2167", [
+RPF_REGISTER("g|2170", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',

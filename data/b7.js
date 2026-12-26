@@ -736,7 +736,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971819429</b> (later forms 971819429B / 976819429 / 9A7819429) is verified in this catalog for the 971 at 2017-2024, with MANN-FILTER FP 32 007 (FreciousPlus) recorded there as the maker cross for the biofunctional carbon element. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s cabin filter (97057362300, MANN CUK 22 005) is a different size and does not fit the 971. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23129,23231,23248,23590,24273,24313,24323]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2104", [
 // Batch1931 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -978,5 +978,15 @@ rows: [
 { brand: 'Mopar (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Running Boards / Side Steps — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31779,32131,32233,32434,32539,32641,32743,32845,33050,33261,34102,34505,34801,35238,35460,35675,35783,36095,36406,36688,36958,37065,37173,37285]);
+], [31779,32131,32233,32434,32539,32641,32743,32845,33050,33261,34102,34505,34801,35238,35460,35675,35783,36095,36406,36688,36958,37065,37173,37285,37420]);

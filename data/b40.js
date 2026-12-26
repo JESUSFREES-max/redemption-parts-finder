@@ -1280,9 +1280,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Starter — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Starter - number HELD',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26166,29688,33857,33945,33966]);
-RPF_REGISTER("g|2136", [
+], [26166,29688,33857,33945,33966,37423]);
+RPF_REGISTER("g|2138", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Return Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -1334,7 +1344,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33450,34189,34603,35849,36179]);
-RPF_REGISTER("g|2162", [
+RPF_REGISTER("g|2165", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'High-Pressure Fuel Pump — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

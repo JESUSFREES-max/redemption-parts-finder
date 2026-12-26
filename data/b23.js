@@ -733,7 +733,30 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter housing sealing arrangement IS fitted in this range - the 3.5L V6 uses a cartridge filter housing whose seals are renewed with the element, and housing-to-engine sealing follows the engine fitted; no gasket number was verified in this build, so none is printed - a housing leak is proven by cleaning and re-checking the leak path before parts are ordered, because a pinched element O-ring mimics a housing gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26102,29853,30497,30878,31097,31236]);
-RPF_REGISTER("g|2142", [
+RPF_REGISTER("g|2139", [
+{
+partId: 'washer-fluid', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
+title: 'Washer Fluid — 1995–2004 Toyota Tacoma (HELD)',
+oemBrand: 'Toyota (OEM)', oemPart: 'Washer Fluid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+sizeNote: 'Use freeze-rated washer fluid in winter; do not use plain water alone in freezing climates.',
+companion: 'No primary Toyota spec/part number for washer fluid was retrieved in this run; generic winter-grade washer fluid is the universal practice — held, not verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Washer Fluid — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Washer Fluid - number HELD',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [33663,37440]);
+RPF_REGISTER("g|2145", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
 title: 'Glow Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL only) (HELD)',

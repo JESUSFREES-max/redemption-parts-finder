@@ -1131,7 +1131,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25969,26123,28079,28506,28709,28908,29117,29331,29492,29646,30064,30284,30515,30697,30895,31113,31451,31677,34011,35855,36185,36473,36760]);
-RPF_REGISTER("g|2090", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1163,7 +1163,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no rear wiper on this vehicle - it is a pickup with a fixed rear window in the cab, so there is no rear blade, arm or motor to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31266,34172,34420]);
-RPF_REGISTER("g|2163", [
+RPF_REGISTER("g|2166", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Cam Follower — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

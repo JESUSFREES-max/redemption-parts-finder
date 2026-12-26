@@ -1632,7 +1632,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26010,26396,26647,26791,26988,27210,27427,27649,27863,28075,28335,28503,28706,28905,29114,29308,29642,30280,30693,31447,31673,34296,35851,36471,36758]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2113", [
 {
 partId: 'brake-drum', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Brake Drum - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',

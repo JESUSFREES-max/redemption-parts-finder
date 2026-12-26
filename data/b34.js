@@ -1278,3 +1278,25 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23415,23425,23455,23465,23525,24330]);
+RPF_REGISTER("g|2174", [
+{
+partId: 'liftgate', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Liftgate / Hatch — 2019–2024 Ram 1500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Liftgate / Hatch - NOT EQUIPPED on this vehicle',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED on this vehicle', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED on this vehicle', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified NOT EQUIPPED: the 2019-2024 Ram 1500 (DT) is a pickup with a tailgate - it has no liftgate or hatch. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'liftgate', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Liftgate / Hatch — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Liftgate / Hatch - NOT EQUIPPED on this vehicle',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED on this vehicle', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED on this vehicle', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) is a pickup with a tailgate - it has no liftgate / hatch. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
+}
+], [37253,37386]);

@@ -732,7 +732,29 @@ rows: [
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records that its manual lists only the starter switch among inspection checks, and that the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b>; the live 2025 layer\'s engine-specs entry identifies the gas engine as the <b>6.6L V8 (L8T), VIN code 7</b>, and holds the diesel details to the Duramax supplement. Both carried as context only, never as a 2025 starter source. Confirm by VIN and engine before ordering; test the battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
 }
 ], [25808,25824]);
-RPF_REGISTER("g|2109", [
+RPF_REGISTER("g|1995", [
+{
+partId: 'chassis-lubrication', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Chassis Lubrication - 2016 Honda CR-V 2.4L K24W9 (HELD)',
+oemBrand: 'Honda', oemPart: 'Chassis Lubrication - number HELD',
+rows: [
+{ brand: 'Honda', part: 'Chassis Lubrication - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda', part: 'Chassis Lubrication - number HELD', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Held honestly:</b> no chassis grease specification for this car was read in a primary Honda source in this build, and none is printed here rather than guessed. The Honda sources read - Honda Newsroom 2016 CR-V Specifications & Features and the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401 - give no chassis-lubrication grease type, no grease-fitting service interval and no Honda grease part number for the 2016 CR-V; the manual maintenance material read covers fluid checks and inspections, not a chassis greasing procedure. That absence is stated honestly as it stands: this build does NOT claim a verified sealed-for-life finding from a Honda source, and it does NOT invent a grease spec - if a joint or linkage on a specific car needs attention, confirm the requirement against Honda service information for that VIN before buying any grease. Held honestly: no number or spec for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, and Honda dealer catalog pages via AutoNation Parts) - no Honda source tying a chassis-lubrication spec or number to the 2016 CR-V 2.4L was read, so no spec is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Chassis Lubrication — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Chassis Lubrication - number HELD',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Chassis Lubrication - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Chassis Lubrication - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [26473,37330]);
+RPF_REGISTER("g|2111", [
 {
 partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Glow Plugs - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -984,7 +1006,7 @@ rows: [
 companion: '<b>Verified negative:</b> no diesel engine was offered on the US-market 2016-2023 Tacoma - gasoline engines only (2.7L 2TR-FE, 3.5L 2GR-FKS). (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32358,32460,32562,32664,32766,32868,33073,33176,33284,33392,33837,34824,34931,35116,35155,35267,35375,35483,35698,35806,36136,36434,36724,36981]);
-RPF_REGISTER("g|2124", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear View Camera - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',

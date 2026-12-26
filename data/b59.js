@@ -1004,7 +1004,7 @@ rows: [
 companion: 'Held: AISIN pumps ship with gasket/o-ring included (RockAuto WPT-100 info: \'Includes Gasket, O-Ring\') but no standalone Toyota o-ring number for a pump union was verified in a primary source in this hunt. The 5VZ thermostat/inlet ring is 16325-62010 (separate entry) — do not duplicate it here without EPC proof. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26144,26409,33500]);
-RPF_REGISTER("g|2053", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt on this car is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29769,29975,30190]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Rear Differential Fluid - LSD - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

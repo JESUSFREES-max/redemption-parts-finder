@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22880,22943,22963]);
-RPF_REGISTER("g|1998", [
+RPF_REGISTER("g|1999", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1059,3 +1059,25 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26488,26717,26913,27130,27357,27567,27793,28008,28213,28422,28643,29584,30425,30463,30822,31008,31592,31914,34168,34551,36001,36133]);
+RPF_REGISTER("g|2176", [
+{
+partId: 'trunk-lid', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Trunk Lid — 2019–2024 Ram 1500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED on this vehicle',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED on this vehicle', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED on this vehicle', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified NOT EQUIPPED: the 2019-2024 Ram 1500 (DT) is a pickup with a tailgate - it has no trunk lid. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'trunk-lid', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Trunk Lid — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED on this vehicle',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED on this vehicle', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED on this vehicle', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) is a pickup with a tailgate - it has no trunk lid. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
+}
+], [37299,37438]);

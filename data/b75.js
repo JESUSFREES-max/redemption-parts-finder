@@ -1362,7 +1362,7 @@ rows: [
 companion: 'Duplicate part-type alias of camshaft-position-sensor in the Finder tree - held for the same reason: secondary sources conflict (90919-05026 is cited as both crank and cam sensor for the 5VZ-FE) and no number was read in a primary Toyota source in this pass. Verify by VIN before stocking either alias. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25921,31095,31234,33433]);
-RPF_REGISTER("g|2024", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

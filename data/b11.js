@@ -1080,8 +1080,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. spark plugs split by engine and year in this range (the 2005-2006 plug numbers already catalogued do not automatically carry back to 1999-2004 - the plug for the engine and year fitted is verified before ordering); a V8 takes 8 plugs and a V6 takes 6, sold each unless the row says set - quantity is counted for the whole job, and counterfeit iridium/platinum plugs are judged on seller and listing evidence, never price alone. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plugs', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Spark Plugs — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Spark Plugs - number HELD',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Spark Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Spark Plugs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11900,27817,27996,29375,30341,31939,34211]);
+], [11900,27817,27996,29375,30341,31939,34211,37421]);
 RPF_REGISTER("g|1318", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
@@ -1450,7 +1460,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26001,26636,26775,26977,27194,27416,27633,27852,28064,28487,28695,28894,29098,29297,29632,30049,30268,30501,30682,30882,31657,35839,36459,36747]);
-RPF_REGISTER("g|2152", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'fog-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Fog Light Bulbs — 1999–2006 Chevrolet Silverado 1500 (HELD)',
@@ -1472,3 +1482,25 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fog lamps were an option form on this range - trucks without the option have no fog bulb to buy; on fitted trucks the bulb splits by lamp form. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matched to this car\'s verified bulb size is owed as the De\'s Pick row for this entry, ahead of the stock bulb - the LED hunt is owed behind the best-value gate. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [33938,34716]);
+RPF_REGISTER("g|2175", [
+{
+partId: 'transmission-dipstick', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Transmission Dipstick — 2019–2024 Ram 1500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED on this vehicle',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED on this vehicle', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED on this vehicle', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified NOT EQUIPPED: the 2019-2024 Ram 1500 (DT) uses the sealed ZF 8HP 8-speed automatic (TorqueFlite 850RE/8HP75) with no service dipstick - fluid level is checked at the fill plug. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'transmission-dipstick', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Transmission Dipstick — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED on this vehicle',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED on this vehicle', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED on this vehicle', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) automatic transmissions are sealed units with no service dipstick. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
+}
+], [37298,37436]);

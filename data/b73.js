@@ -1200,3 +1200,25 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757]);
+RPF_REGISTER("g|2173", [
+{
+partId: 'brake-drum', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Brake Drum — 2019–2024 Ram 1500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED on this vehicle',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Brake Drum - NOT EQUIPPED on this vehicle', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Brake Drum - NOT EQUIPPED on this vehicle', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified NOT EQUIPPED: the 2019-2024 Ram 1500 (DT) uses 4-wheel disc brakes with an electric parking brake - no brake drums are fitted. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'brake-drum', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
+title: 'Brake Drum — 2019–2024 GMC Sierra 1500',
+oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED on this vehicle',
+rows: [
+{ brand: 'GM Genuine (OEM reference)', part: 'Brake Drum - NOT EQUIPPED on this vehicle', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM Genuine (OEM reference)', part: 'Brake Drum - NOT EQUIPPED on this vehicle', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) runs 4-wheel disc brakes with an electronic parking brake - it has no brake drums. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
+}
+], [37202,37322]);
