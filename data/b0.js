@@ -1156,7 +1156,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no turbocharger or intercooler on this vehicle (naturally aspirated engines only in this range), so there is no intercooler water pump. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31308,31452,33841,34012,34299,34608,35261,35856]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
 title: 'Timing Chain — 1995–2004 Toyota Tacoma (3.4L 5VZ-FE) (NOT EQUIPPED)',

@@ -490,7 +490,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no hybrid battery to cool on this range - no hybrid battery fan is fitted. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31116,31394,34243,34430,34730]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2134", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -570,5 +570,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Transmission Dipstick — 2016–2023 Toyota Tacoma',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Tacoma research, batches 2222-2226). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - 2.7L and 3.5L V6 take different parts for many types, Access Cab vs Double Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33197,33305,34225,34380,34686,35611,35951,36562]);
+], [33197,33305,34225,34380,34686,35611,35951,36562,37001]);

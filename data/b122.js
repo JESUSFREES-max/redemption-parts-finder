@@ -703,7 +703,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front strut assemblies on this car are covered in the front-suspension-strut entry - order from that entry. This general view exists so the assembly is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29672,29897,30098]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2146", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Oil Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',

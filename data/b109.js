@@ -991,7 +991,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31225,33421,33838,34009,35825,36155]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1013,7 +1013,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32363,32567]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',
@@ -1143,5 +1143,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this F-150 is a pickup truck - it has a tailgate, not a liftgate or hatch; the rear closure is the Tailgate entry. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Liftgate / Hatch — 2016–2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Liftgate / Hatch - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2016-2023 Tacoma is a pickup truck with a tailgate - it has no liftgate / hatch. (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32704,32908,33011,33113,33330,34066,34466,34762,34869,35054,35313,35636,35744]);
+], [32704,32908,33011,33113,33330,34066,34466,34762,34869,35054,35313,35636,35744,37026]);

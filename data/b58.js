@@ -723,7 +723,7 @@ rows: [
 companion: '<b>Verified negative:</b> no manual transmission or hydraulic clutch was offered on the US-market 2023-2025 CR-V - CVT / eCVT only. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31143,36298,36584,36859]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',

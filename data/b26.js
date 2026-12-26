@@ -1351,7 +1351,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26612,29148,29675,29900,30101]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2116", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1512,9 +1512,20 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2023-2025 CR-V is a liftgate SUV - it has a liftgate, not a sedan trunk lid. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2224: Toyota Tacoma 2016-2023 whole-car build - 2026-12-26
+{
+partId: 'trunk-lid', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
+title: 'Trunk Lid — 2016–2023 Toyota Tacoma (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2016-2023 Tacoma is a pickup truck with a cargo bed and tailgate - it has no sedan trunk lid. (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420,35635,35743,36648,36918]);
-RPF_REGISTER("g|2142", [
+], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420,35635,35743,36648,36918,37025]);
+RPF_REGISTER("g|2141", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

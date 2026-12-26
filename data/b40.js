@@ -1282,7 +1282,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26166,29688,33857,33945,33966]);
-RPF_REGISTER("g|2139", [
+RPF_REGISTER("g|2138", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Return Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -1334,7 +1334,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33450,34189,34603,35849,36179]);
-RPF_REGISTER("g|2165", [
+RPF_REGISTER("g|2164", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'High-Pressure Fuel Pump — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
