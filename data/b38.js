@@ -1031,7 +1031,7 @@ rows: [
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
 ], [25290,29107]);
-RPF_REGISTER("g|1953", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Feed O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1181,9 +1181,19 @@ rows: [
 { brand: 'Mopar (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Turbo Oil Feed O-Ring \u2014 2018\u20132022 Honda Accord',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,28500,28902,29848,30276,30509,30690,30890,31106,31444,31669,34293,36468,36755,37496]);
-RPF_REGISTER("g|2095", [
+], [26007,28500,28902,29848,30276,30509,30690,30890,31106,31444,31669,34293,36468,36755,37496,37797]);
+RPF_REGISTER("g|2090", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'ICCU (Integrated Charging Control Unit) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1273,9 +1283,19 @@ rows: [
 { brand: 'Mopar (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the ICCU (Integrated Charging Control Unit) is a Hyundai/Kia EV unit - it does not exist on this Jeep (the 4xe charges through its own Jeep power inverter module). (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'iccu', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2018\u20132022 Honda Accord (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the ICCU (Integrated Charging Control Unit) is a Hyundai/Kia EV unit - it does not exist on this Honda. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34242,34429,34729,36015,36330,36614,36888,37642]);
-RPF_REGISTER("g|2103", [
+], [31394,34242,34429,34729,36015,36330,36614,36888,37642,37941]);
+RPF_REGISTER("g|2098", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',

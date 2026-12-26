@@ -717,7 +717,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (spec data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>4-wheel antilock, 4-wheel disc brakes with DURALIFE rotors</b> for this truck. <b>Carried, labelled:</b> the live 2026 layer prints no rotor diameter, thickness or number either — it warns that improperly torqued wheel nuts can lead to brake pulsation and rotor damage and sets wheel nut torque at <b>140 lb ft (190 Nm)</b> — and the live 2025 layer\'s front-brake-pads entry records pads replaced as complete axle sets under a Brake Pad Life system; both carried as context only, never as a 2025 rotor source. Rotor fitment splits by SRW vs DRW and front axle rating; confirm by VIN, and never borrow a Silverado 3500HD rotor figure for this GMC. Grey rows are placeholders only.'
 }
 ], [21054,21226,25792,25811]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'dipstick', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Engine Oil Dipstick — 2024–2026 Lexus TX 350 (2.4L T24A-FTS Turbo)',
@@ -947,5 +947,15 @@ rows: [
 { brand: 'Mopar (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
+title: 'Engine Oil Dipstick \u2014 2018\u20132022 Honda Accord',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28493,33181,33289,34002,34288,34597,34828,34936,35120,35159,35272,35380,35488,35595,35703,35844,36464,36752,36985,37093,37217,37340,37492]);
+], [28493,33181,33289,34002,34288,34597,34828,34936,35120,35159,35272,35380,35488,35595,35703,35844,36464,36752,36985,37093,37217,37340,37492,37793]);
