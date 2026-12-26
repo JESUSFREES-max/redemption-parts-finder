@@ -291,7 +291,7 @@ rows: [
 companion: 'Guide charts pp.40-44: wiper blades <b>I at every 5,000-mile column</b>; p.49 no cracking, splitting, wear, contamination or deformation, clear windshield without streaking or skipping. Manual contents p.163 wipers and washer p.200. Lengths, connector, beam vs conventional HELD. Grey rows.'
 }
 ], [11898,12196]);
-RPF_REGISTER("g|1156", [
+RPF_REGISTER("g|1155", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Cadillac CT5 (Three Engines — Numbers HELD by VIN)',
@@ -313,7 +313,7 @@ rows: [
 companion: 'Book requires oil <b>and filter</b> together, with-filter capacities p.379, but <b>2025 book prints no replacement-part numbers at all</b> (no PF numbers in text). HELD for GM catalog by VIN: LSY K / L3B L / LF4 P not assumed shared, 2020-2024 PF66/PF63 catalog entries not carried forward on habit — interchange <b>NEEDS CONFIRMATION</b>. Drain-plug seal audit owed. Grey rows.'
 }
 ], [12440,12590]);
-RPF_REGISTER("g|1404", [
+RPF_REGISTER("g|1403", [
 {
 partId: 'belt-tensioner', make: 'Nissan', model: 'Armada', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Drive Belt Auto Tensioner — 2025 Nissan Armada 3.5L — HELD',
@@ -335,7 +335,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tensioner number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. A weak tensioner takes the new belt with it: check bearing play and tensioner travel whenever the belt is off, and confirm the part by VIN. Grey rows are placeholders only.'
 }
 ], [14810,17197]);
-RPF_REGISTER("g|1886", [
+RPF_REGISTER("g|1885", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheel Bolts / Lug Torque — 2026 Mercedes-Benz EQE Sedan (150 Nm / 111 lb-ft, After 80 Nm First Pass — CARRIED From The Live 2023–2025 Layer)',

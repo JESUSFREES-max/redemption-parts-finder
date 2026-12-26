@@ -278,7 +278,7 @@ rows: [
 companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one-digit trap), high LED. Position and series decide. Grey rows.'
 }
 ], [11728,11776]);
-RPF_REGISTER("g|1219", [
+RPF_REGISTER("g|1218", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel Tank Cap — 2025 Toyota 4Runner 2.4L Turbo (Has a Cap — Not Capless)',
@@ -310,7 +310,7 @@ rows: [
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
 ], [13129,14379,14444]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Turbo-to-Catalyst Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -460,5 +460,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Turbo-to-Catalyst Gasket \u2014 2021\u20132024 Chevrolet Tahoe',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28602,29023,30371,30588,30775,30969,31172,31536,31856,34373,34681,36555,36832,37587,37888]);
+], [28602,29023,30371,30588,30775,30969,31172,31536,31856,34373,34681,36555,36832,37587,37888,38187]);

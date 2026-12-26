@@ -418,7 +418,7 @@ rows: [
 companion: 'Held entry: the 2026 manual carries a <b>Wheel Nuts</b> section, but it was <b>not directly read this run</b>. Secondary pages quote M14 x 1.5 at 150 lb-ft for this generation, but that stays <b>NEEDS CONFIRMATION</b> in the Ford book before it is published here as a torque spec — safety figures do not ride on blogs, exactly as this catalog treated the 2025 entry. Grey rows are placeholders only.'
 }
 ], [11922,12048,21525]);
-RPF_REGISTER("g|1130", [
+RPF_REGISTER("g|1129", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Chevrolet Trailblazer (1.2L Turbo, Set of 3, Gap 0.6-0.7 mm)',
@@ -500,7 +500,7 @@ rows: [
 companion: 'Gap and interval <b>verified for 2026</b>: 2026 manual p.297 prints gap <b>0.65-0.75 mm (0.025-0.030 in), preset — do not re-gap</b> (a DIFFERENT gap window from the 1.2L — do not merge the two engines\' plug jobs), and p.289 sets replacement at <b>60,000 mi</b>. Job quantity <b>set of 3</b>. <b>Held:</b> the plug number — none is printed in the 2026 book and none is carried from 2020-2024. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [12266,12267,12412,12413,20536,20537,20620,20621]);
-RPF_REGISTER("g|1246", [
+RPF_REGISTER("g|1245", [
 {
 partId: 'transmission-filter', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Jeep Grand Cherokee (Contamination/Teardown Only Per Book)',
@@ -522,7 +522,7 @@ rows: [
 companion: 'Book names ZF 8 and 9 Speed ATF p.266 but <b>no transmission filter, pan, gasket or ATF interval</b> in pp.216-218. Serviceability and pan integration <b>NEEDS CONFIRMATION</b> from FCA service info before selling a kit. Seals and one-time hardware audited with any job. Grey rows.'
 }
 ], [13379,13874]);
-RPF_REGISTER("g|1303", [
+RPF_REGISTER("g|1302", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Catalytic Converter — 2025 Hyundai Tucson 2.5L Gas',
@@ -704,7 +704,7 @@ rows: [
 companion: '<b>Held honestly:</b> no catalyst part number for the 2025 Yukon was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual (GMNA-17942154) prints no catalyst data — so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 Yukon\'s gasoline configurations as the 5.3L (Regular Gasoline) and 6.2L (Premium Gasoline) V8s with the 10-speed automatic — the exhaust/emissions hardware in this entry serves those two engines only; the EPA-listed 3.0L diesel Yukon is fenced out (its aftertreatment belongs to a diesel entry built from the Duramax supplement, not this book). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same catalyst on this same basis and records the caution carried here — converters are emissions-label parts, confirmed by VIN and the underhood emissions label (federal vs California), never by engine size alone. Grey rows are placeholders only.'
 }
 ], [13713,13749,13813,13882,13916,13950,13983,14008,14049,14158,14189,20597,20755,20845,20887,20926,25578,25641]);
-RPF_REGISTER("g|1526", [
+RPF_REGISTER("g|1525", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Kia Sorento Hybrid & Plug-In Hybrid (6-Speed Automatic — ATF SP4M-1, 6.0 L, Verified in the (P)HEV Manual)',
@@ -726,7 +726,7 @@ rows: [
 companion: '<b>Verified in the genuine US 2026 Sportage Hybrid owner’s manual: the hybrid 6-speed automatic takes 6.34 US qt (6.0 L) total of SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b> — a conventional stepped automatic with the traction motor integrated, NOT a CVT or dual-clutch; never substitute CVT or DCT fluid. The book warns a non-specified fluid can cause shift deterioration and transmission failure. The printed figure is a total fill, not a drain amount. Grey rows.'
 }
 ], [16955,17039]);
-RPF_REGISTER("g|1751", [
+RPF_REGISTER("g|1750", [
 {
 partId: 'engine-air-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Lexus ES 350h — Number HELD',
@@ -758,7 +758,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no engine air filter number or change interval</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. Do not borrow the air filter number from the UX 200 gas car, the Corolla M20A applications, or the NX/RX hybrid entries in this catalog: none was verified for the MXGH15 hybrid installation. Grey rows.'
 }
 ], [21743,23093,23753]);
-RPF_REGISTER("g|1786", [
+RPF_REGISTER("g|1785", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Toyota bZ4X (Verified on Toyota sources)',
@@ -780,7 +780,7 @@ rows: [
 companion: '<b>HELD honestly:</b> companion to the mobility-kit entry — the factory fitment is <b>self-sealing tires (285/45R21 / 295/40R22 / 305/35R23)</b> per US specs read this run, and no GM source read this run prints a repair-kit number. Plug/patch repair on a self-sealing/noise-foam tire follows the tire maker and GM guidance for the actual tire, HELD here. Grey rows.'
 }
 ], [22240,22360]);
-RPF_REGISTER("g|1833", [
+RPF_REGISTER("g|1832", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22851,22929,22951,23189]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2017", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1004,9 +1004,19 @@ rows: [
 { brand: 'GM Genuine (OEM reference)', part: 'Front Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Front Brake Pads \u2014 2021\u20132024 Chevrolet Tahoe',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26799,27084,27306,27515,27743,27954,28124,29662,29887,30088,30308,30713,31475,31694,33853,33944,33965,37356]);
-RPF_REGISTER("g|2077", [
+], [26799,27084,27306,27515,27743,27954,28124,29662,29887,30088,30308,30713,31475,31694,33853,33944,33965,37356,38119]);
+RPF_REGISTER("g|2072", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1086,9 +1096,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2018-2022 Accord uses an open front differential in the transaxle - there is no electronic limited-slip differential with its own fluid on this vehicle. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'e-LSD Fluid \u2014 2021\u20132024 Chevrolet Tahoe (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'e-LSD Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2021-2024 Tahoe uses a mechanical limited-slip rear differential on rear axle fluid - there is no electronic LSD unit with its own fluid. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31181,31368,34157,34391,34695,35967,37605,37905]);
-RPF_REGISTER("g|2078", [
+], [31181,31368,34157,34391,34695,35967,37605,37905,38206]);
+RPF_REGISTER("g|2073", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1158,5 +1178,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2018-2022 Accord Hybrid drives through its e-CVT transaxle on transmission fluid - there is no separate EV reduction gearbox with its own fluid on this vehicle. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Reduction Gear Fluid \u2014 2021\u20132024 Chevrolet Tahoe (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no EV/hybrid reduction gearbox on the 2021-2024 Tahoe - it uses a conventional transfer case and differentials. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31187,31378,34158,34402,34705,37615,37915]);
+], [31187,31378,34158,34402,34705,37615,37915,38218]);

@@ -503,7 +503,7 @@ rows: [
 companion: 'Interval <b>verified for 2026, number held</b>: the 2026 schedule (p.289) sets <b>passenger compartment air filter replacement every 22,500 mi or 24 months</b>, sooner with heavy traffic, poor air quality, high dust, allergens, reduced airflow, fogging or odors. The 2026 book prints no filter number, so the 2020-2024 CF185 verification is <b>NOT carried to 2026</b> — confirm by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [12071,12217,12237,12274,12357,12389,12419,12451,12602,12625,12663,12720,12885,17508,19279,20455,20496,20544,20629]);
-RPF_REGISTER("g|1149", [
+RPF_REGISTER("g|1148", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Chevrolet Blazer (Filter-Life System, Five-Screw Cover, Both Engines Shown)',
@@ -615,7 +615,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed for any 2026 G60 engine, so none is printed — the same hold as the 2025 layer. The G30 elements verified through 2023 belong to the previous generation\'s airboxes and are NOT carried forward, and the B48 and B58 cars do not automatically share one element. (The i5 is a separate electric model — it has no engine air filter and nothing here is asserted for it.) Grey rows are placeholders only.'
 }
 ], [12388,12510,12662,12884,14662,15858,16539,18146,22615,22975,23015]);
-RPF_REGISTER("g|1189", [
+RPF_REGISTER("g|1188", [
 {
 partId: 'fuses-relays', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Chevrolet Malibu (Engine + Instrument Panel Blocks)',
@@ -657,7 +657,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2025 Equinox entry, documented there from the owner\'s manual — an <b>engine compartment fuse block</b> (with the fuse puller) and an <b>instrument panel fuse block</b>; fit only the identical size and rating, never exceed the specified amperage, and read individual ratings and positions from YOUR car\'s block labels, not from a generic chart — labelled carried for 2026, confirm against your car\'s covers. No rating table is printed here, and the book may show fuses for features a given car lacks. Grey rows.'
 }
 ], [12738,12768,12899,17932]);
-RPF_REGISTER("g|1201", [
+RPF_REGISTER("g|1200", [
 {
 partId: 'washer-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Volkswagen Tiguan',
@@ -689,7 +689,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.30: <b>windshield wiper/washer system freeze protection and filling fluid checked</b> at every 20,000-mile Standard service; the 2026 guide again lists heated washer nozzles. Reservoir capacity and any VW fluid number unprinted: <b>HELD</b>. Use proper washer fluid rated for your winter temperatures, never plain water in freezing weather. Grey rows.'
 }
 ], [12953,14291,21912]);
-RPF_REGISTER("g|1789", [
+RPF_REGISTER("g|1788", [
 {
 partId: 'wiper-motor', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Wiper Motor — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -711,7 +711,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a wiper-motor number for the 2026 car. The 2026 owner book\'s fuse list (read this run) shows a dedicated <b>Rear Wiper</b> circuit, confirming front and rear motors are separate service questions, each HELD by VIN and position. A gas-Equinox motor never applies. Grey rows are placeholders only.'
 }
 ], [22317,22436]);
-RPF_REGISTER("g|1802", [
+RPF_REGISTER("g|1801", [
 {
 partId: 'brake-hose', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -753,7 +753,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hoses part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> hose length and fittings split by position and corner; confirm by position and VIN and match the hose removed — never substitute a hose by approximate length. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22506,22546,22586,25677]);
-RPF_REGISTER("g|1852", [
+RPF_REGISTER("g|1851", [
 {
 partId: 'tire', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Tires — 2026 BMW 530i (2026 Sizes And Pressures HELD — See Companion)',
@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints 2026 U11 tire sizes or pressures, so none is headlined and none is carried — the live F48 layer carries no tire entry to carry from, and no X2/X3 size is borrowed. The governing source for YOUR car is the <b>tire pressure label on the driver\'s door pillar</b>: read the size and pressures there before ordering or inflating, and check whether the fitment is staggered before ordering four identical tires. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [23028,23029,23030,23185]);
-RPF_REGISTER("g|1872", [
+RPF_REGISTER("g|1871", [
 {
 partId: 'engine-air-filter', make: 'Mazda', model: 'MX-5 Miata', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Mazda MX-5 Miata (Replace Every 37,500 Miles / 3 Years Carried — Mazda Element Number HELD For 2026)',
@@ -917,7 +917,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23423,23453,23463,23473,23533,23573,23613,23623,24274,24304,24314,24324]);
-RPF_REGISTER("g|1972", [
+RPF_REGISTER("g|1969", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electric Parking Brake Actuator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (NOT EQUIPPED)',
@@ -979,7 +979,7 @@ rows: [
 companion: '<b>Verified negative:</b> this range uses a cable parking brake (foot pedal, rear drum-in-hat / caliper form by axle) - there is no electric parking brake actuator on this truck. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [26150,31325,33527,33846,34326,34643]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'rear-brake-shoes', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Brake Shoes - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1231,7 +1231,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26650,26801,27086,27308,27517,27745,27956,28126,28338,28733,28938,29139,29351,30090,30534,31128,31477,33854,34320,34630,35879,36500,36786,37528,37829]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'inverter-radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Inverter Radiator - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1291,5 +1291,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this is a conventional gasoline/diesel truck with no hybrid inverter or electric-drive cooling circuit - there is no inverter radiator to buy. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-radiator', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Hybrid Inverter Radiator \u2014 2021\u20132024 Chevrolet Tahoe (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid/inverter system was offered on the 2021-2024 Tahoe - there is no inverter radiator. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31112,31309,31451,33842,34299,34608]);
+], [31112,31309,31451,33842,34299,34608,38090]);

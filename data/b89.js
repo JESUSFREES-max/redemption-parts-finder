@@ -316,7 +316,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Fuel Requirements (pp.281-282) and Fluids table (p.283) state the 3.6L is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2, 0-15% ethanol</b>; <b>premium provides no benefit</b> in this engine; <b>do NOT use E-85, gasoline containing methanol, or blends over 15% ethanol</b>; TOP TIER Detergent Gasoline is recommended and MMT is not recommended. Heavy knock means a dealer visit immediately. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [9209,19076,19358]);
-RPF_REGISTER("g|1412", [
+RPF_REGISTER("g|1411", [
 {
 partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Kia Sorento 2.5L (Replace Every 96,000 Miles) — Number HELD From The Book',
@@ -358,7 +358,7 @@ rows: [
 companion: 'Set of 4 — the quantity the job needs. Schedule reporting of the 2027 books (read this run) puts Hybrid plug replacement at the same <b>48,000 mi</b> as the gas car. <b>Held honestly:</b> no plug number or gap for the G2.5 T-GDi HEV was verified from a Kia primary source this run, so none is printed, and the gas car\'s held status is not borrowed as a number. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [15008,15009,17438,17455]);
-RPF_REGISTER("g|1434", [
+RPF_REGISTER("g|1433", [
 {
 partId: 'washer-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Toyota Grand Highlander Hybrid (Washer Fluid Only — Capacity HELD)',
@@ -400,7 +400,7 @@ rows: [
 companion: 'Washer fluid only in the washer reservoir (under the hood, item 6 in the 2025 manual\'s engine-compartment overview) — never engine coolant additive or antifreeze. The manual covers the windshield washer system and its heated jets but prints no tank capacity for the 2025 car in the sections read this run, so the capacity stays HELD rather than borrowed from secondary web figures. Fill to the neck and check whenever the oil level is checked. Grey rows.'
 }
 ], [15283,15357,15617,15770]);
-RPF_REGISTER("g|1475", [
+RPF_REGISTER("g|1474", [
 {
 partId: 'headlight-bulb', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Headlights / Exterior Lights — 2025 BMW X7 (All LED, Book p.392 — No Replaceable Bulb)',
@@ -442,7 +442,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X7 Owner\'s Manual (part no. 01405A7B198 - II/23), Lights and bulbs, p.381</b> — <b>all headlights and other lights use at least LED technology</b>, and in the event of a fault the manufacturer recommends having the work performed by an authorized or qualified service partner — there is <b>no replaceable bulb</b> to order for this car. The same section covers the headlight glass: the inside can fog in cool or humid weather and clears with the lights on; persistent water droplets mean the headlight needs checking, not a bulb. Do not order a halogen or HID capsule for this car on the strength of a generic bulb guide. Assembly numbers stay held (see the headlight-assembly entry), order by VIN. Grey rows are placeholders only.'
 }
 ], [15508,15729,16607,25124]);
-RPF_REGISTER("g|1559", [
+RPF_REGISTER("g|1558", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Pilot', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Honda Pilot (Number HELD)',
@@ -464,7 +464,7 @@ rows: [
 companion: 'Held honestly: the live 2025 CX-5 entry held the TPMS sensor number and this run verified none for the 2026 car, so none is printed. One sensor per wheel; stems, seals and nuts are serviced with the sensor, and a sensor swap is finished with the car\'s relearn procedure. A light that flashes at start-up before staying on is a system/sensor fault, not low pressure. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17728,17907]);
-RPF_REGISTER("g|1756", [
+RPF_REGISTER("g|1755", [
 {
 partId: 'brake-hose', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Brake Hoses — 2026 Toyota Tacoma 2.4L Turbo (DOT 3 / DOT 4 System — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -566,255 +566,3 @@ rows: [
 companion: '<b>Held honestly:</b> no brake hose part number, routing or length naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Hoses are position-specific (front/rear, left/right) — confirm by position and VIN. <b>Carried, labelled:</b> the existing 2025 brake-fluid entry records <b>GM approved DOT 4</b> fluid from the 2025 manual — the fluid this hose carries — and the live 2026 Sierra 3500HD layer holds hoses on this same held basis; both carried as labelled context only, never as a 2025 hose number. Grey rows are placeholders only.'
 }
 ], [22012,22058,22096,22140,22183,22258,22302,22329,25761,25781]);
-RPF_REGISTER("g|1937", [
-{
-partId: 'rear-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Rear Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Rear Brake Rotors — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Rear Brake Rotors — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Rear Brake Rotors — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no rotor number was verified in a primary Ford source read this run. Secondary leads (Sterling 10.5 axle family) conflict and are not printed. The 2000 F-250 is SRW-only. Confirm by VIN and axle in the Ford catalog. Grey rows are placeholders only.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Rear Brake Rotors — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Rear Brake Rotors — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Rear Brake Rotors — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Rear Brake Rotors — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the MD service manual specifications prove the rotor and pin its size — rear disc brake: solid disc, disc O.D. Ø 262 mm (10.31 in), disc thickness 10 mm (0.39 in), service limit 8.4 mm (0.33 in) (Hyundai Elantra MD service manual, Brake System Specifications, read in this build; the 10.3 in rear rotor also appears in Hyundai\'s 2013 Elantra brochure, per the batch 1350 rear-brake-pads entry) — but the manual prints no part number, and no candidate number was verified in a primary source. Specs are printed as specs only; the part number stays held. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Rear Brake Rotors - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted - solid discs, 12.0 in (batch 1371 rear-pads entry, pads 43022-T0G-A01). The parking brake is a drum-in-hat inside these rotors (see the rear-brake-shoes entry, batch 1371). Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service bulletins 16-011 / 11-053 / 24-073, and Honda dealer catalog pages) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Rear Brake Rotors - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors (discs) ARE fitted - the 2011 Lexus RX brochure specifications list four-wheel power-assisted discs with 12.2-in solid rear discs, and the Lexus Canada 2011 RX 450h release confirms rear disc brakes with ABS, Brake Assist and EBD. Trap, stated so it is not misread: two different rear-disc numbers circulate for this generation in secondary and marketplace sources, and the earlier whole-car research for this same car already logged that exact OEM conflict and held this part - the conflicting candidates were NOT read on a parts.lexus.com or Lexus dealer catalog page tying either one to the US 2011 RX 450h in this build, so neither number is printed here as this car number. The rear disc also carries the parking-brake drum surface for the pedal parking brake, so a front disc or a disc without the correct drum hat does not substitute. Confirm by VIN before ordering, and replace rear rotors as an axle pair. Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-18 whole-car research for this batch: Lexus Pressroom 2011 RX 450h release, the 2011 RX 450h Owners Manual, the 2011 Lexus RX brochure specifications, the Lexus Canada 2011 RX 450h release, and parts.lexus.com, which returned no number tied to this car) - no Lexus catalog page tying a number to the 2011 RX 450h was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Rear Brake Rotors - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their specification and number were not verified in this build - measure thickness/runout first, then order by VIN as a pair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Rear Brake Rotors - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number/dimensions were not verified in this build - a rotor is condemned on measured thickness/runout or damage evidence; rotors service by axle pair. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Rear Brake Rotors - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number/dimensions were not verified in this build - a rotor is condemned on measured thickness/runout or damage evidence; rotors service by axle pair. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Rear Brake Rotors - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their numbers/dimensions were not verified in this build - matched by VIN, condemned on measured thickness/runout. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Rear Brake Rotors - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number was not verified in this build - a rotor is condemned on measured thickness/runout evidence, replaced in pairs. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Rear Brake Rotors - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number and diameter were not verified in this build - rotor diameter is measured on the car before ordering, and rotors are priced as a pair per axle. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2014,
-title: 'Rear Brake Rotors - 2011-2014 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number was not verified in this build for the 2011-2014 scope - the rotor diameter and form are measured from the rotor removed before ordering, and rotors are replaced in axle pairs on proven thickness or runout failure first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Rear Brake Rotors - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number was not verified in this build - a rotor is replaced on proven thickness, runout or scoring against the service limit, never on appearance alone. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Rear Brake Rotors - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number, diameter and thickness were not verified in this build - rotors are measured and ordered by VIN, per axle pair. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Rear Brake Rotors - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted (with the electric parking brake acting on the rear calipers); their numbers were not verified in this build - a rotor is condemned on measured thickness/runout evidence and renewed in pairs. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Rear Brake Rotors - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number and size were not verified in this build - a rotor is condemned on measured thickness and runout against the service limits stamped on the rotor, by axle pair. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Rear Brake Rotors - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted; their number was not verified in this build - a rotor is condemned on proven thickness and runout measurement against the service limits, with the parking-brake actuator state proven first. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Rear Brake Rotors - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range (form follows the axle / brake option on the actual truck); no rotor number or minimum-thickness figure was verified in this build, so none is printed - a rotor is condemned on measured thickness, runout and condition, with the parking-brake mechanism assessed while it is apart. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Rear Brake Rotors - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness / runout evidence measured at the rotor. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Rear Brake Rotors - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - rotor form follows the parking-brake form fitted, and a rotor is condemned on proven thickness, runout or scoring evidence at that rotor. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Rear Brake Rotors - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> rear brake rotors ARE fitted on every form in this range; no rotor number was verified in this build, so none is printed - a rotor is condemned on proven thickness, runout or scoring evidence measured at that rotor. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Rear Brake Rotors — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Applies to rear-disc applications only; rear-drum trucks take brake drums and shoes instead. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Rear Brake Rotors — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear rotors split by GVWR and axle, and the parking brake is a drum-in-hat inside the rear rotor - a scored inner drum surface condemns the rotor even when the disc faces look serviceable; rotors are replaced as an axle pair with pads and the parking-brake shoes inspected at the same time. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
-title: 'Rear Brake Rotors — 2001–2006 Chevrolet Silverado 3500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2114-2117). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Rear Brake Rotors — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'rear-brake-rotors', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Rear Brake Rotors — 2019–2024 GMC Sierra 1500',
-oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Rear Brake Rotors - number HELD',
-rows: [
-{ brand: 'GM Genuine (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM Genuine (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25862,26137,26346,26532,26803,27088,27310,27519,27746,27958,28864,28937,29353,29666,29891,30092,30312,30717,31479,31698,34022,34537,34632,35881,37404]);

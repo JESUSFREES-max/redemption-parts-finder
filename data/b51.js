@@ -358,7 +358,7 @@ rows: [
 companion: 'Every US 2025 Q8-family car — V6 and both V8s — runs the <b>ZF 8-speed Tiptronic torque-converter automatic</b> (8HP family); there is no S tronic in this family. Disclosure: the fluid number is carried from this catalog\'s verification for that same ZF 8HP gearbox in the live SQ5 entry — <b>G 060 162, ZF Lifeguard 8</b> — and is stated here as the gearbox-family fluid, to be confirmed by VIN before a service is sold. <b>Disclosure kept from the live entry:</b> Audi\'s own schedule lists <b>no fluid change</b> for this gearbox, while ZF — the box\'s maker — recommends service on high-mileage / hard-use cars; both positions are stated rather than resolved. Never substitute dual-clutch (S tronic) fluid or generic ATF. Grey rows.'
 }
 ], [5419,15602,15753]);
-RPF_REGISTER("g|1311", [
+RPF_REGISTER("g|1310", [
 {
 partId: 'brake-booster', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
 title: 'Brake Booster / EBB — 2025 Honda Pilot (Design Needs Confirmation)',
@@ -380,7 +380,7 @@ rows: [
 companion: 'Braking pp.615-620: ABS/EBD p.620, brake hold p.617; fuse table p.750 lists <b>ABS/VSA MTR 40 A and ABS/VSA FSR 40 A</b>. The book never diagrams the booster, so booster type and master-cylinder integration are <b>NEEDS CONFIRMATION</b> from Honda service information before selling any booster. DOT 3 fluid p.763 (live brake-fluid entry). Grey rows. Grey rows.'
 }
 ], [13769,13992]);
-RPF_REGISTER("g|1357", [
+RPF_REGISTER("g|1356", [
 {
 partId: 'fog-light', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
 title: 'Fog Lamp Assembly — 2025 GMC Yukon (LED, If Equipped)',
@@ -402,7 +402,7 @@ rows: [
 companion: 'Manual p.414: <b>front fog lights (if equipped)</b> are on the list of lights to be replaced by a Toyota dealer — there is no owner fog bulb in the p.479 table and no wattage printed. Do not sell a fog bulb for this year. Lamp, bezel and switch splits by trim HELD by VIN. Grey rows.'
 }
 ], [14323,14399]);
-RPF_REGISTER("g|1515", [
+RPF_REGISTER("g|1514", [
 {
 partId: 'headlight-bulb', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
 title: 'Headlamps — 2025 Toyota GR86 (LED Assemblies, No Bulb Swap — Verified Bulb Table in the 2025 Book)',
@@ -444,7 +444,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2026 manual Light bulbs table (p.389): the only serviceable exterior bulb listed is the <b>back-up light, W16W 16W wedge base</b> — there is NO headlight bulb in the table because the headlamps are LED assemblies. Do not order an H11 or 9005-style bulb for this car — none exists. A failed headlamp is an assembly replacement ordered by VIN and trim (Premium and Yuzu cars add adaptive front lighting). Grey rows.'
 }
 ], [16369,16409,16485,16759]);
-RPF_REGISTER("g|1555", [
+RPF_REGISTER("g|1554", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Silverado 1500 (EPB Verified for 2026; Actuator Number HELD)',
@@ -496,7 +496,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 parking-brake actuator number; the existing catalog entry is scoped to <b>2025</b> only. Rear brake work on this car starts with the parking-brake service procedure for the actual car, never with force. Numbers HELD by VIN. Grey rows.'
 }
 ], [17520,22425,22505,22545,22585]);
-RPF_REGISTER("g|1570", [
+RPF_REGISTER("g|1569", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'TPMS — 2026 Honda Accord (System Type Carried as Indirect — Confirm on Your Car; No Sensor Number Printed)',
@@ -518,7 +518,7 @@ rows: [
 companion: '<b>Carried context, stated plainly:</b> this catalog\'s live Civic entries document this generation\'s TPMS as an <b>indirect</b> system (wheel-speed based — no in-wheel pressure sensors to buy), carried for 2026 and labelled carried; the 2026 manual material read this run confirms TPMS is standard equipment but does not re-state the sensing method, so <b>confirm on YOUR car</b>: if a tire shop finds no sensor in the wheel, there is none to replace, and the system is recalibrated after rotations and pressure changes per the manual. No sensor part number is printed. Grey rows are placeholders only.'
 }
 ], [17823,17979]);
-RPF_REGISTER("g|1821", [
+RPF_REGISTER("g|1820", [
 {
 partId: 'serpentine-belt', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Serpentine / Auxiliary Belt — 2026 Volvo XC40 B4 / B5 — HELD (No 2026 Belt Data Primary-Verified)',
@@ -560,7 +560,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt number is printed for the 2026 LGX in any source read this run. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints a <b>separate Engine Drive Belt Routing diagram for the 3.6L V6 Engine (LGX)</b> — the V6 routing is its own diagram and is never copied from the 2.0L page. Confirm by VIN, compare rib count and length against the belt removed, and inspect the tensioner. Grey rows are placeholders only.'
 }
 ], [22759,22795,22835,22836]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'oil-pan-sealant', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Oil Pan Sealant (Spec) - 2016-2021 Honda Civic (HELD)',
@@ -582,7 +582,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the sealant specification only: the oil pan and timing cover on this engine family are sealed with the Toyota-specified formed-in-place gasket sealant - no sealant product number is printed in this build because none was verified in a primary Toyota source read here; the service information for the actual engine is the referee, including bead size and assembly time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29856,30056]);
-RPF_REGISTER("g|2108", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'tailgate', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Tailgate (Truck) - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -782,5 +782,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2018-2022 Accord is a sedan - it has no truck tailgate. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Tailgate (Truck) \u2014 2021\u20132024 Chevrolet Tahoe (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2021-2024 Tahoe closes with a liftgate - it has no pickup tailgate. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981]);
+], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293]);

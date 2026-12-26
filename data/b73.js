@@ -874,7 +874,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> every 2026 Corolla uses <b>electric power steering — there is no power steering fluid, reservoir or pump to service</b>, carried from this catalog\'s live 2020–2025 Corolla and Corolla Hybrid entries and consistent with the 2026 manuals\' Steering tables, which list free play only (less than 1.2 in / 30 mm). This entry is shared and unscoped. A listing selling power steering fluid or a pump for this car is a wrong part on its face. Grey rows are placeholders only.'
 }
 ], [4566,4583,4627,4643,4689,4691,4702,4718,4737,4812,4841,4858,4881,4895,4920,4956,5158,9233,10340,16894,16896,18023]);
-RPF_REGISTER("g|1118", [
+RPF_REGISTER("g|1117", [
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 GMC Terrain CVT (Severe Service 45,000 mi)',
@@ -906,7 +906,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, number held</b>: the genuine 2026 manual\'s Severe Service schedule (p.283) at <b>45,000 mi</b> is fluid only for the 8-speed but <b>fluid and filter for the CVT</b> — on a FWD car (the CVT pairing is verified in the transmission-fluid entry) the filter is a scheduled job part, not optional. Whether the 8-speed has a serviceable filter is not printed in the book. Filter, gasket/seal and fluid-quantity numbers HELD; seal audit owed with any hunt. Grey rows.'
 }
 ], [12239,12421,20457]);
-RPF_REGISTER("g|1210", [
+RPF_REGISTER("g|1209", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Carnival', engine: '1.6L Turbo Hybrid', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Kia Carnival Hybrid 1.6L Turbo (0W-20 Full Synthetic — 5.07 qt)',
@@ -968,7 +968,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>5.07 US qt (4.8 L), full synthetic 0W-20 API SN PLUS/SP or ILSAC GF-6</b>, carried from the live 2025 hybrid entry (2025 KA4KH manual chapter10_8) and labelled carried for 2026. Same grade as the V6, <b>1.38 qt less</b> — grade alone never identifies the fill. Every 8,000 mi / 12 months normal per the 2025 schedule (carried); never oil additives. The hybrid oil FILTER number stays HELD (own entry). Grey rows.'
 }
 ], [12999,16952,16993,17036,18399,18495]);
-RPF_REGISTER("g|1232", [
+RPF_REGISTER("g|1231", [
 {
 partId: 'wheel-rim', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Wheels — 2025 Nissan Sentra (16/17/18 in, Offsets Printed)',
@@ -990,7 +990,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 wheel size, offset or part number, so none is printed. Wheel fitment splits by trim (Pro through AWD Pro S Plus) and by the mid-model-year change Volkswagen announces for 2026 — buy by trim, VIN and build date, and never borrow an ID. Buzz or earlier-year ID.4 wheel on name similarity. Grey rows are placeholders only.'
 }
 ], [13288,22568]);
-RPF_REGISTER("g|1533", [
+RPF_REGISTER("g|1532", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda CR-V Hybrid 2.0L (Set of 4 — NGK DILZKAR7G11Y, Honda 12290-6MA-J01 — Verified in the 2026 Hybrid Owner\'s Manual; Gap HELD)',
@@ -1032,7 +1032,7 @@ rows: [
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run) print <b>NGK DILZKAR7G11Y</b> — the same type as the gas car. The Honda number <b>12290-6MA-J01</b> is <b>carried</b> from this catalog\'s documented number for that NGK type — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b>. Replaced on Maintenance Minder sub item 4. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
 }
 ], [17081,17804,17972,17973]);
-RPF_REGISTER("g|1663", [
+RPF_REGISTER("g|1662", [
 {
 partId: 'front-axle-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Front Axle Fluid — 2026 Ford F-250 Super Duty 4WD (SAE 80W-90 XY-80W90-QL; 9.25 Axle 2.20 qt / 10.08 Axle 2.75 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -1064,7 +1064,7 @@ rows: [
 companion: 'Spec entry — <b>tables verified for 2026</b> in the genuine 2026 owner\'s manual\'s Front Axle sections: both axles take <b>Motorcraft SAE 80W-90 Premium Rear Axle Lubricant XY-80W90-QL, WSP-M2C197-A</b> — <b>9.25 axle 2.20 qt (2.08 L)</b> (limited-slip total includes 4.4 fl oz of Additive Friction Modifier XL-3, EST-M2C118-A), <b>10.08 axle 2.75 qt (2.6 L)</b>. Ford Media\'s 2026 sheet gives the F-450 its own front-suspension line (mono beam, WIDE front track), but neither source maps a front-axle size to the F-450 — identify the axle on the truck or by VIN first; the mapping stays HELD. 4WD only. Grey rows.'
 }
 ], [19698,19740,19908]);
-RPF_REGISTER("g|1845", [
+RPF_REGISTER("g|1844", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Mercedes-Benz E-Class (Bolts, Not Lug Nuts — 2026 Torque HELD, See Companion)',
@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22990,23033,23111]);
-RPF_REGISTER("g|1955", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Outlet Pipe O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1218,9 +1218,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Turbo Outlet Pipe O-Ring \u2014 2021\u20132024 Chevrolet Tahoe',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26011,28504,28906,30280,30694,31448,31674,34297,36472,36759,37500,37801]);
-RPF_REGISTER("g|2167", [
+], [26011,28504,28906,30280,30694,31448,31674,34297,36472,36759,37500,37801,38087]);
+RPF_REGISTER("g|2163", [
 {
 partId: 'brake-drum', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Brake Drum — 2019–2024 Ram 1500',

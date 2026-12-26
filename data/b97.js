@@ -305,7 +305,7 @@ rows: [
 companion: 'Manual p.287 non-SRT: spring clips, inspection surface down, high-quality Mopar certified; p.288 SRT: <b>loosen fasteners</b>, do not overtighten lid screws — different cover procedure, interchange <b>NEEDS CONFIRMATION</b>. No numbers printed; 2014-2024 airbox entries not carried into 2025 or across engines. Grey rows.'
 }
 ], [11951,12007]);
-RPF_REGISTER("g|1446", [
+RPF_REGISTER("g|1445", [
 {
 partId: 'headlight-bulb', make: 'Tesla', model: 'Model 3', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Headlight — 2025 Tesla Model 3 (LED Assembly — No Replaceable Bulb)',
@@ -327,7 +327,7 @@ rows: [
 companion: 'Verified-negative entry: the Model Y headlights are <b>sealed LED assemblies</b> — Tesla\'s service information services the headlight as an assembly (Headlight - LH Remove and Replace, followed by a headlight adjustment procedure), and there is <b>no replaceable bulb and no bulb size</b> for this car, so any listing selling a headlight bulb for a 2025 Model Y by bulb size is guessing. A failed lamp is an assembly diagnosis, ordered by side and VIN. <b>2025 split:</b> pre-refresh and refreshed (Juniper) 2025 cars carry different lamp designs (the Juniper car\'s light-bar styling is recorded in the exterior-light-bulbs entry) — never order one design\'s lamp for the other on model year alone. Assembly numbers are HELD: no Tesla catalog page read this run publishes them. Grey rows by design.'
 }
 ], [15434,25498]);
-RPF_REGISTER("g|1569", [
+RPF_REGISTER("g|1568", [
 {
 partId: 'complete-transmission', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Hybrid Transmission (Direct Drive Unit) — 2026 Honda Accord Hybrid (2.0L Hybrid: HEVF-Type 1 — Assembly Number HELD)',
@@ -349,7 +349,7 @@ rows: [
 companion: '<b>Held honestly:</b> no assembly number for the 2026 hybrid drive unit was verified this run, so none is printed. <b>Verified context for 2026:</b> Honda Newsroom states the two-motor system makes 200 hp total with no traditional transmission or CVT — so a listing selling a belt-CVT for this car is a wrong part on its face. Its fluid is HEVF-Type 1 (own entry, verified for 2026), dealer-serviced on Minder sub item 3. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17819,17988]);
-RPF_REGISTER("g|1628", [
+RPF_REGISTER("g|1627", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Chevrolet Silverado 2500HD 6.6L Gas (5W-30 dexos1 Full Synthetic, 8.0 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -381,7 +381,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (pp.373-374) requires <b>engine oil meeting the dexos1 specification</b> (ACDelco dexos1 full synthetic recommended), its Engine Oil section specifies SAE 5W-30 (0W-30 below -29 C), and its Capacities table (p.377) prints <b>Engine Oil with Filter 7.6 L / 8.0 qt</b>. Change on the Oil Life System, at least once a year. No additives or flushes. <b>Trap:</b> the Duramax takes 15W-40 CK-4/CJ-4 diesel oil — a different oil entirely (own entry). Grey rows.'
 }
 ], [19608,19776,19817]);
-RPF_REGISTER("g|1685", [
+RPF_REGISTER("g|1684", [
 {
 partId: 'spark-plugs', make: 'Buick', model: 'Enclave', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Buick Enclave (Gap 0.026-0.030 in Verified for 2026 in the 2026 Owner\'s Manual; Plug Number HELD)',
@@ -403,7 +403,7 @@ rows: [
 companion: 'Gap <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Engine Specifications, printed p.313): <b>0.65-0.75 mm (0.026-0.030 in.)</b> for the 2.5L L4 Turbo (LK0), and <b>spark plug gaps are preset by the manufacturer — re-gapping is not recommended and can damage the plug</b>. <b>Held honestly: the manual read this run prints no spark plug part number, so none is printed — do not borrow an Enclave or Traverse plug number without a GMC primary source.</b> Grey rows.'
 }
 ], [20112,20154]);
-RPF_REGISTER("g|1736", [
+RPF_REGISTER("g|1735", [
 {
 partId: 'coolant-reservoir', make: 'Ford', model: 'Expedition', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Ford Expedition — HELD (No Number Verified for 2026)',
@@ -425,7 +425,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir tank number was verified for 2026 this run. Order by VIN and match the tank removed; fill only with G12evo coolant at the specified mix (live coolant entry). Grey rows are placeholders only.'
 }
 ], [20911,21007]);
-RPF_REGISTER("g|1753", [
+RPF_REGISTER("g|1752", [
 {
 partId: 'fuses-relays', make: 'Nissan', model: 'Murano', y0: 2026, y1: 2026,
 title: 'Fuses and Relays — 2026 Nissan Murano (HELD — Ratings Not Read in a Nissan Primary Source)',
@@ -457,7 +457,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no fuse rating, box layout or relay number for the 2026 Tacoma was read in a Toyota primary source this run, so none is printed. Ratings live on the fuse-box cover diagram of the actual truck and in Toyota service information — read the cover before replacing anything, and never up-rate a fuse. Grey rows are placeholders only.'
 }
 ], [21885,21940,22046]);
-RPF_REGISTER("g|1818", [
+RPF_REGISTER("g|1817", [
 {
 partId: 'fuel-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Volkswagen Golf GTI — HELD (No Serviceable Filter Verified in Sources Read)',
@@ -489,7 +489,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no source read this run lists a fuel filter as a service item for the 2026 XC40 or prints a filter part number — the fuel sources reached cover grade, tank volume and refuelling only. No in-line filter number is printed rather than borrowed from an older Volvo or a universal listing; on cars of this design filtration typically lives with the in-tank fuel delivery module, so treat any screw-on filter sold for this car with suspicion and confirm the fuel-system layout by VIN before ordering anything. Grey rows are placeholders only.'
 }
 ], [22680,22721,22760]);
-RPF_REGISTER("g|1842", [
+RPF_REGISTER("g|1841", [
 {
 partId: 'key-fob-battery', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 BMW X7 (2026 Cell HELD)',
@@ -521,7 +521,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared fob-battery entry — no 2026 cell was primary-verified this run. Keyless Access with Push-Button Start is standard on the 2026 Sport (Subaru U.S. Media Center (media.subaru.com) 2026 Subaru Impreza press release, read first-hand this run; subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run), so the access-key fob is fitted line-wide. This catalog carries <b>CR2032 (access key)</b> at the <b>2024–2025</b> scope only, pointed at and not stretched — open the fob and match the cell fitted. Grey rows are placeholders only.'
 }
 ], [22917,22940,22958]);
-RPF_REGISTER("g|1878", [
+RPF_REGISTER("g|1877", [
 {
 partId: 'oil-filter', make: 'Toyota', model: 'Crown', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Toyota Crown (Number HELD For 2026, Order By VIN — One Spin-On Serves Both Powertrains In The Live Layer)',
@@ -553,259 +553,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Toyota primary source read this run prints a 2026 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>90915-YZZN1</b> is a SPIN-ON filter verified in this catalog for the Crown Hybrid MAX at 2023-2025 — the SAME filter as the 2.5L Hybrid, unlike the air filter and plugs, which split — with WIX WL10332 recorded there as the correct cross. It is not asserted for 2026 until a 2026 Toyota source is read. <b>Warnings carried from the live layer:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. Oil for this car is SAE 0W-20, 5.6 qt with filter (own entry, carried). Match the filter removed or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
 }
 ], [23587,23617,24273]);
-RPF_REGISTER("g|2003", [
-{
-partId: 'wheel-hub-assembly', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Wheel Bearing & Hub Assembly - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing/hub assemblies ARE fitted at all four corners; front and rear differ, and AWD rear hubs are driven by the rear e-motor unit\'s shafts while FWD rear hubs are not - no hub number was verified in this build, so confirm driven vs non-driven corner by VIN. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1400-1403: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Wheel Bearing & Hub Assembly - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing & hub assemblies ARE fitted at all four corners; their numbers by position were not verified in this build - a bearing is condemned on noise/play evidence proven to its corner before ordering. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Wheel Bearing & Hub Assembly - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing & hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing is condemned on noise/play evidence proven by road test and lift check, ordered by position. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1443-1447, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Wheel Bearing & Hub Assembly - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing & hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing is condemned on noise/play evidence proven by road test and lift check, ordered by position. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Wheel Bearing & Hub Assembly - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing/hub assemblies ARE fitted; their numbers by corner were not verified in this build - condemned on noise/play evidence proven by road test and lift check. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Wheel Bearing & Hub Assembly - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing is condemned on noise/play evidence proven on a lift, not by code alone. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-18 whole-car research for batches 1501-1505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Wheel Bearing & Hub Assembly - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing fault is proven by noise/play testing and the corner identified before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1529-1533). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Wheel Bearing & Hub Assembly - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing fault is proven by play and noise testing before the bearing is condemned. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Wheel Bearing & Hub Assembly - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel hub assemblies ARE fitted; their numbers by position were not verified in this build - a hub is replaced on proven bearing play or noise proven by testing, and the ABS sensor form is matched to the hub removed. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Wheel Bearing & Hub Assembly - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted; their numbers by axle were not verified in this build - the axle and form are matched to the unit removed before ordering, and a bearing is condemned on proven play or noise testing first. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1594-1598, TX 350 cooling/transmission/suspension). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Wheel Bearing & Hub Assembly - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted; their numbers by axle were not verified in this build - a bearing is condemned on proven noise/play proven on a lift and road test first, never on mileage alone. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Wheel Bearing & Hub Assembly - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel hub assemblies ARE fitted; their numbers by corner were not verified in this build - a hub is condemned on proven bearing play or noise that changes with load, after tyre noise is ruled out. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Wheel Bearing & Hub Assembly — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted; their numbers by position were not verified in this build - a bearing is condemned on proven noise or play traced to that corner after tire and brake causes are ruled out first. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1654-1658, CT 200h 2ZR-FXE cooling, brakes, suspension, electrical, ignition and fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Wheel Bearing & Hub Assembly - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted at each corner (forms differ by driven / non-driven corner); their numbers were not verified in this build - a bearing is condemned on proven play, roughness or noise-that-changes-with-load evidence by corner, after the tyre is ruled out. (front-wheel-drive and all-wheel-drive forms differ - the drivetrain fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Wheel Bearing & Hub Assembly - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel hub / bearing assemblies ARE fitted at the front (driven-hub form differs 2WD vs 4WD; rear bearings follow the axle form); no hub number was verified in this build - a bearing is condemned on proven noise / play testing that separates it from tire noise (the noise changes with load transfer), and the ABS encoder on the hub is part of the same decision. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Wheel Bearing & Hub Assembly - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing and hub assemblies ARE fitted in this range (front and rear forms differ, 2WD and 4WD differ); no assembly number was verified in this build, so none is printed - a bearing is condemned on proven play / noise evidence pinpointed to the corner, and hub bolts follow the GM torque procedure. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Wheel Bearing & Hub Assembly - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel bearing & hub assemblies ARE fitted in this range; no hub number was verified in this build, so none is printed - a hub is condemned on proven play / noise evidence pinpointed to the corner (load-transfer test), never on a humming complaint alone. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Wheel Bearing & Hub Assembly - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel hub assemblies ARE fitted at every corner in this range (front driven hubs differ from rear on 2WD vs 4WD forms); no hub number was verified in this build, so none is printed - a hub is condemned on proven play / noise evidence loaded the way the bearing is loaded in service, and an ABS tone fault traced to the hub is the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Wheel Bearing & Hub Assembly - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> front wheel bearing and hub assemblies ARE fitted on every form in this range (rear bearings service separately in the axle); no hub number was verified in this build, so none is printed - hub form follows the drive fitted (2WD and 4WD hubs differ), and a hub is condemned on proven bearing play, roughness or ABS-signal evidence at that corner. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Wheel Bearing & Hub Assembly - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> wheel hub assemblies on this car are bolt-on bearing/hub units, differing front to rear and by drive (FWD rear differs from AWD rear); a hub is condemned on roughness or growl that changes with load in turns, play at the wheel, or an ABS tone-ring/sensor fault traced to the hub - state the corner and the evidence (noise, play, or ABS) before ordering. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Wheel Bearing & Hub Assembly — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2078-2081). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Splits 2WD vs 4WD - per-application verification is owed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Wheel Bearing & Hub Assembly — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. wheel bearing & hub assembly split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Wheel Bearing & Hub Assembly — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
-title: 'Wheel Bearing & Hub Assembly \u2014 2018\u20132024 Jeep Wrangler JL',
-oemBrand: 'Mopar (OEM reference)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Mopar (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'wheel-hub-assembly', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
-title: 'Wheel Bearing & Hub Assembly \u2014 2018\u20132022 Honda Accord',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26617,26818,27062,27284,27493,27705,27918,28146,28353,28558,28750,28952,29154,30107,30327,30548,30732,30932,31494,31813,34032,34334,35899,37546,37847]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Differential Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -827,7 +575,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29710,30158]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'intercooler-coolant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Coolant - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

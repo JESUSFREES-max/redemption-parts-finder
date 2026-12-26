@@ -554,259 +554,7 @@ rows: [
 companion: 'Manual pp.218-220: opener switch, cap holder on the door, turn <b>until you hear a click</b> — once released it turns slightly back; <b>do not use anything but a genuine Lexus fuel tank cap designed for your vehicle</b>. Not capless; number HELD, no universal cap. Grey rows.'
 }
 ], [11566,11615,11853]);
-RPF_REGISTER("g|1113", [
-{
-partId: 'starter', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2025, y1: 2025,
-title: 'Starter Motor — 2025 GMC Acadia (Stop/Start Car; Number HELD)',
-oemBrand: 'GM spec', oemPart: 'Starter motor — number HELD',
-rows: [
-{ brand: 'GM spec', part: 'Starter motor (each, by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM spec', part: 'Starter motor (each, by VIN)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: 'Manual p.280 vehicle has <b>Stop/Start system</b> and AGM 12-volt battery, standard battery reduces life; p.287 F36 STRTR MTR starter motor fuse. P.267 auto stop/start warning: turn vehicle off before opening hood or engine will start when hood opened. Stop/start-rated starter number HELD — do not borrow non-stop/start or old-generation unit. Grey rows.'
-},
-{
-partId: 'starter', make: 'Nissan', model: 'Kicks', engine: '2.0L', y0: 2026, y1: 2026,
-title: 'Starter Motor — 2026 Nissan Kicks 2.0L — HELD (No 2026 Primary Number Verified; Idle Stop/Start Is FWD Only)',
-oemBrand: 'Nissan spec', oemPart: 'Starter motor — number HELD',
-rows: [
-{ brand: 'Nissan spec', part: 'Starter motor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan spec', part: 'Starter motor — number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: '<b>Held honestly:</b> no Nissan primary source read this run pins a starter number to the 2026 Kicks. One 2026 fact IS verified and it splits the job: the <b>2026 Press Kit lists Idle Stop/Start on FWD cars only (AWD: none)</b>, so a stop-start-duty starter can never be assumed across drives — confirm equipment and number by VIN and match the unit removed. Check battery, terminals and grounds before condemning the starter. Grey rows are placeholders only. <b>2026 SPLIT: this is the NEW-generation Kicks only. Kicks Play is a SEPARATE old-generation (1.6L) car — Nissan published a separate Kicks Play owner\'s manual for 2025 and no 2026 Kicks Play book was found this run; Play is fenced/HELD and never covered here — never use this entry for a Kicks Play, and interchange with 2018-2024 Kicks or Kicks Play NEEDS CONFIRMATION</b> by VIN in Nissan catalog data. Grey rows, hunts owed.'
-},
-{
-partId: 'starter', make: 'GMC', model: 'Acadia', engine: '2.5L Turbo', y0: 2024, y1: 2024,
-title: 'Starter Motor — 2024 GMC Acadia (Stop/Start Car; Number HELD; Context CARRIED)',
-oemBrand: 'GM spec', oemPart: 'Starter motor — number HELD',
-rows: [
-{ brand: 'GM spec', part: 'Starter motor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM spec', part: 'Starter motor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly, context carried:</b> no primary source read this run prints a starter part number for the 2024 Acadia LK0 — a web hunt this run found stop/start-rated GM starter numbers in retail catalogs but none pinned to the 2024 Acadia by a GM/ACDelco catalog line (one fitment source checked this run states outright it has no verified starter part number for this car), so the number stays HELD, exactly as the live 2025 layer holds it. <b>Carried context, labelled:</b> the live 2025 Acadia entry records the 2025 Owner Manual (GMNA-18281917) for this same-generation car: the vehicle has a <b>Stop/Start system</b> and an AGM 12-volt battery (p.280), fuse <b>F36 STRTR MTR</b> serves the starter motor (p.287), and the auto stop/start warning (p.267) — <b>turn the vehicle off before opening the hood or the engine will start when the hood is opened</b> — carried across to the 2024 car and labelled as such. <b>Trap:</b> this is a stop/start-rated starter; do not borrow a non-stop/start unit or an old-generation (2017-2023) Acadia starter. Confirm by VIN at a GM dealer. Grey rows are placeholders only.'
-},
-{
-partId: 'starter', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Starter Motor — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Starter motor — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Starter motor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Starter motor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no starter part number appears in the 2000 Owner Guide or Diesel Supplement read this run, and no 2000-specific Ford catalog page was read. Retailer leads in the research file are explicitly later-year data and were not borrowed. Confirm by VIN in the Ford catalog before ordering. Grey rows are placeholders only.'
-},
-{
-partId: 'starter', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Starter Motor — 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'Starter Motor — number HELD',
-rows: [
-{ brand: 'Honda', part: 'Starter Motor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Starter Motor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Fitted, number held:</b> a starter motor IS equipped, but no Honda catalog page for it was read in this build. Supplier listings consistently cross one Mitsuba-built CVT starter to the 2015-2016 CR-V 2.4L, but that is supplier evidence only, not a Honda catalog read. Held honestly: no number for this part was verified in a primary Honda source read in this build, so none is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Starter Motor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a no-crank is proven through battery, cables, relay and signal before the starter itself is ordered. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Starter Motor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter fault is proven by voltage-drop testing under crank load and by ruling out battery, cables, relay and inhibitor/immobilizer causes first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Starter Motor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter is condemned only on proven cranking failure after battery, cable, relay and immobilizer causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Starter Motor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter is condemned only on proven cranking failure after battery, cable, relay and immobilizer causes are ruled out. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Starter Motor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a no-crank fault is proven by battery, cable, relay and signal testing before the starter is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Starter Motor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter fault is proven by voltage-drop and draw testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Starter Motor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starting fault is proven by voltage, ground and draw testing before the starter is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Starter Motor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starting fault is proven by voltage-drop and circuit testing, ruling out the battery and cables, before the starter is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1574-1578, Monte Carlo engine/brakes/suspension/electrical/ignition/fuel). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Starter Motor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter is condemned only on proven voltage-drop, current-draw and circuit testing after the battery and cables are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Starter Motor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter is condemned only on proven draw, voltage-drop and circuit testing after the battery is proven first; this is a documented common crank/no-start family, tested early, not guessed. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1614-1618, Grand Caravan cooling/brakes/suspension/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Starter Motor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted; its number was not verified in this build - a starter is condemned on proven draw and engagement testing after battery, cables and relay supply are proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Starter Motor - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the engine-cranking arrangement on this hybrid (conventional starter vs hybrid starter-generator) was not verified in this build, so no form or number is printed - prove a no-crank by signal and supply testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Starter Motor - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted (the stop-start forms on later turbo cars use a heavier-duty starter than the standard forms); its number was not verified in this build - a starter is condemned on proven draw and voltage-drop testing after the battery and cables are proven. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1736-1740). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Starter Motor - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted on the gasoline forms (hybrid forms crank through the hybrid transaxle); its number was not verified in this build - a starter is condemned on proven voltage-drop and draw testing after the battery and cables are proven, never on a click alone. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Starter Motor - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted on every gasoline/hybrid form in this range (the Lightning EV form has no starter); no starter number was verified in this build - a no-crank is proven through battery, cable voltage-drop and command testing before the starter itself is condemned. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Starter Motor - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted on the forms in this range so equipped (eTorque forms use the belt starter-generator for restart - the conventional starter form follows the engine); no starter number was verified in this build, so none is printed - a starter is condemned on proven draw / voltage-drop evidence at the starter, never on a no-crank complaint alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Starter Motor - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted on both engines in this range (form follows the engine fitted); no starter number was verified in this build, so none is printed - a starter is condemned on proven draw and engagement evidence after battery, cable and relay causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1880-1883). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Starter Motor - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a starter motor IS fitted on every form in this range; no starter number was verified in this build, so none is printed - starter form follows the engine fitted, and a starter is condemned on proven draw, solenoid or engagement evidence at that starter. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Starter Motor - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the starter motor differs by engine form on this range (2.4L, 1.5L turbo, and hybrid starting arrangements differ - the hybrid starts the engine from the hybrid system, so confirm by VIN what the fitted car actually uses); a starter is condemned on a bench or in-car test showing a dead solenoid, worn brushes, or a dragging armature after battery, cables, and grounds are proven - never on a no-crank alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'starter', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Starter Motor — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Starter Motor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Starter Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Starter Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [12163,20692,25549,25857,26319,26827,27096,27337,27547,27773,27985,28155,28362,28620,28759,28961,29372,29915,30116,30336,30741,31334,31503,31822,35911]);
-RPF_REGISTER("g|1259", [
+RPF_REGISTER("g|1258", [
 {
 partId: 'valve-cover-gasket', make: 'Nissan', model: 'Rogue', engine: '1.5L VC-Turbo', y0: 2025, y1: 2025,
 title: 'Valve Cover Gasket — 2025 Nissan Rogue KR15DDT (Valve Clearance Only If Noise Increases)',
@@ -858,7 +606,7 @@ rows: [
 companion: '<b>Held honestly:</b> no gasket or seal number for the 2026 truck was verified this run — the same hold as the live 2025 entry. The 2026 book verifies automatic valve clearance adjustment on this engine — service the cover seals as a set with the job, including the plug-tube seals the set carries. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13498,13601,13631,17205,17859]);
-RPF_REGISTER("g|1323", [
+RPF_REGISTER("g|1322", [
 {
 partId: 'ignition-coils', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Subaru Crosstrek 2.5L (Set Of 4)',
@@ -890,7 +638,7 @@ rows: [
 companion: 'Plugs p.762: <b>NGK DILZKAR7G11Y</b> for CVT models (live spark-plug entry); fuse table p.750 lists <b>IG COIL 15 A</b> and INJ 15 A on the CVT column. Coil design, boots and cylinder-position sameness are not printed; boots/seals belong in the job audit. <b>Trap:</b> ILZKAR8J8SY on the same page is the manual/Type R plug, and the Si 1.5T is a different engine in a different book — neither plug nor coil transfers on a Civic badge. Grey rows. Grey rows.'
 }
 ], [13911,13945,13979]);
-RPF_REGISTER("g|1656", [
+RPF_REGISTER("g|1655", [
 {
 partId: 'engine-oil', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Ford F-250 Super Duty (Gas SAE 5W-30 WSS-M2C971-A1, 8.0 qt — SPEC CHANGED for 2026; Diesel SAE 10W-30 WSS-M2C171-F1, 15.0 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -912,7 +660,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Engine Oil Capacity and Specification sections (printed pp.455-461), engine-stated: <b>6.8L and 7.3L gas each 8.0 qt (7.57 L) with filter, Motorcraft SAE 5W-30, specification WSS-M2C971-A1</b> (XO-5W30-Q1SP/Q1FS), extreme-cold alternative SAE 0W-30 WSS-M2C973-A1. <b>2026 CHANGE: the gas specification code moved from WSS-M2C961-A1 (2023-2025 books) to WSS-M2C971-A1 — do not carry the old code forward.</b> <b>6.7L diesel (standard and High-Output): 15.0 qt (14.2 L) with filter, SAE 10W-30 WSS-M2C171-F1</b> (XO-10W30-QSDF); biodiesel B20 alternatives SAE 5W-40 full synthetic or SAE 15W-40, severe-duty SAE 5W-40, extreme-cold SAE 0W-40 — all to WSS-M2C171-F1. Gas oil and diesel oil are different products to different specifications — never cross them. No supplemental additives. Grey rows.'
 }
 ], [19691,19733]);
-RPF_REGISTER("g|1700", [
+RPF_REGISTER("g|1699", [
 {
 partId: 'brake-fluid', make: 'Buick', model: 'Envision', y0: 2026, y1: 2026,
 title: 'Brake Fluid — 2026 Buick Envision (DOT 4, Replace Every Five Years — Verified for 2026)',
@@ -954,7 +702,7 @@ rows: [
 companion: 'Verified for 2023 from the genuine 2023 Malibu Owner Manual fluids table read first-hand this run: <b>Hydraulic Brake System: DOT 4 Hydraulic Brake Fluid</b>, with brake fluid replacement <b>every five years</b> in the Owner Checks and Services schedule. This entry carries NO engine field, matching the live Malibu layers. <b>The DOT trap, now partly settled:</b> the live catalog\'s 2013–2015 and 2016–2020 Malibu entries are DOT 3 per their own books, and the live 2024 layer is DOT 4 with its changeover year unestablished — the 2023 book read this run is DOT 4, so the changeover is no later than 2023; the 2021–2022 books remain unread here, so no exact changeover year is claimed. The 2023 book prints no GM bottle number, so none is headlined. Never DOT 5 silicone. The job quantity label is <b>each bottle</b>. Grey rows — hunts owed.'
 }
 ], [20501,20549,20635,24538]);
-RPF_REGISTER("g|1757", [
+RPF_REGISTER("g|1756", [
 {
 partId: 'rear-shock-absorber', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Toyota Tacoma 2.4L Turbo (Multi-Link Coil Rear on Double Cab — Verified on Toyota.com; Numbers HELD)',
@@ -996,7 +744,7 @@ rows: [
 companion: 'Kia Media 2026 K4 Hatchback Specifications (read first-hand this run): <b>rear suspension splits by trim — Coupled Torsion Beam Axle on EX hatchback, multi-link on GT-Line and GT-Line Turbo — with hydraulic twin-tube gas shock absorbers</b>; Kia.com sedan material shows the same split (base coupled torsion bar, GT-Line multi-link). A torsion-beam car and a multi-link car do not share rear damper assumptions: numbers HELD by trim/VIN. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22014,22062,22113,22260]);
-RPF_REGISTER("g|1800", [
+RPF_REGISTER("g|1799", [
 {
 partId: 'side-mirror', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Hyundai Ioniq 6 N (Number HELD)',
@@ -1018,7 +766,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a mirror part number or a full mirror equipment split for the 2026 car, so none is claimed. Mirrors on a car with standard blind-spot and camera driver-assistance systems (bmwusa.com lists Active Blind Spot Detection as standard 2026 equipment) can carry indicators/cameras beyond the glass — buy the assembly by side and VIN, never glass-only by shape. Grey rows are placeholders only.'
 }
 ], [22478,22643]);
-RPF_REGISTER("g|1881", [
+RPF_REGISTER("g|1880", [
 {
 partId: 'coolant-antifreeze', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant — 2026 MINI Countryman SE ALL4 (Type + Capacity HELD For 2026 — Level Checked At CBS)',
@@ -1040,7 +788,7 @@ rows: [
 companion: 'HELD honestly for 2026 — type and capacity are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the i4 Owner\'s Manual\'s Operating materials wording: \' <b>The cooling system is maintenance-free. Have coolant topped up by an authorized service center</b> or another qualified service center or repair shop\', with a <b>Check Control message displayed when the coolant level is low</b> — and that no BMW owner\'s source publishes the coolant chemistry or a system capacity for the i4. No 2026 primary source read this run publishes either. (For the shop\'s reference only, the live layer also records a BMW service bulletin for a G26 i4 drive-unit replacement listing HT-12 antifreeze among its bulk materials — recorded there as a research note; it is not an owner-facing spec and no capacity comes with it, so it is not promoted here.) If the level is low, that is a service-center top-up, not a guess-a-jug fill. Grey rows are placeholders only.'
 }
 ], [23638,23974]);
-RPF_REGISTER("g|1901", [
+RPF_REGISTER("g|1900", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2024, y1: 2024,
 title: 'Oil Filter — 2024 Mercedes-Benz E-Class (Cartridge, Each, By Engine/VIN) — HELD',
@@ -1072,7 +820,7 @@ rows: [
 companion: 'HELD honestly for 2024: no primary source read this run prints a 2024 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24503,24653,24673]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'oxygen-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Oxygen (O2) Sensor (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1104,7 +852,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the oxygen / air-fuel sensors on this car are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries - order from those entries. This general view exists so the sensors are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29739,29936,30142]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2109", [
 {
 partId: 'side-step', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Running Boards / Side Steps - 2013 Hyundai Elantra (NOT EQUIPPED)',

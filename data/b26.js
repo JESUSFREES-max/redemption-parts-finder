@@ -803,7 +803,7 @@ rows: [
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) differential table, p.512: front differential gear oil — factory fill SUBARU Extra MT, API classification GL-5 (75W-90), capacity 1.4 US qt (1.3 L)</b>; the book notes the quantity is a guideline and the level is checked after refilling. On the CVT car the front differential is serviced as its own unit — do not confuse its oil with CVT fluid (own entries). No verified specific listing yet — grey rows.'
 }
 ], [5984,6929,8199,16669]);
-RPF_REGISTER("g|1205", [
+RPF_REGISTER("g|1204", [
 {
 partId: 'rear-brake-rotors', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Buick Enclave (Pair, EPB)',
@@ -945,7 +945,7 @@ rows: [
 companion: 'Held entry — <b>no number printed</b>: same position as the front — no Escalade-specific rear rotor size is printed in the 2026 sources read, and no sibling figure is borrowed. EPB holding check per the book. Front/rear, L87/LT4 and prior-year interchange <b>NEEDS CONFIRMATION</b>. Sizes, minimum thickness and numbers HELD. Grey rows.'
 }
 ], [12978,13142,13144,13246,13312,13381,14316,14341,14386,14557,14586,18151,18936,19423]);
-RPF_REGISTER("g|1414", [
+RPF_REGISTER("g|1413", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lexus GX 550 (DENSO EC22HPR-D7, Gap 0.028 in / 0.7 mm, Iridium)',
@@ -977,7 +977,7 @@ rows: [
 companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1, OM0C085U, read first-hand): <b>DENSO EC22HPR-D7, gap 0.027 in (0.7 mm)</b>, iridium-tipped — use only iridium plugs and do not adjust the gap. The Toyota-box number 90919-01295 is <b>carried</b> from this catalog\'s live 2022-2024 Tundra entry, confirm by VIN. Plugs are due at 40,000-mile intervals per the 2026 maintenance-guide summaries read this run. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [15075,17570,17586]);
-RPF_REGISTER("g|1477", [
+RPF_REGISTER("g|1476", [
 {
 partId: 'alternator', make: 'Porsche', model: 'Cayenne', y0: 2025, y1: 2025,
 title: 'Alternator — 2025 Porsche Cayenne (All Gas Engines — Part Number HELD, Order by VIN)',
@@ -999,7 +999,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the alternator part number and output rating for the 2026 car — no Porsche primary source read this run publishes one for this year, so none is printed. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>regenerative alternator</b> working with the AGM battery and its registration requirement. Order by VIN, and test the battery and its registration before condemning the alternator. Grey rows are placeholders only.'
 }
 ], [15544,23121]);
-RPF_REGISTER("g|1532", [
+RPF_REGISTER("g|1531", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Honda CR-V 1.5L Turbo (Set of 4 — NGK DILKAR8P8SY, Honda 12290-6A0-A01 — Verified in the 2026 Owner\'s Manual; Gap HELD)',
@@ -1021,7 +1021,7 @@ rows: [
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Accord owner manual Specifications (read first-hand this run) print <b>NGK DILKAR8P8SY</b>. The Honda number <b>12290-6A0-A01</b> is <b>carried</b> from this catalog\'s live 2023–2025 entry, where it is documented as that NGK type\'s Honda part — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b> (four-cylinder engine; order 4). Replaced on Maintenance Minder sub item 4. <b>Counterfeit caution:</b> iridium plugs are a known counterfeit target — buy from a traceable seller and check the floor was genuine before fitting. Grey rows.'
 }
 ], [17067,17803]);
-RPF_REGISTER("g|1551", [
+RPF_REGISTER("g|1550", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Chevrolet Traverse 2.5L Turbo (Set of 4 — Gap 0.026-0.030 in and 60,000-Mile Interval Verified for 2026; Plug Number HELD)',
@@ -1043,7 +1043,7 @@ rows: [
 companion: 'Set of 4 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the L3B plug gap as <b>0.65-0.75 mm (0.026-0.030 in), preset — re-gapping is not recommended and can damage the plug</b>, and the schedule (p.394) sets <b>replacement every 60,000 mi</b> for the 2.7L L4 Turbo only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a plug number for the 2026 car was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 entry publishes ACDelco 41-106-IP for this engine — carried provenance, not re-verified for 2026, and not headlined. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
 }
 ], [17355,17491]);
-RPF_REGISTER("g|1747", [
+RPF_REGISTER("g|1746", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Lyriq (HELD — No Compressor Number Verified)',
@@ -1065,7 +1065,7 @@ rows: [
 companion: '<b>Held honestly: no A/C compressor part number was verified for the 2026 RZ in any source read this run, so none is printed.</b> This is an electric (high-voltage-driven) BEV compressor, not a belt-driven gas-car unit — no Lexus gas-model compressor number is borrowed, and the refrigerant itself is a hood-label item on this car (see this layer\'s refrigerant entry, which notes the book\'s flammable-refrigerant symbol). Compressor service is registered-technician work per the hood label. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [21602,21669]);
-RPF_REGISTER("g|1843", [
+RPF_REGISTER("g|1842", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 BMW X7 (2026 Sizes and Numbers HELD)',
@@ -1087,7 +1087,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22918,23183]);
-RPF_REGISTER("g|1992", [
+RPF_REGISTER("g|1989", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1317,9 +1317,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Liftgate Support Strut \u2014 2021\u20132024 Chevrolet Tahoe',
+oemBrand: 'GM (OEM reference)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26480,26689,26899,27053,27275,27728,28019,28199,28592,28808,29259,29416,29554,29975,30190,31192,31891,35986,36304,36590,36865,37619,37919]);
-RPF_REGISTER("g|2002", [
+], [26480,26689,26899,27053,27275,27728,28019,28199,28592,28808,29259,29416,29554,29975,30190,31192,31891,35986,36304,36590,36865,37619,37919,38224]);
+RPF_REGISTER("g|1999", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1371,7 +1381,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26614,29150,29677,29902,30103]);
-RPF_REGISTER("g|2107", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1563,9 +1573,19 @@ rows: [
 { brand: 'Mopar (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the JL Wrangler is a convertible SUV with a rear swing gate - it has no sedan trunk lid. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Trunk Lid \u2014 2021\u20132024 Chevrolet Tahoe (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2021-2024 Tahoe is an SUV with a liftgate - it has no sedan trunk lid. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135,37681]);
-RPF_REGISTER("g|2133", [
+], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135,37681,38291]);
+RPF_REGISTER("g|2128", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

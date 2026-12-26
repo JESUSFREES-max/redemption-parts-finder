@@ -348,7 +348,7 @@ rows: [
 companion: '<b>Held on number and gap:</b> no plug number, gap or material was read in a 2026 primary source this run, so none is printed. What IS verified for 2026: the genuine 2026 manual\'s Maintenance Plan (p.308) carries a <b>separate Replace the spark plugs line for the 5.7L HEMI V8</b>, with the footnote that <b>the spark plug change interval is mileage based only, yearly intervals do not apply</b> — the chart columns in the text read were not clean enough to headline an exact mileage, so none is invented. The returning HEMI is a 16-plug engine in its 2019-2024 form in this catalog, but the 2026 book does not print a plug count, so no count is headlined for 2026. Older-engine plug numbers are NOT borrowed. Counterfeit floor applies on any later hunt — plugs are a counterfeit-risk part. Grey rows are placeholders only.'
 }
 ], [12013,12114,12115,12116,12293,19072,19073,19074,19075]);
-RPF_REGISTER("g|1138", [
+RPF_REGISTER("g|1137", [
 {
 partId: 'fuel-filler-cap', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Fuel Filler — 2025 Buick Envision (Capless — There Is No Fuel Cap)',
@@ -500,7 +500,7 @@ rows: [
 companion: '2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.231: <b>the capless refueling system does not have a fuel cap</b> — fully insert and latch the fill nozzle, then begin fueling; wait five seconds after finishing before removing the nozzle, and do not overfill by more than three clicks. The <b>capless funnel adapter is stored in the rear cargo area under the load floor</b> and must be used to fill from a portable container. There is no cap to buy for this car — a listing selling a screw-on fuel cap for a 2026 Blazer is wrong. Funnel / system part numbers HELD by VIN. Grey rows.'
 }
 ], [12353,12385,12417,12559,12630,12660,12683,12716,12745,12882,17916,20310,20493,20627,22820]);
-RPF_REGISTER("g|1204", [
+RPF_REGISTER("g|1203", [
 {
 partId: 'front-brake-rotors', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Buick Enclave (Pair, By VIN)',
@@ -643,7 +643,7 @@ rows: [
 companion: 'Held entry — <b>no number printed</b>: the 2026 Escalade sources read print four-wheel disc brakes with Duralife rotors (Cadillac Pressroom) but <b>no Escalade rotor diameter or thickness</b> — the Tahoe Pressroom 343 mm figure belongs to the Chevrolet and is NOT borrowed here (twin trap). Properly torqued wheel nuts help prevent pulsation — <b>140 lb-ft (190 Nm)</b>, even sequence (p.399). Numbers HELD by VIN. Grey rows.'
 }
 ], [12977,13182,13245,13311,13380,14315,14340,14385,14476,14556,14585,18150,18438,19422]);
-RPF_REGISTER("g|1255", [
+RPF_REGISTER("g|1254", [
 {
 partId: 'muffler', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Muffler — 2025 Kia Telluride',
@@ -815,7 +815,7 @@ rows: [
 companion: '<b>Held honestly:</b> no muffler part number naming the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. Confirm by VIN, trim and wheelbase — rear fascia and tip treatment differ by trim even where the muffler may not, and the long-wheelbase Yukon XL is a different model entry in this catalog. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Engine Exhaust, p.205), read first-hand this run, treats a strange or different exhaust smell or sound and a leaking, corroded or damaged exhaust system as carbon-monoxide entry risks requiring immediate repair — the inspection standard a muffler call on this truck is made against. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same muffler number on this same basis, with the same VIN/trim/wheelbase caution; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [13443,13575,13695,13773,13851,13952,14010,14051,14159,14191,20599,20757,20847,20890,20929,21941,25649]);
-RPF_REGISTER("g|1262", [
+RPF_REGISTER("g|1261", [
 {
 partId: 'differential-fluid', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'AWD Coupling Oil — 2025 Nissan Rogue AWD (LSC 12-301, Not Diff Or Transfer Oil)',
@@ -847,7 +847,7 @@ rows: [
 companion: '2026 Nissan Pathfinder Owner\'s Manual OM26EA 0R53U0 (Edit: 09/16/2025, 716 pp.; ©2025 Nissan North America; official book read via disclosed mirror at manuals.ca — Nissan USA manuals selector is dynamic, mirror identity confirmed by the OM26EA 0R53U0 footer on every page read) p.660 gives the coupling its <b>own fluid: Genuine NISSAN LSC Coupling Transmission Fluid 12-301 or equivalent</b> — not the rear differential\'s Hypoid Super semi-synthetic GL-5 75W-90, not the transfer case\'s Hypoid Super-S GL-5 synthetic 75W-90, and not Matic R ATF, all specified separately on the same page. Three 4WD gear fluids plus ATF makes four driveline bottles on this car; do not conflate them. No capacity printed. 4WD only. Grey rows.'
 }
 ], [13507,17212,21928]);
-RPF_REGISTER("g|1289", [
+RPF_REGISTER("g|1288", [
 {
 partId: 'fuses-relays', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 Honda Accord 1.5L Turbo (Main, Combined And Small)',
@@ -909,7 +909,7 @@ rows: [
 companion: '<b>Held honestly, by design:</b> no fuse rating table is printed here — the same position as this catalog\'s live Civic entries, carried for 2026. Fuse positions and ratings are read from the labels on YOUR car\'s fuse box covers; a rating copied from a chart for a different trim can leave a circuit unprotected or a system dead. Replace a blown fuse only with the same rating, and a fuse that blows twice is a fault to diagnose, not a fuse to uprate. Grey rows are placeholders only.'
 }
 ], [13644,13658,14631,14836,17822,17991]);
-RPF_REGISTER("g|1449", [
+RPF_REGISTER("g|1448", [
 {
 partId: 'lug-nuts', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Wheel Bolt Torque — 2025 Porsche Macan (160 Nm / 118 ft-lbf)',
@@ -931,7 +931,7 @@ rows: [
 companion: 'Wheel tightening torque <b>160 Nm (118 ft-lbf)</b> — the figure Porsche\'s Cayenne handbook data carries (\'Tightening torque of the wheel bolts and wheel nuts 118 ftlb. (160 Nm)\'), as read this run in the Cayenne manual text. The Cayenne uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Disclosure: the figure was read this run in Cayenne handbook text for the model line, not in a page-read 2025 manual (see batch header) — if your car\'s manual prints a different figure, the manual wins. The bolt\'s own Porsche part number is held. Grey rows.'
 }
 ], [15461,15533]);
-RPF_REGISTER("g|1457", [
+RPF_REGISTER("g|1456", [
 // Batch 824: BMW X7 2025 — built 2026-12-12.
 {
 partId: 'engine-specs', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
@@ -977,7 +977,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 375 hp, 398 lb-ft, 8-speed automatic, all-wheel drive, 6 cylinders, 2,998 cm3 displacement, tank capacity 83 L</b>; length 5,172 mm, wheelbase 3,105 mm. bmwusa.com All BMW Models page, read first-hand this run lists the <b>2026 X7 xDrive40i, 3.0-liter BMW TwinPower Turbo inline 6-cylinder, xDrive, starting MSRP $87,500</b> — the 2026 car and this powertrain are confirmed by BMW itself. Same output tune as the 2025 LCI car in this catalog, but these figures were read on BMW pages this run, not carried. Grey rows, reference entry.'
 }
 ], [15474,15696,16571,22887]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. on these GAS engines the ignition drivers live in the coils/PCM rather than a separate service module form; a no-spark diagnosis proves coils, powers and grounds before any module is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26663,26837,27106,27387,27604,27823,28002,28165,28370,29381,30751,30947,31138,34217,34665]);
-RPF_REGISTER("g|2029", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'spark-plug-wires', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Spark Plug Wire Set - 1998 Toyota Corolla 1.8L (HELD)',
@@ -1172,7 +1172,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. wire sets are GAS only and split by engine (6.0L vs 8.1L coil placement differs); the short coil-near-plug leads are renewed as a set when heat-brittled. DIESEL trucks have no plug wires. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28163,34215,34352,34663]);
-RPF_REGISTER("g|2158", [
+RPF_REGISTER("g|2153", [
 {
 partId: 'hpfp-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Mounting Seal — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

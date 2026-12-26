@@ -1037,7 +1037,7 @@ rows: [
 companion: 'Manual Fuel Quality pp.209-213, engine-stated: <b>6.8L flex-fuel 87 minimum or up to 85% ethanol E85</b> (yellow identifiers); <b>7.3L 87 minimum, NO more than 15% ethanol, no E85</b> — the big gas trap. 91+ recommended best performance/towing both. Diesel: <b>ultra-low sulfur 1-D/2-D, 15 ppm max, up to B20</b> ASTM D975/D7467; DEF complete vehicle 7.5 gal WSS-M99C130-A PM-27-GAL/JUG. No methanol/MMT, no alcohol diesel additives. Grey rows.'
 }
 ], [11708,11756]);
-RPF_REGISTER("g|1202", [
+RPF_REGISTER("g|1201", [
 {
 partId: 'complete-transmission', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Buick Enclave (Automatic; Speed Count Not Printed)',
@@ -1131,7 +1131,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Cadillac Pressroom 2026 Escalade specifications print the <b>Hydra-Matic 10-speed automatic</b> with final drive ratio <b>3.23</b> for the 6.2L (the V pressroom page prints the same 10-speed for the LT4). The 2026 owner manual itself says automatic and prints no speed count — the count here rests on Pressroom, stated openly. No dipstick; dealer check/change procedure. Assembly by VIN; L87/LT4 and 2WD/4WD interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12972,13132,13304,13335,13429,14033,14312,18917,19412]);
-RPF_REGISTER("g|1215", [
+RPF_REGISTER("g|1214", [
 {
 partId: 'fuel', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Nissan Frontier (87 AKI Regular, Max 15% Ethanol)',
@@ -1153,7 +1153,7 @@ rows: [
 companion: 'Manual pp.518-520: <b>87 AKI (91 RON) regular; do NOT use E-15 or E-85</b> — no more than 10% oxygenate (MTBE to 15%), methanol max 5%, no MMT/leaded, aftermarket additives not recommended. Stricter than many 15%-ethanol cars. Grey rows.'
 }
 ], [13097,13263]);
-RPF_REGISTER("g|1432", [
+RPF_REGISTER("g|1431", [
 {
 partId: 'spare-tire', make: 'Toyota', model: 'Grand Highlander', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Toyota Grand Highlander (Compact T165/90D18 107M, 60 psi)',
@@ -1175,7 +1175,7 @@ rows: [
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.577, read first-hand: the hybrid book\'s tire table lists the <b>compact spare T165/90D18 107M at 60 psi (420 kPa)</b> on an 18 x 4T wheel alongside the 255/65R18 fitment; the gas book (printed p.526) lists the same spare for both its 18-inch and 20-inch fitments. The live 2025 Hybrid MAX tire entry carries the road tires and stands unchanged — this entry adds the spare scope it does not carry. Grey rows.'
 }
 ], [15267,15287]);
-RPF_REGISTER("g|1463", [
+RPF_REGISTER("g|1462", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 BMW X7 (Activated-Charcoal Set of 2, BMW 64115A1BDB6)',
@@ -1197,7 +1197,7 @@ rows: [
 companion: 'Cabin microfilter SET of TWO activated-charcoal cartridges — BMW <b>64115A1BDB6</b> (maker cross MANN CUK 23 014-2, verified in the live entry). Disclosure: the number stands on this catalog\'s earlier X6-BY-NAME verification (live 2020-2024 cabin entry: febi and MANN data name the X6 G06 for this set, and BMW ETK fitment runs a single row <b>X6 40iX (B58C/B58N) 2019-2028</b> under this set — spanning the 2025 car on its face — and the live X6 M60i entry carries the same set, verified with literal G06N M60iX ETK rows); the 2025 book confirms the interior filter as a service item but prints no number. Cars built from 03/2021 may carry the nanoparticle variant 64115A29D99 in the same housing — check by VIN. <b>Trap:</b> single-filter listings for older BMWs do NOT fit — this car takes the 2-piece set, and 64119382886 is the X3/X4/3 Series set. Grey rows.'
 }
 ], [15483,15704]);
-RPF_REGISTER("g|1465", [
+RPF_REGISTER("g|1464", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 BMW X7 M60i (S68, Set of 8, BMW 12120057704)',
@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15485,15706,25022]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'glow-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Glow Plugs - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -1302,5 +1302,16 @@ rows: [
 { brand: 'Mopar (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2252: Chevrolet Tahoe 2021-2024 (T1XX) whole-car build - 2026-12-26
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Glow Plugs \u2014 2021\u20132024 Chevrolet Tahoe',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glow Plugs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32972,34565,35593,37090,37237,37370,37456]);
+], [32972,34565,35593,37090,37237,37370,37456,38042]);

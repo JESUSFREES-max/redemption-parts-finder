@@ -654,7 +654,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> water pump <b>19200-RDV-J01</b> (comes with its gasket), carried from this catalog\'s live 2018-2025 Odyssey entry (verified there from the Honda Dream Shop-derived 2019 Odyssey parts list and the genuine-parts timing kit listing with explicit Odyssey 2018-2023 fitment; the same pump is headlined for the SOHC Pilot / Ridgeline) and labelled carried for 2026, confirm by VIN. The pump is <b>timing-belt driven</b> and sits behind the belt — the 2026 manual\'s Maintenance Minder sub item 4 pairs the belt with \'inspect water pump\' (verified for 2026 this run), and the standard job replaces it with the belt, tensioner and idler rather than paying the labor twice. Coolant is Honda Type 2 (see that entry; 2026 change capacity 1.70 US gal including the reserve tank). No verified specific listing yet — grey rows.'
 }
 ], [6208,6612,15168,15200,18479]);
-RPF_REGISTER("g|1150", [
+RPF_REGISTER("g|1149", [
 {
 partId: 'differential-fluid', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 Chevrolet Blazer AWD (See Dealer; 150,000 Normal / 75,000 Severe)',
@@ -696,7 +696,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) Recommended Fluids table (p.324) lists the rear axle (all-wheel drive) only as <b>see your dealer</b> — no grade or capacity is printed, so none is printed here. Verified schedule context (p.320): change rear axle fluid if equipped with AWD every <b>150,000 mi normal service / 75,000 mi severe service</b>, with the power-wash warning for the axle output seals quoted on the transfer case entry. FWD cars have no rear axle to service. Grey rows are placeholders only.'
 }
 ], [12392,12423,12666,22825]);
-RPF_REGISTER("g|1214", [
+RPF_REGISTER("g|1213", [
 {
 partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Oil Drain Plug Washer \u2014 2025 Frontier (New Washer Every Change)',
@@ -748,7 +748,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no R53 owner-book page read this run states the drain-plug washer or its torque, so neither a washer number nor a torque is printed — unlike the Murano, whose 2026 book prints both (Batch 985); that car\'s washer practice is <b>not borrowed</b> across models. Treat the washer as a replace-at-service audit item and confirm its number by VIN. Grey rows are placeholders only.'
 }
 ], [13096,13262,14790,21850,21963]);
-RPF_REGISTER("g|1584", [
+RPF_REGISTER("g|1583", [
 {
 partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Chevrolet Colorado (13.3 in / 337 mm, Verified for 2026 in Chevrolet Pressroom — Rotor Number HELD)',
@@ -770,7 +770,7 @@ rows: [
 companion: 'Spec entry — <b>dimensions read for 2026, number held</b>: 2026 Canyon specification data read first-hand this run prints <b>rear brake rotor diameter 13.3 in</b> on the same 4-wheel disc / DuraLife system verified in GM order data. The rear rotor part number was not verified in a GMC catalog line this run, so it stays HELD — measure the disc coming off and confirm by VIN. The rear calipers work with the <b>electric parking brake</b> (the 2026 manual\'s Electric Parking Brake section) — use the service procedure, never force a piston back. Axle pairs. Grey rows.'
 }
 ], [19034,20293]);
-RPF_REGISTER("g|1591", [
+RPF_REGISTER("g|1590", [
 {
 partId: 'tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Tires by Size — 2026 GMC Yukon (275/60R20, 275/50R22, 285/40R24 — Verified for 2026 in GMC Pressroom Specifications)',
@@ -792,7 +792,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>275/60R20, 275/50R22 and 285/40R24</b> for the combined Yukon/Yukon XL line. <b>XL note:</b> the sheet does not split tire sizes by wheelbase, but the XL\'s longer wheelbase DOES change the turning circle (13.2 m on 20/22-in, 13.6 m on 24-in, against 12.0/12.4 m short) — a wheelbase effect, disclosed rather than hidden. The Tire and Loading Information placard on YOUR driver\'s door jamb governs size and cold pressure. Grey rows are placeholders only.'
 }
 ], [19118,21261]);
-RPF_REGISTER("g|1795", [
+RPF_REGISTER("g|1794", [
 {
 partId: 'coolant-reservoir', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Genesis GV70 (Number HELD)',
@@ -814,7 +814,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a reservoir part number for the 2026 N car. Reservoir numbers HELD by VIN; cap pressure and tank shape are read from the part on the car, never from the standard car book. Grey rows are placeholders only.'
 }
 ], [22398,22482]);
-RPF_REGISTER("g|1887", [
+RPF_REGISTER("g|1886", [
 {
 partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Mercedes-Benz EQS SUV (CR2032 3 V — CARRIED From The Live 2023–2025 Layer)',
@@ -836,7 +836,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this cell is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s \'Replacing the key battery\' section states its Requirements plainly: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, use it to open the cover, tap the old cell out, and fit the new cell with the <b>positive pole facing upwards</b>, handled with a lint-free cloth. Mercedes-Benz recommends replacement at a qualified specialist workshop, and the manual\'s danger warning is not decoration: a swallowed button cell can cause severe internal burns within two hours — keep cells away from children and get medical help immediately if one is swallowed. <b>Asymmetry trap, stated plainly:</b> this SUV\'s book names CR2032, so this entry carries it; the EQE SEDAN\'s book retrieved in its own layer never names a cell, so the sedan\'s key entry stays HELD — do not harmonise the two entries in either direction, and do not treat a family claim (\'all EQ keys take CR2032\') as a source for either car. Grey rows.'
 }
 ], [24112,24152]);
-RPF_REGISTER("g|1910", [
+RPF_REGISTER("g|1909", [
 {
 partId: 'washer-fluid', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
 title: 'Windshield Washer Fluid — 2024 BMW X7 (BMW Windshield Washer Concentrate Or Equivalent, One Tank — Minimum Fill 0.4 US gal / 2 Liters, Book pp.376-377 — Verified For 2024)',
@@ -858,7 +858,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25087,25116]);
-RPF_REGISTER("g|1996", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -981,7 +981,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26523,29118,29646,30284,31677,34016,35855,36185,36474,36761,37503,37804]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1174,255 +1174,25 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26690,26924,27141,27368,27578,27796,28022,28225,28433,29241,29556,30216,30437,31603,33702,34241,34555,36013,37384]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2161", [
 {
-partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Electric Parking Brake Actuator - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Electric Parking Brake Actuator - number HELD',
+partId: 'rear-brake-shoes', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Brake Shoes — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
 rows: [
-{ brand: 'Subaru', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: '<b>Held honestly:</b> whether this car\'s parking brake is a cable/hand-lever system or uses electric actuators in the form this part type assumes was not verified in a primary source read in this build, so no actuator is printed - confirm the parking-brake hardware on the car first; do not order an electric actuator for a cable system. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1422: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 },
 {
-partId: 'electric-parking-brake-actuator', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Electric Parking Brake Actuator - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Electric Parking Brake Actuator - number HELD',
+partId: 'rear-brake-shoes', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Rear Brake Shoes \u2014 2021\u20132024 Chevrolet Tahoe (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
 rows: [
-{ brand: 'Subaru', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
-companion: '<b>Held honestly:</b> whether this car\'s parking brake is a cable/hand-lever system or uses electric actuators in the form this part type assumes was not verified in a primary source read in this build, so no actuator is printed - confirm the parking-brake hardware on the car first; do not order an electric actuator for a cable system. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Electric Parking Brake Actuator - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car\'s parking brake uses electric actuators in the form this part type assumes, versus a cable/hand-lever system, was not verified in a primary Honda source read in this build, so no actuator is printed - confirm the parking-brake hardware on the car first; do not order an electric actuator for a cable system. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Electric Parking Brake Actuator - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether an electric parking brake actuator in the form this part type assumes is fitted on this model year, versus a conventional parking brake arrangement, was not verified in this build - confirm the parking brake form on the car before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Electric Parking Brake Actuator - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car uses an electric parking brake actuator or a cable-operated parking brake in the form this part type assumes was not verified in this build - confirm the parking brake form on the car before ordering an actuator. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Electric Parking Brake Actuator - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car carries an electric parking brake actuator in the form this part type assumes was not verified in this build - confirm the parking-brake form on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Electric Parking Brake Actuator - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers; their numbers by side were not verified in this build - the side is matched to the actuator removed before ordering, and an actuator fault is proven by scan, command and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Electric Parking Brake Actuator - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric parking brake actuator form IS used on this car where fitted; whether the specific car carries a separate actuator and its number were not verified in this build - the arrangement on the car is confirmed before ordering, and a fault is proven by power, ground and command testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Electric Parking Brake Actuator - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this model year range uses an electric parking brake actuator or a cable/foot parking brake was not verified in this build, so no form or number is printed - confirm the parking brake arrangement on the actual car before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Electric Parking Brake Actuator - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the electric parking brake motors ARE fitted, integrated onto the rear calipers on this car rather than as a separate cable actuator; their numbers were not verified in this build - a motor is condemned on proven power/ground/command testing, and caliper-vs-motor service forms must match the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Electric Parking Brake Actuator - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on both rear calipers; their numbers were not verified in this build - an actuator is condemned on proven power/ground and actuation testing, by side, and the system is put in service mode before pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1711-1715). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Electric Parking Brake Actuator - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers of this generation; their numbers were not verified in this build - an actuator is condemned on proven command-versus-apply testing after its wiring and the caliper itself are proven, and the system is put in service mode before rear brake work. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Electric Parking Brake Actuator - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers; their numbers were not verified in this build - an actuator is condemned on proven command-versus-operation testing after its wiring is proven, and service mode is used before any rear brake work. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Electric Parking Brake Actuator - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers of every form in this range; no actuator number was verified in this build - an actuator is condemned on proven command, power, ground and current testing, and the system is put in service mode before rear brake work, never forced. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Electric Parking Brake Actuator - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuation IS fitted on the forms in this range so equipped (rear caliper-integrated form); no actuator number was verified in this build - an actuator is condemned on proven circuit and apply/release evidence after power, ground and switch causes are proven, never on a warning light alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Electric Parking Brake Actuator - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven power, ground and motor evidence at the caliper, and the system is placed in service mode before brake work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Electric Parking Brake Actuator - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuators ARE fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven apply/release current and position evidence after wiring, connector and caliper mechanical causes are ruled out, and the EPB is placed in service mode before rear brake work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1861-1863). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Electric Parking Brake Actuator - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> electric parking brake actuators are fitted on forms in this range with the electric parking brake, while other forms use a manual parking brake with no actuator; no actuator number was verified in this build, so none is printed - whether an actuator is fitted at all follows the parking-brake form on the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1900-1903). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Electric Parking Brake Actuator - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric parking brake actuator IS fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven motor or gear evidence at that corner, and the EPB service mode is used before rear pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Electric Parking Brake Actuator — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
-title: 'Electric Parking Brake Actuator — 2020–2024 Tesla Model Y',
-oemBrand: 'Tesla (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Tesla (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Tesla (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
-title: 'Electric Parking Brake Actuator — 2020–2024 Toyota Highlander',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Electric Parking Brake Actuator — 2019–2024 GMC Sierra 1500',
-oemBrand: 'GM Genuine (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'GM Genuine (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM Genuine (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
-title: 'Electric Parking Brake Actuator \u2014 2018\u20132024 Jeep Wrangler JL',
-oemBrand: 'Mopar (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Mopar (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
-title: 'Electric Parking Brake Actuator \u2014 2018\u20132022 Honda Accord',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: '<b>Verified negative:</b> the 2021-2024 Tahoe is 4-wheel disc with an electric parking brake - there are no rear brake shoes on this vehicle. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [26809,27094,27316,27525,27752,27964,28618,28944,29359,29512,29672,29897,30098,30318,30576,30723,31161,31485,31704,35887,36215,36506,37349,37534,37835]);
+], [36209,38121]);

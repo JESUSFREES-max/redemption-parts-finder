@@ -2491,7 +2491,7 @@ rows: [
 { brand: 'CSF', part: '3775 (each)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FToyota%2FPrius%2FCSF%2FRadiator%2F2012%2FCSF3775.html' },
 { brand: 'Toyota (OEM)', part: '16400-37230', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'Engine radiator only — the inverter has its own separate radiator, do not confuse them. Quantity <b>1</b>. PartSouq ZVW30 Radiator & Water Outlet diagram lists <b>16400-37230</b> for 2ZR-FXE ZVW30; Toyota dealer pages show it superseded by <b>16400-37240</b> — either number on the box is the same application, confirm by VIN. A Russia-spec variant exists in the EPC and is not the US part. Use Toyota Super Long Life Coolant (pink). Stocked 2026-12-20: CSF 3775 Guaranteed to Fit the 2012 Prius 1.8L on CarParts, page states Replaces OE 16400-37230. Sources: PartSouq ZVW30 diagram 1603, Toyota dealer parts pages.',
+companion: 'Engine radiator only — the inverter has its own separate radiator, do not confuse them. Quantity <b>1</b>. PartSouq ZVW30 Radiator & Water Outlet diagram lists <b>16400-37230</b> for 2ZR-FXE ZVW30; the Toyota EPC interchange record (read first-hand 2026-12-26, hunt AH) lists <b>16400-37240</b> as the interchangeable successor to 16400-37230, effective 2023-06 — either number on the box is the same application, confirm by VIN. The EPC chain continues forward to <b>16400-0T250</b> as the current dealer-supply number — dealer-confirm before ordering by that number. A Russia-spec variant exists in the EPC and is not the US part. Use Toyota Super Long Life Coolant (pink). Stocked 2026-12-20: CSF 3775 Guaranteed to Fit the 2012 Prius 1.8L on CarParts, page states Replaces OE 16400-37230. Sources: PartSouq ZVW30 diagram 1603, Toyota dealer parts pages.',
 },
 {
 partId: 'inverter-radiator', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
@@ -3283,12 +3283,12 @@ companion: 'Toyota names this part <b>TUBE ASSY, FUEL SUCTION W/PUMP & GAGE (PNC
 {
 partId: 'fuel-injector', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Fuel Injector (Set of 4) — 2010–2015 Toyota Prius (1.8L Hybrid)',
-oemBrand: 'Toyota (OEM)', oemPart: '23209-39146',
+oemBrand: 'Toyota (OEM)', oemPart: '23209-39196',
 rows: [
-{ brand: 'Toyota (OEM)', part: '23209-39146', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: '23209-39146', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '23209-39196', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: '23209-39196', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'Port fuel injectors, one per cylinder in the fuel delivery pipe — <b>quantity 4 per car</b>, sold each; a full set is 4. <b>SPLIT by production date:</b> <b>23209-39195</b> for production <b>2009-04 to 2011-08</b>, then <b>23209-39146</b> from the 12/2011 catalog onward (PartSouq Fuel Injection System diagrams for ZVW30, read first-hand this run). Identify by build date, and match the number stamped on the injector body being replaced. These are low-pressure port injectors for the returnless system — there is no direct-injection hardware on this engine (see the high-pressure-fuel-pump negative entry). Renew the O-rings and insulators at every removal (see injector-seal-kit). Grey rows.'
+companion: 'Port fuel injectors, one per cylinder in the fuel delivery pipe — <b>quantity 4 per car</b>, sold each; a full set is 4. <b>SPLIT by production date (US market):</b> <b>23209-39195</b> for early US production (to about 2011-08), then <b>23209-39196</b> from <b>2011-09</b> onward. <b>MARKET CORRECTION (2026-12-26, hunt AH):</b> <b>23209-39146</b> is the Japan/Europe/general-market ZVW30 injector (and a US Corolla/Matrix/xD number) - it is <b>NOT</b> the US-market Prius injector and must not be ordered for a US car; the earlier note pairing later US production with 39146 came from a general-market catalog read and is corrected here from the Toyota EPC by market (EPC-derived catalogue, catalogue 222130 + US application records, read first-hand 2026-12-26). Identify by build date, and match the number stamped on the injector body being replaced. These are low-pressure port injectors for the returnless system — there is no direct-injection hardware on this engine (see the high-pressure-fuel-pump negative entry). Renew the O-rings and insulators at every removal (see injector-seal-kit). Grey rows.'
 },
 {
 partId: 'throttle-body', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,

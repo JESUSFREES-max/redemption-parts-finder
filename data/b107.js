@@ -92,7 +92,7 @@ rows: [
 companion: 'AWD is the optional layout, RWD standard (Ford 2026 Technical Specifications), and front axle configuration also splits standard vs heavy-duty in the wheel tables. RWD vans have no front drive axle to fill. Fluid, capacity and interval HELD — the live 2020-2024 entry already holds this spec at its own scope. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [11910,12037,12330,21517,22700]);
-RPF_REGISTER("g|1125", [
+RPF_REGISTER("g|1124", [
 // Batch 727: Chevrolet Trailblazer 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -116,7 +116,7 @@ rows: [
 companion: '2025 GM Buick Encore GX Owner Manual 85602505 C (GMNA-Localizing-U.S./Canada/Mexico-18081739, 2025 GM LLC, GM contentdelivery) p.302: <b>1.2L L3 Gas Engine (LBP), VIN code P, automatic</b>, plug gap 0.6-0.7 mm; p.300, eighth VIN character is engine code, service-parts barcode on center-pillar label or label in rear storage. <b>New RPO/VIN trap:</b> catalog 2020-2024 1.2L is LIH VIN 2 — 2025 LBP VIN P parts interchange <b>NEEDS CONFIRMATION</b> by VIN, never assumed. Three cylinders. Book says L3; 1.2L Turbo is existing catalog label. Output and which transmission pairs with which engine/drivetrain HELD in pages read. Grey rows.'
 }
 ], [12260,12406]);
-RPF_REGISTER("g|1290", [
+RPF_REGISTER("g|1289", [
 {
 partId: 'hybrid-battery-pack', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2025, y1: 2025,
 title: 'High Voltage Battery — 2025 Honda Accord Hybrid (No Scheduled Service, Air Intake)',
@@ -148,7 +148,7 @@ rows: [
 companion: '<b>Held honestly:</b> no high-voltage battery number for the 2026 car was verified this run, so none is printed. <b>Context:</b> the pack has <b>no scheduled service item</b>; its cooling air intake must stay unobstructed, and pack work is high-voltage work for trained technicians — not a driveway swap. Honda Newsroom confirms the hybrid trims are Sport Hybrid and Sport Touring Hybrid for 2026. Confirm by VIN at a Honda counter. Grey rows are placeholders only.'
 }
 ], [13646,17821,17990]);
-RPF_REGISTER("g|1537", [
+RPF_REGISTER("g|1536", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Rear Brake Pads — 2026 Hyundai Santa Fe (Electric Parking Brake) — HELD',
@@ -190,7 +190,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear pad number was verified for this generation for either the 2025 or the 2026 car in this catalog, so none is printed. Rear service on this car involves the electronic parking brake — follow the manual\'s EPB service procedure and never force the pistons back. Confirm by VIN at a Subaru parts counter and compare against the pads coming off YOUR car. Grey rows are placeholders only.'
 }
 ], [17140,17181,17266,17416]);
-RPF_REGISTER("g|1558", [
+RPF_REGISTER("g|1557", [
 // Batch 883: Honda Pilot 2026 depth — built 2026-12-12.
 {
 partId: 'radiator', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2026, y1: 2026,
@@ -223,7 +223,7 @@ rows: [
 companion: '<b>Held honestly:</b> no radiator size, core, transmission-cooler integration or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed; CVT FWD and 8-speed AWD cooler integration may differ, so the radiator is ordered by VIN and drivetrain. <b>EQUINOX EV FENCE: the Equinox EV is a different car — its radiator and cooling parts never apply to this gas car, and pre-2025 Equinox radiators are a different generation, never extended here.</b> Verified 2026 coolant context: DEX-COOL 50/50, 6.4 qt (6.1 L). Grey rows are placeholders only.'
 }
 ], [17696,17905,17936]);
-RPF_REGISTER("g|1580", [
+RPF_REGISTER("g|1579", [
 {
 partId: 'tpms-sensor', make: 'Toyota', model: 'Sienna', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Toyota Sienna (Valves and Transmitters Verified for 2026) — HELD',
@@ -255,7 +255,7 @@ rows: [
 companion: 'No 2026 source read this run prints a TPMS sensor number or frequency for the eighth-generation ES, and the maker catalog behind the live TPMS entry scopes its ES fitment 2018-2024 — so 2026 sensor fitment is <b>HELD, not extended by model-year inference onto a redesigned car</b>. Confirm the sensor by VIN before ordering; new sensor IDs require registration, and a 433 MHz sensor is another-market part. The 2026 tire and wheel figures ARE verified in their own entries — only the sensor is held. Grey rows.'
 }
 ], [18997,21110,21734]);
-RPF_REGISTER("g|1674", [
+RPF_REGISTER("g|1673", [
 {
 partId: 'wiper-blades', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Ford F-250 Super Duty (Motorcraft WW-2998 — CHANGED for 2026, Verified in the 2026 Owner\'s Manual Motorcraft Tables)',
@@ -287,7 +287,7 @@ rows: [
 companion: 'Number <b>verified for 2026 — and CHANGED</b>: <b>Motorcraft WW-2998</b> is printed in the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual — the table every F-450 pickup uses. The 2023-2025 books printed WW-2248-A; that number does NOT carry into 2026 scope. Blade length is HELD rather than decoded from the part number. Grey rows.'
 }
 ], [19720,19762,19928]);
-RPF_REGISTER("g|1704", [
+RPF_REGISTER("g|1703", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Chevrolet Trailblazer (1.3L Turbo, DEX-COOL 50/50, 7.8 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -309,7 +309,7 @@ rows: [
 companion: 'Spec <b>verified for 2026</b>: same 2026 book — <b>DEX-COOL 50/50 only</b> (p.293) and the <b>1.3L system at 7.8 qt (7.4 L)</b> (p.296), a full quart-plus more than the 1.2L — do not copy the other engine\'s capacity onto a fill order. Drain/fill at <b>150,000 mi or six years</b>. GMW3420 wording is <b>CARRIED</b> from this catalog\'s 2020-2025 GX verification on the basis stated in the 1.2L entry. Surge-tank cap, thermostat and pump numbers are held in their own entries. Grey rows.'
 }
 ], [20539,20623]);
-RPF_REGISTER("g|1743", [
+RPF_REGISTER("g|1742", [
 {
 partId: 'cv-axle', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Drive Shafts / CV Axles — 2026 Kia EV9 (RWD Rear / AWD Front + Rear) — HELD',
@@ -351,7 +351,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a drive shaft / half-shaft number to the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. Layout, verified by the EPA 2025 record in the engine-specs entry: the Long Range RWD car drives the REAR wheels only (single 221 kW ACPM motor); Dual Motor cars add front shafts — a front CV axle order for an RWD car is a part for hardware the car does not have. Shafts mate to the drive units (KAF1 fluid — see the gearbox-fluid entry, verified for 2025 in batch 1257). Confirm by VIN, drivetrain and side. Grey rows are placeholders only.'
 }
 ], [21060,21195,21236,25074]);
-RPF_REGISTER("g|1765", [
+RPF_REGISTER("g|1764", [
 {
 partId: 'tie-rod-end', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Tie Rod Ends — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — EPS Rack, Free Play Verified)',
@@ -453,7 +453,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tie rod end part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> ends are bought by side and VIN, with an alignment budgeted after replacement; the 2025 Owner Manual specifications, read first-hand this run, give the steering check this part is judged against — <b>free play less than 1.2 in. (30 mm)</b> — and excess play is diagnosed across the end, the inner joint and the rack before any one part is sold. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — never borrow a Solterra end on platform similarity. Grey rows are placeholders only.'
 }
 ], [22033,22066,22116,22190,22224,22263,22307,22340,22485,25740]);
-RPF_REGISTER("g|1808", [
+RPF_REGISTER("g|1807", [
 {
 partId: 'lug-nuts', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheel Bolts — 2026 Genesis Electrified GV70 (Bolts, not nuts; 2026 torque HELD)',
@@ -485,7 +485,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 wheel bolt torque, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2020 A3 layer verifies <b>120 Nm (90 ft lbs)</b> for the 8V car — do not assume it carries to 2026; confirm the torque for the actual car. These are bolts, not lug nuts, despite the partId name. Tighten crosswise and re-check with a torque wrench. Grey rows are placeholders only.'
 }
 ], [22529,22863,23200]);
-RPF_REGISTER("g|1942", [
+RPF_REGISTER("g|1940", [
 {
 partId: 'crankshaft-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Crankshaft Seal (Front) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -527,7 +527,7 @@ rows: [
 companion: 'Discovery only: front crankshaft seal 90311-40022 appears consistently in FSM-based 5VZ timing belt parts lists and OEM kit contents (one per job, with cam seals 90311-38051 x2). Not read on a genuine-part page in this pass, so held - but it is a mandatory companion part at every 90k timing belt service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25926,26106,31086,33439]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'battery-cable-set', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Battery Cable Set — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -569,7 +569,7 @@ rows: [
 companion: 'Positive/negative cable assemblies differ by engine and cab; OE cable numbers not read in a primary source this pass - held. Trap: 5VZ ground and starter cable routing differs from 4-cylinder; corroded ends mimic starter/alternator failure - voltage-drop test before replacing components. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26169,26427,29691,33558]);
-RPF_REGISTER("g|1991", [
+RPF_REGISTER("g|1988", [
 {
 partId: 'washer-reservoir', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Windshield Washer Reservoir - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -591,7 +591,7 @@ rows: [
 companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted on every form in this range; no reservoir number was verified in this build, so none is printed - a reservoir is condemned on proven cracking or leakage, and the pump grommet seal is renewed with it. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26478,31273]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'fuel-filler-cap', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Fuel Filler Cap - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -613,7 +613,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31191,36303]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2142", [
 {
 partId: 'battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Battery (12V) — 1999–2006 Chevrolet Silverado 2500HD (HELD)',

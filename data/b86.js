@@ -200,7 +200,7 @@ rows: [
 companion: 'Manual p.518 Wheel Nuts: sole bolt size printed <b>M14 x 1.5, 150 lb-ft (204 Nm)</b>, threads free of dirt/rust, recommended replacements only. Retighten within <b>100 mi</b> after any wheel disturbance; the extra 500-mi step in the shared book is stated for dual rear wheels and is NOT claimed for the F-250. Nut seat/number HELD by VIN. Grey rows.'
 }
 ], [11724,11772]);
-RPF_REGISTER("g|1165", [
+RPF_REGISTER("g|1164", [
 {
 partId: 'front-brake-rotors', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Cadillac CT5 (J57 Blackwing Carbon Ceramic Are WEIGHED, Not Thickness-Measured)',
@@ -222,7 +222,7 @@ rows: [
 companion: 'Manual p.312: <b>Blackwing with J57 carbon ceramic rotors</b> visually inspected whenever pads replaced and <b>weighed before pads replaced; mass must exceed wear-out mass printed on rotor</b>, reusable above limit, methods in service manual. Burnish procedure on base brakes can damage them. Front <b>pair</b> by option; diameters/fitment/numbers HELD, <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12460,12610]);
-RPF_REGISTER("g|1174", [
+RPF_REGISTER("g|1173", [
 {
 partId: 'radiator-cap', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Coolant Pressure Cap — 2025 Buick Envista (Surge-Tank Cap, Quarter-Turn Vent)',
@@ -244,7 +244,7 @@ rows: [
 companion: 'The engine compartment overview lists the <b>coolant surge tank and pressure cap</b> together p.326 — the pressure cap lives on the surge tank, not on the radiator. This book prints no cap pressure rating, so none is claimed; match the rating on the original cap by VIN. Number HELD. Grey rows.'
 }
 ], [12565,14336]);
-RPF_REGISTER("g|1245", [
+RPF_REGISTER("g|1244", [
 {
 partId: 'turbocharger', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Turbocharger / Intercooler Circuit — 2025 Jeep Grand Cherokee 2.0L (Gas and Hybrid By VIN)',
@@ -266,7 +266,7 @@ rows: [
 companion: '<b>Held honestly:</b> The turbo is what makes this powertrain new: the <b>2.5L turbocharged GDI four makes 258 hp / 260 lb-ft before the hybrid motors lift the system to 329 hp / 339 lb-ft</b> (Hyundai USA specifications, read first-hand this run). Turbo assembly, cartridge and actuator numbers are catalog data not verified this run; oil feed/return seals are renewed with any turbo job. No Hyundai parts-catalog number for this LX3 part was verified from a primary source this run, so the number is HELD by VIN — no 2020–2025 (LX2) number is carried across the generation line. Grey rows are placeholders only.'
 }
 ], [13374,17647]);
-RPF_REGISTER("g|1281", [
+RPF_REGISTER("g|1280", [
 {
 partId: 'fog-light', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
 title: 'Fog Lights — 2025 Toyota RAV4 Gas (If Equipped, LED Dealer)',
@@ -288,7 +288,7 @@ rows: [
 companion: 'P.780 lists fog lights as <b>LED with the not-available-on-all-models mark</b> — equipment by VIN first, and no serviceable fog bulb is printed. Bumper, trim and TrailSport front-end splits HELD; 2023-2024 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13594,13780]);
-RPF_REGISTER("g|1299", [
+RPF_REGISTER("g|1298", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Starter — 2025 Hyundai Tucson 2.5L Gas (ISG Restarts)',
@@ -510,7 +510,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter part number naming the 2025 Expedition was verified in a primary source read first-hand this run, so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 truck\'s only powertrain as the 3.5 L 6-cyl with the Automatic (S10) — cranking complaints are diagnosed against that powertrain and the 12-volt system first (battery, cables, grounds; the live 2025 car-battery-12v entry carries the battery hold and the BMS-reset rule from the 2025 book, p.416). <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same starter on this same basis; carried as corroboration only. No F-150 starter number is carried over on engine-family resemblance. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13706,13740,13807,13908,13942,13977,14042,14176,14383,14472,14500,18199,20592,20806,20807,20835,20979,21323,22027,25569,25630,25665]);
-RPF_REGISTER("g|1366", [
+RPF_REGISTER("g|1365", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'TPMS — 2025 Honda HR-V (2.0L, Calibration In Book) — HELD',
@@ -532,7 +532,7 @@ rows: [
 companion: '2025 Mazda3 Owner Manual (8MS8-EA-24E) p.9-42 warns a wrong-sized wheel can affect the <b>Tire Pressure Monitoring System</b>, and pressures are verified on p.10-70 in the live tire entry. The pages read print no sensor part number or frequency, so none is claimed — HELD by VIN. A genuine Mazda tire valve cap is required per p.9-40. Grey rows.'
 }
 ], [14365,14603]);
-RPF_REGISTER("g|1456", [
+RPF_REGISTER("g|1455", [
 {
 partId: 'tire-mobility-kit', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Tire Mobility Kit — 2025 Porsche Macan (Sealant and Compressor — Kit Number HELD)',
@@ -564,7 +564,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the Porsche kit number — no Porsche primary source read this run prints one for 2026, so none is published. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>tire mobility kit</b> among the car\'s equipment alongside the collapsible spare — sealant and a compressor for a temporary repair to reach a tire shop, not a permanent fix. Check the sealant bottle\'s expiry date whenever the spare is checked, and replace an expired or used bottle by VIN at a Porsche Center. Grey rows are placeholders only.'
 }
 ], [15473,15546,23123]);
-RPF_REGISTER("g|1890", [
+RPF_REGISTER("g|1889", [
 {
 partId: 'brake-fluid', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Brake Fluid (DOT 4 LV) — 2026 Audi SQ7 (4M — B 000750M3 — CARRIED From The Live 2020–2024 Layer)',
@@ -596,7 +596,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>DOT 4 Low-Viscosity to VW 501 14</b> (ISO 4925 Class 6), read in the Q8 family owner\'s manual with Audi\'s all-model 501 14 wording behind it; genuine 1-litre bottle <b>B 000750M3</b>; Pentosin DOT 4 LV is published against the same OE number; change every <b>2 years</b> (carried, not 2026-verified). Plain non-LV DOT 4 does NOT meet it — the LV fluid matters for the ABS/ESP pump, especially in the cold. Grey rows.'
 }
 ], [24137,24147,24177]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1956", [
 {
 partId: 'clutch-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Clutch Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -738,7 +738,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26038,26893,27047,27269,27478,28193,29550,29971,34149,34403,34706,35981,37616,37916]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'A/C O-Ring - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -780,7 +780,7 @@ rows: [
 companion: 'HNBR R-134a O-ring kit is universal-fit service material; no Tacoma-specific EPC kit number captured - held. Always replace O-rings when a joint is opened, lubricate with PAG oil. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26511,31032,31304,33721]);
-RPF_REGISTER("g|2061", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -920,9 +920,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> every engine in this range is timing-CHAIN driven - there is no timing belt on this vehicle. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Timing Belt Kit \u2014 2021\u20132024 Chevrolet Tahoe (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> every engine in this range (EcoTec3 V8s and the Duramax I6) is timing-CHAIN driven - there is no timing belt on this vehicle. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760]);
-RPF_REGISTER("g|2096", [
+], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044]);
+RPF_REGISTER("g|2091", [
 // Batch1933 entries - 2017-2022 Honda CR-V ONLY. CURRENT CAR continuation build. Grey only unless noted.
 
 {
@@ -1144,5 +1154,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Grille Shutter (Active Air Flap) \u2014 2021\u20132024 Chevrolet Tahoe',
+oemBrand: 'GM (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31804,32261,32567,32771,34830,35136,35161,35274,35382,35490,35597,35705,35866,36196,36483,36769,36987,37095,37239,37372,37511,37812]);
+], [31804,32261,32567,32771,34830,35136,35161,35274,35382,35490,35597,35705,35866,36196,36483,36769,36987,37095,37239,37372,37511,37812,38101]);

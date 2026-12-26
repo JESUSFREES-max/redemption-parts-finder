@@ -410,7 +410,7 @@ rows: [
 companion: 'Discovery only: cabin filter fitment splits across GMT800 years/trims (early trucks have a serviceable filter, later trucks may not) - held until the year split is verified in a primary GM source. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11904,11952,11981,12087,12132,12171,12307,19093,25872,30174,31561,33876]);
-RPF_REGISTER("g|1131", [
+RPF_REGISTER("g|1130", [
 {
 partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Timing Belt — 2025 Chevrolet Trailblazer 1.2L LBP (150,000 mi / 15 Years, With Oil Pump Drive Belt)',
@@ -442,7 +442,7 @@ rows: [
 companion: 'Interval <b>verified for 2026</b>: the 2026 manual\'s schedule (p.289) states, for the <b>1.2L L3 LBP engine only</b>, <b>replace the oil pump drive belt and timing belt every 150,000 mi or 15 years</b> — this wet-belt engine HAS a timing belt, and no such line is printed for the 1.3L. Note the year limits differ by job: belts are 15 years, coolant is six. <b>Held:</b> belt, tensioner, seal and one-time-hardware numbers, and any LBP-vs-LIH kit commonality — a complete kit hunt is owed and no sibling kit is borrowed. Grey rows.'
 }
 ], [12272,20542,20626]);
-RPF_REGISTER("g|1184", [
+RPF_REGISTER("g|1183", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Chevrolet Malibu 1.5L Turbo (Number HELD)',
@@ -656,7 +656,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 oil-filter number for any GLC variant, so none is printed — the same hold as the 2025 layer. The 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) warns: do not use engine oils or oil filters other than those which meet the specifications necessary for the prescribed service intervals, and its printed filling quantities refer to an oil change with replacement of the oil filter. Do not carry the 2016-2022 GLC 300 cartridge number (A2701800109 family) forward to the X254 car — that number was verified for the X253 engines only. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [12712,12775,12808,12840,12841,12874,12875,13796,14026,14545,14687,17437,17454,17569,17585,18718,18719,20970,21380,21849,23053]);
-RPF_REGISTER("g|1212", [
+RPF_REGISTER("g|1211", [
 {
 partId: 'steering-rack', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
 title: 'Steering Rack — 2025 Volkswagen Atlas (Electromechanical)',
@@ -688,7 +688,7 @@ rows: [
 companion: '<b>Held honestly:</b> no steering gear part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The partId name is the catalog registry name: <b>carried, labelled</b> — the live 2026 layer records that its manual does not describe a rack-and-pinion unit for this HD truck and instead covers power steering as a fluid system, and the live 2025 layer\'s power-steering-fluid entry verifies for 2025 a <b>hydraulic system using GM Power Steering Fluid, 2.1 qt (2.0 L)</b>, checked only when a leak or unusual noise is suspected. Both carried as context only, never as a 2025 gear source. The actual gear type and number are held by VIN rather than asserted; an alignment follows any gear replacement. Grey rows are placeholders only.'
 }
 ], [13047,21073,25827]);
-RPF_REGISTER("g|1247", [
+RPF_REGISTER("g|1246", [
 {
 partId: 'fuses-relays', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Jeep Grand Cherokee (Gas and Hybrid Charts Differ)',
@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuse and relay ratings live in the manual\'s Power Distribution Center charts, by cavity — the live 2025 entry\'s rule stands: <b>the PDC cover is the map</b>. No fuse-box or relay number was verified this run, so none is printed. Always replace a fuse with the chart\'s rating for that cavity, never a higher-rated fuse. Grey rows are placeholders only.'
 }
 ], [13383,18070,18117]);
-RPF_REGISTER("g|1394", [
+RPF_REGISTER("g|1393", [
 {
 partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Mercedes-Benz GLC (No Spec Printed In The Book) — HELD',
@@ -772,7 +772,7 @@ rows: [
 companion: 'Verified for 2026: every US 2026 GLC configuration listed by the EPA runs a <b>9-speed automatic</b> (EPA FuelEconomy.gov 2026 Mercedes-Benz GLC-Class listings (fueleconomy.gov, read first-hand this run): Automatic 9-spd on the GLC 300, GLC 300 4MATIC and AMG GLC 43 listings read this run). <b>Held honestly:</b> no source read this run prints the X254 fluid approval or capacity for 2026, so neither is printed — the same hold as the 2025 layer, whose book printed none either. Do not carry the 2016-2022 GLC transmission-fluid entry (X253 9G-Tronic practice, MB 236.17) forward to 2026 on a shared gearbox name. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [14701,15865,16547,22982,23067]);
-RPF_REGISTER("g|1447", [
+RPF_REGISTER("g|1446", [
 {
 partId: 'spark-plugs', make: 'Porsche', model: 'Macan', engine: '2.9L V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Porsche Macan S / GTS (2.9L EA839 V6, Porsche 9A790560150 / NGK 93560)',
@@ -794,7 +794,7 @@ rows: [
 companion: 'Set of 6. Porsche <b>9A790560150</b> (VAG 06M905606F) — NGK <b>93560 / SILKGR9A7ES</b>. Disclosure: the number stands on this catalog\'s earlier CAYENNE-BY-NAME verification (live 2019-2024 spark-plug entry: NGK application data names the Cayenne (9YA) 3.0 against both numbers there); the 2025 sources read this run print no plug number. A 14 mm bi-hex thin-wall socket is required. Plugs are pre-gapped — no gap figure is printed because none was verified for this car. Grey rows.'
 }
 ], [15446,15518]);
-RPF_REGISTER("g|1487", [
+RPF_REGISTER("g|1486", [
 {
 partId: 'wiper-blades', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 Land Rover Defender (Blade Sizes HELD, Order by VIN)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar handbook sections read this run print no front or rear blade lengths and no Land Rover blade numbers, so none are headlined rather than guessed from a retailer fitment chart. Measure the blades on the car (driver, passenger and rear are three different lengths on most SUVs) and order by VIN. Grey rows are placeholders only.'
 }
 ], [15685,15810,16518]);
-RPF_REGISTER("g|1525", [
+RPF_REGISTER("g|1524", [
 {
 partId: 'oil-filter', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Cartridge 26350-2M000 — Carried from the Live Catalog\'s Maker-Verified MQ4 Entry)',
@@ -867,7 +867,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 2026 manual prints no filter number; <b>26350-2M000</b> is carried from this catalog\'s live 2024-2025 Santa Fe Hybrid entry, where WIX\'s WL10473 application data names the Santa Fe Hybrid year by year for 2024 and 2025 — labelled carried for 2026, confirm by VIN. Cartridge service kit — drain the housing cap first; the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Grey rows.'
 }
 ], [16953,16994,17037,17120]);
-RPF_REGISTER("g|1667", [
+RPF_REGISTER("g|1666", [
 {
 partId: 'headlight-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ford F-250 Super Duty (Low Series H11L/9005LL; Mid/High Series LED, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -899,259 +899,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19707,19749,19917]);
-RPF_REGISTER("g|1947", [
-{
-partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Auxiliary Water Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Auxiliary Water Pump — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Auxiliary Water Pump — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Auxiliary Water Pump — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no auxiliary water pump number was verified in a primary Ford source read in this build. The 7.3L cooling system in the Ford guides read is built around the engine-driven water pump (catalogued separately, its own number also held in an earlier batch). Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Auxiliary Water Pump — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Auxiliary Water Pump — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Auxiliary Water Pump — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Auxiliary Water Pump — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the check was done in this build — the 2013 Owner\'s Manual read here speaks of a single water pump and its drive belt (the overheating procedure checks whether the water pump drive belt is missing or tight), and no auxiliary or electric coolant pump is mentioned anywhere in the manual material read — but no service-manual cooling-system component list enumerating the pumps on this car was read in this build, so a verified negative is NOT claimed on that evidence alone. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual, and Hyundai TSBs/brochure material cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Auxiliary Water Pump - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car carries a separate auxiliary water pump was not verified in this build - on this gasoline car the main pump is engine-driven; confirm on the car before ordering. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1544-1548). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Auxiliary Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an auxiliary water pump arrangement may be fitted; whether this car uses one and its number were not verified in this build - the pump form is confirmed by inspection before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Auxiliary Water Pump - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this van carries an auxiliary water pump, and its form, were not verified in this build - that fitment is confirmed on the car before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1609-1613, Grand Caravan engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Auxiliary Water Pump - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the auxiliary water pump form for this car (where fitted, including the charge-air cooling circuit) was not verified in this build - whether the specific car carries one and its number are confirmed on the car before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Auxiliary Water Pump — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> auxiliary electric water pumps ARE fitted on this hybrid (engine and inverter/heater circuits as equipped); their numbers by circuit were not verified in this build - a pump fault is proven by command, flow and circuit testing before a pump is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Auxiliary Water Pump - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car carries a separate auxiliary engine-coolant pump in this application was not verified in this build, so no form or number is printed - confirm the arrangement on the actual car before ordering (the hybrid inverter has its own electric pump, covered separately). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1675-1679). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Auxiliary Water Pump - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric auxiliary/after-run coolant pump arrangement IS fitted on this 2.0T (it circulates coolant for the turbo after shutdown); its number was not verified in this build - a pump is condemned on proven power/ground with no circulation. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1691-1695). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Auxiliary Water Pump - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an auxiliary electric water pump IS fitted on Hybrid models (and for heater support in detail that differs by model); its number was not verified in this build - a pump is condemned on proven power/ground and flow testing. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Auxiliary Water Pump - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> auxiliary electric water pumps ARE fitted on some forms of this family (heater and inverter circuits on the hybrid forms - the powertrain on the actual car is the referee); no number was verified in this build - a pump is condemned on proven command-versus-flow testing by circuit. (gasoline 2.5L, Hybrid and Prime forms differ by powertrain - the powertrain fitted to the actual car is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Auxiliary Water Pump - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> auxiliary electric coolant pumps ARE fitted on many forms in this range (hybrid / Lightning thermal circuits and heater support by form - the equipment on the actual truck is the referee, and a form without one has nothing to buy here); no pump number was verified in this build - a pump is condemned on proven command, power, ground and flow testing. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Auxiliary Water Pump - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> auxiliary electric coolant pumping applies to some forms in this range (form follows the engine and cooling package); no pump number was verified in this build, so none is printed - a pump is condemned on proven flow / circuit evidence after power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Auxiliary Water Pump - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an auxiliary / after-run coolant pump applies only on the forms in this range so equipped (the EcoDiesel form is the referee); no pump number was verified in this build, so none is printed - the form on the actual truck is proven before a pump is ordered, and a pump is condemned on proven power, ground and flow evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Auxiliary Water Pump - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> auxiliary electric coolant pumping applies to some forms in this range (form follows the engine and cooling package); no pump number was verified in this build, so none is printed - a pump is condemned on proven flow / circuit evidence after power and ground are proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Auxiliary Water Pump - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an auxiliary / secondary coolant pump function follows the engine fitted (the turbocharged KR15DDT cooling and intercooler circuits differ from the PR25DD); no pump number was verified in this build, so none is printed - a pump is condemned on proven no-flow / electrical evidence, never on a code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1855-1857). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Auxiliary Water Pump - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an auxiliary coolant pump form is catalogued for some cooling packages in this class; no auxiliary pump number was verified in this build, so none is printed - whether an auxiliary pump is fitted at all follows the engine and cooling package on the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Auxiliary Water Pump - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> an electric auxiliary water pump IS fitted on the Hybrid forms in this range for the inverter / heater circuits; whether one exists on a gasoline form follows the trim fitted; no pump number was verified in this build, so none is printed - the powertrain fitted to the actual vehicle is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Auxiliary Water Pump — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number was verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Note the 2004-2006 Parallel Hybrid Truck (RPO HP2) has an SGCM coolant pump circuit - hybrid-only, under GM SGCM naming; non-hybrid trucks have no auxiliary electric water pump. Confirm by VIN / RPO before ordering. Grey rows - live rows owed behind the best-value gate.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Auxiliary Water Pump — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: an auxiliary electric coolant pump is fitted on Hybrid models (and for cabin-heat circulation); gasoline forms differ - the vehicle fitted is the referee. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
-title: 'Auxiliary Water Pump — 2020–2024 Tesla Model Y',
-oemBrand: 'Tesla (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Tesla (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Tesla (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
-title: 'Auxiliary Water Pump — 2020–2024 Toyota Highlander',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
-title: 'Auxiliary Water Pump — 2023–2025 Honda CR-V',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
-title: 'Auxiliary Water Pump \u2014 2018\u20132024 Jeep Wrangler JL',
-oemBrand: 'Mopar (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Mopar (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'auxiliary-water-pump', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
-title: 'Auxiliary Water Pump \u2014 2018\u20132022 Honda Accord',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [25971,26125,28081,28508,28711,28910,29119,29333,29494,29648,30066,30286,30517,30699,30897,31115,31453,31679,34013,35857,36187,36475,36762,37504,37805]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1183,7 +931,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no rear wiper on this vehicle - it is a pickup with a fixed rear window in the cab, so there is no rear blade, arm or motor to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31268,34174,34422]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2152", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Cam Follower — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

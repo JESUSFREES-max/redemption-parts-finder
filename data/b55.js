@@ -594,7 +594,7 @@ rows: [
 companion: '<b>Conflict disclosed, nothing settled:</b> the Ford 2026 Technical Specifications sheet prints <b>oil capacity/grade as 6 quarts for BOTH engines and names no grade at all</b> — yet this catalog verified from the Ford 2024 Transit manual that the PFDi sump is 12.0 US qt of 5W-30 against the EcoBoost 6.0 qt, and the same 2026 sheet demonstrably repeats older coolant figures (see the coolant entry), so it cannot referee a fill quantity. Dealer pages claiming 2026 figures were NOT used as verification. Viscosity, WSS specification and both capacities <b>HELD</b> until the 2026 manual oil pages are read — underfilling a 12-quart sump on an editorial sheet is exactly the harm to avoid. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12029,12320,22689]);
-RPF_REGISTER("g|1254", [
+RPF_REGISTER("g|1253", [
 {
 partId: 'brake-booster', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Brake Booster — 2025 Hyundai Palisade (Design Held)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> booster specification can split by option content; diagnose the booster against the master cylinder and vacuum/electric assist fitted to YOUR truck and confirm by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13418,14345,14480,14515,14560,14590,17617,20894,20933,21063,21231,21935,22010,22141,22182,22508,22548,22588,25675]);
-RPF_REGISTER("g|1285", [
+RPF_REGISTER("g|1284", [
 {
 partId: 'tie-rod-end', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Tie Rod Ends — 2025 Toyota Tacoma',
@@ -808,7 +808,7 @@ rows: [
 companion: 'Named outright in main item B pp.427-428 with the steering gearbox and boots. Inner vs outer, side and thread details not printed and HELD — never one vague tie rod listing. Boots and alignment in the job audit. Grey rows.'
 }
 ], [13611,13640]);
-RPF_REGISTER("g|1337", [
+RPF_REGISTER("g|1336", [
 {
 partId: 'transmission-filter', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Mazda CX-5 2.5L (Serviceability Not Printed)',
@@ -850,7 +850,7 @@ rows: [
 companion: 'The owner book prints turbo transaxle fluid quality (p.10-64) and capacity (p.10-65) but <b>no owner-serviceable filter, pan or gasket and no fluid-change interval</b> in the pages read — filter serviceability is <b>NEEDS CONFIRMATION</b> from Mazda service information before any filter kit is sold. The non-turbo car\'s 2025 fluid change (ATF A7) is a non-turbo fact and is never copied onto the turbo car, which stays ATF FZ. Grey rows.'
 }
 ], [14106,14123,14242,14260]);
-RPF_REGISTER("g|1353", [
+RPF_REGISTER("g|1352", [
 {
 partId: 'engine-mount', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Mounts — 2025 Chevrolet Equinox 1.5L Turbo LSD (By Position/VIN)',
@@ -912,7 +912,7 @@ rows: [
 companion: '<b>Held honestly:</b> no engine-mount part number for either V8 in the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed for any position. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Engine Specifications, p.412), read first-hand this run, scopes this truck\'s gasoline engines as the <b>5.3L V8 (L84), VIN code D, and the 6.2L V8 (L87), VIN code L</b> — two different engines, so never assume mounts cross between them; confirm by position, engine and VIN. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same mount numbers on this same basis; carried as corroboration only. Do NOT borrow a Tahoe/Suburban or Silverado/Sierra mount number for this truck until a GM source ties it to the 2025 Yukon by engine and VIN. Grey rows are placeholders only.'
 }
 ], [14200,14233,20612,20853,25622,25645]);
-RPF_REGISTER("g|1356", [
+RPF_REGISTER("g|1355", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Kia', model: 'Sportage', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'High-Pressure Fuel Pump — 2025 Kia Sportage 2.5L Gas (Needs Confirmation)',
@@ -1014,7 +1014,7 @@ rows: [
 companion: '<b>Held honestly:</b> no high-pressure fuel pump part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> this engine family uses direct injection with a cam-driven high-pressure pump alongside the in-tank module (the live 2025 fuel-pump entry, batch 1311, carries the tank split 23.6 gal Base / 27.8 gal MAX, manual p.188); confirm by VIN — no F-150 pump number is borrowed. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14232,17645,17646,20772,20880,20919,21012,22041,25621,25690]);
-RPF_REGISTER("g|1632", [
+RPF_REGISTER("g|1631", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Chevrolet Silverado 2500HD Duramax (22,500 Miles / 2 Years / DIC Message — Number HELD, Interval Verified for 2026 in the 2026 Duramax Supplement)',
@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19615,19783]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2006", [
 {
 partId: 'ev-system-coolant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EV System Coolant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1158,7 +1158,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26679,29217,29408,30179,30400,31883,35978,36298,36583,36858,37614,37914]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2023", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -1268,9 +1268,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Power Steering Fluid \u2014 2021\u20132024 Chevrolet Tahoe',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27724,27937,28195,28408,29009,29412,29596,30407,34147,34549,37748]);
-RPF_REGISTER("g|2050", [
+], [27724,27937,28195,28408,29009,29412,29596,30407,34147,34549,37748,38221]);
+RPF_REGISTER("g|2045", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Turbo Outlet O-Ring - 2016-2021 Honda Civic (HELD)',
@@ -1312,7 +1322,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29851,30513,30894,31110]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Magnetic Transmission Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -1553,9 +1563,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Magnetic Transmission Drain Plug \u2014 2021\u20132024 Chevrolet Tahoe',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33197,33305,34225,34380,34686,34844,34950,35124,35174,35288,35396,35504,35611,35719,35951,36276,36562,36837,37001,37109,37258,37392,37594,37894]);
-RPF_REGISTER("g|2166", [
+], [33197,33305,34225,34380,34686,34844,34950,35124,35174,35288,35396,35504,35611,35719,35951,36276,36562,36837,37001,37109,37258,37392,37594,37894,38194]);
+RPF_REGISTER("g|2162", [
 {
 partId: 'transmission-fluid-manual', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Manual Transmission Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1585,5 +1605,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no manual transmission was offered on the US-market 2023-2025 CR-V - CVT / eCVT only. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
+title: 'Manual Transmission Fluid \u2014 2021\u20132024 Chevrolet Tahoe (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual transmission was offered on the 2021-2024 Tahoe - there is no manual transmission fluid application. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36299,36584,36859]);
+], [36299,36584,36859,38217]);

@@ -357,7 +357,7 @@ rows: [
 companion: 'Manual pp.378-380 and p.384: <b>87 octane, 0-15% ethanol, do not use E-85</b>, no methanol/MMT, TOP TIER recommended, no CNG/LP conversions. No premium requirement printed. Grey rows.'
 }
 ], [11935,12117,12294,12475]);
-RPF_REGISTER("g|1410", [
+RPF_REGISTER("g|1409", [
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
 title: 'TPMS Sensor — 2025 Lexus ES — HELD (2025 Fitment Not Verified This Run)',
@@ -399,7 +399,7 @@ rows: [
 companion: 'The 2025 Sorento gas Owner Manual sections read print <b>no TPMS sensor number or frequency</b> — 2025 sensor fitment is HELD, not extended from a maker catalog by one model year on inference. The book does put tire pressure on the Owner maintenance schedule (check all tires including the spare at least monthly, pressures per the Specifications tire table in the tire entry). Confirm the sensor by VIN before ordering; a sensor for another market or generation is not interchangeable on this evidence. Grey rows.'
 }
 ], [14890,14948,14989,15033]);
-RPF_REGISTER("g|1424", [
+RPF_REGISTER("g|1423", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Honda Passport (3.5L V6, Honda 30520-5G0-A01, Superseded by 30520-5G0-S01)',
@@ -421,7 +421,7 @@ rows: [
 companion: 'Coil-on-plug, one coil per cylinder, sold singly. Honda <b>30520-5G0-A01, superseded by 30520-5G0-S01</b> — the number already verified for the 2017-2025 Ridgeline in this catalog\'s depth build; the 2025 Owner\'s Manual prints no coil number (disclosed), so this 2025-scope entry carries the catalog\'s existing Ridgeline verification forward at the new year scope and adds nothing new. Swap-test a suspect coil to another cylinder and see whether the misfire follows it before buying. Grey rows.'
 }
 ], [15148,15201]);
-RPF_REGISTER("g|1452", [
+RPF_REGISTER("g|1451", [
 {
 partId: 'ac-refrigerant', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Porsche Macan (R1234yf Class — Charge Amount HELD, Read the Underhood Label)',
@@ -443,7 +443,7 @@ rows: [
 companion: 'Spec entry — a 2025 US car is on the <b>R1234yf</b> side of the industry change (R134a and R1234yf systems use different components and service ports and are NOT interchangeable or convertible). <b>Held:</b> the charge amount — no Porsche 2025 source read this run prints one, so none is published. The underhood refrigerant label on YOUR car states both the refrigerant type and the charge and governs over any general guide: match it exactly, and never charge an R134a system with R1234yf or the reverse. Grey rows.'
 }
 ], [15467,15539]);
-RPF_REGISTER("g|2128", [
+RPF_REGISTER("g|2123", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Feed O-Ring — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
