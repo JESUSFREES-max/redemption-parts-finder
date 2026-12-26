@@ -310,7 +310,7 @@ rows: [
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
 ], [13127,14377,14442]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Turbo-to-Catalyst Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -420,5 +420,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. this gasket form is DIESEL only (downpipe/outlet joint); GAS trucks have no turbo. The joint is renewed whenever the downpipe is disturbed. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Turbo-to-Catalyst Gasket — 2020–2024 Toyota Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28600,29021,30369,30586,30773,30967,31170,31534,31854,34371,34679]);
+], [28600,29021,30369,30586,30773,30967,31170,31534,31854,34371,34679,36553]);

@@ -717,7 +717,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025 this run (spec data, not a number):</b> MotorTrend\'s 2025 specs page lists <b>4-wheel antilock, 4-wheel disc brakes with DURALIFE rotors</b> for this truck. <b>Carried, labelled:</b> the live 2026 layer prints no rotor diameter, thickness or number either — it warns that improperly torqued wheel nuts can lead to brake pulsation and rotor damage and sets wheel nut torque at <b>140 lb ft (190 Nm)</b> — and the live 2025 layer\'s front-brake-pads entry records pads replaced as complete axle sets under a Brake Pad Life system; both carried as context only, never as a 2025 rotor source. Rotor fitment splits by SRW vs DRW and front axle rating; confirm by VIN, and never borrow a Silverado 3500HD rotor figure for this GMC. Grey rows are placeholders only.'
 }
 ], [21052,21224,25790,25809]);
-RPF_REGISTER("g|2041", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'dipstick', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Engine Oil Dipstick — 2024–2026 Lexus TX 350 (2.4L T24A-FTS Turbo)',
@@ -877,5 +877,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Engine Oil Dipstick — 2020–2024 Toyota Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28491,33179,33287,34000,34286,34595,34826,34934,35118,35157,35270,35378,35486,35593,35701,35842]);
+], [28491,33179,33287,34000,34286,34595,34826,34934,35118,35157,35270,35378,35486,35593,35701,35842,36462]);

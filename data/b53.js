@@ -474,9 +474,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Rear Differential Fluid - LSD - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. limited-slip axles (G80 locker form) take their own fluid/additive rule - the axle code on the glovebox label is the referee; the wrong fluid is a chattering locker. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Rear Differential Fluid — LSD — 2020–2024 Toyota Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Differential Fluid — LSD - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,27683,27896,28536,28988,29481,30158,30379,30594,30782,30975,31361,31544,31867,34151,34385,34689]);
-RPF_REGISTER("g|2049", [
+], [26030,27683,27896,28536,28988,29481,30158,30379,30594,30782,30975,31361,31544,31867,34151,34385,34689,36567]);
+RPF_REGISTER("g|2047", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
@@ -498,7 +508,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29659,29877]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',

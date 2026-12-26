@@ -659,7 +659,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20557,20580,20642]);
-RPF_REGISTER("g|2055", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -681,7 +681,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29713,30161]);
-RPF_REGISTER("g|2083", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'clutch-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -701,9 +701,19 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Clutch Fluid — 2020–2024 Toyota Highlander (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual transmission or hydraulic clutch was offered on the US-market 2020-2024 Highlander - automatic / eCVT only. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31143,36298]);
-RPF_REGISTER("g|2127", [
+], [31143,36298,36584]);
+RPF_REGISTER("g|2124", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',

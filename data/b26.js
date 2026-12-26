@@ -1087,7 +1087,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22916,23181]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1277,9 +1277,19 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Liftgate Support Strut — 2020–2024 Toyota Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26478,26687,26897,27051,27273,27726,28017,28197,28590,28806,29257,29414,29552,29973,30188,31190,31889,35984,36302]);
-RPF_REGISTER("g|2010", [
+], [26478,26687,26897,27051,27273,27726,28017,28197,28590,28806,29257,29414,29552,29973,30188,31190,31889,35984,36302,36588]);
+RPF_REGISTER("g|2009", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1331,7 +1341,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26612,29148,29675,29900,30101]);
-RPF_REGISTER("g|2124", [
+RPF_REGISTER("g|2121", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1472,9 +1482,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this F-150 is a pickup truck - it has a tailgate and a bed, not a car trunk lid; the rear closure is the Tailgate entry. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Trunk Lid — 2020–2024 Toyota Highlander (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Highlander is a liftgate SUV - it has a liftgate, not a sedan trunk lid. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420,35635,35743]);
-RPF_REGISTER("g|2149", [
+], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420,35635,35743,36648]);
+RPF_REGISTER("g|2146", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

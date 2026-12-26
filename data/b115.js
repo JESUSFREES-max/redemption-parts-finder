@@ -535,7 +535,7 @@ rows: [
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on both engines in this range; no O-ring number was verified in this build, so none is printed - a tube-base oil weep is proven to the O-ring joint before the tube itself is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26108,29855,31102]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Magnetic Oil Drain Plug — 2016 Honda CR-V (2.4L K24W9)',
@@ -579,7 +579,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26382,27197,31660]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2076", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Fan Filter - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

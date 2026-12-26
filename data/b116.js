@@ -1234,9 +1234,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'HPFP Cam Follower — 2020–2024 Toyota Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26025,27300,27509,27737,27948,28574,28976,29389,29732,30135,30356,30575,30760,30952,31346,31521,31841,35928]);
-RPF_REGISTER("g|1991", [
+], [26025,27300,27509,27737,27948,28574,28976,29389,29732,30135,30356,30575,30760,30952,31346,31521,31841,35928,36540]);
+RPF_REGISTER("g|1990", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Magnetic Transmission Drain Plug (CVT) — 2016 Honda CR-V (2.4L K24W9)',
@@ -1277,7 +1287,7 @@ sizeNote: '<b>Plug:</b> Honda 90081-PX4-003, catalogued as BOLT, PLUG (18MM), wa
 companion: 'The CVT drain plug on this car. A magnetic plug here is worthwhile — CVT wear metal is fine and the factory plug is plain — but Redemption will not print a pitch Honda does not publish. Measure the old plug (an M18 thread gauge reading settles it in seconds) and the M18x1.5 magnetic candidates above become a verified fit. Level is set at the check plug; there is no dipstick (see Transmission Dipstick in this catalog).'
 }
 ], [26385,27200,31663]);
-RPF_REGISTER("g|1996", [
+RPF_REGISTER("g|1995", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1309,7 +1319,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26464,29719,31180]);
-RPF_REGISTER("g|2030", [
+RPF_REGISTER("g|2029", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1459,9 +1469,19 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Rear Wiper Blade — 2020–2024 Toyota Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26719,26916,27133,27811,28010,28645,28843,29233,29425,29586,29992,30207,34720,36005,36321]);
-RPF_REGISTER("g|2050", [
+], [26719,26916,27133,27811,28010,28645,28843,29233,29425,29586,29992,30207,34720,36005,36321,36605]);
+RPF_REGISTER("g|2048", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1493,7 +1513,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the dampers on this car are covered in the front-suspension-strut and rear-shock-absorber entries - order from those entries. This general view exists so the dampers are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29671,29896,30097]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Auxiliary Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

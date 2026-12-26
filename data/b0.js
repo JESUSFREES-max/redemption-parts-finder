@@ -910,7 +910,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (parts.lexus.com) — current number 15301-37010; the superseded number is 15301-37030. This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [25285,29102]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1050,9 +1050,19 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
+title: 'Rear Cabin Air Filter — 2020–2024 Toyota Highlander',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26674,26882,27036,27712,27925,28187,28579,28797,29000,29214,29404,31880,35973,36295]);
-RPF_REGISTER("g|2095", [
+], [26674,26882,27036,27712,27925,28187,28579,28797,29000,29214,29404,31880,35973,36295,36580]);
+RPF_REGISTER("g|2093", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1136,7 +1146,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no turbocharger or intercooler on this vehicle (naturally aspirated engines only in this range), so there is no intercooler water pump. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31308,31452,33841,34012,34299,34608,35261,35856]);
-RPF_REGISTER("g|2143", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
 title: 'Timing Chain — 1995–2004 Toyota Tacoma (3.4L 5VZ-FE) (NOT EQUIPPED)',

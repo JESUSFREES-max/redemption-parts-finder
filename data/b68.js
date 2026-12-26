@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22378,22420]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2034", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
 title: 'Magnetic Differential Drain Plug (Transfer Case + Rear Differential) — 2016–2020 Kia Sorento AWD',
