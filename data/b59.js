@@ -641,7 +641,7 @@ url: 'https://www.amazon.com/dp/B0D6SQ1M2T?tag=redemptionm06-20' },
 ],
 companion: 'SPIN-ON canister filter — Toyota/Lexus <b>90915-YZZN1</b> (supersedes 90915-YZZF2), <b>carried</b> from the verified 2023–2025 RX 350 layer: a Lexus dealer oil guide citing Lexus manual/catalog specs names the T24A-FTS RX 350 for this spin-on, with oil SAE 0W-20, 5.6 qt (5.3 L) with filter. Maker crosses of this OE number: WIX WL10332 and FRAM PH4967. <b>Trap:</b> the 04152-YZZA1 CARTRIDGE is the 2016–2022 V6 filter — this car has no cartridge housing, and hybrid-sibling filters were never borrowed. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [1,4,74,165,439,450,464,477,593,609,613,625,629,842,846,854,858,1357,1390,1415,1421,1484,1512,1531,1629,1818,1865,1885,1892,2008,2326,4630,5627,5707,6507,9247,15035,15252,15272,17311,17326,18009,18010,18292,18573,21116]);
+], [1,4,74,165,439,450,464,477,593,609,613,625,629,842,846,854,858,1357,1390,1415,1421,1484,1512,1531,1629,1818,1865,1885,1892,2008,2326,4632,5629,5709,6509,9249,15037,15254,15274,17313,17328,18011,18012,18294,18575,21118]);
 RPF_REGISTER("g|294", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC 63 AMG', y0: 2018, y1: 2022,
@@ -765,7 +765,7 @@ rows: [
 ],
 companion: 'Spec entry — verified in the Velar Owner Handbook lubricants table (handbook mirror, read first-hand this run): <b>Land Rover brake fluid is recommended; if unavailable, non-petroleum based brake fluid meeting DOT 4 ISO 4925 Class 6 may be used</b>. That Class 6 (low-viscosity) requirement is the point — a plain DOT 4 without the Class 6 rating is not the handbook fill. Use only freshly opened fluid. No verified specific listing yet — grey rows.'
 }
-], [2568,2569,2677,2687,2737,2755,15673,16501]);
+], [2568,2569,2677,2687,2737,2755,15675,16503]);
 RPF_REGISTER("g|668", [
 {
 partId: 'rear-brake-pads', make: 'Toyota', model: 'Grand Highlander', y0: 2024, y1: 2025,
@@ -817,7 +817,7 @@ rows: [
 ],
 companion: 'Number <b>carried</b> from the verified 2023–2025 layer: <b>04466-48170</b> per Lexus EPC catalogue 521160 — a single number for the whole TALA range, no F SPORT split at the rear. <b>Trap:</b> 04466-48160 is the 2016–2022 V6 rear pad; the 04466-0E010 / 48130 / 48140 cross-list numbers do not match the EPC assignment. Match the shape against your old pads. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [4173,6522,15268,18308,21128]);
+], [4173,6524,15270,18310,21130]);
 RPF_REGISTER("g|925", [
 {
 partId: 'rear-main-seal', make: 'Buick', model: 'Envision', y0: 2016, y1: 2020,
@@ -843,7 +843,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/FEL-PRO: <b>BS 40739 rear, Terrain 2018-2020 2.0L, qty 1</b> (same page lists 2010-17 2.4L separately — not merged). Transmission-out job; diagnose PCV crankcase pressure first. 1.5L rear seal held unverified. No verified specific listing yet — grey rows.'
 }
-], [9565,9667]);
+], [9567,9669]);
 RPF_REGISTER("g|1111", [
 {
 partId: 'spare-tire', make: 'Ram', model: '1500', y0: 2025, y1: 2025,
@@ -865,7 +865,7 @@ rows: [
 ],
 companion: 'Manual spare location/removal p.233; pp.285-286 list <b>matching original, compact, full size and limited use, each if equipped</b>. Do not assume matching full size; size/pressure per placard, equipment <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12135,12311]);
+], [12137,12313]);
 RPF_REGISTER("g|1393", [
 {
 partId: 'rear-brake-pads', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
@@ -927,7 +927,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a pad set number to the 2026 U11, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines rear pad set <b>34216860403</b> from BMW NA\'s F48 bulletin — carried only; confirm by VIN and match the shape against your old pads. Pads are replaced as an <b>axle set</b>. <b>Service note (carried):</b> the rear calipers carry the electric parking brake — put them in service mode with a scan tool before pushing pistons back, never force them. Grey rows are placeholders only.'
 }
-], [14694,15877,22994,23022,23060,23176]);
+], [14696,15879,22996,23024,23062,23178]);
 RPF_REGISTER("g|1506", [
 {
 partId: 'washer-fluid', make: 'Mazda', model: 'MX-5 Miata', y0: 2025, y1: 2025,
@@ -949,7 +949,7 @@ rows: [
 ],
 companion: 'Spec entry: the 2025 books cover the windshield washer in the DIY maintenance items but print <b>no reservoir capacity and no fluid specification</b> beyond ordinary windshield washer fluid (with antifreeze protection where winters require it) — so no litre figure is asserted here rather than borrowed from another Lexus. One reservoir serves the windshield only: this coupe has <b>no rear wiper and no rear washer</b>. Fill to the neck. Grey rows.'
 }
-], [15968,16013]);
+], [15970,16015]);
 RPF_REGISTER("g|1879", [
 {
 partId: 'transmission-fluid', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
@@ -971,7 +971,7 @@ rows: [
 ],
 companion: 'Verified for 2026: the gearbox assignment — EPA FuelEconomy.gov lists every 2026 Cooper Hardtop configuration read this run as <b>Automatic (AM-S7)</b>; there is no manual 2026 car in the EPA list, and the live manual-transmission entry ends at 2022, so no manual entry is built for 2026. HELD honestly: the fluid itself — no 2026 primary source read this run prints a fluid name, number or capacity, and the live Cooper Hardtop layer already HELD the dedicated dual-clutch fluid number for its 2019-on DCT cars. <b>Critical trap carried from the live layer:</b> the F56 Aisin Steptronic ATF 6 bottle (83222355599) in the live automatic entry is for those Aisin cars only and must never be poured into a dual-clutch car on a shared listing — resolve by the transmission code on the car, never by model name. Identify by VIN/unit at a MINI counter. Grey rows are placeholders only.'
 }
-], [23608,24307]);
+], [23610,24309]);
 RPF_REGISTER("g|1974", [
 {
 partId: 'pump-union-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1003,7 +1003,7 @@ rows: [
 ],
 companion: 'Held: AISIN pumps ship with gasket/o-ring included (RockAuto WPT-100 info: \'Includes Gasket, O-Ring\') but no standalone Toyota o-ring number for a pump union was verified in a primary source in this hunt. The 5VZ thermostat/inlet ring is 16325-62010 (separate entry) — do not duplicate it here without EPC proof. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26144,26409,33500]);
+], [26146,26411,33502]);
 RPF_REGISTER("g|2055", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
@@ -1035,7 +1035,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt on this car is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29769,29975,30190]);
+], [29771,29977,30192]);
 RPF_REGISTER("g|2083", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1057,4 +1057,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> this is a front-wheel-drive car - it has no rear differential and no LSD rear fluid to buy. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31175,35959]);
+], [31177,35961]);

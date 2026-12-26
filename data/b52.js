@@ -37,7 +37,7 @@ rows: [
 ],
 companion: 'Behind the glove box — <b>27277-3JC1A</b> (later suffixes -3JC1B/-3JC1C/-3JC2A are the same family) is carried from this catalog\'s existing verified 2015–2024 Murano cabin entry; FRAM CF11776 and WIX WP10009 cross it in maker data. <b>Warning:</b> 27277-JA00A is the previous-generation (2009–2014) Murano filter. No verified specific listing in this batch — grey rows.'
 }
-], [598,711,8688]);
+], [598,711,8690]);
 RPF_REGISTER("g|233", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
@@ -142,7 +142,7 @@ url: 'https://www.amazon.com/dp/B00DU255AU?tag=redemptionm06-20' },
 ],
 companion: 'The 2025 manual groups the L87 with the L84 on plugs: parts table (p.420) <b>GM 12622441, ACDelco 41-114</b>; Engine Specifications (p.424) give the L87 (VIN code L) the same gap, <b>0.95–1.10 mm (0.037–0.043 in), preset — do not re-gap</b>; replacement at <b>97,500 miles</b> (p.415). Set of 8. This extends the 2021–2024 6.2L plug entry to the refreshed car on the 2025 book\'s own evidence. No verified specific listing yet — grey rows.'
 }
-], [969,975,981,987,1659,6120,6412,6413]);
+], [969,975,981,987,1659,6122,6414,6415]);
 RPF_REGISTER("g|238", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
@@ -451,7 +451,7 @@ rows: [
 ],
 companion: 'Disclosure: carried from this catalog live 2022-2024 Golf GTI coolant entry: <b>VW G12evo, spec TL-VW 744 L</b>, verified BY NAME for the GTI in the US 2022 Golf GTI / Golf R owner manual — purple, mixed 40 to 55 percent in distilled water; the genuine bottle <b>G12E0501GRTU</b> is 50/50 premixed, pour it in straight. The 2025 car is a facelift of the same Mk8 powertrain — confirm by VIN. <b>Never</b> orange Dex-Cool and never green universal coolant — the wrong chemistry gels when mixed and attacks this engine seals. No system capacity is asserted here — none was verified for the 2025 car this run. Grey rows only in this batch.'
 }
-], [1068,1162,1263,1266,1285,1291,1320,1330,1336,1388,1397,1432,1463,1478,1503,1510,1524,1529,1556,1595,1648,5850,15333,15597,15749,16156]);
+], [1068,1162,1263,1266,1285,1291,1320,1330,1336,1388,1397,1432,1463,1478,1503,1510,1524,1529,1556,1595,1648,5852,15335,15599,15751,16158]);
 RPF_REGISTER("g|243", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'A4', y0: 2021, y1: 2024,
@@ -519,7 +519,7 @@ rows: [
 ],
 companion: 'Set of 4 — Audi <b>06K905601M</b> = NGK <b>SILFER8C7ES</b> (stock <b>94712</b>). Disclosure: the number stands on this catalog\'s earlier Q5-BY-NAME verification in the live 2021-2024 facelift entry (NGK catalog data listing the facelift engine codes from 09/2020, the DPAA code among them; 06Q905601A also verified for this plug family), and the FY facelift powertrain carries over unchanged for 2025. Audi\'s schedule for this car: plugs at <b>40,000 miles / 6 years</b> (2025 Audi maintenance booklet as reported this run; both 2025 generations keep that plug interval). <b>Trap:</b> do NOT use the 2018-2020 Gen-3 plug PLFER7A8EG in a facelift car. Grey rows.'
 }
-], [1160,1262,1290,1319,15331,15593]);
+], [1160,1262,1290,1319,15333,15595]);
 RPF_REGISTER("g|249", [
 {
 partId: 'oil-filter', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
@@ -897,7 +897,7 @@ rows: [
 ],
 companion: 'Cell <b>carried</b> from the verified 2020–2024 layer: the optional Tesla key fob takes ONE <b>CR2032</b> 3V lithium cell, \'+\' side up (Tesla Shop\'s Model 3/Y Key Fob page and the owner\'s manuals verify it for both models by name; battery life about 1 year). Most Model Y access is by phone key or key card, which have no battery to change — this entry is for the accessory fob only, and no reprogramming is needed after a cell swap. <b>Traps:</b> Model X fob = CR2354, 2021+ Model S fob = CR2330 — do not import other Teslas\' cells. Carried, labelled carried, not dressed as 2025-verified. Grey rows are placeholders only.'
 }
-], [2557,2558,4217,5743,5766,5785,5796,5845,6907,11645,15419,15502,15723,15938,16601,21164,21696,25011]);
+], [2557,2558,4219,5745,5768,5787,5798,5847,6909,11647,15421,15504,15725,15940,16603,21166,21698,25013]);
 RPF_REGISTER("g|455", [
 {
 partId: 'transmission-fluid', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
@@ -974,7 +974,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>Toyota Genuine Differential Gear Oil LT 75W-85 GL-5 or equivalent</b> front and rear (2022 manual §8-1, p.548; 1L can <b>08885-02506</b> already verified in this catalog). Capacities from the same page: <b>front (4WD) 1.6 qt (1.5 L)</b>; <b>rear with automatic transmission is model-code-split in the manual itself — 3.1 qt / 3.22 qt / 4.0 qt / 4.2 qt</b> depending on model code and whether the truck has the rear differential lock; <b>rear with manual transmission 4.0 qt (3.8 L)</b>. The model code is on your truck\'s Certification Label. <b>Never fill this rear axle from a single published number</b> — secondary sites conflict across the whole 2.8–4.2 qt range because they collapse the manual\'s split table; read your model code, or fill to the bottom of the filler hole. No verified specific listing — grey rows.'
 }
-], [4135,4147,7305]);
+], [4135,4147,7307]);
 RPF_REGISTER("g|858", [
 {
 partId: 'ac-refrigerant', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2018, y1: 2022,
@@ -996,7 +996,7 @@ rows: [
 ],
 companion: 'Facelift US manuals directly checked 2019-2020; 2022 prints same refrigerant and charge but 2021 table was not retrieved, so no unbroken 2019-2022 claim. <b>Not the 2016-2018 R-134a system</b> and not the larger 2023+ charge. No verified specific listing yet — grey rows.'
 }
-], [7342,9791]);
+], [7344,9793]);
 RPF_REGISTER("g|934", [
 {
 partId: 'lug-nuts', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
@@ -1028,7 +1028,7 @@ rows: [
 ],
 companion: 'GM capacities tables 2020 p.322, 2022 p.428, 2023 p.483 and 2024 GMNA 17287236 p.381: <b>Wheel Nut Torque 190 Nm, 140 lb ft</b> — high for a sedan, do not use a generic 100 lb-ft chart. Thread, seat, hex and GM nut number are not in the owner books and were not EPC-verified, so held. Grey rows are placeholders only.'
 }
-], [9997,10128,10215]);
+], [9999,10130,10217]);
 RPF_REGISTER("g|978", [
 {
 partId: 'brake-hose', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
@@ -1050,7 +1050,7 @@ rows: [
 ],
 companion: 'Guide charts pp.40-44 brake lines and hoses inspected repeatedly; p.46: proper installation, <b>chafing, cracks, deterioration and leakage</b>, replace deteriorated/damaged parts, qualified technician. Position lengths, brackets, hard lines HELD by VIN — state corner. Grey rows.'
 }
-], [11080,12178]);
+], [11082,12180]);
 RPF_REGISTER("g|1028", [
 {
 partId: 'transfer-case-fluid', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -1072,7 +1072,7 @@ rows: [
 ],
 companion: 'Manual p.403: transfer case (four-wheel drive) <b>DEXRON-VI Automatic Transmission Fluid</b>; p.405 <b>2.3 L / 2.4 qt</b>. P.331: level to bottom of fill-plug hole on level surface, do not overtighten; do not directly power wash output seals. TRAP: gas automatic transmission itself is DEXRON ULV p.402 — do not swap the two bottles. Grey rows.'
 }
-], [11666,11738]);
+], [11668,11740]);
 RPF_REGISTER("g|1084", [
 {
 partId: 'brake-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
@@ -1104,7 +1104,7 @@ rows: [
 ],
 companion: 'Ford 2026 sources read this run verify the brake system (power anti-lock discs front and rear, AdvanceTrac with RSC, side-wind stabilization, rear integrated-caliper parking brake) but print no fluid specification, so DOT grade and Ford WSS number are HELD rather than copied from 2020-2024. <b>Market trap:</b> a right-hand-drive overseas 2026 Transit book circulating online quotes a brake-fluid spec for a different market and powertrain line — it is NOT US verification and is not used here. Only new fluid from a sealed container. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
-], [12037,12326,22696]);
+], [12039,12328,22698]);
 RPF_REGISTER("g|1278", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
@@ -1156,7 +1156,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry, which documents a real cap on this generation (a loose cap sets the warning light) — unlike capless Toyotas, there IS a cap to buy here, but its number is held until a Toyota catalog line pins it. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13568,13601,13808,14077,17859]);
+], [13570,13603,13810,14079,17861]);
 RPF_REGISTER("g|1429", [
 {
 partId: 'headlight-bulb', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -1178,7 +1178,7 @@ rows: [
 ],
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications bulb table, printed p.552, and Replacing Light Bulbs, printed pp.486-488, both read first-hand: <b>headlights (low beam) LED; headlights (high beam) 60 W (HB3)</b> — the low beam is LED on every 2025 trim and is serviced as an assembly through a dealer; the high beam is the replaceable halogen bulb, and the book states the daytime running light bulbs and high beam bulbs are the same. Handle a halogen bulb by its base only. The early-run H11 halogen low beam does NOT apply to a 2025 truck. Grey rows.'
 }
-], [15160,15193]);
+], [15162,15195]);
 RPF_REGISTER("g|1444", [
 {
 partId: 'ac-refrigerant', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
@@ -1200,7 +1200,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026:</b> the 2026 mild hybrid book, printed p.406, section 15.4.4, takes the label route — <b>the label with climate system fluid information is on the underside of the bonnet and shows the refrigerant type and refrigerant quantity</b>; the book tabulates no gram figure. Disclosure: Volvo\'s US XC60 A/C pages carried in this catalog\'s live 2018-2024 entry specify <b>R1234yf</b> for US cars with the charge weight on that same bonnet decal — expect R1234yf, but the decal on the actual car is the authority for both type and weight. Pressurised, mildly flammable system — trained and certified technicians only (SAE J2845), per the book (printed p.407). Compressor oil DID stay tabulated — see the A/C compressor oil entry. Grey rows are placeholders only.'
 }
-], [15391,21620]);
+], [15393,21622]);
 RPF_REGISTER("g|1609", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
@@ -1222,7 +1222,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s own diesel sections</b>: Fuel Requirements — Diesel (p.347) require <b>Ultra Low Sulfur Highway Diesel (15 ppm max)</b>, with <b>No. 2 diesel meeting ASTM D-975 Grade S15</b> for most year-round service; biodiesel rules (pp.347-348, 351): <b>fully compatible to B5; pickup models additionally compatible to B20 meeting ASTM D-7467</b>, fuel used within six months of manufacture. DEF (p.351): <b>Mopar DEF (API Certified) or equivalent API Certified to ISO 22241</b>. Drain water from BOTH fuel filters\' separators when the Water In Fuel light stays on. Grey rows.'
 }
-], [19525,19567]);
+], [19527,19569]);
 RPF_REGISTER("g|1620", [
 {
 partId: 'key-fob-battery', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
@@ -1244,7 +1244,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s key fob section states <b>\'The replacement battery model is one CR2032 battery\'</b>, positive (+) side facing upward, avoiding finger contact with the new cell. Same cell as the 2025 layer — re-verified in the 2026 book itself, not assumed. Grey rows.'
 }
-], [19542,19585]);
+], [19544,19587]);
 RPF_REGISTER("g|1782", [
 {
 partId: 'rear-shock-absorber', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
@@ -1276,7 +1276,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a rear shock number for the 2026 car. Buy by VIN; trim and wheel package (19-in. LT vs 21-in. RS) may split the tuning. A Blazer EV shock on the shared Ultium platform is <b>NEEDS CONFIRMATION</b>, never an assumption. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
-], [22185,22302,22425]);
+], [22187,22304,22427]);
 RPF_REGISTER("g|1919", [
 {
 partId: 'transmission-dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
@@ -1318,7 +1318,7 @@ rows: [
 ],
 companion: 'This transaxle has <b>no transmission dipstick</b> — fluid level is set at the overflow plug with the fluid at the specified temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
 }
-], [25286,26641,28492,29103]);
+], [25288,26643,28494,29105]);
 RPF_REGISTER("g|2064", [
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
@@ -1340,7 +1340,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the exterior bulbs on this car are covered in their own entries (headlight, turn signal, brake light, license plate, fog) - order from those entries. This general view exists so the bulbs are findable under the tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29989,30204]);
+], [29991,30206]);
 RPF_REGISTER("g|2162", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -1382,4 +1382,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34188,34602,35848,36178]);
+], [34190,34604,35850,36180]);

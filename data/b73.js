@@ -330,7 +330,7 @@ rows: [
 ],
 companion: 'Behind the glove box — switch off, panel out, unlock the cover claws, filter case out, <b>UP marks on filter and case pointing up</b> (procedure verified in the 2026 Hybrid owner\'s manual DIY pages, read first-hand). The number <b>87139-0C010 is carried</b> from this catalog\'s live 2022-2024 Tundra entry; the live 2025 entry held the number and neither 2026 book prints one, so it is labelled carried, confirm by VIN. Never run the system without a filter; replace at 30,000 mi per the 2026 maintenance-guide summaries (earlier in dusty or heavy-traffic use). No verified specific listing yet — grey rows.'
 }
-], [256,1614,17598]);
+], [256,1614,17600]);
 RPF_REGISTER("g|335", [
 {
 partId: 'brake-fluid', make: 'Mazda', model: 'CX-90', y0: 2024, y1: 2025,
@@ -362,7 +362,7 @@ rows: [
 ],
 companion: '2025 Mazda CX-90 Owner\'s Manual, Lubricant Quality, printed p.10-64, read first-hand: <b>Mazda Genuine Brake Fluid or equivalent</b> — and the book prints <b>no DOT grade</b>. Scheduled Maintenance (printed pp.9-6 to 9-7; PHEV schedule agrees): brake fluid is replaced at every second maintenance visit, with the level inspected at every visit; keep the level between MAX and MIN (p.9-21). <b>Conflict disclosed, carried from the live entry:</b> secondary guides variously claim DOT 3 or DOT 4 for this car, but Mazda\'s own book names neither — the specification on your reservoir cap is the final word. Never DOT 5 silicone. Grey rows.'
 }
-], [1996,1997,15231]);
+], [1996,1997,15233]);
 RPF_REGISTER("g|372", [
 {
 partId: 'engine-air-filter', make: 'Hyundai', model: 'Kona', y0: 2024, y1: 2025,
@@ -395,7 +395,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Hyundai <b>28113-AA100</b> panel filter, carried from this catalog live 2021–2025 Elantra 2.0L entry (whose record notes maker/listing data naming the 2021–2026 Elantra 2.0L gas car) — labelled carried for 2026, confirm by VIN. <b>Scope from the live record: gas cars only — listings explicitly exclude the Hybrid and the N</b>, and the number is NOT extended to the N Line turbo here. 2026 schedule (CN7 manual via McFarland Hyundai): inspect at the 8,000 mi steps, replace at 24,000 mi and every 24,000 mi thereafter. Grey rows.'
 }
-], [2193,2395,18372]);
+], [2193,2395,18374]);
 RPF_REGISTER("g|421", [
 {
 partId: 'lug-nuts', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
@@ -427,7 +427,7 @@ rows: [
 ],
 companion: 'Torque entry, <b>carried</b> from the verified 2024–2025 Prologue layer: the owner manual\'s Technical Data specifies <b>wheel nut torque 140 lbf·ft (190 N·m)</b> — far above the 80 lbf·ft of a gas Honda, so do not torque this car from Honda habit. <b>Held:</b> the wheel-nut part number and thread size were not verified from a Honda source in any year, so no nut is specified here — match the nuts on the car. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [2454,2463,21208]);
+], [2454,2463,21210]);
 RPF_REGISTER("g|534", [
 {
 partId: 'key-fob-battery', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2025, y1: 2025,
@@ -634,7 +634,7 @@ rows: [
 ],
 companion: 'Verified for 2026: <b>Infiniti News (2026 Press Kit, read first-hand this run)</b> describes drive-mode tuning of the <b>electric power steering</b> on every 2026 QX80 — this SUV has <b>no hydraulic pump, reservoir or steering fluid to service</b>; the 2026 Owner\'s Manual capacities section (P.581) lists no steering fluid. Do not sell a power-steering fluid service on this car. Rack and motor numbers are HELD for Infiniti EPC data. No verified specific listing yet — grey rows.'
 }
-], [4412,4481,4539,4551,5961,7124,7366,8328,13021,16901,18525,20962]);
+], [4414,4483,4541,4553,5963,7126,7368,8330,13023,16903,18527,20964]);
 RPF_REGISTER("g|721", [
 {
 "partId": "power-steering-fluid",
@@ -873,7 +873,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> every 2026 Corolla uses <b>electric power steering — there is no power steering fluid, reservoir or pump to service</b>, carried from this catalog\'s live 2020–2025 Corolla and Corolla Hybrid entries and consistent with the 2026 manuals\' Steering tables, which list free play only (less than 1.2 in / 30 mm). This entry is shared and unscoped. A listing selling power steering fluid or a pump for this car is a wrong part on its face. Grey rows are placeholders only.'
 }
-], [4564,4581,4625,4641,4687,4689,4700,4716,4735,4810,4839,4856,4879,4893,4918,4954,5156,9231,10338,16892,16894,18021]);
+], [4566,4583,4627,4643,4689,4691,4702,4718,4737,4812,4841,4858,4881,4895,4920,4956,5158,9233,10340,16894,16896,18023]);
 RPF_REGISTER("g|1118", [
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
@@ -905,7 +905,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026, number held</b>: the genuine 2026 manual\'s Severe Service schedule (p.283) at <b>45,000 mi</b> is fluid only for the 8-speed but <b>fluid and filter for the CVT</b> — on a FWD car (the CVT pairing is verified in the transmission-fluid entry) the filter is a scheduled job part, not optional. Whether the 8-speed has a serviceable filter is not printed in the book. Filter, gasket/seal and fluid-quantity numbers HELD; seal audit owed with any hunt. Grey rows.'
 }
-], [12237,12419,20455]);
+], [12239,12421,20457]);
 RPF_REGISTER("g|1210", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Carnival', engine: '1.6L Turbo Hybrid', y0: 2025, y1: 2025,
@@ -967,7 +967,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>5.07 US qt (4.8 L), full synthetic 0W-20 API SN PLUS/SP or ILSAC GF-6</b>, carried from the live 2025 hybrid entry (2025 KA4KH manual chapter10_8) and labelled carried for 2026. Same grade as the V6, <b>1.38 qt less</b> — grade alone never identifies the fill. Every 8,000 mi / 12 months normal per the 2025 schedule (carried); never oil additives. The hybrid oil FILTER number stays HELD (own entry). Grey rows.'
 }
-], [12997,16950,16991,17034,18397,18493]);
+], [12999,16952,16993,17036,18399,18495]);
 RPF_REGISTER("g|1232", [
 {
 partId: 'wheel-rim', make: 'Nissan', model: 'Sentra', engine: '2.0L', y0: 2025, y1: 2025,
@@ -989,7 +989,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 wheel size, offset or part number, so none is printed. Wheel fitment splits by trim (Pro through AWD Pro S Plus) and by the mid-model-year change Volkswagen announces for 2026 — buy by trim, VIN and build date, and never borrow an ID. Buzz or earlier-year ID.4 wheel on name similarity. Grey rows are placeholders only.'
 }
-], [13286,22566]);
+], [13288,22568]);
 RPF_REGISTER("g|1533", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '2.0L Hybrid', y0: 2026, y1: 2026,
@@ -1031,7 +1031,7 @@ rows: [
 ],
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run) print <b>NGK DILZKAR7G11Y</b> — the same type as the gas car. The Honda number <b>12290-6MA-J01</b> is <b>carried</b> from this catalog\'s documented number for that NGK type — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b>. Replaced on Maintenance Minder sub item 4. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
 }
-], [17079,17802,17970,17971]);
+], [17081,17804,17972,17973]);
 RPF_REGISTER("g|1663", [
 {
 partId: 'front-axle-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -1063,7 +1063,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>tables verified for 2026</b> in the genuine 2026 owner\'s manual\'s Front Axle sections: both axles take <b>Motorcraft SAE 80W-90 Premium Rear Axle Lubricant XY-80W90-QL, WSP-M2C197-A</b> — <b>9.25 axle 2.20 qt (2.08 L)</b> (limited-slip total includes 4.4 fl oz of Additive Friction Modifier XL-3, EST-M2C118-A), <b>10.08 axle 2.75 qt (2.6 L)</b>. Ford Media\'s 2026 sheet gives the F-450 its own front-suspension line (mono beam, WIDE front track), but neither source maps a front-axle size to the F-450 — identify the axle on the truck or by VIN first; the mapping stays HELD. 4WD only. Grey rows.'
 }
-], [19696,19738,19906]);
+], [19698,19740,19908]);
 RPF_REGISTER("g|1845", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
@@ -1095,7 +1095,7 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
-], [22988,23031,23109]);
+], [22990,23033,23111]);
 RPF_REGISTER("g|1957", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1199,7 +1199,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757]);
+], [26011,28504,28906,30280,30694,31448,31674,34297,36472,36759]);
 RPF_REGISTER("g|2173", [
 {
 partId: 'brake-drum', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
@@ -1221,4 +1221,4 @@ rows: [
 ],
 companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) runs 4-wheel disc brakes with an electronic parking brake - it has no brake drums. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
 }
-], [37202,37322]);
+], [37204,37324]);

@@ -35,7 +35,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Honda element <b>80291-T5R-A01</b>, carried from this catalog\'s live 2018-2025 Odyssey entry and labelled carried for 2026 — confirmed there by multiple filter-maker catalogs (the Service Pro / Premium Guard <b>PC6080</b> cross lists this Honda number with explicit <b>2018-2026</b> Odyssey 3.5L fitment; FRAM CF11182 / ECOGARD XC36080 family; K&N VF2033), and it is the identical element verified in this catalog for the 2016-2022 HR-V and 2017+ CR-V. The 2026 manual names the dust and pollen filter only as Maintenance Minder sub item 2 (15,000 mi in soot-heavy urban use) and prints no element number, so no Honda-primary 2026 verification is claimed. Behind the glove box. <b>Traps:</b> 80292-SDA-407 / 80292-TZ5-A41 are the OLD (pre-2018) Odyssey/Pilot element — do NOT use. No verified specific listing yet — grey rows.'
 }
-], [221,2378,18465]);
+], [221,2378,18467]);
 RPF_REGISTER("g|274", [
 // Batch 138 (Mercedes-Benz GLA 250 (H247) 2021-2023 x3 + BMW X1 xDrive28i (F48) 2016-2022 x4 — NEW picker models 'GLA' and 'X1'; research in batch138-research-gla.md / batch138-research-x1.md: GLA air A2600940300 + MANN C 28 034 / MAHLE LX 4783 / Bosch F 026 400 721 from TecDoc cross data naming GLA (H247) GLA 250 (247.746/247.747); GLA cabin A2478300800 + MANN CUK 28 013 (AUTODOC fitment naming GLA 250 4-matic 247.747) + Hengst E5965LC (eEuroparts fitment naming GLA250 H247 2021-2023); GLA plugs NGK SILZKFR8F7S 97566 from NGK Catalogue 2024 M260.920 application rows (Mercedes OE plug number HELD, GLA oil filter HELD entirely — no primary/maker source); X1 oil 11428593186 from genuine-BMW listing naming F48 X1 + Febi 170546 OE cross, MAHLE OX 1238D from MAHLE's own launch bulletin naming X1 (F48), MANN HU 6012 z KIT with the HU 6015 z housing caveat disclosed; X1 air 13718513944 + MANN C 22 018 / MAHLE LX 4060; X1 cabin PRODUCTION SPLIT at Feb 2016 from MANN's own FreciousPlus overview (CUK 23 015-2 from 02/16) + JK/Darkside early data (CUK 23 005-2 to 01/2016, B46 named); X1 plugs 12120040551/12120041666 + NGK 94201 SILZKGR8B8S from DENSO's own cross list; ALL rows grey nolisting, ZERO eBay search links) built 2026-12-05.
 {
@@ -187,7 +187,7 @@ rows: [
 ],
 companion: '<b>Spec entry — the 2025 owner manual (p.534) verifies rear differential: API classification GL-5 (75W-90); capacity 0.8 US qt (0.8 L)</b>, guideline only — check the level after refilling. Subaru\'s chart inspects differential gear oil every 30,000 miles and replaces it at 15,000 miles / 15 months under severe use. Do not substitute a GL-4 or an ATF-type fluid. Grey rows are placeholders only.'
 }
-], [3684,7166]);
+], [3684,7168]);
 RPF_REGISTER("g|700", [
 {
 "partId": "tire",
@@ -243,7 +243,7 @@ RPF_REGISTER("g|700", [
 ],
 "companion": "Verified in the Acura owner manual specifications and the Acura Canada 2024 Integra specifications: the Type S tire is 265/30ZR19 93Y on a 19 x 9.5J wheel, 35 psi front and 33 psi rear cold, and Acura lists it as a summer-only performance tire (Michelin Pilot Sport 4S at launch). Trap: the 215/50R17 and 235/40R18 sizes in the same manual table are the regular Integra — they do not fit the Type S brakes or gearing. No verified specific listing yet — grey rows."
 }
-], [4445,4457]);
+], [4447,4459]);
 RPF_REGISTER("g|756", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2023, y1: 2025,
@@ -275,7 +275,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Canyon manual\'s Recommended Fluids table (p.319) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and its Capacities table (p.323) prints the <b>engine cooling system at 11.0 L / 11.6 qt</b>. The schedule drains and fills the system at 150,000 mi or six years. Capacity is the whole-system total; fill to the surge-tank marks and recheck after a heat cycle. Never mix green conventional coolant into DEX-COOL. Grey rows.'
 }
-], [5151,19019,20278]);
+], [5153,19021,20280]);
 RPF_REGISTER("g|1017", [
 {
 partId: 'fuses-relays', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -327,7 +327,7 @@ rows: [
 ],
 companion: 'Manual p.503: <b>engine compartment type A fuse box, engine compartment type B fuse box, and the passenger-side instrument panel</b> (footwell-light connector first where equipped). P.474: fuse with the same amperage rating as original. Which engine box your truck carries is read on the truck, not assumed. Amperages, fuse types and relay numbers HELD. Grey rows.'
 }
-], [11573,11596,11620,11858,11885]);
+], [11575,11598,11622,11860,11887]);
 RPF_REGISTER("g|1128", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -469,7 +469,7 @@ rows: [
 ],
 companion: '<b>Held honestly, as in 2025:</b> the 2026 manual prints no filter number and no parts table was read this run, so none is published. Do NOT borrow the 2020-2024 PF66 on resemblance — the thread trap in the older entries (PF66 is 1-16, PF64 is M22, same-size cans) is exactly why a guessed filter is worse than a held one. Confirm by VIN in GM catalog data and match the filter removed. Quantity each. Grey rows are placeholders only.'
 }
-], [12261,12263,12346,12408,12409,12468,12650,12651,13228,20446,20532,20533,20616,20617]);
+], [12263,12265,12348,12410,12411,12470,12652,12653,13230,20448,20534,20535,20618,20619]);
 RPF_REGISTER("g|1163", [
 {
 partId: 'front-brake-pads', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
@@ -491,7 +491,7 @@ rows: [
 ],
 companion: 'Manual p.311: linings <b>except J57 Blackwing carbon ceramic</b> have audible wear indicators; <b>Blackwing electronic pad wear sensors</b> (p.314: new pads+sensors, reset only by replacing both). P.313 pad life if equipped, per axle, reset each change, can disable for aftermarket pads without sensors — disclosure. <b>Complete axle sets</b>; high-performance anti-squeal paste reapplied whenever pads removed/replaced pp.311-312. Options/calipers/numbers HELD; base/performance/J57 <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12456,12606]);
+], [12458,12608]);
 RPF_REGISTER("g|1427", [
 {
 partId: 'rear-differential-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -513,7 +513,7 @@ rows: [
 ],
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda DPSF-II, capacity change 1.92 US qt (1.82 L)</b>. Rear differential fluid is Maintenance Minder sub item 6; the book footnote: mountainous low-speed driving or trailer towing means a change at 7,500 miles, then every 15,000 miles. Every 2025 Ridgeline is AWD. Do not substitute a generic GL-5 gear oil for DPSF-II. Grey rows.'
 }
-], [15149,15181]);
+], [15151,15183]);
 RPF_REGISTER("g|1823", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
@@ -586,7 +586,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies cartridge <b>06L115562B</b> for the 8V car — the 2026 car is the later 8Y generation, so confirm by VIN and match the element removed before ordering. Grey rows are placeholders only.'
 }
-], [22809,22810,22847,22891,22925,22947,23185]);
+], [22811,22812,22849,22893,22927,22949,23187]);
 RPF_REGISTER("g|1925", [
 {
 partId: 'brake-booster', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -608,7 +608,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025:</b> GMC Pressroom\'s 2025 Sierra HD specifications (read first-hand this run) list the brake type as <b>hydraulic power-assisted Hydroboost brake booster, four-wheel disc brakes with ABS</b> — the booster type is Hydroboost, not vacuum. Booster fitment may still split by engine (gas vs Duramax); confirm by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds the booster number on this same held basis, and notes the Duramax exhaust brake is engine braking, not the service-brake booster — carried as corroboration only. Grey rows are placeholders only.'
 }
-], [25757,25777]);
+], [25759,25779]);
 RPF_REGISTER("g|1982", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -650,4 +650,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> sealed electrical connectors ARE fitted throughout this range (form follows the circuit fitted); no connector number was verified in this build, so none is printed - a connector is condemned on proven pin, seal or latch damage evidence, and terminal fit is proven before a component on that circuit is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26171,26428,29693,31298]);
+], [26173,26430,29695,31300]);

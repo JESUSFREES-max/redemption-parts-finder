@@ -106,7 +106,7 @@ rows: [
 ],
 companion: 'CARRIED from the verified 2022–2024 Santa Cruz entry — <b>not re-verified for 2026 in a 2026 primary source this batch, so it is labelled carried, not 2026-verified:</b> CARTRIDGE filter kit (element + seals) — Hyundai <b>26350-2S000</b>, one cartridge serves both Santa Cruz engines (2.5L and 2.5L Turbo). <b>Not the old spin-on 26300-35505</b> — the Smartstream 2.5 uses a cartridge housing; a spin-on can will not fit. Confirm by VIN before ordering. No verified specific listing yet — grey rows.'
 }
-], [541,544,583,588,865,870,1164,21768]);
+], [541,544,583,588,865,870,1164,21770]);
 RPF_REGISTER("g|225", [
 {
 partId: 'cabin-air-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2024, y1: 2024,
@@ -371,7 +371,7 @@ rows: [
 ],
 companion: 'Spec entry — Capacities in both books prints <b>wheel nut torque 140 (N·m), 100 lb ft</b> (2023 GMNA 16263960 Technical Data; 2024 GMNA 16898395 p.290). Tighten evenly in a crisscross sequence; improperly torqued nuts can cause brake pulsation. <b>Conflict disclosed:</b> some secondary guides print 103 lb-ft by converting 140 N·m — the manual itself prints 100 lb ft, and the manual figure is headlined. Nut part number/thread/seat are not in the owner manuals, so none is printed; match the nut coming off and never borrow GMT360 hardware. No verified specific listing yet — grey rows.'
 }
-], [3160,3169,7603,8855,8893,8979,9070]);
+], [3160,3169,7605,8857,8895,8981,9072]);
 RPF_REGISTER("g|632", [
 {
 partId: 'serpentine-belt', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
@@ -427,7 +427,7 @@ rows: [
 ],
 companion: 'Genuine manuals by GMNA (2017 9659146, 2018 11349110, 2019 12146119): <b>SAE 5W-30 dexos1, 5.7 L/6.0 qt with filter</b>; 0W-30 may be used below -29C/-20F. <b>Disclosed:</b> 2017 recommended ACDelco dexos1 Synthetic Blend, 2019 says full synthetic — dexos1 spec governs. 3.6L was the only U.S. engine these years; no 2.0L Turbo before 2020. No verified specific listing yet — grey rows.'
 }
-], [9547,9567]);
+], [9549,9569]);
 RPF_REGISTER("g|949", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'CT4', y0: 2020, y1: 2020,
@@ -499,7 +499,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies <b>DEXRON ULV Automatic Transmission Fluid</b> for the diesel truck\'s Allison 10-speed automatic. <b>Trap:</b> DEXRON ULV is NOT interchangeable with DEXRON-VI — and this truck\'s transfer case takes DEXRON-VI (own entry), so the two cases on the same truck take two different fluids. Capacity and filter numbers HELD. Grey rows.'
 }
-], [10708,10934,19618,19654,19786,19821,19832]);
+], [10710,10936,19620,19656,19788,19823,19834]);
 RPF_REGISTER("g|1180", [
 {
 partId: 'fuel-tank', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
@@ -551,7 +551,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.398) prints <b>short wheelbase 90.8 L / 24.0 gal, long wheelbase 106.0 L / 28.0 gal</b> — this one book covers Escalade and Escalade ESV, and wheelbase decides capacity, so tank, pump, sender and seals are by VIN and HELD. <b>Disclosed:</b> Cadillac Pressroom Arabia prints the ESV tank as 28.3 gal — the Escalade own manual 28.0 gal governs here and the pressroom figure is not scoped. Short/long and L87/LT4 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12629,13301,13666,14309,19409]);
+], [12631,13303,13668,14311,19411]);
 RPF_REGISTER("g|2065", [
 {
 partId: 'wiper-blades', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
@@ -573,4 +573,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the wiper blades on this car are covered in the wiper-blades-front and wiper-blades-rear entries - order from those entries. This general view exists so the blades are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29990,30205]);
+], [29992,30207]);

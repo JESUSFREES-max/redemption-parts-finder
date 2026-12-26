@@ -320,4 +320,4 @@ rows: [
 ],
 companion: '2024 manual p.215: if equipped, Surround Vision side cameras are <b>on the bottom of the outside mirrors</b> (front camera in grille/emblem, rear above the plate); pp.7-8: auto mirror folding/unfolding if equipped, by remote key if enabled. <b>Trap:</b> a plain mirror shell can delete a camera or folding function — order by VIN and equipment. Glass, motor and assembly numbers HELD. Grey rows.'
 }
-], [2455,2456,2457,2458,2459,2460,2461,2462,2463,10940,10941,10942,10943,10944,10945,10946,10947,10948,10949,10950,10951,10952,10953,10954,10955,10956,10957,10958,10959,10960,10961,10962]);
+], [2455,2456,2457,2458,2459,2460,2461,2462,2463,10942,10943,10944,10945,10946,10947,10948,10949,10950,10951,10952,10953,10954,10955,10956,10957,10958,10959,10960,10961,10962,10963,10964]);

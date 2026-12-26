@@ -252,7 +252,7 @@ rows: [
 ],
 companion: '<b>Verified:</b> Hyundai OE spin-on oil filter for the 2013 Elantra 1.8L — the number has superseded in sequence <b>26300-35503 → 26300-35504 → 26300-35505</b>; all three are the same can at different dates, and <b>26300-35505</b> is the current service number. The 2013 Owner\'s Manual prints no filter number (it only directs genuine Hyundai filters). Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
-], [178,192,197,382,385,388,392,400,554,557,641,2046,2264,2272,3553,3568,4194,8748,26086]);
+], [178,192,197,382,385,388,392,400,554,557,641,2046,2264,2272,3553,3568,4194,8750,26088]);
 RPF_REGISTER("g|205", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Trailblazer', y0: 2023, y1: 2024,
@@ -338,7 +338,7 @@ rows: [
 ],
 companion: 'Mazda <b>KR9P-61-J6X</b> — the number already verified FOR THE CX-90 BY NAME in this catalog (live entry: WIX application data pairs WP10915 with this OE number for the CX-90 in both engines). The 2025 book\'s part, read first-hand: Scheduled Maintenance, printed p.9-7, <b>cabin air filter — replace every 48,000 km (30,000 miles) or 24 months</b>, and the A/C pages (printed pp.9-37 to 9-38) describe the pollen and dust collecting air filter, replaced more often in dusty, heavy-traffic use. The book prints no filter number (disclosed). One element for both engines. <b>Traps, from the live entry:</b> KD45-61-J6X (CX-5) and TK48-61-J6X (CX-9) do not fit this car — no number was borrowed from another Mazda for this entry; KR9P-61-J6X is the CX-90\'s own verified number. Grey rows.'
 }
-], [878,881,15233]);
+], [878,881,15235]);
 RPF_REGISTER("g|237", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Express', engine: '6.0L V8', y0: 2019, y1: 2020,
@@ -416,7 +416,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>83 ft-lb (113 N·m)</b>, carried from this catalog\'s live 2022–2025 Pathfinder entry (identical in the 2022 and 2025 manuals there, re-tighten after 621 mi / 1,000 km) — labelled carried for 2026; the 2026 technical pages read this run do not re-print the torque, and a 2026-manual FAQ summary quoting the same 83 ft-lb is a secondary source, not the basis here. Tighten in the star sequence. Nut number/thread HELD. Grey rows.'
 }
-], [5956,6139,18347]);
+], [5958,6141,18349]);
 RPF_REGISTER("g|805", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2024, y1: 2025,
@@ -448,7 +448,7 @@ rows: [
 ],
 companion: 'The 2024 Crosstrek owner\'s manual (Engine Coolant table, p.507) specifies <b>SUBARU SUPER COOLANT</b> — capacity <b>8.4 US qt (7.9 L) for 2.0L models, 8.9 US qt (8.4 L) for 2.5L models</b>, which is why this entry carries both figures. Bottle <b>SOA868V9270</b> is the 1-gallon 50/50 Super Coolant in Subaru Service Bulletin 01-167-08R\'s Engine Coolants table. <b>Trap:</b> the GK capacities (8.0 MT / 8.2 CVT 2.0L / 8.8 qt 2.5L) do not carry over, and a claimed SOA868V9272 successor formula is retailer-only. No verified specific listing yet — grey rows.'
 }
-], [5978,5979,6924]);
+], [5980,5981,6926]);
 RPF_REGISTER("g|899", [
 {
 partId: 'engine-oil', make: 'Kia', model: 'Carnival', y0: 2022, y1: 2024,
@@ -490,7 +490,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> drain and refill <b>6.13 US qt (5.8 L)</b> of <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6</b> is carried from this catalog’s live 2023–2025 Sportage entry, sourced there from the NQ5 owner’s manual Recommended Lubricants table — the 2026 US gas book’s lubricants page was not paged directly this run, so the figure is labelled carried, not 2026-book-verified; the same 5.8 L / 0W-20 figure appears in Kia’s NQ5 webhelp lubricants table read this run. Schedule pattern (verified for the 2026 hybrid book and carried for gas): oil and filter every <b>8,000 miles or 12 months</b> normal, <b>5,000 miles or 6 months</b> severe. Never add oil additives. No verified specific listing yet — grey rows.'
 }
-], [9008,16938,16979,17021]);
+], [9010,16940,16981,17023]);
 RPF_REGISTER("g|1143", [
 {
 partId: 'wiper-blades-front', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -602,7 +602,7 @@ rows: [
 ],
 companion: 'Disclosure: the connector detail here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual p.241: type and length from the dealer; <b>release button on top</b>, pull the blade out of the arm end, slide the connector in until the button clicks — not an assumed J-hook), the arms and cowl carry over, and no 2026 page read this run prints a wiper length or a change — carried, not re-verified for 2026. No lengths are carried from the 2020-2024 GM wiper entry (42709497 / 42709499 / 42709516). Job quantity is the front <b>pair</b>. Grey rows.'
 }
-], [12369,12400,12430,12673,12699,12731,12760,12800,12892,20513,20650]);
+], [12371,12402,12432,12675,12701,12733,12762,12802,12894,20515,20652]);
 RPF_REGISTER("g|1267", [
 {
 partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -804,7 +804,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no caliper part number for any corner of the 2025 Yukon was verified in a primary source read first-hand this run, and no rotor diameter or thickness is printed here — the live 2025 front/rear brake-rotor entries record that the 2025 book prints no rotor size, and the rotor sizes in the live 2026 layer come from GMC Pressroom 2026 specifications, so they are NOT carried into this 2025 entry. <b>VERIFIED for 2025:</b> the live 2025 brake-fluid entry, from this same book, settles the bleed fluid — <b>GM approved DOT 4 brake fluid only</b> — and the genuine 2025 Owner Manual (GMNA-17942154, p.411), read first-hand this run, gives <b>wheel nut torque 140 lb ft</b>; the live 2025 rear-rotor entry records the rear calipers working with the <b>electric parking brake</b> (book pp.215, 336). Confirm by corner and VIN. <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same caliper numbers on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [13511,13718,13755,13817,13886,13921,13955,13988,14012,14057,14143,14178,17944,18808,20603,20847,20891,20930,25584,25638]);
+], [13513,13720,13757,13819,13888,13923,13957,13990,14014,14059,14145,14180,17946,18810,20605,20849,20893,20932,25586,25640]);
 RPF_REGISTER("g|1298", [
 {
 partId: 'alternator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -916,7 +916,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no alternator part number or output rating naming the 2025 Expedition was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual prints no alternator output or number, so neither is printed; output can split by option content, so never order by engine size alone. <b>VERIFIED for 2025 context:</b> the 2025 book\'s Motorcraft Parts table (p.416), read first-hand this run, prints the battery line only as <b>\'See your dealer for the most current part number\'</b> with a footnote requiring the battery management system to be configured to match a replacement battery (the live 2025 car-battery-12v entry carries that hold) — so rule out the 12-volt battery and its BMS configuration first, then confirm alternator rating and number by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same alternator on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [13703,13737,13804,14173,20832,20978,21320,22024,25566,25627,25662]);
+], [13705,13739,13806,14175,20834,20980,21322,22026,25568,25629,25664]);
 RPF_REGISTER("g|1490", [
 {
 partId: 'transfer-case-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
@@ -937,4 +937,4 @@ rows: [
 ],
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar is AWD with a single-speed transfer box, but no Land Rover primary source read this run prints its fluid specification or capacity, so none is headlined. Secondary compilations print workshop fluid codes for earlier Velars, but those are not primary evidence and are not carried here. Confirm the specification by VIN at a Land Rover retailer before any service. Grey rows are placeholders only.'
 }
-], [15691,16503]);
+], [15693,16505]);

@@ -63,7 +63,7 @@ rows: [
 ],
 companion: 'Verified — behind the glove box, no tools needed. The cabin element is shared across the KF CX-5 range, turbo included: Mazda <b>KD45-61-J6X</b> (also listed with the -9U suffix, KD45-61-J6X-9U — same filter), with FRAM CF11811 and WIX 24103 as the maker crosses, as verified in this catalog\'s CX-5 cabin entries (2017–2022 and 2023–2025 scopes) and carried here at the turbo scope. Install with the airflow arrow pointing down. A clogged element cuts HVAC airflow before it smells — replace on the maintenance schedule and sooner in dusty or smoky use. No verified specific listing in this entry — grey rows.'
 }
-], [172,247,265,2814,8334]);
+], [172,247,265,2814,8336]);
 RPF_REGISTER("g|312", [
 {
 partId: 'transmission-fluid', make: 'Buick', model: 'Enclave', y0: 2018, y1: 2024,
@@ -291,7 +291,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>CR2032</b>, carried from this catalog\'s live 2021-2025 Rogue entry (T33 Intelligent Key) — labelled carried for 2026. The mechanical key inside the fob releases the cover; a cell swap does not unpair the key. <b>Trap:</b> a CR2025 is thinner and makes intermittent contact in a CR2032 key — match the cell that comes out. Grey rows.'
 }
-], [4390,7142,7445,7566,10489,17088,17214]);
+], [4392,7144,7447,7568,10491,17090,17216]);
 RPF_REGISTER("g|930", [
 {
 partId: 'ac-refrigerant', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
@@ -373,7 +373,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the 2026 manual specification pages read first-hand this run print no refrigerant type or charge figure for this car, and no R-1234yf or R-134a claim is published from secondary charts alone. Read the underhood refrigerant label on the actual car and charge by weight from it. Pressurised system — certified technicians only. Grey rows are placeholders only.'
 }
-], [9986,10119,10209,16200,16358,16389,16442,16748]);
+], [9988,10121,10211,16202,16360,16391,16444,16750]);
 RPF_REGISTER("g|1455", [
 {
 partId: 'starter', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
@@ -405,7 +405,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no starter part number is printed for the 2026 car — no Porsche primary source read this run ties one to the 2026 Macan by name. Both gasoline engines use automatic stop-start, so the starter is a stop-start-duty unit and the 12V battery\'s state and registration (see the battery entry) are checked first in any no-crank diagnosis (carried context from the 2025 layer). Order by VIN and match the number on the unit removed. Grey rows are placeholders only.'
 }
-], [15470,15543,23120]);
+], [15472,15545,23122]);
 RPF_REGISTER("g|1464", [
 {
 partId: 'spark-plugs', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
@@ -437,7 +437,7 @@ rows: [
 ],
 companion: 'HELD for 2024, exactly as the live catalog already holds it for the LCI car: the pre-LCI plug BMW <b>12122455258</b> (NGK SILZKGR8E8S / 96206) is verified in this catalog FOR THE X7 xDrive40i BY NAME only through 2022, and the live 2019-2022 plug entry states the LCI car is a newer B58 generation whose plug no primary source names for this car. The 2024 car is that LCI car, the 2024 book prints no plug number, and no source read this run names one — so <b>12122455258 is NOT carried forward to 2024</b>. The job quantity on any hunt is a <b>set of 6</b> — a single plug is never the job. Order by VIN and match the number on a plug removed from the car. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. Grey rows are placeholders only.'
 }
-], [15482,15703,25026]);
+], [15484,15705,25028]);
 RPF_REGISTER("g|1759", [
 {
 partId: 'headlight-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
@@ -519,4 +519,4 @@ rows: [
 ],
 companion: 'Chevrolet Canada 2026 build data (GM, read first-hand this run): <b>LED headlamps with LED signature Daytime Running Lamps and IntelliBeam auto high beam are standard equipment</b> — there is no owner bulb to sell for these lamps. Assembly numbers split by side/trim and are HELD by VIN. <b>Trap:</b> a gas-Equinox lamp, or a 2024-2025 EV lamp, is not assumed to fit the 2026 car. Grey rows.'
 }
-], [22014,22068,22095,22157,22191,22282,22296,22411]);
+], [22016,22070,22097,22159,22193,22284,22298,22413]);

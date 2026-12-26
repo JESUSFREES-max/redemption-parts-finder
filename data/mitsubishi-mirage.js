@@ -423,4 +423,4 @@ rows: [
 ],
 companion: '<b>Verified first-hand in the owner\'s manual Tires and wheels table (p.11-5): wheel size 14 x 4 1/2J with the 165/65R14 tire, 15 x 5 J with the 175/55R15 tire, PCD 3.93 in (100 mm), offset (inset) 1.81 in (46 mm).</b> 2024 trim pattern (Mitsubishi/dealer published): 14-inch steel with covers on ES, 14-inch alloy on LE hatch, 15-inch alloys on Black Edition/SE/RALLIART — the table, not the trim chart, is what a replacement wheel must match. Wheel nuts torque to 65–80 ft-lb (own lug-nuts entry). No Mitsubishi wheel part number is printed in the manual, so none is stated. Grey rows are placeholders only.'
 }
-], [16609,16610,16611,16612,16613,16614,16615,16616,16617,16618,16619,16620,16621,16622,16623,16624,16625,16626,16627,16628,16629,16630,16631,16632,16633,16634,16635,16636,16637,16638,16639,16640,16641,16642,16643,16644,16645,16646,16647,16648,16649]);
+], [16611,16612,16613,16614,16615,16616,16617,16618,16619,16620,16621,16622,16623,16624,16625,16626,16627,16628,16629,16630,16631,16632,16633,16634,16635,16636,16637,16638,16639,16640,16641,16642,16643,16644,16645,16646,16647,16648,16649,16650,16651]);

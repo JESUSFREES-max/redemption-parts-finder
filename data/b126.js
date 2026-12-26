@@ -60,7 +60,7 @@ rows: [
 ],
 companion: 'PHEV only — this is the SEPARATE EV-system cooling circuit, not the engine circuit in the existing coolant entry. The PHEV book gives its capacity as <b>≈6.5 L (6.9 US qt)</b> of <b>FL-22 type</b> coolant (pre-mixed bottle 0000-77-508E-20, do NOT add water), first replacement at <b>120,000 miles / 180 months</b>, then every 60,000 miles / 60 months — note the EV circuit\'s first-change clock (180 months) is LONGER than the engine coolant\'s (120 months). High-voltage system: leave service to a qualified shop. No verified specific listing yet — grey rows.'
 }
-], [1994,1995,6085]);
+], [1994,1995,6087]);
 RPF_REGISTER("g|375", [
 {
 partId: 'brake-fluid', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
@@ -309,7 +309,7 @@ rows: [
 ],
 companion: 'Disclosure: <b>CR2032</b> is carried from this catalog live 2019-2024 XT4 key-fob entry (XT4 manuals there: separate the transmitter halves with a flat tool, remove the old battery without a metal object, new CR2032 positive side facing down on the back housing). The 2025 fob page was not independently extracted this run, so the carry is stated plainly — the 2025 car uses the same rounded smart key family, and key references for that family agree on CR2032. <b>Trap:</b> a CR2025 found inside is the wrong, thinner cell fitted by a previous owner. No reprogramming is needed after a battery change. Grey rows.'
 }
-], [3153,3162,3837,7526,7588,7604,7708,8386,8873,9002,9556,9586,9709,9993,10041,10125,11834,16207]);
+], [3153,3162,3837,7528,7590,7606,7710,8388,8875,9004,9558,9588,9711,9995,10043,10127,11836,16209]);
 RPF_REGISTER("g|531", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'ID. Buzz', motor: 'Electric', y0: 2025, y1: 2025,
@@ -373,7 +373,7 @@ rows: [
 ],
 companion: '<b>Held honestly for 2026</b> — the headline itself is held, exactly as the live prior-year layer holds it. No primary source read this run — not the BMW press release, not BMW USA\'s pages, not EPA — publishes a DOT grade or a bottle part number for the 2026 iX, and no 2026 owner\'s manual was read, so none is printed; generic \'all BMWs take DOT 4 LV\' service-guide claims are NOT printed here as this SUV\'s spec. Carried context, labelled: the live 2022–2025 iX entry records from the iX Owner\'s Manual that brake fluid is a <b>time-dependent maintenance procedure</b> under BMW\'s Condition Based Service system — after stationary periods with the vehicle battery disconnected, BMW directs owners to have a service center update the time-dependent procedures, such as checking brake fluid. Read the grade on your reservoir cap or confirm with a BMW service center before buying fluid. Grey rows are placeholders only.'
 }
-], [3343,3352,3361,23951]);
+], [3343,3352,3361,23953]);
 RPF_REGISTER("g|1014", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -395,7 +395,7 @@ rows: [
 ],
 companion: 'Manual p.567 RX350h: <b>4.5 qt. (4.3 L) with filter, 4.2 qt. (4.0 L) without</b>, reference. P.568: <b>ILSAC GF-6B, SAE 0W-16</b>; 0W-20 may be used if 0W-16 unavailable but <b>must be replaced with 0W-16 at next change</b>. P.472: low to refill-upper <b>1.6 qt. (1.5 L)</b>, reset oil maintenance in center display. TRAP: RX500h same pages is 5.6 qt 0W-20. Grey rows.'
 }
-], [11560,11585]);
+], [11562,11587]);
 RPF_REGISTER("g|1139", [
 {
 partId: 'fuel-tank', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -477,7 +477,7 @@ rows: [
 ],
 companion: 'Capacity <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) Capacities p.10-65: U.S.A./Canada/Israel <b>FWD 50.0 L (13.2 US gal), AWD 48.0 L (12.7 US gal)</b> (the Mexico FWD 51.0 L line is a different market). For 2026 every turbo and the Carbon Edition are AWD, the rest FWD (Mazda Newsroom). The tank part number itself is <b>HELD</b> — no number is printed in the book — and pump, sender and seal numbers are held with it; sedan/hatch and FWD/AWD interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12352,12384,12506,12659,12744,12881,12968,18129]);
+], [12354,12386,12508,12661,12746,12883,12970,18131]);
 RPF_REGISTER("g|1334", [
 {
 partId: 'fuel-pump', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
@@ -499,7 +499,7 @@ rows: [
 ],
 companion: 'Manual p.428 documents the <b>fuel pump shut off system</b>: when the engine stalls or an airbag inflates in a collision, the system <b>stops the supply of fuel to the engine</b>; restart by turning the switch to ACC or OFF and restarting — and if fuel has leaked on the ground the fuel system is damaged and must be repaired, do not restart. Pump module, sender and seal numbers HELD by VIN; tank is the live fuel-tank entry. Grey rows.'
 }
-], [14075,14390]);
+], [14077,14392]);
 RPF_REGISTER("g|1400", [
 {
 partId: 'coolant-reservoir', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -521,7 +521,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> No reservoir number was verified for 2026 this run. This hybrid has more than one coolant circuit (engine and power control unit, live coolant entry) — identify which reservoir is on the car before ordering, and confirm by VIN. Grey rows are placeholders only.'
 }
-], [14761,20748]);
+], [14763,20750]);
 RPF_REGISTER("g|1495", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2025, y1: 2025,
@@ -543,7 +543,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> as in the 2025 layer, the manual line for this car does NOT print a refrigerant type or charge — the <b>sticker in the engine compartment provides the type and amount</b>, and the refrigerant is flammable, so the system is serviced by qualified technicians only. No 2026 source read this run changes that. <b>Trap:</b> the live catalog\'s 2017 Q7 entry is an <b>R134a</b> car with gram charges — <b>none of that carries to 2026</b>. Read the sticker before any A/C work; this is a recover-and-charge-by-weight job, not a top-off can. Grey rows are placeholders only.'
 }
-], [15803,20387]);
+], [15805,20389]);
 RPF_REGISTER("g|1534", [
 {
 partId: 'thermostat', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2026, y1: 2026,
@@ -605,7 +605,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no thermostat number, opening temperature, housing design or integrated-module form for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed, and no conventional thermostat or housing is sold on habit for this generation. The cooling context IS verified for 2026 (own coolant entry): DEX-COOL 50/50 only, system 6.4 qt (6.1 L). Seal and gasket audit with any cooling work. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [17112,17183,17231,17417,17847,17932]);
+], [17114,17185,17233,17419,17849,17934]);
 RPF_REGISTER("g|1824", [
 {
 partId: 'turbocharger', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
@@ -627,7 +627,7 @@ rows: [
 ],
 companion: 'audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run): the one 2026 engine is <b>Turbocharged</b> (I-4 DOHC / 16V / Direct Injection / Turbocharged) — the turbo exists on every 2026 US car. <b>HELD on the number:</b> no Audi primary source read this run pins a turbocharger unit number to the 2026 car, so none is printed and no prior-generation unit is carried forward. Confirm by VIN, and plan the oil/coolant feed seals the job disturbs once the number is confirmed. Grey rows are placeholders only.'
 }
-], [22820,22884]);
+], [22822,22886]);
 RPF_REGISTER("g|1936", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -859,4 +859,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25859,26134,26343,26800,27085,27307,27516,27955,28125,28861,29350,29663,29888,30089,30309,30714,31476,31695,33853,34534,34629,35878,37355]);
+], [25861,26136,26345,26802,27087,27309,27518,27957,28127,28863,29352,29665,29890,30091,30311,30716,31478,31697,33855,34536,34631,35880,37357]);

@@ -211,7 +211,7 @@ rows: [
 ],
 companion: 'Both 2026 books agree, read first-hand: the ES 350h Owner Manual (PZ471-9AT24-EN) p.536 lists brake fluid type <b>SAE J1703 or FMVSS No.116 DOT 3, or SAE J1704 or FMVSS No.116 DOT 4</b>, and the 2026 ES 500e Owner Manual carries the same DOT 3 / DOT 4 specification — so one fluid spec covers the hybrid and both BEVs. The hybrid book also sets brake pedal clearance at <b>63 mm minimum</b> and pedal free play at <b>1.0-6.0 mm</b> (p.536). Bottle number HELD. Grey rows.'
 }
-], [3782,14872,14971,18985,21725]);
+], [3782,14874,14973,18987,21727]);
 RPF_REGISTER("g|878", [
 {
 partId: 'oil-filter', make: 'Toyota', model: 'Camry', engine: '3.5L V6', y0: 2018, y1: 2024,
@@ -233,7 +233,7 @@ rows: [
 ],
 companion: 'Cartridge element in a reusable housing — not a spin-on. Verification: ECOGARD\'s own filter catalog cross for this element family lists <b>Lexus RC300 2.0L 2018-2025 and RC350 3.5L 2018-2025 by name</b>, read this run, and the element (service number for 04152-31090 / 04152-31110) is the same cartridge this catalog already verifies across the 2GR-FKS cars. The 2025 book prints no filter number and confirms only the oil service itself. The RC F takes a different element — see its held entry; do not use this cartridge in the V8 car. Fit new housing O-rings with every element. Grey rows.'
 }
-], [8249,15997]);
+], [8251,15999]);
 RPF_REGISTER("g|979", [
 {
 partId: 'hybrid-battery-pack', make: 'Tesla', model: 'Cybertruck', motor: 'Electric', y0: 2024, y1: 2025,
@@ -255,7 +255,7 @@ rows: [
 ],
 companion: 'Held honestly: no Tesla primary source read this run prints the 2025 Model Y pack\'s part number, capacity in kWh, or nominal voltage — secondary teardown and review figures for kWh/chemistry were seen and deliberately NOT used, and no Model 3 or Cybertruck pack figure is imported across models. <b>Verified context:</b> the pack is the liquid-cooled lithium-ion high-voltage battery whose motors and charge times are EPA-verified in the engine-specs and battery-charger entries (EPA 2025: 221 kW ACPM RWD, 91 + 183 kW ACPM AWD, 12 hrs at 240V), and the 2025 Owner\'s Manual states the <b>high voltage system has no user-serviceable parts — do not disassemble, remove or replace high voltage components, cables or connectors</b>. Pack service is Tesla-service work, never a parts-counter swap. Grey rows.'
 }
-], [11091,25497]);
+], [11093,25499]);
 RPF_REGISTER("g|1075", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'Ridgeline', y0: 2025, y1: 2025,
@@ -347,7 +347,7 @@ rows: [
 ],
 companion: '<b>Held on number and gap:</b> no plug number, gap or material was read in a 2026 primary source this run, so none is printed. What IS verified for 2026: the genuine 2026 manual\'s Maintenance Plan (p.308) carries a <b>separate Replace the spark plugs line for the 5.7L HEMI V8</b>, with the footnote that <b>the spark plug change interval is mileage based only, yearly intervals do not apply</b> — the chart columns in the text read were not clean enough to headline an exact mileage, so none is invented. The returning HEMI is a 16-plug engine in its 2019-2024 form in this catalog, but the 2026 book does not print a plug count, so no count is headlined for 2026. Older-engine plug numbers are NOT borrowed. Counterfeit floor applies on any later hunt — plugs are a counterfeit-risk part. Grey rows are placeholders only.'
 }
-], [12011,12112,12113,12114,12291,19070,19071,19072,19073]);
+], [12013,12114,12115,12116,12293,19072,19073,19074,19075]);
 RPF_REGISTER("g|1138", [
 {
 partId: 'fuel-filler-cap', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -499,7 +499,7 @@ rows: [
 ],
 companion: '2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.231: <b>the capless refueling system does not have a fuel cap</b> — fully insert and latch the fill nozzle, then begin fueling; wait five seconds after finishing before removing the nozzle, and do not overfill by more than three clicks. The <b>capless funnel adapter is stored in the rear cargo area under the load floor</b> and must be used to fill from a portable container. There is no cap to buy for this car — a listing selling a screw-on fuel cap for a 2026 Blazer is wrong. Funnel / system part numbers HELD by VIN. Grey rows.'
 }
-], [12351,12383,12415,12557,12628,12658,12681,12714,12743,12880,17914,20308,20491,20625,22818]);
+], [12353,12385,12417,12559,12630,12660,12683,12716,12745,12882,17916,20310,20493,20627,22820]);
 RPF_REGISTER("g|1204", [
 {
 partId: 'front-brake-rotors', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -642,7 +642,7 @@ rows: [
 ],
 companion: 'Held entry — <b>no number printed</b>: the 2026 Escalade sources read print four-wheel disc brakes with Duralife rotors (Cadillac Pressroom) but <b>no Escalade rotor diameter or thickness</b> — the Tahoe Pressroom 343 mm figure belongs to the Chevrolet and is NOT borrowed here (twin trap). Properly torqued wheel nuts help prevent pulsation — <b>140 lb-ft (190 Nm)</b>, even sequence (p.399). Numbers HELD by VIN. Grey rows.'
 }
-], [12975,13180,13243,13309,13378,14313,14338,14383,14474,14554,14583,18148,18436,19420]);
+], [12977,13182,13245,13311,13380,14315,14340,14385,14476,14556,14585,18150,18438,19422]);
 RPF_REGISTER("g|1255", [
 {
 partId: 'muffler', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
@@ -814,7 +814,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no muffler part number naming the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. Confirm by VIN, trim and wheelbase — rear fascia and tip treatment differ by trim even where the muffler may not, and the long-wheelbase Yukon XL is a different model entry in this catalog. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Engine Exhaust, p.205), read first-hand this run, treats a strange or different exhaust smell or sound and a leaking, corroded or damaged exhaust system as carbon-monoxide entry risks requiring immediate repair — the inspection standard a muffler call on this truck is made against. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same muffler number on this same basis, with the same VIN/trim/wheelbase caution; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [13441,13573,13693,13771,13849,13950,14008,14049,14157,14189,20597,20755,20845,20888,20927,21939,25647]);
+], [13443,13575,13695,13773,13851,13952,14010,14051,14159,14191,20599,20757,20847,20890,20929,21941,25649]);
 RPF_REGISTER("g|1262", [
 {
 partId: 'differential-fluid', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -846,7 +846,7 @@ rows: [
 ],
 companion: '2026 Nissan Pathfinder Owner\'s Manual OM26EA 0R53U0 (Edit: 09/16/2025, 716 pp.; ©2025 Nissan North America; official book read via disclosed mirror at manuals.ca — Nissan USA manuals selector is dynamic, mirror identity confirmed by the OM26EA 0R53U0 footer on every page read) p.660 gives the coupling its <b>own fluid: Genuine NISSAN LSC Coupling Transmission Fluid 12-301 or equivalent</b> — not the rear differential\'s Hypoid Super semi-synthetic GL-5 75W-90, not the transfer case\'s Hypoid Super-S GL-5 synthetic 75W-90, and not Matic R ATF, all specified separately on the same page. Three 4WD gear fluids plus ATF makes four driveline bottles on this car; do not conflate them. No capacity printed. 4WD only. Grey rows.'
 }
-], [13505,17210,21926]);
+], [13507,17212,21928]);
 RPF_REGISTER("g|1289", [
 {
 partId: 'fuses-relays', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -908,7 +908,7 @@ rows: [
 ],
 companion: '<b>Held honestly, by design:</b> no fuse rating table is printed here — the same position as this catalog\'s live Civic entries, carried for 2026. Fuse positions and ratings are read from the labels on YOUR car\'s fuse box covers; a rating copied from a chart for a different trim can leave a circuit unprotected or a system dead. Replace a blown fuse only with the same rating, and a fuse that blows twice is a fault to diagnose, not a fuse to uprate. Grey rows are placeholders only.'
 }
-], [13642,13656,14629,14834,17820,17989]);
+], [13644,13658,14631,14836,17822,17991]);
 RPF_REGISTER("g|1449", [
 {
 partId: 'lug-nuts', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
@@ -930,7 +930,7 @@ rows: [
 ],
 companion: 'Wheel tightening torque <b>160 Nm (118 ft-lbf)</b> — the figure Porsche\'s Cayenne handbook data carries (\'Tightening torque of the wheel bolts and wheel nuts 118 ftlb. (160 Nm)\'), as read this run in the Cayenne manual text. The Cayenne uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Disclosure: the figure was read this run in Cayenne handbook text for the model line, not in a page-read 2025 manual (see batch header) — if your car\'s manual prints a different figure, the manual wins. The bolt\'s own Porsche part number is held. Grey rows.'
 }
-], [15459,15531]);
+], [15461,15533]);
 RPF_REGISTER("g|1457", [
 // Batch 824: BMW X7 2025 — built 2026-12-12.
 {
@@ -976,7 +976,7 @@ rows: [
 ],
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 375 hp, 398 lb-ft, 8-speed automatic, all-wheel drive, 6 cylinders, 2,998 cm3 displacement, tank capacity 83 L</b>; length 5,172 mm, wheelbase 3,105 mm. bmwusa.com All BMW Models page, read first-hand this run lists the <b>2026 X7 xDrive40i, 3.0-liter BMW TwinPower Turbo inline 6-cylinder, xDrive, starting MSRP $87,500</b> — the 2026 car and this powertrain are confirmed by BMW itself. Same output tune as the 2025 LCI car in this catalog, but these figures were read on BMW pages this run, not carried. Grey rows, reference entry.'
 }
-], [15472,15694,16569,22885]);
+], [15474,15696,16571,22887]);
 RPF_REGISTER("g|2014", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1129,7 +1129,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. on these GAS engines the ignition drivers live in the coils/PCM rather than a separate service module form; a no-spark diagnosis proves coils, powers and grounds before any module is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26661,26835,27104,27385,27602,27821,28000,28163,28368,29379,30749,30945,31136,34215,34663]);
+], [26663,26837,27106,27387,27604,27823,28002,28165,28370,29381,30751,30947,31138,34217,34665]);
 RPF_REGISTER("g|2037", [
 {
 partId: 'spark-plug-wires', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
@@ -1171,7 +1171,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. wire sets are GAS only and split by engine (6.0L vs 8.1L coil placement differs); the short coil-near-plug leads are renewed as a set when heat-brittled. DIESEL trucks have no plug wires. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28161,34213,34350,34661]);
+], [28163,34215,34352,34663]);
 RPF_REGISTER("g|2167", [
 {
 partId: 'hpfp-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -1193,4 +1193,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34195,36255]);
+], [34197,36257]);

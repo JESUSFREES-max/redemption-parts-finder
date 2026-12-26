@@ -114,7 +114,7 @@ rows: [
 ],
 companion: 'Panel filter in the airbox. <b>28113-F2000</b> is carried from this catalog\'s existing verified Soul air-filter entry and corroborated this pass by WIX application data (WA10420) naming the 2020–2025 Soul 2.0L with OE number 28113F2000; the owner manuals do not print an air-filter number, so none is sourced from them. <b>Traps:</b> 28113-Q5000 is the Seltos\'s headline number for the same physical element — it fits, but F2000 is the Soul\'s own verified number; 28113-L1000 (Sonata/K5) and the 2014–2019 Soul\'s filter (28113-B2000 family) do NOT fit this car. Seat the panel fully and latch the airbox before starting. No verified specific listing yet — grey rows.'
 }
-], [389,393,555,642,8061,8758]);
+], [389,393,555,642,8063,8760]);
 RPF_REGISTER("g|264", [
 // Batch 122 (BMW X7 G07 xDrive40i standard four 2019-2022; Mercedes-Benz S-Class W222 facelift 2018-2020 — S450 M276 + S560 M176 engine-scoped oil/plugs, S450 air, chassis-wide cabin; S560 air HELD, no primary source names its OE number; every number verified for the X7 / S-Class BY NAME in maker catalog + dealer-catalog-grade data (research batch122-research-x7.md / batch122-research-sclass.md); NO verified Amazon ASIN and NO verified eBay item for any part in this batch — every row honestly grey under the verified-listing-only rule, logged in demand-gaps.md) merged 2026-12-04, DEPLOY PENDING.
 // Batch 170 (BMW X7 xDrive40i G07 SUPERSEDE of Batch 122's four X7 entries — same partIds replaced in place, cabin extended to 2024, LCI air + coolant + brake fluid added; research batch170-research-x7.md: the X7's LCI came MY2023, a year BEFORE the X5/X6, so pre-LCI scopes end 2022 and the held window is 2023-2024; oil gains the live MANN Amazon row B07FBVHG3Z reused from the X5/X6 entries; every other row grey nolisting) built 2026-12-06.
@@ -226,7 +226,7 @@ rows: [
 ],
 companion: 'PHEV companion to the existing xDrive40i oil-filter entry (same engine, different car): the 45e\'s combustion engine is the same <b>B58</b>, and the cartridge is the same <b>11428583898</b> (MANN HU 6022 z cross, also carried as 11427826799). <b>Disclosure:</b> a G05 specialist guide warns not to assume 40i filter fitment carries to hybrids without confirmation — the B58 cross data for 11428583898 / HU 6022 z is engine-based, and the 45e is a B58 car, but <b>confirm by VIN before ordering</b>, especially on a late 2023 car. No verified specific listing yet — grey rows.'
 }
-], [1268,1492,1543,1563,1569,1597,1604,5386]);
+], [1268,1492,1543,1563,1569,1597,1604,5388]);
 RPF_REGISTER("g|467", [
 {
 partId: 'engine-oil', make: 'Land Rover', model: 'Range Rover', engine: '3.0L Ingenium I6', y0: 2022, y1: 2025,
@@ -430,7 +430,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.349 prints <b>full synthetic dexos1, SAE 5W-30 for the 2.7L L4</b> (SAE 0W-30 may be used below -29 C / -20 F), and its Capacities table (p.436) prints <b>6.0 qt (5.7 L) with filter</b>. <b>Not the V8s\' 0W-20.</b> Oil-life system: change within 600 mi of the message and at least yearly; no additives or flushes (p.349). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
-], [12055,12201,12377,12586,12649,12678,12871,18203,22808,24983]);
+], [12057,12203,12379,12588,12651,12680,12873,18205,22810,24985]);
 RPF_REGISTER("g|1401", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -513,7 +513,7 @@ rows: [
 ],
 companion: 'A dealer-published 2026 Pacifica Plug-in Hybrid specification summary read first-hand this run (Johnsons of Kingfisher, summarizing the 2026 hybrid book) gives the pack as <b>16 kWh, 96-cell lithium-ion, 360 V nominal</b>, and the 2026 owner\'s manual read this run (p.311) verifies the pack has its own OAT coolant loop (4.5 qt, p.314). Pack, module and service numbers are NOT printed in any source read — HELD. High-voltage work is certified-technician territory. <b>Context:</b> the plug-in hybrid was discontinued during the 2026 model year (multiple 2026 buyer guides read this run) — the 2026 vans built are real, but availability/support planning belongs in the conversation before any pack money moves. Grey rows.'
 }
-], [14772,14820,17333,17459,17541,17592,22019,22170]);
+], [14774,14822,17335,17461,17543,17594,22021,22172]);
 RPF_REGISTER("g|1575", [
 {
 partId: 'oil-filter', make: 'Jeep', model: 'Grand Cherokee', engine: '3.6L', y0: 2026, y1: 2026,
@@ -535,7 +535,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> cartridge element <b>68191349AC</b>, carried from this catalog\'s live 2019–2024 JL 3.6L entries — labelled carried for 2026, confirm by VIN. Note the live 2025 Wrangler entry HELD this number for that year; the number itself is the verified JL Pentastar cartridge from the earlier entries, and the engine is unchanged. <b>Trap:</b> the 2.0L takes a spin-on, not this cartridge. Changed with the oil (5 qt 0W-20, own entry). Grey rows.'
 }
-], [18049,18093]);
+], [18051,18095]);
 RPF_REGISTER("g|1630", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
@@ -557,7 +557,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel (p.267) recommends <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater</b>, TOP TIER Approved Gasoline highly recommended (ACDelco Fuel System Cleaner at every oil change or 7,500 miles where TOP TIER is unavailable). <b>Only a truck with a yellow sticker on the fuel door may use E85/FlexFuel</b> (p.268); all other trucks are capped at 15 percent ethanol, and E85 is unsuitable below -18 degrees C. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [19608,19776]);
+], [19610,19778]);
 RPF_REGISTER("g|1822", [
 {
 partId: 'tpms-sensor', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
@@ -579,7 +579,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no 2026 sensor number is printed — held at the 2025 scope in this catalog as well, where the system is a direct Tire Pressure Monitor. Confirm the sensor by VIN before selling one, and reset / relearn the system after a sensor or rotation service per the car\'s manual. A persistent warning with correct placard pressures is a system diagnosis first. Grey rows are placeholders only.'
 }
-], [22798,22913]);
+], [22800,22915]);
 RPF_REGISTER("g|1870", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
@@ -611,7 +611,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; this is a V6, and a single plug is never the job). The earlier-year pairing is named here only as do-not-carry context: <b>18852-09070 (NGK stock 97976, dealer-only)</b> is verified in this catalog for the G70 3.3T at 2019-2022 ONLY — the live entry itself holds 2023-2024, so it is not asserted for 2026 either. The live entry also records the Genesis schedule interval of <b>42,000 miles</b> for the turbo cars, carried here as schedule context, not 2026 verification. <b>Warnings:</b> do not substitute the 2.0T or 2.5T plugs. Order by VIN and match the number on a plug removed from the car; buy genuine — counterfeit risk is judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
-], [23402,24324,24333]);
+], [23404,24326,24335]);
 RPF_REGISTER("g|1951", [
 {
 partId: 'diverter-valve', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -723,4 +723,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25999,28474,28883,30256,30489,30669,30869,31423,31644,36447,36735]);
+], [26001,28476,28885,30258,30491,30671,30871,31425,31646,36449,36737]);

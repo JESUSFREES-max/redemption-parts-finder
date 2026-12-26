@@ -201,7 +201,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — the part number is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2023–2025 Nissan Ariya entry records that Nissan USA\'s own maintenance page for the 2023 Ariya puts the in-cabin microfilter at \'<b>Replace every 15,000 miles or 12 months</b>\'. There is NO engine air filter on this car (no combustion engine). <b>Held:</b> the filter\'s Nissan part number — no Nissan parts-catalog source behind the live layer publishes it for the Ariya, so no number is printed rather than borrowing one from another Nissan\'s glovebox filter. <b>Trap:</b> Nissan has used the \'in-cabin microfilter\' name across the whole lineup for decades — a listing using that name for a Rogue or Altima says nothing about Ariya fitment. Grey rows are placeholders only.'
 }
-], [3140,3149,3536,3545,19507,24074]);
+], [3140,3149,3536,3545,19509,24076]);
 RPF_REGISTER("g|852", [
 {
 partId: 'license-plate-bulb', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
@@ -223,7 +223,7 @@ rows: [
 ],
 companion: 'Owner manual bulb chart, read first-hand this run: <b>license plate lights are W5W, 5 W, clear wedge-base bulbs</b> — the same W5W the chart lists for parking and front side-marker lights. Two bulbs light the plate. Grey rows.'
 }
-], [6942,25443]);
+], [6944,25445]);
 RPF_REGISTER("g|1079", [
 {
 partId: 'oil-filter', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
@@ -335,7 +335,7 @@ rows: [
 ],
 companion: '10-speed SelectShift verified for both gasoline engines, RWD and AWD, but no 2026 Motorcraft transmission-filter line was read first-hand this run and serviceability for this year is unestablished. The live 2020-2024 filter number is pointed at, not stretched. HELD by VIN. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
-], [12028,12029,12030,12319,12320,12321,12325,22688,22689,22690,22695]);
+], [12030,12031,12032,12321,12322,12323,12327,22690,22691,22692,22697]);
 RPF_REGISTER("g|1115", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -377,7 +377,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>SAE 0W-20 viscosity grade</b> and <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b> (Engine Oil pp.219-221; Recommended Fluids p.285), changed on the Oil Life System and <b>at least once a year</b>. <b>The trap, Capacities p.288: with filter, FWD is 4.2 qt (4.0 L) and AWD is 5.3 qt (5.0 L)</b> — same engine code, over a quart apart, so verify drivetrain before filling and never copy one figure to the other. Do not add anything to the oil. <b>Generation trap:</b> the 5W-30 answers in the 2018-2024 Terrain entries belong to the previous car — this generation takes 0W-20. The oil FILTER is its own entry (number held). Grey rows.'
 }
-], [12229,12740,17907,20445]);
+], [12231,12742,17909,20447]);
 RPF_REGISTER("g|1301", [
 {
 partId: 'fuel-filter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -579,7 +579,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record, plainly: the <b>fuel filter is considered maintenance free</b>, with periodic inspection by fuel quality and immediate replacement for flow restriction, surging, loss of power or hard starting; the <b>fuel tank air filter is a separate scheduled item — never merge the two into one filter sale</b> — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book maintenance page was read first-hand this run</b>. <b>Wide-range note:</b> a wide-range 2023-2024 fuel-filter entry already exists in this catalog (number held; no inline service filter is listed in the owner manual\'s maintenance material, and a fuel-delivery complaint starts with pressure/volume testing and in-tank pump diagnosis, not a filter swap) — consistent with this entry. <b>Held honestly:</b> filter location/integration and part number stay HELD. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13707,13743,13774,13810,13911,13945,13979,14004,14044,14074,14190,14349,14443,14484,14518,14564,14594,21007,21922,25572]);
+], [13709,13745,13776,13812,13913,13947,13981,14006,14046,14076,14192,14351,14445,14486,14520,14566,14596,21009,21924,25574]);
 RPF_REGISTER("g|1343", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Nissan', model: 'Altima', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -642,7 +642,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mopar catalog line pinning an EPB actuator number to the 2026 Pacifica was verified this run. What matters at purchase time: the rear calipers are serviced with the parking-brake actuator, and the pistons are never forced back without the EPB service procedure from Chrysler service information. Actuator, caliper and switch numbers HELD by VIN. Grey rows are placeholders only.'
 }
-], [14144,22005,22057,22106,22141,22182]);
+], [14146,22007,22059,22108,22143,22184]);
 RPF_REGISTER("g|1374", [
 // Batch 797: Nissan Versa 2025 — built 2026-12-11.
 {
@@ -665,7 +665,7 @@ rows: [
 ],
 companion: 'There is no rear pad set on this car: the Mirage\'s service brakes are <b>front disc / rear drum</b> — the owner\'s manual\'s maintenance coverage names disc brake pads for the front only, and the rear service part is the shoe set (own entry). Any listing selling rear brake pads for a 2024 Mirage or Mirage G4 is wrong for the car. Grey rows.'
 }
-], [14508,16625]);
+], [14510,16627]);
 RPF_REGISTER("g|1462", [
 {
 partId: 'engine-air-filter', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
@@ -687,7 +687,7 @@ rows: [
 ],
 companion: 'TWO different elements, one per bank — <b>13718091495 (cyl 1-4)</b> and <b>13718091496 (cyl 5-8)</b>; order both. Disclosure: the numbers stand on this catalog\'s earlier X6-BY-NAME verification (live X6 M60i 2024-2025 engine-air-filter entry: ETK-derived catalog data, G06N M60iX rows — that live entry already scopes 2025 under the separate \'X6 M60i\' picker model); the 2025 book prints no element numbers and no maker cross was verified for the pair, so none is printed. <b>Traps:</b> the B58 car\'s single element does NOT fit, the N63 pair 13718613250/251 does not carry over, and 13719845089/090 seen in some listings are intake silencers, not filter elements. Grey rows.'
 }
-], [15480,15701]);
+], [15482,15703]);
 RPF_REGISTER("g|1530", [
 {
 partId: 'ignition-coils', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -709,7 +709,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b> in the 2026 owner\'s manual (Engine Specifications, p.290): the matching spark plug gap is <b>0.60-0.70 mm (0.024-0.028 in), preset by the manufacturer — re-gapping is not recommended</b> (the plugs themselves already cover 2026 in this catalog and are not repeated here). Coils are a set of 4, the quantity the job needs. <b>Held honestly:</b> no coil number or design detail for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 entry — so none is printed. <b>Carried from the live 2025 entry:</b> plugs are a 60,000 mi schedule item and coil boots are inspected with them — carried for 2026. Grey rows are placeholders only.'
 }
-], [17001,17924]);
+], [17003,17926]);
 RPF_REGISTER("g|1531", [
 {
 partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Plug-In Hybrid', y0: 2026, y1: 2026,
@@ -731,7 +731,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026:</b> the plug-in car is uprated to <b>268 hp combined</b> with a larger traction motor than the 2025 car’s (Kia 2026 Sportage PHEV data; 271 lb-ft, 6-speed automatic, AWD only, trims X-Line and X-Line Prestige). Electric range is printed <b>34 miles</b> in 2026 Kia data (some pages print 33 — disclosed, 34 headlined). Battery energy is printed 13.8 kWh in Kia specification data (see the battery entry). <b>Trap:</b> 261 hp is the 2023–2025 PHEV figure — do not carry it into a 2026 car. Grey rows.'
 }
-], [17002,17033]);
+], [17004,17035]);
 RPF_REGISTER("g|1600", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
@@ -753,7 +753,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>6.2L V8 standard on AT4 Ultimate, Denali and Denali Ultimate, optional on AT4</b> at <b>420 hp / 460 lb-ft, bore x stroke 4.06 x 3.62 in (103.25 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b>. The 2026 owner\'s manual names this engine <b>L87, VIN code L</b>. Grey rows are placeholders only.'
 }
-], [19134,21243]);
+], [19136,21245]);
 RPF_REGISTER("g|1657", [
 {
 partId: 'fuel', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -775,7 +775,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Fuel Quality (printed pp.210-213) and Diesel Exhaust Fluid Capacity and Specification (p.228): <b>GASOLINE — regular unleaded, minimum pump octane 87; premium 91 or higher recommended for best performance and towing; do NOT use diesel, kerosene/paraffin fuels, methanol, metallic additives, leaded fuel, or fuel over 15 percent ethanol (E15) or E85.</b> <b>2026 CHANGE FLAG: the 2024 book\'s 6.8L flex-fuel E85 provision does NOT appear in the 2026 book — its single gasoline section lists E85 in the do-not-use list for gasoline trucks, so no E85 claim is made at 2026 scope; the fuel cap and filler identifiers on the individual truck govern.</b> <b>DIESEL — ultra-low sulfur 1-D or 2-D, 15 ppm sulfur maximum, up to 20 percent biodiesel (B20) meeting ASTM D975 or ASTM D7467; never blend used oil or gasoline into diesel.</b> <b>DEF (diesel only): Motorcraft Diesel Exhaust Fluid PM-27-GAL/PM-27-JUG to WSS-M99C130-A; complete-vehicle tank 7.5 gal (28.4 L)</b> (incomplete vehicle 7.2 gal). Gas trucks have no DEF system. Grey rows.'
 }
-], [19690,19732]);
+], [19692,19734]);
 RPF_REGISTER("g|2072", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -837,7 +837,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> this truck has no hybrid inverter cooling circuit, so there are no inverter coolant hoses to buy. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31112,31249,31460,34142,34306,34616]);
+], [31114,31251,31462,34144,34308,34618]);
 RPF_REGISTER("g|2080", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -879,4 +879,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> no manual transmission was offered on the US-market 2023-2025 CR-V - CVT / eCVT only, so there is no clutch kit on this car. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31140,36272,36558,36834]);
+], [31142,36274,36560,36836]);

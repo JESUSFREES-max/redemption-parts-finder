@@ -244,4 +244,4 @@ rows: [
 ],
 companion: 'Verified by a GM source naming this car: <b>GM Bulletin 15-06-03-002J</b> (and the matching GM TechLink battery table) lists the <b>Camaro, all engines (L4, V6 & V8), 2016–2018</b> at <b>OEM GM 23423787, 700 CCA, with the ACDelco replacement 48AGM (service GM 88864541, 760 CCA) — an AGM battery, BCI Group 48 (H6)</b>. The battery lives in the trunk; it must be an AGM and vented as the original. <b>Scope note:</b> the entry is held to the bulletin\'s years — ACDelco application lists continue the 48AGM onto later Camaros, but that later-year coverage was seen only in retailer application data this pass, so it is flagged here, not printed as verified scope. No verified specific listing yet — grey rows.'
 }
-], [5126,5127,5128,5129,5130,5131,5132,5133,5134,5135,5136,5137,5138,5139,5140,5141,5142,5143,5144,5145,5146,5147,5148,5149]);
+], [5128,5129,5130,5131,5132,5133,5134,5135,5136,5137,5138,5139,5140,5141,5142,5143,5144,5145,5146,5147,5148,5149,5150,5151]);

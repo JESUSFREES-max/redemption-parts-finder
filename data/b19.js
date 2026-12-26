@@ -172,7 +172,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2018 owner manual\'s wheel / flat-tire section prints <b>Wheel nut torque: 80 lbf·ft (108 N·m, 11 kgf·m)</b> for this car, and warns not to over-tighten the nuts by applying extra torque with your foot or a pipe. Tighten evenly in sequence with a torque wrench after any wheel refit. The wheel nut\'s own Honda part number is not published in the owner manual, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
 }
-], [3530,7341]);
+], [3530,7343]);
 RPF_REGISTER("g|604", [
 {
 partId: 'front-brake-rotors', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2023,
@@ -271,7 +271,7 @@ rows: [
 ],
 companion: '2025 Owner\'s Manual, printed pp.368-369, read first-hand this run (mirror — see batch header): for topping up, <b>the following oil specifications apply — Gasoline engine: BMW Longlife-01 FE, BMW Longlife-22 FE++</b>; if no oil suitable for continuous use is available, up to 1 US quart of API SL / SM / SN oil may be added, and <b>the suitable viscosity grade is indicated on a sign in the engine compartment</b> — the 2025 book prints NO viscosity list and NO oil capacity, so both stay off this headline: fill and top up by the electronic oil-level measurement (pp.366-368), never to a printed litre figure. No oil additives (p.368). The 750e\'s gasoline engine is the B58 six, and the book prints ONE gasoline top-up list for the whole book — no separate PHEV oil specification and no capacity for any car, so neither is published here. <b>Service note:</b> a plug-in hybrid\'s engine can run far fewer miles than the odometer shows — service follows the car\'s Condition Based Service display and the calendar, not engine hours guessed from mileage. Grey rows.'
 }
-], [15475,15696,16572,16573]);
+], [15477,15698,16574,16575]);
 RPF_REGISTER("g|1621", [
 {
 partId: 'ac-refrigerant', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
@@ -293,7 +293,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Air Conditioner Maintenance chapter carries a <b>\'Refrigerant Recovery And Recycling — R-134a\'</b> section (pp.301-302) and requires <b>only manufacturer-approved PAG compressor oil and refrigerants</b>, with no chemical flushes. <b>Change flagged honestly:</b> this catalog\'s live 2025 Ram 3500 entry prints R-1234yf from the 2025 book — the 2026 book prints R-134a, so 2026 scope follows the 2026 book and the <b>underhood label on the actual truck governs before any charge</b>. <b>Twin trap:</b> the Ram 1500 runs R-1234yf — never charge on analogy either way. No charge weight is printed in the pages read. Grey rows.'
 }
-], [19543,19586]);
+], [19545,19588]);
 RPF_REGISTER("g|1640", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
@@ -315,7 +315,7 @@ rows: [
 ],
 companion: 'Service fact <b>verified for 2026, number held</b>: the genuine 2026 manual\'s schedule (p.366) reads <b>Replace Air Conditioning Desiccant every seven years</b> to help the longevity and efficient operation of the system, and calls the service complex (dealer). The 2026 books print no desiccant part number, so none is headlined. Plan it with proper refrigerant recovery — never vent refrigerant. Grey rows are placeholders only.'
 }
-], [19625,19793]);
+], [19627,19795]);
 RPF_REGISTER("g|1670", [
 {
 partId: 'washer-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -347,7 +347,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Cleaning Products materials table (printed p.493) lists <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant ZC-32-B2, specification WSS-M14P19-A</b>. Fill as required — no reservoir capacity is printed in the sources read. Grey rows.'
 }
-], [19709,19751,19919]);
+], [19711,19753,19921]);
 RPF_REGISTER("g|1710", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
@@ -369,7 +369,7 @@ rows: [
 ],
 companion: 'Torque <b>verified for 2026</b>: the 2026 manual\'s Capacities (p.296) print <b>Wheel Nut Torque 140 Nm / 100 lb ft</b> — road wheels and spare alike, tightened evenly in sequence (uneven torque is a brake-pulsation cause). The book prints no nut part number, thread or seat, so none is headlined — confirm by VIN and the fitted wheel before ordering a set. Grey rows.'
 }
-], [20556,20641]);
+], [20558,20643]);
 RPF_REGISTER("g|1912", [
 {
 partId: 'front-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
@@ -391,7 +391,7 @@ rows: [
 ],
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a front pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its front pad number the same way and records the 2025 book’s brake limits — <b>pad wear limit 0.04 in (1 mm)</b>, pedal free play 1-6 mm — which are vehicle-level figures for the 2025 car. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records front pad kit 04465-02530 on Toyota’s FMPC joint AXUH/GSU row (hybrid and gas shared front brakes in that layer, with shim kit 04945-02311 and fit kit 04947-0E010); whether that number carries to 2025 is <b>NEEDS CONFIRMATION by VIN</b> — it is not printed here as the 2025 number. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
-], [25211,25249]);
+], [25213,25251]);
 RPF_REGISTER("g|2051", [
 {
 partId: 'half-shaft-drive-axle', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
@@ -423,7 +423,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive axles on this car are covered in the cv-axle entry - order from that entry. This general view exists so the axles are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29702,29942,30150]);
+], [29704,29944,30152]);
 RPF_REGISTER("g|2152", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2006, y1: 2006,
@@ -445,4 +445,4 @@ rows: [
 ],
 companion: 'ACDelco 9G, quantity 8 - GM/ACDelco Duramax Maintenance Parts Guide: LBZ + LLY 2006-2007 = 9G (guide annotates GM Dealer Item only). Scoped here to 2006, the last GMT800 year in this build; the guide row also covers 2007. DIESEL only. Grey rows - live rows owed.'
 }
-], [33923,33927]);
+], [33925,33929]);

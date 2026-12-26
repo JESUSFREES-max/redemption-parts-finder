@@ -203,7 +203,7 @@ url: 'https://www.amazon.com/dp/B0DY8RVBT9?tag=redemptionm06-20' },
 ],
 companion: '<b>Carried, stated plainly:</b> Toyota <b>17801-F0020</b>, carried from this catalog\'s live 2022-2025 Corolla Cross entry, where Toyota\'s own air-filter chart names it as the GAS element (M20A-FKS, 2022–) — no 2026 filter chart was read this run, so the number is labelled carried for 2026, confirm by VIN. <b>Warning — do not copy the RAV4 pattern:</b> on this car F0020 is the GAS filter; the Hybrid takes 17801-F2060 / 17801-24040, which do NOT fit the gas car. Grey rows.'
 }
-], [75,465,594,614,626,1422,1532,1847,1890,1891,4631,8004,15273,17332,18011,18574]);
+], [75,465,594,614,626,1422,1532,1847,1890,1891,4633,8006,15275,17334,18013,18576]);
 RPF_REGISTER("g|82", [
 {
 partId: 'spark-plugs', make: 'Kia', model: 'Sportage', engine: '2.0L Turbo', y0: 2017, y1: 2018,
@@ -274,7 +274,7 @@ rows: [
 ],
 companion: 'The M256 inline-six takes <b>A2561840000</b> — already verified in this catalog for the GLS 450 and the GLE 53 AMG on this same engine (MANN cross HU 6028 z; MAHLE OX 1301D). <b>Facelift split (both designs):</b> 2024+ facelift M256 cars may take <b>A2541840600</b> instead — the same split documented for the 2024 GLE 53 / GLS 450 — so on a 2024–2025 car <b>verify by VIN or the number on the old element</b> before ordering; no maker cross is printed for the 254 element. <b>Trap:</b> the GLE 350\'s A2701800109 does not fit. No verified specific listing yet — grey rows.'
 }
-], [1377,1618,5367,5427]);
+], [1377,1618,5369,5429]);
 RPF_REGISTER("g|358", [
 {
 partId: 'transmission-fluid', make: 'Volvo', model: 'S60', y0: 2019, y1: 2024,
@@ -340,7 +340,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2024 Crosstrek owner\'s manual Tires table (p.507): <b>wheel nut tightening torque 89 lbf·ft (120 N·m, 12 kgf·m)</b>, and have it checked with a torque wrench as soon as possible after hand-tightening. <b>GENERATION NOTE, secondary-source disclosed:</b> wheel-fitment data reports the GU switched bolt pattern to <b>5×114.3</b> (GK was 5×100) while keeping M12×1.25 nuts — GK wheels do not bolt onto a GU car; verify against your car before ordering wheels or nuts. No verified specific listing yet — grey rows.'
 }
-], [5986,6931]);
+], [5988,6933]);
 RPF_REGISTER("g|946", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Bolt EV', motor: 'Electric', y0: 2023, y1: 2023,
@@ -372,7 +372,7 @@ rows: [
 ],
 companion: '2025 manual p.320, Owner Checks: <b>replace the air conditioning desiccant every seven years</b>; it helps longevity and efficient operation and <b>can be complex — see your dealer</b>. <b>Trap:</b> this is a calendar item hiding on an EV with almost no schedule; it is not the cabin filter (22,500 mi/24 mo) and not optional because the A/C still blows cold. Desiccant/receiver number and refrigerant data HELD (label-only, p.325). Grey rows.'
 }
-], [10651,10761,10778]);
+], [10653,10763,10780]);
 RPF_REGISTER("g|1048", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -394,7 +394,7 @@ rows: [
 ],
 companion: 'Manual pp.71-72: flip key <b>one CR2032</b>; push-button start remote <b>one CR2450</b>, plus up. Same year, key type decides. Battery change does not erase programming. Fob numbers HELD. Grey rows.'
 }
-], [11719,11767]);
+], [11721,11769]);
 RPF_REGISTER("g|1055", [
 {
 partId: 'engine-air-filter', make: 'Genesis', model: 'G80', y0: 2025, y1: 2025,
@@ -416,7 +416,7 @@ rows: [
 ],
 companion: 'Manual pp.359-360: pleated material facing down, seal top, <b>six fasteners</b>; plans pp.347/351 replace lines, dusty/off-road inspect sooner, RHO wording says filters plural in places. Nothing proves 3.6/SO/HO elements identical or count — interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [11811,12129]);
+], [11813,12131]);
 RPF_REGISTER("g|1134", [
 {
 partId: 'tpms-sensor', make: 'Jeep', model: 'Gladiator', y0: 2025, y1: 2025,
@@ -438,7 +438,7 @@ rows: [
 ],
 companion: 'Held entry: the 2026 manual\'s Tire Pressure Monitoring System chapter (viewing pressures, resetting, troubleshooting) is confirmed in the book\'s contents, but no sensor part number or frequency was verified for 2026, so none is printed. Match by VIN and the sensor coming out. Grey rows are placeholders only.'
 }
-], [12315,21524]);
+], [12317,21526]);
 RPF_REGISTER("g|1183", [
 {
 partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
@@ -570,7 +570,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no 2026 rear blade length or number was primary-verified this run, so neither is printed — the same hold as the 2025 layer. Scope note carried from the 2025 layer: this is the GLC SUV book — the GLC Coupe is a separate book and its rear wiper fitment is <b>NEEDS CONFIRMATION</b>, not covered here. Match the blade coming off the car or confirm by VIN. Grey rows are placeholders only.'
 }
-], [12643,13392,14329,14368,14503,14627,14675,14714,14779,14837,19307,22123,23081]);
+], [12645,13394,14331,14370,14505,14629,14677,14716,14781,14839,19309,22125,23083]);
 RPF_REGISTER("g|1294", [
 {
 partId: 'headlight-assembly', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
@@ -602,7 +602,7 @@ rows: [
 ],
 companion: 'Assembly entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Light bulbs pages, read first-hand this run: the front lamp positions — <b>headlamp low and high beam, position/daytime running lamp, front turn signal, side marker and front fog lamp — are LED Type</b>, and the book\'s LED replacement rule is verbatim: <b>the LED lamp cannot be replaced as a single component because it is an integrated unit; the LED lamp has to be replaced with the unit</b>, with headlamp aiming adjusted by an authorized Kia dealer after an accident or after the assembly is reinstalled. There is therefore no replaceable headlight bulb on this car — a bulb sold for a 2024 Sportage headlamp is a wrong part (the bulb-serviceable lamps are in batch 1303\'s exterior-light-bulbs entry). <b>Held honestly:</b> assembly design, trim splits and part numbers by side are not printed in the owner book — HELD by side and VIN. Grey rows.'
 }
-], [13689,14220,25611]);
+], [13691,14222,25613]);
 RPF_REGISTER("g|1420", [
 {
 partId: 'transmission-filter', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
@@ -624,7 +624,7 @@ rows: [
 ],
 companion: 'Held entry: the 2026 owner\'s manual Motorcraft Parts table (p.452, read first-hand this run) lists <b>no transmission filter at all</b> — unlike the old-body books that named FT-202 (2018-2019) and FT-215 (2020-2021) in this catalog\'s record. Neither old number is carried into 2026. Confirm filter/pan configuration by VIN before any fluid service; the fluid itself is MERCON ULV (see transmission-fluid entry). Grey rows are placeholders only.'
 }
-], [15099,21521]);
+], [15101,21523]);
 RPF_REGISTER("g|1662", [
 {
 partId: 'transfer-case-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -656,7 +656,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Transfer Case Fluid Capacity and Specification section: <b>variant All 1.9 qt (1.8 L) of Motorcraft MERCON LV, XT-10-QLVC, WSS-M2C938-A</b>. Trap carried from the earlier layers and still true: the automatic transmission takes MERCON ULV, the transfer case takes MERCON LV — different fluids. 4WD only; a 4x2 F-450 has no transfer case. Case model and plug numbers HELD. Grey rows.'
 }
-], [19695,19737,19905]);
+], [19697,19739,19907]);
 RPF_REGISTER("g|1825", [
 {
 partId: 'front-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
@@ -708,7 +708,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared pad entry, narrowed to the only 2026 2.0L trim: no Subaru primary source read this run pins a pad number to the <b>2026 Sport</b>, so none is printed, and the GK car’s pad family is not carried over. Note the 2026 Sport’s standard wheel/brake package differs from the 2024–2025 Sport’s (18-inch fitment line-wide for 2026, subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run) — match the old pads by shape, note the rotor diameter, and confirm the kit by VIN. Axle set with wear hardware. Grey rows are placeholders only.'
 }
-], [22825,22867,22902,22944,22964]);
+], [22827,22869,22904,22946,22966]);
 RPF_REGISTER("g|1827", [
 {
 partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
@@ -750,7 +750,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 front blade sizes or numbers, so neither is printed rather than carried from the G30 or a size aggregator — the same hold as the 2025 layer\'s wiper-blades entry, which this scope splits out for the front pair. Match the blades coming off the car (length per side and connector type) or confirm by VIN; the two sides are not assumed to be the same length. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
-], [22835,23003,23036,23044]);
+], [22837,23005,23038,23046]);
 RPF_REGISTER("g|2097", [
 {
 partId: 'liftgate-support-strut', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -792,7 +792,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> a pickup has no liftgate - the tailgate is counterbalanced by its cables/torsion form; there is no liftgate strut to buy. (Topper/cap struts are accessory forms matched to the cap fitted.) (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31380,34178,34403,34706]);
+], [31382,34180,34405,34708]);
 RPF_REGISTER("g|2099", [
 {
 partId: 'tire-repair-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -814,7 +814,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> no factory tire repair (sealant) kit was fitted to this truck - it carries a real spare tire and jack instead; an aftermarket plug kit is an accessory choice, not the factory equipment for this vehicle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31403,34252]);
+], [31405,34254]);
 RPF_REGISTER("g|2108", [
 {
 partId: 'ac-expansion-valve', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
@@ -836,7 +836,7 @@ rows: [
 ],
 companion: 'No EPC valve number captured in this run - held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31950,33709]);
+], [31952,33711]);
 RPF_REGISTER("g|2120", [
 {
 partId: 'trunk-lid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
@@ -948,7 +948,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32601,32703,32907,33112,33329,34868,35053,35312,35528,36055,36366]);
+], [32603,32705,32909,33114,33331,34870,35055,35314,35530,36057,36368]);
 RPF_REGISTER("g|2154", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
@@ -970,4 +970,4 @@ rows: [
 ],
 companion: 'GM 52485513 Passenger Compartment Air Filter Kit in the 1999-2002 Silverado manuals for all listed VIN codes; ACDelco equivalent CF104 (GM parts-rebate list: 52485513 / CF104). Scoped 1999-2002 only - see the 2003 conflict and 2004-2006 NOT EQUIPPED entries. Grey rows - live rows owed.'
 }
-], [33931,33932]);
+], [33933,33934]);

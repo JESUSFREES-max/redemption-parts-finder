@@ -69,7 +69,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Motorcraft <b>FA-1948</b>, carried from this catalog\'s live 2025 Maverick hybrid entry (2025 manual Motorcraft Parts table — unchanged there from 2022-2024) and labelled carried for 2026, confirm by VIN. The EcoBoost element is a different number (FA-2064) — do not cross the two. Grey rows.'
 }
-], [537,1801,5608,14412,14723,14900,18260]);
+], [537,1801,5610,14414,14725,14902,18262]);
 RPF_REGISTER("g|393", [
 {
 partId: 'rear-brake-pads', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
@@ -129,7 +129,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/FEL-PRO lists <b>TCS 46162, Challenger 2011–2020 3.6L V6</b>, qty 1. <b>2021–2023 not claimed</b> — the manufacturer line ends in 2020. Crank-seal inclusion not itemized in the source; confirm contents and one-time hardware before teardown. No verified specific listing yet — grey rows.'
 }
-], [9328,9405,9489]);
+], [9330,9407,9491]);
 RPF_REGISTER("g|936", [
 {
 partId: 'key-fob-battery', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
@@ -161,7 +161,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 manual (Keys and Remote Controls, p.71): <b>the remote control uses one coin-type 3-volt lithium battery CR2450 or equivalent</b> — unchanged from the live 2020–2024 entry, now confirmed for 2025 itself despite the new Phone as a Key standard equipment. <b>Trap carried:</b> CR2032 is the common wrong guess. Replacement does not erase the programmed key. Grey rows.'
 }
-], [10015,10230,16247]);
+], [10017,10232,16249]);
 RPF_REGISTER("g|959", [
 {
 partId: 'washer-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
@@ -213,7 +213,7 @@ rows: [
 ],
 companion: 'Spec <b>carried</b> from the verified 2025 Prologue layer: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>; <b>do not use fluid with any water repellent coating</b> (blade chatter/skip), no engine coolant, do not dilute ready-to-use fluid, and <b>fill only three-quarters full when very cold</b> for freeze expansion. Reservoir capacity was not printed in the pages read in any year — HELD. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [10883,11010,11054,11156,21215]);
+], [10885,11012,11056,11158,21217]);
 RPF_REGISTER("g|1020", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -255,7 +255,7 @@ rows: [
 ],
 companion: 'Manual pp.294-295: refrigerant label on the hood shows system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols — the pages read print no refrigerant name or charge, so both HELD rather than assumed. A/C part repair/replacement by the dealer per the book, replaced evaporator must be new. Read your hood label. Grey rows.'
 }
-], [11583,11607,11630,11868]);
+], [11585,11609,11632,11870]);
 RPF_REGISTER("g|1053", [
 {
 partId: 'turn-signal-bulb', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -277,7 +277,7 @@ rows: [
 ],
 companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one-digit trap), high LED. Position and series decide. Grey rows.'
 }
-], [11726,11774]);
+], [11728,11776]);
 RPF_REGISTER("g|1219", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -309,7 +309,7 @@ rows: [
 ],
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
-], [13127,14377,14442]);
+], [13129,14379,14444]);
 RPF_REGISTER("g|2043", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -441,4 +441,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28600,29021,30369,30586,30773,30967,31170,31534,31854,34371,34679,36553,36830]);
+], [28602,29023,30371,30588,30775,30969,31172,31536,31856,34373,34681,36555,36832]);

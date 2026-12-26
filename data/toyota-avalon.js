@@ -414,4 +414,4 @@ rows: [
 ],
 companion: 'Gas and hybrid manual tire tables: <b>215/55R17 94V on 17x7.5J, 235/45R18 94V on 18x8J, 235/40R19 92V type A</b>, normal cold pressure <b>35 psi</b>; gas book adds <b>19-inch type B 235/40R19 96Y at 33 psi</b> on 19x8.5J (TRD-type equipment — placard governs). Compact spare <b>T155/70D17 110M, 60 psi</b>. Wheel nut torque <b>76 ft-lbf (103 N·m)</b> in both books. Confirm YOUR door placard before ordering; AWD cars need matched circumference. No verified specific listing yet — grey rows.'
 }
-], [696,697,698,699,3757,3758,3759,3760,3761,3762,3763,3764,3765,3766,3767,3768,9246,9247,9248,9249,9250,9251,9252,9253,9254,9255,9256,9257,9258,9259,9260,9261,9262,9263,9264,9265]);
+], [696,697,698,699,3757,3758,3759,3760,3761,3762,3763,3764,3765,3766,3767,3768,9248,9249,9250,9251,9252,9253,9254,9255,9256,9257,9258,9259,9260,9261,9262,9263,9264,9265,9266,9267]);

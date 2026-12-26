@@ -319,7 +319,7 @@ rows: [
 ],
 companion: '2026 Lexus NX 350 Owner\'s Manual OMF6051U (Toyota Motor Corporation, read first-hand this run), Tires and wheels pp.703-704, read first-hand this run: <b>wheel bolt torque 103 ft·lbf (140 N·m, 14.3 kgf·m)</b> on BOTH wheel types (18 in Type A and 20 in Type B). This car uses wheel <b>BOLTS, not lug nuts</b>. <b>Trap:</b> the familiar Toyota lug-NUT figure of 76 ft·lbf from the RAV4/Camry world is WRONG here — it under-torques these bolts by more than a quarter. Torque in a star pattern and re-check after 50-100 miles. Bolt part number HELD by VIN. Grey rows.'
 }
-], [5804,10983,23137]);
+], [5806,10985,23139]);
 RPF_REGISTER("g|901", [
 {
 partId: 'lug-nuts', make: 'Kia', model: 'Rio', y0: 2018, y1: 2023,
@@ -391,7 +391,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>79-94 lbf-ft (11-13 kgf-m, 107-127 N-m)</b> — a RANGE as printed, not a single number — carried from the live 2025 entry (both 2025 tire tables agree) and labelled carried for 2026. Pick a value in range and torque evenly in sequence; retighten after any wheel disturbance per good practice. Thread, seat, hex and nut part number are not in either book: <b>HELD</b>. Grey rows.'
 }
-], [9150,9833,11281,13015,15017,16969,18519]);
+], [9152,9835,11283,13017,15019,16971,18521]);
 RPF_REGISTER("g|1085", [
 // Batch 720: Chevrolet Silverado 1500 2025 — built 2026-12-11.
 {
@@ -448,7 +448,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Engine Specifications table (Technical Data p.438) prints <b>2.7L L4 (L3B), VIN code K</b>, spark plug gap <b>0.65-0.75 mm (0.026-0.030 in)</b>, gaps preset — re-gapping not recommended; the eighth VIN character is the engine code. The 2024 truck badges this engine <b>TurboMax</b> — same L3B, same record. <b>Output HELD:</b> the manual prints no horsepower or torque, so none is headlined, following this catalog\'s Sierra convention. Other engines are different designs; interchange <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12051,12197,12677,18200,24979]);
+], [12053,12199,12679,18202,24981]);
 RPF_REGISTER("g|1092", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
@@ -540,7 +540,7 @@ rows: [
 ],
 companion: '<b>Held on the number, verified on the service data:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s Engine Specifications table (p.394) prints for the <b>6.2L V8 (L87, VIN code L)</b> a <b>spark plug gap of 0.95-1.10 mm (0.037-0.043 in), preset — re-gapping is not recommended</b>, and its schedule (p.386) replaces plugs at <b>156 000 km (97,500 mi)</b>, inspecting wires and boots. The 2026 book prints <b>no plug number</b>: the 41-114 / GM 12622441 verified in this catalog at 2021-2024 scope was held at 2025 and is NOT stretched onto 2026. A Suburban V8 takes <b>eight plugs — a set of 8</b>; never buy a single as the headline quantity. Counterfeit floor is judged on seller/listing evidence at hunt, never price alone. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [12059,12060,12205,12206,12441,12618,12619,19290,19291]);
+], [12061,12062,12207,12208,12443,12620,12621,19292,19293]);
 RPF_REGISTER("g|1166", [
 {
 partId: 'engine-air-filter', make: 'Ram', model: '3500', motor: 'Diesel', engine: '6.7L Diesel', y0: 2025, y1: 2025,
@@ -572,7 +572,7 @@ rows: [
 ],
 companion: 'Compartment p.329 item air cleaner/filter; plan pp.323-326 replaces the engine air cleaner filter on the mileage chart and inspects it at oil changes in dusty/off-road use. Exact chart mileage is not restated here because the digital table columns must be read on the printed page. Number HELD; 3.6L and other-2.0L interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12479,13363,13366]);
+], [12481,13365,13368]);
 RPF_REGISTER("g|1468", [
 {
 partId: 'fuel', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
@@ -594,7 +594,7 @@ rows: [
 ],
 companion: '2025 Owner\'s Manual, read first-hand this run (mirror — see batch header): p.366 — <b>Recommended gas quality: BMW recommends AKI 91; M Performance model: BMW recommends AKI 93. Minimum fuel grade: BMW recommends AKI 87</b>, with knocking possible at that minimum at high outside temperatures and no effect on engine life; p.365 — <b>fuels with a maximum ethanol content of 10%, i.e. E10, may be used</b>, the power and consumption specifications refer to operating with <b>RON 98 E10</b> fuel, fuels marked as containing metal must not be used, and leaded gasoline and metallic additives are prohibited; p.396 (Filling capacities) — <b>fuel tank approx 21.9 US gal / 83.0 liters</b> for the X6 range, confirmed independently by EPA fueleconomy.gov for both 2025 cars (read this run). Buy from Top Tier retailers per the book\'s recommendation (p.365). Grey rows.'
 }
-], [15493,15714]);
+], [15495,15716]);
 RPF_REGISTER("g|1540", [
 {
 partId: 'drive-belt', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
@@ -666,7 +666,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026:</b> the 2026 owner\'s manual prints the <b>Engine Drive Belt Routing diagram for the 1.5L L4 Engine (LSD) at p.291</b>, read first-hand this run — the routing exists in the book, but a diagram does not prove belt length, rib count or tensioner/idler interchange. <b>Held honestly:</b> belt, tensioner and idler numbers for the 2026 car are HELD by VIN — the same hold as this catalog\'s live 2025 entry — and interchange with 2023-2024 LSD cars or between FWD and AWD is NEEDS CONFIRMATION, never assumed. Grey rows are placeholders only.'
 }
-], [17149,17160,17194,17233,17416,17840,17923]);
+], [17151,17162,17196,17235,17418,17842,17925]);
 RPF_REGISTER("g|1549", [
 {
 partId: 'exterior-light-bulbs', make: 'Toyota', model: 'Highlander', y0: 2026, y1: 2026,
@@ -688,4 +688,4 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1 bulb chart and DIY pages, OM0C085U, read first-hand): the one owner-serviceable exterior bulb is <b>front turn signal / parking 7444NA, 28/8 W, wedge base amber (bulb type only)</b>. Everything else — headlights, DRL, LED-type front turn, fog, side marker and turn, tail, stop, back-up, rear turn, high-mount stop / cargo, bed and trailering lamps — is on the book\'s <b>dealer-replacement LED list</b>. <b>Trap:</b> bulb-type vs LED-type front turn is a real split — confirm which your truck has before buying a 7444NA. Grey rows.'
 }
-], [17345,17603]);
+], [17347,17605]);

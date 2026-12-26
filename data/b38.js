@@ -212,7 +212,7 @@ url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 ],
 companion: '<b>Carried, stated plainly:</b> ACDelco <b>CF185</b> (GM 13508023 in the live entries), carried from this catalog live 2019–2024 Sierra 1500 entry, which carries it across all engines — so this 2026 entry is shared and unscoped, labelled carried, confirm by VIN. <b>Trap:</b> CF188 belongs to the previous-generation truck. Grey rows.'
 }
-], [185,239,280,354,657,658,732,923,929,939,945,1186,1196,18230]);
+], [185,239,280,354,657,658,732,923,929,939,945,1186,1196,18232]);
 RPF_REGISTER("g|266", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: 'X7', y0: 2019, y1: 2024,
@@ -373,7 +373,7 @@ rows: [
 ],
 companion: 'CARRIED number / VERIFIED spec — labelled honestly. The specification is verified for 2025 first-hand this run: the 2025 Owner\'s Manual (p.385, read first-hand this run) states <b>the vehicle manufacturer recommends using coolant with the BMW LC-18 specification, do not mix coolant additives of different colors, and use a 50:50 mixing ratio of water to coolant additive</b>. The canister number is carried from this catalog\'s live 2023–2024 X7 M60i layer: <b>BMW LC-18 / HT-12 (green, Si-OAT)</b> concentrate <b>83192468442</b>, mixed 50/50 with distilled water; <b>Zerex HT-12</b> is the named aftermarket equivalent in BMW service information — the book itself prints no canister number, so the number is not dressed as 2025-book verification. <b>Trap:</b> the older blue LC-87 / G48 coolant (82141467704) must NOT be added to an HT-12-filled car. Grey rows.'
 }
-], [1273,1547,1567,1573,1602,1609,1627,1643,1654,4078,5769,24234,24254,24264,24795]);
+], [1273,1547,1567,1573,1602,1609,1627,1643,1654,4078,5771,24236,24256,24266,24797]);
 RPF_REGISTER("g|441", [
 {
 partId: 'coolant-antifreeze', make: 'Land Rover', model: 'Discovery Sport', y0: 2015, y1: 2023,
@@ -454,7 +454,7 @@ rows: [
 ],
 companion: 'Spec entry — verified in the Velar Owner Handbook lubricants table (handbook mirror, read first-hand this run): engine coolant for ALL Velar vehicles is a <b>mixture of 50% water and 50% antifreeze meeting Jaguar Land Rover specification STJLR.651.5003</b> — the same long-life OAT spec carried across this catalog Land Rover range. Colour is typically orange/pink — do NOT buy by colour, and never top up with conventional antifreeze. No coolant capacity is printed here: the handbook capacities table read this run does not list one for the Velar, so none is claimed. No verified specific listing yet — grey rows.'
 }
-], [2566,2567,2676,2686,2736,2746,15672,16500]);
+], [2566,2567,2676,2686,2736,2746,15674,16502]);
 RPF_REGISTER("g|446", [
 {
 partId: 'oil-filter', make: 'Alfa Romeo', model: 'Giulia', engine: '2.9L V6 Quadrifoglio', y0: 2017, y1: 2024,
@@ -618,7 +618,7 @@ rows: [
 ],
 companion: 'Spec entry — verified across the whole run: the 2012 manual (Sec. 10-10) says <b>SAE 5W-30 is the best viscosity grade for the vehicle</b> and warns against 10W-30, 10W-40 or 20W-50; the 2020 book repeats the same 5W-30 line. Oil must be <b>licensed to the dexos1 specification</b>, and the capacity with filter is <b>4.0 L (4.2 qt)</b> in every book checked — 2012, 2013, 2014, 2015, 2017 and 2020. Below -29 C (-20 F), SAE 0W-30 dexos oil may be used for easier cold starting. <b>Wording drift, disclosed:</b> early books recommend ACDelco dexos1 Synthetic Blend; the 2020 book recommends dexos1 <b>full synthetic</b> — the spec and grade never change, only the blend wording. <b>Trap:</b> the 1.8L car takes MORE oil (4.8 qt) on the same grade — do not swap the capacities. No verified specific listing yet — grey rows.'
 }
-], [4808,4827,4946]);
+], [4810,4829,4948]);
 RPF_REGISTER("g|808", [
 {
 partId: 'rear-differential-fluid', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
@@ -660,7 +660,7 @@ rows: [
 ],
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) differential table, p.512: rear differential gear oil — API classification GL-5 (75W-90), capacity 0.8 US qt (0.8 L)</b> (the front row\\\'s factory-fill note names SUBARU Extra MT; the rear row prints the GL-5 grade). Quantity is the book\\\'s guideline — check the level after refilling. Applies across the AWD lineup, hybrids included, as printed in the single specifications set. No verified specific listing yet — grey rows.'
 }
-], [5983,6928,8198,16668]);
+], [5985,6930,8200,16670]);
 RPF_REGISTER("g|880", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2023, y1: 2025,
@@ -682,7 +682,7 @@ rows: [
 ],
 companion: 'Spec entry — fluid and capacity <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>Honda HEVF-Type 1, change capacity 2.6 US qt (2.5 L)</b>, serviced on Maintenance Minder sub item 3 as dealer service. <b>Held honestly:</b> the HEVF-Type 1 BOTTLE number is still not primary-verified — the same hold as this catalog\'s live 2023–2025 entry — so none is printed; buy by the fluid NAME. <b>Traps:</b> this is NOT the 2018–2022 Hybrid\'s ATF DW-1 and NOT the gas car\'s HCF-2; Honda Newsroom confirms the two-motor system uses no traditional transmission or CVT at all. Grey rows.'
 }
-], [8267,17787]);
+], [8269,17789]);
 RPF_REGISTER("g|904", [
 {
 partId: 'oil-drain-plug', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2022,
@@ -716,7 +716,7 @@ rows: [
 sizeNote: '<b>Thread:</b> M16 x 1.5 — the TR580 CVT drain plug is the same plug family as the engine plug: 807016160 supersedes to <b>32195AA021</b> (Subaru TSB 02-189-22), gasket 803916010. The CVT fill plug is from the M18x1.5 807018060 family. Votex DP009/DP063 are M16x1.5 <b>thread-matched candidates</b> — thread length must be checked against the old plug before ordering; Gold Plug AP-10 (the engine-plug pick above) is the same thread and the maker-cross option.',
 companion: 'The CVT drain plug — unusually, it is the same M16x1.5 plug as the engine on this car, so the magnetic upgrade path is the same hardware. Confirm thread length on the old plug before fitting any candidate; a plug that is too long can foul inside the case.'
 }
-], [9279,26778,26781]);
+], [9281,26780,26783]);
 RPF_REGISTER("g|1058", [
 // Batch 713: Toyota Tundra 2025 gas — built 2026-12-11.
 {
@@ -740,7 +740,7 @@ rows: [
 ],
 companion: 'Lexus GX 550 Owner Manual, Specifications, viewer p.563 (printed p.560), read first-hand: <b>model 3.5 L V6 (V35A-FTS)</b> — the book name for the engine Lexus markets as 3.4L — <b>6-cylinder V type, 4-cycle, gasoline, with turbocharger; bore and stroke 3.37 x 3.94 in. (85.5 x 100.0 mm); displacement 210.2 cu.in. (3445 cm3); valve clearance automatic adjustment; drive belt tension automatic adjustment</b>. Horsepower and torque are not printed in this table — HELD, not borrowed from press material. Grey rows.'
 }
-], [11869,15069]);
+], [11871,15071]);
 RPF_REGISTER("g|1240", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
@@ -912,7 +912,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> No rear rotor dimension or number was verified for the 2026 Trax in a primary source this run. The rear calipers work with the electric parking brake — use the service procedure, never force a piston. Measure and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
 }
-], [13338,13473,13509,13634,13682,13717,13816,13885,13920,13954,13987,14056,14668,14940,18182,18730,20602]);
+], [13340,13475,13511,13636,13684,13719,13818,13887,13922,13956,13989,14058,14670,14942,18184,18732,20604]);
 RPF_REGISTER("g|1256", [
 {
 partId: 'key-fob', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
@@ -964,7 +964,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 SmartKey or transmitter number, so none is printed — the same hold as the 2025 layer. Book-verified key fact for 2026: the battery is a CR 2032 3 V cell (live 2026 key-fob-battery entry, read in the 2026 book this run). A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
-], [13456,14471,14706,15019,23072]);
+], [13458,14473,14708,15021,23074]);
 RPF_REGISTER("g|1846", [
 {
 partId: 'headlight-assembly', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
@@ -986,7 +986,7 @@ rows: [
 ],
 companion: 'HELD on the number: no primary source read this run prints a 2026 headlamp assembly number, so none is printed. Verified equipment for 2026 in the Owner\'s Manual (OMF6051U, pp.692-693, read first-hand this run): headlights are LED dealer-replacement units — the assembly splits by side and equipment, so confirm by VIN before ordering. This scope is new in the 2026 layer (the live earlier-year layer carried the lighting entry under headlight-bulb only). Grey rows are placeholders only.'
 }
-], [23001,23164]);
+], [23003,23166]);
 RPF_REGISTER("g|1904", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
@@ -1008,7 +1008,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
-], [24561,24581]);
+], [24563,24583]);
 RPF_REGISTER("g|1921", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
@@ -1030,7 +1030,7 @@ rows: [
 ],
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
-], [25288,29105]);
+], [25290,29107]);
 RPF_REGISTER("g|1953", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1172,7 +1172,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26005,28498,28900,29846,30274,30507,30688,30888,31104,31442,31667,34291,36466,36753]);
+], [26007,28500,28902,29848,30276,30509,30690,30890,31106,31444,31669,34293,36468,36755]);
 RPF_REGISTER("g|2098", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1254,7 +1254,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the ICCU (Integrated Charging Control Unit) is a Hyundai/Kia EV unit - it does not exist on this Honda. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31392,34240,34427,34727,36013,36328,36612,36886]);
+], [31394,34242,34429,34729,36015,36330,36614,36888]);
 RPF_REGISTER("g|2107", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
@@ -1276,4 +1276,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> Honda catalogues the rigid brake lines as individual tubes by position, each with its own number - there is no single factory line-kit number for the range; a corroded line is matched by position and routing on the car fitted before any number is printed. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2004). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31942,32670]);
+], [31944,32672]);

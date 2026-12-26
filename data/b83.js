@@ -147,7 +147,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> panel filter Toyota <b>17801-F0050</b> (production 17801-25020 in the live entry), carried from this catalog live 2024–2025 Grand Highlander gas entry, where it is listed for this car by engine code in Toyota Fast Moving Parts data — labelled carried for 2026, confirm by VIN. <b>Traps:</b> 17801-F0020 is the 2.5L Hybrid element and 17801-F0080 is the Hybrid MAX element — three different elements for three powertrains; 17801-0P051 is a prior-generation Highlander element. Never borrow a regular Highlander element. Grey rows.'
 }
-], [2,440,447,610,678,1485,5628,8250,9248,15253,17318,18293]);
+], [2,440,447,610,678,1485,5630,8252,9250,15255,17320,18295]);
 RPF_REGISTER("g|296", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'Sequoia', motor: 'Hybrid', y0: 2023, y1: 2025,
@@ -180,7 +180,7 @@ rows: [
 ],
 companion: 'Panel filter — <b>17801-F4010 is carried</b> from this catalog\'s live 2022-2024 Tundra entry (same V35A-FTS engine); the live 2025 entry held the number and neither 2026 owner\'s manual prints an element number, so it is labelled carried, confirm by VIN or by the element coming out. Replace at 30,000 mi per the 2026 maintenance-guide summaries read this run, earlier in dusty use; never drive with the filter removed. No verified specific listing yet — grey rows.'
 }
-], [1613,4039,17599]);
+], [1613,4039,17601]);
 RPF_REGISTER("g|297", [
 // Batch 173 (BMW X7 M60i (G07 LCI, S68) 2023-2024 x6, NEW picker model 'X7 M60i' — built as its own model because the live X7 entries carry no engine scope, X3 M40i precedent + Lexus TX 500h 2024-2025 x5, NEW picker model 'TX 500h'; research batch173-research-x7m60i.md / batch173-research-tx500h.md: every number verified BY NAME or disclosed at chassis/engine level; TX 500h engine air HELD ENTIRELY; live rows reuse ONLY verified listings already in this catalog) built 2026-12-07.
 {
@@ -268,7 +268,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. Carried from this catalog\'s live 2023–2024 X7 M60i layer: CARTRIDGE element — BMW <b>11425A33C43</b>, verified FOR THE X7 M60i BY NAME in ETK-derived catalog data (X7 M60iX S68T). Maker crosses carried from the live layer: <b>MANN HU 8007 z</b> and <b>MAHLE OX 353/7D</b> (MAHLE\'s own OE block lists A33C43). <b>Traps:</b> 11425A33C42 is the N63 M50i number — cross lists lump the two, but the ETK data separates them and C43 is the S68 number; the B58 xDrive40i cartridge 11428583898 / HU 6022 z does NOT fit the V8. Grey rows.'
 }
-], [1623,1639,1650,15478,15699,24230,24250,24260]);
+], [1623,1639,1650,15480,15701,24232,24252,24262]);
 RPF_REGISTER("g|419", [
 {
 partId: 'brake-fluid', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2024, y1: 2025,
@@ -300,7 +300,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried</b> from the verified 2024–2025 Prologue layer: the owner manual\'s Recommended Fluids table specifies <b>Brake Fluid – Type PZ</b>, and the Brake Fluid section states to add <b>only manufacturer approved DOT 4 Hydraulic Brake Fluid</b> from a clean, sealed container. Replace every <b>5 years</b> regardless of mileage. <b>Trap:</b> most gas Hondas run DOT 3 Honda fluid — this GM-built EV specifies DOT 4; do not top it with the DOT 3 bottle from a Civic job. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [2448,2457,21202]);
+], [2448,2457,21204]);
 RPF_REGISTER("g|593", [
 {
 partId: 'differential-fluid', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2024,
@@ -379,7 +379,7 @@ rows: [
 ],
 companion: '2025 RC book, printed p.347, read first-hand this run: <b>fluid type Toyota Genuine ATF WS</b> for every RC 300/350 transmission, with the book\'s warning that any other fluid may cause noise, vibration or transmission damage. Reference capacities: <b>RC350 RWD 10.0 qt (9.5 L); RC350 AWD / RC300 AWD 10.6 qt (10.0 L); RC300 RWD 9.2 qt (8.7 L)</b> — note the AWD cars\' 6-speed holds more than the RWD 8-speed. Disclosure: the book names the fluid type; the bottle number <b>00289-ATFWS</b> is Toyota/Lexus\'s OEM WS quart, confirmed in Toyota/Lexus service material. Capacities are total reference quantities, not a drain-and-fill amount. Grey rows.'
 }
-], [4133,4145,16008]);
+], [4133,4145,16010]);
 RPF_REGISTER("g|794", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2023, y1: 2025,
@@ -401,7 +401,7 @@ rows: [
 ],
 companion: 'Set of 6. The 2026 Passport manual\'s Specifications (p.417) print the spark plug as <b>NGK DILZKAR7H11H</b> — a NEW plug for the DOHC J35Y8. <b>Trap:</b> the 2019–2025 Passport\'s NGK DILZKR7B11G / Honda 12290-R9P-A01 (see that entry) does NOT carry into this car — the designations look similar and are not interchangeable. Changed at Maintenance Minder sub item 4, together with the timing belt. <b>Not printed here:</b> the manual gives no plug gap, and no Honda-box part number or NGK stock number was verified from a Honda/NGK catalog this pass, so none is headlined. No verified specific listing yet — grey rows.'
 }
-], [5870,6238]);
+], [5872,6240]);
 RPF_REGISTER("g|841", [
 {
 partId: 'fuel', make: 'Toyota', model: 'Grand Highlander Hybrid MAX', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
@@ -423,7 +423,7 @@ rows: [
 ],
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.570, read first-hand: <b>fuel type unleaded gasoline only, octane rating 87 AKI (Research Octane Number 91) or higher, fuel tank capacity 17.2 gal (65 L)</b> — the hybrid cars\' tank figure, also carried in this catalog\'s live Hybrid MAX fuel entry. <b>Trap:</b> the gas car\'s tank is 17.8 gal. Grey rows.'
 }
-], [6519,15280]);
+], [6521,15282]);
 RPF_REGISTER("g|1257", [
 {
 partId: 'headlight-assembly', make: 'Subaru', model: 'Outback', y0: 2025, y1: 2025,
@@ -495,7 +495,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> assembly part numbers, grade variants and left/right splits are not printed in any 2026 source read this run — HELD by VIN and side, and no interchange between variants is assumed. The 2026 car is a carryover body, which is a lead for a parts counter to check, not verification that a 2021-2025 assembly fits a 2026 car. Grey rows are placeholders only.'
 }
-], [13478,14504,14885,14949,14990,15024,19010]);
+], [13480,14506,14887,14951,14992,15026,19012]);
 RPF_REGISTER("g|1358", [
 {
 partId: 'chassis-lubrication', make: 'GMC', model: 'Yukon', y0: 2025, y1: 2025,
@@ -547,7 +547,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (p.373) specifies <b>chassis lubricant meeting requirements of NLGI #2, Category LB or GC-LB</b>. Hinges, lock cylinders and linkage take the separate Multi-Purpose Lubricant (Superlube) line in the same table — a different product. Fitting count and locations HELD to service information. Grey rows.'
 }
-], [14330,18218,19627,19795,19842]);
+], [14332,18220,19629,19797,19844]);
 RPF_REGISTER("g|1379", [
 {
 partId: 'ignition-coils', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
@@ -589,7 +589,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the genuine 2026 manual covers the ignition system only as far as the plug spec (ILKAR8AB8G at 0.8 mm — own entry); it prints <b>no coil number</b>, so none is printed here. A V6 takes a <b>set of 6</b>. Diagnose a misfire by swapping coils between cylinders before ordering — on a direct-injection turbo engine, injector and carbon faults imitate coil failures. Grey rows.'
 }
-], [14545,14811,17279,19516]);
+], [14547,14813,17281,19518]);
 RPF_REGISTER("g|1483", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'Q7', y0: 2025, y1: 2025,
@@ -613,7 +613,7 @@ url: 'https://www.amazon.com/dp/B0GZ4XNX32?tag=redemptionm06-20' },
 ],
 companion: 'First-hand 2025 confirmation: the <b>2025 Owner\'s Manual Cooling system section (read this run)</b> names the coolant additive for this car — <b>G12evo (TL 774 L)</b>, mixed with distilled water only; the printed mixture table gives <b>min 40 / max 45 percent in warm regions and min 50 / max 55 percent in cold regions</b>, and if G12evo is unavailable in an emergency the book says use distilled water only and add NO other additive. This jug is the genuine G12evo coolant, <b>50/50 premixed</b> (the jug number stands on this catalog\'s live 2019-2024 Q3 verification): pour it in straight, no water to add. Level must sit between the expansion-tank markings with the engine cold; never add coolant to an empty tank. <b>Never</b> orange Dex-Cool and never green universal coolant. Grey rows.'
 }
-], [15635,15781]);
+], [15637,15783]);
 RPF_REGISTER("g|1698", [
 {
 partId: 'drive-belt', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -635,7 +635,7 @@ rows: [
 ],
 companion: 'Routing <b>verified for 2026, belt number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Drive Belt Routing, pp.373-374) prints separate routings for the gas 6.6L with a <b>single generator and with dual generators</b>; the 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.65) prints the <b>L5P single-generator and dual-generator routings plus a separate fan drive belt routing</b>. <b>A gas single-generator belt, a gas dual-generator belt and a diesel belt are different applications.</b> No belt number or length is printed — held by VIN, engine and generator fitment. Grey rows.'
 }
-], [20225,20244]);
+], [20227,20246]);
 RPF_REGISTER("g|1777", [
 {
 partId: 'heater-core', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
@@ -657,7 +657,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a heater-core number, and cabin heat on this EV involves separate coolant circuits including 3rd-row heating (live coolant entry context) — <b>do not sell a gas-car heater core for this car</b>. What the car carries is service data by VIN, HELD here. Grey rows.'
 }
-], [22077,22349]);
+], [22079,22351]);
 RPF_REGISTER("g|1926", [
 {
 partId: 'cooling-fan', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -679,7 +679,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; hold by VIN and engine (gas vs Duramax fitments are not assumed to share a fan or clutch). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from both 2026 books, that the truck has a <b>clutched engine cooling fan</b> whose clutch engages under heavy loading, towing or high outside temperatures — carried as corroboration of fan type only, never as a 2025 source or number, and not a basis for an electric-fan conversion. Grey rows are placeholders only.'
 }
-], [25765,25784]);
+], [25767,25786]);
 RPF_REGISTER("g|1938", [
 {
 partId: 'serpentine-belt', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -780,16 +780,6 @@ rows: [
 { brand: 'Dodge', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a serpentine belt IS fitted; its number was not verified in this build - belt length and rib count are matched to the belt removed, and the tensioner is proven first. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'serpentine-belt', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Serpentine Belt - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Serpentine Belt - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted; its number was not verified in this build - a belt is condemned on proven cracking, glazing, noise or stretch measurement, and the tensioner and pulleys are proven at the same time. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 },
 {
 partId: 'serpentine-belt', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
@@ -911,7 +901,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25866,26234,26898,27115,27342,27552,27778,27988,28198,28807,29022,29415,29768,29974,30189,30410,30807,31577,31890,34235,34550,35985,37417]);
+], [25868,26236,26900,27117,27344,27554,27780,27990,28200,28809,29417,29770,29976,30191,30412,30809,31579,31892,34237,34552,35987,37419]);
 RPF_REGISTER("g|2143", [
 {
 partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -943,4 +933,4 @@ rows: [
 ],
 companion: 'When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33875,33947,33968]);
+], [33877,33949,33970]);

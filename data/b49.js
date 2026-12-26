@@ -77,7 +77,7 @@ url: 'https://enthusiastautoholdingseah.onepath.io/enmbOz' }
 ],
 companion: 'Verified from Volkswagen Group of America maintenance parts charts: the 1.4T (CZTA) oil filter is <b>04E 115 561 H</b>, printed identically in the VW 2016 and 2017 charts. Pair it with the 1.4T oil spec (VW 502 00, 4.0 L with filter — see the engine-oil entry). No verified specific listing yet — grey rows.'
 }
-], [471,738,4981]);
+], [471,738,4983]);
 RPF_REGISTER("g|210", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Altima', y0: 2019, y1: 2025,
@@ -115,7 +115,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the verified maker family <b>FRAM CF12552 / WIX WP10447</b>, carried from this catalog\'s live 2022–2025 Pathfinder entry — labelled carried for 2026, confirm by VIN. Nissan\'s OE number sits among related numbers/supersessions a dealer catalog must sort out, so no Nissan OE number is printed. The 2026 schedule calls the part the in-cabin microfilter. Combo-kit lists claiming CF12312 conflict with the maker data and are not used. Grey rows.'
 }
-], [853,886,18345]);
+], [853,886,18347]);
 RPF_REGISTER("g|278", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: 'X1', y0: 2016, y1: 2022,
@@ -321,7 +321,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — no pad number, disc dimension or pad thickness figure is printed for this SUV, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2023–2025 Mercedes-Benz EQE SUV entry records that Mercedes-Benz publishes no brake hardware specifications in the EQE SUV\'s owner\'s literature retrieved there — no rotor diameter, no caliper description, no pad wear limit — so nothing is borrowed from the EQE sedan\'s or any other model\'s brake data here; and that this SUV slows primarily through <b>recuperation (regenerative braking)</b>, adjustable via the steering-wheel paddles, so its friction brakes see light duty — inspect them for <b>corrosion and surface condition as well as wear</b>, because lightly used pads and discs deteriorate sitting still. Pad service belongs in the same workshop visit as the scheduled MB-Approval 331.0 brake fluid renewal (see the brake-fluid entry). Grey rows are placeholders only.'
 }
-], [3114,3359,3368,3377,3386,3404,23958,23968,24118,24158]);
+], [3114,3359,3368,3377,3386,3404,23960,23970,24120,24160]);
 RPF_REGISTER("g|560", [
 {
 partId: 'coolant-antifreeze', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2023, y1: 2025,
@@ -575,7 +575,7 @@ rows: [
 ],
 companion: 'Verified for 2025, read first-hand in the <b>2025 Toyota Highlander Hybrid owner’s manual §6-3, “Electronic key battery” (p.425)</b>: the tools list reads <b>“Lithium battery CR2450”</b> and the note states <b>“Use a CR2450 lithium battery”</b> — replace only with the same or equivalent type recommended by the manufacturer, “+” terminal facing up (procedure p.426). <b>Change caught:</b> the 2020–2024 Highlander (all engines, live entry in this catalog) takes a <b>CR2032</b> — the 2025 key is a different, larger cell and the CR2032 does NOT carry forward; a CR2450 is 24.5 mm across against the CR2032’s 20 mm, so the wrong cell will not seat. Standard battery life is 1–2 years. If the cell in your fob reads differently, trust the cell in your hand. No verified specific listing yet — grey rows.'
 }
-], [3630,4035,4171,4248,5541,5923,6022,6382,6498,6516,6783,6887,8082,8641,15263,16479,17133,18044,18102,18305,18906,19374,25477]);
+], [3630,4035,4171,4250,5543,5925,6024,6384,6500,6518,6785,6889,8084,8643,15265,16481,17135,18046,18104,18307,18908,19376,25479]);
 RPF_REGISTER("g|687", [
 {
 partId: 'power-steering-fluid', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
@@ -617,7 +617,7 @@ rows: [
 ],
 companion: '<b>System finding, carried from the live catalog\'s verified 2023-2025 CR-V entries and consistent with the 2026 books, which list no power steering fluid anywhere:</b> the sixth-generation CR-V uses electric power steering — there is no power steering pump, reservoir or fluid to buy or change. Any listing selling power steering fluid for this car is selling a fluid the car does not use. Grey rows mark the honest absence.'
 }
-], [4347,7449,7570,17093]);
+], [4349,7451,7572,17095]);
 RPF_REGISTER("g|988", [
 {
 partId: 'coolant-reservoir', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2025, y1: 2025,
@@ -639,7 +639,7 @@ rows: [
 ],
 companion: 'Manual pp.273-275: <b>coolant surge tank in engine compartment on driver side</b>, check level on level surface, fill 50/50 DEX-COOL to <b>top rib on middle of tank</b> when cool; if coolant not visible, contact dealer per book. P.341 whole cooling system 16.9 L (17.9 qt). Tank, sensor and hoses HELD. Grey rows.'
 }
-], [11239,12150]);
+], [11241,12152]);
 RPF_REGISTER("g|1107", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
@@ -841,7 +841,7 @@ rows: [
 ],
 companion: 'Deferral <b>verified for 2026</b>: the 2026 manual Capacities section (p.295) states <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood</b> — so neither R-1234yf nor any charge weight is claimed here from Equinox, Terrain or earlier Envision data. Compressor oil and seal numbers HELD. Grey rows.'
 }
-], [12078,12224,12245,12282,12366,12397,12427,12463,12565,12613,12670,12696,12728,12757,12803,12891,17921,18220,20465,20502]);
+], [12080,12226,12247,12284,12368,12399,12429,12465,12567,12615,12672,12698,12730,12759,12805,12893,17923,18222,20467,20504]);
 RPF_REGISTER("g|1454", [
 {
 partId: 'power-steering-fluid', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
@@ -863,7 +863,7 @@ rows: [
 ],
 companion: 'Spec entry — US specification data for the 2025 car, read this run, lists <b>electric power-assist speed-sensing steering</b>: this car has <b>no hydraulic power-steering pump, no reservoir and no power-steering fluid to buy or top up</b>. Heavy steering or a steering warning on a 2025 Cayenne is an electrical/sensor diagnosis, not a fluid top-up — do not add hydraulic fluid anywhere on the strength of an older car\'s layout. Grey rows.'
 }
-], [15467,15545]);
+], [15469,15547]);
 RPF_REGISTER("g|1666", [
 {
 partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -895,7 +895,7 @@ rows: [
 ],
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
-], [19704,19746,19914]);
+], [19706,19748,19916]);
 RPF_REGISTER("g|1992", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
@@ -918,7 +918,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26448,27530]);
+], [26450,27532]);
 RPF_REGISTER("g|2140", [
 {
 partId: 'tpms-sensor', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
@@ -941,4 +941,4 @@ rows: [
 ],
 companion: 'Direct TPMS was not fitted to GMT800 Silverado 1500 1999-2006 in this form (TPMS arrives on the GMT900 generation) - verified negative for a direct in-wheel sensor entry. Confirm by VIN/trim. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33726,33845]);
+], [33728,33847]);

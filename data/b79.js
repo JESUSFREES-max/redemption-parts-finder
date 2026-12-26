@@ -29,7 +29,7 @@ rows: [
 ],
 companion: 'Front pair <b>24 in driver / 20 in passenger</b>, Volvo set <b>31349377</b> (current number 32341610) — already verified for the XC90 by name in this catalog (live 2016-2024 entry, Trico and Bosch maker data for the XC90 II). The 2025 books confirm the design, read first-hand this run: the driver-side blade is the longer one, the washer nozzles are integrated into the wiper arms, and blades are changed in the wiper service position (mild book sections 9.3 and 13.2.8). Disclosure: the books print no blade lengths or set number, so sizes and number stand on the catalog\'s earlier XC90-by-name verification. <b>Washer-jet warning, unchanged:</b> buy blades made for the XC90\'s washer-arm design, not a universal blade that blocks the jets. Grey rows.'
 }
-], [2072,2520,15386]);
+], [2072,2520,15388]);
 RPF_REGISTER("g|638", [
 {
 partId: 'key-fob-battery', make: 'Subaru', model: 'WRX', y0: 2022, y1: 2024,
@@ -70,7 +70,7 @@ rows: [
 ],
 companion: 'From the 2024 Crosstrek owner\'s manual\'s \'Replacing Battery of Access Key Fob\' section (p.497): <b>Battery: Button battery CR2032 or equivalent</b>, inserted with the positive (+) side facing upward. Every US GU trim uses the push-button-start access key, so CR2032 is the cell this car takes. The manual also carries a separate transmitter-battery procedure (p.498) for the remote keyless entry transmitter — match the code printed on the old cell before buying if your key is not the access fob; the cells are not interchangeable. No verified specific listing yet — grey rows.'
 }
-], [3932,6930]);
+], [3932,6932]);
 RPF_REGISTER("g|828", [
 {
 partId: 'key-fob-battery', make: 'Hyundai', model: 'Palisade', y0: 2026, y1: 2026,
@@ -92,7 +92,7 @@ rows: [
 ],
 companion: 'The push-button-start <b>Intelligent Access key</b> takes <b>one coin-type 3 V lithium CR2450</b>, + facing upward, and replacing it does not erase the programmed key — the figure the Expedition manual family prints through 2025 (live 2018-2025 entry), carried forward at 2026 scope with that basis stated plainly; the 2026 book\'s keys section was not page-read this run. <b>Trap:</b> CR2032 is for Ford\'s Integrated Keyhead Transmitter, a different remote — generic Ford key-battery advice will sell you the thinner, wrong cell. Grey rows.'
 }
-], [6274,15307]);
+], [6276,15309]);
 RPF_REGISTER("g|843", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2025, y1: 2025,
@@ -124,7 +124,7 @@ rows: [
 ],
 companion: '<b>Carried, basis stated plainly:</b> <b>ACDelco TF922 / GM 24295812</b> with pan gasket <b>GM 24260071</b>, carried from this catalog\'s verified Colorado/Canyon 8-speed service record and labelled carried for the 2026 Canyon. The carry basis: GM bulletin <b>N252517790 expressly covers the 2025-2026 Colorado/Canyon family</b> and confirms this truck runs the 8L80 family the TF922 service data names, and the genuine <b>2026 Canyon manual\'s Severe Service schedule itself calls for automatic transmission fluid AND filter at 45,000 mi</b> (verified first-hand this run), filled with DEXRON-HP only. No 2026-dated Canyon catalog line printing the filter number was read, so the number stays labelled carried — <b>confirm your transmission RPO and match the old filter\'s shape before ordering</b>. There is no dipstick. Grey rows.'
 }
-], [6546,19040,20299]);
+], [6548,19042,20301]);
 RPF_REGISTER("g|1070", [
 {
 partId: 'transfer-case-fluid', make: 'Ram', model: '2500', motor: 'Diesel', engine: '6.7L Diesel', y0: 2025, y1: 2025,
@@ -156,7 +156,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel chassis table</b> (p.353): <b>Mopar BW44-44 Transfer Case Fluid</b>. The diesel Maintenance Plan (pp.292-293) carries inspect and change lines, with change required for police, taxi, fleet or frequent trailer towing. Note the diesel book line names BW44-44 only — do not substitute the gas table\'s 44-44/44-45 lubricant wording across engines. Capacity HELD. Grey rows.'
 }
-], [11944,19534,19576]);
+], [11946,19536,19578]);
 RPF_REGISTER("g|1460", [
 {
 partId: 'engine-oil', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
@@ -188,7 +188,7 @@ rows: [
 ],
 companion: '2025 Owner\'s Manual, printed pp.368-369, read first-hand this run (mirror — see batch header): the book\'s top-up list is Longlife-01 FE and Longlife-22 FE++, and it states in the same section <b>the BMW Longlife-22 FE++ oil specification is not suitable for the 60i gasoline engine</b> — the 760i is that 60i car, so for this car the book-supported fill is <b>Longlife-01 FE</b>, full stop. If no suitable oil is available, up to 1 US quart of API SL / SM / SN may be added. As on the six-cylinder cars, the 2025 book prints no viscosity list (grade on the engine-compartment sign) and no capacity — fill by the electronic measurement. <b>Trap:</b> a 0W-12 LL-22 FE++ oil bought for a 740i must never go into the 760i on the strength of the shared book page. Grey rows.'
 }
-], [15476,15697,16574]);
+], [15478,15699,16576]);
 RPF_REGISTER("g|1547", [
 {
 partId: 'complete-transmission', make: 'Ford', model: 'Explorer', y0: 2026, y1: 2026,
@@ -210,7 +210,7 @@ rows: [
 ],
 companion: '<b>Verified:</b> every 2026 Tundra teams its engine with a <b>10-speed Electronically Controlled Automatic Transmission with intelligence (ECT-i)</b>, sequential shift mode and TOW/HAUL modes (Toyota USA Newsroom, July 22, 2025). <b>Held honestly:</b> no assembly number or ratio set for the 2026 unit was read on a Toyota primary page this run, so none is printed. Assembly, converter and calibration are by VIN. Grey rows.'
 }
-], [17292,17580]);
+], [17294,17582]);
 RPF_REGISTER("g|1578", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'Odyssey', y0: 2026, y1: 2026,
@@ -232,7 +232,7 @@ rows: [
 ],
 companion: 'Set of 6. The plug TYPE is <b>verified for 2026</b>: <b>NGK DILZKR7B11G</b> is printed for the 2026 Ridgeline in Honda dealer service material reproducing the 2026 Owner\'s Manual (read first-hand this run). The Honda-box number <b>12290-R9P-A01</b> and the factory gap <b>0.044 in</b> are <b>carried</b> from this catalog\'s live 2017-2025 Ridgeline entries (DENSO cross-reference / owner\'s manuals there) and labelled carried for 2026. Maintenance Minder sub item 4, with the timing belt. <b>Trap:</b> 12290-R70-A01 / NGK ILZKR7B11 (7751) is the 2006-2014 first-generation plug — it does not fit. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
-], [18456,18535]);
+], [18458,18537]);
 RPF_REGISTER("g|1738", [
 {
 partId: 'rear-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
@@ -354,7 +354,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or minimum-thickness figure naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> regenerative braking does much of the rear braking work on this EV, so rear rotors corrode as often as they wear — inspect before selling — and the rear axle carries the electric parking brake (the live 2023-2026 rear-brake-pads entry records the service-mode rule before the rear pistons are pushed back). <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source — a 2026 or Subaru Solterra rear rotor is <b>NEEDS CONFIRMATION</b> for this car, never assumed. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [20975,22052,22103,22136,22178,22215,22415,22501,22541,22683,22723,25729]);
+], [20977,22054,22105,22138,22180,22217,22417,22503,22543,22685,22725,25731]);
 RPF_REGISTER("g|1750", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
@@ -376,7 +376,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> here, however likely they look — the M20A-FXS installation has not been verified against a primary catalog. Confirm by VIN before ordering. Grey rows.'
 }
-], [21740,23745]);
+], [21742,23747]);
 RPF_REGISTER("g|2015", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -598,7 +598,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26671,26872,27026,27686,27899,28539,28991,29484,30382,30461,30785,30978,31178,31364,31547,31870,34153,34388,34692,36284,36570,36845]);
+], [26673,26874,27028,27688,27901,28541,28993,29486,30384,30463,30787,30980,31180,31366,31549,31872,34155,34390,34694,36286,36572,36847]);
 RPF_REGISTER("g|2041", [
 {
 partId: 'intercooler-coolant', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -660,7 +660,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28508,28910,30517,30897,36475,36762]);
+], [28510,28912,30519,30899,36477,36764]);
 RPF_REGISTER("g|2068", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
@@ -692,7 +692,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> turbo coolant sealing washers ARE fitted where the KR15DDT turbo is coolant-cooled (2022-2025) and do not exist on the PR25DD (2021); no washer number was verified in this build, so none is printed - crush washers are one-time-use hardware, renewed every time the joint is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30509,30890,31106]);
+], [30511,30892,31108]);
 RPF_REGISTER("g|2136", [
 {
 partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
@@ -724,4 +724,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33440,34184,36170]);
+], [33442,34186,36172]);

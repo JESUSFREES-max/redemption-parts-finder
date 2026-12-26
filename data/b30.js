@@ -186,7 +186,7 @@ rows: [
 ],
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.558 specifies the car\'s multi-purpose grease directly: <b>NLGI No. 2, lithium soap base</b>. No brand or cartridge number is printed in the book — none invented here. Grey rows.'
 }
-], [8877,9191,13108,18335,18832,21871]);
+], [8879,9193,13110,18337,18834,21873]);
 RPF_REGISTER("g|1342", [
 {
 partId: 'spare-tire', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -228,7 +228,7 @@ rows: [
 ],
 companion: 'Temporary spare (U.S.A. and Canada): <b>T155/90D17 101M at 420 kPa (60 psi)</b> — verified first-hand in the 2025 gas book (which prints no engine split for the spare, unlike the CX-5 book) and <b>confirmed for 2026 in the genuine 2026 Hybrid book, which lists the same T155/90D17 101M compact spare</b>: one spare size for the whole 2026 range. The Mexico spare in the gas book (185/80R17 at 320 kPa, 46 psi) is fenced — an OCR pass that reads 46 psi into the US row is reading the wrong market\'s line. Lug torque 108-147 N-m (80-108 ft-lbf). Grey rows.'
 }
-], [14126,14245,14263,16726]);
+], [14128,14247,14265,16728]);
 RPF_REGISTER("g|1510", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Express', y0: 2025, y1: 2025,
@@ -250,7 +250,7 @@ rows: [
 ],
 companion: 'One element for BOTH engines. Disclosure: <b>A3228C / GM 84612001</b> is carried from this catalog live 2023-2024 Savana air-filter entry — the 2023 and 2024 GMC manuals read there print a single air-filter row for both engines, and the 2023 book single six-screw housing procedure confirms the housings unified for 2023 on. The 2025 schedule, read first-hand this run, still calls for engine air filter replacement every 45,000 miles or 48 months. <b>Trap: do not carry the 2021-2022 6.6L element A3221C forward — from 2023 the 6.6L converged on A3228C.</b> Confirm by VIN and match the element coming out if there is any doubt. Grey rows.'
 }
-], [16114,16272]);
+], [16116,16274]);
 RPF_REGISTER("g|1723", [
 // Batch 960: GMC Yukon 2026 second layer — built 2026-12-13.
 {
@@ -273,7 +273,7 @@ rows: [
 ],
 companion: 'Service entry, <b>verified for 2026</b> on the service: the 2026 combined Yukon/Yukon XL manual\'s severe-service schedule calls for an <b>automatic transmission fluid AND filter change at 45,000 mi</b>. No GM filter number was verified for 2026, so none is printed — confirm by VIN. The fluid is DEXRON ULV (see the transmission-fluid entry). Grey rows are placeholders only.'
 }
-], [20822,21265]);
+], [20824,21267]);
 RPF_REGISTER("g|1902", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2024, y1: 2024,
@@ -305,7 +305,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2024: no primary source read first-hand this run prints an air element number for either 2024 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2024; how many elements a 2024 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [24502,24652,24823]);
+], [24504,24654,24825]);
 RPF_REGISTER("g|1946", [
 {
 partId: 'injector-seal-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -327,7 +327,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> injector seal kits ARE fitted (the direct-injected turbo engines use high-pressure injector seals that are one-time-use; the port-injected 2.0L uses conventional O-rings); no kit number was verified in this build - seals are renewed every time an injector comes out, never reused. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25946,29856]);
+], [25948,29858]);
 RPF_REGISTER("g|1969", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -357,4 +357,4 @@ url: 'https://www.ebay.com/itm/156660127140?mkcid=1&mkrid=711-53200-19255-0&site
 sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm thread length, 17 mm hex — factory plug <b>21512-23001</b> (Berner OE datasheet; Kia USA lists the one plug for both Sorento engines), gasket 21513-23001. <b>Length warning:</b> the look-alike 21512-27000 family is the same thread but 23 mm long — do not substitute it without checking pan clearance. The Votex DP001 Amazon interchange list names 21512-23001 directly; Gold Plug MP-02 is maker-listed for Kia/Hyundai engines. Torque 25–32 ft-lb (34–43 Nm) — secondary service-data value. Both Sorento engines share this one plug.',
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
-], [26109,27636]);
+], [26111,27638]);

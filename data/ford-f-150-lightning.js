@@ -324,4 +324,4 @@ rows: [
 ],
 companion: '2025 manual pp.240-242: switch low on the instrument panel, may auto-apply in Park, emergency stop by pulling and holding; <b>does not operate if the vehicle battery has run out of charge — connect a booster battery to release it</b>. Repeated emergency use can damage the brakes. <b>Trap for brake jobs:</b> no owner-book service-mode procedure or actuator number is printed, so rear pad work needs proper service information, not forcing pistons. Grey rows.'
 }
-], [3035,3036,3037,3038,3039,3040,3041,3042,3043,10662,10663,10664,10665,10666,10667,10668,10669,10670,10671,10672,10673,10674,10675,10676,10677,10678,10679,10680,10681,10682,10683,10684]);
+], [3035,3036,3037,3038,3039,3040,3041,3042,3043,10664,10665,10666,10667,10668,10669,10670,10671,10672,10673,10674,10675,10676,10677,10678,10679,10680,10681,10682,10683,10684,10685,10686]);

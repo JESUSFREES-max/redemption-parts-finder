@@ -331,4 +331,4 @@ rows: [
 ],
 companion: '2026 manual pp.319-320: visually inspect gas struts for wear/cracks/damage, check hood/trunk/liftgate held open with enough force, do not operate if failing, no tape/hanging objects, do not push/pull struts. Shared Pickup/SUV wording — Pickup has no SUV swing gate assumed; hood vs other struts, length/force/numbers HELD, and no 100,000-mi replacement line was in the 2026 schedule read. Grey rows.'
 }
-], [3071,3072,3073,3074,3075,3076,3077,3078,3079,11027,11028,11029,11030,11031,11032,11033,11034,11035,11036,11037,11038,11039,11040,11041,11042,11043,11044,11045,11046,11047,11048,11049,11050]);
+], [3071,3072,3073,3074,3075,3076,3077,3078,3079,11029,11030,11031,11032,11033,11034,11035,11036,11037,11038,11039,11040,11041,11042,11043,11044,11045,11046,11047,11048,11049,11050,11051,11052]);

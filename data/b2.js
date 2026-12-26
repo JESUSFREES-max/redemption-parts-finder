@@ -190,7 +190,7 @@ url: 'https://www.amazon.com/dp/B000V53VR8?tag=redemptionm06-20' },
 ],
 companion: 'Panel filter — <b>verified for 2026</b> from the 2026 owner\'s manual (F-150 TFD, edition 202511, Ford official PDF, read first-hand this run): every Motorcraft Parts table in the book (2.7L, 3.5L EcoBoost, 3.5L Full Hybrid, 5.0L) prints the same <b>FA-1883</b> air filter element — one element for the whole standard range, unchanged from this catalog\'s live 2021-2024 entries. <b>Trap:</b> FA-1922 in the same book is the 5.2L Raptor R element only. The 2026 schedule replaces the engine air filter every 30,000 mi. The book warns that failure to use the correct element could result in severe engine damage. No verified specific listing yet — grey rows.'
 }
-], [14,71,269,294,302,903,932,1176,1177,1663,6258,7943,8278,15290,17549]);
+], [14,71,269,294,302,903,932,1176,1177,1663,6260,7945,8280,15292,17551]);
 RPF_REGISTER("g|196", [
 {
 partId: 'cabin-air-filter', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
@@ -571,7 +571,7 @@ url: 'https://www.amazon.com/dp/B00KUL71CE?tag=redemptionm06-20' },
 ],
 companion: 'Filter entry — <b>carried, basis stated plainly:</b> <b>ACDelco CF185 / GM 13508023</b>, carried from this catalog\'s live GMC Sierra 3500HD cabin-air-filter entry verified at 2020-2024 scope, where the number was unchanged across those years. Labelled carried, NOT 2026-verified: the genuine 2026 manual prints no cabin-filter number. The filter lives behind the glove box. <b>Trap:</b> the 2019 HD truck\'s CF188 does not carry forward. Confirm by VIN. Grey rows.'
 }
-], [777,784,796,803,809,814,818,822,826,836,840,967,973,979,985,1684,1703,1720,1737,1747,3507,7608,8227,8551,9731,19637,19805,19837]);
+], [777,784,796,803,809,814,818,822,826,836,840,967,973,979,985,1684,1703,1720,1737,1747,3507,7610,8229,8553,9733,19639,19807,19839]);
 RPF_REGISTER("g|281", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'NX 350', y0: 2022, y1: 2024,
@@ -653,7 +653,7 @@ rows: [
 ],
 companion: '2026 Lexus NX 350 Owner\'s Manual OMF6051U (Toyota Motor Corporation, read first-hand this run), Ignition system p.701, read first-hand this run: <b>Make NGK, DILZKAR8E7H; gap 0.03 in (0.7 mm)</b>; the manual\'s notice: <b>iridium-tipped spark plugs — use only iridium-tipped plugs, do not adjust the spark plug gap</b>. Job quantity <b>set of 4</b>, never a single headline. The Toyota-box 90919 plug number remains held — no primary source read this run pins it for this engine. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
-], [1360,1393,1514,1631,5630,17312,21119,23130]);
+], [1360,1393,1514,1631,5632,17314,21121,23132]);
 RPF_REGISTER("g|377", [
 {
 partId: 'rear-differential-fluid', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
@@ -705,7 +705,7 @@ rows: [
 ],
 companion: 'SH-AWD only. 2016-2020 manuals, each read: <b>Acura DPSF-II, change 1.92 US qt (1.82 L)</b>; bottle <b>08200-9007</b>, already catalog-verified here. Clutch-pack fluid, not gear oil — never 75W-90. <b>Split disclosed:</b> 2014-2015 manuals instead specify Acura All Wheel Drive Fluid (DPSF), change 2.7 US qt, and no Honda source read this pass confirmed DPSF-II as its service supersession, so the early cars are held rather than silently merged. FWD cars have no rear differential. No verified specific listing yet — grey rows.'
 }
-], [2205,2213,2394,5871,9377]);
+], [2205,2213,2394,5873,9379]);
 RPF_REGISTER("g|562", [
 {
 partId: 'tire', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2023, y1: 2025,
@@ -747,7 +747,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — no tire size or pressure is printed for this SUV, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2023–2025 Mercedes-Benz EQE SUV entry records that the EQE SUV Operator\'s Manual publishes no tire-size table and no psi — the <b>tire pressure table is on the B-pillar on the driver\'s side</b>, alongside the Tire and Loading Information placard — and that the manual directs owners to use only approved types and sizes, observe load and speed ratings, replace tires after six years at the latest, and run tires marked <b>MO</b> (Mercedes-Benz Original), <b>MOE</b> (Original Extended run-flat, certain wheels only) or <b>MO1</b> (AMG) where specified. <b>2026 note, read first-hand this run:</b> Mercedes-Benz USA\'s 2026 EQE SUV page states the wheels are <b>20 inches standard, with options up to 21 inches</b> — that is a wheel-diameter line-up, not a tire size, so no size is printed here as verified; third-party tire-site sizes for this SUV (255/45R20 and the like) were already rejected as non-primary in the live layer and are not revived here. On a 2026 car the sidewall and the B-pillar placard decide, including load index on a vehicle of this weight. Grey rows are placeholders only.'
 }
-], [3375,3384,24116,24154]);
+], [3375,3384,24118,24156]);
 RPF_REGISTER("g|743", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Impala', engine: '2.4L eAssist', y0: 2014, y1: 2014,
@@ -769,7 +769,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2.0L turbo is the stable one in this generation: <b>SAE 5W-30 dexos1 at 4.7 L (5.0 qt) with filter</b> in the 2016 book (GMNA-9087641) and again in the 2020 book (GMNA-13555849), with the same 5.0 qt capacity in the 2018 book between them. The 2020 book\'s cold note: below −29 °C (−20 °F), <b>SAE 0W-30</b> may be used for easier cold starting. <b>Trap:</b> do not borrow the 1.5L\'s story — its grade flips to 0W-20 by 2020 while this engine never changes. No verified specific listing yet — grey rows.'
 }
-], [4730,4830]);
+], [4732,4832]);
 RPF_REGISTER("g|881", [
 {
 partId: 'fuel', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2023, y1: 2025,
@@ -791,7 +791,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Accord Hybrid owner manual Specifications (read first-hand this run): <b>unleaded gasoline, pump octane number 87 or higher</b>, fuel tank capacity <b>12.81 US gal (48.5 L)</b> — smaller than the gas car\'s 14.8 US gal tank, so range math from a gas Accord does not transfer. The filler is capless. Grey rows.'
 }
-], [8270,17793]);
+], [8272,17795]);
 RPF_REGISTER("g|987", [
 {
 partId: 'headlight-assembly', make: 'Dodge', model: 'Charger Daytona', motor: 'Electric', y0: 2025, y1: 2025,
@@ -813,7 +813,7 @@ rows: [
 ],
 companion: 'Bulb wattage 9-7: front <b>high beam LED, low beam LED, side marker LED, position/daytime running/turn signal LED, mirror turn signal LED, fog lamp LED</b> — no serviceable front bulb number is printed at all. Replacing lights (LED type) 8-57 is assembly/dealer territory. <b>Trap:</b> do not buy an H11/9005-style bulb from a generic chart for this car. Type, side and trim assembly numbers HELD by VIN. Grey rows.'
 }
-], [11232,11285]);
+], [11234,11287]);
 RPF_REGISTER("g|1031", [
 {
 partId: 'transmission-fluid', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
@@ -835,7 +835,7 @@ rows: [
 ],
 companion: 'Manual p.2-16, one line for both engines: <b>9.7 US qt (9.2 L), GS ATF SP-IV-RR, Genesis/HYUNDAI genuine ATF SP-IV-RR</b> or approved brands meeting that spec — <b>SP-IV-RR, not plain SP-IV or SP4-M by assumption</b>. P.9-13 normal: <b>no check, no service required</b>; p.9-14 severe: replace every <b>60,000 miles</b>. P.9-17: red when new, darkening alone is normal, only the specified fluid. 9.7 qt is the book volume, not a proven drain-and-fill amount; gear count, procedure and filter HELD. Grey rows.'
 }
-], [11685,11803]);
+], [11687,11805]);
 RPF_REGISTER("g|1098", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '6.2L V8', y0: 2025, y1: 2025,
@@ -897,7 +897,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel (6.2L V8 Engine) section (pp.304-305) prints <b>premium unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 91 or greater, recommended</b>; 87 may be used if premium is unavailable, with reduced performance and driveability; <b>do not use any fuel labeled E85 or FlexFuel, and no gasoline over 15% ethanol</b>. TOP TIER recommended. <b>EPA disclosure:</b> the EPA\'s 2024 2WD class page read this run lists no 6.2L 2WD Sierra (the 6.2L is a 4WD application in this line), so no EPA MPG is headlined for this engine rather than borrowed from a 4WD page not read or from another engine. Tank (manual): <b>24.0 gal standard/short, 28.3 gal long box</b>. Nothing to order. Grey rows by design.'
 }
-], [12066,12212,12656,12907,18211,25001]);
+], [12068,12214,12658,12909,18213,25003]);
 RPF_REGISTER("g|1224", [
 {
 partId: 'engine-specs', make: 'Ford', model: 'Bronco Sport', engine: '2.0L EcoBoost', y0: 2025, y1: 2025,
@@ -920,7 +920,7 @@ rows: [
 ],
 companion: '2025 Ford Maverick Owner Manual (Ford, Edition date: 202410) p.368: <b>2.0L EcoBoost, displacement 1,995 cm3 (121.7 in3), compression ratio 10.8:1, firing order 1-3-4-2, coil-on-plug ignition, spark plug gap 0.65-0.75 mm (0.026-0.030 in)</b>. The 2025 book is a facelift-year book (Maverick CFE, Edition date: 202410) and its figures are scoped to 2025 only; 2022-2024 EcoBoost figures in the earlier entries are not assumed to carry over. Grey rows.'
 }
-], [13157,14405]);
+], [13159,14407]);
 RPF_REGISTER("g|1716", [
 {
 partId: 'sway-bar-link', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
@@ -972,4 +972,4 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
-], [20611,22510,22550,22590,22633]);
+], [20613,22512,22552,22592,22635]);

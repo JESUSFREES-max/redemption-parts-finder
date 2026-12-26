@@ -133,7 +133,7 @@ RPF_REGISTER("g|704", [
 ],
 "companion": "The 2023 Corolla Cross Hybrid manual's electronic key battery page specifies a CR2450 lithium battery. Trap: the gas Corolla Cross manual splits CR2016 (no smart key) vs CR2450 (smart key) — the hybrid is smart-key only and takes CR2450; do not buy a CR2016 or CR2032 for it. No verified specific listing yet — grey rows."
 }
-], [4480,4534,4546]);
+], [4482,4536,4548]);
 RPF_REGISTER("g|707", [
 {
 "partId": "key-fob-battery",
@@ -271,7 +271,7 @@ rows: [
 ],
 companion: 'The GX owner\'s manual electronic-key battery section lists the items to prepare as a flathead screwdriver, a small flathead screwdriver and a <b>lithium battery CR2032</b> — replace only with the same or equivalent type, new battery fitted with the + terminal facing up (verified in this book family in this catalog\'s live GX 550 entries). <b>The optional card key is different:</b> its battery is available only at Lexus dealers, who replace it — no cell size is published for it here. <b>Conflict flagged:</b> secondary key-battery websites claim a CR2450 cell for this truck\'s flat key — the book says CR2032 for the standard electronic key, and the code printed on the old cell is the final check before buying. Any name-brand CR2032 is the correct cell for the standard key. No verified specific listing pinned this run — grey rows.'
 }
-], [4489,4499,7427,7545,7667,7896,8071,15083,16017,16797]);
+], [4491,4501,7429,7547,7669,7898,8073,15085,16019,16799]);
 RPF_REGISTER("g|864", [
 {
 partId: 'washer-fluid', make: 'Ford', model: 'Bronco Sport', engine: '1.5L EcoBoost', y0: 2021, y1: 2024,
@@ -293,7 +293,7 @@ rows: [
 ],
 companion: 'Spec entry — the Bronco manual\'s materials table names <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant, ZC-32-B2 (U.S.), spec WSS-M14P19-A</b> (Canada: CXC-37-F/M), quantity <b>fill as required</b>; the table serves every engine and this entry scopes the record to the 2.3L trucks. Any ready-to-use washer fluid meeting the same spec is the practical fill, and a winter-rated fluid is the right fill where temperatures freeze; this entry exists so the spec is on record. No verified specific listing yet — grey rows.'
 }
-], [7631,8167]);
+], [7633,8169]);
 RPF_REGISTER("g|1375", [
 {
 partId: 'rear-brake-rotors', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
@@ -315,7 +315,7 @@ rows: [
 ],
 companion: 'No rear rotor is fitted — the rear brakes are drums (see the rear-brake-pads and rear-brake-shoes entries). No drum diameter or drum part number is printed in the owner\'s manual, so none is claimed here; drums are measured and confirmed by VIN at service time. Grey rows.'
 }
-], [14509,16626]);
+], [14511,16628]);
 RPF_REGISTER("g|1399", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -347,7 +347,7 @@ rows: [
 ],
 companion: 'The 2025 Sienna Owner Manual prints <b>no oil filter part number</b> in the pages read — the lubrication table (p.689) is a capacity table (4.5 qt with filter / 4.2 qt without), and the DIY section covers checking and adding oil, not the filter number. Filter number is therefore HELD from this source; the live 2021-2026 oil-filter entry carries its number from catalog sources, which this batch neither repeats nor extends. Change the filter with the oil and dispose of used oil and filters only in a safe and acceptable manner (book warning, DIY section). Grey rows.'
 }
-], [14755,14927,14964]);
+], [14757,14929,14966]);
 RPF_REGISTER("g|1474", [
 {
 partId: 'ac-refrigerant', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
@@ -379,7 +379,7 @@ rows: [
 ],
 companion: '<b>Held honestly — NEEDS CONFIRMATION:</b> the 2025 Owner\'s Manual read first-hand this run prints no refrigerant type and no charge amount in the sections read, and no BMW primary source read this run states one for the 2025 G70 — so neither is published here rather than asserted from the model line\'s general practice. The underhood refrigerant label on YOUR car states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
 }
-], [15505,15726,16604]);
+], [15507,15728,16606]);
 RPF_REGISTER("g|1489", [
 {
 partId: 'differential-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
@@ -400,7 +400,7 @@ rows: [
 ],
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> no Land Rover primary source read this run prints the Velar front or rear differential fluid specification or capacity, so none is headlined. Front and rear units on AWD Land Rovers do not automatically share a fluid — do not fill either axle on a generic gear-oil assumption. Confirm both specifications by VIN at a Land Rover retailer. Grey rows are placeholders only.'
 }
-], [15690,16504]);
+], [15692,16506]);
 RPF_REGISTER("g|1504", [
 {
 partId: 'ac-refrigerant', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
@@ -432,7 +432,7 @@ rows: [
 ],
 companion: '<b>HELD honestly — NEEDS CONFIRMATION:</b> no BMW primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted — the same hold as the 2025 layer. The <b>underhood refrigerant label on YOUR car</b> states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
 }
-], [15881,22998,23038]);
+], [15883,23000,23040]);
 RPF_REGISTER("g|1664", [
 {
 partId: 'power-steering-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -464,7 +464,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026, with a change</b>: the genuine 2026 owner\'s manual\'s Steering section now recommends <b>Motorcraft High Temperature Power Steering Fluid XL-22, WSS-M2C184-A1</b> to fill or top off the hydraulic system, fill as required, and states <b>MERCON LV ATF is also compatible</b> with it. The 2024 book headlined MERCON LV itself — at 2026 scope HT PSF leads and LV is the compatible alternative, the reverse of the older layer\'s order. Steering is hydraulic power-assisted with a recirculating-ball gear per Ford Media\'s 2026 sheet — there IS a reservoir and fluid on this truck. Pump, gear and hose numbers HELD. Grey rows.'
 }
-], [19699,19741,19909]);
+], [19701,19743,19911]);
 RPF_REGISTER("g|1933", [
 {
 partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -486,7 +486,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that rear shocks differ SRW vs DRW and by rear axle and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, wheel configuration and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
-], [25805,25822]);
+], [25807,25824]);
 RPF_REGISTER("g|2125", [
 {
 partId: 'leaf-spring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -588,7 +588,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32979,34026,34327,34644,35602,35710,36992,37100,37251,37384]);
+], [32981,34028,34329,34646,35604,35712,36994,37102,37253,37386]);
 RPF_REGISTER("g|2153", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -620,4 +620,4 @@ rows: [
 ],
 companion: 'Verified in GM owner-manual Replacement Bulbs charts at both ends of the run: 1999 p.6-73 low 9006 / high 9005, 2002 p.6-85 same, 2006 p.5-72 same - NO headlamp year split 1999-2006 for composite housings. LED UPGRADE (De\'s Pick standard): the LED upgrade takes the SAME sizes - 9006 LED low beam and 9005 LED high beam; the verified LED listing is still owed behind the best-value gate, so no LED row is printed yet - hunt owed, never a guessed listing. Sealed-beam work-truck housings, if fitted, are a different application - confirm housing type. When assembling any electrical connection, add dielectric grease to prevent corrosion. Grey rows - live rows owed.'
 }
-], [33928,33929,33930]);
+], [33930,33931,33932]);

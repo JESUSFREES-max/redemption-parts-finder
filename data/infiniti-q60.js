@@ -227,4 +227,4 @@ rows: [
 ],
 companion: 'Coin cell — the Q60 Owner\'s Manual\'s Intelligent Key battery replacement section states: \'Recommended battery: <b>CR2032 or equivalent</b>.\' One cell per key; the manual warns against touching the cell\'s faces and circuit board during the swap. No verified specific listing yet — grey rows.'
 }
-], [202,5747,5748,5749,5750,5751,5752,5753,5754,5755,5756,5757,5758,5759,5760,5761,5762,5763,5764,5765,5766]);
+], [202,5749,5750,5751,5752,5753,5754,5755,5756,5757,5758,5759,5760,5761,5762,5763,5764,5765,5766,5767,5768]);

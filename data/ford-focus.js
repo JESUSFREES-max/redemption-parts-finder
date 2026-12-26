@@ -385,4 +385,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no thermostat/housing number, temperature or material in manuals read. Verified context: orange coolant split by year in existing coolant entry (2017: VC-3DIL-B, WSS-M97B44-D2, 8.5 L printed). <b>Metal-over-plastic:</b> aluminum housing hunt NOT done yet, no no-metal conclusion claimed; include seal. Grey rows are placeholders only.'
 }
-], [688,689,690,691,3789,3790,3791,3792,3793,3794,3795,3796,3797,3798,9127,9128,9129,9130,9131,9132,9133,9134,9135,9136,9137,9138,9139,9140,9141,9142,9143,9144,9145,9146]);
+], [688,689,690,691,3789,3790,3791,3792,3793,3794,3795,3796,3797,3798,9129,9130,9131,9132,9133,9134,9135,9136,9137,9138,9139,9140,9141,9142,9143,9144,9145,9146,9147,9148]);

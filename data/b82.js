@@ -190,7 +190,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026, length held</b>: the genuine 2026 manual (p.232) gives the rear blade its own procedure — slide a tool under the <b>cover</b>, unhook it, lift the arm, push the <b>release lever</b> to disengage the hook — different from the front J-hook latch, so front and rear blades are not interchangeable on this evidence. Length and number not printed in the book, HELD. Grey rows.'
 }
-], [12252,12984,20472]);
+], [12254,12986,20474]);
 RPF_REGISTER("g|1300", [
 {
 partId: 'belt-tensioner', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -322,7 +322,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no tensioner part number for the 2025 Yukon was verified in a primary source read first-hand this run, so none is printed. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, p.412), read first-hand this run, prints the <b>Engine Drive Belt Routing as one diagram headed \'5.3L and 6.2L Engines\'</b> — and the live 2025 drive-belt entry, from the same page, records that the book prints no belt length, rib count or tensioner detail, and that one shared diagram does not prove one shared tensioner part number: 5.3L/6.2L tensioner interchange is <b>NEEDS CONFIRMATION</b>. Replace by VIN and match the unit removed; a chirping belt is diagnosed, not assumed to be the tensioner. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same tensioner on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [13705,13740,13806,13908,13942,13976,14042,20591,20749,20839,20910,25569,25636]);
+], [13707,13742,13808,13910,13944,13978,14044,20593,20751,20841,20912,25571,25638]);
 RPF_REGISTER("g|1332", [
 {
 partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Trax', motor: 'Gas', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -574,7 +574,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no rear brake pad part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer warns that a dual-rear-wheel truck\'s rear brakes serve a rear axle rated far above the single-rear-wheel truck\'s — never order SRW rear pads for a dually, or the reverse, on model name alone — and the live 2025 layer\'s front-brake-pads entry records the 2025 system rules: <b>pads are replaced as complete axle sets with wear sensors, the Brake Pad Life system resets front and rear separately, and sensor-less aftermarket pads force that system off</b>. Both carried as context only, never as a 2025 rear-pad source. Pads split by SRW vs DRW and brake package; match by VIN and by the pads coming off. Grey rows are placeholders only.'
 }
-], [14054,14081,14141,14430,14666,14767,14938,14973,15029,16560,16977,17467,18275,18805,18987,20974,21393,22134,22176,22499,22539,22625,22681,25802,25820]);
+], [14056,14083,14143,14432,14668,14769,14940,14975,15031,16562,16979,17469,18277,18807,18989,20976,21395,22136,22178,22501,22541,22627,22683,25804,25822]);
 RPF_REGISTER("g|1348", [
 {
 partId: 'tie-rod-end', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -736,7 +736,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no tie rod ends part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> inner and outer ends are different parts and side matters; confirm by side, position and VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [14186,14208,20854,20900,20939,21066,21195,21237,22513,22553,22593,22635,25110,25598,25653,25702]);
+], [14188,14210,20856,20902,20941,21068,21197,21239,22515,22555,22595,22637,25112,25600,25655,25704]);
 RPF_REGISTER("g|1571", [
 {
 partId: 'ac-refrigerant', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
@@ -758,7 +758,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the Ascent owner manuals read for the live entries print NO refrigerant type and NO charge quantity, and no Subaru primary source naming the 2026 car\'s refrigerant was verified this run, so neither is stated. The authority for YOUR car is its <b>underhood A/C label</b> — read it before any service, because R-134a and R-1234yf fittings and oils do not interchange. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
-], [17845,18178]);
+], [17847,18180]);
 RPF_REGISTER("g|1576", [
 {
 partId: 'complete-transmission', make: 'Mazda', model: 'Mazda3', y0: 2026, y1: 2026,
@@ -790,7 +790,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> assembly numbers are by drivetrain (FWD/AWD), build and VIN, and none was verified this run — HELD. What IS on record for this car is the fluid (own entry, carried): Toyota Genuine ATF WS, 7.7 qt reference, for the 8-speed automatic. Never substitute the Hybrid MAX 6-speed or the 2.5L Hybrid eCVT unit or their figures. Grey rows.'
 }
-], [18157,18240,18322]);
+], [18159,18242,18324]);
 RPF_REGISTER("g|1763", [
 {
 partId: 'ball-joint', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
@@ -912,4 +912,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no ball joint part number or wear specification naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Upper vs lower and load-carrying vs follower joints differ, and whether a joint services separately from its control arm is service-manual data held with the number. The 2025 truck\'s front suspension is an independent short/long-arm design with torsion bars (GMC Pressroom specifications, read first-hand this run). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Confirm by position and VIN. Grey rows are placeholders only.'
 }
-], [22029,22063,22113,22187,22221,22260,22304,22337,22482,25713,25754,25774]);
+], [22031,22065,22115,22189,22223,22262,22306,22339,22484,25715,25756,25776]);

@@ -39,7 +39,7 @@ rows: [
 ],
 companion: 'The filter sits behind the glove box and swaps in minutes with no tools; the 2022 manual warns not to remove it with the vehicle running or the ignition in ACC / ON/RUN. <b>68079487AB</b> (supersedes 68079487AA) is carried from this catalog\'s existing verified Durango cabin-filter entry (2014–2020 scope); WIX and MANN-FILTER cross data in that entry name the Durango for it, and OE-reference data read this pass lists the 68079487 family for Durango 2011–2025. Confirm by the number on the old filter before ordering. No verified specific listing yet — grey rows.'
 }
-], [52,374,8648]);
+], [52,374,8650]);
 RPF_REGISTER("g|89", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'Edge', y0: 2015, y1: 2016,
@@ -158,7 +158,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> cartridge service kit for the longitudinal 2.5T — Genesis <b>26350-2T000</b>, named for the GV80 in Smartstream FR service coverage in this catalog. <b>Rejected, as before:</b> 26320-2R000 — its manufacturer cross proves it only for the transverse Santa Fe/Sorento 2.5T, not this car. Grey rows are placeholders only.'
 }
-], [2121,2350,21540]);
+], [2121,2350,21542]);
 RPF_REGISTER("g|413", [
 {
 partId: 'transmission-fluid', make: 'Honda', model: 'Odyssey', engine: '3.5L V6', y0: 2018, y1: 2019,
@@ -180,7 +180,7 @@ rows: [
 ],
 companion: 'Each year manual read individually, 2016 through 2020: <b>Acura ATF-TYPE 3.1 or higher, change 3.5 US qt (3.3 L)</b>; the Type 3.1 bottle is <b>08200-9017</b>, already catalog-verified in this Finder. Manuals warn mixing or a lower-spec fluid can damage the transmission. <b>Traps:</b> DW-1 is the 2014-2015 6-speed fluid, ATF-Type 2.0 is the 2022+ 10-speed fluid — neither goes in this 9-speed. Sport Hybrid has no conventional automatic and is not covered. No verified specific listing yet — grey rows.'
 }
-], [2384,9376]);
+], [2384,9378]);
 RPF_REGISTER("g|424", [
 {
 partId: 'rear-brake-rotors', make: 'Volvo', model: 'S90', y0: 2017, y1: 2024,
@@ -389,7 +389,7 @@ rows: [
 ],
 companion: 'Fluid <b>verified for 2026</b>: the 2026 owner\'s manual reproduction read this run specifies <b>Acura Heavy Duty Brake Fluid, a DOT 3 fluid</b>. <b>No quantity is printed here</b> — the reproduction\'s quantity line for this item was garbled (it repeated an engine-oil figure), so none is headlined rather than guessed. Honda service information names the DOT 3 bottle as 08798-9008 elsewhere in this catalog. DOT 4 from a sealed container is a temporary top-up only per the earlier manuals; never DOT 5 silicone. Grey rows.'
 }
-], [3527,3772,3974,4179,4454,9769,11394,14936,20326]);
+], [3527,3772,3974,4179,4456,9771,11396,14938,20328]);
 RPF_REGISTER("g|853", [
 {
 partId: 'power-steering-fluid', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
@@ -411,7 +411,7 @@ rows: [
 ],
 companion: 'Spec entry — there is nothing to buy, and the manual says so. The 2020 Equinox manual’s steering section states it directly: <b>“The vehicle has electric power steering. It does not have power steering fluid. Regular maintenance is not required.”</b> There is no reservoir, no fluid spec and no service number for this car — any listing selling power steering fluid for a 2018–2022 Equinox is selling a part this car does not use. Steering effort or noise complaints on this car are an electric-assist diagnosis, not a fluid top-off. Grey rows are placeholders only — no listing exists to verify.'
 }
-], [7108,7611]);
+], [7110,7613]);
 RPF_REGISTER("g|898", [
 {
 partId: 'spark-plugs', make: 'Buick', model: 'Encore', engine: '1.4L Turbo (LE2)', y0: 2022, y1: 2022,
@@ -433,7 +433,7 @@ rows: [
 ],
 companion: '2024 manual pp.298,301: LFV VIN code T, <b>re-gapping not recommended</b>. This does NOT settle held 2022 dual-listing or unread 2023. No verified specific listing yet — grey rows.'
 }
-], [8972,9732]);
+], [8974,9734]);
 RPF_REGISTER("g|1073", [
 {
 partId: 'engine-air-filter', make: 'Subaru', model: 'WRX', y0: 2025, y1: 2025,
@@ -465,7 +465,7 @@ rows: [
 ],
 companion: 'Manual pp.500-501: unsnap clips, pull cover rearward while lifting, clean case front and rear with damp cloth, projections into slits; <b>surface with UPR printed faces upward</b>. No element number printed; 2019-2024 element interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [11978,12010,12084]);
+], [11980,12012,12086]);
 RPF_REGISTER("g|1171", [
 {
 partId: 'lug-nuts', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
@@ -487,7 +487,7 @@ rows: [
 ],
 companion: 'Manual Tires 70070800: <b>108-147 N·m (12-14 kgf·m, 80-108 ft·lbf)</b>, one range for the car, no turbo-specific figure despite its higher front pressure. Mazda prints a RANGE — a lone chart number inside it may be usable but is not the book specification, and one outside it is wrong. Thread, seat and number HELD. Grey rows.'
 }
-], [12518,12864]);
+], [12520,12866]);
 RPF_REGISTER("g|1208", [
 {
 partId: 'lug-nuts', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -539,7 +539,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 manual Capacities table (p.399) prints <b>wheel nut torque 190 Nm / 140 lb-ft</b>; tighten evenly in the proper sequence (also helps prevent brake pulsation). Thread, seat and count are not stated in the pages read — HELD. Grey rows.'
 }
-], [12992,13256,13290,13323,19434]);
+], [12994,13258,13292,13325,19436]);
 RPF_REGISTER("g|1305", [
 {
 partId: 'rear-shock-absorber', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -661,7 +661,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — rear suspension design and shock numbers are <b>not printed</b> in the 2025 owner book — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book shock page was read first-hand this run</b>. FWD vs AWD rear hardware sameness is flagged <b>NEEDS CONFIRMATION</b> (AWD adds the transfer case, propeller shaft and rear drive). Mounts and hardware audited with the job. Pre-2023 (QL) shocks are a different generation and are never extended here on habit. Numbers HELD by drive and VIN. Grey rows.'
 }
-], [13721,13820,13889,13924,13958,13992,14015,14060,14161,14182,14210,25600]);
+], [13723,13822,13891,13926,13960,13994,14017,14062,14163,14184,14212,25602]);
 RPF_REGISTER("g|1341", [
 {
 partId: 'engine-specs', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -683,7 +683,7 @@ rows: [
 ],
 companion: '2025 CX-50 Owner Manual CX-50_8MW6-EA-24B Edition 1 (617 pp.; genuine US book via disclosed manua.ls mirror) p.10-62: <b>SKYACTIV-G 2.5T — DOHC-16V in-line 4-cylinder, bore x stroke 89.0 x 100.0 mm (3.50 x 3.94 in), displacement 2,488.5 cc, compression ratio 10.5</b>. Same displacement and bore/stroke as the non-turbo engine, lower compression for boost — shared dimensions never make internal or boosted hardware interchangeable. Output figures are not printed in the owner book and are not headlined here. <b>Fence:</b> the 13.0:1 non-turbo engine and the CX-50 Hybrid are different scopes. Grey rows.'
 }
-], [14116,14253]);
+], [14118,14255]);
 RPF_REGISTER("g|1683", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
@@ -715,7 +715,7 @@ rows: [
 ],
 companion: '<b>Held honestly, with the routing fact verified:</b> the genuine 2026 hybrid owner\'s manual\'s Engine table (OM0C085U, printed p.569, read first-hand this run) verifies <b>drive belt tension: automatic adjustment</b> on the V35A-FTS, but prints <b>no belt part number and no routing diagram</b>, and no Toyota primary source read this run pinned a belt number to the 2026 hybrid Tundra — the hybrid\'s belt is not assumed identical to the gas truck\'s. Confirm by VIN at a Toyota dealer. Grey rows are placeholders only.'
 }
-], [19889,19986,19987]);
+], [19891,19988,19989]);
 RPF_REGISTER("g|1741", [
 {
 partId: 'rear-brake-rotors', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2026, y1: 2026,
@@ -757,7 +757,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no rear brake rotor part number, diameter or thickness naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed — no dimension is borrowed from the 2026 layer, the Silverado, or any other year. <b>Carried, labelled:</b> the live 2026 layer records that its manual prints no rear rotor diameter, thickness or part number, that rear rotors differ SRW vs DRW, and the related wheel-nut torque of <b>140 lb ft</b> with a warning that uneven wheel-nut torque causes pulsation and rotor damage; the live 2025 layer\'s brake-fluid entry records the system fluid as <b>GM approved DOT 4 only</b>. Both carried as context only, never as a 2025 rotor source. Rotors are replaced in axle pairs with pads as a set; confirm by axle, SRW/DRW and VIN, and measure the rotor coming off. Grey rows are placeholders only.'
 }
-], [21053,21225,25803,25821]);
+], [21055,21227,25805,25823]);
 RPF_REGISTER("g|2017", [
 {
 partId: 'engine-oil', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -929,7 +929,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26675,26883,27037,27259,27468,27713,27926,28396,29592,29748,29963,30174,30395,30795,31561,35974,37349]);
+], [26677,26885,27039,27261,27470,27715,27928,28398,29594,29750,29965,30176,30397,30797,31563,35976,37351]);
 RPF_REGISTER("g|2057", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
@@ -951,4 +951,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drain plug sealing washer on this car is covered in the oil-drain-plug entry - order from that entry. This general view exists so the washer is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29837,30053]);
+], [29839,30055]);

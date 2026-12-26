@@ -136,7 +136,7 @@ rows: [
 ],
 companion: 'Set of 6, iridium. Carried from this catalog\'s existing verified Durango 3.6L plug entries: FCA bulletin 09-013-20 lists Mopar <b>SP225755AA</b> for the 2020–2021 Durango 3.6L (AB is the later revision of the same plug), and NGK\'s catalog fits its <b>7751 (ILZKR7B11)</b> to the Durango 3.6L through 2023 by name. <b>2024 is held, on purpose:</b> the existing 2022–2023 entry stops at 2023 because no retrieved fitment line covered the 2024 Durango 3.6L, so this entry stops at 2023 too rather than guessing the carry-over. Check the gap against the under-hood emissions label. No verified specific listing yet — grey rows.'
 }
-], [51,112,476,502,1010,2016,3635,3636,5704,5915,8649]);
+], [51,112,476,502,1010,2016,3635,3636,5706,5917,8651]);
 RPF_REGISTER("g|84", [
 {
 partId: 'spark-plugs', make: 'Subaru', model: 'Crosstrek', engine: '2.5L', y0: 2021, y1: 2023,
@@ -523,7 +523,7 @@ url: 'https://www.amazon.com/dp/B07P9DZS9K?tag=redemptionm06-20' },
 ],
 companion: 'Disclosure: cartridge element <b>06L115562B</b> is carried from this catalog live 2022-2024 Golf GTI oil-filter entry, verified FOR THE GTI BY NAME there in Volkswagen of America 2020/2021 Golf/GTI charts, with maker cross <b>MANN-FILTER HU 6013 z</b> (MANN applications name the Golf VIII). The 2025 US car carries over the same EA888 evo4 engine and DSG powertrain — confirm by VIN before ordering, exactly as the live entry directs for a US car. <b>Traps from the live entry:</b> do NOT drop the B suffix (plain 06L115562 is a different listing) and MANN HU 7020 z is the diesel-family filter and does NOT fit. Grey rows only in this batch — no listing is pinned here.'
 }
-], [308,309,637,1156,1258,1281,1287,1311,1315,1322,1385,1426,1502,1521,5448,5827,15328,15589,15626,15776,16151]);
+], [308,309,637,1156,1258,1281,1287,1311,1315,1322,1385,1426,1502,1521,5450,5829,15330,15591,15628,15778,16153]);
 RPF_REGISTER("g|310", [
 {
 partId: 'cabin-air-filter', make: 'Lincoln', model: 'Corsair', y0: 2023, y1: 2024,
@@ -567,7 +567,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> cars equipped with the electronic limited-slip differential take <b>SHELL TF0870 C, 410 ± 15 mL</b> for the e-LSD, per the GV80 manual table in this catalog — a separate fill from the rear differential GL-5 oil; do not mix the two. Genesis lists an available rear e-LSD for 2026, but fitment is by trim/option — confirm your car has it before ordering. Grey rows are placeholders only.'
 }
-], [2355,21551]);
+], [2355,21553]);
 RPF_REGISTER("g|429", [
 {
 partId: 'engine-oil', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2024, y1: 2025,
@@ -698,7 +698,7 @@ rows: [
 ],
 companion: '2026 Lexus NX 350 Owner\'s Manual OMF6051U (Toyota Motor Corporation, read first-hand this run), Lubrication system pp.699-700, read first-hand this run: <b>Toyota Genuine Motor Oil or equivalent, oil grade ILSAC GF-6A multigrade, recommended viscosity SAE 0W-20; capacity 5.6 qt (5.3 L) with filter / 5.3 qt (5.0 L) without filter</b>; if SAE 0W-20 is unavailable, SAE 5W-20 may be used once and must be replaced with SAE 0W-20 at the next change. <b>Traps:</b> the NX 250\'s 0W-16 / 4.8 qt answer is the 2.5L car, not this turbo; the NX 350h and NX 450h+ take 0W-16-family fills — never mix their oil figures into the NX 350. Filter: spin-on, see the oil-filter entry (its number is carried, not 2026-headlined). Grey rows.'
 }
-], [2508,3982,4040,4049,4130,4165,5631,5797,23126]);
+], [2508,3982,4040,4049,4130,4165,5633,5799,23128]);
 RPF_REGISTER("g|919", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Dodge', model: 'Journey', engine: '3.6L V6', y0: 2011, y1: 2019,
@@ -736,7 +736,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/Fel-Pro maker line: <b>Pacifica 2017-2025, Exhaust Manifold Gasket Set, qty 1, 3.6L V6, steel</b>; no gas/PHEV split, scoped gas. FCA ZD2 lists Mopar 68093232AA exhaust flange-to-head gasket for 2022 RU 3.6L, but no maker cross proves it equals this complete set — not asserted as OE cross. Grey rows.'
 }
-], [9407,9490,9642]);
+], [9409,9492,9644]);
 RPF_REGISTER("g|935", [
 {
 partId: 'fuel-filter', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
@@ -768,7 +768,7 @@ rows: [
 ],
 companion: 'Disclosure: carried from this catalog live 2020–2024 Aviator entry, where the 2020–2023 manuals all state the <b>lifetime fuel filter is integrated with the fuel tank and needs no regular maintenance or replacement</b> — the 2025 fuel pages read this run cover quality and tank capacity and print no service filter, consistent with the carry, but the lifetime sentence itself was not re-extracted from the 2025 book this run, so the carry is stated plainly. Do not hunt an inline Motorcraft filter by Explorer habit — a restriction diagnosis goes to fuel pressure, pump module and tank. No part number exists to publish. Grey rows are placeholders only.'
 }
-], [10010,10102,16254]);
+], [10012,10104,16256]);
 RPF_REGISTER("g|999", [
 {
 partId: 'rear-differential-fluid', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2024, y1: 2024,
@@ -810,7 +810,7 @@ rows: [
 ],
 companion: '2025 Toyota Grand Highlander Hybrid Owner\'s Manual (hybrid book OM0E112U, covering the 2.5L Hybrid and the 2.4L Hybrid MAX), Specifications, printed p.576, read first-hand: the 2.5L AWD car\'s <b>rear differential (rear electric motor) fluid capacity is 1.8 qt (1.7 L), fluid type Toyota Genuine ATF WS</b>, with the book notice against another fluid type. AWD cars only. <b>Traps:</b> this unit takes ATF WS, NOT gear oil — the gas car\'s rear differential takes LT 75W-85 GL-5, and the Hybrid MAX rear transaxle takes e-Transaxle Fluid TE. Grey rows.'
 }
-], [11419,11566,11589,15278]);
+], [11421,11568,11591,15280]);
 RPF_REGISTER("g|1105", [
 {
 partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
@@ -852,7 +852,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026, number held</b>: as at the front (2026 manual pp.227-228), rear pad life is its own percentage, reset per axle, the wear sensors are part of the job, and pads go on as complete axle sets only. The car has an <b>electric parking brake</b> (p.174) — the rear service mode/procedure is not in the owner book and must come from GM service information before the calipers are touched, never forced. The rear disc is a 288 x 12 mm solid rotor (Pressroom 2026 — rotor entry). Pad, sensor and caliper numbers and brake option by VIN HELD; interchange across brake options and years NEEDS CONFIRMATION. Grey rows.'
 }
-], [12075,12221,12242,20460]);
+], [12077,12223,12244,20462]);
 RPF_REGISTER("g|1282", [
 {
 partId: 'cooling-fan', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -884,7 +884,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no fan assembly number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Fan count, shroud, motor and control integration are held with the number; do not sell a bare motor until the integration on YOUR truck is confirmed. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13594,14373,17852]);
+], [13596,14375,17854]);
 RPF_REGISTER("g|1333", [
 {
 partId: 'thermostat', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
@@ -1047,7 +1047,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no thermostat part number or opening temperature appears in the 2025 owner manual — its Motorcraft Parts table (p.416), read first-hand this run, lists no thermostat — and no Ford/Motorcraft catalog line pinning one to the 2025 Expedition was verified first-hand this run, so neither a number nor a temperature is printed; confirm whether the thermostat is serviced alone or as a housing assembly by VIN before ordering. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (Cooling System Capacity, p.405), read first-hand this run, splits the system this thermostat regulates by tow duty — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b> — filled with Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2 (p.406; the live 2025 coolant-antifreeze entry carries the full spec). <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same thermostat number on this same basis; carried as corroboration only. Do not borrow an F-150 EcoBoost thermostat number on engine-family resemblance. Grey rows are placeholders only.'
 }
-], [14071,14167,14357,14492,14550,14551,14580,14826,18153,18195,18325,21110,21323,21923,22323,25660]);
+], [14073,14169,14359,14494,14552,14553,14582,14828,18155,18197,18327,21112,21325,21925,22325,25662]);
 RPF_REGISTER("g|1815", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
@@ -1069,7 +1069,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 brake-fluid specification, so none is printed as 2026 verification — the 2026 Getting Started Guide (read first-hand this run) shows the brake fluid reservoir in the engine-compartment layout but prints no spec. This catalog verifies <b>FMVSS No.116 DOT 3 or DOT 4</b> in the 2025 BRZ manual Fluids table at the <b>2025</b> scope — that scope is pointed at, not stretched; confirm the 2026 spec from the car book or reservoir cap before buying. <b>Carried conflict, as a warning only:</b> the Toyota GR86 manual for the same hardware prints DOT 3 only — the Subaru book is the wider one, and the BRZ follows Subaru. Use only freshly opened fluid; never DOT 5 silicone. Grey rows are placeholders only.'
 }
-], [22653,22774]);
+], [22655,22776]);
 RPF_REGISTER("g|1898", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2023, y1: 2023,
@@ -1091,7 +1091,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2023: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2023 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2023 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [24461,24782]);
+], [24463,24784]);
 RPF_REGISTER("g|2151", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2004, y1: 2005,
@@ -1113,4 +1113,4 @@ rows: [
 ],
 companion: 'ACDelco 63G, quantity 8 - GM/ACDelco Duramax Maintenance Parts Guide: LLY 2004-2005 = 63G. DIESEL only. Grey rows - live rows owed.'
 }
-], [33922,33926]);
+], [33924,33928]);

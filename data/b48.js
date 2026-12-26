@@ -47,7 +47,7 @@ rows: [
 ],
 companion: 'Panel filter — Toyota <b>17801-F0080</b>, the Hybrid MAX element in Toyota\'s Fast Moving Parts chart for the Grand Highlander (the assignment this catalog already carries in the gas and Crown Hybrid MAX rows). <b>Three-way trap:</b> this car has THREE different air filters by powertrain — <b>F0080 is the MAX\'s</b>; 17801-F0050 is the GAS car\'s and 17801-F0020 is the 2.5L HYBRID\'s, and neither fits the MAX despite the shared engine family and near-identical listings. Combo listings blur all three in every direction — order by the number, not the photo. No verified specific listing yet — grey rows.'
 }
-], [630,6508]);
+], [630,6510]);
 RPF_REGISTER("g|179", [
 {
 partId: 'engine-air-filter', make: 'Dodge', model: 'Charger', y0: 2015, y1: 2023,
@@ -142,7 +142,7 @@ rows: [
 ],
 companion: 'Spin-on filter — <b>MZ690072</b> is carried from this catalog\'s existing verified 2018–2025 Eclipse Cross oil-filter entry at this same engine scope (WIX fits its WL7134 to the Eclipse Cross and lists MZ690072 in that filter\'s OE numbers; MAHLE fits its OC 196 to the Eclipse Cross GK 1.5 T-Mivec with MZ690072 in its OE list); the owner manuals do not print a filter number, so none is sourced from them. <b>Note:</b> 1230A182 is the global-market number inside the same interchange — the US service number published here is MZ690072. Fill to the facelift line — 4.3 L total with filter and cooler (see the engine-oil entry). No verified specific listing yet — grey rows.'
 }
-], [2034,2157,2234,8788]);
+], [2034,2157,2234,8790]);
 RPF_REGISTER("g|367", [
 {
 partId: 'cabin-air-filter', make: 'Infiniti', model: 'QX50', y0: 2019, y1: 2025,
@@ -185,7 +185,7 @@ rows: [
 ],
 companion: 'Behind the glovebox — the SAME element as the 2022–2024 QX60 entry in this catalog: Infiniti <b>27277-5NA1A</b> (family 27277-6CA0A/-6CA1A, FRAM cross CF12552). The filter-manufacturer application flyer behind that entry names the QX60 <b>22-25</b> on this application, and the cabin/HVAC housing did not change with the 2025 engine swap, so the element carries to the VC-Turbo car as its own 2025 entry. <b>Trap:</b> the L50 cabin element (27277-3JC1A family) does NOT fit this car. No verified specific listing yet — grey rows.'
 }
-], [2173,2183,2693,5952]);
+], [2173,2183,2693,5954]);
 RPF_REGISTER("g|385", [
 {
 partId: 'transmission-fluid', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
@@ -239,7 +239,7 @@ rows: [
 ],
 companion: 'Manual Front Axle tables in the shared Super Duty book: <b>80W-90 WSP-M2C197-A XY-80W90-QL</b> both; 9.25 <b>2.20 qt</b> (limited slip: 4.4 fl oz XL-3 included in total), 10.08 <b>2.75 qt</b>. HONEST SCOPE: pages read do not map either axle to a given F-250 trim — identify axle/VIN first, mapping HELD, do not assume the larger axle is yours. Grey rows.'
 }
-], [11712,11760]);
+], [11714,11762]);
 RPF_REGISTER("g|1197", [
 {
 partId: 'brake-fluid', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
@@ -271,7 +271,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31 Additional Maintenance: <b>brake fluid changed 3 years after registration, then every 2 years, regardless of mileage</b>, all vehicles. <b>Fluid standard HELD</b> for the US car — VW 501 14 is verified here only through 2024, <b>NEEDS CONFIRMATION</b> before printing; never DOT 5 silicone. Grey rows.'
 }
-], [12936,14277,21900]);
+], [12938,14279,21902]);
 RPF_REGISTER("g|1200", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
@@ -303,7 +303,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31: <b>dust and pollen filter every 40,000 miles or 2 years</b> — the 2-year clock usually wins. No number printed: <b>HELD</b> by VIN; previous-generation cabin filters <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [12942,14274,21906]);
+], [12944,14276,21908]);
 RPF_REGISTER("g|1243", [
 {
 partId: 'catalytic-converter', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
@@ -325,7 +325,7 @@ rows: [
 ],
 companion: 'Catalytic Converter p.170; fuel rules pp.164-165 ban leaded fuel and MMT that damage emissions hardware. Converter count, close-coupled/underfloor positions, 2.3L/2.7L/3.0L and emissions certification not printed in pages read — all HELD by VIN, both positions confirmed before selling one. Cross-engine interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [13356,13671]);
+], [13358,13673]);
 RPF_REGISTER("g|1307", [
 {
 partId: 'spare-tire', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -357,7 +357,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Tires and wheels table, read first-hand this run: <b>compact spare tire (steel wheel, if equipped) T135/90D17 on 4B x 17, LI 104, speed M, 60 psi</b>; the <b>compact spare (alloy wheel) size is based on the full-size tire equipped on the vehicle</b>. The same 2024 book carries both flat-tire procedures — with spare tire and with Tire Mobility Kit — so equipment varies by car: what YOUR car carries is read off the cargo floor, never guessed by trim. Spare wheel/tire and TMK part numbers are not printed in the owner book — HELD by VIN. Grey rows.'
 }
-], [13725,13759,25588]);
+], [13727,13761,25590]);
 RPF_REGISTER("g|1882", [
 {
 partId: 'wiper-blades', make: 'MINI', model: 'Countryman SE', motor: 'Electric', y0: 2026, y1: 2026,
@@ -379,4 +379,4 @@ rows: [
 ],
 companion: 'HELD honestly for 2026 — blade lengths and part numbers are held, exactly as the live prior-year layer holds them. Carried context, labelled: the live 2022–2025 BMW i4 entry records the replacement procedure the i4 Owner\'s Manual verifies: bring the wipers into the <b>fold-out position</b>, fold out and hold the arm firmly, <b>squeeze the retaining spring and fold up the wiper blade</b>, remove it forward from the detent, and insert the new blade in reverse order until it locks in place — never fold in or switch on a wiper with no blade installed, and make sure folded-out wipers are back on the windshield before opening the hood. No BMW source behind the live layer publishes the blade lengths, and no 2026 primary source read this run does either, so wiper-size aggregator figures are NOT printed here as fact — measure the blades coming off the car before ordering. Grey rows are placeholders only.'
 }
-], [23640,23975]);
+], [23642,23977]);

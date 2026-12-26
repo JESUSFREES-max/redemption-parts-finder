@@ -122,35 +122,47 @@ rows: [
 companion: 'Bosch catalog data lists <b>26 in driver, 17 in passenger</b> for the Q50 (confirmed for 2021 and 2023 in Bosch listings); no rear blade. Nissan OEM blade numbers are HELD — sizes only are printed. No verified specific listing yet — grey rows.'
 },
 {
-partId: 'oil-filter', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Oil Filter — Infiniti Q50 V6 Cars (15208-65F0E — NOT the 2.0t)',
+partId: 'oil-filter', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2024,
+title: 'Oil Filter — 2016–2024 Infiniti Q50 3.0t VR30DDTT (15208-65F1E)',
+oemBrand: 'Nissan (OEM)', oemPart: '15208-65F1E',
+splitWarning: '<b>ENGINE SPLIT — READ BEFORE YOU ORDER.</b> Two Q50 oil filters thread on the same and look the same — the difference is inside the can. <b>3.0t VR30DDTT cars → 15208-65F1E</b> (this entry; supersedes 15208-65F1A / 15208-65F1B; bypass valve opens at <b>250 kPa</b>). <b>3.7L cars (2014–2015) → 15208-65F0E</b> (bypass opens at 98 kPa — correct for that engine, wrong for this one). Nissan bulletin <b>NPSB/24-808</b> states 15208-65F0E <b>is not a valid replacement</b> for the VR30 filter and that using it <b>may cause premature engine wear</b>. Check your engine on the underhood emissions label or by VIN <b>BEFORE</b> you order — the wrong filter fits, and that is the trap.',
+rows: [
+{ brand: 'Nissan (OEM)', part: '15208-65F1E', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '15208-65F1E', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Spin-on filter — Nissan <b>15208-65F1E</b> for the 3.0t VR30DDTT cars, superseding 15208-65F1A → 15208-65F1B → 15208-65F1E. Settled 2026-12-26 on Nissan dealer bulletin <b>NPSB/24-808</b> (the 65F1 family bypass opens at 250 kPa; 15208-65F0E opens at 98 kPa and is named in the bulletin as not a valid replacement for this engine), with Z1 Motorsports Q50 application data agreeing. Aftermarket cross: <b>WIX 51358</b>. <b>Trap:</b> the 2.0t takes a different, Mercedes-sourced filter — HELD, do not apply 65F1E to it. No verified specific listing yet — grey rows; listing hunts owed behind the best-value gate.'
+},
+{
+partId: 'oil-filter', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2018,
+title: 'Oil Filter — Infiniti Q50 3.7L / 3.5L Hybrid V6 Cars (15208-65F0E — NOT the 3.0t, NOT the 2.0t)',
 oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+splitWarning: '<b>ENGINE SPLIT — READ BEFORE YOU ORDER.</b> This is the <b>3.7L / 3.5L Hybrid</b> filter, <b>15208-65F0E</b> (bypass opens at 98 kPa — the spec for these engines). <b>3.0t VR30DDTT cars (2016 and later) take a different filter, 15208-65F1E</b> (250 kPa bypass) — Nissan bulletin NPSB/24-808 says 65F0E is not a valid replacement for the VR30 and may cause premature engine wear. The two filters thread on the same; check your engine on the underhood emissions label or by VIN <b>BEFORE</b> you order.',
 rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: 'Spin-on filter — Nissan <b>15208-65F0E</b> for the 3.7L, 3.5L Hybrid and 3.0t VR30 cars, confirmed for the Q50 by name in Purolator and ECOGARD maker catalog fitments. <b>Flagged:</b> both confirmations are filter-maker catalogs, not a Nissan EPC page — an EPC confirmation is still wanted. <b>Trap:</b> the 2.0t takes a different, Mercedes-sourced filter — HELD, do not apply 65F0E to it. No verified specific listing yet — grey rows.'
+companion: 'Spin-on filter — Nissan <b>15208-65F0E</b> for the 3.7L and 3.5L Hybrid cars, confirmed for the Q50 by name in Purolator and ECOGARD maker catalog fitments. <b>3.0t VR30 cars are no longer covered by this entry</b> — they take 15208-65F1E (see the split warning above; settled 2026-12-26 on Nissan bulletin NPSB/24-808). <b>Trap:</b> the 2.0t takes a different, Mercedes-sourced filter — HELD, do not apply 65F0E to it.'
 },
 {
 partId: 'front-brake-pads', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Front Brake Pads (Standard) — Infiniti Q50 (Brembo P 56 106 — OEM number HELD)',
-oemBrand: 'Brembo (maker data)', oemPart: 'Brembo P 56 106 (FMSI D1736)',
+title: 'Front Brake Pads (Standard) — Infiniti Q50 (Nissan D1060-4GA0A / Brembo P 56 106)',
+oemBrand: 'Nissan (OEM)', oemPart: 'D1060-4GA0A',
 rows: [
 { brand: 'Brembo', part: 'P 56 106', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'PowerStop', part: '17-1736 (front axle set - standard brakes only)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FPowerstop%2FBrake_Pad_Set%2F2019%2FLuxe%2F6_Cyl_3-dot-0L%2FP15171736.html' }, { brand: 'Brembo', part: 'P56106N (front axle set - standard brakes only)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FBrembo%2FBrake_Pad_Set%2F2019%2FLuxe%2F6_Cyl_3-dot-0L%2FBRP56106N.html' }, { brand: 'Brembo', part: 'P 56 106', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: 'Maker row carries this entry: <b>Brembo\'s own catalog</b> number <b>P 56 106</b> (Akebono system, FMSI D1736 shape) for the standard (non-Sport) Q50 front brake. <b>OEM number HELD:</b> D1060-4GA0A / -4GA5A / -4CC0A all appear in cross lists and no EPC source separates them, so none is printed as the Q50 number. <b>Sport / Red Sport cars are different</b> (Akebono 4-piston, 355 mm discs) — their pad number is held entirely; do not use this pad on a Sport. No verified specific listing yet — grey rows.'
+companion: 'Maker row carries this entry: <b>Brembo\'s own catalog</b> number <b>P 56 106</b> (Akebono system, FMSI D1736 shape) for the standard (non-Sport) Q50 front brake. <b>OEM number SETTLED 2026-12-26: D1060-4GA0A</b> (Akebono ACT1736 interchange; supersession D1060-4GA0B also appears in maker crosses) — the -4GA5A / -4CC0A candidates from cross lists are NOT printed. <b>Sport / Red Sport cars are different</b> (Akebono 4-piston, 355 mm discs): their front pad is <b>D1060-JL00J</b> (superseded by D1M60-JL00B; FMSI D1346; Brembo P56089N), settled 2026-12-26 — do not use the standard pad on a Sport. OEM-number listing hunts owed behind the best-value gate.'
 },
 {
 partId: 'front-brake-rotors', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Front Brake Rotors (Standard) — Infiniti Q50 (320 mm x 28 mm — OEM number HELD)',
-oemBrand: 'Brembo (maker data)', oemPart: '320 mm x 28 mm vented (OEM number HELD)',
+title: 'Front Brake Rotors (Standard) — Infiniti Q50 (40206-4GA0A — 320 mm x 28 mm)',
+oemBrand: 'Nissan (OEM)', oemPart: '40206-4GA0A',
 rows: [
-{ brand: 'Brembo', part: '320 mm x 28 mm (number held)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Brembo', part: '320 mm x 28 mm (number held)', price: '—', where: 'eBay', nolisting: true }
+{ brand: 'Nissan (OEM)', part: '40206-4GA0A (320 mm x 28 mm)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '40206-4GA0A (320 mm x 28 mm)', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: 'Dimensional entry — the standard Q50 front disc is <b>320 mm diameter x 28 mm, vented</b> (Brembo dimensional data, corroborated by Infiniti trim specs at 12.6 in). <b>OEM number HELD</b> between 40206-4GA0A and 40206-3JA0A in cross data. <b>Sport cars take a 355 mm x 32 mm disc</b> (cross-verified to 40206-JL00A in two catalogs) — measure your disc before ordering. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
+companion: 'The standard Q50 front disc is <b>320 mm diameter x 28 mm, vented</b> (Brembo dimensional data, corroborated by Infiniti trim specs at 12.6 in). <b>OEM number SETTLED 2026-12-26: 40206-4GA0A</b> (multiple catalogs list it for the Q50; the rival candidate 40206-3JA0A is dropped). <b>Sport cars take a 355 mm x 32 mm disc, 40206-JL00A</b> (cross-verified in two catalogs; thickness is <b>32 mm</b> — a 33 mm figure seen in one draft was an inch-conversion error) — measure your disc before ordering. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows; listing hunts owed behind the best-value gate.'
 },
 {
 partId: 'spark-plugs', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
@@ -160,17 +172,27 @@ rows: [
 { brand: 'Nissan (OEM)', part: 'Spark plugs (numbers held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Nissan (OEM)', part: 'Spark plugs (numbers held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: 'Held-spec entry — <b>no plug is printed for any Q50 engine yet, on purpose:</b> the VR30 candidates conflict (22401-5CA1D in secondary guides and an NGK cross vs 22401-4GA1C / NGK DILKAR8K9G claimed for 2022–2024, with conflicting gaps), and the 3.7L / Hybrid / 2.0t candidates come from sibling-car applications, not a Q50 primary listing. No NGK-own or Nissan EPC page naming a Q50 plug was retrieved. <b>Confirm by VIN at an Infiniti dealer.</b> No verified specific listing yet — grey rows.'
+companion: 'Held-spec entry — <b>no plug is printed for any Q50 engine yet, on purpose:</b> the VR30 plug for 2016–2022 is settled in its own entry (22401-5CA1D, PartSouq EPC) and the 22401-4GA1C / NGK DILKAR8K9G claim for 2022–2024 VR30 cars remains unverified in any primary source, and the 3.7L / Hybrid / 2.0t candidates come from sibling-car applications, not a Q50 primary listing. No NGK-own or Nissan EPC page naming a plug for the engines still held here was retrieved. <b>Confirm by VIN at an Infiniti dealer.</b> No verified specific listing yet — grey rows.'
+},
+{
+partId: 'spark-plugs', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
+title: 'Spark Plugs - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (22401-5CA1D)',
+oemBrand: 'Nissan (OEM)', oemPart: '22401-5CA1D',
+rows: [
+{ brand: 'Nissan (OEM)', part: '22401-5CA1D', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '22401-5CA1D', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Settled 2026-12-26 from the PartSouq EPC Q50 ignition diagram: <b>22401-5CA1D</b>, qty 6 — the plug is the <b>NGK DILKAR8K8G</b> (NGK stock no. 96008), iridium, heat range 8, gap <b>0.8 mm (0.032 in)</b>, 14 mm hex, 12 mm thread (NGK application data). This settles, for the 2016–2022 VR30 cars scoped here, the conflict the general Q50 plug entry held open: the rival 22401-4GA1C / NGK DILKAR8K9G claim for 2022–2024 appears only in secondary sources and was not confirmed in the EPC, and 2023–2024 VR30 cars stay under the general entry\'s held note. No verified specific listing yet — grey rows; listing hunts owed behind the best-value gate (a set of 6 is the job quantity).'
 },
 {
 partId: 'cabin-air-filter', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Cabin Air Filter — Infiniti Q50 (OEM number HELD — conflict, see note)',
-oemBrand: 'Nissan (OEM)', oemPart: 'OEM number HELD (see note)',
+title: 'Cabin Air Filter — Infiniti Q50 (27277-4HH0A / B7277-1CA1A)',
+oemBrand: 'Nissan (OEM)', oemPart: '27277-4HH0A / B7277-1CA1A',
 rows: [
-{ brand: 'Nissan (OEM)', part: 'Cabin air filter (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Cabin air filter (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
+{ brand: 'Nissan (OEM)', part: '27277-4HH0A / B7277-1CA1A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '27277-4HH0A / B7277-1CA1A', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: 'Held-spec entry — OEM claims conflict across maker crosses (B7277-1CA0A / -1CA1A in WIX data for the V6 cars vs 27277-EG025 in a FRAM cross vs 27277-4HH0A for the 2.0t in WIX data), suggesting a year/engine split no primary source retrieved resolves. <b>No number is printed as verified — confirm by VIN.</b> No verified specific listing yet — grey rows.'
+companion: 'Settled 2026-12-26 from the PartSouq EPC: both <b>27277-4HH0A</b> and <b>B7277-1CA1A</b> are genuine Q50 A/C filter kits (B7277-1CA1B appears in cross lists as the successor to B7277-1CA1A) — the conflict this entry held open is resolved; the FRAM-cross 27277-EG025 is NOT a Q50 number and is dropped. Maker cross: <b>WIX 24479</b> (230.9 x 199.9 x 30.0 mm). Which of the pair ties to which trim/climate package was not separated by a primary source — <b>confirm by VIN before ordering</b>. No verified specific listing yet — grey rows; listing hunts owed behind the best-value gate.'
 },
 // Batch 613: Infiniti Q50 VR30 depth — built 2026-12-10.
 {
@@ -383,7 +405,7 @@ rows: [
 { brand: 'Gates', part: 'K060766A (each - Micro-V, 6 ribs)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FGates%2FSerpentine_Belt%2F2016%2FPremium%2F6_Cyl_3-dot-0L%2FGATK060766A.html' },
 { brand: 'Nissan (OEM)', part: '11720-5CA0A', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'Infiniti TSB <b>EM16-006b / ITB17-004b</b> (Aug 7 2019, NHTSA MC-10164638): applied 2016-2017 Q50 V37, engine VR30DDTT, not hybrid, <b>Accessory Drive Belt 11720-5CA0A qty 1 if needed</b>. <b>Source-backed context:</b> bulletin is belt noisy or come OFF the idler pulley; remedy checks alignment and re-aligns A/C compressor — it does <b>not</b> establish a tensioner-failure flag or tensioner number. 2018-2022 not verified by this TSB; check bulletin VIN applicability. <b>Stocked 2026-12-20:</b> Dayco A060767 and Gates K060766A are both Guaranteed to Fit the 2016 and 2017 Q50 3.0L on CarParts (interchange 6PK1951A printed on both pages; the OE number itself is not printed there, so the fit guarantee + interchange chain carry these rows).'
+companion: 'Infiniti TSB <b>EM16-006b / ITB17-004b</b> (Aug 7 2019, NHTSA MC-10164638): applied 2016-2017 Q50 V37, engine VR30DDTT, not hybrid, <b>Accessory Drive Belt 11720-5CA0A qty 1 if needed</b>. <b>Source-backed context:</b> bulletin is belt noisy or come OFF the idler pulley; remedy checks alignment and re-aligns A/C compressor — it does <b>not</b> establish a tensioner-failure flag or tensioner number. 2018-2022 not verified by this TSB; check bulletin VIN applicability. <b>Stocked 2026-12-20:</b> Dayco A060767 and Gates K060766A are both Guaranteed to Fit the 2016 and 2017 Q50 3.0L on CarParts (interchange 6PK1951A printed on both pages; the OE number itself is not printed there, so the fit guarantee + interchange chain carry these rows). <b>Supersession:</b> 11720-5CA0A is superseded by <b>11720-5CA0B</b> (settled 2026-12-26; OEM listings + Goodyear interchange) — order 5CA0B where stocked; the Dayco/Gates rows above interchange to the same belt.'
 },
 {
 partId: 'tie-rod-inner', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2017, y1: 2019,
@@ -1078,13 +1100,13 @@ companion: '<b>Held honestly:</b> an oil drain plug gasket IS fitted; its number
 },
 {
 partId: 'rear-brake-pads', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Rear Brake Pads - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Rear Brake Pads - number HELD',
+title: 'Rear Brake Pads - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (D4060-6HH0A / Sport D4060-JL00J)',
+oemBrand: 'Nissan (OEM)', oemPart: 'D4060-6HH0A',
 rows: [
-{ brand: 'Infiniti', part: 'Rear Brake Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Rear Brake Pads - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'D4060-6HH0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'D4060-6HH0A', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: '<b>Held honestly:</b> rear brake pads ARE fitted; their number was not verified in this build - pads are replaced on proven thickness, wear pattern and rotor condition, and the pad shape removed is matched before buying. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: 'Settled 2026-12-26: non-Sport rear pad <b>D4060-6HH0A</b> (Brembo P56046N OE list; Centric interchange ties it to FMSI D905). <b>Sport cars take D4060-JL00J</b> (FMSI D1347; Brembo P56095N — 100 x 60 x 14 mm). Rear discs: Sport 13.8 in, non-Sport 12.1 in — measure before ordering if the trim is uncertain. Pads are replaced on proven thickness, wear pattern and rotor condition, and the pad shape removed is matched before buying. When assembling any electrical connection, add dielectric grease to prevent corrosion. No verified specific listing yet — grey rows; listing hunts owed behind the best-value gate.'
 },
 {
 partId: 'rear-brake-rotors', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
@@ -1398,13 +1420,13 @@ companion: '<b>Held honestly:</b> ground straps ARE fitted; their numbers by pos
 },
 {
 partId: 'ignition-coils', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Ignition Coils - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Ignition Coils - number HELD',
+title: 'Ignition Coils - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (22448-5CA0A)',
+oemBrand: 'Nissan (OEM)', oemPart: '22448-5CA0A',
 rows: [
-{ brand: 'Infiniti', part: 'Ignition Coils - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Ignition Coils - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '22448-5CA0A', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '22448-5CA0A', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: '<b>Held honestly:</b> ignition coils ARE fitted, one per cylinder on this coil-on-plug engine; their number was not verified in this build - a coil fault is proven by swapping the suspect coil to another cylinder and confirming the misfire follows it before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1634-1638, Q50 VR30 cooling, brakes, suspension, electrical and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: 'Settled 2026-12-26 from the PartSouq EPC (Q50 ignition diagram), with the Z1 Motorsports OEM coil listing agreeing: <b>22448-5CA0A</b>, one per cylinder on this coil-on-plug engine. Maker crosses: <b>NGK 49182, Hitachi IGC0098, Standard UF819</b>. A claimed supersession to 22448-5CA0D was NOT verified and is not printed. A coil fault is proven by swapping the suspect coil to another cylinder and confirming the misfire follows it before a coil is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. No verified specific listing yet — grey rows; listing hunts owed behind the best-value gate.'
 },
 {
 partId: 'fuel-pump', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
@@ -1958,23 +1980,23 @@ companion: '<b>Held honestly:</b> turbo-to-catalyst gaskets ARE fitted on this t
 },
 {
 partId: 'serpentine-belt', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Serpentine Belt - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Serpentine Belt - number HELD',
+title: 'Serpentine Belt - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (11720-5CA0B)',
+oemBrand: 'Nissan (OEM)', oemPart: '11720-5CA0B',
 rows: [
-{ brand: 'Infiniti', part: 'Serpentine Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Serpentine Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '11720-5CA0B', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '11720-5CA0B', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> a serpentine drive belt IS fitted; its number was not verified in this build - a belt is condemned on proven cracking, glazing, noise or stretch measurement, and the tensioner and pulleys are proven at the same time. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: 'Settled 2026-12-26: <b>11720-5CA0B</b> (supersedes 11720-5CA0A; OEM listings + Goodyear interchange; the 2016–2017 number 11720-5CA0A is TSB-verified in the drive-belt entry, Infiniti TSB EM16-006b / ITB17-004b). Same belt as the drive-belt entries for this car — the number is kept identical across all three entries on purpose. A belt is condemned on proven cracking, glazing, noise or stretch measurement, and the tensioner and pulleys are proven at the same time. No verified specific listing yet — grey rows; listing hunts owed behind the best-value gate.'
 },
 {
 partId: 'drive-belt', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2018, y1: 2022,
-title: 'Drive Belt - 2018-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Drive Belt - number HELD',
+title: 'Drive Belt - 2018-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (11720-5CA0B)',
+oemBrand: 'Nissan (OEM)', oemPart: '11720-5CA0B',
 rows: [
-{ brand: 'Infiniti', part: 'Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '11720-5CA0B', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: '11720-5CA0B', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: '<b>Held honestly:</b> the drive belt arrangement for this car was not verified in this build - which belt circuits the specific car carries is confirmed on the car before ordering. Scoped 2018-2022 here because a separate 2016-2017 drive belt entry already exists for this car. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: 'Settled 2026-12-26: <b>11720-5CA0B</b>, which supersedes 11720-5CA0A (OEM listings state the supersession; the Goodyear interchange lists both numbers for this belt; effective lengths run 1946–1951 mm, 6PK class). The 2016–2017 entry carries the TSB-verified 5CA0A (Infiniti TSB EM16-006b / ITB17-004b) — 5CA0B is its current-production successor, so order 5CA0B where stocked. A belt is condemned on proven cracking, glazing, noise or stretch measurement, and the tensioner and pulleys are proven at the same time. No verified specific listing yet — grey rows; listing hunts owed behind the best-value gate.'
 },
 {
 partId: 'water-pump-drive-belt', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
@@ -2118,13 +2140,13 @@ companion: '<b>Held honestly:</b> A/C O-rings ARE fitted at the system joints; t
 },
 {
 partId: 'headlight-bulb', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Headlight Bulb - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Headlight Bulb - number HELD',
+title: 'Headlight Bulb - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (Sealed LED — no replaceable bulb)',
+oemBrand: 'Infiniti', oemPart: 'Sealed LED headlamp — no replaceable low-beam bulb',
 rows: [
-{ brand: 'Infiniti', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true },
+{ brand: 'Infiniti', part: 'Sealed LED headlamp assembly (no bulb to order)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Infiniti', part: 'Sealed LED headlamp assembly (no bulb to order)', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: '<b>Held honestly:</b> the headlight bulb arrangement for this car was not verified in this build - whether the specific car carries serviceable bulbs or sealed LED units is confirmed on the car before ordering; a lighting fault is proven by power, ground and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+companion: 'Settled 2026-12-26: this car has <b>sealed LED headlamp assemblies — there is no replaceable low-beam bulb to order</b>. Standard and AFS (adaptive) assemblies are NOT interchangeable; assembly numbers by side remain HELD in the headlight-assembly entry. A lighting fault is proven by power, ground and circuit testing first, before an assembly is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Grey rows are placeholders only — no bulb listing will be stocked for this entry.'
 },
 {
 partId: 'headlight-assembly', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
@@ -4556,4 +4578,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. center caps split by wheel form (diameter and finish differ by wheel); a cap is matched by the wheel fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [201,4199,4200,4201,4202,4203,4204,4205,4206,4207,4208,4209,4210,9608,9609,9610,9611,9612,9613,9614,9615,9616,9617,9618,9619,9620,9621,9622,9623,9624,9625,9626,9627,9628,9629,28866,28867,28868,28869,28870,28871,28872,28873,28874,28875,28876,28877,28878,28879,28880,28881,28882,28883,28884,28885,28886,28887,28888,28889,28890,28891,28892,28893,28894,28895,28896,28897,28898,28899,28900,28901,28902,28903,28904,28905,28906,28907,28908,28909,28910,28911,28912,28913,28914,28915,28916,28917,28918,28919,28920,28921,28922,28923,28924,28925,28926,28927,28928,28929,28930,28931,28932,28933,28934,28935,28936,28937,28938,28939,28940,28941,28942,28943,28944,28945,28946,28947,28948,28949,28950,28951,28952,28953,28954,28955,28956,28957,28958,28959,28960,28961,28962,28963,28964,28965,28966,28967,28968,28969,28970,28971,28972,28973,28974,28975,28976,28977,28978,28979,28980,28981,28982,28983,28984,28985,28986,28987,28988,28989,28990,28991,28992,28993,28994,28995,28996,28997,28998,28999,29000,29001,29002,29003,29004,29005,29006,29007,29008,29009,29010,29011,29012,29013,29014,29015,29016,29017,29018,29019,29020,29021,29022,29023,29024,29025,29026,29027,29028,29029,29030,29031,29032,29033,29034,29035,29036,29037,29038,29039,29040,29041,29042,29043,29044,29045,29046,29047,29048,29049,29050,29051,29052,29053,29054,29055,29056,29057,29058,29059,29060,29061,29062,29063,29064,29065,29066,29067,34824,34825,34826,34827,34828,34829,34830,34831,34832,34833,34834,34835,34836,34837,34838,34839,34840,34841,34842,34843,34844,34845,34846,34847,34848,34849,34850,34851,34852,34853,34854,34855,34856,34857,34858,34859,34860,34861,34862,34863,34864,34865,34866,34867,34868,34869,34870,34871,34872,34873,34874,34875,34876,34877,34878,34879,34880,34881,34882,34883,34884,34885,34886,34887,34888,34889,34890,34891,34892,34893,34894,34895,34896,34897,34898,34899,34900,34901,34902,34903,34904,34905,34906,34907,34908,34909,34910,34911,34912,34913,34914,34915,34916,34917,34918,34919,34920,34921,34922,34923,34924,34925,34926,34927,34928,34929,34930,35036,35037,35038,35039,35040,35041,35042,35043,35044,35045,35046,35047,35048,35049,35050,35051,35052,35053,35054,35055,35056,35057,35058,35059,35060,35061,35062,35063,35064,35065,35066,35067,35068,35069,35070,35071,35072,35073,35074,35075,35076,35077,35078,35079,35080,35081,35082,35083,35084,35085,35086,35087,35088,35089,35090,35091,35092,35093,35094,35095,35096,35097,35098,35099,35100,35101,35102,35103,35104,35105,35106,35107,35108,35109,35110,35111,35112,35113,35114,35115,35116,35117,35118,35119,35120,35121,35122,35123,35124,35125,35126,35127,35128,35129,35130,35131,35132,35133,35134,35135,35136,35137,35138,35139,35140,35141,35142]);
+], [201,4199,4200,4201,4202,4203,4204,4205,4206,4207,4208,4209,4210,4211,4212,9610,9611,9612,9613,9614,9615,9616,9617,9618,9619,9620,9621,9622,9623,9624,9625,9626,9627,9628,9629,9630,9631,28868,28869,28870,28871,28872,28873,28874,28875,28876,28877,28878,28879,28880,28881,28882,28883,28884,28885,28886,28887,28888,28889,28890,28891,28892,28893,28894,28895,28896,28897,28898,28899,28900,28901,28902,28903,28904,28905,28906,28907,28908,28909,28910,28911,28912,28913,28914,28915,28916,28917,28918,28919,28920,28921,28922,28923,28924,28925,28926,28927,28928,28929,28930,28931,28932,28933,28934,28935,28936,28937,28938,28939,28940,28941,28942,28943,28944,28945,28946,28947,28948,28949,28950,28951,28952,28953,28954,28955,28956,28957,28958,28959,28960,28961,28962,28963,28964,28965,28966,28967,28968,28969,28970,28971,28972,28973,28974,28975,28976,28977,28978,28979,28980,28981,28982,28983,28984,28985,28986,28987,28988,28989,28990,28991,28992,28993,28994,28995,28996,28997,28998,28999,29000,29001,29002,29003,29004,29005,29006,29007,29008,29009,29010,29011,29012,29013,29014,29015,29016,29017,29018,29019,29020,29021,29022,29023,29024,29025,29026,29027,29028,29029,29030,29031,29032,29033,29034,29035,29036,29037,29038,29039,29040,29041,29042,29043,29044,29045,29046,29047,29048,29049,29050,29051,29052,29053,29054,29055,29056,29057,29058,29059,29060,29061,29062,29063,29064,29065,29066,29067,29068,29069,34826,34827,34828,34829,34830,34831,34832,34833,34834,34835,34836,34837,34838,34839,34840,34841,34842,34843,34844,34845,34846,34847,34848,34849,34850,34851,34852,34853,34854,34855,34856,34857,34858,34859,34860,34861,34862,34863,34864,34865,34866,34867,34868,34869,34870,34871,34872,34873,34874,34875,34876,34877,34878,34879,34880,34881,34882,34883,34884,34885,34886,34887,34888,34889,34890,34891,34892,34893,34894,34895,34896,34897,34898,34899,34900,34901,34902,34903,34904,34905,34906,34907,34908,34909,34910,34911,34912,34913,34914,34915,34916,34917,34918,34919,34920,34921,34922,34923,34924,34925,34926,34927,34928,34929,34930,34931,34932,35038,35039,35040,35041,35042,35043,35044,35045,35046,35047,35048,35049,35050,35051,35052,35053,35054,35055,35056,35057,35058,35059,35060,35061,35062,35063,35064,35065,35066,35067,35068,35069,35070,35071,35072,35073,35074,35075,35076,35077,35078,35079,35080,35081,35082,35083,35084,35085,35086,35087,35088,35089,35090,35091,35092,35093,35094,35095,35096,35097,35098,35099,35100,35101,35102,35103,35104,35105,35106,35107,35108,35109,35110,35111,35112,35113,35114,35115,35116,35117,35118,35119,35120,35121,35122,35123,35124,35125,35126,35127,35128,35129,35130,35131,35132,35133,35134,35135,35136,35137,35138,35139,35140,35141,35142,35143,35144]);

@@ -148,7 +148,7 @@ rows: [
 ],
 companion: 'Verified — from Toyota\'s parts catalog (the owner manuals print no pad numbers; their brake content is the fluid spec and the 0.04 in. / 1.0 mm pad wear limit in the brake-fluid entry): rear pads <b>04466-42080</b> for the 2021–2024 Venza, already verified in this catalog at the motor scope. This car has an <b>electric parking brake</b> — the rear calipers must be put into service mode before the pistons are retracted; forcing them back without the procedure damages the actuators. Compare pad shape and hardware against the pads coming off YOUR car and confirm by VIN if in doubt. No verified specific listing in this entry — grey rows.'
 }
-], [1908,1923,1942,4331,8007]);
+], [1908,1923,1942,4333,8009]);
 RPF_REGISTER("g|324", [
 {
 partId: 'rear-brake-rotors', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2023, y1: 2026,
@@ -206,7 +206,7 @@ note: 'North America-built cars take rear rotor <b>42431-06180</b>, paired with 
 },
 companion: 'Japan-built rear rotor <b>42431-78010</b>, a SOLID rear disc — Toyota\'s FMPC brake chart row for the 04466-42080 pad family, identical for Hybrid and gas. <b>Trap:</b> the RAV4 Prime\'s rear rotor 42431-42080 is a 317 mm VENTED disc for a different brake and does NOT fit the Hybrid; 42431-42060 / 42431-0R010 / 42431-0R020 are previous-generation (XA40) discs. No verified specific listing yet — grey rows.'
 }
-], [1925,4333,5534]);
+], [1925,4335,5536]);
 RPF_REGISTER("g|408", [
 {
 partId: 'wiper-blades', make: 'Subaru', model: 'Legacy', y0: 2020, y1: 2025,
@@ -296,7 +296,7 @@ rows: [
 ],
 companion: 'The in-cabin filter is a PAIR — two stacked elements (Tesla <b>1107681-00-A</b>, revisions -00-B/-00-C) in the passenger-footwell HVAC module; ordering one filter is half a job. Number <b>carried</b> from the verified 2020–2024 Model Y layer (MANN FP 25 015 / FRAM CF12774 cross data names Model 3 AND Model Y). Tesla\'s own Model Y Do It Yourself guide, read first-hand this run, still prescribes <b>cabin air filter replacement every 2 years</b> and the two-filter footwell procedure for the current car. <b>2025 caution:</b> the 2025 model year spans the pre-refresh car and the refreshed car built from about February 2025, whose HVAC trim changed — read the number on the filters removed before ordering. <b>Warning:</b> orange high-voltage cables sit on the filter cover — Tesla\'s own procedure carries an injury warning. Carried, labelled carried, not dressed as 2025-verified. Grey rows are placeholders only.'
 }
-], [2541,2542,21158,25005]);
+], [2541,2542,21160,25007]);
 RPF_REGISTER("g|549", [
 {
 partId: 'lug-nuts', make: 'BMW', model: 'i5', motor: 'Electric', y0: 2024, y1: 2025,
@@ -352,7 +352,7 @@ rows: [
 ],
 companion: 'Spec entry — the NX 250\'s owner\'s manual (Lubrication system, NX250) specifies <b>Toyota Genuine Motor Oil SAE 0W-16</b>, ILSAC GF-6B, capacity <b>4.8 qt (4.5 L) with filter</b> / 4.4 qt without. If 0W-16 is unavailable, 0W-20 may be used once and must be replaced with 0W-16 at the next change. <b>The turbo car differs:</b> the NX 350 takes 0W-20 and MORE of it (5.6 qt) — do not swap the two cars\' oil specs. Filter: spin-on 90915-YZZN1 (entry in this catalog). No verified specific listing yet — grey rows.'
 }
-], [3962,4256,5787]);
+], [3962,4258,5789]);
 RPF_REGISTER("g|693", [
 {
 partId: 'transfer-case-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -414,7 +414,7 @@ rows: [
 ],
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.557 names the transfer oil directly: <b>Hypoid Super-S GL-5 synthetic 75W-90</b> or equivalent. Note the book\'s wording differs from the rear differential\'s semi-synthetic 75W-90 on the same page — <b>similar names, separately specified; do not conflate the bottles</b>. No capacity printed; the 2026 schedule (p.543) inspects transfer case oil at 60,000 mi on AWD. AWD only. Grey rows.'
 }
-], [4388,6137,12818,17208,18330,21860]);
+], [4390,6139,12820,17210,18332,21862]);
 RPF_REGISTER("g|711", [
 {
 "partId": "power-steering-fluid",
@@ -512,7 +512,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> carried from this catalog\'s live 2025 Pathfinder entry — <b>electric power steering, and no steering fluid appears in the fluids table</b>; the 2026 fluids table read first-hand this run (p.660) likewise lists no steering fluid (fuel, oil, coolant, Matic R, differential, coupling, transfer, brake DOT 3, NLGI No.2 grease, A/C, washer only). ATF or steering fluid sold as a 2026 Pathfinder steering service is a wrong-part trap. Grey rows.'
 }
-], [4494,4504,12573,13852,14052,18348]);
+], [4496,4506,12575,13854,14054,18350]);
 RPF_REGISTER("g|840", [
 {
 partId: 'brake-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
@@ -584,7 +584,7 @@ rows: [
 ],
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.278, direct: <b>Brake Master Cylinder: Mopar DOT 3 Brake Fluid, SAE J1703</b> — the only brake-fluid line read in the 2026 chassis table. The 2025 book\'s SRT DOT 4 fallback wording was NOT re-read in the 2026 book this run, so it is not printed as 2026 fact. Pads/rotors by trim (R/T 392 wears Brembos) HELD. Grey rows.'
 }
-], [6493,8078,8446,18039,19088,19366,21995]);
+], [6495,8080,8448,18041,19090,19368,21997]);
 RPF_REGISTER("g|992", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2025, y1: 2025,
@@ -626,7 +626,7 @@ rows: [
 ],
 companion: 'Torque entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Capacities table (p.378) prints a single line — <b>Wheel Nut Torque 190 Nm / 140 lb ft</b> — with <b>no separate dual-rear-wheel figure</b>; the same 140 lb ft governs SRW and DRW trucks. <b>DRW-specific service:</b> the manual\'s schedule directs, for <b>vehicles with dual wheels, check dual wheel nut torque at 100, 1,000 and 6,000 miles</b> of driving when the vehicle is new or a wheel is serviced, and its tire section covers dual-wheel tightening sequence and clean mounting surfaces. Thread, seat and nut part numbers HELD. Grey rows.'
 }
-], [11334,11477,11748,19850]);
+], [11336,11479,11750,19852]);
 RPF_REGISTER("g|1168", [
 {
 partId: 'coolant-antifreeze', make: 'Mazda', model: 'Mazda3', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -658,7 +658,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) pp.10-64/10-65: coolant is <b>FL-22 type</b>; the 2.5T takes <b>7.9 L (8.3 US qt) for the engine</b>, plus a separately listed water-cooled charge-air cooler quantity (own entry) — do not quote 8.3 US qt as the whole job if both circuits are drained. Circuit and bleed procedure is HELD for Mazda service data. Interval p.9-7: first <b>120,000 mi/120 months, then 60,000 mi/60 months</b>. No bottle number is printed, so none is stated. Grey rows.'
 }
-], [12502,12843,18121]);
+], [12504,12845,18123]);
 RPF_REGISTER("g|1617", [
 {
 partId: 'brake-fluid', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
@@ -680,7 +680,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: BOTH chassis tables of the genuine 2026 manual (6.4L p.352, 6.7L p.353) recommend <b>Mopar DOT 3 SAE J1703</b> for the brake master cylinder, so this entry is unscoped, following the live 2025 convention. Not DOT 4 and not DOT 5. Bottle number is this catalog\'s older HD line and is not headlined at 2026 scope. Grey rows.'
 }
-], [19537,19579]);
+], [19539,19581]);
 RPF_REGISTER("g|1791", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
@@ -702,7 +702,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints an EPB actuator number for the 2026 N car. Rear brake service on this car is done in the EPB service mode for the actual car — never force a piston back. Actuator numbers HELD by side and VIN; a standard-car actuator is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
-], [22380,22458]);
+], [22382,22460]);
 RPF_REGISTER("g|1850", [
 {
 partId: 'brake-fluid', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
@@ -724,7 +724,7 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 brake-fluid grade or bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records <b>DOT 4 LV (low-viscosity DOT 4, ISO 4925 Class 6), bottle BMW 83132405977</b> at BMW-product level — carried only; confirm by VIN before buying. <b>Traps:</b> plain non-LV DOT 4 is not the carried spec for this DSC generation, and silicone DOT 5 is never acceptable. Only new fluid from a sealed container. Grey rows.'
 }
-], [23018,23172]);
+], [23020,23174]);
 RPF_REGISTER("g|1855", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'NX 350', y0: 2026, y1: 2026,
@@ -756,7 +756,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
-], [23127,23227,23228]);
+], [23129,23229,23230]);
 RPF_REGISTER("g|2115", [
 {
 partId: 'grille-shutter', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -788,4 +788,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> active grille shutters were not standard across this run and split by trim and year fitted; a van without shutters takes none, and a shutter fault is the actuator and the shutter vanes proven separately. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32379,32667,33181]);
+], [32381,32669,33183]);

@@ -191,7 +191,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> the GV80 manual specifies <b>SAE J1704 DOT-4 LV / FMVSS 116 DOT-4 / ISO 4925 Class-6</b> — a low-viscosity fluid; plain DOT 4 does not automatically meet it. Genesis schedules replacement every <b>48,000 mi / 48 months</b> on the earlier record. Never DOT 5 silicone. <b>Wrong-car trap avoided:</b> a Genesis manual surfaced in this run\'s search with a plain DOT-4 line and different capacities is the <b>G90</b> book, not the GV80 book — none of its figures are used here. Grey rows are placeholders only.'
 }
-], [2127,2429,21547]);
+], [2127,2429,21549]);
 RPF_REGISTER("g|508", [
 {
 partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
@@ -253,7 +253,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2025 — no pad number is printed, exactly as the live 2019–2024 layer holds it. Carried context, labelled: that layer records three non-interchangeable front brake systems on the V8 truck — the G 550\'s standard steel brake, the AMG G 63\'s much larger high-performance brake, and the optional AMG carbon-ceramic system (gold calipers, dark marbled discs) — with no primary or Brembo-catalog source scoping a pad shape cleanly to the car by name. For 2025 the split only widens: a new inline-six G 550, a facelifted AMG G 63, and the electric G 580, whose regenerative braking changes pad wear and corrosion behaviour. Identify the system first (read the caliper through the wheel spokes), then order by VIN. Grey rows are placeholders only.'
 }
-], [3106,3134,3224,3269,24098,24438]);
+], [3106,3134,3224,3269,24100,24440]);
 RPF_REGISTER("g|588", [
 {
 partId: 'key-fob-battery', make: 'Kia', model: 'Rio', y0: 2018, y1: 2023,
@@ -1049,7 +1049,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> the GV80 manual smart-key section states <b>"Battery Type: CR2032"</b> verbatim (2025 print, consistent with the earlier prints in this catalog). One cell per fob, for both the 6-button and the 8-button (Remote Smart Parking) keys. Grey rows are placeholders only.'
 }
-], [3567,3587,3641,3856,3865,3910,3924,3948,3978,3987,3998,4009,4021,4055,4071,4084,4094,4104,4116,4125,4150,4164,4181,4192,4204,4232,4244,4296,4335,4444,4456,5542,5637,5874,5958,6047,6084,6125,6246,6309,6445,6590,6629,7102,7205,7385,7508,7686,8656,8838,9836,11407,11696,11814,12000,15162,15195,15237,15461,15534,16323,16362,16632,16752,17016,17173,17257,17803,17972,18231,18551,18792,18866,18953,21126,21554]);
+], [3567,3587,3641,3856,3865,3910,3924,3948,3978,3987,3998,4009,4021,4055,4071,4084,4094,4104,4116,4125,4150,4164,4181,4192,4204,4234,4246,4298,4337,4446,4458,5544,5639,5876,5960,6049,6086,6127,6248,6311,6447,6592,6631,7104,7207,7387,7510,7688,8658,8840,9838,11409,11698,11816,12002,15164,15197,15239,15463,15536,16325,16364,16634,16754,17018,17175,17259,17805,17974,18233,18553,18794,18868,18955,21128,21556]);
 RPF_REGISTER("g|706", [
 {
 "partId": "coolant-antifreeze",
@@ -1090,7 +1090,7 @@ url: 'https://www.amazon.com/dp/B0071N5DM4?tag=redemptionm06-20' },
 ],
 companion: '2025 RC book, printed p.346, read first-hand this run: coolant type is <b>“Toyota Super Long Life Coolant”</b> or a similar high-quality ethylene-glycol non-silicate, non-amine, non-nitrite, non-borate coolant with long-life hybrid organic acid technology — never plain water alone; US SLLC is premixed 50% coolant / 50% deionized water. Capacities: <b>RC350/RC300 AWD 10.0 qt (9.5 L); RC300 engine 8.5 qt (8.0 L) plus a separate intercooler circuit of 3.3 qt (3.1 L)</b> — the turbo car has TWO coolant reservoirs; do not short-fill it on the V6 figure. Disclosure: the book names the fluid but prints no bottle number; <b>00272-SLLC2</b> is Toyota\'s SLLC bottle for 2004-and-later Toyota/Lexus cars, the same number this catalog verifies on the TX 350. The RC F\'s 12.2 qt system is its own entry. Grey rows.'
 }
-], [4485,16005]);
+], [4487,16007]);
 RPF_REGISTER("g|770", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'E-Class', y0: 2017, y1: 2023,
@@ -1112,7 +1112,7 @@ rows: [
 ],
 companion: 'Whole-range V167 entry: brake fluid to <b>MB-Approval 331.0 (DOT 4 Plus)</b>, OE bottle <b>A0009890807</b> — the same fluid verified across this catalog\'s Mercedes entries, including the GLE 53/63. Ordinary DOT 3/DOT 4 off the parts-store shelf is not the approval this car calls for. No verified specific listing yet — grey rows.'
 }
-], [5374,5435]);
+], [5376,5437]);
 RPF_REGISTER("g|990", [
 {
 partId: 'key-fob-battery', make: 'Dodge', model: 'Hornet', y0: 2025, y1: 2025,
@@ -1134,7 +1134,7 @@ rows: [
 ],
 companion: 'Manual Keys section: <b>the replacement battery model is one CR2032 battery</b>. One cell per fob. Fob and emergency key numbers HELD by VIN. Grey rows, hunts owed.'
 }
-], [11300,11358]);
+], [11302,11360]);
 RPF_REGISTER("g|1004", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Lexus', model: 'TX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -1166,7 +1166,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b> on operation: OM46161U Specifications describe the 2026 RZ parking brake as a <b>switch-operated electric parking brake</b> — pushing the parking brake switch for 1 to 4 seconds turns it off and pulling it for 1 to 4 seconds turns it on, confirmed by the parking brake indicator, with the book directing the driver to confirm the yellow brake warning light does not illuminate. Rear pad service interacts with this system, which is why the book frames rear brake work as a dealer procedure. <b>Held:</b> no EPB actuator, switch or caliper-motor part number is published in the 2026 owner\'s literature read this run, so none is printed. Grey rows are placeholders only.'
 }
-], [11456,11499,21662]);
+], [11458,11501,21664]);
 RPF_REGISTER("g|1251", [
 {
 partId: 'muffler', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
@@ -1208,7 +1208,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage owner\'s manual (ownersmanual.kia.com, 24MY en_US), read first-hand this run, names the <b>muffler</b> in the Exhaust system maintenance item — visually inspect the exhaust pipes, <b>muffler</b> and hangers for cracks, deterioration or damage, and listen for exhaust gas leakage. <b>Carried, labelled:</b> the live 2025 Sportage entry records that the 2025 book prints no section drawing, tip/trim split or muffler number, and that 2023-2024 interchange is <b>NEEDS CONFIRMATION</b> — carried across and labelled. <b>Held honestly:</b> the muffler part number stays HELD for the 2024 car on the same basis. Hangers and gasket with the job. Grey rows are placeholders only.'
 }
-], [13409,13713,13749,25578]);
+], [13411,13715,13751,25580]);
 RPF_REGISTER("g|1384", [
 {
 partId: 'battery-charger', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
@@ -1250,7 +1250,7 @@ rows: [
 ],
 companion: '2024 Venza Owner Manual p.486, read first-hand: 12-volt battery open voltage is <b>12.0 V or higher at 68 F (20 C)</b> (power switch OFF, high beams on for 30 seconds first); if lower, charge the battery. Charging rates: <b>quick charge 15 A max, slow charge 5 A max</b> — never exceed them. The live car-battery-12v entry carries the battery group at 2021-2024 scope. No charger part number is printed or sold here. Grey rows.'
 }
-], [14624,14771,14819,14853]);
+], [14626,14773,14821,14855]);
 RPF_REGISTER("g|1416", [
 {
 partId: 'thermostat', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
@@ -1272,7 +1272,7 @@ rows: [
 ],
 companion: 'Held entry: no thermostat part number or opening-temperature rating was verified in a 2026 primary source this run, so none is printed. The coolant it works in is verified (Motorcraft Yellow VC-13DL-G, WSS-M97B57-A2 — see coolant entry). Match by VIN. Grey rows are placeholders only.'
 }
-], [15090,21529]);
+], [15092,21531]);
 RPF_REGISTER("g|1498", [
 {
 partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
@@ -1304,7 +1304,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 cabin filter number, so none is printed — the same hold as the 2025 layer, which also recorded the filter as replaced at Service B (carried W214 service context, not a 2026 print read this run). Confirm the element count and number by VIN before ordering; the W213 two-location system (interior filter plus engine-compartment prefilter) is the old car\'s layout and is not assumed here. Grey rows are placeholders only.'
 }
-], [15857,16538,22974]);
+], [15859,16540,22976]);
 RPF_REGISTER("g|1602", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2026, y1: 2026,
@@ -1326,4 +1326,4 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>3.0L Duramax Turbo-Diesel, late availability, available on all trims</b>, at <b>305 hp / 495 lb-ft, bore x stroke 3.30 x 3.54 in (84 x 90 mm), cast aluminum block and head, DOHC, common-rail direct injection</b>. <b>Diesel deferral, disclosed:</b> the base 2026 owner\'s manual defers all diesel capacities and fluids to the separate Duramax supplement, which was not read this run — no diesel fluid or capacity figure is claimed as 2026-manual-verified anywhere in this batch. Grey rows are placeholders only.'
 }
-], [19139,21244]);
+], [19141,21246]);

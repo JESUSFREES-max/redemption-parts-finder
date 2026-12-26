@@ -31,7 +31,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2022 manual\'s Brakes table (§8-1, p.550) verifies the fluid for this truck: <b>FMVSS No.116 DOT 3 or SAE J1703</b> — DOT 3 only in these books. The genuine Toyota DOT 3 bottle is <b>00475-1BF03</b>, the number this catalog verifies across the Toyota family. The same page prints the service limits that belong with any brake-fluid job on this truck: <b>brake pad wear limit 0.04 in. (1.0 mm)</b> and <b>brake lining (rear shoe) wear limit 0.04 in. (1.0 mm)</b>. <b>Trap:</b> DOT 4 wording belongs to the 2024+ redesign\'s book — it is not printed for this truck; never use DOT 5 (silicone) in either. No capacity is printed in the owner manual, so none is stated. No verified specific listing — grey rows.'
 }
-], [2250,2259,7302]);
+], [2250,2259,7304]);
 RPF_REGISTER("g|456", [
 // Batch 257: Tesla Model S 2021-24 (11) + Model X 2021-24 (11) — built 2026-12-07.
 {
@@ -89,16 +89,6 @@ rows: [
 companion: 'Held-spec entry — the earlier <b>F2000 vs D1000 conflict is unresolved and now looks like a false trail</b>: 97133-F2000 traces to Elantra/Forte-size filters in cross data and 97133-D1000 appears only in generic multi-model lists; a newer candidate (WIX WP10319) is retailer-listed but not confirmed on WIX\'s own site. <b>No number is printed as verified — confirm by VIN.</b> No verified specific listing yet — grey rows.'
 },
 {
-partId: 'cabin-air-filter', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Cabin Air Filter — Infiniti Q50 (OEM number HELD — conflict, see note)',
-oemBrand: 'Nissan (OEM)', oemPart: 'OEM number HELD (see note)',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Cabin air filter (number held — confirm by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Cabin air filter (number held — confirm by VIN)', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held-spec entry — OEM claims conflict across maker crosses (B7277-1CA0A / -1CA1A in WIX data for the V6 cars vs 27277-EG025 in a FRAM cross vs 27277-4HH0A for the 2.0t in WIX data), suggesting a year/engine split no primary source retrieved resolves. <b>No number is printed as verified — confirm by VIN.</b> No verified specific listing yet — grey rows.'
-},
-{
 partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
 title: 'Rear Brake Pads — 2018–2022 Honda Accord (OEM number HELD — see note)',
 oemBrand: 'Honda (OEM)', oemPart: 'OEM number HELD (see note)',
@@ -108,7 +98,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no rear pad number is printed as verified, on purpose:</b> every Accord of this generation shares the <b>11.1 in (282 mm) rear disc</b> per Honda specification sheets, but the candidate Honda number (43022-TVA-A03 family) appears only in aftermarket cross/manufacturer-clone data — no Honda DreamShop/dealer page and no Brembo-own Accord rear listing was retrieved. <b>Confirm by VIN at a Honda dealer and match the old pad shape.</b> No verified specific listing yet — grey rows.'
 }
-], [4185,4197,4198,4210,4293]);
+], [4185,4197,4198,4295]);
 RPF_REGISTER("g|725", [
 // Batch 359: Hyundai Santa Fe + Kia Sorento depth — built 2026-12-08.
 {
@@ -131,7 +121,7 @@ rows: [
 ],
 companion: 'Spec entry — verified from Kia\'s own books across the run: the 2021, 2024 and later Sorento manuals all print the same table — drain and refill <b>6.13 US qt (5.8 L)</b> for both Smartstream 2.5 engines, with the grade split by engine: <b>2.5L = SAE 0W-20, 2.5L Turbo = SAE 0W-30</b>, both <b>full synthetic, API SN PLUS/SP or ILSAC GF-6</b>. The 2024 facelift changed the face, not the engines, so one entry covers 2021–2025. <b>Trap:</b> identical fill volume, different grades — a turbo Sorento on 0W-20 is out of spec even with the level perfect. The Hybrid takes a smaller 0W-20 fill — see its own entry. Uses the 26350-2S000 cartridge in this catalog. No verified specific listing yet — grey rows.'
 }
-], [4595,4606]);
+], [4597,4608]);
 RPF_REGISTER("g|755", [
 {
 partId: 'brake-fluid', make: 'Toyota', model: 'Yaris', engine: '1.5L Sedan (Mazda-built)', y0: 2017, y1: 2019,
@@ -183,7 +173,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2019 CX-5 owner manual\'s Lubricant Quality table verifies <b>Brake fluid/Clutch fluid — SAE J1703 or FMVSS116 DOT-3</b> for this car, turbo included. That is the whole spec: Mazda does <b>not</b> call for DOT 4 on this generation, so do not \'upgrade\' to DOT 4 or use silicone DOT 5 on the strength of a generic chart. No system capacity is printed in the owner manual, so none is stated — fill to the reservoir MAX line. No verified specific listing — grey rows.'
 }
-], [5067,7360,7520,8096,8321]);
+], [5069,7362,7522,8098,8323]);
 RPF_REGISTER("g|985", [
 {
 partId: 'power-steering-fluid', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
@@ -205,7 +195,7 @@ rows: [
 ],
 companion: 'Manual p.659: <b>Electric Power Steering (EPS) system</b> — if the indicator comes on, stop in a safe place and restart; if it stays on, have the car inspected. Repeated accelerator blips at idle can also light it and make steering harder. There is no hydraulic pump, reservoir or power steering fluid to buy for this car; heavy steering is an EPS, voltage or alignment diagnosis. Rack numbers HELD. Grey rows.'
 }
-], [11191,11386]);
+], [11193,11388]);
 RPF_REGISTER("g|1041", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -227,7 +217,7 @@ rows: [
 ],
 companion: 'Manual Motorcraft Parts tables pp.523-525, engine-stated: <b>6.8L transmission fluid filter FT-202</b>; <b>7.3L and 6.7L diesel ten-speed 10R140 filter FT-221</b>. Engine decides — never order FT-221 for every F-250. Pan gasket, bolts, fluid quantity HELD; fluid MERCON ULV. Grey rows.'
 }
-], [11710,11758]);
+], [11712,11760]);
 RPF_REGISTER("g|1324", [
 {
 partId: 'fuses-relays', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -259,7 +249,7 @@ rows: [
 ],
 companion: 'Fuse ratings are read from the exact-year panels and covers on the car, never guessed or uprated, and never copied from the Hybrid book (separate 540-page book) or the Elantra N book. Panel locations follow the 2025 CN7_PE book for this car only. Grey rows.'
 }
-], [13926,13960,14016]);
+], [13928,13962,14018]);
 RPF_REGISTER("g|1601", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
@@ -281,7 +271,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual prints <b>6.2L V8 cooling system 15.1 US qt (14.3 L)</b> of <b>DEX-COOL 50/50</b> — the 6.2L holds about half a quart LESS than the 5.3L, a split that is easy to get backwards, so check which engine your XL carries before filling. Grey rows are placeholders only.'
 }
-], [19136,21248]);
+], [19138,21250]);
 RPF_REGISTER("g|1796", [
 {
 partId: 'steering-rack', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
@@ -303,7 +293,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
-], [22397,22463]);
+], [22399,22465]);
 RPF_REGISTER("g|1962", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -485,7 +475,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26030,27683,27896,28536,28988,29481,30158,30379,30594,30782,30975,31361,31544,31867,34151,34385,34689,36567]);
+], [26032,27685,27898,28538,28990,29483,30160,30381,30596,30784,30977,31363,31546,31869,34153,34387,34691,36569]);
 RPF_REGISTER("g|2047", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
@@ -507,7 +497,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29659,29877]);
+], [29661,29879]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
@@ -529,4 +519,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: front axle fluid on this car is covered in the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29952,30160]);
+], [29954,30162]);

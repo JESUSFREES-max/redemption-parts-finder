@@ -302,7 +302,7 @@ url: 'https://www.amazon.com/dp/B00TL5Y8YE?tag=redemptionm06-20' },
 ],
 companion: 'Spin-on filter — ACDelco <b>PF63</b>, <b>carried</b>: GM lists the same PF63-family filter for the 6.2L V8 as for the 5.3L in the verified Yukon/Yukon XL record in this catalog, and the Yukon 2026 layer carries PF63 for the L87 on the same basis. No 2026-specific catalog line was read this run, so the number is labelled carried, never 2026-verified. <b>Trap:</b> PF48/PF48E does NOT fit — lower bypass pressure (GM bulletin 17-NA-157). Grey rows are placeholders only.'
 }
-], [35,113,330,655,888,915,920,926,936,942,997,1049,1055,1184,1191,1194,1201,6426,6427,18224,18225,19133,19138,21267,21268]);
+], [35,113,330,655,888,915,920,926,936,942,997,1049,1055,1184,1191,1194,1201,6428,6429,18226,18227,19135,19140,21269,21270]);
 RPF_REGISTER("g|30", [
 {
 partId: 'oil-filter', make: 'Jeep', model: 'Grand Cherokee', y0: 2014, y1: 2020,
@@ -510,7 +510,7 @@ url: 'https://www.amazon.com/dp/B00ED2I8KK?tag=redemptionm06-20' },
 ],
 companion: 'Disclosure: cartridge <b>68191349AC</b> is carried from this catalog’s live 2019-2024 ProMaster oil-filter entry (FCA TSB 09-003-13 charts this cartridge for the 2014-on Pentastar applications and ProMaster owner-manual maintenance tables name it for this van; it supersedes 68191349AA/AB and is also sold as Mopar MO-349), and 2025 model-year maintenance data for this van names the same 68191349AC with the same 0W-20 / 6 qt service — the engine and its top-mounted filter housing are unchanged for 2025. Cartridge element in the housing on top of the engine. <b>Traps:</b> the 2011-2013 Pentastar cartridge 68079744AD does NOT fit, and the ProMaster City is a different vehicle. Grey rows.'
 }
-], [48,109,372,376,474,499,669,673,705,724,1008,2012,2990,5703,8626,8646,16072]);
+], [48,109,372,376,474,499,669,673,705,724,1008,2012,2990,5705,8628,8648,16074]);
 RPF_REGISTER("g|81", [
 {
 partId: 'spark-plugs', make: 'Kia', model: 'Sportage', engine: '2.4L', y0: 2017, y1: 2022,
@@ -557,7 +557,7 @@ rows: [
 ],
 companion: 'Set of 6. Kia <b>18849-11070</b> = NGK Laser Iridium <b>SILZKR7E11</b> (NGK stock 92315), gap 0.044 in (1.1 mm) — <b>carried</b> from the verified 2020–2025 Telluride layer; no 2026 catalog line for the plug number was read this run. What IS <b>verified for 2026</b>: the 2026 book\'s schedule replaces the plugs every <b>97,500 miles (156,000 km)</b>. Rear bank needs the intake plenum removed. <b>Trap:</b> NGK SILZKR7<b>B</b>11 (93175) fits older MPI Lambda engines, NOT this GDI engine. Buy genuine NGK/Kia-boxed plugs only — counterfeit iridium plugs are common. Carried number labelled carried, not dressed as 2026-verified. Grey rows are placeholders only.'
 }
-], [195,2762,2778,21093]);
+], [195,2762,2778,21095]);
 RPF_REGISTER("g|96", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Traverse', y0: 2019, y1: 2023,
@@ -1062,7 +1062,7 @@ rows: [
 ],
 companion: 'Genuine Toyota 90430-12031 \'Gasket (for oil pan drain plug)\' - it appears in the PartSouq EPC cylinder-block diagram alongside the 90341 drain plug and in the genuine 5VZ kit contents (oil filter and gasket list). Single-use crush gasket: replace at EVERY oil change; reusing it is the standard cause of a weeping drain plug. Fits the M12x1.25 plug on all three engines. No verified specific listing was verified for this entry yet - grey rows.'
 }
-], [2337,2342,4257,4323,4626,4642,5530,5531,6938,25414,25466,33445]);
+], [2337,2342,4259,4325,4628,4644,5532,5533,6940,25416,25468,33447]);
 RPF_REGISTER("g|439", [
 {
 partId: 'engine-air-filter', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
@@ -1200,7 +1200,7 @@ rows: [
 ],
 companion: 'Spec entry — read from the G22 books themselves: the <b>2022 4 Series Owner\'s Manual</b> (p.349–350) allows <b>BMW Longlife-01 FE, Longlife-14 FE+ and Longlife-17 FE+</b> at SAE 0W-20 / 0W-30, while the <b>2025 manual</b> (p.322) lists <b>Longlife-17 FE+ only</b> — LL-17 FE+ 0W-20 is the one spec correct for every year here, and the grade on the engine-compartment label governs. <b>Capacities, disclosed honestly:</b> no G22 owner\'s manual prints an oil capacity at all, so these are the best-supported service fills from oil-catalog data, NOT BMW figures — <b>430i (B48/B46) about 5.25 L (5.5 US qt)</b> and <b>M440i (B58) about 6.5 L (6.9 US qt)</b>, both with filter; fill short and finish on the electronic level measurement (no dipstick). <b>Conflict disclosed:</b> a 0W-12 / LL-22 FE++ spec is marketed for 2025+ updated-engine cars, but the 2025 US manual read for this entry says LL-17 FE+ — on a 2025 car the filler label and your manual govern, and never back-apply 0W-12 to a 2021–2024 car. Filters: 11428575211 (430i) and 11427826799 (M440i), both already in this catalog. No verified specific listing yet — grey rows.'
 }
-], [4077,4098,5767]);
+], [4077,4098,5769]);
 RPF_REGISTER("g|1016", [
 {
 partId: 'transmission-fluid', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -1232,7 +1232,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM08082U, hybrid transmission section, read first-hand this run via faithful reproductions) lists fluid type <b>Toyota Genuine ATF WS</b> at a reference capacity of <b>4.2 qt. (4.0 L)</b>, with the book notice that any other fluid type may cause abnormal noise, vibration or damage, and that replacement is dealer work. The transmission itself is the ECVT verified in the complete-transmission entry. <b>Capacity trap:</b> the early XL40 books (2021-2023) print 4.6 qt. for this unit — the 2026 figure is 4.2 qt., and the old figure is expressly not carried. Capacity is a total reference quantity, NOT a drain-and-fill amount. Grey rows.'
 }
-], [11565,14969,18983]);
+], [11567,14971,18985]);
 RPF_REGISTER("g|1049", [
 {
 partId: 'wiper-blades', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -1254,7 +1254,7 @@ rows: [
 ],
 companion: 'Manual Motorcraft Parts pp.523-525: diesel, 6.8L and 7.3L tables all list <b>WW-2248-A</b> windshield wiper blade(s). No separate rear blade printed in tables read. Length HELD rather than decoded from part number. Grey rows.'
 }
-], [11720,11768]);
+], [11722,11770]);
 RPF_REGISTER("g|1127", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -1306,7 +1306,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual states <b>use SAE 0W-20 viscosity grade engine oil</b> and <b>full synthetic engine oils that meet the dexos1 specification</b> (Selecting the Right Engine Oil, p.216; ACDelco dexos1 full synthetic recommended, Recommended Fluids p.293), and Capacities (p.296) print <b>4.2 qt (4.0 L) with filter</b> for the 1.2L. Change oil AND filter on the Oil Life System, at least once a year and within 600 mi of the message (schedule p.289); no additives or flushes (p.216). <b>Trap:</b> the 2020-2024 GX 1.2L took 5W-30 — that grade died with the LIH engine. The oil FILTER number is its own held entry. Grey rows.'
 }
-], [12260,12406,12709,20530,20614]);
+], [12262,12408,12711,20532,20616]);
 RPF_REGISTER("g|1340", [
 {
 partId: 'wiper-blades-rear', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -1348,7 +1348,7 @@ rows: [
 ],
 companion: '<b>No rear blade length or number is printed</b> in the 2025 book pages read — the Specifications chapter prints no wiper sizes at all. Length is HELD, matched to the blade coming off the car; retailer size charts for this car conflict in the live catalog\'s earlier research and no chart length is republished here as 2025-verified. Grey rows.'
 }
-], [14113,14130,14249,14267]);
+], [14115,14132,14251,14269]);
 RPF_REGISTER("g|1461", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
@@ -1380,7 +1380,7 @@ rows: [
 ],
 companion: 'HELD for 2024, exactly as the live catalog already holds this number for the LCI car in every other year. The 2024 xDrive40i is the <b>LCI (facelift) B58</b> car: the pre-LCI cartridge <b>11428583898</b> is verified in this catalog for the 2019-2022 X7 xDrive40i only, the 2024 book prints no filter number, and no primary source read this run names the LCI cartridge for this car — so <b>no number is headlined rather than borrowed across the facelift</b>. Order by VIN and match the element removed. <b>Fence:</b> the S68 V8 cartridge question (held in its own entry above, under the ecs23 flag) is a different filter on a different engine — nothing crosses. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
-], [15477,15698,25025]);
+], [15479,15700,25027]);
 RPF_REGISTER("g|1733", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
@@ -1422,7 +1422,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no stabilizer link number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Front and rear links differ; confirm by end and VIN. Aggregator stabilizer-bar diameters for this car are not verification and are not published. Grey rows are placeholders only.'
 }
-], [20901,20940,21067,21238]);
+], [20903,20942,21069,21240]);
 RPF_REGISTER("g|1781", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
@@ -1465,7 +1465,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no a/c compressor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> EPA FuelEconomy.gov lists the 2025 car as all-electric (Auto A1, Electricity) — its compressor is an electric high-voltage unit, never a belt-driven compressor from a gas Toyota. <b>Carried, labelled:</b> the live 2026 bZ4X layer records, from the Toyota USA release, a heat pump system serving both heating and air-conditioning, and the live 2024 bZ4X entry likewise treats this as a heat-pump EV system — carried as corroboration only, never as a 2025 source; a Solterra compressor is a different car\'s part until Toyota service data proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [22149,22227,22345,25709]);
+], [22151,22229,22347,25711]);
 RPF_REGISTER("g|1991", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1487,4 +1487,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> an upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - proven by signal/heater testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26444,27526]);
+], [26446,27528]);

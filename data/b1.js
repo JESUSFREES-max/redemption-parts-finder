@@ -107,7 +107,7 @@ rows: [
 ],
 companion: 'Spec entry — both engines take <b>Motorcraft Yellow Prediluted VC-13DL-G, spec WSS-M97B57-A2</b> (concentrate VC-13-G). Capacities from the manuals themselves: <b>1.5L 7.9 qt (7.5 L)</b> (2024 manual) and <b>2.0L 8.6 qt (8.1 L)</b> (2021 manual). Ford\'s rounded tech-spec sheet prints slightly different figures (7.7 / 8.8 qt) — the manual figures are the ones published here. Use prediluted coolant at 48–50% concentration; do not mix with the older Orange VC-3 family. No verified specific listing yet — grey rows.'
 }
-], [1669,1698,1716,1733,1803,5649]);
+], [1669,1698,1716,1733,1803,5651]);
 RPF_REGISTER("g|337", [
 {
 partId: 'wiper-blades', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2026,
@@ -192,7 +192,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> front axle pad kit <b>04465-34040</b>, carried from this catalog’s live 2025 4Runner entry and labelled carried for 2026. The basis is stated, not hidden: Toyota’s Technical Service Bulletin T-SB-0046-25 (Rev1) specifies this kit (with shim kit 04945-0C060) for the 2025 truck, and no 2026 Toyota source read this run supersedes it — but no 2026 source names it either, so <b>confirm by VIN before ordering</b>. What IS verified for 2026, in OM35C07U p.619: the <b>brake pad wear limit is 0.04 in. (1 mm)</b>. The bulletin exists because some early trucks squeal in reverse — if yours does, the bulletin work is a warranty conversation before it is a parts purchase. One entry serves both powertrains, as in the 2025 layer. Grey rows.'
 }
-], [2503,2509,6387,16783,18911]);
+], [2503,2509,6389,16785,18913]);
 RPF_REGISTER("g|507", [
 {
 partId: 'brake-fluid', make: 'Mercedes-Benz', model: 'G-Class', y0: 2019, y1: 2024,
@@ -246,7 +246,7 @@ rows: [
 ],
 companion: 'There is <b>no standalone thermostat to order for this engine</b>: on the A25A-FKS the thermostat function lives in the <b>water inlet housing serviced as one assembly with the electric water pump under PNC 16032</b> — the design verified in this catalog for this same engine in the RAV4 (AISIN WPT-207 / OEM family 16032-25010 and successors). The NX-specific housing suffix was not separately pinned, so the design is headlined rather than a guessed suffix. Listings selling a loose wax thermostat for this car should be treated with suspicion; a temperature-control fault is diagnosed at the pump/housing assembly and its control circuit. Grey rows are placeholders for the housing assembly only.'
 }
-], [4340,5546,5793]);
+], [4342,5548,5795]);
 RPF_REGISTER("g|1045", [
 {
 partId: 'power-steering-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -268,7 +268,7 @@ rows: [
 ],
 companion: 'Manual Hydraulic Power Steering section, variant All fill as required: <b>MERCON LV WSS-M2C938-A, XT-10-QLVC</b>. Same LV as transfer case, NOT transmission ULV and not generic power-steering fluid by assumption. Pump/gear/hoses HELD. Grey rows.'
 }
-], [11715,11763]);
+], [11717,11765]);
 RPF_REGISTER("g|1060", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
@@ -290,7 +290,7 @@ rows: [
 ],
 companion: 'Guide charts pp.40-44: wiper blades <b>I at every 5,000-mile column</b>; p.49 no cracking, splitting, wear, contamination or deformation, clear windshield without streaking or skipping. Manual contents p.163 wipers and washer p.200. Lengths, connector, beam vs conventional HELD. Grey rows.'
 }
-], [11896,12194]);
+], [11898,12196]);
 RPF_REGISTER("g|1156", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
@@ -312,7 +312,7 @@ rows: [
 ],
 companion: 'Book requires oil <b>and filter</b> together, with-filter capacities p.379, but <b>2025 book prints no replacement-part numbers at all</b> (no PF numbers in text). HELD for GM catalog by VIN: LSY K / L3B L / LF4 P not assumed shared, 2020-2024 PF66/PF63 catalog entries not carried forward on habit — interchange <b>NEEDS CONFIRMATION</b>. Drain-plug seal audit owed. Grey rows.'
 }
-], [12438,12588]);
+], [12440,12590]);
 RPF_REGISTER("g|1404", [
 {
 partId: 'belt-tensioner', make: 'Nissan', model: 'Armada', engine: '3.5L', y0: 2025, y1: 2025,
@@ -334,7 +334,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no tensioner number for the 2026 KR15DDT was verified from a Nissan primary source this run — the same hold as the live 2022-2025 entry — so none is printed. A weak tensioner takes the new belt with it: check bearing play and tensioner travel whenever the belt is off, and confirm the part by VIN. Grey rows are placeholders only.'
 }
-], [14808,17195]);
+], [14810,17197]);
 RPF_REGISTER("g|1886", [
 {
 partId: 'lug-nuts', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
@@ -356,4 +356,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
-], [24105,24153]);
+], [24107,24155]);

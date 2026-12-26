@@ -155,7 +155,7 @@ rows: [
 ],
 companion: 'One element serves the FY Q5 family — Audi <b>8W0133843C</b>, maker cross <b>MANN C 17 013</b>. Disclosure: verified for the Q5 FY by name in this catalog twice over (live 2018-2024 Q5 entry: MANN fitment data listing the Q5 2018-2024 and dealer-catalog Q5 pages; live SQ5-scoped entry: MANN\'s C 17 013 list names the Q5, Q5 PHEV and SQ5 2018-2025 on the one element — the FY platform shares the airbox). <b>Traps:</b> 4M0133843C is the Q7 filter; the B8 numbers 8R0133843K / 8K0133843M do NOT fit the FY. If the old element carries a different number, trust the old element and confirm by VIN. Grey rows.'
 }
-], [1157,1259,1316,1506,15329,15591]);
+], [1157,1259,1316,1506,15331,15593]);
 RPF_REGISTER("g|498", [
 {
 partId: 'reduction-gear-fluid', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2021, y1: 2024,
@@ -237,7 +237,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>Motorcraft MERCON ULV, XT-12-QULV, specification WSS-M2C949-A</b>, carried from this catalog\'s live 2025 Maverick EcoBoost entry (2025 manual p.175) and labelled carried for 2026 — the 2026 book\'s Automatic Transmission Fluid Capacity and Specification section sits at p.179 (table of contents read this run) but its contents were not read first-hand. MERCON LV and MERCON V are different fluids and are not substitutes for ULV. The 2026 schedule (as reproduced in dealer material read this run) puts the automatic transmission fluid change at 150,000 mi. The Lobo\'s 7-speed is a distinct gearbox — its fluid is <b>NEEDS CONFIRMATION</b> by VIN before service. No refill capacity is claimed. Grey rows.'
 }
-], [3033,3042,5470,5997,6100,14418,15295,18264]);
+], [3033,3042,5472,5999,6102,14420,15297,18266]);
 RPF_REGISTER("g|611", [
 // Batch 318: Honda Fit 2015-2020 depth (10) + Nissan Murano 2015-2024 depth (10) — built 2026-12-08.
 {
@@ -363,7 +363,7 @@ rows: [
 ],
 companion: 'Middle core of the radiator/condenser/intercooler stack pp.522/526. Manual and automatic A/C systems pp.442/447; refrigerant type/charge are a live held entry (underhood label only) — no charge figure invented here. Desiccant integration and seals HELD. Grey rows.'
 }
-], [13585,13623]);
+], [13587,13625]);
 RPF_REGISTER("g|1431", [
 // Batch 818: Toyota Grand Highlander 2025 — built 2026-12-11.
 {
@@ -396,7 +396,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>engine model T24A-FTS, 4-cylinder in line, 4-cycle gasoline with turbocharger, bore and stroke 3.44 x 3.92 in (87.5 x 99.5 mm), displacement 146.0 cu in (2393 cm3), valve clearance automatic adjustment, drive belt tension automatic adjustment</b> — carried from this catalog live 2025 Grand Highlander gas entry (2025 gas book OM0E111U, Specifications p.521); the 2026 gas book pages read this run did not include its engine table, so the table is labelled carried for 2026, confirm by VIN. No output figure is headlined — the owner books print none on this page. This is the Grand Highlander — do NOT use regular Highlander figures. Grey rows.'
 }
-], [15250,15282,18290]);
+], [15252,15284,18292]);
 RPF_REGISTER("g|1467", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
@@ -458,7 +458,7 @@ rows: [
 ],
 companion: 'Verified existence, held specification — the same posture as the Batch 1258 S68 entry and the live 2025/2026 engine-null layers. The gearbox itself is verified for the 2024 xDrive40i: <b>EPA FuelEconomy.gov certifies the 2024 xDrive40i with an Automatic (S8)</b> and BMW\'s technical data prints an <b>8-speed automatic</b> for the car. But <b>no 2024 primary source names an ATF specification, a fluid number or a capacity</b> — the 2024 Owner\'s Manual contains no transmission-fluid specification — so none is headlined and none is carried from 2025, 2026 or any other year. Service is by VIN through BMW channels; do not fill on a generic ATF claim. Grey rows are placeholders only.'
 }
-], [15486,15707,16584,22899,25022,25038]);
+], [15488,15709,16586,22901,25024,25040]);
 RPF_REGISTER("g|1589", [
 {
 partId: 'transfer-case-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -500,7 +500,7 @@ rows: [
 ],
 companion: '<b>4WD trucks only. Split verdict, stated plainly:</b> the 2026 combined Yukon/Yukon XL manual verifies the <b>capacity — 1.6 US qt (1.5 L)</b> — but its Recommended Fluids table lists the transfer case as <b>see your dealer</b>: GM names no fluid specification in this book, so <b>none is printed here</b>. Do not pour a generic ATF or gear oil on a forum\'s say-so; confirm the fluid by VIN at a GM parts counter. Grey rows are placeholders only.'
 }
-], [19112,19248,19297,21254]);
+], [19114,19250,19299,21256]);
 RPF_REGISTER("g|1713", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
@@ -532,7 +532,7 @@ rows: [
 ],
 companion: 'Service <b>verified for 2026, number held</b>: the 2026 manual\'s Owner Checks (p.290) order <b>Air Conditioning Desiccant replacement every seven years</b> — the system requires it for longevity and efficient operation, and the book calls the service complex (dealer). The headlamp-fogging desiccant mentioned elsewhere in the book is a DIFFERENT part — do not merge them. No desiccant number was printed in a 2026 source read this run. Grey rows are placeholders only.'
 }
-], [20562,20579,20647]);
+], [20564,20581,20649]);
 RPF_REGISTER("g|1793", [
 {
 partId: 'blower-motor', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
@@ -554,4 +554,4 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a blower-motor number for the 2026 car. Chevrolet Canada verifies the system it serves — <b>single-zone automatic climate control</b> on the LT build read — so the motor is bought by VIN with its resistor/module arrangement confirmed on the GM line. A gas-Equinox blower is not verification. Grey rows are placeholders only.'
 }
-], [22392,22439]);
+], [22394,22441]);

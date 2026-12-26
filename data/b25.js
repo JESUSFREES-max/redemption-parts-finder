@@ -30,7 +30,7 @@ rows: [
 ],
 companion: 'Manuals read year by year: <b>Acura Long Life Antifreeze/Coolant Type 2, 50/50</b>, premixed — do not add straight antifreeze or water. Change capacity including reserve tank: <b>2014-2016 1.93 US gal (7.3 L); 2017-2020 1.96 US gal (7.40 L)</b>. Bottle <b>OL999-9011</b>, already catalog-verified in this Finder. A 2.34-gal figure in one abbreviated 2017 guide extraction conflicts with the full manual and was discarded, not published as a total. Never mix green conventional coolant. No verified specific listing yet — grey rows.'
 }
-], [2202,2210,9379]);
+], [2202,2210,9381]);
 RPF_REGISTER("g|620", [
 {
 partId: 'wiper-blades', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
@@ -66,7 +66,7 @@ rows: [
 ],
 companion: 'Sizes entry — <b>26 in driver / 17 in passenger</b>, J-hook arms, no rear blade. The sizes are corroborated across independent fitment guides for the 2017–2022 Q60, and Bosch fitment for the 2017 car pairs its <b>26 in and 17 in</b> blades (BroadVIEW 26BDV / 17BDV) with this car. <b>Held:</b> the Nissan OE blade numbers — a 28890-series list circulates in secondary guides but was not verified on a Nissan/Infiniti page, so no OE number is printed; buy by size and hook type. No verified specific listing yet — grey rows.'
 }
-], [3776,4205,5761]);
+], [3776,4205,5763]);
 RPF_REGISTER("g|633", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo', y0: 2016, y1: 2018,
@@ -120,7 +120,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 Mazda3 Owner Manual (8NR3-EA-25G) Lubricant Quality p.10-64: for SKYACTIV-G cars the brake fluid is <b>SAE J1703 or FMVSS116 DOT-3</b> (the Mazda Genuine Brake Fluid line on the same page belongs to the e-SKYACTIV G, another market\'s powertrain) — do not upgrade the printed spec to DOT 4 in the catalog. P.9-23: the brakes and clutch draw from the <b>same reservoir</b>, and a low level may mean lining wear or a leak. The U.S. chart inspects the level at every service; no U.S. fluid-change interval or quantity was proven, so none is claimed. Grey rows.'
 }
-], [12514,12853,18127]);
+], [12516,12855,18129]);
 RPF_REGISTER("g|1287", [
 {
 partId: 'steering-rack', make: 'Honda', model: 'Accord', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -142,7 +142,7 @@ rows: [
 ],
 companion: 'EPS indicator p.584: stop safely and restart the power system; if it stays on, dealer inspection immediately, and a Do not drive message means stop and call. Main item B p.512 inspects tie rod ends, steering gearbox and boots. No fluid or pump; motor/control integration and equipment splits HELD, gas interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [13637,13659]);
+], [13639,13661]);
 RPF_REGISTER("g|1362", [
 {
 partId: 'brake-hose', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
@@ -204,7 +204,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a brake-hose number, length or fitting split for the 2026 car. Hose lengths split by corner and are GM service-catalog data, HELD by VIN and position. The system they serve is verified (4-wheel antilock discs, Chevrolet Canada). A hose listed for the gas Equinox or a Blazer EV does not carry over on a listing\'s say-so. Replace in position-matched singles with new sealing washers in the audit. Grey rows.'
 }
-], [14341,14476,14511,14586,21951,22419]);
+], [14343,14478,14513,14588,21953,22421]);
 RPF_REGISTER("g|1527", [
 {
 partId: 'rear-differential-fluid', make: 'Kia', model: 'Sorento', y0: 2026, y1: 2026,
@@ -226,7 +226,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> rear differential oil <b>0.56–0.66 US qt (0.53–0.63 L)</b> of HYPOID GEAR OIL API GL-5, SAE 75W/85 is carried from this catalog’s live 2023–2025 / 2025 Sportage gas entries (US NQ5 manual table). AWD cars only. It is the same oil family as the transfer case but a separate fill with its own capacity — never quote one unit’s figure for the other. Grey rows.'
 }
-], [16964,17028]);
+], [16966,17030]);
 RPF_REGISTER("g|1581", [
 {
 partId: 'fuel-tank', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
@@ -248,7 +248,7 @@ rows: [
 ],
 companion: 'Capacity <b>verified for 2026</b>: the 2026 Canyon manual\'s Capacities table (p.323) prints <b>fuel tank 81.4 L / 21.5 gal</b>. <b>Noise rejected:</b> dealer spec summaries rounding this tank to \'21 gal\' do not govern — the genuine manual figure is headlined. Tank, pump module and sender part numbers are by VIN and HELD — no earlier-year number is carried. Grey rows.'
 }
-], [19021,20280]);
+], [19023,20282]);
 RPF_REGISTER("g|1631", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -270,7 +270,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement\'s own fuel pages</b> (pp.20-22): <b>Ultra Low Sulfur Fuel means under 15 ppm sulfur</b>; <b>do not use a diesel blend containing more than 20 percent biodiesel by volume</b>, and below 0 degrees C avoid biodiesel above 5 percent. Severe winter 1-D or Arctic grade only in extreme cold. Prohibited: gasoline, engine oil, ATF, raw vegetable oil, marine diesel and alcohol additives. If gasoline is ever fueled: <b>do not drive — tow it</b> and have the system drained and flushed. The truck has a fuel heating system for wax/gelling. Grey rows are placeholders only.'
 }
-], [19609,19777]);
+], [19611,19779]);
 RPF_REGISTER("g|1695", [
 {
 partId: 'power-steering-pump', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -292,7 +292,7 @@ rows: [
 ],
 companion: 'System <b>verified for 2026 in both books, pump number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) locates the <b>power steering fluid reservoir in the engine compartment</b>, specifies <b>GM Power Steering Fluid</b> (Recommended Fluids, p.368) and gives <b>hydraulic power steering capacity 2.0 L / 2.1 qt</b> (Capacities, p.372); the 6.6L Duramax supplement (86595977 C, read first-hand this run) (pp.61, 64) repeats the <b>same fluid and the same 2.1 qt capacity for the L5P diesel</b> — stated from both Chevrolet books, not assumed, and not borrowed from a Sierra source. Pump number is printed in neither — held by VIN. Grey rows.'
 }
-], [20216,20241]);
+], [20218,20243]);
 RPF_REGISTER("g|1701", [
 // Batch 953: Chevrolet Trailblazer 2026 first layer — built 2026-12-13.
 {
@@ -316,7 +316,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Buick Pressroom\'s 2026 Encore GX specifications (read first-hand this run) rate the <b>ECOTEC 1.2L Turbo I-3 at 137 hp @ 5000 rpm and 162 lb-ft @ 2500 rpm</b> (aluminum block/head, DOHC, direct injection, 75 x 90.5 mm), paired with the <b>CVT on front-wheel drive</b>, and the genuine <b>2026 Owner\'s Manual (GMNA-Localizing-U.S./Canada/Mexico-19039668), Technical Data p.297</b> names this engine <b>1.2L L3 Gas Engine (LBP), VIN code P</b>, plug gap <b>0.6-0.7 mm</b>. Standard engine; the 1.3L is available and standard on Sport Touring/Avenir. <b>Code trap:</b> the 2020-2024 GX 1.2L was LIH, VIN 2, on 5W-30 — LBP/VIN P is the 2025-2026 code and the old guidance must never land on this car. Grey rows.'
 }
-], [20528,20612]);
+], [20530,20614]);
 RPF_REGISTER("g|1749", [
 {
 partId: 'rear-brake-pads', make: 'Lexus', model: 'ES', y0: 2026, y1: 2026,
@@ -338,7 +338,7 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints a 2026 rear pad number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer carries <b>PAB698451 (2019+ form 95B698451H)</b> for the 330 mm steel rear brakes — labelled carried; measure the rear disc before ordering, because larger rear-brake options take a different set (carried warning). Job label <b>axle set</b>. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [21734,23102]);
+], [21736,23104]);
 RPF_REGISTER("g|1885", [
 {
 partId: 'coolant-antifreeze', make: 'Mercedes-Benz', model: 'EQE', motor: 'Electric', y0: 2026, y1: 2026,
@@ -360,7 +360,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this spec is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual states: only use coolant <b>premixed with the required antifreeze protection</b> and approved for Mercedes-Benz, per the <b>Mercedes-Benz Specifications for Operating Fluids 320.1</b>; antifreeze concentrate proportion <b>minimum 50%</b> (protection to about -35°F / -37°C), <b>maximum 55%</b> (to about -49°F / -45°C). Two circuits, filled separately in that book\'s table: <b>drive system 11.6 US qt (11.0 L) on the 350+, 12.7 US qt (12.0 L) on the 4MATIC models; high-voltage battery 13.7 US qt (13.0 L) on ALL models</b> (the separate AMG EQE 53 table in that book reads the same 12 L drive / 13 L battery). <b>Trim-name flag:</b> those table labels are the PRE-2026 trim names — for 2026 the non-AMG cars are renamed 320+ / 320 4MATIC SUV (see the engine-specs entry), and no 2026 source read this run re-states this table under the new names, so the capacities are carried as the same X294 car\'s figures, not as a 2026 trim-by-trim table. <b>Climate note, carried from the same live-layer manual work:</b> R-1234yf refrigerant only, 1150 ± 10 g on all models, PAG oil 160 ± 10 g — workshop-only, and there is no standalone A/C entry in this layer. <b>Trap:</b> the EQE sedan\'s capacities were never consulted for this entry in the live layer and are not consulted here — every figure is from the EQE SUV\'s own book as carried. Have coolant replaced regularly at a qualified specialist workshop per the manual. Grey rows.'
 }
-], [24102,24152]);
+], [24104,24154]);
 RPF_REGISTER("g|2027", [
 {
 partId: 'water-pump-drive-belt', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -542,7 +542,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26705,26900,27117,27344,27554,27780,27990,28200,28630,29024,29417,29976,30191,30809,30996,31892,36590,36865]);
+], [26707,26902,27119,27346,27556,27782,27992,28202,28632,29026,29419,29978,30193,30811,30998,31894,36592,36867]);
 RPF_REGISTER("g|2033", [
 {
 partId: 'fuel', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
@@ -564,7 +564,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27499,37361]);
+], [27501,37363]);
 RPF_REGISTER("g|2066", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
@@ -616,4 +616,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the air filter form splits by engine and year - gasoline trucks and Duramax trucks use different elements and housings, and the Duramax housing form changed inside the generation; the element fitted is matched by shape in hand before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [30171,30393,31558,34159,34542]);
+], [30173,30395,31560,34161,34544]);

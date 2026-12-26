@@ -129,7 +129,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b>: the 2026 Owner\'s Manual, Motorcraft Parts tables (viewer pp.524-525, read first-hand this run), prints <b>cabin air filter FP-100-A</b> in every powertrain table (1.5L, 2.0L and 2.5L hybrid) — one cabin filter covers every 2026 Escape. The Order Guide names the fitment Refresh95 (Cabin Particulate Air Filter). FP-100-A is the current service number; the FP-89 of the 2020 book is its predecessor for the same housing. Grey rows.'
 }
-], [420,530,6468,13168,14413,14901,17280,18261,18757]);
+], [420,530,6470,13170,14415,14903,17282,18263,18759]);
 RPF_REGISTER("g|258", [
 {
 partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'C-Class', engine: '2.0L (M264)', y0: 2019, y1: 2021,
@@ -291,7 +291,7 @@ rows: [
 ],
 companion: 'Laser Iridium plugs, set of <b>8</b> — NGK <b>SILZKFR8F7S</b> (stock <b>97566</b>), verified FOR THE GLS 580 BY NAME: NGK fitment data for 97566 lists the <b>2020–2021 Mercedes-Benz GLS580</b> verbatim (the plug is unchanged across the 580\'s 2020–2023 run). Factory gap <b>0.7 mm</b> preset — do not re-gap. <b>Held:</b> the Mercedes-box plug number — cross tables list several candidate A-numbers for this plug family and none is pinned to the M176 by a primary source, so no Mercedes-box number is printed rather than guessed; confirm by VIN if you need the boxed number. <b>Traps:</b> NGK 90654 (SILZKFR8E7S) is the M274-family plug and NGK 95875 (SILZKFR8D7S) is the M276 plug — neither is this car. No verified specific listing yet — grey rows.'
 }
-], [1236,1246,1252,1340,1348,1356,1368,1372,1445,1453,1457,1468,1583,1589,3101,5729]);
+], [1236,1246,1252,1340,1348,1356,1368,1372,1445,1453,1457,1468,1583,1589,3101,5731]);
 RPF_REGISTER("g|270", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', engine: '3.0L V6 (M276)', y0: 2018, y1: 2020,
@@ -387,7 +387,7 @@ rows: [
 ],
 companion: 'Disclosure: both 2025 Velar engines drive the <b>ZF 8-speed automatic (8HP family)</b> — verified in the 2025 lineup sources read this run. The fluid, <b>LR023288 (ZF LifeguardFluid 8)</b>, is carried from this catalog live entries for the same ZF 8HP in the Defender, Range Rover, Range Rover Sport and Discovery, where it is the verified fill; the Velar handbook sections read this run print no transmission-fluid line, so the carry is stated plainly rather than presented as Velar-book-verified. <b>Trap:</b> the Discovery Sport / Evoque 9-speed cars take LifeguardFluid 9 under the same LR023288 number family in their live entries — the Velar is an 8HP car; confirm the fluid grade on the bottle, never by the LR number alone. No verified specific listing yet — grey rows.'
 }
-], [2678,2688,2738,2747,15674,16502]);
+], [2678,2688,2738,2747,15676,16504]);
 RPF_REGISTER("g|798", [
 {
 partId: 'engine-air-filter', make: 'Ford', model: 'Mustang', engine: '2.3L EcoBoost', y0: 2024, y1: 2025,
@@ -439,7 +439,7 @@ rows: [
 ],
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft FA-2067</b> — one element — carried from this catalog\'s verified 2025 Mustang layer (2025 book, Motorcraft Parts - 2.3L). Labelled carried for 2026; the 2026 book\'s parts table was not read page-by-page this run. <b>Trap:</b> the S550 element FA-1918 does not fit the S650 airbox, and the 5.0L element FA-2066 is a different part. Grey rows.'
 }
-], [5934,6466,15109,17274,19451]);
+], [5936,6468,15111,17276,19453]);
 RPF_REGISTER("g|933", [
 {
 partId: 'tire-mobility-kit', make: 'Cadillac', model: 'XT4', y0: 2019, y1: 2024,
@@ -471,7 +471,7 @@ rows: [
 ],
 companion: 'Disclosure: carried from this catalog live 2019-2024 XT4 mobility-kit entry — the kit seals tread punctures up to 6 mm, not sidewall or large punctures, you drive about 5 miles to distribute the sealant, and <b>only GM approved sealant may be used because non-approved sealant could damage the TPMS sensors</b> (wording recorded from the manuals there). Check the sealant expiration at inspection. The canister GM number was not verified there or this run and stays HELD. Some cars carry a compact spare instead — see the spare entry. Grey rows are placeholders only.'
 }
-], [9996,10217,16210]);
+], [9998,10219,16212]);
 RPF_REGISTER("g|941", [
 // Batch 638: Lexus ES depth — built 2026-12-10.
 {
@@ -514,7 +514,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual fuel information (OM08082U, pp.694-695, read first-hand this run via faithful reproduction) states <b>unleaded gasoline only, octane rating 87 (Research Octane Number 91) or higher</b>; fuel must meet <b>ASTM D4814</b> in the U.S.A. and Toyota strongly recommends <b>Top Tier Detergent Gasoline</b>; use only gasoline containing <b>up to 15% ethanol</b> — no E30, E50 or E85 flex-fuel; Toyota does not recommend gasoline containing methanol or MMT, and fuel below 87 can cause persistent knocking and engine damage. This hybrid does NOT require premium. Grey rows are placeholders only.'
 }
-], [10156,14871,14980,18981]);
+], [10158,14873,14982,18983]);
 RPF_REGISTER("g|943", [
 {
 partId: 'key-fob-battery', make: 'BMW', model: 'X3 M40i', y0: 2022, y1: 2022,
@@ -536,7 +536,7 @@ rows: [
 ],
 companion: '2022 manual p.65, Replacing the battery: remove the integrated key, use it to raise both covers, push the cell out, then <b>insert a type CR 2032 3V battery with the positive side facing up</b>. Same voltage, size and specification only — improper cells can damage the key. A dead fob still starts the car by holding it to the steering-column mark and starting within 10 seconds (p.66). Grey rows.'
 }
-], [10329,10596]);
+], [10331,10598]);
 RPF_REGISTER("g|963", [
 {
 partId: 'tpms-sensor', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
@@ -558,7 +558,7 @@ rows: [
 ],
 companion: '2025 manual pp.296-299: each sensor has a unique ID matched after rotation/replacement; <b>the vehicle must be stationary for about 20 minutes before the system recalculates, then the relearn takes up to 10 minutes driving at a minimum 20 km/h (12 mph)</b>, dash or pressure in the DIC. Tire Fill Alert if equipped (p.298): horn once at recommended pressure; interference fix is move about 1 m (3 ft) and retry. <b>Traps:</b> non-approved tire sealant could damage the TPMS sensors and that damage is not warranty-covered; pressures live on the Tire and Loading label, not one psi figure here. Sensor number/frequency HELD; no platform-mate sensor assumed. Grey rows.'
 }
-], [10887,10925]);
+], [10889,10927]);
 RPF_REGISTER("g|1083", [
 {
 partId: 'transfer-case-fluid', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
@@ -590,7 +590,7 @@ rows: [
 ],
 companion: 'Only the optional AWD vans carry this unit. Ford sheets read this run name no transfer case model, fluid or interval for 2026, and earlier catalog intervals were already spec-held at their scope. HELD entirely. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
-], [12034,12329,22699]);
+], [12036,12331,22701]);
 RPF_REGISTER("g|1390", [
 // Batch 802: Mercedes-Benz GLC 2025 — built 2026-12-11.
 {
@@ -623,7 +623,7 @@ rows: [
 ],
 companion: '2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run), operating fluids: table headed Not for plug-in hybrid — <b>All models MB-Freigabe or MB-Approval 229.71, 229.72</b> (229.72 starred as recommended for lowest fuel consumption), <b>use only engine oils of viscosity class SAE 0W-20</b>, filling quantity <b>6.3 US qt (6.0 liters)</b> for an oil change including the oil filter. Read first-hand in the 2026 book this run — this is 2026 verification, not a carry from the 2025 layer (the figures match the 2025 book, but they were re-read in the June 2026 edition). Do NOT carry the 2016-2022 GLC oil entries forward — the X253 books approved 229.5-family oils this car does not take. Bottle part number is not printed — HELD. Grey rows.'
 }
-], [14681,15851,23047]);
+], [14683,15853,23049]);
 RPF_REGISTER("g|1405", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Nissan', model: 'Armada', y0: 2025, y1: 2025,
@@ -645,7 +645,7 @@ rows: [
 ],
 companion: 'The 2024 Venza parks with an electric parking brake with an automatic mode (the towing procedure, p.440, has the driver release the parking brake and turn automatic mode off before a tow). The book prints <b>no actuator number and no rear-pad service-mode procedure</b> in the pages read — HELD by VIN and side. Put the EPB in service mode before rear pad work; forcing the pistons back damages the actuators. Grey rows.'
 }
-], [14815,14844]);
+], [14817,14846]);
 RPF_REGISTER("g|1769", [
 {
 partId: 'lug-nuts', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
@@ -687,7 +687,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Ford primary source read this run prints a lug-nut part number, thread size or torque for the 2026 car, so none is printed — the 2021 figures in the existing catalog entry (M14 x 1.5, 150 lb-ft) are scoped to 2021 and are NOT carried onto a 2026 car without the 2026 owner book. Read torque from the book for the actual car. Grey rows are placeholders only.'
 }
-], [22047,22207,22447,22487]);
+], [22049,22209,22449,22489]);
 RPF_REGISTER("g|1809", [
 {
 partId: 'cabin-air-filter', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
@@ -709,7 +709,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 cabin filter number. The existing catalog verifies <b>1EA819669</b> for <b>2021-2024</b> cars (with a separate 2025 entry) — neither scope is stretched to 2026 here, and the standing traps from those entries still apply: Chinese-market ID.4 X / Crozz filter numbers are not the US-car filter, and two-filter kits pair the element with a pre-filter. There is NO engine air filter on this car. Grey rows.'
 }
-], [22537,22577]);
+], [22539,22579]);
 RPF_REGISTER("g|1935", [
 {
 partId: 'starter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -731,7 +731,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records that its manual lists only the starter switch among inspection checks, and that the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b>; the live 2025 layer\'s engine-specs entry identifies the gas engine as the <b>6.6L V8 (L8T), VIN code 7</b>, and holds the diesel details to the Duramax supplement. Both carried as context only, never as a 2025 starter source. Confirm by VIN and engine before ordering; test the battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
 }
-], [25808,25824]);
+], [25810,25826]);
 RPF_REGISTER("g|1995", [
 {
 partId: 'chassis-lubrication', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -753,7 +753,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26473,37330]);
+], [26475,37332]);
 RPF_REGISTER("g|2111", [
 {
 partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -1005,7 +1005,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> no diesel engine was offered on the US-market 2016-2023 Tacoma - gasoline engines only (2.7L 2TR-FE, 3.5L 2GR-FKS). (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32358,32460,32562,32664,32766,32868,33073,33176,33284,33392,33837,34824,34931,35116,35155,35267,35375,35483,35698,35806,36136,36434,36724,36981]);
+], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983]);
 RPF_REGISTER("g|2126", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1057,4 +1057,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> no factory rear view camera was offered on this 2001-2006 range - any camera on a given truck is an aftermarket accessory form, not a factory part for this slot. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32981,33084,33298,34341,34654]);
+], [32983,33086,33300,34343,34656]);

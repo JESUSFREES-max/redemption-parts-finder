@@ -433,7 +433,7 @@ rows: [
 ],
 companion: 'Behind the glove box — the current Honda/Acura service number is <b>80291-TF3-E01</b> (it supersedes the factory-fitted 80292-TBA-A11), <b>carried</b> from the verified 2023-2025 Integra layer: <b>FRAM\'s CF11182 fitment lists the Integra 2023-2025</b>, and Premium Guard maker data names the <b>2023-2025 Integra 1.5L</b> with both numbers in its replaces list. Maker crosses: <b>WIX 49101</b> and <b>ECOGARD XC36080</b>. No 2026-specific fitment line was read this run. <b>Trap:</b> 80292-SDA-407 / FRAM CF10134 is the older Honda cabin family — it does NOT fit this housing. Carried from the verified 2023-2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [426,487,491,571,619,1405,1440,1490,8433,17064,17078,17800,17969,21309]);
+], [426,487,491,571,619,1405,1440,1490,8435,17066,17080,17802,17971,21311]);
 RPF_REGISTER("g|190", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Sonic', y0: 2012, y1: 2020,
@@ -597,7 +597,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>transfer (AWD) oil capacity 0.48 qt (0.45 L)</b> and <b>rear differential oil capacity 0.5 qt (0.5 L)</b>, both <b>Toyota Genuine Differential gear oil LT 75W-85 GL-5 or equivalent</b>, each with the book notice against using another oil — carried from this catalog live 2025 Grand Highlander gas entry (2025 gas book OM0E111U pp.524-525), labelled carried for 2026, confirm by VIN. AWD cars only — front-wheel-drive cars have neither unit. <b>Trap:</b> the hybrid models rear electric motor takes ATF WS (2.5L) or e-Transaxle Fluid TE (MAX) — never this gear oil. Grey rows.'
 }
-], [4044,7147,15259,18299]);
+], [4044,7149,15261,18301]);
 RPF_REGISTER("g|861", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: 'RAV4', engine: '2.5L Gas', y0: 2019, y1: 2024,
@@ -629,7 +629,7 @@ rows: [
 ],
 companion: 'Spec entry — the manuals\' Ignition system table verifies the plug for the A25A-FXS in the book\'s own fields: <b>make DENSO, type FC16HR-Q8, gap 0.031 in. (0.8 mm)</b>, with the notice <b>“Use only iridium-tipped spark plugs. Do not adjust the spark plug gap.”</b> The same plug in a Toyota box is <b>90919-01289</b>, already verified in this catalog for this car. Set of 4. <b>Traps:</b> the gap is checked, never bent — an out-of-gap iridium plug is replaced, not adjusted; and older Toyota hybrid plugs (SK16HR11 class, gap 0.043 in.) are different plugs for different engines. No verified specific listing in this entry — grey rows.'
 }
-], [7430,7901,8002]);
+], [7432,7903,8004]);
 RPF_REGISTER("g|885", [
 // Batch 549: Mazda CX-5 2019-2024 2.5L Turbo depth — built 2026-12-09.
 {
@@ -652,7 +652,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 book\'s figures (read first-hand this run) specify <b>SAE 5W-30</b> for the SKYACTIV-G 2.5T — never the non-turbo\'s 0W-20 — capacity <b>4.8 L (5.1 US qt) with filter / 4.6 L (4.9 US qt) without</b>, so a lone 5-qt jug is short of the printed fill. Same 10,000 mi / 12-month monitor schedule, severe 5,000 / 6 for the oil row only. Grey rows.'
 }
-], [8318,18696]);
+], [8320,18698]);
 RPF_REGISTER("g|912", [
 {
 partId: 'valve-cover-gasket', make: 'Dodge', model: 'Charger', engine: '3.6L V6', y0: 2015, y1: 2023,
@@ -690,7 +690,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 ],
 companion: 'DRiV/FEL-PRO lists <b>VS 50805 R, Challenger 2011–2023 3.6L V6</b>, qty 1 set, scoped 2015–2023. Itemized contents were not exposed, so tube seals/grommets are not claimed — check the box. Inspect plastic covers and PCV; no verified metal valve-cover upgrade found, none claimed. Upper intake seals disturbed on this job remain held (MS 97204/97205 manufacturer lines not read). No verified specific listing yet — grey rows.'
 }
-], [9327,9403,9488]);
+], [9329,9405,9490]);
 RPF_REGISTER("g|991", [
 {
 partId: 'washer-fluid', make: 'Dodge', model: 'Hornet', y0: 2025, y1: 2025,
@@ -712,7 +712,7 @@ rows: [
 ],
 companion: 'Manual p.347: reservoir under the hood, check at regular intervals, fill with <b>windshield washer solvent only (not radiator antifreeze)</b>; wipe blades clean with washer fluid on a cloth when refilling. Bay diagrams pp.344-346 locate it on gas and both diesel layouts. Capacity, pump and reservoir numbers HELD. Grey rows.'
 }
-], [11306,11362]);
+], [11308,11364]);
 RPF_REGISTER("g|1152", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
@@ -804,7 +804,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book pp.496-497: remove the mechanical key, twist a small flathead in the corner slit over a cloth, <b>CR2032 or equivalent, + side facing the bottom of the lower part</b>, hold by the edges only. The schedule replaces it with the cabin filter at the 11,250-mi steps. Grey rows.'
 }
-], [12403,12433,12676,12735,12832,12867,13117,18836,21877]);
+], [12405,12435,12678,12737,12834,12869,13119,18838,21879]);
 RPF_REGISTER("g|1440", [
 {
 partId: 'hybrid-battery-pack', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
@@ -826,7 +826,7 @@ rows: [
 ],
 companion: '2025 XC60 Plug-in Hybrid User Manual, printed p.369, read first-hand this run: <b>traction battery specifications — type lithium-ion, total energy 18.8 kWh</b>. The same section: the traction battery powers electric propulsion and starts the engine, it is a high-voltage component for authorised technicians only, and long-term parking is recommended at a 25-50 percent battery level. US combined output with this pack is 455 hp / 523 lb-ft and US specification data gives about 35 miles of EPA electric range for model year 2025. The book prints no pack part number, so the number stays HELD, order by VIN. Dealer-level service only. Grey rows are placeholders only.'
 }
-], [15380,15554]);
+], [15382,15556]);
 RPF_REGISTER("g|1524", [
 {
 partId: 'spark-plugs', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
@@ -868,7 +868,7 @@ rows: [
 ],
 companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Number and gap held honestly:</b> Hyundai\'s manuals print no plug number for this engine and the candidates in circulation conflict (retailer listings variously push NGK 96496 / 9723, and a blog-sourced 18846-10060 belongs to a non-turbo engine the US MX5 does not offer), so no number is headlined — exactly as this catalog\'s live 2024-2025 entry holds it. <b>Interval carried</b> from that live entry (Hyundai\'s published normal schedule for the Smartstream 2.5 T-GDi): replace every <b>48,000 mi</b> — half the old non-turbo interval. Read the number off a plug coming out of YOUR engine and match it exactly. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
-], [16946,16947,17040,17106]);
+], [16948,16949,17042,17108]);
 RPF_REGISTER("g|1693", [
 {
 partId: 'radiator-cap', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -890,7 +890,7 @@ rows: [
 ],
 companion: 'Part <b>verified for 2026, rating held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.287-288) covers the <b>coolant surge tank pressure cap</b> in detail — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur. The book prints <b>no cap pressure rating or part number</b>, so none is claimed. This truck uses a surge-tank cap, not an old-style radiator-neck cap. Held by VIN. Grey rows.'
 }
-], [20204,20239]);
+], [20206,20241]);
 RPF_REGISTER("g|1892", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
@@ -912,4 +912,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2020–2024 Audi RS Q8 layer (the live RS Q8 layer has no separate 2025 cabin-air-filter entry), where the record states: activated-charcoal element <b>MANN CUK 31 003</b>, below the glove compartment, <b>311 x 220 x 31 mm</b>; Audi OE family <b>4M0819439</b> (A/B/C suffixes in cross data — exact current US suffix held there, so the verified MANN numbers lead); the basic <b>CU 31 003</b> is the other verified option in the live entry and the premium FP 31 003 fits the same housing. Confirm by VIN before ordering. Grey rows.'
 }
-], [24143,24173]);
+], [24145,24175]);

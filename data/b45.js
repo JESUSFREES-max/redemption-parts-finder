@@ -202,7 +202,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no front pad kit number is printed for this car yet, on purpose:</b> no Subaru dealer catalog page, Akebono own-catalog page or Brembo own-catalog page tying a front pad number to the 2019–2024 SK Forester was retrieved this pass; the pad families in retailer data are not primary-verified, and the Brembo P 78 020 sometimes surfaced for "Forester" is an OLDER Forester/Outback pad — do not order it for this car. <b>Confirm the pad kit number by VIN at a Subaru dealer and match the pad shape against your old pads before ordering.</b> No verified specific listing yet — grey rows.'
 }
-], [3934,3944,3954,3971,4002,4011,4023,4037,4073,4416]);
+], [3934,3944,3954,3971,4002,4011,4023,4037,4073,4418]);
 RPF_REGISTER("g|696", [
 {
 partId: 'washer-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -254,7 +254,7 @@ rows: [
 ],
 companion: 'Verified for 2026: the genuine <b>2026 Owner\'s Manual (P.582, read first-hand this run)</b> specifies <b>Genuine NISSAN Windshield Washer Concentrate Cleaner &amp; Antifreeze or equivalent</b>. No reservoir capacity was printed in the section read this run, so none is printed here. No verified specific listing yet — grey rows.'
 }
-], [4396,5108,6358,19488,20959]);
+], [4398,5110,6360,19490,20961]);
 RPF_REGISTER("g|717", [
 {
 "partId": "key-fob-battery",
@@ -410,7 +410,7 @@ rows: [
 ],
 companion: 'Verified in the 2024 Santa Cruz book\'s smart-key sections, which print <b>"Battery Type: CR2032"</b> at every battery-replacement procedure (both fob styles shown). Remove the mechanical key, open the fob, and match the cell\'s printed number on the way out — the book\'s figure is CR2032. A battery swap does not unpair the smart key. No verified specific listing yet — grey rows.'
 }
-], [4558,4568,4586,4605,4613,4622,4638,4672,4682,4776,4936,5217]);
+], [4560,4570,4588,4607,4615,4624,4640,4674,4684,4778,4938,5219]);
 RPF_REGISTER("g|876", [
 {
 partId: 'oil-filter', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L', y0: 2021, y1: 2023,
@@ -432,7 +432,7 @@ rows: [
 ],
 companion: 'CARTRIDGE service kit — Kia <b>26350-2S000</b> (current kit 26350-2S001), carried from this catalog\'s existing verified MQ4 Sorento oil-filter entry, which verified it FOR THE MQ4 SORENTO by name in ECOGARD\'s maker data for both 2.5L engines; the owner manuals do not print a filter number, so none is sourced from them. The turbo uses the same cartridge as the NA car — the engines split on oil GRADE (0W-30 here, see the engine-oil entry), not on the filter. <b>Traps:</b> the old Sorento\'s spin-on 26300-35505 and the 3.3L kits (26320-3CAA0 / 26320-3CKB0) do NOT fit this car, and the Hybrid\'s 26350-2M000 cartridge is a different kit. No verified specific listing yet — grey rows.'
 }
-], [8174,8606]);
+], [8176,8608]);
 RPF_REGISTER("g|944", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Corvette', y0: 2024, y1: 2024,
@@ -464,7 +464,7 @@ rows: [
 ],
 companion: 'Pp.168-169: <b>the vehicle has electric power steering; it does not have power steering fluid; regular maintenance is not required</b>. Variable effort by speed; assist loss means increased effort, and holding full lock with force for an extended period may reduce assist. Do not buy steering fluid or a hydraulic pump. Rack/column numbers HELD by VIN. Grey rows are placeholders only.'
 }
-], [10474,11170,11216]);
+], [10476,11172,11218]);
 RPF_REGISTER("g|1185", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -506,7 +506,7 @@ rows: [
 ],
 companion: 'The book covers CVT fluid (p.763, HCF-2, 2.9 US qt change) and Minder sub 3, but the pages read <b>name no owner-serviceable CVT filter, pan or gasket</b> — internal strainer/filter serviceability is <b>NEEDS CONFIRMATION</b> from Honda service information before selling any filter kit. Grey rows. Grey rows.'
 }
-], [12720,13898,13932,13966]);
+], [12722,13900,13934,13968]);
 RPF_REGISTER("g|1271", [
 {
 partId: 'wheel-rim', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -548,7 +548,7 @@ rows: [
 ],
 companion: 'Specs p.599: <b>225/50R17 94V on 17 x 7 1/2J at 33/32 psi, or 235/40R19 96V on 19 x 8 1/2J at 35 front / 32 rear</b> — pressure follows the size, original size on the doorjamb label. No spare in the table (live tire-repair-kit entry; B service checks the kit bottle date p.512). Pattern, offset and designs HELD. Grey rows.'
 }
-], [13523,13626,13643,13657]);
+], [13525,13628,13645,13659]);
 RPF_REGISTER("g|1380", [
 {
 partId: 'headlight-bulb', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
@@ -600,7 +600,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s lights table (p.564) lists <b>headlight high beams LED and low beams LED, bulb number a dash</b> — there is no replaceable headlight bulb on this truck. A dead headlight is a lamp-unit and fuse diagnosis; the assembly number is HELD by VIN and side. Grey rows.'
 }
-], [14607,14632,14795,18137,19498]);
+], [14609,14634,14797,18139,19500]);
 RPF_REGISTER("g|1518", [
 {
 partId: 'rear-brake-rotors', make: 'Mercedes-Benz', model: 'S-Class', y0: 2025, y1: 2025,
@@ -622,7 +622,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no 2026 source read this run prints a rear rotor number or dimensions — held at 2025 scope too. The rear calipers work with the <b>electric parking brake</b> (verified, own entry): use the service procedure and EPB service mode, never force a piston back. Measure the disc coming off, match it, and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
 }
-], [16562,19005]);
+], [16564,19007]);
 RPF_REGISTER("g|1560", [
 {
 partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
@@ -694,7 +694,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a front or rear caliper number to the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. Service context carried from that layer\'s first-hand record: Tesla\'s current DIY guide prescribes <b>cleaning and lubricating brake calipers every year or 12,500 miles in salted-road areas</b>; a secondary schedule source reports cars built after February 2025 are exempt from that item — treat the exemption as unconfirmed until your car\'s manual says so (on a 2025 car that build line is exactly the pre-refresh / Juniper split, so check the door-jamb label). Base and Performance cars use different calipers (the rear pad entries split Base vs Sport for the same reason) and rear calipers integrate the electric parking brake. Confirm by VIN, corner and caliper make before ordering. Grey rows are placeholders only.'
 }
-], [17755,20776,21056,21192,21232,22628,25071]);
+], [17757,20778,21058,21194,21234,22630,25073]);
 RPF_REGISTER("g|1618", [
 {
 partId: 'exterior-light-bulbs', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
@@ -716,7 +716,7 @@ rows: [
 ],
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 manual (pp.320-323): <b>Low & High Beam LED, front position LED, front side marker LED, front fog LED, turn signal LED</b> — LED lamps are dealer-serviced assemblies. Serviceable bulbs: <b>base rear tail/turn/stop 3157K, base tail/backup W21/5W, base turn/tail PWY24W, CHMSL 921</b>; premium rear lamps, cab roof clearance lamps, rear lamp bar and license lamp are LED. <b>3500-specific:</b> the book carries a replacement procedure for the <b>DRW side marker lamps</b> on the dually fenders (pp.322-323) — a lamp a 2500 never has. <b>2026 change:</b> the halogen H11LL/9005LL headlamp bulbs in this catalog\'s 2019-2025 layers do NOT carry into 2026 — the 2026 book lists no halogen headlamp. Aluminum-base bulbs are not approved. Grey rows.'
 }
-], [19540,19583]);
+], [19542,19585]);
 RPF_REGISTER("g|1660", [
 {
 partId: 'transmission-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -738,7 +738,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Automatic Transmission Fluid Capacity and Specification section (printed p.236) names <b>Motorcraft MERCON ULV, XT-12-QULV, WSS-M2C949-A</b> and no other fluid — only ULV where ULV is required. Ford Media\'s 2026 Technical Specifications print the gearbox totals: <b>TorqShift-G 10R100 oil capacity 13.2 qt (12.5 L); Heavy-Duty TorqShift 10R140 18.1 qt (17.1 L)</b> — whole-gearbox totals, a drain-and-fill takes less. The transfer case and steering take MERCON LV or HT PSF, different fluids (own entries). Never borrow an F-150 fill figure. Grey rows.'
 }
-], [19693,19735]);
+], [19695,19737]);
 RPF_REGISTER("g|1849", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
@@ -760,4 +760,4 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 coolant specification or a canister number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records the split <b>LC-87 blue to Dec 2018 / LC-18 HT-12 green (canister 83192468442) from Jan 2019</b> — F48-era context, carried only; confirm the U11 spec and the colour in your reservoir before any fill, and never mix blue and green coolants. Total system capacity was printed in neither layer. Grey rows.'
 }
-], [23017,23171]);
+], [23019,23173]);

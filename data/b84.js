@@ -260,7 +260,7 @@ url: 'https://www.amazon.com/dp/B094YWQCNT?tag=redemptionm06-20' },
 ],
 companion: '2024 manual p.298: <b>GM number changed again</b> (12640445 to 12696048 to 12706595) while ACDelco stays PF64. 2016-2017 1.5L UPF64R rule is separate. No verified specific listing yet — grey rows.'
 }
-], [812,816,820,824,8971,9729]);
+], [812,816,820,824,8973,9731]);
 RPF_REGISTER("g|231", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
@@ -531,7 +531,7 @@ url: 'https://www.amazon.com/dp/B07J5LR4XV?tag=redemptionm06-20' },
 ],
 companion: 'Panel filter — ACDelco <b>A3244C (GM 84121219)</b>, <b>carried</b> from the verified Yukon/Yukon XL record: the XL\'s own 2021-2024 manuals list TWO filters by air-cleaner option — <b>A3244C (high-capacity)</b> and A3246C (standard) — so confirm which air cleaner YOUR truck carries before ordering; the number headlined here is the high-capacity element, carried, with that split disclosed rather than hidden. No 2026-specific catalog line was read this run. <b>Trap:</b> A3181C from the 2015-2020 truck does NOT fit this housing. Grey rows are placeholders only.'
 }
-], [966,972,978,984,1657,1794,5891,6118,6428,19101,19236,19635,19636,19803,19804,19819,21271]);
+], [966,972,978,984,1657,1794,5893,6120,6430,19103,19238,19637,19638,19805,19806,19821,21273]);
 RPF_REGISTER("g|378", [
 {
 partId: 'front-brake-rotors', make: 'Acura', model: 'MDX', y0: 2022, y1: 2024,
@@ -553,7 +553,7 @@ rows: [
 ],
 companion: 'Front rotors, sold each — brake maker MAGMA\'s own catalog names the <b>Honda Pilot 2023–2024</b> (with the 2022–2024 Acura MDX) for its <b>PMR265126</b> Premium rotor — the same maker line this catalog already carries for the MDX. Scoped to 2023–2024 because that is the range the maker verifies; the 2025 car is not carried without a source naming it. <b>Held:</b> the Honda-box disc number — no Honda catalog page pinned it this pass. <b>Trap:</b> the previous Pilot\'s front disc family (45251-TK8-A02 and relatives in dealer listings) belongs to the old car — do not order it for this generation. Priced each — rotors are replaced in pairs. No verified specific listing yet — grey rows.'
 }
-], [2208,5877]);
+], [2208,5879]);
 RPF_REGISTER("g|453", [
 {
 partId: 'rear-brake-pads', make: 'MINI', model: 'Cooper Hardtop', y0: 2014, y1: 2024,
@@ -623,7 +623,7 @@ rows: [
 ],
 companion: '2011 OM76004U p.660, 2014 p.628, 2017 p.583. No capacity is printed. Same pages: brake pad wear limit 0.04 in (1.0 mm), parking brake lining limit 0.04 in, pedal free play 0.04-0.24 in. <b>House pick (De, 2026-12-20): DOT 4 exceeds the DOT 3 spec and is the preferred fill on DOT 3 cars</b> — one-way rule, never DOT 3 where DOT 4 is specified; this car specifies DOT 3, so the DOT 4-class Bosch ESI6-32N row is the live pick. Stocked 2026-12-20: Bosch ESI6-32N (CarParts page fitnotes print DOT 3, DOT 4, DOT 5.1; Guaranteed to Fit 2015 CT200h).'
 }
-], [4045,4619,7303,10071]);
+], [4045,4621,7305,10073]);
 RPF_REGISTER("g|775", [
 {
 partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'GLE', y0: 2020, y1: 2025,
@@ -655,7 +655,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no brake-maker primary catalog application naming an Expedition front pad shape/OE number was verified this pass — retailer fitment pages for this truck conflict and mix F-150 applications in with Expedition ones, and the two trucks\' brake packages are not assumed identical. <b>Match the FMSI shape stamped on your old pads and confirm by VIN</b> before ordering. The Expedition runs an electric parking brake at the rear and four-wheel discs; front pad wear is inspected at every oil service per the scheduled maintenance. Grey rows are placeholders only.'
 }
-], [5438,5460,5487]);
+], [5440,5462,5489]);
 RPF_REGISTER("g|806", [
 {
 partId: 'brake-fluid', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
@@ -677,7 +677,7 @@ rows: [
 ],
 companion: 'The 2024 Crosstrek owner\'s manual Fluids table (p.506) specifies <b>FMVSS No. 116, DOT 3 or DOT 4</b> brake fluid — never DOT 5 silicone, and do not mix DOT 3 and DOT 4. Bottle <b>SOA868V9221</b> (12 oz) is Subaru Genuine Brake Fluid per Service Bulletin 01-167-08R. No verified specific listing yet — grey rows.'
 }
-], [5981,6926]);
+], [5983,6928]);
 RPF_REGISTER("g|863", [
 {
 partId: 'transfer-case-fluid', make: 'Mazda', model: 'CX-50', engine: '2.5L', y0: 2023, y1: 2024,
@@ -729,7 +729,7 @@ rows: [
 ],
 companion: 'Book figures carried from the first-hand-verified CX-50 book tables (Batch 789, 2025 book) with the carry disclosed — the AWD hardware is unchanged for 2026: <b>Lubricant Quality: transfer case oil — Mazda Long Life Hypoid Gear Oil SG1</b>, footnoted <b>replacement is necessary when the component is submerged in water</b>; <b>Capacity 0.40 L (0.42 US qt)</b> — one fill for both gas engines on the CX-50; the CX-5 book\'s per-engine transfer split is a different car and is never copied here. US 2026 CX-50 is an all-wheel-drive line-up, so the transfer case is real hardware, but no printed interval exists to sell fluid against. The Hybrid has no transfer case — its eAWD is a different scope. Grey rows.'
 }
-], [7521,14128,14247,14265,16699]);
+], [7523,14130,14249,14267,16701]);
 RPF_REGISTER("g|975", [
 {
 partId: 'ac-refrigerant', make: 'GMC', model: 'Hummer EV Pickup', motor: 'Electric', y0: 2026, y1: 2026,
@@ -761,7 +761,7 @@ rows: [
 ],
 companion: 'Capacities p.299: <b>for air conditioning refrigerant charge type and amount, see the refrigerant label under the hood</b>; dealer for more information. Cooling p.240 adds why it matters: the A/C compressor also cools HV battery coolant when pack temperature rises. Book names no refrigerant, grams or oil, so none assumed. Read your car label before recovery/charging. Grey rows.'
 }
-], [11034,11155,11204]);
+], [11036,11157,11206]);
 RPF_REGISTER("g|1029", [
 {
 partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -793,7 +793,7 @@ rows: [
 ],
 companion: '<b>Held on size:</b> no spare size or pressure was read as a verified 2026 record for this truck this run, so none is headlined. The spare and its hoist live under the rear of the truck; a dually\'s spare position and wheel finish differ from a single-rear-wheel truck\'s — confirm what YOUR truck carries, and its pressure, against the door-jamb placard before a trip. Grey rows are placeholders only.'
 }
-], [11677,11749,19851]);
+], [11679,11751,19853]);
 RPF_REGISTER("g|1482", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q7', engine: '2.0L Turbo', y0: 2025, y1: 2025,
@@ -825,7 +825,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>held honestly:</b> the 45 TFSI is a different tune of the same engine, and a plug verified for an early car or for the 40 tune is not asserted for this tune in 2025. This catalog held the 2022-2024 US Q3 plugs for lack of a Q3-by-name primary source, nothing read this run supplies one for 2025, and the 2025 Owner\'s Manual prints no plug number — so <b>no plug number is headlined</b>. Set of 4. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
-], [15632,15779,15780]);
+], [15634,15781,15782]);
 RPF_REGISTER("g|1583", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
@@ -857,7 +857,7 @@ rows: [
 ],
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this truck, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the steering type as <b>electric power-assisted rack-and-pinion</b>. There is no steering reservoir under the hood; heavy steering or a steering warning is an electrical/EPS diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [19028,19113,21258]);
+], [19030,19115,21260]);
 RPF_REGISTER("g|1691", [
 {
 partId: 'radiator', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -879,7 +879,7 @@ rows: [
 ],
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
-], [20202,20237]);
+], [20204,20239]);
 RPF_REGISTER("g|2090", [
 {
 partId: 'diverter-valve', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -951,7 +951,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31226,33843,34010,34271,34579,35826,36156]);
+], [31228,33845,34012,34273,34581,35828,36158]);
 RPF_REGISTER("g|2100", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -983,4 +983,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> there is no factory tire-mobility (sealant/compressor) kit on this vehicle - these trucks carry a real full-size spare tire (the spare-tire entry), so there is no mobility kit to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31404,34253,34447]);
+], [31406,34255,34449]);

@@ -369,4 +369,4 @@ rows: [
 ],
 companion: '2020 manual pp.308-309: <b>base model 130 ft-lb (176 N·m), M14 x 1.50, 22 mm socket; SRT model 111 ft-lb (150 N·m)</b>, same thread and socket. <b>Torque trap:</b> the SRT spec is LOWER than base, and later Charger books change again — use your own year and trim, clean dirt/oil off threads, star pattern, each nut twice, calibrated wrench. Seat style must match your wheels. No verified specific listing yet — grey rows.'
 }
-], [669,670,671,672,3008,3009,3010,3011,3012,3013,3014,3015,3016,9321,9322,9323,9324,9325,9326,9327,9328,9329,9330,9331,9332,9333,9334,9335,9336,9337,9338,9339,9340]);
+], [669,670,671,672,3008,3009,3010,3011,3012,3013,3014,3015,3016,9323,9324,9325,9326,9327,9328,9329,9330,9331,9332,9333,9334,9335,9336,9337,9338,9339,9340,9341,9342]);

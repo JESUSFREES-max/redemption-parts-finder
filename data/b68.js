@@ -247,7 +247,7 @@ rows: [
 ],
 companion: 'Toyota FMPC Oil Filters 2023, Avalon line: <b>2019- V6 2GR-FKS = 04152-YZZA1</b>, filler cap 12180-38010, drain plug 90341-A0007. Cartridge element, not the hybrid spin-on 90915-YZZN1. Replace the drain-plug washer and inspect the housing O-rings; washer number not verified on this chart, none guessed. No verified specific listing yet — grey rows.'
 }
-], [27,31,55,89,214,446,600,633,677,696,882,957,1226,1293,9246]);
+], [27,31,55,89,214,446,600,633,677,696,882,957,1226,1293,9248]);
 RPF_REGISTER("g|232", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Tahoe', y0: 2022, y1: 2024,
@@ -371,7 +371,7 @@ rows: [
 ],
 companion: 'Behind the glove box — <b>ACDelco CF206C / GM 13540923, CARRIED</b> from the verified 2025 Escalade layer (the Escalade manual parts table number at 2023–2025 scope in this catalog; the 2026 book prints no cabin-filter number). The <b>interval IS 2026-verified</b>: the 2026 schedule (p.391) prints <b>replace passenger compartment air filter every 22,500 mi or 24 months</b>, sooner in heavy-traffic, poor-air-quality or high-dust use. <b>2021 note in the live record:</b> the 2021 book printed CF185 / GM 13508023 for this same filter position. Grey rows.'
 }
-], [968,974,980,986,1658,1721,6411,16192,19237,19403]);
+], [968,974,980,986,1658,1721,6413,16194,19239,19405]);
 RPF_REGISTER("g|388", [
 {
 partId: 'brake-fluid', make: 'Kia', model: 'Niro', y0: 2017, y1: 2022,
@@ -447,7 +447,7 @@ rows: [
 ],
 companion: '<b>Held honestly, deferral verified:</b> the genuine 2026 Owner\'s Manual\'s Capacities table (p.320) states, for the air conditioning system: <b>for refrigerant type and charge amount, see the refrigerant label under the hood</b> — the book itself refuses to print them, so this entry does too. No refrigerant type or charge is asserted for 2026 from any earlier year or from the GMC Canyon (twin-truck trap). Read YOUR truck\'s underhood label before any A/C service; refrigerant and oil must match the label exactly. The desiccant service is its own entry. Grey rows are placeholders only.'
 }
-], [6318,17360,19046]);
+], [6320,17362,19048]);
 RPF_REGISTER("g|1011", [
 {
 partId: 'windshield', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -469,7 +469,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Toyota-tier glass number was verified first-hand this run, so none is printed. Windshield replacement on this car is <b>professional-install work</b>: the glass is bonded, carries the rain-sensor / antenna equipment where fitted, and a poor bond is a structural and leak problem. Order by VIN and equipment, never by model name alone. Grey rows.'
 }
-], [11504,25450]);
+], [11506,25452]);
 RPF_REGISTER("g|1190", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Murano', y0: 2025, y1: 2025,
@@ -501,7 +501,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.488: in-cabin microfilter within the instrument panel, dealer service recommended, replace early if airflow drops or windows fog; the schedule replaces it at <b>11,250-mi steps</b>. Number HELD rather than carried from the V6 car\'s 27277-3JC1A; <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12814,20970,21856]);
+], [12816,20972,21858]);
 RPF_REGISTER("g|1277", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'RAV4', motor: 'Gas', y0: 2025, y1: 2025,
@@ -533,7 +533,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no reservoir or cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Never remove the cap with the engine hot. The coolant level is checked between the FULL and LOW lines on the reservoir. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13564,13597,17855]);
+], [13566,13599,17857]);
 RPF_REGISTER("g|1597", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
@@ -556,7 +556,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet (read first-hand this run) lists the <b>5.3L V8 standard on Elevation and AT4</b> at <b>355 hp / 383 lb-ft, bore x stroke 3.78 x 3.62 in (96 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b> — the sheet covers the XL by name, so this is XL verification, not a short-Yukon figure borrowed across. The 2026 owner\'s manual (combined Yukon/Yukon XL book) names this engine <b>L84, VIN code D</b>. XL wheelbase is <b>134.1 in (3,407 mm)</b> against the short truck\'s 120.9 in — the engine is shared, the body is not. Grey rows are placeholders only.'
 }
-], [19129,21242]);
+], [19131,21244]);
 RPF_REGISTER("g|1694", [
 {
 partId: 'cooling-fan', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -578,7 +578,7 @@ rows: [
 ],
 companion: 'Type <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Fan) states <b>the vehicle has a clutched engine cooling fan</b> — read first-hand this run at the Engine Fan section (the book\'s line: \'The vehicle has a clutched engine cooling fan\'). The 6.6L Duramax supplement (86595977 C, read first-hand this run) carries its own Engine Fan section for the diesel. Fan and clutch numbers are not printed — held by VIN and engine (L8T vs L5P). Grey rows.'
 }
-], [20207,20240]);
+], [20209,20242]);
 RPF_REGISTER("g|1696", [
 {
 partId: 'u-joint', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -600,7 +600,7 @@ rows: [
 ],
 companion: 'Item <b>verified as fitted for 2026, size held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Multi-Point Vehicle Inspection, p.367) lists <b>axle boots or driveshaft and u-joints</b> among the systems a trained technician inspects — confirming this HD truck\'s driveshaft u-joints are a service item, while printing <b>no u-joint size, series or part number</b>. Size differs by shaft position, drive and wheelbase — held by VIN and position, measured on the shaft in hand. Grey rows.'
 }
-], [20223,20242]);
+], [20225,20244]);
 RPF_REGISTER("g|1790", [
 {
 partId: 'brake-master-cylinder', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
@@ -622,7 +622,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
-], [22378,22420]);
+], [22380,22422]);
 RPF_REGISTER("g|2034", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
@@ -644,4 +644,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the AWD transfer case and rear differential have drain and fill plugs, but none of their numbers or threads were verified for the TX in a primary Lexus source in this build, so nothing prints and no magnetic plug is matched yet. Confirm by VIN before ordering.'
 }
-], [27640,28494]);
+], [27642,28496]);

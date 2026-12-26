@@ -440,7 +440,7 @@ url: 'https://www.amazon.com/dp/B00AKYP15A?tag=redemptionm06-20' },
 ],
 companion: 'Spec <b>carried</b> from the verified 2016–2025 RX layer: the RX manuals print <b>FMVSS No.116 DOT 3 or SAE J1703, or FMVSS No.116 DOT 4 or SAE J1704</b> — either grade is factory-approved; never DOT 5 silicone. The genuine Toyota bottle is <b>00475-1BF03</b> (DOT 3). Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [343,1420,1501,1516,1536,1562,1617,1633,1638,1878,1897,1905,1918,1930,1939,1949,2343,2346,2501,4051,4132,4144,4167,4328,5538,5632,5799,6303,6304,6378,6396,6514,16782,17838,18904,21122]);
+], [343,1420,1501,1516,1536,1562,1617,1633,1638,1878,1897,1905,1918,1930,1939,1949,2343,2346,2501,4051,4132,4144,4167,4330,5540,5634,5801,6305,6306,6380,6398,6516,16784,17840,18906,21124]);
 RPF_REGISTER("g|177", [
 {
 partId: 'cabin-air-filter', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
@@ -486,7 +486,7 @@ rows: [
 ],
 companion: 'Behind the glove box — <b>WIX catalog data (WP10545) lists OE BDGF-61-J6X for the CX-50 in BOTH the gas and the Hybrid (FHEV) fitments</b>, verified in this catalog through 2025 and carried to 2026 with the carry disclosed; the <b>2026 Hybrid book\'s schedule replaces the cabin air filter every 30,000 mi / 24 months</b>, confirming the item and its cadence on the 2026 car. Install with the airflow arrow pointing down. <b>Trap:</b> KD45-61-J6X is the CX-5 cabin filter — it does NOT fit this car, however similar the number looks. No verified specific listing yet — grey rows.'
 }
-], [662,667,2223,16720]);
+], [662,667,2223,16722]);
 RPF_REGISTER("g|376", [
 {
 partId: 'transmission-fluid', make: 'Acura', model: 'MDX', y0: 2022, y1: 2025,
@@ -528,7 +528,7 @@ rows: [
 ],
 companion: '<b>Fluid type verified for 2026</b>: the 2026 Owner\'s Manual (read first-hand this run) specifies <b>Honda ATF-Type 2 (ATF-Type 2.0)</b> for the 10-speed automatic — every 2026 Odyssey is a 10-speed car — prints the fluid type ONLY with <b>no change capacity</b>, and directs the owner to have a dealer check and replace it; it must not be mixed. The quart bottle number <b>08200-9015</b> is <b>carried</b> from this catalog\'s live 2018-2025 entry (bottle catalog-verified there on the MDX / RDX 10-speed entries) and labelled carried for 2026. Replacement is Maintenance Minder sub item 3, with no severe-use footnote. <b>Trap:</b> ATF-Type 3.1 (08200-9017) belonged to the 2018-2019 ZF 9-speed cars only — there is no 9-speed 2026 Odyssey, and the two fluids are <b>NOT interchangeable</b>. Front-wheel drive: no transfer or rear differential fluid exists on this van. No verified specific listing yet — grey rows.'
 }
-], [2204,2212,2383,18457]);
+], [2204,2212,2383,18459]);
 RPF_REGISTER("g|582", [
 {
 partId: 'reduction-gear-fluid', make: 'Audi', model: 'Q6 e-tron', motor: 'Electric', y0: 2025, y1: 2025,
@@ -560,7 +560,7 @@ rows: [
 ],
 companion: 'HELD — carried held status, labelled honestly. <b>No drive-unit fluid specification, grade or capacity is printed for this car, in the live 2025 layer or here.</b> The Q6 e-tron drives through single-speed electric drive units with no conventional transmission and no ATF service in the owner\'s world; the Q6 book\'s Capacities table lists only washer fluid, and that data lives in Audi\'s workshop service information. No 2027 source read this run supplies a figure. Drive-unit fluid work is authorized-dealer / qualified EV workshop work. Grey rows.'
 }
-], [3489,3498,24224]);
+], [3489,3498,24226]);
 RPF_REGISTER("g|719", [
 {
 "partId": "ac-refrigerant",
@@ -609,7 +609,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual Specifications page (Honda Tech Info, read first-hand this run) prints <b>refrigerant type HFO-1234yf (R-1234yf), charge quantity 15.3-17.1 oz (435-485 g)</b>, with lubricant ND-OIL14 (POE) — see the ac-compressor-oil entry. <b>Traps:</b> the 13.9-15.7 oz charge circulating online is the OLD generation\'s figure, and R-134a fittings and oil do NOT belong in this system. A/C charging is weighed, licensed work — this entry is the spec, not a DIY kit. Grey rows.'
 }
-], [4562,4685,18947]);
+], [4564,4687,18949]);
 RPF_REGISTER("g|811", [
 {
 partId: 'coolant-antifreeze', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2022, y1: 2022,
@@ -701,7 +701,7 @@ rows: [
 ],
 companion: 'Capacities <b>verified for 2026 itself</b> in Ford\'s 2026 Technical Specifications: <b>2.3L — 10.5 qt (9.9 L) with automatic transmission, 10.0 qt (9.5 L) with manual; 2.7L and 3.0L Raptor — 12.4 qt (11.7 L)</b> — identical to the live 2025 entry\'s figures. The product itself, <b>Motorcraft Yellow Prediluted Antifreeze/Coolant VC-13DL-G</b> (spec WSS-M97B57-A2, 50/50 prediluted — do not add water), is carried from the live Bronco coolant entries, where the owner manuals print it; the 2026 sheet prints capacities, not the bottle number, so that part is a stated carry. This is Ford\'s YELLOW coolant — do not mix with the older orange or green. Capacities are total system figures; a drain-and-fill takes less. No verified specific listing yet — grey rows.'
 }
-], [5994,5995,5996,6096,6097,6098,6099,6230,16461]);
+], [5996,5997,5998,6098,6099,6100,6101,6232,16463]);
 RPF_REGISTER("g|824", [
 {
 partId: 'fuel', make: 'Honda', model: 'Passport', y0: 2019, y1: 2025,
@@ -743,7 +743,7 @@ rows: [
 ],
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.552, read first-hand: <b>fuel type unleaded gasoline, pump octane number 87 or higher; fuel tank capacity 19.5 US gal (73.8 L)</b>. The filler is capless — there is no gas cap to buy (the capless unit itself is the batch 718 fuel-filler-cap entry at this same 2025 scope). <b>Trap:</b> the first-generation Ridgeline\'s 22 gal tank belongs to a different truck. Grey rows.'
 }
-], [6200,8137,15152,15184]);
+], [6202,8139,15154,15186]);
 RPF_REGISTER("g|836", [
 {
 partId: 'ac-refrigerant', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -965,7 +965,7 @@ rows: [
 ],
 companion: '<b>Held honestly on the capacity:</b> no Lexus manual or primary source stating a washer reservoir capacity for the RX 350 was verified in any year — this entry is new to the RX 350 in this catalog — so no capacity is printed. Use an appropriate non-abrasive windshield washer fluid, fill to the neck and stop, and never run the pump dry. Generic capacity sites print RX washer numbers with no manual citation — not verification. Grey rows are placeholders only.'
 }
-], [6389,21137,21138,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150,21151,21152,21153,21154,21155,21156,21157]);
+], [6391,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150,21151,21152,21153,21154,21155,21156,21157,21158,21159]);
 RPF_REGISTER("g|1021", [
 {
 partId: 'fuel-filler-cap', make: 'Lexus', model: 'RX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -987,7 +987,7 @@ rows: [
 ],
 companion: 'Owner manual contents p.163: <b>opening the fuel tank cap p.205</b> — this car is documented with a cap section, not sold as capless. Guide p.48: fuel tank cap gasket visually inspect for <b>cracks, deterioration and damage</b>, replace if necessary; charts inspect cap gasket with fuel system. Cap/gasket numbers and tether HELD; no universal cap claim. Grey rows.'
 }
-], [11587,12186]);
+], [11589,12188]);
 RPF_REGISTER("g|1037", [
 {
 partId: 'engine-oil', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -1009,7 +1009,7 @@ rows: [
 ],
 companion: 'Manual engine-oil sections pp.526-531, variant All for each stated engine: 6.8L and 7.3L gas each <b>8.0 qt (7.57 L) with filter, SAE 5W-30 WSS-M2C961-A1</b> XO-5W30-Q1SP/Q1FS, 0W-30 WSS-M2C963-A1 extreme cold only. 6.7L diesel <b>15.0 qt (14.2 L), SAE 10W-30 WSS-M2C171-F1</b> XO-10W30-QSDF; 5W-40 severe duty/B20, 15W-40 B20 alternative, 0W-40 extreme cold, all F1. No supplemental additives. Grey rows.'
 }
-], [11705,11753]);
+], [11707,11755]);
 RPF_REGISTER("g|1061", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
@@ -1091,7 +1091,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11900,27817,27996,29375,30341,31939,34211,37421]);
+], [11902,27819,27998,29377,30343,31941,34213,37423]);
 RPF_REGISTER("g|1318", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
@@ -1113,7 +1113,7 @@ rows: [
 ],
 companion: 'The 2025 book covers CVT fluid at pp.511 and 454 and inspects CVT fluid in the schedule (pp.495-507) but <b>names no owner-serviceable CVT filter, strainer, pan or gasket</b> — internal and external filter serviceability is <b>NEEDS CONFIRMATION</b> from Nissan service information before any filter kit is sold for this car. Do not confuse this with the in-tank fuel filter, which the book calls maintenance-free at p.492. Grey rows.'
 }
-], [13800,14136]);
+], [13802,14138]);
 RPF_REGISTER("g|1369", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -1215,7 +1215,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [14375,14461,14494,14527,14582,14654,14822,17627,22196,25680]);
+], [14377,14463,14496,14529,14584,14656,14824,17629,22198,25682]);
 RPF_REGISTER("g|1952", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1459,7 +1459,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26001,26636,26775,26977,27194,27416,27633,27852,28064,28487,28695,28894,29098,29297,29632,30049,30268,30501,30682,30882,31657,35839,36459,36747]);
+], [26003,26638,26777,26979,27196,27418,27635,27854,28066,28489,28697,28896,29100,29299,29634,30051,30270,30503,30684,30884,31659,35841,36461,36749]);
 RPF_REGISTER("g|2155", [
 {
 partId: 'fog-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -1481,7 +1481,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fog lamps were an option form on this range - trucks without the option have no fog bulb to buy; on fitted trucks the bulb splits by lamp form. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matched to this car\'s verified bulb size is owed as the De\'s Pick row for this entry, ahead of the stock bulb - the LED hunt is owed behind the best-value gate. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33938,34716]);
+], [33940,34718]);
 RPF_REGISTER("g|2175", [
 {
 partId: 'transmission-dipstick', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
@@ -1503,4 +1503,4 @@ rows: [
 ],
 companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) automatic transmissions are sealed units with no service dipstick. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
 }
-], [37298,37436]);
+], [37300,37438]);

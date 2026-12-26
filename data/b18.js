@@ -70,7 +70,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2025 verification. Carried from this catalog\'s live 2023–2024 X7 M60i layer: Plugs, set of <b>8</b> — BMW <b>12120057704</b>, verified FOR THE X7 M60i BY NAME in ETK-derived data (X7 M60iX S68T, 2022-08– production). Maker cross carried: <b>DENSO SXB24LCF-D6</b> (DENSO\'s official OE cross). No NGK designation was verified for this plug, so no NGK figure is printed. Correct change interval is about <b>40,000 miles</b> — BMW SIB 62 02 25 documents that some S68 cars were coded with a wrong ~15k-mile CBS interval. <b>Trap:</b> the B58 car\'s NGK 96206 plugs do NOT fit the S68 — and this is a V8, it takes 8 plugs, not 6. Grey rows.'
 }
-], [1626,1642,1653,24233,24253,24263,24794]);
+], [1626,1642,1653,24235,24255,24265,24796]);
 RPF_REGISTER("g|603", [
 {
 partId: 'brake-fluid', make: 'Mazda', model: 'CX-30', y0: 2020, y1: 2024,
@@ -276,7 +276,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the live 2025 drive-belt entry records the 2025 book\'s two-belt routing (p.407) this tensioner serves; confirm which belt circuit and by VIN before ordering. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13598,14354,14389,14489,14523,14552,14553,17856,18192,20998,25672]);
+], [13600,14356,14391,14491,14525,14554,14555,17858,18194,21000,25674]);
 RPF_REGISTER("g|1310", [
 {
 partId: 'steering-rack', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
@@ -298,7 +298,7 @@ rows: [
 ],
 companion: 'Minder item 9 inspects <b>tie rod ends, steering gearbox and boots</b> (p.653); fuse table p.750 lists <b>EPS 70 A</b> and no steering fluid appears anywhere in the p.763 fluid tables — electric steering, never a hydraulic rack or pump. Motor/ECU integration, ratio and trim splits not printed, HELD by VIN. Alignment and Honda Sensing calibration with the job. Grey rows. Grey rows.'
 }
-], [13765,13985]);
+], [13767,13987]);
 RPF_REGISTER("g|1566", [
 {
 partId: 'rear-brake-pads', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
@@ -350,7 +350,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> same basis as the front entry — brake-package split, no 2026-verified Mopar number, none printed. Pads are an <b>axle set</b>. The rear calipers work with the electric parking brake — follow the service procedure before compressing a rear piston. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [17812,17941,17982,18026,18112]);
+], [17814,17943,17984,18028,18114]);
 RPF_REGISTER("g|1687", [
 {
 partId: 'ac-refrigerant', make: 'Buick', model: 'Enclave', y0: 2026, y1: 2026,
@@ -372,7 +372,7 @@ rows: [
 ],
 companion: 'Verified instruction, stated so a lookup answers instead of guessing a gas: the genuine 2026 Canyon manual (Capacities and Specifications, p.323) says for <b>Air Conditioning Refrigerant: for the refrigerant type and charge amount, see the refrigerant label under the hood — see your dealer for more information</b>. <b>No refrigerant name or charge weight is printed here</b>, because the manual itself defers to that label and no primary source read this run named it for the 2026 Canyon. Grey rows.'
 }
-], [20121,20310]);
+], [20123,20312]);
 RPF_REGISTER("g|1692", [
 {
 partId: 'coolant-reservoir', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
@@ -394,7 +394,7 @@ rows: [
 ],
 companion: 'Part and location <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) lists the <b>coolant surge tank and pressure cap in the engine compartment overview</b>, places the surge tank <b>on the driver side of the engine compartment</b>, and sets the level at or above the indicated mark, filled to the full cold mark (Cooling System, pp.286-288). For Duramax trucks the supplement carries its own fill procedure — <b>do not use the gas fill procedure on an L5P</b>. Tank number is not printed — held by VIN. Grey rows.'
 }
-], [20203,20238]);
+], [20205,20240]);
 RPF_REGISTER("g|1755", [
 {
 partId: 'ball-joint', make: 'Nissan', model: 'Pathfinder', y0: 2026, y1: 2026,
@@ -416,7 +416,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no GM source read this run prints a ball-joint number for the 2026 car, and whether the joint is serviced separately or only with the control arm is a GM catalog question by VIN — do not sell a press-in joint until that line is read. This heavy EV loads its joints harder than the gas car; a gas-Equinox joint never applies. Grey rows are placeholders only.'
 }
-], [21949,22428]);
+], [21951,22430]);
 RPF_REGISTER("g|1776", [
 {
 partId: 'wiper-motor', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
@@ -458,7 +458,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no wiper motor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> diagnose the motor against the switch, fuse/relay and linkage before ordering — a dead wiper is not automatically a dead motor. <b>Carried, labelled:</b> the live 2026 wiper-motor entry holds this same part on this same basis and notes front and any rear motors are separate parts, both HELD by VIN; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [22073,22235,22353,25748]);
+], [22075,22237,22355,25750]);
 RPF_REGISTER("g|1848", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
@@ -480,7 +480,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 microfilter number, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines the two-piece set <b>64116835404</b> (from Feb 2016 production) — carried only; confirm the U11 set by VIN. Grey rows are placeholders only.'
 }
-], [23014,23169]);
+], [23016,23171]);
 RPF_REGISTER("g|1911", [
 {
 partId: 'front-brake-rotors', make: 'Toyota', model: 'Camry', motor: 'Hybrid', engine: '2.5L Hybrid', y0: 2025, y1: 2025,
@@ -513,4 +513,4 @@ rows: [
 ],
 companion: 'Held honestly: the live 2025 Gas layer records that the 2025 owner book prints pedal and pad data only (<b>pad wear limit 0.04 in (1 mm)</b>) — <b>no rotor diameter, thickness, minimum-thickness limit or part number</b> — and no Toyota primary source read this run pins any of them to the 2025 Hybrid, so none is printed rather than borrowed. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records front rotor 43512-0E060; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle; wheel nut torque on refit is 76 ft·lbf per the live 2025 layer. Order by VIN and match the rotors removed. Grey rows are placeholders only.'
 }
-], [25178,25238,25251]);
+], [25180,25240,25253]);

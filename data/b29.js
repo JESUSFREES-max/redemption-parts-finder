@@ -81,7 +81,7 @@ rows: [
 ],
 companion: '<b>Verified for 2026</b>: the 2026 Owner\'s Manual, Motorcraft Parts - 1.5L EcoBoost (viewer p.524, read first-hand this run), lists <b>air filter element FA-2065</b>. Three engines, three different air filters on this car — the 2.0L takes FA-2064 and the hybrid FA-1948; the older FA-1939 does not carry into this table. Grey rows.'
 }
-], [418,13162,14898,18417,18736]);
+], [418,13164,14900,18419,18738]);
 RPF_REGISTER("g|691", [
 {
 partId: 'transmission-fluid', make: 'Ford', model: 'Escape', engine: '1.5L EcoBoost', y0: 2020, y1: 2022,
@@ -113,7 +113,7 @@ rows: [
 ],
 companion: 'Disclosure: <b>MERCON ULV XT-12-QULV, spec WSS-M2C949-A</b> for the 10-speed automatic is carried from this catalog\'s live Bronco entries — the 2025 entry headlines exactly this fluid and spec, and the 2021–2024 entry carries the same automatic fluid; Ford\'s 2026 sheet confirms the transmissions themselves are unchanged (10-speed automatic standard on V6s, optional on the 2.3L) but prints no fluid, so the carry is stated plainly. The 7-speed MANUAL (2.3L only) takes a completely different fluid — Motorcraft Dual Clutch Transmission Fluid XT-11-QDC, 2.5 qt, in the live transmission-fluid-manual entry — never put MERCON ULV in the manual box or gear oil in the automatic. The 2026 automatic\'s filter, carried from the live 2025 entries, is FT-202 (2.3L/2.7L) / FT-218 (Raptor). No verified specific listing yet — grey rows.'
 }
-], [4368,4369,16463]);
+], [4370,4371,16465]);
 RPF_REGISTER("g|701", [
 {
 "partId": "power-steering-fluid",
@@ -179,7 +179,7 @@ rows: [
 ],
 companion: 'There is <b>no power steering fluid to buy or top up</b> on this car: the steering is <b>electric power steering (EPS)</b> — the owner\'s manual has a Power Steering section describing the electric system (including its \'POWER STEERING SYSTEM HOT\' over-temperature message) and its Chassis Fluids table contains <b>no power steering fluid line at all</b>; there is no steering reservoir under the hood. <b>Trap:</b> older Jeep/Compass guides list Mopar Power Steering Fluid +4 or ATF+4 — that is hydraulic-era guidance for other/older cars and does not apply to this facelift MP. Heavy steering or an EPS fault light here is an electrical diagnosis, never a fluid top-up. Grey rows are placeholders only — there is nothing to buy.'
 }
-], [4448,4460,6642]);
+], [4450,4462,6644]);
 RPF_REGISTER("g|724", [
 {
 partId: 'rear-brake-pads', make: 'Chrysler', model: 'Pacifica', y0: 2017, y1: 2025,
@@ -201,7 +201,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no Mopar rear pad number is printed yet, on purpose:</b> no Mopar catalog page tying a rear pad number to this van was retrieved this pass, and the owner\'s manuals print no pad number — their maintenance schedule calls for the <b>brake pads, rotors and hoses to be inspected at every oil-change interval</b>. No rear pad or parking-brake shoe number is claimed here. <b>Confirm the numbers by VIN at a Mopar parts counter.</b> No verified specific listing yet — grey rows.'
 }
-], [4593,4785]);
+], [4595,4787]);
 RPF_REGISTER("g|762", [
 {
 partId: 'engine-oil', make: 'Hyundai', model: 'Santa Cruz', engine: '2.5L Turbo', y0: 2022, y1: 2025,
@@ -233,7 +233,7 @@ rows: [
 ],
 companion: 'Spec entry verified for <b>2026</b> in the same 2026 manual transcriptions: the 2.5L Turbo (Smartstream G2.5 T-GDI) takes <b>SAE 0W-30 meeting API SN PLUS/SP or ILSAC GF-6, full synthetic required, 6.13 US qt (5.8 L) drain and refill</b>. <b>Conflict disclosed:</b> 6.87 qt circulates for this engine — that is the automatic transmission fluid figure transposed into the oil row; no manual read supports it. <b>Trap:</b> do not fill this engine with the non-turbo’s 0W-20. No verified specific listing yet — grey rows.'
 }
-], [5209,6286,21767]);
+], [5211,6288,21769]);
 RPF_REGISTER("g|804", [
 {
 partId: 'engine-oil', make: 'Subaru', model: 'Impreza', engine: '2.0L', y0: 2024, y1: 2025,
@@ -265,7 +265,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2024 Crosstrek owner\'s manual (Specifications, Engine Oil, p.505) states <b>0W-16 synthetic oil is the required oil</b>, grade <b>ILSAC GF-6B</b> (Shield mark; GF-6A / API SP Resource Conserving also listed). Capacity is a SINGLE line for this car — <b>4.7 US qt (4.4 L) changing oil and filter; 4.4 US qt oil only</b>; L-to-F on the dipstick is 1.1 US qt — so the oil entry is not engine-split. A dealer invoice for a 2024 Crosstrek Limited confirms the fill in practice: Subaru <b>SOA635335</b> 0W-16 synthetic. <b>GENERATION TRAP:</b> the GK car (2018–2023) took 0W-20 — the GU does NOT; 0W-20 conventional is allowed only as a top-up when 0W-16 is unavailable and must be changed back to 0W-16 at the next oil change. Ignore third-party pages still listing 0W-20 / 5.1 qt / 5.9 qt for this generation — those are GK figures. No verified specific listing yet — grey rows.'
 }
-], [5976,5977,6923]);
+], [5978,5979,6925]);
 RPF_REGISTER("g|1000", [
 {
 partId: 'lug-nuts', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2024, y1: 2024,
@@ -327,7 +327,7 @@ rows: [
 ],
 companion: 'Manual p.643: <b>wheel bolt torque 103 ft-lbf (140 N·m, 14.3 kgf·m)</b> — the 2025 book says BOLT, so do not order lug nuts on older-LS habit or catalog category name. Thread, seat design, length and number were not on pages retrieved and are HELD; match the factory wheel design by VIN. Grey rows.'
 }
-], [11426,11450,11576,11602,11623,11793]);
+], [11428,11452,11578,11604,11625,11795]);
 RPF_REGISTER("g|1167", [
 {
 partId: 'cabin-air-filter', make: 'Ram', model: '3500', y0: 2025, y1: 2025,
@@ -379,7 +379,7 @@ rows: [
 ],
 companion: '<b>Interval verified for 2026, number HELD:</b> the 2026 schedule (read this run) replaces the cabin filter every <b>30,000 mi / 24 months</b> (U.S. schedule). The number is not printed in any 2026 source read this run; BDGF-61-J6X from the 2020-2024 entry is not carried forward unverified, and the KD45-61-J6X CX-5 trap from that entry still stands. <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12480,12509,12848,18145,18722]);
+], [12482,12511,12850,18147,18724]);
 RPF_REGISTER("g|1221", [
 {
 partId: 'tire', make: 'Toyota', model: '4Runner', motor: 'Hybrid', engine: '2.4L Turbo Hybrid', y0: 2025, y1: 2025,
@@ -411,7 +411,7 @@ rows: [
 ],
 companion: 'Manual p.524: <b>205/60R16, 215/50R17, 215/45R18</b>; p.525 S/SV 16 in, SV 17 in, SR 18 in rows. Pressures on Tire and Loading label p.528 — not invented here. Specified size all four wheels p.401. Grey rows.'
 }
-], [13134,13252,13285]);
+], [13136,13254,13287]);
 RPF_REGISTER("g|1236", [
 {
 partId: 'exterior-light-bulbs', make: 'Cadillac', model: 'Escalade', y0: 2025, y1: 2025,
@@ -453,7 +453,7 @@ rows: [
 ],
 companion: 'Held entry — <b>no bulb numbers exist for this year</b>: the 2026 manual LED Lighting section states <b>this vehicle is equipped with LED light sources for all exterior lights; the light assemblies do not contain any serviceable light sources (e.g., incandescent bulbs); for replacement of any LED lighting assembly, contact your dealer</b>. Never sell a bulb list for this year. Assembly numbers by VIN/trim HELD. Grey rows.'
 }
-], [13317,13382,14318,19428]);
+], [13319,13384,14320,19430]);
 RPF_REGISTER("g|1312", [
 {
 partId: 'heater-hose', make: 'Honda', model: 'Pilot', motor: 'Gas', engine: '3.5L V6 (J35Y8)', y0: 2025, y1: 2025,
@@ -495,7 +495,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the 2025 Owner Manual p.8-17 directs checking the condition and connections of <b>all cooling system hoses and heater hoses</b>, replacing any that are swollen or deteriorated — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book heater-hose page was read first-hand this run</b>. Routing, diameters, quick-connect designs and numbers were not printed in that book — HELD by position and VIN here too. Heater hoses are part of the cooling job audit, not an afterthought: clamps, connectors and every disturbed seal join it. The coolant is verified for 2024 in the 2024 manual table read this run: <b>phosphate-based ethylene glycol</b> (system 9.62 US qt / 9.1 L). Grey rows.'
 }
-], [13769,13973,14214,25565]);
+], [13771,13975,14216,25567]);
 RPF_REGISTER("g|1422", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -517,7 +517,7 @@ rows: [
 ],
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>recommended Honda Genuine Motor Oil 0W-20, or API service SN or higher grade 0W-20</b>; capacity <b>change 5.4 US qt (5.1 L)</b>, <b>change including filter 5.7 US qt (5.4 L)</b>. The oil-change procedure (printed pp.479-480) repeats 5.7 US qt including filter. Maintenance Minder main item A is oil only, B is oil and filter; if no message appears within 12 months, change the oil every year. Grey rows.'
 }
-], [15141,15177]);
+], [15143,15179]);
 RPF_REGISTER("g|1535", [
 {
 partId: 'wiper-blades-rear', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
@@ -539,7 +539,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> rear-blade sources for the 2026 car conflict — one fitment family lists a 14 in rear blade for a set it extends to 2026, while the 2020-2025 car\'s rear blade in this catalog\'s sources is 16 in — and no Subaru primary source settles the seventh-generation size, so none is printed. Measure the blade coming off YOUR liftgate before ordering. Grey rows are placeholders only.'
 }
-], [17136,17176]);
+], [17138,17178]);
 RPF_REGISTER("g|1909", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
@@ -561,7 +561,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2023: no primary source read first-hand this run prints an air element number for either 2023 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2023; how many elements a 2023 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
-], [24642,24813]);
+], [24644,24815]);
 RPF_REGISTER("g|2000", [
 {
 partId: 'key-fob', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -594,4 +594,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fobs split by 3-button vs 4-button form and by year (1999-2002 vs 2003-2006 systems differ, and 2007 Classic carries the later form); a dead fob is its battery and reprogramming proven before the fob is condemned, and a replacement fob needs programming to the truck. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26495,33701,34123]);
+], [26497,33703,34125]);

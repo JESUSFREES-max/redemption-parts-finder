@@ -170,7 +170,7 @@ RPF_REGISTER("g|709", [
 ],
 "companion": "Trap entry — this AZ20 NX does <b>NOT use lug nuts</b>: the wheels are held by <b>wheel bolts</b>, and the NX 350h manual's Tires and wheels table gives the <b>wheel bolt torque as 103 ft·lbf (140 N·m, 14.3 kgf·m)</b> for both wheel sizes. Ordering conventional lug nuts for this car is the classic mistake. Re-torque after driving on a removed wheel. No verified specific listing yet — grey rows."
 }
-], [4492,4502]);
+], [4494,4504]);
 RPF_REGISTER("g|735", [
 {
 partId: 'engine-air-filter', make: 'Nissan', model: 'Altima', y0: 2019, y1: 2025,
@@ -192,7 +192,7 @@ rows: [
 ],
 companion: 'Held-spec entry — <b>no air filter number is printed for this generation yet, on purpose:</b> dealer and aftermarket data points to one candidate number and the FRAM CA12051 family, but <b>no Honda parts-catalog page naming an element for the RZ HR-V was retrieved this pass</b>, so the candidate is not published as verified. An early 17220-3W0- lead is supported by NO source found and is not used. <b>Traps:</b> 17220-51B-H00 is the 2016–2022 car\'s element — a different housing. <b>Confirm by VIN at a Honda parts counter</b> and match the old element\'s shape. No verified specific listing yet — grey rows.'
 }
-], [4671,4680]);
+], [4673,4682]);
 RPF_REGISTER("g|962", [
 {
 partId: 'chassis-lubrication', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
@@ -224,7 +224,7 @@ rows: [
 ],
 companion: 'Spec <b>carried</b> from the verified 2024–2025 Prologue layer: at every <b>12,000 km (7,500 mi)</b> tire rotation, <b>lubricate body components</b>; the 2025 manual\'s fluids table names <b>Key Lock Cylinders, Hood and Liftgate Hinges — Multi-Purpose Lubricant, Superlube</b>. This is hinges/latches/body hardware, <b>not</b> a chassis grease-zerk service and not suspension grease. Part number HELD in every year. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [10886,10941,21210]);
+], [10888,10943,21212]);
 RPF_REGISTER("g|1124", [
 {
 partId: 'spare-tire', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
@@ -296,7 +296,7 @@ rows: [
 ],
 companion: 'Disclosure: the spare rules here are <b>CARRIED</b> — they stand on this catalog\'s 2025 Encore GX verification (compact spare if equipped at <b>60 psi</b>, temporary use, <b>50 mph</b> limit, full-size tire fitted as soon as possible), and Buick Pressroom\'s 2026 sheet confirms the spare-if-equipped framing (the TPMS tire fill alert <b>excludes the spare tire, if equipped</b>) — carried, not re-verified page-by-page for 2026. Whether YOUR car carries a spare, and its size, are by equipment/label — <b>NEEDS CONFIRMATION</b> on the car, size HELD. Grey rows.'
 }
-], [12255,12287,12990,13149,20475,20558,20643]);
+], [12257,12289,12992,13151,20477,20560,20645]);
 RPF_REGISTER("g|1252", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
@@ -318,7 +318,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no exhaust pipe part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 manual (p.188, batch 1311 run) splits this truck by body length — 23.6 gal Base / 27.8 gal Expedition MAX tank — and exhaust sections split the same way; confirm body length and VIN, never quote one section size for both bodies. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13410,25685]);
+], [13412,25687]);
 RPF_REGISTER("g|1296", [
 // Batch 773: Hyundai Tucson 2025 — built 2026-12-11.
 {
@@ -353,7 +353,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2024:</b> the 2024 Kia Sportage Owner Manual specifications chapter, read first-hand this run via its published transcription, lists <b>one gas engine — Smartstream G2.5 GDi, 2,497 cc (152.3 cu in), bore x stroke 88.5 x 101.5 mm, firing order 1-3-4-2, 4 cylinders inline</b>; the book prints the displacement as 2,497 (152.3) under a [cu in (cc)] heading — the unit labels are reversed in the book (the same quirk the live 2025 layer disclosed), values left as the car actually is. Same chapter: <b>wheelbase 108.5 in, GVW 4,674 lb FWD / 4,850 lb AWD</b>. EPA FuelEconomy.gov independently confirms the 2024 US gas car: 2.5 L, 4 cyl, Automatic (S8), Regular Gasoline (FWD 28/25/33 mpg, AWD 25/23/26). <b>Fence:</b> Hybrid/PHEV (1.6 T-GDi, separate book, inverter coolant) never sells here; global 2.0/1.6T/diesel cars are not US gas Sportages, and the 2017-2022 QL car (2.4L/2.0T) is a different generation. Engine code/output are not printed in the specifications table read this run and stay HELD. Tucson and 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [13694,13728,25556]);
+], [13696,13730,25558]);
 RPF_REGISTER("g|1718", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -375,7 +375,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
-], [20756,21018]);
+], [20758,21020]);
 RPF_REGISTER("g|1978", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -437,7 +437,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26158,26422,29680,29905,31064,31288]);
+], [26160,26424,29682,29907,31066,31290]);
 RPF_REGISTER("g|2075", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -489,7 +489,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> there is no hybrid battery to cool on this range - no hybrid battery fan is fitted. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31394,34243,34430,34730]);
+], [31118,31396,34245,34432,34732]);
 RPF_REGISTER("g|2134", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
@@ -591,4 +591,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33197,33305,34225,34380,34686,35611,35951,36562,37001,37109]);
+], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111]);

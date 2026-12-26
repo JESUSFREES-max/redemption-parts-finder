@@ -321,4 +321,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no front pad kit number is printed yet, on purpose: the owner manuals publish no brake pad numbers, and this pass verified no GM dealer-catalog or ACDelco primary page naming a kit for this car. <b>Verified context:</b> Buick pressroom 2019 lists <b>four-wheel disc with four-channel ABS; front rotors 300 x 26 mm ventilated, rear 268 x 12 mm solid</b>, and GM manuals say brake linings are replaced as <b>complete axle sets</b> with built-in wear indicators. Confirm the kit by VIN/RPO at a GM parts counter and match pad shape and hardware against the old pads; do not borrow Trax, Sonic or Encore GX pads on sibling assumption. Grey rows are placeholders only.'
 }
-], [765,766,767,768,769,770,771,772,773,8967,8968,8969,8970,8971,8972,8973,8974,8975,8976,8977,8978,8979,8980,8981,8982,8983,8984,8985,8986]);
+], [765,766,767,768,769,770,771,772,773,8969,8970,8971,8972,8973,8974,8975,8976,8977,8978,8979,8980,8981,8982,8983,8984,8985,8986,8987,8988]);

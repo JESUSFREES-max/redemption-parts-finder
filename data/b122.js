@@ -77,7 +77,7 @@ rows: [
 ],
 companion: 'Behind the glove box. <b>7803A112</b> is carried from this catalog\'s existing verified 2018–2025 Eclipse Cross cabin-filter entry (head of the FRAM CF10140 / WIX 49363 family; supersession chain 7803A004 → 7803A109 → 7803A112, the same chain as the Outlander entry); the owner manuals do not print its number, so none is sourced from them. Note the airflow arrow on the old filter before it comes out and match it on the new one. No verified specific listing yet — grey rows.'
 }
-], [2036,2150,2159,6581,8802]);
+], [2036,2150,2159,6583,8804]);
 RPF_REGISTER("g|382", [
 // Batch 233: Toyota bZ4X + Subaru Solterra (16) — built 2026-12-07.
 {
@@ -199,7 +199,7 @@ rows: [
 ],
 companion: 'Held-spec entry — the Turbo pump candidate in secondary guides (<b>PY8W-15-010B</b> family) was <b>not seen on a Mazda, AISIN or other maker-own page this pass, so it is not printed as verified</b>. The Turbo pump is a different part from the non-turbo PE01-15-010B — do not order the non-turbo pump for a 2.5T. <b>Diagnose first:</b> on 2019–2021 Turbo cars a coolant leak at the back of the head can be the cracked-cylinder-head concern (Mazda TSB 01-002/23 family), not the pump — check before replacing parts. Confirm the pump number by VIN. No verified specific listing yet — grey rows.'
 }
-], [4253,4263,4272]);
+], [4255,4265,4274]);
 RPF_REGISTER("g|716", [
 {
 "partId": "coolant-antifreeze",
@@ -238,7 +238,7 @@ rows: [
 ],
 companion: '<b>Verified from the 2016 CR-V Owners Manual:</b> <b>Honda Long Life Antifreeze/Coolant Type 2</b>, used 50/50 with distilled water. Change capacity <b>1.66 US gal (6.3 L)</b> including the 0.16 US gal remaining in the reserve tank. Do not substitute generic green coolant. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
 }
-], [4555,26288]);
+], [4557,26290]);
 RPF_REGISTER("g|1018", [
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -300,7 +300,7 @@ rows: [
 ],
 companion: 'Manual pp.494, 499: tire pressure warning <b>valves and transmitters</b>, ID code registration normally within about 30 minutes of driving at about 25 mph or more after being parked about 20 minutes, reversing during registration resets it, and a <b>second wheel set</b> (winter set) can be registered and selected. Buy valves/transmitters at a Toyota dealer per the book; non-genuine wheels may stop them working properly. Number/frequency HELD. Grey rows.'
 }
-], [11578,11604,11625,11794,11862,11889]);
+], [11580,11606,11627,11796,11864,11891]);
 RPF_REGISTER("g|1169", [
 {
 partId: 'fuel-filler-cap', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
@@ -462,7 +462,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — on the maintenance schedule the <b>fuel tank and fuel cap are inspected</b>, and the explanation requires the correct replacement: <b>this car has a real cap, not a capless filler</b> — across to the 2024 car of the same generation and labelled carried; there is <b>no wide-range 2023-2024 fuel-filler-cap entry</b> in this catalog, and <b>no 2024-book cap page was read first-hand this run</b>. <b>Held honestly:</b> tether/seal construction, door splits and the cap part number stay HELD by VIN — no primary source read this run prints them for the 2024 car. A loose/incorrect cap is an evaporative-emissions fault suspect before it is a parts order. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [12507,12860,13709,13745,13913,13947,14005,14486,14832,14982,18189,18714,19003,20752,20985,25574]);
+], [12509,12862,13711,13747,13915,13949,14007,14488,14834,14984,18191,18716,19005,20754,20987,25576]);
 RPF_REGISTER("g|1229", [
 {
 partId: 'fuel-tank', make: 'Hyundai', model: 'Sonata', engine: '2.5L / 2.5L Turbo', y0: 2025, y1: 2025,
@@ -484,7 +484,7 @@ rows: [
 ],
 companion: 'Capacity reference <b>14.5 gal (55 L)</b> p.498, unleaded 87+ only pp.508-510. FWD and two AWD systems exist in this book (pp.500-502), so tank shape, straps, shields and sender are not assumed common. Hybrid/Plug-in tanks are out of scope. Numbers HELD. Grey rows.'
 }
-], [13233,13570]);
+], [13235,13572]);
 RPF_REGISTER("g|1330", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Elantra', motor: 'Gas', engine: '1.6L Turbo', y0: 2025, y1: 2025,
@@ -616,7 +616,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 plug number or gap, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines BMW <b>12120040551 / 12120041666</b> with NGK SILZKGR8B8S (94201) for the B46 — carried only; the xDrive28i and the higher-output M35i may not share one plug, so order by VIN and trim and match a plug removed. Job quantity <b>set of 4</b>, never a single headline. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
-], [14025,15858,18371,18394,18402,18718,18719,20995,21381,22975,23015,23093,23170]);
+], [14027,15860,18373,18396,18404,18720,18721,20997,21383,22977,23017,23095,23172]);
 RPF_REGISTER("g|1614", [
 {
 partId: 'coolant-antifreeze', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
@@ -638,7 +638,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel fluids table</b> (p.350: same Mopar OAT 10 Year/150,000 Mile recommendation) and capacities (p.354): <b>Cooling System — 6.7L Engine: 22 qt (21 L)</b>. The OAT mixing cautions printed with the diesel table (p.351) match the gas book: a non-OAT emergency fill means drain, flush and refill with OAT conforming to MS.90032. Grey rows.'
 }
-], [19530,19572]);
+], [19532,19574]);
 RPF_REGISTER("g|1725", [
 {
 partId: 'idler-pulley', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
@@ -670,7 +670,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
-], [20871,20911,20999]);
+], [20873,20913,21001]);
 RPF_REGISTER("g|2049", [
 {
 partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
@@ -702,7 +702,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front strut assemblies on this car are covered in the front-suspension-strut entry - order from that entry. This general view exists so the assembly is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29672,29897,30098]);
+], [29674,29899,30100]);
 RPF_REGISTER("g|2147", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
@@ -724,4 +724,4 @@ rows: [
 ],
 companion: 'ACDelco PF2232 (Ultraguard UPF2232R; GM 88917036 in period Kodiak manuals for the same engine) - GM/ACDelco Duramax Maintenance Parts Guide (c)2019, Filtration table: PF2232 for Silverado/Sierra 2500HD/3500HD LB7 2001-2004, LLY 2004-2005, LBZ 2006-2007. This is a DIESEL-only filter - never use the GAS PF46/PF47 on a Duramax. The Silverado Duramax Supplement table itself was not read in this pass; verification rests on the GM ACDelco catalog guide. Confirm by VIN. Grey rows - live rows owed.'
 }
-], [33910,33913]);
+], [33912,33915]);

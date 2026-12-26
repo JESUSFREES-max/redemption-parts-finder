@@ -31,7 +31,7 @@ rows: [
 ],
 companion: 'Verified — spin-on filter for the 2.5T: Mazda <b>PY8W-14-302</b>, also sold under Mazda\'s value-line number <b>1WPY-14-302</b>; MANN-FILTER\'s cross data carries its W 6018 against this number — all as verified in this catalog\'s wider 2019–2025 turbo entry and carried here at the exact 2019–2024 scope. <b>Trap:</b> the non-turbo filter (PE01-14-302 family / WIX 57002) is a DIFFERENT filter with different specs — do not substitute it on the turbo even though it threads on. Change it with the oil (SAE 5W-30, 5.1 qt with filter — see the engine-oil entry). No verified specific listing in this entry — grey rows.'
 }
-], [249,2810,8331]);
+], [249,2810,8333]);
 RPF_REGISTER("g|187", [
 {
 partId: 'spark-plugs', make: 'Volkswagen', model: 'Passat', y0: 2016, y1: 2021,
@@ -107,7 +107,7 @@ rows: [
 ],
 companion: 'The SAME coolant as the V6 car — <b>pre-diluted Genuine NISSAN Long Life Antifreeze/Coolant (blue), 999MP-L25500P</b> — named in the 2025 QX60 Owner\'s Manual fluids table (read directly). <b>Capacity differs:</b> the 2025 manual gives <b>11.124 L with reservoir</b> for the VC-Turbo car, against the V6 car\'s 11.6 L / 11.9 L (tow package) — fill to the reservoir marks, not to a memorised V6 figure. Do not mix with green coolant. No verified specific listing yet — grey rows.'
 }
-], [2175,2182,2696,2707,5953]);
+], [2175,2182,2696,2707,5955]);
 RPF_REGISTER("g|371", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Carnival', engine: '3.5L V6', y0: 2022, y1: 2025,
@@ -183,7 +183,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi Q4 e-tron manual was read this run, so this spec is carried from the live 2022–2025 Audi Q4 e-tron layer, where the Q4 e-tron Owner\'s Manual\'s Brake fluid section states: \'<b>The brake fluid in your vehicle must meet the standard VW 501 14</b>\', and only if that fluid is not available may another high-grade fluid be used, which \'<b>must meet the U.S. Federal Motor Vehicle Standard (FMVSS) 116 DOT 4, Class 6</b>\'. That Class 6 designation is a low-viscosity requirement on top of DOT 4 — a plain DOT 4 bottle with no Class 6 claim does NOT meet this car\'s fallback spec, and DOT 5 (silicone) is never acceptable. Reused fluid is expressly prohibited by the manual. Interval carried from the same live layer: Audi of America\'s published maintenance schedule puts the <b>brake fluid change every 2 years regardless of mileage</b>, done by an authorized facility. No Audi bottle part number is published in the owner\'s literature, so none is printed. Grey rows.'
 }
-], [3280,3289,24021]);
+], [3280,3289,24023]);
 RPF_REGISTER("g|569", [
 {
 partId: 'brake-fluid', make: 'Volvo', model: 'C40 Recharge', motor: 'Electric', y0: 2022, y1: 2024,
@@ -249,7 +249,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> from the 2026 owner\'s manual (§8-1): <b>ILSAC GF-6A multigrade, SAE 0W-20, capacity 5.6 US qt (5.3 L) with filter, 5.3 qt without</b>. SAE 5W-20 is a one-cycle stopgap only and must be replaced with 0W-20 at the next change. Toyota\'s bottled 0W-20 is 00279-0WQTE (verified across this catalog). <b>Trap:</b> the Hybrid in the same year takes 0W-16 / GF-6B — never cross the grades. Confirm the final level on the dipstick. No verified specific listing yet — grey rows.'
 }
-], [6014,17310]);
+], [6016,17312]);
 RPF_REGISTER("g|826", [
 {
 partId: 'timing-belt-kit', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2019, y1: 2025,
@@ -321,7 +321,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> Honda <b>14400-R9P-A01</b>, carried from this catalog\'s live 2017-2025 / 2025 Ridgeline entries and labelled carried for 2026. The SERVICE is verified for 2026: Maintenance Minder sub item 4 reads replace timing belt and inspect water pump (2026 book, via dealer material read this run), with a hard 60,000 mi interval for regular towing or extreme temperatures. This V6 has a BELT, not a chain. Do the water pump, tensioners and seals with it. Grey rows.'
 }
-], [6205,6608,8021,15165,15197,18475,18556]);
+], [6207,6610,8023,15167,15199,18477,18558]);
 RPF_REGISTER("g|848", [
 {
 partId: 'water-pump', make: 'Ford', model: 'Bronco', engine: '2.3L EcoBoost', y0: 2021, y1: 2025,
@@ -353,7 +353,7 @@ rows: [
 ],
 companion: 'Disclosure: <b>PW620 (Ford LB5Z-8501-A)</b> is carried from this catalog\'s live 2021–2025 Bronco entry, where Ford\'s own parts catalog sells the pump under the title \'Motorcraft Engine Water Pump 2.3L Bronco/Explorer/Ranger — PW620\' — the Bronco application is in Ford\'s product name, not a retailer cross. No 2026-specific Ford line was read this run, so the carry is stated plainly; confirm by VIN before ordering. Refill with Motorcraft Yellow VC-13DL-G coolant only (own entry). <b>Trap:</b> the V6 engines take a DIFFERENT pump (PW661, own entry) — the Bronco engines do not share a water pump, and the Ranger/Explorer sharing here is only within the same 2.3L engine. No verified specific listing yet — grey rows.'
 }
-], [6745,7330,16473]);
+], [6747,7332,16475]);
 RPF_REGISTER("g|1006", [
 {
 partId: 'transfer-case-fluid', make: 'GMC', model: 'Sierra 2500HD', motor: 'Gas', engine: '6.6L V8 (L8T)', y0: 2026, y1: 2026,
@@ -385,7 +385,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in both books</b>: the genuine 2026 owner\'s manual\'s Recommended Fluids table (p.374) specifies <b>DEXRON-VI Automatic Transmission Fluid</b> for the transfer case and its Capacities table (p.377) prints <b>Transfer Case Fluid 2.3 L / 2.4 qt</b>; the 2026 Duramax supplement\'s Capacities table (p.64) prints the same 2.4 qt for diesel trucks. <b>Trap:</b> the transmission takes DEXRON ULV; the transfer case takes DEXRON-VI — do not swap them. 4WD trucks only. Grey rows.'
 }
-], [11467,19655,19838]);
+], [11469,19657,19840]);
 RPF_REGISTER("g|1065", [
 {
 partId: 'lug-nuts', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
@@ -417,7 +417,7 @@ rows: [
 ],
 companion: 'Held entry: the 2026 manual carries a <b>Wheel Nuts</b> section, but it was <b>not directly read this run</b>. Secondary pages quote M14 x 1.5 at 150 lb-ft for this generation, but that stays <b>NEEDS CONFIRMATION</b> in the Ford book before it is published here as a torque spec — safety figures do not ride on blogs, exactly as this catalog treated the 2025 entry. Grey rows are placeholders only.'
 }
-], [11920,12046,21523]);
+], [11922,12048,21525]);
 RPF_REGISTER("g|1130", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
@@ -499,7 +499,7 @@ rows: [
 ],
 companion: 'Gap and interval <b>verified for 2026</b>: 2026 manual p.297 prints gap <b>0.65-0.75 mm (0.025-0.030 in), preset — do not re-gap</b> (a DIFFERENT gap window from the 1.2L — do not merge the two engines\' plug jobs), and p.289 sets replacement at <b>60,000 mi</b>. Job quantity <b>set of 3</b>. <b>Held:</b> the plug number — none is printed in the 2026 book and none is carried from 2020-2024. Order by VIN and match a plug removed. Grey rows.'
 }
-], [12264,12265,12410,12411,20534,20535,20618,20619]);
+], [12266,12267,12412,12413,20536,20537,20620,20621]);
 RPF_REGISTER("g|1246", [
 {
 partId: 'transmission-filter', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
@@ -521,7 +521,7 @@ rows: [
 ],
 companion: 'Book names ZF 8 and 9 Speed ATF p.266 but <b>no transmission filter, pan, gasket or ATF interval</b> in pp.216-218. Serviceability and pan integration <b>NEEDS CONFIRMATION</b> from FCA service info before selling a kit. Seals and one-time hardware audited with any job. Grey rows.'
 }
-], [13377,13872]);
+], [13379,13874]);
 RPF_REGISTER("g|1303", [
 {
 partId: 'catalytic-converter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -703,7 +703,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no catalyst part number for the 2025 Yukon was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual (GMNA-17942154) prints no catalyst data — so none is printed. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 Yukon\'s gasoline configurations as the 5.3L (Regular Gasoline) and 6.2L (Premium Gasoline) V8s with the 10-speed automatic — the exhaust/emissions hardware in this entry serves those two engines only; the EPA-listed 3.0L diesel Yukon is fenced out (its aftertreatment belongs to a diesel entry built from the Duramax supplement, not this book). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same catalyst on this same basis and records the caution carried here — converters are emissions-label parts, confirmed by VIN and the underhood emissions label (federal vs California), never by engine size alone. Grey rows are placeholders only.'
 }
-], [13711,13747,13811,13880,13914,13948,13981,14006,14047,14156,14187,20595,20753,20843,20885,20924,25576,25639]);
+], [13713,13749,13813,13882,13916,13950,13983,14008,14049,14158,14189,20597,20755,20845,20887,20926,25578,25641]);
 RPF_REGISTER("g|1526", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -725,7 +725,7 @@ rows: [
 ],
 companion: '<b>Verified in the genuine US 2026 Sportage Hybrid owner’s manual: the hybrid 6-speed automatic takes 6.34 US qt (6.0 L) total of SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1</b> — a conventional stepped automatic with the traction motor integrated, NOT a CVT or dual-clutch; never substitute CVT or DCT fluid. The book warns a non-specified fluid can cause shift deterioration and transmission failure. The printed figure is a total fill, not a drain amount. Grey rows.'
 }
-], [16953,17037]);
+], [16955,17039]);
 RPF_REGISTER("g|1751", [
 {
 partId: 'engine-air-filter', make: 'Lexus', model: 'ES', engine: 'ES 350h Hybrid', y0: 2026, y1: 2026,
@@ -757,7 +757,7 @@ rows: [
 ],
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no engine air filter number or change interval</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. Do not borrow the air filter number from the UX 200 gas car, the Corolla M20A applications, or the NX/RX hybrid entries in this catalog: none was verified for the MXGH15 hybrid installation. Grey rows.'
 }
-], [21741,23091,23751]);
+], [21743,23093,23753]);
 RPF_REGISTER("g|1786", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
@@ -779,7 +779,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> companion to the mobility-kit entry — the factory fitment is <b>self-sealing tires (285/45R21 / 295/40R22 / 305/35R23)</b> per US specs read this run, and no GM source read this run prints a repair-kit number. Plug/patch repair on a self-sealing/noise-foam tire follows the tire maker and GM guidance for the actual tire, HELD here. Grey rows.'
 }
-], [22238,22358]);
+], [22240,22360]);
 RPF_REGISTER("g|1833", [
 {
 partId: 'cabin-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
@@ -821,7 +821,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
-], [22849,22927,22949,23187]);
+], [22851,22929,22951,23189]);
 RPF_REGISTER("g|2029", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -1005,7 +1005,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26797,27082,27304,27513,27741,27952,28122,29660,29885,30086,30306,30711,31473,31692,33851,33942,33963,37354]);
+], [26799,27084,27306,27515,27743,27954,28124,29662,29887,30088,30308,30713,31475,31694,33853,33944,33965,37356]);
 RPF_REGISTER("g|2085", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1067,7 +1067,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> this car has no electronic limited-slip rear drive unit - it is front-wheel drive only in this range. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31179,31366,34155,34389,34693,35965]);
+], [31181,31368,34157,34391,34695,35967]);
 RPF_REGISTER("g|2086", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1119,4 +1119,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> there is no reduction gear unit on this conventional drivetrain - transfer case and axle fluids live on their own entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31185,31376,34156,34400,34703]);
+], [31187,31378,34158,34402,34705]);

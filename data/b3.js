@@ -74,7 +74,7 @@ rows: [
 ],
 companion: 'Panel filter — <b>FA-1884</b> is listed for the 2026 3.0L in the 2026-manual transcription read this run, matching the live 2025 entry: the V6 kept the element the pre-facelift 2.3L used. Replacement interval <b>every 30,000 mi</b> per the 2026 schedule. <b>Trap:</b> the 2026 2.3L takes FA-2067 (own entry) — check the engine before ordering. No verified specific listing yet — grey rows.'
 }
-], [106,1728,4999,6467,8477,16231,17275]);
+], [106,1728,5001,6469,8479,16233,17277]);
 RPF_REGISTER("g|256", [
 {
 partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'C-Class', y0: 2015, y1: 2021,
@@ -232,7 +232,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2024 Specifications Light Bulbs table is almost entirely <b>LED</b>: low and high beam headlights, front turn / parking / DRL, front and rear side markers, mirror turn signals, brake lights, taillights, back-up lights, high-mount brake light and license plate light are all LED assemblies, not bulb swaps. The one serviceable exterior bulb printed is the <b>rear turn signal, 21 W (amber)</b>. Interior: map, ceiling, cargo and console lights LED; vanity mirror lights 1.4 W where fitted. A failed LED position is an assembly diagnosis, not a bulb purchase. No verified specific listing — grey rows.'
 }
-], [4343,5524,7446]);
+], [4345,5526,7448]);
 RPF_REGISTER("g|902", [
 {
 partId: 'ac-compressor-oil', make: 'Nissan', model: 'Maxima', y0: 2021, y1: 2023,
@@ -254,7 +254,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM26EA p.504, read first-hand this run) prints <b>air conditioning system oil: Genuine NISSAN A/C System Oil Type ND-OIL12 (PAG) or equivalent</b>, paired with R-1234yf refrigerant (own entry). Amount by component is service-manual data and HELD. Grey rows.'
 }
-], [9195,18830]);
+], [9197,18832]);
 RPF_REGISTER("g|1194", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Corvette', y0: 2025, y1: 2025,
@@ -296,7 +296,7 @@ rows: [
 ],
 companion: 'Held entry — <b>no type or charge printed</b>: the 2026 manual Capacities table (p.398) defers outright — <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood; see your dealer</b>. No refrigerant name or weight is claimed from Tahoe/Yukon or earlier Escalades. Oil and seals HELD. Grey rows.'
 }
-], [12924,12981,13313,19424]);
+], [12926,12983,13315,19426]);
 RPF_REGISTER("g|1321", [
 {
 partId: 'cabin-air-filter', make: 'Jeep', model: 'Compass', engine: '2.0L Turbo', y0: 2025, y1: 2025,
@@ -358,7 +358,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 cabin (interior) filter number, and the live 2025 entry holds its number as well. The G01 cabin number in the live catalog is scoped <b>2018-2024</b> and is not carried onto the G45. Confirm the filter set (BMW cabin filtration is frequently more than one element) from the car / by VIN. Grey rows.'
 }
-], [13870,17465,21107,21380,22004,22614]);
+], [13872,17467,21109,21382,22006,22616]);
 RPF_REGISTER("g|1544", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'Pilot', engine: '3.5L V6 (J35Y8)', y0: 2026, y1: 2026,
@@ -380,7 +380,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints an ignition-coil part number for the 2026 V6. Genesis verifies the engine context only — <b>3.5L twin-turbo V6 (3,470 cc, GDI + MPI), six coils, one per cylinder</b>. Numbers HELD by VIN; the 2.5T four-cylinder coil is a different part and engine-sharing with the GV80 is not verification. Job label <b>set of 6</b> where the full set is replaced. Grey rows are placeholders only.'
 }
-], [17232,22368]);
+], [17234,22370]);
 RPF_REGISTER("g|1684", [
 {
 partId: 'engine-oil', make: 'Ram', model: 'ProMaster', engine: '3.6L', y0: 2026, y1: 2026,
@@ -402,7 +402,7 @@ rows: [
 ],
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.279 capacities: <b>3.6L engine oil with filter 6 qt (5.6 L)</b>; p.234 groups 3.6L/5.7L oil selection together and refers to p.276, whose line reads Mopar SAE 0W-20 full synthetic meeting MS-6395, API Starburst (the p.276 page itself rendered blank in the mirror this run — grade/spec corroborated by the book\'s own cross-reference and Mopar\'s published 2026 Durango oil guidance; treat the MS-6395 line as verified-by-corroboration, capacities as direct-read). Oil-change cap for 3.6L/5.7L: never over <b>10,000 mi / 12 months / 350 hours</b>. Grey rows.'
 }
-], [19941,21969]);
+], [19943,21971]);
 RPF_REGISTER("g|1783", [
 {
 partId: 'tail-light-assembly', make: 'Chrysler', model: 'Pacifica', motor: 'Gas', engine: '3.6L V6', y0: 2026, y1: 2026,
@@ -424,7 +424,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 tail light assembly number. Assembly numbers by side HELD by VIN; never sell incandescent bulbs for this car by habit from older Volkswagens without checking the lamp on the car. Grey rows are placeholders only.'
 }
-], [22192,22598]);
+], [22194,22600]);
 RPF_REGISTER("g|1810", [
 {
 partId: 'key-fob', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2026, y1: 2026,
@@ -456,7 +456,7 @@ rows: [
 ],
 companion: 'Ford 2026 Transit Order Guide (Ford media site, fromtheroad.ford.com, 04/01/26 and 04/30/26 updates, read first-hand this run) Major Product Changes: <b>Keyless push button Start standard on all models</b> for 2026, and the standard-equipment pages list Push-Button Start on every series (Intelligent Access with push-button start on Passenger Van XLT). No 2026 fob or transmitter number was read first-hand this run, so none is printed. A replacement fob is a programming job, not just a part sale — budget the provisioning procedure and confirm by VIN. (The fob BATTERY is its own entry in this batch.) Grey rows, hunts owed.'
 }
-], [22575,22662,22708]);
+], [22577,22664,22710]);
 RPF_REGISTER("g|1939", [
 {
 partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -518,7 +518,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> front wheel hub / bearing assemblies ARE fitted on every form in this range (2WD/4WD forms differ); no hub number was verified in this build, so none is printed - a hub is condemned on proven play, roughness or noise evidence isolated to that corner. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25894,26157,26421,29679,29904,31287]);
+], [25896,26159,26423,29681,29906,31289]);
 RPF_REGISTER("g|1949", [
 {
 partId: 'front-suspension-strut', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -560,7 +560,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> this truck has no front suspension struts - see the strut-assembly entry; front damping is by separate shock absorbers. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [25985,34201,34335,34650]);
+], [25987,34203,34337,34652]);
 RPF_REGISTER("g|2082", [
 {
 partId: 'shift-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -582,4 +582,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> shift actuation in this range is by cable or electronic rotary shifter by year and trim (later forms are shift-by-wire with no service cable run to the transmission); no cable number was verified in this build, so none is printed - whether a cable exists at all follows the shifter form fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31144,31552]);
+], [31146,31554]);

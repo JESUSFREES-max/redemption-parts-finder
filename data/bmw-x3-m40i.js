@@ -152,4 +152,4 @@ rows: [
 ],
 companion: 'TAROX/GiroDisc maker data support <b>345x24 vented</b> for G01 M40i M Sport; a 22 mm secondary claim likely confuses new thickness with 22.4 minimum. Zimmermann fit summary did not name US M40i and supersessions are many, so <b>BMW number HELD</b> — confirm by VIN. Pad compounds likewise held, see research. Grey rows are placeholders only.'
 }
-], [1543,1544,1545,1546,1547,1548,10324,10325,10326,10327,10328,10329,10330,10331]);
+], [1543,1544,1545,1546,1547,1548,10326,10327,10328,10329,10330,10331,10332,10333]);

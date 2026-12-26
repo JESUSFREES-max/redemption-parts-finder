@@ -143,7 +143,7 @@ url: 'https://www.amazon.com/dp/B01G5VF9J4?tag=redemptionm06-20' },
 ],
 companion: 'Spec entry — verified in the manuals\' own parts tables at both ends of the run: the 2018 book (p.374) lists <b>Engine Air Cleaner/Filter — GM 23321606 / ACDelco A3212C</b> with no engine split (the element is shared across this generation\'s engines), and the same number is carried unchanged across 2019–2023 in this catalog\'s general-scope Traverse air-filter entry — so the verified scope is the full 2018–2023, not just 2019 on. Panel element in the engine-bay airbox; inspect sooner on dusty roads and match the element coming out. No aftermarket number is printed here — none was verified from a maker catalog for this entry. No verified specific listing in this entry — grey rows.'
 }
-], [795,1683,1702,8226]);
+], [795,1683,1702,8228]);
 RPF_REGISTER("g|384", [
 {
 partId: 'coolant-antifreeze', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
@@ -203,7 +203,7 @@ rows: [
 ],
 companion: 'Passenger compartment air filter — <b>FRAM CF11966</b>, <b>carried</b> from the verified 2024–2025 Prologue layer: FRAM fitment data names the <b>Honda Prologue 2024–2026</b> for this panel (crosses: <b>WIX 24211 / WP10192</b>, NAPA 24211), and the Honda owner manual schedules replacement every <b>22,500 mi / 24 months</b>. <b>Traps:</b> this is a GM-built car — the classic Honda cabin number <b>80292-SDA-407</b> (Accord/Civic/CR-V) does NOT fit, and no Honda 80292- number was verified for the Prologue in any year, so none is published; the panel is the GM-sourced Ultium filter, verified by the filter makers\' own applications, never by a GM sibling part number. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [2446,2455,21200]);
+], [2446,2455,21202]);
 RPF_REGISTER("g|744", [
 {
 partId: 'lug-nuts', make: 'Chevrolet', model: 'Impala', y0: 2014, y1: 2020,
@@ -225,7 +225,7 @@ rows: [
 ],
 companion: 'Spec entry, cross-checked in two books — the early WK2 torque is <b>110 ft lbs (150 N·m)</b>, printed in the wheel-changing text of both the <b>2011 and the 2012 manuals</b> (tighten in a star/crisscross pattern until each nut has been tightened twice; recheck after 25 miles). <b>Trap:</b> the later WK2 figure is 130 lb-ft (see the 2014–2020 entry) — one body, two torques, and the split is real. The nut thread and hex are not printed alongside the figure in these early books, so they are not claimed here — match the hardware on the car. No verified specific listing yet — grey rows.'
 }
-], [4738,4920]);
+], [4740,4922]);
 RPF_REGISTER("g|839", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
@@ -277,7 +277,7 @@ rows: [
 ],
 companion: '<b>CR2450 is carried</b> from this catalog\'s live Tundra entries — verified there from the 2022-2024 manuals and printed again in the live 2025 entry from the 2025 book (CR2450, plus terminal up); the 2026 key-battery page was not paged first-hand this run, so the cell is labelled carried, confirm against the cell coming out of YOUR key. <b>Trap:</b> not the CR2032 most Toyota fob listings assume — the cells do not interchange. Grey rows.'
 }
-], [6479,17296,17344,17471,17602]);
+], [6481,17298,17346,17473,17604]);
 RPF_REGISTER("g|1188", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
@@ -519,7 +519,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.418: <b>electric power steering</b>, and the capacities table carries no steering fluid at all — a change from the 2015-2024 Murano, whose books specified Genuine NISSAN E-PSF. <b>Do not sell E-PSF for this car.</b> Heavy steering is an electrical diagnosis. Rack/column type and numbers HELD. Grey rows are placeholders only.'
 }
-], [12732,12762,12802,12829,12894,12927,12986,13044,13143,13182,13202,13248,13316,13342,13481,17303,17346,17363,17473,17517,17556,17912,19427,21874]);
+], [12734,12764,12804,12831,12896,12929,12988,13046,13145,13184,13204,13250,13318,13344,13483,17305,17348,17365,17475,17519,17558,17914,19429,21876]);
 RPF_REGISTER("g|1499", [
 {
 partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'E-Class', engine: '3.0L I6 (M256)', y0: 2025, y1: 2025,
@@ -591,7 +591,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed or gap for the 2026 B58 cars, so neither is printed — the same hold as the 2025 layer, which refused to carry the pre-LCI B58 plug across generations or models. Job quantity <b>set of 6</b>; this entry serves both B58 cars. Order by VIN and match a plug removed. Grey rows.'
 }
-], [15859,15860,16539,21977,22976,22977,23016]);
+], [15861,15862,16541,21979,22978,22979,23018]);
 RPF_REGISTER("g|1727", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
@@ -613,7 +613,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no valve cover gasket number for either bank of the 2026 Expedition\'s V6 was verified this run. The job quantity is a <b>pair — one gasket per bank</b> — plus plug-tube seals where fitted, all by VIN; a seal audit is owed with the job. Grey rows are placeholders only.'
 }
-], [20882,20921]);
+], [20884,20923]);
 RPF_REGISTER("g|1728", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
@@ -635,7 +635,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
-], [20884,20923]);
+], [20886,20925]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
@@ -667,7 +667,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the crankshaft position sensor on this car is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29471,29625,30042]);
+], [29473,29627,30044]);
 RPF_REGISTER("g|2045", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
@@ -699,4 +699,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the camshaft position sensors on this car are covered in the camshaft-position-sensor entry - order from that entry. This general view exists so the sensors are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29472,29626,30043]);
+], [29474,29628,30045]);

@@ -397,4 +397,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no sensor number or frequency printed. <b>Verified context:</b> manuals describe TPMS monitoring pressure for each tire with a low-pressure telltale, and decks list TPMS standard; pressures are 36 psi (17-in) / 35 psi (19-in). Confirm sensor by VIN/wheel and plan relearn plus valve/seal hardware; steel-wire sidewall tires and chains can disturb the system per the manual. Grey rows are placeholders only.'
 }
-], [263,264,265,266,3697,3698,3699,3700,3701,3702,3703,3704,3705,3706,9167,9168,9169,9170,9171,9172,9173,9174,9175,9176,9177,9178,9179,9180,9181,9182,9183,9184,9185,9186]);
+], [263,264,265,266,3697,3698,3699,3700,3701,3702,3703,3704,3705,3706,9169,9170,9171,9172,9173,9174,9175,9176,9177,9178,9179,9180,9181,9182,9183,9184,9185,9186,9187,9188]);

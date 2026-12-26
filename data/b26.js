@@ -634,7 +634,7 @@ url: 'https://www.amazon.com/dp/B0071N5DM4?tag=redemptionm06-20' },
 ],
 companion: 'Spec <b>carried</b> from the verified 2023–2025 layer: <b>Toyota Super Long Life Coolant</b> (pink, pre-mixed), genuine bottle <b>00272-SLLC2</b>; engine circuit <b>9.7 qt (9.2 L)</b> plus a SEPARATE <b>intercooler circuit 3.0 qt (2.8 L)</b>, both SLLC, per the 2024 RX manual — service both circuits; they do not share a reservoir. Never plain water alone. <b>Trap:</b> the V6 car\'s single 9.5 qt figure is not this car\'s, and no RX 350h hybrid coolant figure was borrowed. Carried from the verified 2023–2025 layer of this same vehicle and generation (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [87,341,1297,1310,1419,1425,1500,1515,1535,1561,1616,1632,1637,1822,1829,1836,1845,1852,1860,1869,1889,1894,1902,1927,1936,1945,1947,1948,2011,2329,2335,2500,4050,4131,4143,4166,4324,5798,6019,6036,6037,6297,6298,6371,6372,6402,6511,16780,18899,18922,21121]);
+], [87,341,1297,1310,1419,1425,1500,1515,1535,1561,1616,1632,1637,1822,1829,1836,1845,1852,1860,1869,1889,1894,1902,1927,1936,1945,1947,1948,2011,2329,2335,2500,4050,4131,4143,4166,4326,5800,6021,6038,6039,6299,6300,6373,6374,6404,6513,16782,18901,18924,21123]);
 RPF_REGISTER("g|313", [
 {
 partId: 'brake-fluid', make: 'Buick', model: 'Envision', y0: 2016, y1: 2020,
@@ -656,7 +656,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2019 Sierra manual (Recommended Fluids p.426) verifies the hydraulic brake system fluid: <b>DOT 4 Hydraulic Brake Fluid, GM Part No. 19299570 (in Canada 19299571)</b>. Use only DOT 4 from a sealed container — brake fluid absorbs moisture — and never substitute DOT 5 silicone fluid. A low reservoir is a pad-wear / leak diagnosis first, not just a top-off. No verified specific listing — grey rows.'
 }
-], [1778,7202]);
+], [1778,7204]);
 RPF_REGISTER("g|415", [
 {
 partId: 'coolant-antifreeze', make: 'Kia', model: 'Forte', engine: '2.0L', y0: 2019, y1: 2024,
@@ -760,7 +760,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual carries an Electro-Hydraulic Power Steering section and its Chassis Fluids table (p.284) recommends <b>Mopar Electric Steering Pump Fluid</b> for the power steering reservoir (item 8 in the compartment diagram, p.237). <b>Trap:</b> this is NOT a dry electric rack with no fluid, and it is NOT ATF+4 by guess — the reservoir takes the named electric steering pump fluid only. Pump, gear and hose numbers HELD. Grey rows.'
 }
-], [5921,8306,12303,18100,19367]);
+], [5923,8308,12305,18102,19369]);
 RPF_REGISTER("g|807", [
 {
 partId: 'front-axle-fluid', make: 'Subaru', model: 'Impreza', y0: 2024, y1: 2025,
@@ -802,7 +802,7 @@ rows: [
 ],
 companion: '<b>Verified in the 2026 Crosstrek Owner\'s Manual A1630BE-B (North American model, edited 2025/8/28, 560 pp.; genuine book read first-hand this run via disclosed carmanuals2/manuals.ca mirrors, Subaru direct PDF not retrieved) differential table, p.512: front differential gear oil — factory fill SUBARU Extra MT, API classification GL-5 (75W-90), capacity 1.4 US qt (1.3 L)</b>; the book notes the quantity is a guideline and the level is checked after refilling. On the CVT car the front differential is serviced as its own unit — do not confuse its oil with CVT fluid (own entries). No verified specific listing yet — grey rows.'
 }
-], [5982,6927,8197,16667]);
+], [5984,6929,8199,16669]);
 RPF_REGISTER("g|1205", [
 {
 partId: 'rear-brake-rotors', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -944,7 +944,7 @@ rows: [
 ],
 companion: 'Held entry — <b>no number printed</b>: same position as the front — no Escalade-specific rear rotor size is printed in the 2026 sources read, and no sibling figure is borrowed. EPB holding check per the book. Front/rear, L87/LT4 and prior-year interchange <b>NEEDS CONFIRMATION</b>. Sizes, minimum thickness and numbers HELD. Grey rows.'
 }
-], [12976,13140,13142,13244,13310,13379,14314,14339,14384,14555,14584,18149,18934,19421]);
+], [12978,13142,13144,13246,13312,13381,14316,14341,14386,14557,14586,18151,18936,19423]);
 RPF_REGISTER("g|1414", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
@@ -976,7 +976,7 @@ rows: [
 ],
 companion: 'Set of 6 — the quantity the job needs. <b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1, OM0C085U, read first-hand): <b>DENSO EC22HPR-D7, gap 0.027 in (0.7 mm)</b>, iridium-tipped — use only iridium plugs and do not adjust the gap. The Toyota-box number 90919-01295 is <b>carried</b> from this catalog\'s live 2022-2024 Tundra entry, confirm by VIN. Plugs are due at 40,000-mile intervals per the 2026 maintenance-guide summaries read this run. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
-], [15073,17568,17584]);
+], [15075,17570,17586]);
 RPF_REGISTER("g|1477", [
 {
 partId: 'alternator', make: 'Porsche', model: 'Cayenne', y0: 2025, y1: 2025,
@@ -998,7 +998,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the alternator part number and output rating for the 2026 car — no Porsche primary source read this run publishes one for this year, so none is printed. Carried context from the 2025 layer, labelled as such: US specification data there lists a <b>regenerative alternator</b> working with the AGM battery and its registration requirement. Order by VIN, and test the battery and its registration before condemning the alternator. Grey rows are placeholders only.'
 }
-], [15542,23119]);
+], [15544,23121]);
 RPF_REGISTER("g|1532", [
 {
 partId: 'spark-plugs', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2026, y1: 2026,
@@ -1020,7 +1020,7 @@ rows: [
 ],
 companion: 'The plug TYPE is <b>verified for 2026</b>: the 2026 Accord owner manual Specifications (read first-hand this run) print <b>NGK DILKAR8P8SY</b>. The Honda number <b>12290-6A0-A01</b> is <b>carried</b> from this catalog\'s live 2023–2025 entry, where it is documented as that NGK type\'s Honda part — labelled carried for 2026, confirm by VIN. The job quantity is a <b>set of 4</b> (four-cylinder engine; order 4). Replaced on Maintenance Minder sub item 4. <b>Counterfeit caution:</b> iridium plugs are a known counterfeit target — buy from a traceable seller and check the floor was genuine before fitting. Grey rows.'
 }
-], [17065,17801]);
+], [17067,17803]);
 RPF_REGISTER("g|1551", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
@@ -1042,7 +1042,7 @@ rows: [
 ],
 companion: 'Set of 4 — the quantity the job needs. <b>Verified for 2026:</b> the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) Engine Specifications table (p.402) gives the L3B plug gap as <b>0.65-0.75 mm (0.026-0.030 in), preset — re-gapping is not recommended and can damage the plug</b>, and the schedule (p.394) sets <b>replacement every 60,000 mi</b> for the 2.7L L4 Turbo only, inspecting wires and/or boots. <b>Number HELD, exactly as the live 2025 entry holds it:</b> no GM or ACDelco catalog line naming a plug number for the 2026 car was verified this run. <b>Carried, labelled carried:</b> the live 2019-2024 entry publishes ACDelco 41-106-IP for this engine — carried provenance, not re-verified for 2026, and not headlined. Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Confirm by VIN. Grey rows.'
 }
-], [17353,17489]);
+], [17355,17491]);
 RPF_REGISTER("g|1747", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2026, y1: 2026,
@@ -1064,7 +1064,7 @@ rows: [
 ],
 companion: '<b>Held honestly: no A/C compressor part number was verified for the 2026 RZ in any source read this run, so none is printed.</b> This is an electric (high-voltage-driven) BEV compressor, not a belt-driven gas-car unit — no Lexus gas-model compressor number is borrowed, and the refrigerant itself is a hood-label item on this car (see this layer\'s refrigerant entry, which notes the book\'s flammable-refrigerant symbol). Compressor service is registered-technician work per the hood label. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [21600,21667]);
+], [21602,21669]);
 RPF_REGISTER("g|1843", [
 {
 partId: 'wiper-blades', make: 'BMW', model: 'X7', y0: 2026, y1: 2026,
@@ -1086,7 +1086,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
-], [22916,23181]);
+], [22918,23183]);
 RPF_REGISTER("g|1998", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1298,7 +1298,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26478,26687,26897,27051,27273,27726,28017,28197,28590,28806,29257,29414,29552,29973,30188,31190,31889,35984,36302,36588,36863]);
+], [26480,26689,26899,27053,27275,27728,28019,28199,28592,28808,29259,29416,29554,29975,30190,31192,31891,35986,36304,36590,36865]);
 RPF_REGISTER("g|2009", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1350,7 +1350,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26612,29148,29675,29900,30101]);
+], [26614,29150,29677,29902,30103]);
 RPF_REGISTER("g|2116", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
@@ -1534,7 +1534,7 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the 2019-2024 Silverado 1500 is a pickup truck with a cargo bed and tailgate - it has no sedan trunk lid. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420,35635,35743,36648,36918,37025,37133]);
+], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135]);
 RPF_REGISTER("g|2142", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -1566,4 +1566,4 @@ rows: [
 ],
 companion: 'VERIFIED SPEC: DEX-COOL 50/50 for both GAS and DIESEL GMT800 HD trucks per GM manuals; diesel capacities and supplement details differ - confirm in the Duramax Supplement for a diesel truck. Spec entry.'
 }
-], [33833,33889,33893]);
+], [33835,33891,33895]);

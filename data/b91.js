@@ -112,7 +112,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> set of 4, Laser Iridium, gap 0.7-0.8 mm. Hyundai <b>18875-08085</b> = NGK SILZKR8J8GS (stock 95077), carried from this catalog\'s live 2024-2025 MX5 Hybrid entry, where NGK\'s own application data names the <b>Santa Fe V (MX5) 1.6 T-GDI Hybrid (G4FT) 2024-2026</b> for this plug by name — labelled carried for this entry, confirm by VIN. <b>Warning:</b> the old Gamma 1.6T plug NGK 94595 does NOT fit this engine despite retailer listings, and the gas 2.5T plug situation is separate and held (own entry). Buy genuine plugs from a reputable seller — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
-], [587,592,1881,1884,4616,6879,17120]);
+], [587,592,1881,1884,4618,6881,17122]);
 RPF_REGISTER("g|199", [
 {
 partId: 'oil-filter', make: 'Buick', model: 'Envision', y0: 2021, y1: 2023,
@@ -301,7 +301,7 @@ url: 'https://www.amazon.com/dp/B0F4WSV2J1?tag=redemptionm06-20' },
 ],
 companion: '<b>Carried, stated plainly:</b> ACDelco <b>PF66</b>, carried from this catalog live 2019–2024 Sierra 1500 2.7L Turbo entry — labelled carried for 2026, confirm by VIN. <b>PF66 is the 2.7L (and diesel) filter family, never the V8 PF63.</b> Changed with the oil (5W-30 dexos1, 6.0 qt with filter, verified in the 2026 manual — own entry). Grey rows.'
 }
-], [787,792,801,807,828,830,832,1188,1198,1203,1206,5491,18223]);
+], [787,792,801,807,828,830,832,1188,1198,1203,1206,5493,18225]);
 RPF_REGISTER("g|459", [
 {
 partId: 'rear-brake-rotors', make: 'Tesla', model: 'Model S', motor: 'Electric', y0: 2021, y1: 2024,
@@ -407,7 +407,7 @@ rows: [
 ],
 companion: 'Verified first-hand this run in the 2025 XT4 owner manual (GMNA 18204288): the Recommended Fluids table (p.309) calls for <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b>, and the Capacities table (p.312) prints <b>engine oil with filter 5.0 L (5.3 qt)</b> — the same figures this catalog carries for 2019-2024, now confirmed for 2025 itself, not merely carried. GM TechLink 2025 engine oil capacity chart likewise lists XT4 2.0L LSY at dexos1 0W-20, 5.3 qt, PF66 filter. Follow the Oil Life System and change at least once a year. <b>Trap carried from the live entries:</b> owner books print dexos1 without a generation claim in the title — do not upgrade the wording to a generation the 2025 fluids table does not print. A generic 0W-20 without dexos1 approval is not the spec. Grey rows.'
 }
-], [9568,9570,9982,10116,10202,16189]);
+], [9570,9572,9984,10118,10204,16191]);
 RPF_REGISTER("g|997", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2024, y1: 2024,
@@ -459,7 +459,7 @@ rows: [
 ],
 companion: 'Manual p.81: air intake vents <b>on each side of the rear seatback</b>; never block with seat/plastic covers or luggage, no water/foreign material. Pp.579-581: inspect periodically, clean <b>immediately</b> on Maintenance Required for Traction Battery Cooling Parts message or malfunction/output restriction may follow; power off first, <b>no water, no air blow gun, no hard/metal brush, do not press vacuum hard, do not break fold, never run without the exclusive filter</b>; damaged filter replaced by dealer. Number HELD. Grey rows.'
 }
-], [11413,11444,11569,11591,11786]);
+], [11415,11446,11571,11593,11788]);
 RPF_REGISTER("g|1077", [
 {
 partId: 'fuses-relays', make: 'Honda', model: 'Ridgeline', y0: 2025, y1: 2025,
@@ -481,7 +481,7 @@ rows: [
 ],
 companion: 'Verified three locations: <b>under hood fuse box p.483, battery fuse box p.488, interior fuse box p.488</b>, identifying fuse types p.492. Charts/amperages not obtained; match the box label and fuse type, never uprate. HELD. Primary table was not obtained in this pass (Ford owner-manuals page exposed no direct 2025 F-150 PDF/HTML link through search/open; reproduced manual gave table of contents and p.501), so figures are HELD rather than filled from secondary summaries, which conflicted. Grey rows.'
 }
-], [12019,12045]);
+], [12021,12047]);
 RPF_REGISTER("g|1090", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
@@ -563,7 +563,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.349 prints <b>SAE 0W-20 for the 5.3L and 6.2L V8 engines</b> in one line, and its Capacities table (pp.436-437) prints <b>8.0 qt (7.6 L) with filter</b> for the 6.2L. <b>Disclosed difference from the neighbouring layer:</b> this catalog\'s 2023 layer headlines \'read the fill cap\' because the REVISED 2023 book prints no single 6.2L grade — the 2024 book as read here DOES print 0W-20 plainly, so 0W-20 is the 2024 headline; if YOUR truck\'s fill cap says otherwise, the cap on the truck governs that truck. Same grade/capacity as the 5.3L does not prove filter or plug interchange — see those entries. Grey rows are placeholders only.'
 }
-], [12056,12057,12202,12203,18204,18205,24984,24985]);
+], [12058,12059,12204,12205,18206,18207,24986,24987]);
 RPF_REGISTER("g|1126", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2025, y1: 2025,
@@ -585,7 +585,7 @@ rows: [
 ],
 companion: 'Manual p.302: <b>1.3L L3 Gas Engine (L3T), VIN code L, automatic</b>, gap 0.65-0.75 mm; p.300 eighth VIN character. Same RPO code as earlier years does <b>not</b> prove 2025 part interchange — <b>NEEDS CONFIRMATION</b> by VIN in GM catalog data. Book lists both a CVT (MRG) and 9-speed automatic (M3F) in schedule p.295 but engine/drivetrain mapping was not read, so none claimed. Output HELD. Grey rows.'
 }
-], [12259,12405]);
+], [12261,12407]);
 RPF_REGISTER("g|1144", [
 {
 partId: 'wiper-blades-rear', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
@@ -687,7 +687,7 @@ rows: [
 ],
 companion: 'Disclosure: the attachment detail here is <b>CARRIED</b> — it stands on this catalog\'s 2025 Encore GX verification (2025 manual p.241: push the blade away from the arm, the <b>blade pin disengages</b>, slide off — a different attachment from the front release-button blades), and no 2026 page read this run prints a rear length or a change — carried, not re-verified for 2026. Length and number HELD. Grey rows.'
 }
-], [12370,12401,12431,12674,12761,12801,12893,13047,20514,20651]);
+], [12372,12403,12433,12676,12763,12803,12895,13049,20516,20653]);
 RPF_REGISTER("g|1512", [
 {
 partId: 'tpms-sensor', make: 'Cadillac', model: 'XT4', y0: 2025, y1: 2025,
@@ -719,7 +719,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no Toyota source read this run pins a TPMS sensor number to the 2026 GR86, and no number is borrowed from another Toyota or a universal-sensor listing — confirm by VIN. A Tire Pressure Monitor System is standard on all 2026 grades (Toyota pressroom). Cold pressure is 35 psi front and rear for both tire sizes (2026 manual, pp.388-389). A replacement sensor may need a relearn before the warning clears. Grey rows are placeholders only.'
 }
-], [16212,16378,16769]);
+], [16214,16380,16771]);
 RPF_REGISTER("g|1587", [
 {
 partId: 'brake-fluid', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -791,7 +791,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual specifies <b>GM approved DOT 4 Hydraulic Brake Fluid</b>, replacement <b>every five years</b> on its schedule, from a clean sealed container only. <b>Trap:</b> DOT 3 is not a substitute spec for this truck, and a falling level is a leak check first, not a top-up. Grey rows are placeholders only.'
 }
-], [19105,19245,19282,19621,19789,20301,21253]);
+], [19107,19247,19284,19623,19791,20303,21255]);
 RPF_REGISTER("g|1619", [
 {
 partId: 'headlight-bulb', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
@@ -813,7 +813,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified NONE for 2026</b>: the genuine 2026 manual\'s bulb chart (p.320) lists <b>Low & High Beam: LED</b> with the note to see an authorized dealer for LED replacement, and its exterior-bulb section (p.321) states \'This vehicle is equipped with LED lamps.\' There is <b>no H11LL or 9005LL fitment at 2026 scope</b> — those halogen numbers belong to this catalog\'s 2019-2025 Ram layers only. Assembly numbers HELD by VIN and trim. Grey rows are placeholders only.'
 }
-], [19541,19584]);
+], [19543,19586]);
 RPF_REGISTER("g|1675", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -835,7 +835,7 @@ rows: [
 ],
 companion: '<b>Carried, basis stated plainly:</b> the spare-handling rule is carried from this catalog\'s verified 2024 F-350 layer — the 2024 book\'s Changing a Road Wheel section (esp. its F-350 pages) places the spare valve stem <b>facing outward in both the front and rear single-rear-wheel positions; on dual-rear-wheel trucks the stem faces OUTWARD when replacing the inner dual and INWARD when replacing the outboard dual</b>, winch stowed with a minimum of three clicks and the tire flat against the frame. That DRW flip is an F-350 (and F-450) rule — the F-250 layer\'s SRW-only wording does not cover a dually. The 2026 book keeps its Changing a Road Wheel chapter, but that section was not read page-by-page this run, so the fact stays labelled carried for 2026. Tire and wheel size, load rating and TPMS fitment HELD to the door label and VIN — Ford Media\'s 2026 tire table (see the tires entry) gives the road fitments, never assume the spare matches them. Grey rows.'
 }
-], [19719,19761]);
+], [19721,19763]);
 RPF_REGISTER("g|1677", [
 {
 partId: 'ac-refrigerant', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -867,7 +867,7 @@ rows: [
 ],
 companion: '<b>Carried, charge held:</b> the refrigerant TYPE is carried from this catalog\'s verified 2024 Super Duty layer — the 2024 book printed R-134a (YN-19) for this truck line, and no 2026 primary source read this run prints a refrigerant change: the genuine 2026 owner\'s manual\'s climate chapter states only that an under-hood label identifies the refrigerant fitted and that only qualified personnel should service the system. <b>Charge quantity HELD:</b> no 2026 source read this run prints a charge weight (the 2024 figure is NOT carried across generations of the book) — charge by the under-hood label on the individual truck. Never assume the F-150\'s refrigerant or charge applies to a Super Duty. Grey rows.'
 }
-], [19723,19765,19931]);
+], [19725,19767,19933]);
 RPF_REGISTER("g|1961", [
 {
 partId: 'hpfp-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1109,7 +1109,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26026,27302,27511,27739,27950,28576,28978,29391,29734,29841,30137,30358,30577,30762,30954,31167,31348,31523,31843,34361,34671,35930,36542,36820]);
+], [26028,27304,27513,27741,27952,28578,28980,29393,29736,29843,30139,30360,30579,30764,30956,31169,31350,31525,31845,34363,34673,35932,36544,36822]);
 RPF_REGISTER("g|2131", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
@@ -1321,4 +1321,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33180,33288,34002,34288,34597,34827,34935,35119,35158,35271,35379,35487,35594,35702,35844,36463,36751,36984,37092,37255,37389]);
+], [33182,33290,34004,34290,34599,34829,34937,35121,35160,35273,35381,35489,35596,35704,35846,36465,36753,36986,37094,37257,37391]);

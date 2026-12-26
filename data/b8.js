@@ -61,7 +61,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> cabin filter <b>68301863AA</b>, carried from this catalog\'s live JL entries — labelled carried for 2026, confirm by VIN. <b>Open point kept from the live 2025 entry:</b> one-piece vs two-piece fitment was not settled there, so check what comes out before ordering a second piece. The JK Wrangler\'s cabin filter is a different part. Grey rows.'
 }
-], [111,497,501,8314,18099]);
+], [111,497,501,8316,18101]);
 RPF_REGISTER("g|109", [
 {
 partId: 'cabin-air-filter', make: 'Ford', model: 'F-150', motor: 'Gas', engine: '2.7L EcoBoost', y0: 2015, y1: 2020,
@@ -290,7 +290,7 @@ url: 'https://www.amazon.com/dp/B010QU2D9O?tag=redemptionm06-20' },
 ],
 companion: 'Filter number <b>verified for 2026</b> in Ford\'s 2026 Super Duty maintenance schedule as published by Ford dealers (read first-hand this run): <b>Motorcraft FP-92, replaced every 20,000 miles</b>. The genuine 2026 manual covers the job itself — What Is the Cabin Air Filter / Replacing the Cabin Air Filter, p.156 — the same cab serves the chassis cab, so the pickup-cab filter carries to the F-550. Grey rows.'
 }
-], [270,933,949,951,990,992,1017,1019,1026,1028,1179,3035,10672,17550,19710,19752,19920,20070]);
+], [270,933,949,951,990,992,1017,1019,1026,1028,1179,3035,10674,17552,19712,19754,19922,20072]);
 RPF_REGISTER("g|119", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Tiguan', y0: 2021, y1: 2021,
@@ -378,7 +378,7 @@ rows: [
 ],
 companion: 'Disclosure: panel element <b>5QM 129 620</b> (no suffix) is carried from this catalog live 2022-2024 Golf GTI air-filter entry — the line VW own Golf/GTI charts print for the GTI in every year read there; the same charts also print 5Q0 129 620 B and maker crosses treat the two as the same physical element. Maker cross <b>MANN C 30 005</b> names the Golf VIII in MANN applications. The 2025 powertrain is carryover — confirm by VIN. <b>Warnings from the live entry:</b> 5QM 129 620 B is the base Golf 1.4T / Jetta filter (the suffix matters) and MANN C 30 004 belongs to the diesel numbers and does NOT fit. This is the GTI element — do not substitute the Golf R suffix debate for it. Grey rows.'
 }
-], [638,736,1522,16152]);
+], [638,736,1522,16154]);
 RPF_REGISTER("g|228", [
 {
 partId: 'fuel-filter', make: 'Ford', model: 'F-250 Super Duty', motor: 'Diesel', engine: '6.7L Diesel', y0: 2023, y1: 2025,
@@ -454,7 +454,7 @@ rows: [
 ],
 companion: 'Panel filter in the engine airbox. <b>16546-5RB1A</b> is carried from this catalog\'s existing verified 2020–2025 Versa air-filter entry (Batch 110; WIX WA10908 is the maker cross named for this car); the owner manuals do not print an air-filter number, so none is sourced from them. <b>Trap:</b> the older Versa (2012–2019) uses a different element — do not carry its number over to this generation. Seat the panel fully and latch the airbox before starting. No verified specific listing yet — grey rows.'
 }
-], [1168,1171,8782]);
+], [1168,1171,8784]);
 RPF_REGISTER("g|340", [
 {
 partId: 'cabin-air-filter', make: 'Volvo', model: 'XC60', y0: 2018, y1: 2026,
@@ -486,7 +486,7 @@ rows: [
 ],
 companion: 'Volvo <b>multi filter 31407748</b> (activated carbon) — already verified for the XC90 by name in this catalog (live 2016-2024 entry, dealer catalog data on XC90 2016+; the standard particle filter for the same housing is 31407747, and dealer sites show 31407748 superseded by 32462532). Disclosure: the 2025 books print no cabin filter number, so the number stands on the catalog\'s earlier XC90-by-name verification. <b>Trap:</b> cars with Volvo\'s Advanced Air Cleaner use a DIFFERENT filter — the 2025 books describe that air-cleaning system, so order by VIN if the car has it. Grey rows.'
 }
-], [2025,2063,15365]);
+], [2025,2063,15367]);
 RPF_REGISTER("g|353", [
 {
 partId: 'differential-fluid', make: 'Genesis', model: 'G70', y0: 2024, y1: 2024,
@@ -558,7 +558,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> the GV80 manual specifies <b>hypoid gear oil API GL-5, SAE 75W/85</b> (SK HK SYN GEAR OIL 75W85 FM PLUS or equivalent), <b>1.37 ± 0.05 US qt (1.3 ± 0.05 L)</b> for the rear differential. Cars with the electronic limited-slip differential take a separate e-LSD fill — see its own entry in this layer; do not mix the two. Grey rows are placeholders only.'
 }
-], [2055,2101,2352,2353,4238,21548,21549]);
+], [2055,2101,2352,2353,4240,21550,21551]);
 RPF_REGISTER("g|399", [
 {
 partId: 'engine-air-filter', make: 'Dodge', model: 'Hornet', motor: 'Plug-In Hybrid', engine: '1.3L Turbo PHEV', y0: 2024, y1: 2025,
@@ -602,7 +602,7 @@ rows: [
 ],
 companion: 'Ford.com names this application directly: <b>"Ford Engine Auxiliary Water Pump 2.0L Bronco Sport/Escape/Maverick — LX6Z18D473P."</b> Read the title carefully: this is the <b>auxiliary (electric) pump</b> — it circulates coolant for the turbocharger after shutdown and supports heater-core flow — not the main belt-driven water pump (Motorcraft PW609, own entry). The two pumps fail independently; a truck can need either, or both, and neither substitutes for the other. <b>Scope disclosure:</b> the Ford.com listing names model and engine, not years — the 2022–2025 scope is this generation\'s run; confirm by VIN. No verified specific listing yet — grey rows.'
 }
-], [5624,6868]);
+], [5626,6870]);
 RPF_REGISTER("g|1051", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -624,7 +624,7 @@ rows: [
 ],
 companion: 'Manual Changing a Road Wheel, section headed <b>F-250 and F-350 Single Rear Wheel Vehicles</b> (pp.513-515): spare valve stem <b>facing outward front, and outward for single-rear-wheel rear position</b>; dual-rear-wheel flip in the shared book not applied to F-250. Winch stow minimum three clicks, tire flat against frame. Tire/wheel size, load rating, TPMS HELD to door label/VIN. Grey rows.'
 }
-], [11723,11771]);
+], [11725,11773]);
 RPF_REGISTER("g|1196", [
 {
 partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
@@ -656,7 +656,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, from the VW USA Warranty and Maintenance booklet 25VWGASWMUSENV3 (05.2025) pp.29–30: <b>engine oil and filter at every Minor and Standard service — 10,000 miles or one year</b>, sooner under severe conditions. <b>Spec HELD honestly:</b> no US primary read prints the standard for this generation — VW 508 00 0W-20 is a dealer-reported lead only and <b>NEEDS CONFIRMATION</b> against the underhood/filler label, which governs; secondary capacity figures conflict (5.7–6.3 qt) and none is printed. Grey rows.'
 }
-], [12933,14271,21897]);
+], [12935,14273,21899]);
 RPF_REGISTER("g|1206", [
 {
 partId: 'ac-desiccant', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
@@ -708,7 +708,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Owner Checks in the 2026 book (p.392) print <b>replace Air Conditioning Desiccant every seven years</b> — a complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Grey rows.'
 }
-], [12982,13314,13448,14316,19425]);
+], [12984,13316,13450,14318,19427]);
 RPF_REGISTER("g|1639", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
@@ -730,7 +730,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
-], [19624,19792]);
+], [19626,19794]);
 RPF_REGISTER("g|2004", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -922,4 +922,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26560,26867,27021,27243,27452,27681,27894,28108,28299,28772,29316,30377,31173,31542,34148,34384,35958,36130,37337]);
+], [26562,26869,27023,27245,27454,27683,27896,28110,28301,28774,29318,30379,31175,31544,34150,34386,35960,36132,37339]);

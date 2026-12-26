@@ -347,4 +347,4 @@ rows: [
 ],
 companion: 'Ford TSB 23-2075 via NHTSA, recorded in batch179: 2019 Nautilus 2.7L <b>built on or before 1-Aug-2019</b> with an oil-pan RTV-seal leak gets replacement pan <b>KT4Z-6675-D with press-in-place gasket</b>; the TSB job also lists service oil filter KU2Z-6731-A. Design split: original RTV-sealed pan versus the gasketed service pan — check build date and leak source before ordering, and do not apply this number to the 2.0L or later years without VIN confirmation. Sealant, bolts and torque HELD. Grey rows.'
 }
-], [1709,1710,1711,1712,1713,1714,1715,1716,1717,10220,10221,10222,10223,10224,10225,10226,10227,10228,10229,10230,10231,10232,10233,10234,10235,10236,10237,10238,10239,10240,10241,10242,10243]);
+], [1709,1710,1711,1712,1713,1714,1715,1716,1717,10222,10223,10224,10225,10226,10227,10228,10229,10230,10231,10232,10233,10234,10235,10236,10237,10238,10239,10240,10241,10242,10243,10244,10245]);

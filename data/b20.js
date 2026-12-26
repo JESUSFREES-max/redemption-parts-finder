@@ -29,7 +29,7 @@ rows: [
 ],
 companion: 'Sizes per the GX 550 specification data carried in this catalog\'s live 2024-2025 entry: <b>driver 22 in, passenger 20 in, rear 10 in</b> — ANCO\'s GX 550 fitment independently confirms the 20 in front-right (passenger) blade. Any quality 22 in + 20 in hook-fit pair plus a 10 in rear blade matches the factory sizes. <b>Held:</b> the Lexus blade part numbers were not verified from a primary source, so none is published. No verified specific listing pinned this run — grey rows.'
 }
-], [2506,2516,16801]);
+], [2506,2516,16803]);
 RPF_REGISTER("g|591", [
 {
 partId: 'engine-oil', make: 'Jeep', model: 'Compass', engine: '2.0L Turbo', y0: 2023, y1: 2024,
@@ -51,7 +51,7 @@ rows: [
 ],
 companion: 'Manual p.296: <b>Mopar API SP/GF-6A SAE 5W-30 full synthetic meeting MS-13340</b>; equivalent full synthetic 5W-30 API SP must carry the API Donut. Failure to use API SP/GF-6A or equivalent can cause damage not covered by warranty. P.295: <b>5 qt (4.73 L)</b> with filter. P.241: never exceed <b>10,000 miles, one year or 350 hours</b> engine run time, whichever first; service within 500 miles of the indicator. <b>Trap:</b> R/T is 0W-30. Grey rows.'
 }
-], [3605,11293]);
+], [3605,11295]);
 RPF_REGISTER("g|645", [
 {
 partId: 'brake-fluid', make: 'Toyota', model: 'GR86', y0: 2022, y1: 2024,
@@ -155,7 +155,7 @@ rows: [
 sizeNote: 'Same DOT 3 bottle serves brake and clutch reservoirs.',
 companion: 'Clutch section, 2004 Tacoma Owner\'s Manual OM35814U (carmanualsonline mirror, pp.325-328, 348) and 1998 manual: \'Fluid type: SAE J1703 or FMVSS No.116 DOT 3\'. Shares DOT 3 spec with brakes. No verified specific listing was verified for this entry yet - grey rows.'
 }
-], [3984,5056,9471,10140,16353,16354,16743,16744,33659,33660]);
+], [3984,5058,9473,10142,16355,16356,16745,16746,33661,33662]);
 RPF_REGISTER("g|671", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Accent', y0: 2012, y1: 2022,
@@ -188,7 +188,7 @@ rows: [
 ],
 companion: 'Set of 6 — <b>HELD:</b> no GV70 plug number is printed because none was primary-verified. The GV70 shares this 3.5 T-GDI with the GV80, whose catalog entry uses <b>18877-09085</b> (OE-only, no NGK cross found) — a strong candidate, but engine-sharing is not verification and no Mobis or NGK-own GV70 application was retrieved. <b>Conflict disclosed:</b> templated gap sites push <b>18873-09085</b> for both GV70 engines — rejected, exactly as the GV80 entries reject it. <b>Confirm the plug number by VIN before ordering.</b> No verified specific listing yet — grey rows.'
 }
-], [4196,4227,4228]);
+], [4196,4229,4230]);
 RPF_REGISTER("g|683", [
 {
 partId: 'fuel-filter', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2024,
@@ -240,7 +240,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> a <b>lifetime in-tank filter integrated with the fuel tank, with no service part number</b>, carried from this catalog\'s live 2020-2024 Escape entries and labelled carried for 2026 — no 2026 fuel-filter source was read this run. There is no inline filter to buy or schedule; a fuel-delivery diagnosis is pump/module diagnosis by VIN. Grey rows are placeholders only.'
 }
-], [4321,4380,7462,7630,18768]);
+], [4323,4382,7464,7632,18770]);
 RPF_REGISTER("g|792", [
 {
 partId: 'serpentine-belt', make: 'Infiniti', model: 'Q60', engine: '3.0L V6 (VR30DDTT)', y0: 2017, y1: 2017,
@@ -262,9 +262,9 @@ rows: [
 { brand: 'Gates', part: 'K060766A (each - Micro-V, 6 ribs)', price: 'See today\'s price', where: 'CarParts.com', url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FInfiniti%2FQ50%2FGates%2FSerpentine_Belt%2F2016%2FPremium%2F6_Cyl_3-dot-0L%2FGATK060766A.html' },
 { brand: 'Nissan (OEM)', part: '11720-5CA0A', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'Infiniti TSB <b>EM16-006b / ITB17-004b</b> (Aug 7 2019, NHTSA MC-10164638): applied 2016-2017 Q50 V37, engine VR30DDTT, not hybrid, <b>Accessory Drive Belt 11720-5CA0A qty 1 if needed</b>. <b>Source-backed context:</b> bulletin is belt noisy or come OFF the idler pulley; remedy checks alignment and re-aligns A/C compressor — it does <b>not</b> establish a tensioner-failure flag or tensioner number. 2018-2022 not verified by this TSB; check bulletin VIN applicability. <b>Stocked 2026-12-20:</b> Dayco A060767 and Gates K060766A are both Guaranteed to Fit the 2016 and 2017 Q50 3.0L on CarParts (interchange 6PK1951A printed on both pages; the OE number itself is not printed there, so the fit guarantee + interchange chain carry these rows).'
+companion: 'Infiniti TSB <b>EM16-006b / ITB17-004b</b> (Aug 7 2019, NHTSA MC-10164638): applied 2016-2017 Q50 V37, engine VR30DDTT, not hybrid, <b>Accessory Drive Belt 11720-5CA0A qty 1 if needed</b>. <b>Source-backed context:</b> bulletin is belt noisy or come OFF the idler pulley; remedy checks alignment and re-aligns A/C compressor — it does <b>not</b> establish a tensioner-failure flag or tensioner number. 2018-2022 not verified by this TSB; check bulletin VIN applicability. <b>Stocked 2026-12-20:</b> Dayco A060767 and Gates K060766A are both Guaranteed to Fit the 2016 and 2017 Q50 3.0L on CarParts (interchange 6PK1951A printed on both pages; the OE number itself is not printed there, so the fit guarantee + interchange chain carry these rows). <b>Supersession:</b> 11720-5CA0A is superseded by <b>11720-5CA0B</b> (settled 2026-12-26; OEM listings + Goodyear interchange) — order 5CA0B where stocked; the Dayco/Gates rows above interchange to the same belt.'
 }
-], [5759,9628]);
+], [5761,9630]);
 RPF_REGISTER("g|842", [
 // Batch 459: Chevrolet Colorado 2025 — built 2026-12-09.
 {
@@ -297,7 +297,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Canyon manual\'s Recommended Fuel section (p.228, read first-hand this run) states <b>regular unleaded gasoline meeting ASTM specification D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>, and GM highly recommends <b>TOP TIER Approved Gasoline</b>; where TOP TIER is unavailable the 2026 book directs <b>ACDelco Fuel System Cleaner at every oil change or 12,000 km (7,500 mi)</b>. <b>Traps:</b> this turbo engine runs on REGULAR — premium is not required — but <b>never use fuel labeled E85 or FlexFuel and never gasoline over 15 percent ethanol</b>; methanol, methylal, ferrocene, aniline and MMT fuels are prohibited. The fuel system is CAPLESS (two internal flapper doors — see the fuel-filler-cap entry). Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [6543,19020,20279]);
+], [6545,19022,20281]);
 RPF_REGISTER("g|1010", [
 {
 partId: 'wiper-blades-front', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -319,7 +319,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no front blade length or part number was verified for the ADX in any year, so none is printed — lengths from the Integra were not borrowed. <b>Carried procedure (2025 manual):</b> within 10 seconds of switching the vehicle OFF, hold the wiper switch in MIST over two seconds to set the maintenance position before lifting the arms, and never open the hood with the arms raised. The MY26 Fact Sheet adds a Smart Windshield Wiper System as standard (rain-sensing on A-Spec with Advance). Match the blades coming off YOUR car. Grey rows are placeholders only.'
 }
-], [11494,21355]);
+], [11496,21357]);
 RPF_REGISTER("g|1297", [
 {
 partId: 'radiator', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -351,7 +351,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the 2025 Owner Manual ch.8 explanation: check the <b>radiator, coolant reservoir, hoses and connections for leakage and damage</b>; reservoir p.2-8, coolant pp.8-16-8-17 — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book radiator page was read first-hand this run</b>. The coolant behind it IS verified for 2024 in the 2024 manual table read this run: <b>phosphate-based ethylene glycol, 9.62 US qt (9.1 L)</b> — not the 9.72 qt figure in the live wide-range coolant entry. <b>Held honestly:</b> core size, fan/condenser stack, FWD/AWD and equipment splits and the radiator part number stay HELD by VIN. 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [13700,13734,25561]);
+], [13702,13736,25563]);
 RPF_REGISTER("g|1322", [
 {
 partId: 'alternator', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -413,7 +413,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> A dealer inventory feed line claiming 130 amps was seen in earlier research and rejected as generic feed data, not an Acura specification. No output or part number is printed here. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [13905,13939,13974,14039,20806,20807]);
+], [13907,13941,13976,14041,20808,20809]);
 RPF_REGISTER("g|1378", [
 {
 partId: 'key-fob', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
@@ -435,7 +435,7 @@ rows: [
 ],
 companion: '2025 Armada Owner Manual p.548 prints the Intelligent Key battery replacement procedure (the cell itself is the separate live key-fob-battery entry, CR2032 at 2025 scope) with the warning to replace only with the same or equivalent type. The book prints no key part number, button-count split or programming procedure — all HELD by VIN and dealer. A replacement key is a programming job, not a parts swap. Grey rows.'
 }
-], [14537,14794]);
+], [14539,14796]);
 RPF_REGISTER("g|1479", [
 {
 partId: 'ac-refrigerant', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
@@ -467,7 +467,7 @@ rows: [
 ],
 companion: '2025 RC book, printed p.229, read first-hand this run: <b>a label regarding the refrigerant of the air conditioning system is attached to the hood</b>, and the book decodes its symbols — including <b>air conditioning system lubricant type, “requires registered technician to service air conditioning system,” and flammable refrigerant</b>. The books tabulate no refrigerant name, gram charge or compressor-oil spec, so none is headlined rather than guessed: the hood label on the actual car is the authority for type, charge and oil. Flammable-refrigerant system — trained and certified technicians only. Grey rows.'
 }
-], [15565,15895,16012]);
+], [15567,15897,16014]);
 RPF_REGISTER("g|1573", [
 {
 partId: 'cv-axle', make: 'Mazda', model: 'CX-5', engine: '2.5L', y0: 2026, y1: 2026,
@@ -489,7 +489,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no axle length, spline count or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. The drive split is the trap, verified for 2026: <b>FWD cars are front-drive only (CVT); AWD cars (8-speed automatic) add a transfer case and rear drive</b> — a rear CV axle sold for a FWD car is a wrong part, and transfer case capacity (0.53 qt) is an AWD-only figure verified in the 2026 manual. Boots, clamps, axle seals and one-time-use hardware are audited with the job. Confirm by side, drivetrain and VIN. Grey rows are placeholders only.'
 }
-], [17902,17947]);
+], [17904,17949]);
 RPF_REGISTER("g|1588", [
 {
 partId: 'lug-nuts', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
@@ -541,7 +541,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual\'s capacities table prints <b>wheel nut torque 190 Nm (140 lb-ft)</b> — read in the XL\'s own combined book, not assumed from the short truck. Tighten firmly in a crisscross sequence. The manual does not print the nut thread size and no nut number was verified, so none is printed — match the nuts on the truck. Grey rows are placeholders only.'
 }
-], [19106,19246,19304,20501,21255]);
+], [19108,19248,19306,20503,21257]);
 RPF_REGISTER("g|1650", [
 {
 partId: 'catalytic-converter', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -563,7 +563,7 @@ rows: [
 ],
 companion: '<b>System verified for 2026, numbers held:</b> the genuine 2026 Duramax supplement covers the <b>Diesel Particulate Filter</b> (p.12 — self-cleaning regeneration, keep-driving and parked-regeneration messages) and the <b>SCR system fed by Diesel Exhaust Fluid</b> (pp.15-18, with the speed-limitation ladder when DEF runs out or goes bad). There is no gasoline-style catalytic converter on this truck — this entry exists so a Duramax owner is not sold one. DPF, SCR catalyst, injector and sensor numbers are not printed in the books read and are HELD by VIN. Grey rows.'
 }
-], [19661,19834]);
+], [19663,19836]);
 RPF_REGISTER("g|1792", [
 {
 partId: 'ac-condenser', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
@@ -595,7 +595,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a condenser number or dimension for the 2026 N car, whose front fascia and cooling package are redesigned. Numbers HELD by VIN; a standard-car condenser is <b>NEEDS CONFIRMATION</b>. Grey rows are placeholders only.'
 }
-], [22391,22438,22478]);
+], [22393,22440,22480]);
 RPF_REGISTER("g|1799", [
 {
 partId: 'headlight-assembly', make: 'Hyundai', model: 'Ioniq 6', motor: 'Electric', y0: 2026, y1: 2026,
@@ -627,7 +627,7 @@ rows: [
 ],
 companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>GTI S models come standard with performance LED headlights, with Daytime Running Lights (DRLs) and mechanical Adaptive Front-lighting System (AFS) with dynamic cornering lights and integrated static cornering lights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level. Assembly numbers split by side and equipment and are HELD by VIN. <b>Trap:</b> a halogen or HID bulb bought for an LED car fits nothing. Grey rows.'
 }
-], [22474,22639,22670]);
+], [22476,22641,22672]);
 RPF_REGISTER("g|2007", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -819,7 +819,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26586,26936,27153,27331,27596,27767,27979,28237,28445,28607,29253,29568,30228,30449,31615,34131,34555,36027,37315]);
+], [26588,26938,27155,27333,27598,27769,27981,28239,28447,28609,29255,29570,30230,30451,31617,34133,34557,36029,37317]);
 RPF_REGISTER("g|2011", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1011,4 +1011,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26836,27068,27290,27727,27938,28369,28564,28815,29596,29722,29924,30125,30346,30750,31831,34158,34536,35957]);
+], [26622,26838,27070,27292,27729,27940,28371,28566,28817,29598,29724,29926,30127,30348,30752,31833,34160,34538,35959]);

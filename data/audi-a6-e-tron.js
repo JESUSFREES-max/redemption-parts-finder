@@ -190,4 +190,4 @@ rows: [
 ],
 companion: 'HELD — carried held status, labelled honestly. <b>No wheel-bolt torque, thread pitch or socket size is printed for this car, in the live 2025 layer or here.</b> The 120 ft-lbs (160 Nm) figure verified in the Q6 e-tron\'s book was deliberately NOT carried across — even on a shared platform, a torque figure is printed only from the car\'s own book. Read the torque from the wheel-change section of the book in the car (or the Audi digital manual for your VIN) before tightening, tighten in a diagonal pattern, and re-check with a torque wrench after a wheel change. Grey rows.'
 }
-], [3495,3496,3497,3498,3499,3500,3501,3502,3503,24189,24190,24191,24192,24193,24194,24195,24196,24197,24198]);
+], [3495,3496,3497,3498,3499,3500,3501,3502,3503,24191,24192,24193,24194,24195,24196,24197,24198,24199,24200]);

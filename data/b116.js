@@ -203,7 +203,7 @@ rows: [
 ],
 companion: 'Number <b>verified for 2026</b>: <b>Motorcraft SP-589</b> is printed in BOTH gasoline Motorcraft Parts tables of the genuine 2026 owner\'s manual (6.8L p.492, 7.3L p.493) — set of 8 per engine. The GAPS differ and are printed on the book\'s Engine Specifications pages: <b>6.8L 0.051 in (1.3 mm)</b> (coil-on-plug) and <b>7.3L 0.049 in (1.25 mm) - 0.053 in (1.35 mm)</b> (coil-near-plug with plug wires) — gap to YOUR engine, not to the plug box. The diesel has no spark plugs. Unscoped following the live catalog\'s 2023-2025 gas convention. Grey rows.'
 }
-], [371,913,952,993,1007,1013,1022,1045,5938,15113,19455,19717,19759]);
+], [371,913,952,993,1007,1013,1022,1045,5940,15115,19457,19719,19761]);
 RPF_REGISTER("g|128", [
 {
 partId: 'cabin-air-filter', make: 'Hyundai', model: 'Sonata', y0: 2015, y1: 2019,
@@ -358,7 +358,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no alternator number for the 2023–2025 CR-V surfaced on any source this pass, primary or retailer — so none is printed, and none is guessed from the 64A numbering pattern other parts on this car use. <b>Trap:</b> <b>31100-5PA-A02 is explicitly a 2020 (prior-generation) CR-V alternator</b> — do not carry it over to this generation. <b>Read the number off the old alternator or confirm by VIN at a Honda dealer before ordering</b>, and test the charging system and the 12V battery first — a no-charge complaint on this car is not automatically the alternator. Grey rows are placeholders only.'
 }
-], [4283,5515]);
+], [4285,5517]);
 RPF_REGISTER("g|705", [
 {
 "partId": "ac-refrigerant",
@@ -453,7 +453,7 @@ rows: [
 ],
 companion: '<b>HELD:</b> R-1234yf for this car appears only in secondary guides; the refrigerant type and charge amount are printed on the under-hood A/C specification label and were not verified from a primary source in this pass — the same hold this catalog carries on the 2.5L hybrid\'s refrigerant entry. Read the under-hood label before buying refrigerant — the MAX\'s electric A/C compressor also requires the correct (non-conductive) compressor oil, and the wrong oil can damage the hybrid system. No verified specific listing yet — grey rows.'
 }
-], [4483,4541,4553,6523]);
+], [4485,4543,4555,6525]);
 RPF_REGISTER("g|727", [
 {
 partId: 'lug-nuts', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2025,
@@ -475,7 +475,7 @@ rows: [
 ],
 companion: 'Spec entry — Kia\'s Sorento manuals print the same wheel lug nut torque in every book for this generation, gas and hybrid: <b>79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b>, tightened in a star pattern and re-checked after a wheel change. The manuals print the torque, not the nut\'s thread size or seat — match the nuts on the car before ordering replacements, and never grease or oil the studs. No verified specific listing yet — grey rows.'
 }
-], [4604,4612]);
+], [4606,4614]);
 RPF_REGISTER("g|847", [
 {
 partId: 'lug-nuts', make: 'Kia', model: 'EV9', motor: 'Electric', y0: 2024, y1: 2025,
@@ -518,7 +518,7 @@ rows: [
 ],
 companion: 'Spec entry — the manual\'s Tires and Wheels table prints <b>wheel lug nut torque 79–94 lbf·ft (11–13 kgf·m, 107–127 N·m)</b> for this car, in the same table as the tire sizes and pressures. Tighten evenly in a crisscross sequence with a torque wrench after any wheel refit and re-check after the first miles. <b>Trap:</b> secondary torque charts collapse this RANGE to a single 80 lbf·ft figure — 80 is (below) the bottom of Kia\'s range, not Kia\'s figure, and torquing to it leaves up to 14 lbf·ft of the book\'s spec unused. The lug nut\'s own Kia part number is not published in the owner manuals, so none is printed — match thread and seat style to the nut and wheel coming off. No verified specific listing — grey rows.'
 }
-], [6680,6758,6780,7647]);
+], [6682,6760,6782,7649]);
 RPF_REGISTER("g|956", [
 // Batch 670: Honda Prologue depth — built 2026-12-10.
 {
@@ -552,7 +552,7 @@ rows: [
 ],
 companion: 'Interval <b>carried</b> from the verified 2024–2025 Prologue layer (read in both the 2024 and 2025 US manuals): <b>every 161,000 km (100,000 mi), replace the hood and/or body lift support gas struts, or every 10 years, whichever comes first</b>. <b>Trap:</b> this is a scheduled replacement, not wait-until-it-drops, and hood and liftgate/body struts are not assumed identical. Length, force and part numbers were never in the owner book — HELD; no shared-platform GM strut number is borrowed. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
-], [10872,10940,21209]);
+], [10874,10942,21211]);
 RPF_REGISTER("g|1103", [
 {
 partId: 'brake-fluid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
@@ -704,7 +704,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fluids table (p.431) prints <b>Hydraulic Brake System: DOT 4 Hydraulic Brake Fluid</b>, and its Brake Fluid section (p.361) prints <b>use only GM approved DOT 4 brake fluid from a clean, sealed container</b> and <b>do not top off</b> — add or remove fluid only when work is done on the brake hydraulic system. Schedule (p.429): <b>replace brake fluid every five years</b>. This entry is shared across all 2024 Sierra 1500 engines, following the live layers — the book\'s brake-fluid line carries no engine split, and the diesel supplement lists no brake fluid of its own. No capacity is printed; the reservoir is kept between its marks. Grey rows are placeholders only.'
 }
-], [12073,12219,12240,12277,12360,12391,12665,12689,12722,12751,12886,17910,18214,20458,24997]);
+], [12075,12221,12242,12279,12362,12393,12667,12691,12724,12753,12888,17912,18216,20460,24999]);
 RPF_REGISTER("g|1162", [
 {
 partId: 'rear-axle-fluid', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
@@ -726,7 +726,7 @@ rows: [
 ],
 companion: 'Manual p.380 four rear ends: <b>open small 0.79 qt (0.75 L), open large 1.0 qt, mechanical limited slip 1.0 qt, electronic limited slip (Blackwing) 1.3 qt (1.3 L)</b>. P.375 <b>See your dealer</b>, no 75W-90/additive claim. Intervals clear: normal <b>limited slip 45,000 mi, without 150,000 mi</b> p.371; severe <b>with 45,000, without 75,000</b> pp.372-373. Identify differential first; do not power wash seals. Grey rows.'
 }
-], [12454,12604]);
+], [12456,12606]);
 RPF_REGISTER("g|1291", [
 {
 partId: 'ev-system-coolant', make: 'Honda', model: 'Accord Hybrid', motor: 'Hybrid', engine: '2.0L Hybrid', y0: 2025, y1: 2025,
@@ -758,7 +758,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the 2026 Civic Hybrid has a <b>separate High Voltage System coolant loop</b> with its own tank (the 2026 hybrid manual material covers its level check and directs owners to a dealer if the level is below MIN) — but the manual does <b>not</b> print its coolant type or capacity, so both are HELD. Owner role is level check only; refill and leak work are dealer service. Do NOT top this loop from the engine loop\'s Type 2 bottle on an assumption — the engine coolant is its own entry. Grey rows are placeholders only.'
 }
-], [13645,17818,17987]);
+], [13647,17820,17989]);
 RPF_REGISTER("g|1308", [
 {
 partId: 'tail-light-assembly', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -790,7 +790,7 @@ rows: [
 ],
 companion: 'Assembly entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Light bulbs pages, read first-hand this run: the rear combination lamp comes in <b>Type A (bulb type: tail, tail/stop/rear turn, back up and side marker positions) and Type B (LED type: tail, tail/stop/rear turn and side marker, with a bulb-type back up lamp)</b>, the <b>high mounted stop lamp is LED Type</b> and the license plate lamp is bulb type; the same LED integrated-unit rule as the headlamp entry applies to every LED position — it is replaced with the unit, never as a bulb. The serviceable Type A bulbs themselves (stop P28/8W, rear turn PY27W, plate W5W) are batch 1303\'s exterior-light-bulbs entry, verified for 2024 there. <b>Held honestly:</b> body-side vs liftgate-side lamp sections, type by trim, and assembly numbers are not printed in the owner book — HELD by side, type and VIN; confirm which section failed before selling an assembly. Grey rows.'
 }
-], [13727,14221,25612]);
+], [13729,14223,25614]);
 RPF_REGISTER("g|1402", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -822,7 +822,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the filter number is not printed in any source read this run — HELD by VIN. What the 2026 book does carry (its contents and the 2026 manual Q&A read this run) is the same cleaning regime: inspect the traction battery air intake vents for clogs and clean them at once if <b>Maintenance Required for Traction Battery Cooling Parts</b> is displayed — continued driving on that message can restrict hybrid battery output. The detailed rules carried from the 2025 book (pp.589-592) — <b>no water or other liquids on the vents, no air blow gun, exclusive filters only, never run without the filters</b> — are labelled carried context, not 2026-verified text. Grey rows are placeholders only.'
 }
-], [14773,14979,19007]);
+], [14775,14981,19009]);
 RPF_REGISTER("g|1442", [
 {
 partId: 'lug-nuts', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
@@ -844,7 +844,7 @@ rows: [
 ],
 companion: '2025 Volvo XC60 User Manual (mild hybrid book), printed pp.330-331, section 13.4.3, read first-hand this run: the wheels are fastened with <b>wheel bolts</b>; fasten <b>crosswise</b> and <b>tighten to 160 Nm (118 lb-ft)</b>, check with a torque wrench, <b>never use lubricant on the threads</b>, and re-check the fasteners a few days after a wheel change; the plug-in hybrid book prints the same 160 Nm figure. <b>CHANGE FLAGGED:</b> the live 2018-2024 XC60 wheel entry prints 140 Nm (103 ft-lb) from the earlier books — the 2025 books raise it to 160 Nm, so the old figure must not be carried onto a 2025 car. The OE bolt part number, thread, seat and length are not printed in the 2025 books and stay HELD — order by VIN. Grey rows.'
 }
-], [15384,15559]);
+], [15386,15561]);
 RPF_REGISTER("g|1509", [
 {
 partId: 'exterior-light-bulbs', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
@@ -876,7 +876,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the Mk8.5 facelift redesigned the exterior lighting (this catalog\'s 2025 entry), so no bulb type or lamp number is carried from a pre-facelift car, and no bulb table for the 2026 car was read in any source this run. If a lamp is out, identify the unit fitted and order by VIN. Grey rows are placeholders only.'
 }
-], [16056,16174,22671]);
+], [16058,16176,22673]);
 RPF_REGISTER("g|1541", [
 {
 partId: 'ac-refrigerant', make: 'Subaru', model: 'Outback', y0: 2026, y1: 2026,
@@ -898,7 +898,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print the refrigerant type or charge — the same hold as this catalog\'s live entries for the prior cars — and no 2026 primary source stating them was read this run, so neither is printed rather than borrowed from another year. <b>The underhood A/C label on YOUR car is the authority</b> for type and weighed charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
-], [17180,17419]);
+], [17182,17421]);
 RPF_REGISTER("g|1737", [
 {
 partId: 'front-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
@@ -1020,7 +1020,7 @@ rows: [
 ],
 companion: 'Ford 2026 Technical Specifications: front brakes are <b>power anti-lock discs with 12.1 in outer / 6.5 in inner rotors</b> on the 2026 Transit — the dimensions are verified, the rotor part number is HELD (no Ford source read this run prints one). Measure the disc on the actual van (diameter and thickness) and confirm by VIN before ordering; rotors are replaced in <b>pairs</b>, with pads as an axle set. Grey rows, hunts owed.'
 }
-], [20973,22051,22102,22135,22177,22214,22414,22500,22540,22580,22682,22722]);
+], [20975,22053,22104,22137,22179,22216,22416,22502,22542,22582,22684,22724]);
 RPF_REGISTER("g|1831", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
@@ -1053,7 +1053,7 @@ rows: [
 ],
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
-], [22846,23184,23257]);
+], [22848,23186,23259]);
 RPF_REGISTER("g|1960", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1255,7 +1255,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26025,27300,27509,27737,27948,28574,28976,29389,29732,30135,30356,30575,30760,30952,31346,31521,31841,35928,36540,36818]);
+], [26027,27302,27511,27739,27950,28576,28978,29391,29734,30137,30358,30577,30762,30954,31348,31523,31843,35930,36542,36820]);
 RPF_REGISTER("g|1989", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1296,7 +1296,7 @@ rows: [
 sizeNote: '<b>Plug:</b> Honda 90081-PX4-003, catalogued as BOLT, PLUG (18MM), washer 90471-PX4-000 (Honda DreamShop). Honda publishes the 18 mm diameter but <b>not the thread pitch</b> for this plug, so no magnetic plug is claimed as an OE cross: Gold Plug AP-05 / AP-05S and Votex DP007 are M18x1.5 <b>thread-matched candidates only</b> — confirm the pitch on the old plug before ordering one.',
 companion: 'The CVT drain plug on this car. A magnetic plug here is worthwhile — CVT wear metal is fine and the factory plug is plain — but Redemption will not print a pitch Honda does not publish. Measure the old plug (an M18 thread gauge reading settles it in seconds) and the M18x1.5 magnetic candidates above become a verified fit. Level is set at the check plug; there is no dipstick (see Transmission Dipstick in this catalog).'
 }
-], [26385,27200,31663]);
+], [26387,27202,31665]);
 RPF_REGISTER("g|1994", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1328,7 +1328,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26464,29719,31180]);
+], [26466,29721,31182]);
 RPF_REGISTER("g|2028", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1490,7 +1490,7 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26719,26916,27133,27811,28010,28645,28843,29233,29425,29586,29992,30207,34720,36005,36321,36605]);
+], [26721,26918,27135,27813,28012,28647,28845,29235,29427,29588,29994,30209,34722,36007,36323,36607]);
 RPF_REGISTER("g|2048", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
@@ -1522,7 +1522,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the dampers on this car are covered in the front-suspension-strut and rear-shock-absorber entries - order from those entries. This general view exists so the dampers are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29671,29896,30097]);
+], [29673,29898,30099]);
 RPF_REGISTER("g|2091", [
 {
 partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1554,4 +1554,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> there is no auxiliary electric water pump on this truck - engine cooling is by the single belt-driven water pump on its own entry. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31250,34298,34607]);
+], [31252,34300,34609]);

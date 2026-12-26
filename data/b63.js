@@ -68,7 +68,7 @@ rows: [
 ],
 companion: 'Panel filter — VW <b>3QF-129-620</b>, year extension of this catalog\'s verified 2020–2021 Cross Sport entries. Verified FOR THE CROSS SPORT for these years: maker catalog data for the <b>MAHLE LX 3795</b> cross lists \'Volkswagen Atlas, Atlas Cross Sport, 2.0L, 3.6L\' across 2018–2025 against OE 3QF129620 (the same OE cross is carried by the WIX WA10778 and Baldwin PA10101 maker data), and the element is unchanged on the 2024+ Gen4 car. One element serves both engines, which is why this extension entry is not engine-scoped. <b>Trap:</b> the Tiguan\'s 5Q0-129-620-B does NOT fit. No verified specific listing yet — grey rows.'
 }
-], [469,482,516,519,5453,5830]);
+], [469,482,516,519,5455,5832]);
 RPF_REGISTER("g|251", [
 {
 partId: 'cabin-air-filter', make: 'BMW', model: '3 Series', y0: 2019, y1: 2024,
@@ -232,7 +232,7 @@ rows: [
 ],
 companion: 'Panel filter — WIX\'s catalog data names their <b>WA11508</b> for the <b>2023–2025 Compass 2.0L Turbocharged</b> and gives the original-equipment number as <b>Mopar 68469692AA</b> (the same element also serves the Dodge Hornet / Alfa Tonale 2.0L platform-mates). <b>Engine-change trap:</b> this is a DIFFERENT filter from the 2.4L car\'s — the 2017–2022 Compass takes 68247339AA (WIX WA10337, see that entry); retailer listings that run \'2017–2025 Compass air filter\' as one part are wrong across the 2023 engine change. The owner\'s manual\'s maintenance plan replaces the engine air cleaner filter on its mileage rows and sooner in dusty/off-road use. No verified specific listing yet — grey rows.'
 }
-], [2299,6644]);
+], [2299,6646]);
 RPF_REGISTER("g|416", [
 {
 partId: 'key-fob-battery', make: 'Genesis', model: 'GV60', motor: 'Electric', y0: 2023, y1: 2025,
@@ -424,7 +424,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>carried</b> from this catalog\'s live 2021-2025 K5 entries: the K5 smart key takes a <b>CR2032</b> button battery. Kia\'s 2026 pages confirm the car still uses a Smart Key with push-button start (and Digital Key 2.0 on the GT1 package), but no 2026-dated source printing the fob cell was read this run, so CR2032 is labelled carried for 2026 — the cell that comes out of YOUR fob is the final word. Grey rows.'
 }
-], [2433,2444,3079,3658,3673,3694,3735,3745,3755,3768,3778,3809,3832,3881,3920,6141,8700,18346,18685]);
+], [2433,2444,3079,3658,3673,3694,3735,3745,3755,3768,3778,3809,3832,3881,3920,6143,8702,18348,18687]);
 RPF_REGISTER("g|440", [
 {
 partId: 'spark-plugs', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
@@ -543,7 +543,7 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQS manual was read this run, so this spec is carried from the live 2022–2025 Mercedes-Benz EQS layer, where the EQS manuals prescribe a two-stage diagonal tightening in the order 1 to 5: first pass to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This car uses wheel BOLTS, not lug nuts. Never oil or grease the bolt threads, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap:</b> a spec-aggregator page claims EQ sedans take 125 Nm — that figure appears in NEITHER EQS book; the EQS books say 150 Nm, and 150 Nm is what is printed. Note the hub-cap / wheel-trim socket torque in the same chapter (25 Nm) is for the trim cap only, not the wheel bolts. The bolt\'s own Mercedes-Benz part number is not published in the owner\'s literature behind the live layer, so none is printed. Grey rows.'
 }
-], [3301,3311,5382,5443,24064]);
+], [3301,3311,5384,5445,24066]);
 RPF_REGISTER("g|624", [
 {
 partId: 'coolant-antifreeze', make: 'Kia', model: 'Optima', y0: 2019, y1: 2019,
@@ -619,7 +619,7 @@ rows: [
 ],
 companion: '2025 Subaru Ascent Owner Manual (model A3260BE-A), Specifications chapter, verifies the cooling system (SUBARU SUPER COOLANT, 11.7 US qt) but prints no cap pressure rating in the pages read, so none is claimed. Match the rating printed on the original cap and confirm by VIN. Number HELD. Grey rows.'
 }
-], [14374,14493]);
+], [14376,14495]);
 RPF_REGISTER("g|1562", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -651,7 +651,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): <b>Honda Genuine Motor Oil 0W-20 or API service SN-or-higher 0W-20</b>, change capacity <b>3.9 US qt (3.7 L), 4.2 US qt (4.0 L) including filter</b> — the same fill as the gas car, because the hybrid\'s engine is the same 1,993 cc block in Atkinson tune. Change the filter with the oil (Honda 15400-PLM-A02 — own entry). Service is Maintenance Minder driven (codes A/B). Grey rows.'
 }
-], [17783,17950,17951]);
+], [17785,17952,17953]);
 RPF_REGISTER("g|1775", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
@@ -683,7 +683,7 @@ rows: [
 ],
 companion: 'Live wiper-blades entry already covers front+rear together for 2026; this front-specific scope records the same verified facts: <b>Rainsense automatic front wipers and a heated wiper park / Windshield Wiper Deicer</b>, with the manual deferring type/length to the dealer — sizes HELD, measure the blades coming off. Job label <b>pair</b>. <b>Trap:</b> aggregator lengths for this new model are not printed as fact. Grey rows.'
 }
-], [22072,22233,22351]);
+], [22074,22235,22353]);
 RPF_REGISTER("g|2157", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
@@ -705,4 +705,4 @@ rows: [
 ],
 companion: 'The 6.6L Duramax DIESEL has no spark plugs - it uses glow plugs (see the 62G/63G/9G glow-plug entries by LB7/LLY/LBZ). GAS versions of this truck take spark plugs instead. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33958,33979]);
+], [33960,33981]);

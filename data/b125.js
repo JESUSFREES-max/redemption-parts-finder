@@ -70,7 +70,7 @@ rows: [
 ],
 companion: 'Verified — set of 4, iridium. Mazda\'s CX-5 owner manuals specify the genuine plug for SKYACTIV-G 2.5T outright: <b>PY8V-18-110</b> (2019 manual, Electrical System table, read directly; confirmed in the 2022 and 2024 books). <b>Traps:</b> the non-turbo plugs do NOT fit this engine — PE5R-18-110 / PE5S-18-110 (NA) and P5SP-18110 (later NA cylinder-deactivation cars) are different plugs. Mazda\'s scheduled maintenance gives the turbo plug a <b>40,000-mile</b> replacement interval — much shorter than the NA car\'s 75,000 miles — because the boosted engine works its plugs harder. Do not clean iridium plugs with a wire brush (the manual\'s own caution). <b>No NGK row:</b> no cross for PY8V-18-110 has been verified in NGK\'s own catalog — the NGK numbers sold against it are retailer claims, so OEM rows only, exactly as in this catalog\'s wider turbo entry. No verified specific listing in this entry — grey rows.'
 }
-], [250,2220,2815,3674,3695,3706,8332]);
+], [250,2220,2815,3674,3695,3706,8334]);
 RPF_REGISTER("g|163", [
 {
 partId: 'cabin-air-filter', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
@@ -354,7 +354,7 @@ rows: [
 ],
 companion: 'CARRIED from the verified 2022–2024 Santa Cruz entry — <b>labelled carried, not 2026-verified:</b> behind the glove box — Hyundai <b>97133-L1000</b> (also sold under 97133-L0000 / 97133-N9100 in Hyundai’s numbering; match any of those numbers on the old filter). The 2026 manual’s schedule (replace every 16,000 mi) is 2026-verified; the part number is carried. No verified specific listing yet — grey rows.'
 }
-], [543,546,586,591,864,869,874,1166,2194,2281,2290,2396,2411,2419,2427,8176,8608,16963,17006,17125,18373,18660,21032,21770]);
+], [543,546,586,591,864,869,874,1166,2194,2281,2290,2396,2411,2419,2427,8178,8610,16965,17008,17127,18375,18662,21034,21772]);
 RPF_REGISTER("g|197", [
 {
 partId: 'spark-plugs', make: 'GMC', model: 'Terrain', engine: '2.0L Turbo', y0: 2018, y1: 2020,
@@ -423,7 +423,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> ACDelco <b>A3258C</b> (GM 84848112), carried from this catalog\'s live 2023-2025 Colorado entry — where it was verified from the genuine 2023 and 2024 Colorado manual parts tables — and labelled carried for 2026. The basis is stated, not hidden: the 2026 truck is a <b>carryover year on the same L3B engine</b> (every 2026 capacity and fluid figure read in the genuine 2026 manual this run matches the earlier books), and the 2026 manual keeps the same <b>Engine Air Filter Life System</b> — but <b>no 2026-dated source read this run names the element</b>, which is exactly why the live entry stopped at 2025. <b>Match the element coming out of YOUR truck and confirm by VIN</b> before ordering. <b>Trap:</b> A3195C was the old truck\'s filter — it does not carry over. Grey rows.'
 }
-], [835,839,19051]);
+], [835,839,19053]);
 RPF_REGISTER("g|246", [
 {
 partId: 'cabin-air-filter', make: 'Nissan', model: 'Kicks', y0: 2021, y1: 2024,
@@ -487,7 +487,7 @@ rows: [
 ],
 companion: 'The M276 V6 cars take <b>A2761800009</b> — the same element already verified in this catalog for the S 450 (M276) and GLC 43 (M276), and crossed by MANN as HU 7025 z (OE A2761800009 / A2761840025) for E-Class applications. <b>Trap:</b> the 2.0L cars take A2701800109 and the 2021+ M256 six takes A2561840000 — three different filters across one model badge; order by engine, not by "E-Class". No verified specific listing yet — grey rows.'
 }
-], [1275,1480,5366]);
+], [1275,1480,5368]);
 RPF_REGISTER("g|318", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'Prius', submodel: 'Prius v', motor: 'Hybrid', y0: 2012, y1: 2017,
@@ -568,7 +568,7 @@ rows: [
 ],
 companion: 'TWO different panel elements, one per bank — <b>A1770940000 (left)</b> and <b>A1770940100 (right)</b>; order both. Verified FOR THE GLS 580: MAHLE catalog data ties its <b>LX 4942</b> (left) to OE 1770940000 and its <b>LX 4943</b> (right) to OE 1770940100, with the GLS 580 among the fitments, and a replacement-element maker sells its 167-platform set explicitly as \'OEM: A1770940000 & A1770940100\'. This is the same pair the GLS 63 takes. <b>Traps:</b> the GLS 450\'s single A2640940100 element (M256) does NOT fit the V8, and A2780940004 is the older M278/M157 element. No verified specific listing yet — grey rows.'
 }
-], [3099,5728]);
+], [3099,5730]);
 RPF_REGISTER("g|715", [
 {
 "partId": "lug-nuts",
@@ -608,7 +608,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2025 Hybrid manual\'s tire tables (§8-1, p.577) print <b>wheel nut torque 103 ft·lbf (140 N·m, 14.3 kgf·m)</b> for the MAX\'s wheels, the same figure as the rest of the Grand Highlander range. Torque in a star pattern and re-check after a tire change. <b>Trap:</b> lighter Toyota hybrids (Corolla Cross class) take only 76 ft·lbf — do not carry torque figures between cars. No verified specific listing yet — grey rows.'
 }
-], [4536,6518]);
+], [4538,6520]);
 RPF_REGISTER("g|964", [
 {
 partId: 'hybrid-battery-pack', make: 'Honda', model: 'Prologue', motor: 'Electric', y0: 2025, y1: 2025,
@@ -630,7 +630,7 @@ rows: [
 ],
 companion: '2025 manual pp.276-277: best storage is left plugged in (12V maintained daily); long-term <b>keep HV state of charge at 30%, attach an AGM/VRLA compatible tender to the 12-volt battery, keep the remote key more than 3 m (10 ft) away, and do not disconnect the 12-volt battery during storage</b>. BATTERY TOO COLD, PLUG IN TO WARM needs a level 2 charger (p.275 area). Pack kWh/chemistry/numbers HELD, not taken from press specs. Grey rows.'
 }
-], [10894,10912]);
+], [10896,10914]);
 RPF_REGISTER("g|1261", [
 {
 partId: 'complete-transmission', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
@@ -652,7 +652,7 @@ rows: [
 ],
 companion: 'Specifications: <b>Honda HCF-2, change 3.7 US qt (3.5 L) / 4.1 US qt (3.9 L) by drivetrain footnote</b> (live fluid entry); Info Center ratio <b>2.645-0.405, reverse 2.645-1.800, final drive 5.64</b>, idle-stop. Hybrid two-motor unit (HEVF-Type 1, 4.438) is a different transmission entirely. Code, torque converter and AWD transfer integration HELD; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [13504,13529]);
+], [13506,13531]);
 RPF_REGISTER("g|1488", [
 {
 partId: 'drive-belt', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
@@ -673,7 +673,7 @@ rows: [
 ],
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> no Land Rover primary source read this run pins a drive (serpentine) belt number to either Velar engine, and the P400 six carries extra mild-hybrid drive hardware the four does not — the two engines do not automatically share a belt. Order by engine and VIN, and photograph the belt routing before removal. Grey rows are placeholders only.'
 }
-], [15689,16509]);
+], [15691,16511]);
 RPF_REGISTER("g|1615", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
@@ -695,7 +695,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel chassis table</b> (p.353): for the <b>8-Speed Automatic TorqueFlite, use only Mopar ATF 818, or equivalent</b>. This is a DIFFERENT fluid from the gas truck\'s ZF 8 & 9 Speed ATF — the two 2026 transmissions do not share a fluid, and swapping them is exactly the error this split exists to prevent. Capacity, pan and filter numbers HELD. Grey rows.'
 }
-], [19532,19574]);
+], [19534,19576]);
 RPF_REGISTER("g|1634", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
@@ -727,7 +727,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (p.373) specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and its Capacities table (p.377) prints the <b>engine cooling system at 14.6 L / 15.4 qt</b>. Drain and fill at 150,000 mi or six years per the manual\'s schedule. <b>Trap:</b> the Duramax system is 29.0 qt plus a separate 2.0 qt low-temperature circuit (own entries) — never size a diesel fill from this figure, and never mix green conventional coolant into DEX-COOL. Grey rows.'
 }
-], [19615,19783,19820]);
+], [19617,19785,19822]);
 RPF_REGISTER("g|1726", [
 {
 partId: 'fuel-injector', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
@@ -749,7 +749,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no injector number for the 2026 Expedition was verified in a primary source this run. Verified context only: 2026 specification data read this run lists this engine\'s fuel system as <b>port/direct injection</b> — two injector families on one engine — and the V6 job quantity is a <b>set of 6</b> per family where injectors are replaced as a set. Plan injector seals with the job, all by VIN. Grey rows are placeholders only.'
 }
-], [20877,20916]);
+], [20879,20918]);
 RPF_REGISTER("g|1811", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
@@ -771,7 +771,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [22647,22890]);
+], [22649,22892]);
 RPF_REGISTER("g|2024", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -893,4 +893,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26694,29245,29436,29795,30220,30441,30835,31921,36017,36332,36616,36890]);
+], [26696,29247,29438,29797,30222,30443,30837,31923,36019,36334,36618,36892]);

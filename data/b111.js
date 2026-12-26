@@ -191,7 +191,7 @@ rows: [
 ],
 companion: 'Verified for 2026: Ford\'s own Customer Satisfaction / Safety Recall <b>26S35</b> bulletin (read first-hand this run via NHTSA) covers <b>certain 2025-2026 model year Ranger equipped with the 2.3L engine</b> and its parts list names <b>FL-2127 Motorcraft oil filter</b> (with XO-5W30-Q1SP oil) for the Ranger remedy — a Ford primary source spanning 2026 by name. <b>Split warning, unchanged:</b> the 2024 2.3L took the spin-on FL-910-S; the 2025+ dual-injection 2.3L changed thread and takes the FL-2127 — the two are not interchangeable. Grey rows.'
 }
-], [416,1691,5174,5928,6215,6464,13161,14409,14718,14896,15107,16453,17272,18255,18416,18747,19449,20408]);
+], [416,1691,5176,5930,6217,6466,13163,14411,14720,14898,15109,16455,17274,18257,18418,18749,19451,20410]);
 RPF_REGISTER("g|282", [
 // Batch 143 (BMW 7 Series 740i (G11/G12) 2020-2022 x4 + Mercedes-Benz GLS 450 (X167) 2020-2023 x3 — NEW picker models '7 Series' (BMW) and 'GLS' (Mercedes-Benz); research in batch143-research-7series.md / batch143-research-gls.md: 7 Series oil 11427826799 + MANN HU 6022 z (one verified live Amazon row B07FBVHG3Z reused from the GR Supra entry) / MAHLE OX 1146 D / WIX WL7575 from TecDoc data naming G11 740i B58B30C 2019-2022; 7 Series air 13718577170 + MANN C 28 037 / WIX WA9916 — the TALLER sedan element, TecDoc C 28 037 list names the LCI 740i verbatim, C 28 038 G11 list stops at 2019 pre-LCI, MAHLE cross HELD on conflicting LX 4635/LX 4636 lists, 13718577171 X5/X6 trap disclosed; 7 Series cabin 64115A1BDB6 + MANN CUK 23 014-2 from MANN FreciousPlus overview naming 7 (G11/G12) + febi 49649 naming 7 (G11/G12); 7 Series plugs NGK SILZKGR8C8S 95248 from NGK Catalogue 2024 naming 7 Series 740/745 B58B30C/B58B30M1 from 01/19, gap 0.8 mm, BMW OE plug number HELD by name (12122455258 lead names G05/G06/G07/G20/G30 but not G11/G12); GLS oil A2561840000 + MANN HU 6028 z / MAHLE OX 1301D from AutohausAZ GLS450-by-name catalog + TecDoc cross chain naming GLS; GLS air A2640940100 + MANN C 36 016 / MAHLE LX 4872 / WIX WA11088 from Pipercross PP2078 fitment naming GLS (X167) 450 M256.930 + the OE cross chain (one WA9926 conflict in a TecDoc description disclosed in research, WA11088 kept on Tectonic interchange + Batch 140); GLS cabin A1678350400 + MANN CUK 26 023 / FP 26 023 from MANN configurator data naming GLS (X167); GLS spark plugs HELD ENTIRELY — no primary source names GLS 450 / M256.930 for any NGK plug (SILZKFR8F7S covers only V8 X167 variants in NGK's own list), Mercedes OE plug A-number also held; all other rows grey nolisting, ZERO new search links) built 2026-12-05.
 {
@@ -260,7 +260,7 @@ rows: [
 ],
 companion: 'One coil per cylinder, x6 — Mopar <b>68223569AD</b> is the coil for the UPDATED Pentastar (2016-on design) that this truck runs; listings for the number name the Ram 1500 3.6L V6 by name, and the AD supersedes 68223569AB/AC. <b>Traps:</b> the early-Pentastar coil (5149168AJ family) is a different design and does not fit this engine, and this number is a V6 coil — it is NOT the 5.7L Hemi coil despite \"Ram 1500\" bundle listings that mix the two. Driver-side coils sit under the upper intake manifold, so manifold gaskets belong on the same ticket. No verified specific listing yet — grey rows.'
 }
-], [2077,5705]);
+], [2077,5707]);
 RPF_REGISTER("g|392", [
 {
 partId: 'front-brake-pads', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2022, y1: 2026,
@@ -339,7 +339,7 @@ rows: [
 ],
 companion: '<b>Held honestly, with the trap named:</b> retailer fitment data shows the rear pads <b>split at 12/10–12/11/2017</b> on the earliest 2018 cars (two different Brembo rear sets, through vs from that date), and no maker primary catalog application was verified this pass — so no number is printed for any year. The Atlas also has an <b>electronic parking brake</b>: the EPB must be put into service mode before rear pad work. <b>Match the old pads and confirm by VIN and build date.</b> Grey rows are placeholders only.'
 }
-], [5378,5439,5461]);
+], [5380,5441,5463]);
 RPF_REGISTER("g|937", [
 {
 partId: 'power-steering-fluid', make: 'Lincoln', model: 'Aviator', y0: 2020, y1: 2024,
@@ -371,7 +371,7 @@ rows: [
 ],
 companion: 'Spec entry — the honest answer to a steering-fluid lookup on this car, carried from this catalog live 2020–2024 Aviator entry (manuals there: <b>electric power steering, no fluid reservoir to check or fill, no maintenance</b>) and consistent with the refreshed car, which changes screens and styling, not the steering system. Steering assist loss is an electrical and module diagnosis — battery and charging first — never a fluid top-off sale. Grey rows are placeholders only.'
 }
-], [10017,10110,16264]);
+], [10019,10112,16266]);
 RPF_REGISTER("g|1042", [
 {
 partId: 'transfer-case-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
@@ -393,7 +393,7 @@ rows: [
 ],
 companion: 'Manual Transfer Case section, variant All: <b>1.9 qt (1.8 L) MERCON LV WSS-M2C938-A, XT-10-QLVC</b>. Trap: automatic transmission takes ULV, transfer case takes LV. 4WD only; case model/plugs HELD. Grey rows.'
 }
-], [11711,11759]);
+], [11713,11761]);
 RPF_REGISTER("g|1480", [
 {
 partId: 'power-steering-fluid', make: 'Volvo', model: 'XC60', y0: 2025, y1: 2025,
@@ -515,7 +515,7 @@ rows: [
 ],
 companion: 'Verified for 2024 — the honest answer to a steering-fluid lookup on this car, following this catalog\'s treatment of electric-steering cars and the live 2026 X7 layer: the G07 X7 steers <b>electrically</b>, so there is <b>no hydraulic steering fluid to check, top up or buy, no hydraulic pump and no reservoir</b>. Consistent with that, the <b>2024 book\'s operating-fluids record (fuel p.371-372, engine oil p.375, coolant LC-18 — read first-hand by Batch 1258)</b> names no steering fluid for this car, and no 2024 primary source read this run lists one. Heavy steering or a steering warning is an <b>electrical diagnosis, not a fluid top-up</b>. Grey rows are placeholders only — this entry exists so the answer is on the record.'
 }
-], [15568,15911,15982,16057,16175,21626,22672,22700,22751,22844,22923,25127]);
+], [15570,15913,15984,16059,16177,21628,22674,22702,22753,22846,22925,25129]);
 RPF_REGISTER("g|1717", [
 {
 partId: 'idler-pulley', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
@@ -547,7 +547,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no idler pulley part number, and no pulley position count, for the L84/L87 was verified from a primary GM source naming the 2025 Yukon in this run, so neither is printed. Confirm by VIN and match the pulley removed. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, p.412), read first-hand this run, prints the <b>Engine Drive Belt Routing as one diagram headed \'5.3L and 6.2L Engines\'</b> — the routing the idler(s) sit in is a combined-V8 fact in the 2025 book itself (the belt itself is the live drive-belt entry, which records that one shared diagram does not prove one shared belt number — the same discipline applies to the pulleys in that routing). <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same pulley number on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
-], [20750,20840,25646]);
+], [20752,20842,25648]);
 RPF_REGISTER("g|1752", [
 {
 partId: 'radiator-cap', make: 'Nissan', model: 'Murano', y0: 2026, y1: 2026,
@@ -579,7 +579,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> the 2026 book verifies the coolant (OAT to MS.90032, p.310) but prints no cap number or pressure rating, so both stay HELD rather than borrowed from an older Pacifica book or another Pentastar vehicle. Never open a cap hot. Grey rows are placeholders only.'
 }
-], [21882,22017,22195]);
+], [21884,22019,22197]);
 RPF_REGISTER("g|1830", [
 {
 partId: 'key-fob', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
@@ -611,7 +611,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 remote key or transmitter number, so none is printed. A replacement remote is a programming / provisioning job, not just a part sale — confirm by VIN and budget the procedure. (The fob BATTERY is its own entry in this batch, held for 2026 with the 2025 CR2032 figure pointed at, not stretched.) Grey rows are placeholders only.'
 }
-], [22839,22866,22922]);
+], [22841,22868,22924]);
 RPF_REGISTER("g|2130", [
 {
 partId: 'water-pump-union', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
@@ -633,4 +633,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> the GMT800 pumps (GAS and Duramax DIESEL) are belt-driven front-cover pumps with no separate pump union pipe of the cartridge-pump form - there is no union pipe to buy for this truck. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33175,34637]);
+], [33177,34639]);

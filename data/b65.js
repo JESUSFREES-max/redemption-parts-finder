@@ -70,7 +70,7 @@ rows: [
 ],
 companion: 'Activated-charcoal element — <b>MANN CUK 31 003</b> (FreciousPlus version <b>FP 31 003</b>), the SAME element as the 2019–2024 A8 entry in this catalog: MANN-FILTER\'s own FreciousPlus model overview lists <b>A8 (4N) 09/17-</b> against CUK 31 003 / FP 31 003 with no end date, so the facelift 2025 car takes the same insert. The plain CU 31 003 row is NOT published for the A8 (the maker\'s overview names only the CUK/FP versions for the 4N), and the Audi-box number for this insert remains unpinned from a primary source — confirm by VIN. No verified specific listing yet — grey rows.'
 }
-], [1395,1555,1594,5847]);
+], [1395,1555,1594,5849]);
 RPF_REGISTER("g|314", [
 {
 partId: 'fuel-filter', make: 'Cadillac', model: 'Escalade', motor: 'Diesel', y0: 2021, y1: 2024,
@@ -135,7 +135,7 @@ rows: [
 ],
 companion: 'Fuel filter — ACDelco <b>TP1015 (GM 23304096)</b>, <b>carried</b> from the verified 2021-2025 Duramax record in this catalog. <b>Flagged open, as in the Yukon entries:</b> this catalog notes the TP1015 application against the updated LZ0 diesel as an open flag — the number is carried, not settled for the LZ0, so confirm by VIN before ordering. Diesel trucks only; the gasoline V8s have no service fuel filter entry here. Grey rows are placeholders only.'
 }
-], [1795,5890,6117,19142,19243,21270]);
+], [1795,5892,6119,19144,19245,21272]);
 RPF_REGISTER("g|1423", [
 {
 partId: 'cabin-air-filter', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -167,7 +167,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> <b>80292-SDA-407</b> (service part; factory element 80292-TZ5-A41), carried from this catalog\'s live 2017-2025 / 2025 Ridgeline entries, where the Honda dealer-catalog supersession was verified for the Ridgeline by name — the 2026 book read this run confirms the dust and pollen filter is still a Maintenance Minder sub item 2 service (15,000 mi in heavy-soot urban use) but prints no element number, so the number is labelled carried for 2026, confirm by VIN. Grey rows.'
 }
-], [15144,15178,18548]);
+], [15146,15180,18550]);
 RPF_REGISTER("g|1702", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Trailblazer', engine: '1.3L Turbo', y0: 2026, y1: 2026,
@@ -189,7 +189,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: Buick Pressroom\'s 2026 specifications rate the <b>ECOTEC 1.3L Turbo I-3 at 155 hp @ 5600 rpm and 174 lb-ft @ 1600 rpm</b> (79 x 91 mm), and the genuine <b>2026 manual (p.297)</b> names it <b>1.3L L3 Gas Engine (L3T), VIN code L</b>, plug gap <b>0.65-0.75 mm</b>. Pressroom\'s transmission table fixes the pairings: <b>CVT on FWD cars (1.2L and 1.3L), 9-speed automatic on 1.3L AWD only</b> — so engine alone never picks a transmission fluid, and AWD means the 1.3L/9-speed car. Same RPO code as earlier years does NOT prove part interchange — <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [20529,20613]);
+], [20531,20615]);
 RPF_REGISTER("g|1893", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
@@ -211,4 +211,4 @@ rows: [
 ],
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — engine airbox element, Audi <b>4M0133843D</b> (the <b>D/E/G suffix family; exact suffix by VIN</b>), verified FOR THE RS Q8 BY NAME there — MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DHUB</b>, this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (the plain Q8 car) and does NOT fit the V8. Grey rows.'
 }
-], [24147,24177]);
+], [24149,24179]);

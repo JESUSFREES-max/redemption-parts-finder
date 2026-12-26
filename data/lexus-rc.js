@@ -382,4 +382,4 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> as at the front, the 2025 books print no rear pad number — the verified figures are the limits: <b>brake pad wear limit and parking brake lining wear limit both 0.04 in (1.0 mm)</b>. Rear fitment splits by variant and drivetrain just as the front does, and no maker line naming the 2025 RC was verified this run. Identify the caliper and disc on the actual car and confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [15994,15995,15996,15997,15998,15999,16000,16001,16002,16003,16004,16005,16006,16007,16008,16009,16010,16011,16012,16013,16014,16015,16016,16017,16018,16019,16020,16021,16022,16023,16024,16025,16026,16027,16028,16029,16030,16031]);
+], [15996,15997,15998,15999,16000,16001,16002,16003,16004,16005,16006,16007,16008,16009,16010,16011,16012,16013,16014,16015,16016,16017,16018,16019,16020,16021,16022,16023,16024,16025,16026,16027,16028,16029,16030,16031,16032,16033]);

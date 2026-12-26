@@ -479,4 +479,4 @@ rows: [
 ],
 companion: 'Ford General Service Bulletin 19-7001 TPMS Identification, covering 2014-2019 Fiesta: North American sensors transmit at <b>315 MHz</b> (433 MHz is trailer/other-market trap), identification chart shows Fiesta <b>type 3 for 2014-2017 and type 4 for 2018-2019</b>. Exact service part number was not readable in the bulletin reproduction, so none is guessed — verify by VIN/catalog and sensor housing markings. 2019 ST supplement reset: drive over 20 mph two minutes, hazard switch three times in 10 seconds, train LF-RF-RR-LR by pressure drop. Grey rows are placeholders only.'
 }
-], [746,747,748,749,750,4708,4709,4710,4711,4712,4713,4714,4715,4716,4717,4718,4719,4720,4721,4722,4723,4724,4725,4726,4727,9936,9937,9938,9939,9940,9941,9942,9943,9944,9945,9946,9947,9948,9949,9950,9951,9952,9953,9954,9955,9956,9957]);
+], [746,747,748,749,750,4710,4711,4712,4713,4714,4715,4716,4717,4718,4719,4720,4721,4722,4723,4724,4725,4726,4727,4728,4729,9938,9939,9940,9941,9942,9943,9944,9945,9946,9947,9948,9949,9950,9951,9952,9953,9954,9955,9956,9957,9958,9959]);

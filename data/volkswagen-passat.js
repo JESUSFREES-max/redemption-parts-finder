@@ -321,4 +321,4 @@ rows: [
 ],
 companion: 'Partial-spec entry — the TDI is the DSG car: Volkswagen\'s US maintenance schedules (MY2018 and MY2019 books, which carry the standing DSG line) specify <b>6-speed DSG transmission: change fluid and filter every 40,000 miles</b> — twice as often as the conventional automatic in the gasoline cars, and skipping it is the classic TDI Passat mistake. <b>Traps:</b> DSG fluid is not ATF and the two services are not interchangeable; and the TDI left the US line after 2015, so no 2016-on Passat takes this entry. <b>What is held:</b> the schedules print no fluid part number, so the DSG fluid G-number sold in retail service kits is not printed here as verified — confirm by VIN before a service. No verified specific listing yet — grey rows.'
 }
-], [717,718,719,720,721,722,4786,4787,4788,4789,4790,4791,4792,4793,4794,4795,4796,4797,4798,4799,4800,4801,4802,4803,4804,4805]);
+], [717,718,719,720,721,722,4788,4789,4790,4791,4792,4793,4794,4795,4796,4797,4798,4799,4800,4801,4802,4803,4804,4805,4806,4807]);

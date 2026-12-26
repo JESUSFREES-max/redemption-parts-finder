@@ -29,7 +29,7 @@ rows: [
 ],
 companion: 'Set of 4, iridium — <b>GM 12627160 / ACDelco 41-115</b>, identical in the 2014 and 2019 manual tables, with the 2014 engine-spec table giving the 2.5L gap at <b>0.037–0.043 in</b> (preset — re-gapping is not recommended and can damage the plug, per the manuals). <b>Trap:</b> 41-109 is the 3.6L V6 plug (existing entry) — the two engines do not share plugs. No verified specific listing yet — grey rows.'
 }
-], [298,300,4747]);
+], [298,300,4749]);
 RPF_REGISTER("g|365", [
 {
 partId: 'rear-brake-pads', make: 'Volvo', model: 'V60', y0: 2019, y1: 2024,
@@ -103,7 +103,7 @@ rows: [
 ],
 companion: 'The SAME spec as the V6 car, verified in the 2025 QX60 Owner\'s Manual fluids table (read directly): <b>Genuine NISSAN Super Heavy Duty Brake Fluid or equivalent DOT 3</b> — bottle <b>999MP-A4100P</b> per Nissan bulletins, as carried on the 2022–2024 entry in this catalog. Never DOT 5 silicone. No verified specific listing yet — grey rows.'
 }
-], [2176,2697,2708,5955]);
+], [2176,2697,2708,5957]);
 RPF_REGISTER("g|501", [
 // Batch 282: Cadillac Lyriq + GMC Hummer EV Pickup (18) — built 2026-12-08.
 {
@@ -202,7 +202,7 @@ rows: [
 ],
 companion: 'Held-number entry — the G20\'s B46/B48 and B58 coolant pumps are <b>mechanical pumps paired with the Heat Management Module</b> (not the electric pump of the older N-series cars — secondary sources conflict even on that basic point, which is itself a warning). No G20-specific pump number was verified from a BMW ETK/RealOEM page this pass, so <b>none is printed: confirm by VIN before ordering</b>, and budget the heat management module inspection at the same time — the two live together and fail in the same mileage window. Grey rows are placeholders only.'
 }
-], [5248,5271]);
+], [5250,5273]);
 RPF_REGISTER("g|782", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Suburban', engine: '6.2L V8', y0: 2021, y1: 2024,
@@ -296,7 +296,7 @@ rows: [
 ],
 companion: 'Plug entry — <b>number carried, service verified for 2026</b>: <b>ACDelco 41-114 / GM 12622441</b>, carried from this catalog\'s live GMC Sierra 3500HD spark-plug entry verified at 2020-2024 scope; basis stated plainly — it is labelled carried, NOT 2026-verified, because <b>the genuine 2026 manual prints no Maintenance Replacement Parts table and no plug number</b>. What IS verified for 2026 in that book: the <b>gap 0.95-1.10 mm (0.037-0.043 in), preset, re-gapping not recommended</b> (Engine Specifications, p.378), and the schedule line at <b>every 156 000 km (97,500 mi)</b>. Price any hunt as a <b>set of 8</b>; counterfeit risk on iridium plugs is judged on seller evidence, never price alone. The Duramax has no spark plugs. Grey rows.'
 }
-], [5493,5893,16275,19238,19239,19404,19638,19806,19817]);
+], [5495,5895,16277,19240,19241,19406,19640,19808,19819]);
 RPF_REGISTER("g|1033", [
 {
 partId: 'rear-differential-fluid', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
@@ -318,7 +318,7 @@ rows: [
 ],
 companion: 'Manual p.2-16: rear differential <b>1.27 ± 0.05 US qt (1.2 ± 0.05 L)</b>, same <b>GL-5 75W/85 SK HK SYN 75W-85 FM plus or equivalent</b> as the front — nearly double the front volume, so price the job quantity. <b>Trap:</b> the electronic limited-slip differential has its own 410 mL SHELL TF0870 C line (separate entry); this gear oil is not a substitute for it. P.9-14 severe every <b>72,000 miles</b>; submerged means replace (p.2-17). Which cars carry e-LSD and hardware HELD. Grey rows.'
 }
-], [11688,11806]);
+], [11690,11808]);
 RPF_REGISTER("g|1226", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'Bronco Sport', y0: 2025, y1: 2025,
@@ -370,7 +370,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> the two-box structure — <b>under-hood fuse box and body control module fuse box</b>, with printed charts — is carried from this catalog\'s live 2025 Bronco Sport entry (2025 manual pp.293-300) and labelled carried for 2026; the 2026 chart pages were not read first-hand this run. Always replace a fuse with one of the <b>specified amperage rating</b> for its position, read from the book chart and box label — never sold as a generic assortment — and disconnect the battery before servicing high-current fuses. Auxiliary-switch ratings, if equipped, are by the book chart for YOUR car. Grey rows.'
 }
-], [13184,13350,17307,17362,18442]);
+], [13186,13352,17309,17364,18444]);
 RPF_REGISTER("g|1608", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
@@ -392,7 +392,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Fuel Requirements (pp.345-346 and the 6.4L line on p.349) state this engine is designed for <b>high-quality unleaded regular gasoline, 87 octane (R+M)/2</b>, that <b>premium provides no benefit</b> in this engine, and <b>do NOT use E-85, methanol blends, or over 15% ethanol</b>. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [19524,19566]);
+], [19526,19568]);
 RPF_REGISTER("g|1629", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -414,7 +414,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement\'s own pages</b> (pp.46-48): <b>API CJ-4 or CK-4 oils are required, SAE 15W-40</b>; below -18 degrees C (0 degrees F) use <b>SAE 5W-40</b> for cold starting. The wrong oil can damage the DPF. Capacities (p.64): <b>9.5 L / 10.0 qt with filter</b>. Oil Life System rules match the gas book (within 600 miles, at least once a year; PTO/extended idle counts one hour as 33 miles — PTO matters on this chassis-cab truck). <b>Never dexos1</b> — that is the gas engine\'s oil. Grey rows.'
 }
-], [19607,19775]);
+], [19609,19777]);
 RPF_REGISTER("g|1794", [
 {
 partId: 'radiator', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
@@ -436,7 +436,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run pins a radiator part number to the 2026 GTI. No number is printed rather than guessed; confirm by VIN, and note the charge-air and auxiliary cooling hardware on this turbo car are separate parts again from the main radiator. Grey rows are placeholders only.'
 }
-], [22394,22675]);
+], [22396,22677]);
 RPF_REGISTER("g|1837", [
 {
 partId: 'spare-tire', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
@@ -458,7 +458,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run states whether the 2026 US car carries a spare, a mobility kit, or neither, and no size is printed, so none is asserted. CARRIED CONTEXT (labelled, not 2026 verification): the live 2020 A3 layer records a compact spare on some 8V cars and a mobility kit on others — check what the actual 2026 car carries under the floor before ordering anything. Grey rows are placeholders only.'
 }
-], [22863,23200]);
+], [22865,23202]);
 RPF_REGISTER("g|1930", [
 {
 partId: 'lower-radiator-hose', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -480,7 +480,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no lower radiator hose part number, diameter or routing naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer lists <b>hoses under Systems, Fluids and Visible Leak Inspection</b> at Multi-Point Inspection and specifies the coolant they carry as <b>50/50 DEX-COOL meeting GMW3420</b>, with the diesel also running a separate low-temperature circuit, and the live 2025 layer\'s coolant entry records <b>DEX-COOL only, 50/50, gas cooling system 15.4 qt</b> for 2025 — both carried as context only, never as a 2025 hose source. The lower hose differs gas L8T vs Duramax L5P; confirm by engine and VIN, and match the hose removed. Grey rows are placeholders only.'
 }
-], [25796,25814]);
+], [25798,25816]);
 RPF_REGISTER("g|1932", [
 {
 partId: 'radiator-cap', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
@@ -502,7 +502,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no surge tank pressure cap part number or pressure rating naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed — a rating is never guessed from a generic cap chart. <b>Carried, labelled:</b> the live 2026 layer records, from the 2026 owner\'s manual, that this truck uses a <b>coolant surge tank pressure cap, not an old-style radiator-neck cap</b> — never turn it hot, turn slowly about one full turn, wait out a hiss, and refit it tightly or coolant loss and engine damage may occur — and that the book prints no cap rating or number; the live 2025 layer\'s coolant entry records the system the cap seals as <b>DEX-COOL 50/50 only, gas cooling system 15.4 qt</b>, with diesel cooling held to the Duramax supplement there. Both carried as context only, never as a 2025 cap source. Confirm by VIN; a Duramax truck also has a separate low-temperature circuit to identify before ordering. Grey rows are placeholders only.'
 }
-], [25801,25819]);
+], [25803,25821]);
 RPF_REGISTER("g|1968", [
 {
 partId: 'dipstick-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -534,7 +534,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on both engines in this range; no O-ring number was verified in this build, so none is printed - a tube-base oil weep is proven to the O-ring joint before the tube itself is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26108,29855,31102]);
+], [26110,29857,31104]);
 RPF_REGISTER("g|1986", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -578,7 +578,7 @@ url: 'https://www.ebay.com/itm/156660127140?mkcid=1&mkrid=711-53200-19255-0&site
 sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00</b> (Honda DreamShop), washer 94109-14000. Torque 29 ft-lb (39 Nm) — secondary service-data value; Honda does not print it in the catalog. The Votex DP001 Amazon interchange list names this OE number directly; Gold Plug MP-02 is the maker-listed magnetic plug for this Honda plug (its OEM equivalents include the superseded 90009-PY3-000). Do not confuse Gold Plug AP-04 — that is M12x1.75 for GM cars.',
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
-], [26382,27197,31660]);
+], [26384,27199,31662]);
 RPF_REGISTER("g|2076", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -641,4 +641,4 @@ rows: [
 ],
 companion: '<b>Verified negative:</b> there is no hybrid battery fan on this range, so there is no fan filter to buy. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33706,34244,34431,34731]);
+], [31119,31397,33708,34246,34433,34733]);

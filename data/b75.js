@@ -179,15 +179,16 @@ url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 companion: 'Spin-on filter. The QX60 3.5L VQ35DD takes Nissan <b>15208-65F0E</b> — WIX application data names its 51358 for the 2022–2023 QX60 by name, and this catalog verified the same filter for the identical engine in the 2022–2025 Pathfinder. <b>Do NOT substitute 15208-65F1A/65F1B</b> — Nissan bulletin NPSB/24-808 says those are NOT interchangeable with 65F0E (different bypass relief), and the 65F1E filter belongs to the 2.0L VC-Turbo cars. No verified specific listing yet — grey rows.'
 },
 {
-partId: 'oil-filter', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Oil Filter — Infiniti Q50 V6 Cars (15208-65F0E — NOT the 2.0t)',
+partId: 'oil-filter', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2018,
+title: 'Oil Filter — Infiniti Q50 3.7L / 3.5L Hybrid V6 Cars (15208-65F0E — NOT the 3.0t, NOT the 2.0t)',
 oemBrand: 'Nissan (OEM)', oemPart: '15208-65F0E',
+splitWarning: '<b>ENGINE SPLIT — READ BEFORE YOU ORDER.</b> This is the <b>3.7L / 3.5L Hybrid</b> filter, <b>15208-65F0E</b> (bypass opens at 98 kPa — the spec for these engines). <b>3.0t VR30DDTT cars (2016 and later) take a different filter, 15208-65F1E</b> (250 kPa bypass) — Nissan bulletin NPSB/24-808 says 65F0E is not a valid replacement for the VR30 and may cause premature engine wear. The two filters thread on the same; check your engine on the underhood emissions label or by VIN <b>BEFORE</b> you order.',
 rows: [
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: 'See today\'s price', where: 'Amazon',
 url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 { brand: 'Nissan (OEM)', part: '15208-65F0E', price: '—', where: 'eBay', nolisting: true }
 ],
-companion: 'Spin-on filter — Nissan <b>15208-65F0E</b> for the 3.7L, 3.5L Hybrid and 3.0t VR30 cars, confirmed for the Q50 by name in Purolator and ECOGARD maker catalog fitments. <b>Flagged:</b> both confirmations are filter-maker catalogs, not a Nissan EPC page — an EPC confirmation is still wanted. <b>Trap:</b> the 2.0t takes a different, Mercedes-sourced filter — HELD, do not apply 65F0E to it. No verified specific listing yet — grey rows.'
+companion: 'Spin-on filter — Nissan <b>15208-65F0E</b> for the 3.7L and 3.5L Hybrid cars, confirmed for the Q50 by name in Purolator and ECOGARD maker catalog fitments. <b>3.0t VR30 cars are no longer covered by this entry</b> — they take 15208-65F1E (see the split warning above; settled 2026-12-26 on Nissan bulletin NPSB/24-808). <b>Trap:</b> the 2.0t takes a different, Mercedes-sourced filter — HELD, do not apply 65F0E to it.'
 },
 // Batch 419: Infiniti Q60 depth — built 2026-12-09.
 {
@@ -257,7 +258,7 @@ url: 'https://www.amazon.com/dp/B00HKSM1A2?tag=redemptionm06-20' },
 ],
 companion: '<b>Carried, stated plainly:</b> Nissan <b>15208-65F0E</b>, carried from this catalog\'s live 2020-2025 Sentra entry (maker cross WIX 51358 there) and labelled carried for 2026. The carry is defensible and narrow: the engine is the <b>same MR20DD</b>, and its <b>0W-20 oil and 4.1 L capacity are verified for 2026</b> in the sources read this run (own entry) — but no 2026 filter chart was read, so confirm by VIN before ordering. <b>Trap from the live entry:</b> 15208-9E01A is cross-listed as an alternate; 65F0E is the published B18 number. Changed with the oil. Grey rows.'
 }
-], [53,166,227,267,597,709,849,884,1167,1170,2361,2691,4206,5747,8686,8768,18343,18795,18880]);
+], [53,166,227,267,597,709,849,884,1167,1170,2361,2691,4207,5749,8688,8770,18345,18797,18882]);
 RPF_REGISTER("g|79", [
 {
 partId: 'cabin-air-filter', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
@@ -354,7 +355,7 @@ rows: [
 ],
 companion: '<b>Carried, stated plainly:</b> cabin filter <b>72880FL00A</b> (superseding 72880FL000 in the live entry\'s wording), carried from this catalog\'s live Ascent entries — labelled carried for 2026, confirm by VIN. Behind the glove box; note the airflow arrow on the old filter before fitting the new one. <b>Warnings carried from the live entry:</b> 72880FG000 is an older, half-inch-off size that does not fit, and 72880FN00A is the 2024+ Crosstrek/Impreza filter — not the Ascent\'s. Grey rows.'
 }
-], [190,436,444,565,653,8598,8720,18174]);
+], [190,436,444,565,653,8600,8722,18176]);
 RPF_REGISTER("g|132", [
 {
 partId: 'engine-air-filter', make: 'Jeep', model: 'Compass', y0: 2017, y1: 2022,
@@ -444,7 +445,7 @@ rows: [
 ],
 companion: 'The Ram manuals are explicit for the eight-speed automatic (8HP75 family): \"Use only <b>Mopar ZF 8 & 9 Speed ATF</b>\" — quart <b>68218925AB</b>, the same number in FCA\'s NHTSA Recall 24V-413 parts list for this transmission family. <b>Never ATF+4</b> — FCA states the 8-speed fluid is not compatible with ATF+4 or any other current FCA ATF. There is no dipstick and the manual prints no transmission capacity, so no quantity is stated here; under normal conditions the factory fill is intended to last the life of the vehicle. No verified specific listing yet — grey rows.'
 }
-], [2018,2304,3003,5674,5690]);
+], [2018,2304,3003,5676,5692]);
 RPF_REGISTER("g|536", [
 {
 partId: 'lug-nuts', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2025, y1: 2025,
@@ -546,7 +547,7 @@ rows: [
 ],
 companion: '2023 GM manual 84883874C (2025 revision) capacities: <b>190 N·m/140 lb ft</b>, even sequence; improper torque can cause brake pulsation/rotor damage. Accessory locking nuts follow their maker spec. Nut thread/size not printed in manual — not guessed here. No verified specific listing yet — grey rows.'
 }
-], [3260,3268,3277,7186,8345,8365,9001,9117,9229,9454]);
+], [3260,3268,3277,7188,8347,8367,9003,9119,9231,9456]);
 RPF_REGISTER("g|893", [
 {
 partId: 'spare-tire-kit', make: 'Buick', model: 'Encore GX', y0: 2020, y1: 2024,
@@ -568,7 +569,7 @@ rows: [
 ],
 companion: 'Spec entry — the 2019 Encore manual: do not forget the compact spare, if the vehicle has one; <b>cold compact spare pressure 420 kPa (60 psi)</b>, temporary use only, and on AWD the system detects the compact spare and disables AWD to protect itself. The 2022 book carries the same 420 kPa (60 psi) figure. <b>Traps:</b> equipment varies — check under your load floor before ordering; the spare has no TPMS sensor, so nobody warns you it went flat; one compact spare at a time and observe the manual speed limit. No spare size is printed in the sections read — read the size molded on YOUR spare. No verified specific listing yet — grey rows.'
 }
-], [8857,8981]);
+], [8859,8983]);
 RPF_REGISTER("g|953", [
 {
 partId: 'headlight-bulb', make: 'Cadillac', model: 'Lyriq', motor: 'Electric', y0: 2025, y1: 2025,
@@ -630,7 +631,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2025 Lyriq only, NOT verified for 2026:</b> the 2025 manual (pp.276-277) states <b>LED light sources for all exterior lamps; the lamp assemblies do not contain any serviceable light sources (e.g. incandescent bulbs)</b>, with headlamp aim preset at the factory. There is no H11/7443-style bulb chart to order from — a bulb listing for this car is a red flag. Assembly numbers by side/option stay HELD. Grey rows are placeholders only.'
 }
-], [10783,10878,10923,10949,21212,21584]);
+], [10785,10880,10925,10951,21214,21586]);
 RPF_REGISTER("g|998", [
 {
 partId: 'fuel-tank', make: 'Toyota', model: 'Grand Highlander Hybrid', motor: 'Hybrid', y0: 2024, y1: 2024,
@@ -652,7 +653,7 @@ rows: [
 ],
 companion: 'Manual p.531 and back reference: fuel tank capacity <b>17.2 gal. (65 L, 14.3 Imp. gal.)</b>, labeled reference. Pp.217-219: filler door opens by switch within about 10 seconds after internal valve progress message; if over 30 minutes passes the internal valve closes and fuel may overflow \u2014 press the opener again. Tank, pump and sender numbers HELD by VIN. Not the TX 350 tank by assumption. Grey rows.'
 }
-], [11415,11438]);
+], [11417,11440]);
 RPF_REGISTER("g|1117", [
 {
 partId: 'fuel', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
@@ -684,7 +685,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel section (p.209) states <b>regular unleaded gasoline meeting ASTM specification D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>; below 87 reduces performance and driveability, and heavy knocking on 87 or greater means the engine needs service. <b>Do not use any fuel labeled E85 or FlexFuel, and no gasoline over 15 percent ethanol</b>; methanol, methylal, ferrocene, aniline and MMT fuels are prohibited (p.210). TOP TIER Approved Gasoline is highly recommended; where it is unavailable, the book directs <b>ACDelco Fuel System Cleaner at every oil change or 12,000 km (7,500 mi)</b>. EPA for 2026 (GM Pressroom spec sheet): <b>Elevation FWD 26/28/27, Elevation AWD 24/28/25, Denali/AT4 AWD 24/26/25 mpg</b>. Tank sizes are the fuel-tank entry. Grey rows are placeholders only — there is nothing to buy here.'
 }
-], [12232,12269,20449]);
+], [12234,12271,20451]);
 RPF_REGISTER("g|1191", [
 {
 partId: 'headlight-bulb', make: 'Nissan', model: 'Murano', y0: 2025, y1: 2025,
@@ -716,7 +717,7 @@ rows: [
 ],
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.498: <b>LED headlight bulb replacement is dealer service</b>, and the bulb table p.499 prints dashes for headlight high, low and side marker — no wattage, no bulb number, nothing owner-serviceable to sell as a bulb. Trim/equipment splits and assembly numbers <b>NEEDS CONFIRMATION</b> by VIN. Grey rows.'
 }
-], [12830,13048,21875]);
+], [12832,13050,21877]);
 RPF_REGISTER("g|1217", [
 {
 partId: 'timing-chain', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
@@ -788,7 +789,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no timing chain, guide, tensioner or sprocket number for the 2026 Atlas was verified in a primary source this run. Order the set by VIN and plan the cover seals and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
-], [13102,13829,18338,18838,20883,20922,21015]);
+], [13104,13831,18340,18840,20885,20924,21017]);
 RPF_REGISTER("g|1222", [
 {
 partId: 'ignition-coils', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
@@ -810,7 +811,7 @@ rows: [
 ],
 companion: 'Manual p.419 coil on plug, four cylinders, firing order 1-3-4-2. No coil number in the Motorcraft table p.423 (filters, battery, plugs, wipers only), so number, boots and seals HELD by VIN; 2020-2024 2.3L coil interchange <b>NEEDS CONFIRMATION</b> — plugs changed for 2025, so do not assume coils carried over. Grey rows.'
 }
-], [13152,13327]);
+], [13154,13329]);
 RPF_REGISTER("g|1239", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
@@ -973,7 +974,7 @@ rows: [
 ],
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> the deciding figure is carried, labelled: the catalog\'s live engine-less 2023-2024 Sportage entry for this partId records <b>Kia factory specification data giving a front brake rotor diameter of 12.6 in (about 320 mm), vented</b> for this generation — carried across to this dedicated 2024 2.5L entry; <b>no 2024-book brake-spec page printing a diameter was read first-hand this run, so the diameter is NOT promoted to verified-2024 here</b>. <b>Verified for 2024, noted:</b> the 2024 book\'s maintenance explanation (read this run) does verify the inspection duty — check the pads for excessive wear, <b>discs for run out and wear</b>, calipers for fluid leakage. <b>Carried, labelled:</b> the live 2025 Sportage entry holds diameter/thickness/trim splits as not printed in the 2025 book and treats the 2023-2024 12.6-in context as <b>NEEDS CONFIRMATION</b> for its year — the same caution applies in reverse: measure the rotor coming off. <b>Trap:</b> the 305 mm front disc of the 2017-2022 QL car does not fit this generation. <b>Held honestly:</b> the rotor part number and minimum thickness stay HELD. Replace rotors as an axle pair; pads and hardware audited per axle. Grey rows are placeholders only.'
 }
-], [13337,13472,13633,13681,13753,13762,13884,14055,14620,14667,14768,14939,18180,18729,20601,25582]);
+], [13339,13474,13635,13683,13755,13764,13886,14057,14622,14669,14770,14941,18182,18731,20603,25584]);
 RPF_REGISTER("g|1419", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
@@ -995,7 +996,7 @@ rows: [
 ],
 companion: 'Held entry: the 2026 manual\'s Air Conditioning System Refrigerant section exists, but no 2026 charge quantity or refrigerant-oil figure was <b>read first-hand this run</b>, so none is printed. The 2018-2022 figure in this catalog (R-1234yf 37 oz, PAG 180 ml) is <b>not</b> carried into the redesigned generation on habit. Service by the underhood label only, by qualified personnel. Grey rows are placeholders only.'
 }
-], [15095,21517]);
+], [15097,21519]);
 RPF_REGISTER("g|1496", [
 // Batch 834: Mercedes-Benz E-Class 2025 — built 2026-12-12.
 {
@@ -1030,7 +1031,7 @@ rows: [
 ],
 companion: 'Mercedes-Benz USA\'s own GLC SUV page (mbusa.com, read first-hand this run): the <b>GLC 300 and GLC 300 4MATIC run 255 hp at 5,800 rpm and 295 lb-ft at 2,000-3,200 rpm, 0-60 mph in 5.9 seconds (RWD) and 6.0 seconds (4MATIC)</b>. EPA FuelEconomy.gov 2026 Mercedes-Benz GLC-Class listings (fueleconomy.gov, read first-hand this run): <b>2.0 L, 4 cyl, Automatic 9-spd, Turbo, Premium Gasoline</b> on both drivetrains. This is the X254 car and the M254 engine in this catalog\'s live GLC convention (engine-family label carried from the 2025 layer). <b>Trap:</b> the X253 GLC 300 (2016-2022, M274/M264) is a different generation — no X253 figure or part is borrowed here. Grey rows.'
 }
-], [15848,22965,23045]);
+], [15850,22967,23047]);
 RPF_REGISTER("g|1513", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', y0: 2025, y1: 2025,
@@ -1054,7 +1055,7 @@ url: 'https://www.amazon.com/dp/B084T7SFG3?tag=redemptionm06-20' },
 ],
 companion: 'Set of 6 — one per cylinder, the quantity the job needs, for BOTH V6 engines. Disclosure: <b>SP-594</b> is carried from this catalog\'s live 2025 entries, where the 2025 manual\'s 2.7L table and its Motorcraft Parts – 3.0L, Raptor table both list it, unchanged from 2022–2024; the 2026 book\'s tables were not read first-hand this run, so the carry is stated plainly. Gap <b>0.028–0.031 in</b> (the Raptor figure verified in the 2025 book per the live entry; the 2.3L/2.7L figure carried in the engine-specs entry). <b>Trap:</b> SP-597-X belongs to the 2025–2026 2.3L only — do not cross the engines\' plugs in either direction. No NGK row, consistent with the standing Bronco hold (retailer-tier only). Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. No verified specific listing yet — grey rows.'
 }
-], [16233,16459]);
+], [16235,16461]);
 RPF_REGISTER("g|1567", [
 {
 partId: 'front-brake-rotors', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
@@ -1096,7 +1097,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> rotor diameter follows the brake package/trim and no 2026 primary source read this run pins a diameter or Mopar number, so none is printed. Rotors are a <b>pair</b> for the job. Wheel torque is 130 ft-lb (own entry). Confirm by VIN. Grey rows are placeholders only.'
 }
-], [17813,17983,18027,18113]);
+], [17815,17985,18029,18115]);
 RPF_REGISTER("g|1707", [
 {
 partId: 'transmission-fluid', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
@@ -1118,7 +1119,7 @@ rows: [
 ],
 companion: 'Split <b>verified for 2026</b>: the 2026 manual\'s Recommended Fluids (p.293) list <b>CVT — High Performance CVT Fluid, see your dealer</b> and <b>9-Speed — DEXRON VI Automatic Transmission Fluid</b> as separate lines, and Buick Pressroom\'s 2026 sheet fixes the pairings: <b>CVT on 1.2L and 1.3L FWD (final drive 5.45), 9-speed on 1.3L AWD only (final drive 3.17)</b> — the gearbox mapping the 2025 layer had to hold is verified for 2026. Severe service at 45,000 mi changes CVT fluid AND filter, 9-speed fluid only (schedule codes MRG / M3F, p.290). <b>Never put DEXRON VI in the CVT</b> — the two fluids are not interchangeable and the wrong one kills the box. Capacities HELD. Grey rows.'
 }
-], [20543,20628]);
+], [20545,20630]);
 RPF_REGISTER("g|1732", [
 {
 partId: 'ball-joint', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
@@ -1191,7 +1192,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no ball joints part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> upper and lower joints are different parts and side/position matters: confirm by position and VIN and match the joint removed; no suspension figure from the 2026 layer is asserted for 2025. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
-], [20899,20938,21065,21194,21236,25106,25671]);
+], [20901,20940,21067,21196,21238,25108,25673]);
 RPF_REGISTER("g|1805", [
 {
 partId: 'cv-axle', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
@@ -1233,7 +1234,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a half-shaft number. Verified drive layout (bmwusa.com / press release, read this run): <b>xDrive all-wheel drive is standard on both 2026 models</b>, so the car carries front and rear drive shafts through the transfer case — buy by axle, side and VIN, and never by a rear-drive BMW listing. Grey rows are placeholders only.'
 }
-], [22516,22556,22596,22638]);
+], [22518,22558,22598,22640]);
 RPF_REGISTER("g|1836", [
 {
 partId: 'brake-fluid', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
@@ -1265,7 +1266,7 @@ rows: [
 ],
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 brake-fluid standard or a bottle number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2024 A6 C8 layer verifies <b>VW 501 14 (DOT 4 LV), genuine bottle B 000750M3, replaced every 2 years</b> for the earlier car — confirm the standard for the actual 2026 car by VIN/book and use only sealed fluid. Grey rows are placeholders only.'
 }
-], [22852,23190,23261]);
+], [22854,23192,23263]);
 RPF_REGISTER("g|1900", [
 {
 partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
@@ -1287,7 +1288,7 @@ rows: [
 ],
 companion: 'Verified for 2024: the gearbox itself — Mercedes-Benz USA\'s 2024 guide names the <b>9G-TRONIC 9-speed automatic</b> on both 2024 sedans and the EPA certifies every 2024 E-Class configuration as <b>Automatic 9-spd</b>. <b>HELD honestly:</b> no source read this run prints the W214 fluid approval or capacity for 2024, so neither is printed — the same hold the live 2025 and 2026 W214 layers carry for this partId. <b>Do-not-carry:</b> the W213 transmission-fluid entry (9G-Tronic 725.0 practice, MB 236.17) must not be carried forward to 2024 on a shared gearbox name — the live W214 layers refuse the same carry. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
-], [24497,24507]);
+], [24499,24509]);
 RPF_REGISTER("g|1940", [
 {
 partId: 'crank-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1319,7 +1320,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> a crank position sensor IS fitted on both engines in this range - this is the short-name view of the same sensor catalogued under crankshaft-position-sensor; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal loss on a scope or a verified no-signal test, never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25920,31094,31233]);
+], [25922,31096,31235]);
 RPF_REGISTER("g|1941", [
 {
 partId: 'cam-position-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
@@ -1361,7 +1362,7 @@ rows: [
 ],
 companion: 'Duplicate part-type alias of camshaft-position-sensor in the Finder tree - held for the same reason: secondary sources conflict (90919-05026 is cited as both crank and cam sensor for the 5VZ-FE) and no number was read in a primary Toyota source in this pass. Verify by VIN before stocking either alias. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25921,31095,31234,33433]);
+], [25923,31097,31236,33435]);
 RPF_REGISTER("g|2025", [
 {
 partId: 'tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -1553,4 +1554,4 @@ rows: [
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tire size, load range and pressure are read off the driver-door placard of the truck being serviced - a 2500HD works on load-rated (LT, load range E class) tires matched to its GVWR, never passenger tires substituted for load rating; the placard and the axle weights are the referees, so no single size is printed for every cab / wheel form. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26696,26939,27156,27374,27584,27802,28028,28240,28448,28658,29570,30231,30452,30845,31031,31154,31618,34247,34556]);
+], [26698,26941,27158,27376,27586,27804,28030,28242,28450,28660,29572,30233,30454,30847,31033,31156,31620,34249,34558]);

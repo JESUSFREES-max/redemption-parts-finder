@@ -53,7 +53,7 @@ rows: [
 ],
 companion: 'The Maintenance Replacement Parts tables in BOTH the 2023 manual (p.321) and the 2024 manual list <b>Engine Air Cleaner/Filter — GM 84390002, ACDelco A3240C</b> for this car. <b>Traps:</b> the early LYX cars split A3226C then A3240C by print year in this catalog — a 2023–2024 car is A3240C in both books read, with no split; Tahoe/Suburban A3244C/A3246C tables that pollute manual mirrors are a different vehicle and do not apply. Follow the Engine Air Filter Life System where fitted. No verified specific listing yet — grey rows.'
 }
-], [776,821,825,8550]);
+], [776,821,825,8552]);
 RPF_REGISTER("g|444", [
 {
 partId: 'engine-oil', make: 'Land Rover', model: 'Discovery Sport', engine: '2.0L Ingenium', y0: 2018, y1: 2023,
@@ -207,7 +207,7 @@ rows: [
 ],
 companion: 'First-hand 2025 confirmation: the <b>2025 Owner\'s Manual Keys section (read this run)</b> states <b>the replacement battery in the vehicle key must meet the same specifications as the original battery (battery type CR 2032)</b>. Procedure from the same section: <b>pry the cover off of the key using a coin</b>, insert the new battery with the <b>+ facing up</b>, and press the cover back on until it clicks into place. <b>Trap:</b> this pry-with-a-coin procedure is the opposite of the Q7 book\'s do-not-pry wording (batch 828) — follow the book for the car in your hand. No programming is needed after the swap; if the remote still does not work, synchronize the key per the book. Grey rows.'
 }
-], [3111,5380,5400,5419,5441,5504,5898,15609,15647,15762,15795]);
+], [3111,5382,5402,5421,5443,5506,5900,15611,15649,15764,15797]);
 RPF_REGISTER("g|535", [
 {
 partId: 'cabin-air-filter', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2025, y1: 2025,
@@ -418,7 +418,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual flat-tire procedure (book 313V063, p.481, read first-hand this run via faithful reproduction) prints <b>wheel nut torque 80 lbf-ft (108 N-m, 11 kgf-m)</b>, tightened in the star order shown, going around two to three times — and never by standing on the wrench or adding a pipe. The nut\'s thread size and seat are NOT printed here because no Honda source read this run states them for 2026 — match the nuts on the car before ordering replacements. <b>Unverified lead, disclosed:</b> one fitment guide reports black lug nuts on the 2026 EX-L from Honda\'s sheets; that detail was not read in a Honda source this run and is not asserted. Grey rows.'
 }
-], [4560,4684,4896,4905,7444,7685,7777,8262,8426,9054,9783,10186,14945,17804,17973,18946]);
+], [4562,4686,4898,4907,7446,7687,7779,8264,8428,9056,9785,10188,14947,17806,17975,18948]);
 RPF_REGISTER("g|745", [
 {
 partId: 'transmission-fluid', make: 'Dodge', model: 'Journey', y0: 2011, y1: 2020,
@@ -490,7 +490,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 manual\'s Chassis Fluids table (p.351): the <b>transfer case takes Mopar ATF+4</b>, level to the bottom edge of the fill hole with the vehicle level. The 2026 plan inspects it at 30,000 / 90,000 / 150,000 miles on the 2.0L and 3.6L (severe-use changes at 60,000 / 120,000) and drains/refills it every 30,000 miles on the 6.4L plan. Grey rows.'
 }
-], [4753,4915,6491,8076,8302,18037,18086]);
+], [4755,4917,6493,8078,8304,18039,18088]);
 RPF_REGISTER("g|799", [
 {
 partId: 'lug-nuts', make: 'Ford', model: 'Mustang', y0: 2024, y1: 2025,
@@ -532,7 +532,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>torque verified for 2026</b> in the genuine 2026 owner\'s manual\'s Wheel Nuts table: <b>M14 x 1.5 — 150 lb-ft (204 Nm)</b>, threads clean and dry, star sequence, retightened within 100 miles of any wheel disturbance. <b>F-350 DRW discipline:</b> dual-rear-wheel trucks get a SECOND retorque at 500 miles — that interval is carried from this catalog\'s verified 2024 F-350 layer (the 2024 book\'s Wheel Nuts page, headed for this truck); the 2026 Wheel Nuts table read this run prints the size and torque above. Nut seat type differs SRW vs DRW and the nut part number itself is HELD by VIN and wheel. Grey rows.'
 }
-], [5944,19462,19708,19750]);
+], [5946,19464,19710,19752]);
 RPF_REGISTER("g|969", [
 {
 partId: 'washer-fluid', make: 'Acura', model: 'ZDX', motor: 'Electric', y0: 2024, y1: 2024,
@@ -564,7 +564,7 @@ rows: [
 ],
 companion: 'Spec entry — verified system context for 2026 (subaru.com 2026 BRZ Compare Specs and the 2026 Getting Started Guide, both read first-hand this run): the windshield washer tank sits in the engine compartment layout, and the wipers are <b>two-speed with variable-intermittent mode and a mist feature</b> across the range. No Subaru bottle number or reservoir capacity was verified in the 2026 sources read this run, so none is claimed. Use automotive windshield washer fluid with freeze protection matched to your region; plain water alone freezes and can split the reservoir and lines. Grey rows.'
 }
-], [10944,19417,22780]);
+], [10946,19419,22782]);
 RPF_REGISTER("g|1096", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
@@ -746,7 +746,7 @@ rows: [
 ],
 companion: 'Verified for 2024 from primary sources read first-hand this run. The <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> Recommended Fuel section (p.304) prints, for the <b>2.7L L4 and 5.3L V8: regular unleaded gasoline meeting ASTM D4814, posted octane (R+M)/2 of 87 or greater</b>; TOP TIER Detergent Gasoline recommended; no yellow-sticker E85 route exists for the 2.7L — <b>no E85, max 15% ethanol</b> on a non-FlexFuel truck (pp.304-305). <b>EPA gate:</b> EPA FuelEconomy.gov\'s 2024 Standard Pickup Trucks 2WD class page lists the 2024 GMC Sierra 2WD 2.7L 8-spd at <b>20 MPG combined (18 city / 22 hwy)</b> and a second 2.7L configuration at 19 combined (17/21) — configuration splits exist, so no single MPG is headlined as universal. Tank (manual pp.436-437): <b>24.0 gal standard/short box, 28.3 gal long box</b>. This entry exists so the spec is on the record — there is nothing to order. Grey rows by design.'
 }
-], [12064,12210,12350,12382,12414,12555,12624,12657,12680,12713,12742,12879,12966,17909,18209,20490,22817,24999]);
+], [12066,12212,12352,12384,12416,12557,12626,12659,12682,12715,12744,12881,12968,17911,18211,20492,22819,25001]);
 RPF_REGISTER("g|1386", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
@@ -768,7 +768,7 @@ rows: [
 ],
 companion: 'The 2025 UX 300h Owner Manual pages read in this run print <b>no front wiper blade lengths or numbers</b> — HELD for 2025 (the wiper replacement pages were not among the pages verified first-hand before the read window closed; see the research notes). No length is borrowed from the UX 200/250h books or from retailer fitment charts — measure both blades on the exact car. Grey rows.'
 }
-], [14626,14778]);
+], [14628,14780]);
 RPF_REGISTER("g|1658", [
 {
 partId: 'fuel-tank', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -790,4 +790,4 @@ rows: [
 ],
 companion: 'Capacities <b>verified for 2026 for the F-350</b>: the genuine 2026 owner\'s manual (Fuel Tank Capacity - Gasoline / - Diesel, printed pp.216-217), complete-vehicle lines only: <b>gas 34.0 gal for every wheelbase except 176-in, which takes 48.0 gal; diesel 29.0 gal (142/148-in wheelbase), 34.0 gal (160/164-in), 48.0 gal (176-in)</b>. Ford Media\'s 2026 Technical Specifications print the same ladder by cab and do NOT split it by model — the F-350 (SRW or DRW) takes these same complete-vehicle tanks; that sameness was read in both sources this run, not assumed from the F-250 layer. The incomplete-vehicle and aft-axle tank lines in the shared Super Duty book are chassis-cab figures and are NOT claimed for an F-350 pickup. Confirm your wheelbase before ordering; tank, pump module and sender numbers HELD by VIN. Grey rows.'
 }
-], [19691,19733]);
+], [19693,19735]);

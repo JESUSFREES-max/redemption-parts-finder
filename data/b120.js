@@ -59,7 +59,7 @@ rows: [
 ],
 companion: 'Verified — engine-scoped deepening of the catalog\'s 2019–2024 FA-1912A entry, from the manual itself: the 2020 book\'s Motorcraft Parts tables list <b>air filter element FA-1912A for BOTH the 2.0L and the 2.7L</b> — one of the few service parts the two EcoBoosts genuinely share. Panel element in the engine-bay airbox. <b>Traps:</b> the earlier cars take <b>FA-1912</b> (no “A”) per the 2015–2016 tables — the suffix is the fitment, not a revision to ignore; and the 2017–2018 table was still being verified when the sibling entry was built, so confirm by year before carrying a number into those cars. Match the element coming out. No verified specific listing in this entry — grey rows.'
 }
-], [231,316,322,327,1711,8043]);
+], [231,316,322,327,1711,8045]);
 RPF_REGISTER("g|131", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Elantra', y0: 2017, y1: 2020,
@@ -164,7 +164,7 @@ rows: [
 ],
 companion: '<b>Carried — verified for the 2021–2025 GV80 only, NOT verified for 2026:</b> Bosch blade data for the GV80 lists a <b>26 in driver-side</b> and <b>18 in passenger-side</b> front blade in this catalog. <b>Held:</b> the rear blade size — no primary source retrieved, so none is printed. Grey rows are placeholders only.'
 }
-], [2060,2879,3787,3808,4182,4242,21556]);
+], [2060,2879,3787,3808,4182,4244,21558]);
 RPF_REGISTER("g|387", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2023, y1: 2026,
@@ -235,7 +235,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 Owner\'s Manual Specifications page prints the washer <b>tank capacity as U.S.: 1.6 US qt (1.5 L)</b> — and Canada: 4.8 US qt (4.5 L), a much larger tank that does NOT belong on a U.S. car\'s spec. Honda prints no washer-concentrate part number in the manual, so none is claimed: any quality ready-to-use washer fluid is the fill, winter-rated where it freezes, and never engine coolant in the washer reservoir. Grey rows.'
 }
-], [4563,4686,18949]);
+], [4565,4688,18951]);
 RPF_REGISTER("g|845", [
 {
 partId: 'lug-nuts', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
@@ -287,7 +287,7 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Ridgeline Owner\'s Manual\'s flat-tire section (printed p.525, read first-hand this run) prints <b>wheel nut torque 94 lbf-ft (127 Nm, 13 kgf-m)</b>. Star pattern, clean dry threads, and recheck after a wheel change. Nut part number and seat beyond the book figure HELD. <b>Trap:</b> generic charts printing 80 lb-ft for this truck contradict Honda\'s book. Grey rows.'
 }
-], [6605,7565,8014,18473,18546]);
+], [6607,7567,8016,18475,18548]);
 RPF_REGISTER("g|870", [
 {
 partId: 'fuel', make: 'Toyota', model: 'RAV4', engine: '2.5L', y0: 2019, y1: 2024,
@@ -309,7 +309,7 @@ rows: [
 ],
 companion: 'Spec entry — the manuals verify both halves. Fuel: <b>unleaded gasoline only, octane rating 87 (Research Octane Number 91) or higher</b> — regular 87 is the factory specification for the A25A-FXS hybrid; no premium requirement is printed, and the Fuel information section requires gasoline meeting ASTM D4814 and recommends detergent / Top Tier gasoline. Tank: <b>fuel tank capacity (reference) 14.5 gal. (55 L, 12.1 Imp.gal.)</b>. <b>Trap:</b> the first-generation (2009–2016) Venza is a different car with different engines and figures — nothing from its books carries onto this hybrid. No fuel part number exists or is printed. No verified specific listing — grey rows.'
 }
-], [7892,7995]);
+], [7894,7997]);
 RPF_REGISTER("g|875", [
 {
 partId: 'spark-plugs', make: 'Mazda', model: 'CX-9', engine: '2.5L Turbo', y0: 2016, y1: 2023,
@@ -331,7 +331,7 @@ rows: [
 ],
 companion: 'Set of 4 — one per cylinder, the quantity the job needs. <b>Mazda USA CX-50 owner manuals (2023 and 2025, Specifications / Electrical System) name PY8V-18-110 for SKYACTIV-G 2.5T</b>, and the turbo engine is unchanged for 2026 in Mazda\'s release — the number is carried with that disclosed; confirm by VIN. <b>Traps:</b> NGK ILKAR7L11 (94124) belongs to the non-turbo PE5R family and does NOT fit the turbo; the current non-turbo plug is P5SP-18-110 and the Hybrid\'s is CWA1-18-110 — three powertrains, three plugs; an NGK DILKAR7M8 lead for this car is retailer-only and is held, not published. Buy genuine — counterfeit iridium plugs are judged on seller and listing evidence, never price alone. No verified specific listing yet — grey rows.'
 }
-], [8107,16704]);
+], [8109,16706]);
 RPF_REGISTER("g|1187", [
 {
 partId: 'ac-desiccant', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
@@ -443,7 +443,7 @@ rows: [
 ],
 companion: '<b>Held honestly:</b> no A/C desiccant part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; the desiccant is serviced with receiver/drier work by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from the 2026 manual\'s Additional Required Services schedule, <b>replace air conditioning desiccant every seven years</b> — carried as the nearest book evidence for the service interval only, never as a 2025 source and never as a 2025 part number. Refrigerant type and charge stay on the underhood label (own entry). Grey rows are placeholders only.'
 }
-], [12729,12758,14361,14531,14567,20874,20914,21060,21228,25670,25771]);
+], [12731,12760,14363,14533,14569,20876,20916,21062,21230,25672,25773]);
 RPF_REGISTER("g|1376", [
 {
 partId: 'radiator-cap', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
@@ -465,7 +465,7 @@ rows: [
 ],
 companion: '2025 BMW X3 Owner Manual (Online Edition for Part no. 01405B45FC2 - VI/24, 416 pp) p.370 gives the cap procedure (turn slightly counterclockwise to bleed excess pressure before opening, engine cooled down first, p.369) but prints <b>no cap pressure rating and no part number</b> — both HELD; match the rating printed on the cap coming off the exact car. With up to two reservoirs (p.370) there may be two caps; do not assume they interchange — <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
-], [14526,14655]);
+], [14528,14657]);
 RPF_REGISTER("g|1403", [
 {
 partId: 'washer-fluid', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
@@ -487,7 +487,7 @@ rows: [
 ],
 companion: '2025 ES gas Owner Manual p.316 (hybrid book washer tank p.324), read first-hand: add washer fluid when the Windshield Washer Fluid Low message shows or a washer does not work; <b>do not add washer fluid when the engine is hot or running, as washer fluid contains alcohol</b>; <b>do not use soapy water or engine antifreeze instead of washer fluid</b> — antifreeze in the washer tank damages paint and the pump; dilute concentrate with water per the freeze-protection temperatures on the bottle label. No reservoir capacity is printed — none claimed. Grey rows.'
 }
-], [14777,14883]);
+], [14779,14885]);
 RPF_REGISTER("g|1645", [
 {
 partId: 'fuel', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
@@ -509,4 +509,4 @@ rows: [
 ],
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Fuel for Diesel Engines section (p.20) requires <b>Ultra Low Sulfur Fuel — less than 15 ppm sulfur</b> — and states <b>do not use a diesel blend containing more than 20 percent biodiesel by volume</b>; TOP TIER Approved Diesel is recommended and no other aftermarket diesel additives are approved. DEF (pp.15-18, 61): use only <b>DEF meeting ISO 22241 or displaying the API Diesel Exhaust Fluid Certification Mark</b>; tank capacity <b>26.5 L / 7.0 gal</b> (p.64) — do not overfill. <b>Never put gasoline in this truck.</b> Fuel tank capacities are in the unscoped fuel-tank entry (36.0 gal most; 29.4 Double Cab Diesel; 28.0 Regular Cab Diesel long box; 3500 chassis cab 23.5 front plus 40.0 rear). Grey rows are placeholders only.'
 }
-], [19648,19826]);
+], [19650,19828]);
