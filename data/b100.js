@@ -693,7 +693,7 @@ rows: [
 companion: '2025 Chevrolet Blazer Owner Manual 87844715 B pp.261-263: the coolant surge tank pressure cap is removed only when the system is cool — <b>never turn the cap when the cooling system is hot</b>; turn slowly a quarter turn and wait for any hiss to stop, and p.262 warns coolant loss and engine damage if the cap is not tightly installed. No cap pressure rating is printed in the pages read, so none is claimed — match the rating on the original cap and confirm by VIN. Number HELD. Grey rows.'
 }
 ], [14360,14562]);
-RPF_REGISTER("g|1447", [
+RPF_REGISTER("g|1446", [
 {
 partId: 'ignition-coils', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Porsche Macan (Coil-on-Plug, All Gas Engines — Coil Number HELD, Order by VIN)',
@@ -725,7 +725,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no coil part number is printed for the 2026 car — no Porsche primary source read this run names one. Both 2026 gasoline engines use individual coil-on-plug ignition (4 coils on the 2.0L, 6 on the 2.9L; engine counts verified for 2026 in the engine-specs entries). Porsche has revised these coils repeatedly and a superseded number is a misfire waiting to happen (carried warning from the 2025 layer). Order by VIN and match the number on the coil removed. Grey rows are placeholders only.'
 }
 ], [15447,15520,23097]);
-RPF_REGISTER("g|1592", [
+RPF_REGISTER("g|1591", [
 {
 partId: 'spare-tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Spare Tire — 2026 GMC Yukon (Full-Size Spare Provision Verified for 2026 in the 2026 Owner\'s Manual — Spare Size HELD)',
@@ -747,7 +747,7 @@ rows: [
 companion: '<b>Held on the size, stated plainly:</b> no spare size is printed for the 2026 XL — the short Yukon\'s 2025-layer spare figure (P265/70R17) is a SHORT-wheelbase figure and is <b>never used as XL verification</b> in this batch; no 2026 GM source read this run pins the XL\'s spare size. What IS <b>verified for 2026</b>: the 2026 manual\'s full-size spare provision on the under-frame carrier. Read the size on YOUR spare before ordering anything. Grey rows are placeholders only.'
 }
 ], [19120,21285]);
-RPF_REGISTER("g|1678", [
+RPF_REGISTER("g|1677", [
 {
 partId: 'alternator', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Alternator — 2026 Ford F-250 Super Duty (Output Ladder Verified for 2026 in Ford Media Specifications; Part Numbers HELD)',
@@ -779,7 +779,7 @@ rows: [
 companion: '<b>Outputs verified for 2026, numbers held:</b> Ford Media\'s 2026 Technical Specifications print the diesel alternator ladder: <b>250-amp (diesel) optional on XL/XLT and standard on Lariat, King Ranch and Platinum; 410-amp dual alternators (250 + 160) optional across the line</b> — the gasoline 160/190-amp units never apply to this diesel-only truck. The 2026 book\'s belt-routing sections split by single-generator vs dual-generator fitment, so the count fitted changes the belts too. No alternator part number was read in a primary source this run, so none is printed — confirm output and number by VIN. Grey rows are placeholders only.'
 }
 ], [19730,19772,19938]);
-RPF_REGISTER("g|1714", [
+RPF_REGISTER("g|1713", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Trax', engine: '1.2L Turbo', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Chevrolet Trax (EPB Verified for 2026 in the 2026 Manual — Actuator Numbers HELD)',
@@ -801,7 +801,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20578,20826]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -944,7 +944,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26695,29246,29437,29796,30221,30442,30836,31922,36018,36333,36617,36891,37645,37944]);
-RPF_REGISTER("g|2159", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',

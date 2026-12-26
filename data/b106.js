@@ -399,7 +399,7 @@ rows: [
 companion: 'The 2025 Sorento gas Owner Manual sections read print <b>no TPMS sensor number or frequency</b> — 2025 sensor fitment is HELD, not extended from a maker catalog by one model year on inference. The book does put tire pressure on the Owner maintenance schedule (check all tires including the spare at least monthly, pressures per the Specifications tire table in the tire entry). Confirm the sensor by VIN before ordering; a sensor for another market or generation is not interchangeable on this evidence. Grey rows.'
 }
 ], [14890,14948,14989,15033]);
-RPF_REGISTER("g|1423", [
+RPF_REGISTER("g|1422", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Honda Passport (3.5L V6, Honda 30520-5G0-A01, Superseded by 30520-5G0-S01)',
@@ -421,7 +421,7 @@ rows: [
 companion: 'Coil-on-plug, one coil per cylinder, sold singly. Honda <b>30520-5G0-A01, superseded by 30520-5G0-S01</b> — the number already verified for the 2017-2025 Ridgeline in this catalog\'s depth build; the 2025 Owner\'s Manual prints no coil number (disclosed), so this 2025-scope entry carries the catalog\'s existing Ridgeline verification forward at the new year scope and adds nothing new. Swap-test a suspect coil to another cylinder and see whether the misfire follows it before buying. Grey rows.'
 }
 ], [15148,15201]);
-RPF_REGISTER("g|1451", [
+RPF_REGISTER("g|1450", [
 {
 partId: 'ac-refrigerant', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Porsche Macan (R1234yf Class — Charge Amount HELD, Read the Underhood Label)',
@@ -443,7 +443,7 @@ rows: [
 companion: 'Spec entry — a 2025 US car is on the <b>R1234yf</b> side of the industry change (R134a and R1234yf systems use different components and service ports and are NOT interchangeable or convertible). <b>Held:</b> the charge amount — no Porsche 2025 source read this run prints one, so none is published. The underhood refrigerant label on YOUR car states both the refrigerant type and the charge and governs over any general guide: match it exactly, and never charge an R134a system with R1234yf or the reverse. Grey rows.'
 }
 ], [15467,15539]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Feed O-Ring — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -493,5 +493,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Turbo Oil Feed O-Ring \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no turbocharger on the 2010-2024 4Runner in this range - there is no turbo oil feed. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33449,34188,34602,35848,36178]);
+], [33449,34188,34602,35848,36178,38395]);

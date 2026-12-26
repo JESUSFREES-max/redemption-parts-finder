@@ -617,7 +617,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 plug number or gap, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines BMW <b>12120040551 / 12120041666</b> with NGK SILZKGR8B8S (94201) for the B46 — carried only; the xDrive28i and the higher-output M35i may not share one plug, so order by VIN and trim and match a plug removed. Job quantity <b>set of 4</b>, never a single headline. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [14027,15860,18373,18396,18404,18720,18721,20997,21383,22977,23017,23095,23172]);
-RPF_REGISTER("g|1613", [
+RPF_REGISTER("g|1612", [
 {
 partId: 'coolant-antifreeze', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Ram 2500 6.7L Cummins (Mopar OAT 10-Year MS.90032 — 22 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -639,7 +639,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel fluids table</b> (p.350: same Mopar OAT 10 Year/150,000 Mile recommendation) and capacities (p.354): <b>Cooling System — 6.7L Engine: 22 qt (21 L)</b>. The OAT mixing cautions printed with the diesel table (p.351) match the gas book: a non-OAT emergency fill means drain, flush and refill with OAT conforming to MS.90032. Grey rows.'
 }
 ], [19532,19574]);
-RPF_REGISTER("g|1724", [
+RPF_REGISTER("g|1723", [
 {
 partId: 'idler-pulley', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Idler Pulley — 2026 Toyota Sequoia — HELD (No Number Verified for 2026)',
@@ -671,7 +671,7 @@ rows: [
 companion: '<b>Held honestly:</b> no idler pulley number or count for the 2026 Atlas was verified in a primary source this run. Confirm the pulley layout on the car and order by VIN. Grey rows are placeholders only.'
 }
 ], [20873,20913,21001]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'strut-assembly', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Strut Assembly (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -703,7 +703,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the front strut assemblies on this car are covered in the front-suspension-strut entry - order from that entry. This general view exists so the assembly is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29674,29899,30100]);
-RPF_REGISTER("g|2133", [
+RPF_REGISTER("g|2128", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Oil Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',

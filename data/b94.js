@@ -492,7 +492,7 @@ rows: [
 companion: 'Manual p.311: linings <b>except J57 Blackwing carbon ceramic</b> have audible wear indicators; <b>Blackwing electronic pad wear sensors</b> (p.314: new pads+sensors, reset only by replacing both). P.313 pad life if equipped, per axle, reset each change, can disable for aftermarket pads without sensors — disclosure. <b>Complete axle sets</b>; high-performance anti-squeal paste reapplied whenever pads removed/replaced pp.311-312. Options/calipers/numbers HELD; base/performance/J57 <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12458,12608]);
-RPF_REGISTER("g|1426", [
+RPF_REGISTER("g|1425", [
 {
 partId: 'rear-differential-fluid', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Rear Differential Fluid — 2025 Honda Passport AWD (Honda DPSF-II, 1.92 US qt Change)',
@@ -514,7 +514,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>specified Honda DPSF-II, capacity change 1.92 US qt (1.82 L)</b>. Rear differential fluid is Maintenance Minder sub item 6; the book footnote: mountainous low-speed driving or trailer towing means a change at 7,500 miles, then every 15,000 miles. Every 2025 Ridgeline is AWD. Do not substitute a generic GL-5 gear oil for DPSF-II. Grey rows.'
 }
 ], [15151,15183]);
-RPF_REGISTER("g|1822", [
+RPF_REGISTER("g|1821", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Chevrolet Blazer 2.0L Turbo (2026 Number HELD)',
@@ -587,7 +587,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints a 2026 oil filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies cartridge <b>06L115562B</b> for the 8V car — the 2026 car is the later 8Y generation, so confirm by VIN and match the element removed before ordering. Grey rows are placeholders only.'
 }
 ], [22811,22812,22849,22893,22927,22949,23187]);
-RPF_REGISTER("g|1924", [
+RPF_REGISTER("g|1923", [
 {
 partId: 'brake-booster', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Brake Booster — 2025 Chevrolet Silverado 3500HD (HELD — Number and Type Not Verified for 2025; Gas vs Diesel Fitment May Differ)',
@@ -609,7 +609,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake booster part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Verified for 2025:</b> GMC Pressroom\'s 2025 Sierra HD specifications (read first-hand this run) list the brake type as <b>hydraulic power-assisted Hydroboost brake booster, four-wheel disc brakes with ABS</b> — the booster type is Hydroboost, not vacuum. Booster fitment may still split by engine (gas vs Duramax); confirm by VIN. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds the booster number on this same held basis, and notes the Duramax exhaust brake is engine braking, not the service-brake booster — carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [25759,25779]);
-RPF_REGISTER("g|1974", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'electrical-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electrical Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',

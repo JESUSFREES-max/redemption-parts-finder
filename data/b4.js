@@ -556,7 +556,7 @@ rows: [
 companion: '<b>Held honestly:</b> no hose or line number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Inspection standard carried from the live entry (owner\'s manual):</b> inspect brake lines and cables for proper installation, chafing, cracks, deterioration and leaking, and replace deteriorated or damaged parts immediately. Corner lengths, brackets, sealing washers and hard-line sections all split by position and are held by VIN. The fluid is DOT 3 only (Batch 870 entry) — a hose job is finished with a full bleed from a fresh sealed bottle. Grey rows are placeholders only.'
 }
 ], [13512,13579,13652,17758]);
-RPF_REGISTER("g|1549", [
+RPF_REGISTER("g|1548", [
 {
 partId: 'wiper-blades', make: 'Toyota', model: 'Highlander', y0: 2026, y1: 2026,
 title: 'Wiper Blades — 2026 Toyota Highlander, Both Powertrains (Lengths HELD — Not Printed In The 2026 Books)',
@@ -578,7 +578,7 @@ rows: [
 companion: '<b>Held honestly:</b> no wiper blade length for the 2027 car was printed in the manual pages read this run, and no Kia catalog line was verified, so no length is headlined. Measure the blades on YOUR car and match the attachment before ordering — do not borrow the prior generation\'s lengths silently. Grey rows are placeholders only.'
 }
 ], [17350,17476]);
-RPF_REGISTER("g|1634", [
+RPF_REGISTER("g|1633", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Chevrolet Silverado 2500HD Duramax (DEX-COOL GMW3420 50/50, 29.0 qt for 2026 — Verified in the 2026 Duramax Supplement)',
@@ -600,7 +600,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 Duramax supplement</b>: its fluids table (p.61) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant</b>, its cooling chapter (p.52) requires the mix to meet <b>GM Standard GMW3420</b> (freeze protection to -37 degrees C, boil to 129 degrees C), and its Capacities table (p.64) prints the <b>engine cooling system at 27.5 L / 29.0 qt</b>. <b>2026 change, stated plainly:</b> this catalog\'s verified 2025 layer printed 30.1 qt (28.5 L) from the 2025 supplement — the 2026 supplement prints 29.0 qt, and the 2026 figure governs at 2026 scope. Drain and fill at 150,000 miles or six years (p.60). The separate 2.0 qt low-temperature circuit has its own entry. Grey rows.'
 }
 ], [19618,19786]);
-RPF_REGISTER("g|1685", [
+RPF_REGISTER("g|1684", [
 {
 partId: 'lug-nuts', make: 'Buick', model: 'Enclave', y0: 2026, y1: 2026,
 title: 'Lug Nuts / Wheel Nut Torque — 2026 Buick Enclave (140 lb ft / 190 Nm, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -622,7 +622,7 @@ rows: [
 companion: 'Torque <b>verified for 2026</b> in the genuine 2026 Canyon manual (Capacities and Specifications, p.323): <b>Wheel Nut Torque 190 Nm / 140 lb ft</b>. That figure applies to road wheels and the spare alike. The manual prints no lug nut part number, so none is headlined — confirm thread and seat by VIN / the fitted wheel before ordering a set. Grey rows.'
 }
 ], [20119,20306]);
-RPF_REGISTER("g|1723", [
+RPF_REGISTER("g|1722", [
 {
 partId: 'oxygen-sensor', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Oxygen Sensors — 2026 GMC Yukon — HELD (No Number Verified for 2026)',
@@ -654,7 +654,7 @@ rows: [
 companion: '<b>Held honestly:</b> no oxygen sensor part number for the 2025 Expedition was verified in a primary source read first-hand this run — the genuine 2025 Owner Manual prints no sensor data — so no number is printed for any position. Upstream and downstream sensors are different parts, and bank matters: confirm by bank, position and VIN; never order by engine size alone. <b>VERIFIED for 2025 context:</b> EPA FuelEconomy.gov, read first-hand this run, lists the 2025 Expedition\'s only configurations as the 3.5 L 6-cyl Turbo on Regular Gasoline with the Automatic (S10) (2WD 19 combined mpg; 4WD 18 combined) — the exhaust/emissions hardware below serves that one engine family, in both its standard and High-Output forms, and no other. <b>Carried, labelled:</b> the live 2026 Expedition layer holds these same sensor numbers on this same basis; carried as corroboration only. Grey rows are placeholders only.'
 }
 ], [20857,25635,25669]);
-RPF_REGISTER("g|1759", [
+RPF_REGISTER("g|1758", [
 {
 partId: 'tail-light-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Tail Light Assemblies — 2026 Toyota Tacoma 2.4L Turbo (LED Assembly, No Bulb in the 2026 Chart — Verified in the 2026 Owner\'s Manual; Numbers HELD)',
@@ -787,7 +787,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tail light assembly part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Verified context for 2025:</b> Toyota USA Newsroom\'s 2025 bZ4X release, read first-hand this run, lists <b>LED taillights and stop lights as standard equipment on every grade (XLE grade-by-grade list)</b> — rear lamps on this car are LED assemblies, not bulb holders, so never sell incandescent bulbs for it by habit from older Toyotas. Assembly numbers are held by side and VIN. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on the same verified-context basis; carried as corroboration only, never as a 2025 source — never borrow a Solterra rear lamp on platform similarity. Grey rows are placeholders only.'
 }
 ], [22017,22071,22123,22160,22214,22299,22327,22384,22414,22477,22520,22642,25739]);
-RPF_REGISTER("g|1802", [
+RPF_REGISTER("g|1801", [
 {
 partId: 'abs-wheel-speed-sensor', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'ABS Wheel Speed Sensors — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -829,7 +829,7 @@ rows: [
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): <b>DSC including ABS, DTC, Cornering Brake Control and Dynamic Brake Control</b> is standard on both models, networked with xDrive — every one of those systems reads wheel speed, so one sensor fault surfaces across several systems at once. <b>HELD:</b> no source read this run prints a sensor number; diagnose the corner before selling parts, and buy by corner and VIN. Grey rows.'
 }
 ], [22509,22549,22589,22632]);
-RPF_REGISTER("g|2083", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'turbo-outlet-gasket', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbo-to-Catalyst Gasket - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -869,5 +869,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Turbo-to-Catalyst Gasket \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no turbocharger on the 2010-2024 4Runner in this range - there is no turbo outlet gasket. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31356,34194,35944,36269]);
+], [31356,34194,35944,36269,38500]);

@@ -909,7 +909,7 @@ rows: [
 companion: '<b>Held honestly, by design:</b> no fuse rating table is printed here — the same position as this catalog\'s live Civic entries, carried for 2026. Fuse positions and ratings are read from the labels on YOUR car\'s fuse box covers; a rating copied from a chart for a different trim can leave a circuit unprotected or a system dead. Replace a blown fuse only with the same rating, and a fuse that blows twice is a fault to diagnose, not a fuse to uprate. Grey rows are placeholders only.'
 }
 ], [13644,13658,14631,14836,17822,17991]);
-RPF_REGISTER("g|1448", [
+RPF_REGISTER("g|1447", [
 {
 partId: 'lug-nuts', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Wheel Bolt Torque — 2025 Porsche Macan (160 Nm / 118 ft-lbf)',
@@ -931,7 +931,7 @@ rows: [
 companion: 'Wheel tightening torque <b>160 Nm (118 ft-lbf)</b> — the figure Porsche\'s Cayenne handbook data carries (\'Tightening torque of the wheel bolts and wheel nuts 118 ftlb. (160 Nm)\'), as read this run in the Cayenne manual text. The Cayenne uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Disclosure: the figure was read this run in Cayenne handbook text for the model line, not in a page-read 2025 manual (see batch header) — if your car\'s manual prints a different figure, the manual wins. The bolt\'s own Porsche part number is held. Grey rows.'
 }
 ], [15461,15533]);
-RPF_REGISTER("g|1456", [
+RPF_REGISTER("g|1455", [
 // Batch 824: BMW X7 2025 — built 2026-12-12.
 {
 partId: 'engine-specs', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
@@ -977,7 +977,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 375 hp, 398 lb-ft, 8-speed automatic, all-wheel drive, 6 cylinders, 2,998 cm3 displacement, tank capacity 83 L</b>; length 5,172 mm, wheelbase 3,105 mm. bmwusa.com All BMW Models page, read first-hand this run lists the <b>2026 X7 xDrive40i, 3.0-liter BMW TwinPower Turbo inline 6-cylinder, xDrive, starting MSRP $87,500</b> — the 2026 car and this powertrain are confirmed by BMW itself. Same output tune as the 2025 LCI car in this catalog, but these figures were read on BMW pages this run, not carried. Grey rows, reference entry.'
 }
 ], [15474,15696,16571,22887]);
-RPF_REGISTER("g|2002", [
+RPF_REGISTER("g|2000", [
 {
 partId: 'ignition-control-module', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Ignition Control Module - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. on these GAS engines the ignition drivers live in the coils/PCM rather than a separate service module form; a no-spark diagnosis proves coils, powers and grounds before any module is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26663,26837,27106,27387,27604,27823,28002,28165,28370,29381,30751,30947,31138,34217,34665]);
-RPF_REGISTER("g|2024", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'spark-plug-wires', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Spark Plug Wire Set - 1998 Toyota Corolla 1.8L (HELD)',
@@ -1172,7 +1172,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. wire sets are GAS only and split by engine (6.0L vs 8.1L coil placement differs); the short coil-near-plug leads are renewed as a set when heat-brittled. DIESEL trucks have no plug wires. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28163,34215,34352,34663]);
-RPF_REGISTER("g|2153", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'hpfp-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Mounting Seal — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1192,5 +1192,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'HPFP Mounting Seal - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hpfp-seal', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'HPFP Mounting Seal \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'HPFP Mounting Seal - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'HPFP Mounting Seal - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'HPFP Mounting Seal - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no high-pressure fuel pump on the 2010-2024 4Runner, so there is no HPFP seal. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34197,36257]);
+], [34197,36257,38488]);

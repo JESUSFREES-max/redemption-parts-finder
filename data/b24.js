@@ -779,7 +779,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a radiator number to the 2025 Hybrid</b>, so none is printed rather than borrowed. The live 2025 Gas layer holds its radiator number the same way, and the only other Highlander radiator entry is a held 2020-2022 gas record — neither scopes onto the Hybrid. <b>Trap:</b> the Hybrid’s cooling system has two circuits (engine circuit 10.5 US qt and power control unit circuit 2.0 US qt, both verified live at this scope) — confirm the radiator’s circuit and its fan/shroud fitment by VIN before ordering, and never substitute the gas car’s radiator on a part-number guess. Grey rows are placeholders only.'
 }
 ], [14961,25246,25257]);
-RPF_REGISTER("g|1485", [
+RPF_REGISTER("g|1484", [
 {
 partId: 'key-fob-battery', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Key Fob (Smart Key) Battery — 2025 Land Rover Defender (CR2032, Positive Side UP)',
@@ -800,7 +800,7 @@ rows: [
 companion: 'Verified in Land Rover own handbook text (JLR Topix, read first-hand this run — the same smart-key battery procedure carried in the live 2025 Defender entry from its handbook): when the <b>SMART KEY BATTERY LOW</b> message shows, fit a <b>new and unused CR2032 battery with the positive (+) side upward</b>; use the emergency key blade to separate the smart key body, avoid touching the new battery (finger moisture and oil reduce life and corrode contacts), and if the low-battery warning does not clear, the replacement battery was not new. No verified specific listing yet — grey rows.'
 }
 ], [15684,16517]);
-RPF_REGISTER("g|1605", [
+RPF_REGISTER("g|1604", [
 {
 partId: 'engine-specs', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 Ram 2500 (6.7L Cummins High-Output Turbo Diesel — 430 hp / 1,075 lb-ft, TorqueFlite HD 8-Speed, Verified for 2026 in Ram Primary Sources)',
@@ -822,7 +822,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ram\'s own 2026 Ram 3500 Capability material (ramtrucks.com, read first-hand this run) rates the <b>available High-Output 6.7L Cummins Turbo Diesel at 430 maximum horsepower and 1,075 lb-ft</b>, with <b>maximum diesel towing 36,610 lb and maximum diesel payload 6,050 lb, properly equipped</b> — the towing figure no other Ram reaches. The genuine 2026 Owner\'s Manual (E5) carries full 6.7L diesel sections — fuel and biodiesel rules (pp.347-348), fluids (pp.350-351), capacities (p.354) and its own diesel Maintenance Plan (pp.291-293) — <b>the HD book integrates the diesel; no separate Cummins supplement was needed or used</b>. The HO is the only diesel in the 2026 3500 material read — the lower-output chassis-cab diesel tune is a different truck and is never scoped here. Grey rows.'
 }
 ], [19523,19565]);
-RPF_REGISTER("g|1912", [
+RPF_REGISTER("g|1911", [
 {
 partId: 'rear-brake-pads', make: 'Volkswagen', model: 'Golf R', y0: 2025, y1: 2025,
 title: 'Rear Brake Pads — 2025 Volkswagen Golf R (Axle Set — Number HELD, Confirm By VIN)',
@@ -844,7 +844,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [25214,25252]);
-RPF_REGISTER("g|1943", [
+RPF_REGISTER("g|1942", [
 {
 partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod Inner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -886,7 +886,7 @@ rows: [
 companion: 'Inner tie rod (rack end) PNC 45503; Moog EV433 is the catalog cross in the Moog 6-lug package deal (2x EV433, 4WD 1995-2004 / PreRunner 1998-2004). Toyota lead 45503-39075 family appears in steering-gear cross lists (44250-04010 gear cross mentions 45503-39065/39066/39085 variants by year) — exact year number HELD. Count threads / mark the outer end position before removal, then align. Worn inners show as play at 3-and-9 with the boot pulled back. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25937,26156,29903,33538]);
-RPF_REGISTER("g|2132", [
+RPF_REGISTER("g|2127", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2002,
 title: 'Oil Filter — 2001–2002 Chevrolet Silverado 2500HD (8.1L V8 GAS)',

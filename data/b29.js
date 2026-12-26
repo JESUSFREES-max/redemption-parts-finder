@@ -496,7 +496,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — the 2025 Owner Manual p.8-17 directs checking the condition and connections of <b>all cooling system hoses and heater hoses</b>, replacing any that are swollen or deteriorated — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book heater-hose page was read first-hand this run</b>. Routing, diameters, quick-connect designs and numbers were not printed in that book — HELD by position and VIN here too. Heater hoses are part of the cooling job audit, not an afterthought: clamps, connectors and every disturbed seal join it. The coolant is verified for 2024 in the 2024 manual table read this run: <b>phosphate-based ethylene glycol</b> (system 9.62 US qt / 9.1 L). Grey rows.'
 }
 ], [13771,13975,14216,25567]);
-RPF_REGISTER("g|1421", [
+RPF_REGISTER("g|1420", [
 {
 partId: 'engine-oil', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Honda Passport (3.5L V6, 0W-20, 5.7 US qt With Filter / 5.4 US qt Without)',
@@ -518,7 +518,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed p.553, read first-hand: <b>recommended Honda Genuine Motor Oil 0W-20, or API service SN or higher grade 0W-20</b>; capacity <b>change 5.4 US qt (5.1 L)</b>, <b>change including filter 5.7 US qt (5.4 L)</b>. The oil-change procedure (printed pp.479-480) repeats 5.7 US qt including filter. Maintenance Minder main item A is oil only, B is oil and filter; if no message appears within 12 months, change the oil every year. Grey rows.'
 }
 ], [15143,15179]);
-RPF_REGISTER("g|1534", [
+RPF_REGISTER("g|1533", [
 {
 partId: 'wiper-blades-rear', make: 'Hyundai', model: 'Santa Fe', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Hyundai Santa Fe (Rear Wiper With Washer Standard — Size HELD)',
@@ -540,7 +540,7 @@ rows: [
 companion: '<b>Held honestly:</b> rear-blade sources for the 2026 car conflict — one fitment family lists a 14 in rear blade for a set it extends to 2026, while the 2020-2025 car\'s rear blade in this catalog\'s sources is 16 in — and no Subaru primary source settles the seventh-generation size, so none is printed. Measure the blade coming off YOUR liftgate before ordering. Grey rows are placeholders only.'
 }
 ], [17138,17178]);
-RPF_REGISTER("g|1908", [
+RPF_REGISTER("g|1907", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
 title: 'Engine Air Filter — 2023 Mercedes-Benz S-Class (Number HELD For 2023, By Engine/VIN — See Companion)',
@@ -562,7 +562,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read first-hand this run prints an air element number for either 2023 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2023; how many elements a 2023 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24644,24815]);
-RPF_REGISTER("g|1991", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'key-fob', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Key Fob - 2016 Honda CR-V 2.4L K24W9 (HELD)',

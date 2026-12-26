@@ -567,7 +567,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda catalog or brake-maker (Brembo / Akebono / TRW) line pinning a front pad set number or FMSI shape to the Prologue was verified in any year. Regenerative braking does most of the slowing, so pads wear slowly — but wear is not a part number. Read the number off the old pads or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14029,21052,21224]);
-RPF_REGISTER("g|1480", [
+RPF_REGISTER("g|1479", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'SQ7', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Audi SQ7 (VW 511 00, SAE 0W-40, 9.5 L With Filter)',
@@ -599,7 +599,7 @@ rows: [
 companion: 'V8 cars only. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, which verified for those cars by name: <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong. The same underhood-sticker rule from the 2025 manual applies: the sticker on your car is the final word. Grey rows.'
 }
 ], [15627,15737,15738]);
-RPF_REGISTER("g|1765", [
+RPF_REGISTER("g|1764", [
 {
 partId: 'wheel-hub-assembly', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Wheel Hub / Bearing Assemblies — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
@@ -691,7 +691,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a hub or bearing number for the 2026 N car, which carries 400 mm front brakes and 275-section tires — loads no standard hub listing was verified against. Numbers HELD by corner and VIN. Grey rows are placeholders only.'
 }
 ], [22034,22067,22111,22191,22226,22265,22309,22344,22486]);
-RPF_REGISTER("g|1767", [
+RPF_REGISTER("g|1766", [
 {
 partId: 'side-mirror', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Side Mirrors — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — Feature Splits by Trim)',
@@ -813,7 +813,7 @@ rows: [
 companion: 'Volkswagen Newsroom 2026-lineup release (read this run): <b>S Plus models receive a factory-installed HomeLink mirror</b> — that is the INTERIOR rearview mirror, not a door mirror, and it is verified here only so the two are never confused on a parts order. <b>HELD:</b> no VW primary source read this run prints a 2026 door-mirror number; mirrors on this car can carry signal, camera and folding equipment, so they are bought by side, trim and VIN. Grey rows.'
 }
 ], [22045,22073,22124,22166,22286,22300,22328,22385,22415,22521,22561,22601]);
-RPF_REGISTER("g|1786", [
+RPF_REGISTER("g|1785", [
 {
 partId: 'key-fob', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Key Fob / Smart Key — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -835,7 +835,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a smart-key or transmitter part number for the 2026 N car. Key numbers HELD by VIN; a new key is a programming job, not just a part sale. (The key-fob BATTERY is its own entry in this batch.) Grey rows are placeholders only.'
 }
 ], [22296,22474]);
-RPF_REGISTER("g|1852", [
+RPF_REGISTER("g|1851", [
 {
 partId: 'headlight-assembly', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 BMW 5 Series (Each Side By VIN — Number HELD)',
@@ -857,7 +857,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Porsche primary source read this run prints a 2026 lamp assembly number or lighting type, so neither is printed. The assembly splits by side and by lighting equipment, so confirm by VIN and by the lamp fitted to the actual car before ordering. Carried context from the 2025 layer, labelled as such: that layer records LED units serviced at the assembly level. This scope is new in the 2026 layer (the 2025 layer carried lighting under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23045,23125]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Trunk / Liftgate Weatherstrip - 2010-2015 Toyota Prius (HELD)',

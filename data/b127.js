@@ -678,259 +678,7 @@ rows: [
 companion: '<b>Held honestly:</b> no CVT assembly number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 gas entry — so none is printed. <b>Verified context:</b> Toyota Newsroom\'s 2026 release confirms the gas car is a <b>2.0L with a Dynamic-Shift CVT</b> (launch gear plus pulley system) and its fluid is CVT Fluid FE (own entry, verified for 2026). A complete-transmission purchase is a VIN-and-core-charge decision at a Toyota counter, never a year-range listing. Grey rows are placeholders only.'
 }
 ], [12723,13266,13471,13472,13632,13967,17818,17987,18032]);
-RPF_REGISTER("g|1414", [
-{
-partId: 'tpms-sensor', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
-title: 'TPMS Sensor — 2025 Lexus GX 550 — HELD (Two-Wheel-Set System Verified, Sensor Number Held)',
-oemBrand: 'Lexus spec', oemPart: 'TPMS sensor — number HELD',
-rows: [
-{ brand: 'Lexus spec', part: 'TPMS sensor (by VIN)', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus spec', part: 'TPMS sensor (by VIN)', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly, with the system facts verified first-hand stated:</b> Lexus GX 550 Owner Manual, viewer pp.500 and 502 (printed pp.497 and 499) — the tire pressure warning system <b>registers two wheel sets (Set 1 / Set 2), registers new sensor ID codes through the center display, and requires wheel-position registration after a set change</b>. But no page read this run pins a 42607- sensor number to this truck, so none is headlined — sensors are protocol-specific and a same-looking Toyota sensor is not automatically this truck sensor. Confirm by VIN and re-register IDs after any swap. Grey rows are placeholders only.'
-},
-{
-partId: 'tpms-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'TPMS Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'TPMS Sensor — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'TPMS Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'TPMS Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS wheel sensors are the equipment on US-market cars of this year — honestly stated: the 2013 sedan Owner’s Manual heads its section \"TPMS (if equipped)\" and prints no sensor part number, so the fitment is stated from the US-market equipment pattern, not from a Hyundai number read in this build, and no number is printed. A sensor is replaced when its battery dies or it is damaged at a tire change; the system is re-checked after any sensor swap. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner’s Manual (US edition, Hyundai Motor America) and the 2013 Elantra (MD) Hyundai service manual Body Specifications, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'TPMS Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> tire pressure monitoring sensors ARE fitted - the 2011 RX uses a direct-type TPMS (the Monroney equipment record for this model year lists direct-type tire pressure monitoring); each wheel\'s sensor is a specific part that must be learned to the car, and its number was not verified in this build, so a sensor is ordered by VIN and relearned, never bought as a universal sensor on a guess. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'TPMS Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in the wheels; their number/frequency was not verified in this build - a sensor fault is proven by a TPMS tool read before ordering, and new sensors are relearned after fitting. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1437: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'TPMS Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in the wheels; their number/frequency was not verified in this build - a sensor fault is proven by a TPMS tool read before ordering, and new sensors are relearned after fitting. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'TPMS Sensor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensing IS fitted on this car (form - direct wheel sensors vs indirect ABS-based - was not verified in a primary Honda source read in this build); if the car uses indirect sensing there is no wheel sensor to buy - confirm the system form on the car before ordering a sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'TPMS Sensor - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensing IS fitted on this car (form - direct wheel sensors vs indirect ABS-based - was not verified in a primary Honda source read in this build); if the car uses indirect sensing there is no wheel sensor to buy - confirm the system form on the car before ordering a sensor. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'TPMS Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in each road wheel; their numbers were not verified in this build - a sensor fault is proven by scan-tool activation testing before ordering, and sensors are relearned after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1511-1515). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'TPMS Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted; their number and frequency were not verified in this build - a sensor fault is proven by scan tool and the failed corner identified first, and sensors are relearned after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'TPMS Sensor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted; their number and frequency form were not verified in this build - the sensor form is matched to the sensor removed before ordering, and sensors are relearned/programmed to the car after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'TPMS Sensor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted; their number was not verified in this build - a sensor fault is proven by scan-tool activation and battery testing before a sensor is condemned, and a replacement requires relearn/programming to the specific car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1644-1648, Q50 VR30 exhaust, belts, heating, lighting, wipers, batteries, wheels and ignition). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'TPMS Sensor - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted (one per road wheel); their number/frequency was not verified in this build - a sensor is matched by frequency and form off the removed sensor, and relearned after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1686-1690). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'TPMS Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> DESIGN SPLIT caution: earlier B8 cars use direct TPMS with a sensor in each wheel, while later B8.5 cars use indirect (ABS-based) TPMS with NO wheel sensors at all. Which system a given car takes is decided by its year and equipment - check the actual car before ordering any sensor. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'TPMS Sensor - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on this generation (direct system); their numbers were not verified in this build - a sensor is condemned on proven scan-tool activation testing (a dead sensor battery is the usual failure), and sensor service kits are renewed whenever a tire comes off the rim. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'TPMS Sensor - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in the wheels; no sensor number or frequency figure was verified in this build, so none is printed - a sensor is condemned on proven scan-tool evidence by wheel position after tire pressures are proven correct, and a renewed sensor is relearned to the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'TPMS Sensor - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on every form in this range (direct system - the sensor is part of the valve assembly); no sensor number or frequency was verified in this build, so none is printed - a sensor is condemned on proven scan / trigger-tool evidence after tire pressure is set to the door-jamb label, and sensors are relearned to the truck after replacement or rotation per the Ford procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'TPMS Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in every road wheel on every form in this range (direct system - the sensor is part of the valve assembly); no sensor number or frequency was verified in this build, so none is printed - a sensor is condemned on proven scan / trigger-tool evidence after tire pressure is set to the door-jamb label, and sensors are relearned to the truck after replacement or rotation per the GM procedure. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'TPMS Sensor - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in this range; no sensor number was verified in this build, so none is printed - condemned on proven sensor evidence (dead battery / no-read at the sensor), and sensors are relearned after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'TPMS Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> tire pressure monitoring sensors ARE fitted in every road wheel on every form in this range; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven no-transmit or battery-dead evidence with a TPMS tool after a relearn attempt, and valve-stem service parts are renewed whenever a tire is dismounted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'TPMS Sensor - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted in the wheels on every form in this range - the sensor is also covered in the Wheels entries, shown here under this part name; no sensor number was verified in this build, so none is printed - a sensor is condemned on proven no-transmit or battery evidence at that wheel after a relearn is ruled out, and sensors are relearned after replacement. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'TPMS Sensor - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> TPMS sensors ARE fitted on every form in this range; no sensor number was verified in this build, so none is printed - sensor form follows the wheel fitted, and sensors are relearned to the truck after replacement per the owner manual procedure. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'TPMS Sensor — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tire-pressure monitoring arrived on these trucks across this range and was not universal on 2500HD forms - whether a given truck carries sensors at all is read from the truck fitted (valve form and the dash telltale), and no sensor is listed for a truck that never had the system. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'TPMS Sensor — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'TPMS Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'TPMS Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
-title: 'TPMS Sensor \u2014 2018\u20132022 Honda Accord',
-oemBrand: 'Honda (OEM reference)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'tpms-sensor', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
-title: 'TPMS Sensor \u2014 2021\u20132024 Chevrolet Tahoe',
-oemBrand: 'GM (OEM reference)', oemPart: 'TPMS Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [15088,26278,26701,26944,27161,27379,27589,27807,28033,28662,29063,29454,29575,29808,30236,30457,30473,30849,31035,31403,31623,34445,36035,37754,38269]);
-RPF_REGISTER("g|1492", [
+RPF_REGISTER("g|1491", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Audi SQ8 / RS Q8 (MANN HU 7049 z, Audi 06M115561H Family)',
@@ -962,7 +710,7 @@ url: 'https://www.amazon.com/dp/B09X37ZCDQ?tag=redemptionm06-20' },
 companion: 'CARTRIDGE element — the V8 cars use the SAME element as the V6 car. Disclosure: carried forward from this catalog\'s live SQ8 and RS Q8 entries, verified for those cars by name there (MAHLE data for the <b>OX 1184D</b> names the SQ8 quattro and the Q8 (4MN) RS Mild Hybrid quattro, OE refs 06M115561E / H, kit 06M198405F, MANN <b>HU 7049 z</b> cross). <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Grey rows.'
 }
 ], [15740,15741]);
-RPF_REGISTER("g|1538", [
+RPF_REGISTER("g|1537", [
 {
 partId: 'engine-air-filter', make: 'Subaru', model: 'Outback', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Subaru Outback 2.5L (Number HELD — New Generation)',
@@ -994,7 +742,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda primary source read this run and no live catalog entry pins an engine air filter number to the Civic Hybrid\'s airbox, so none is printed. The gas car\'s element (17220-5BA-A00, own entry) is NOT extended to the hybrid — the hybrid airbox is a different part until a Honda catalog line proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17149,17160,17980]);
-RPF_REGISTER("g|1560", [
+RPF_REGISTER("g|1559", [
 {
 partId: 'steering-rack', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
 title: 'Steering Gear / Rack (Electric) — 2026 Nissan Rogue (Number HELD — No Hydraulic Rack or Pump on This Car)',
@@ -1096,7 +844,7 @@ rows: [
 companion: '<b>Held honestly:</b> no steering gear / rack part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Verified context for 2025:</b> the 2025 Owner Manual specifications, read first-hand this run, give steering <b>free play of less than 1.2 in. (30 mm)</b>, and Toyota USA\'s 2025 release verifies the assist context — <b>Toyota Safety Sense 3.0 Lane Departure Alert with Steering Assist and Lane Tracing Assist act through the steering system</b>, with Lane Change Assist and Traffic Jam Assist added on Limited — so the rack is an electric-assist, driver-support-integrated unit, never a gasoline-Toyota hydraulic rack, and the live 2024 power-steering-fluid entry already records that this car takes no steering fluid (EPS). <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17769,22008,22060,22094,22165,22185,22227,22266,22310,25737]);
-RPF_REGISTER("g|1733", [
+RPF_REGISTER("g|1732", [
 {
 partId: 'sway-bar-bushing', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Sway Bar Bushings — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1158,7 +906,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a stabilizer-bushing number — and no Tesla page printing a stabilizer-bar diameter — for the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. <b>Verified 2025 service context (Tesla\'s 2025 Model Y Service Manual, read first-hand):</b> the front suspension specification names a <b>stabilizer bar</b> (the rear bar and its links are likewise serviced in the manual — rear bar-to-subframe bolts are check-torqued in its rear-suspension procedure), and the manual\'s general <b>bushing service limits</b> govern these rubber parts: a bushing demonstrating a <b>20% or greater decay in stiffness</b> versus a new part should be replaced, and bushing <b>play is 0 mm</b> (elastic play allowed, no contact with other surfaces) — while rubber folds and non-detrimental cracks alone are NOT a replacement reason. <b>Trap:</b> bushings are sized to the bar, and bar diameters published in secondary/Juniper-era coverage were seen this run but are NOT printed here because no primary Tesla source read this run states one — and the pre-refresh and Juniper 2025 cars cannot be assumed to share a bar. Measure the bar on the car with a caliper and confirm by position and VIN before ordering. Grey rows are placeholders only.'
 }
 ], [20904,20943,21070,21198,21241,25111]);
-RPF_REGISTER("g|1860", [
+RPF_REGISTER("g|1859", [
 {
 partId: 'transmission-fluid', make: 'BMW', model: '7 Series', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 BMW 7 Series (8-Speed Automatic (S8) Verified For 2026 — Fluid Spec And Capacity HELD)',
@@ -1180,7 +928,7 @@ rows: [
 companion: 'Verified for 2026: every 2026 X6 in scope runs an <b>Automatic (S8)</b> — an 8-speed automatic (EPA FuelEconomy.gov 2026 listings, read first-hand this run: Automatic (S8) on both the xDrive40i and the M60i). <b>Held honestly:</b> no source read this run prints the 2026 ATF specification, bottle number or capacity, so none is printed — the live 2025 layer held this same scope on the same basis (the 2025 book prints no transmission fluid specification, bottle number or capacity). BMW treats this gearbox fill as a service-data item: fluid, fill quantity and procedure come from BMW service data by VIN. Never substitute a generic multi-vehicle ATF on the strength of a retailer fitment line. Grey rows are placeholders only.'
 }
 ], [23283,23360]);
-RPF_REGISTER("g|1890", [
+RPF_REGISTER("g|1889", [
 {
 partId: 'oil-filter', make: 'Audi', model: 'SQ8', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Audi SQ8 (4M, 4.0L V8 TFSI — MANN HU 7049 z — CARRIED From The Live 2025 Entry)',
@@ -1202,7 +950,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: CARTRIDGE element <b>MANN HU 7049 z</b> (Audi <b>06M115561H</b> family, kit <b>06M198405F</b>), verified FOR THE RS Q8 BY NAME there — MAHLE application data for the <b>OX 1184D</b> names the Q8 (4MN) RS Mild Hybrid quattro, 3996, and gives OE refs 06M115561E / 06M115561H with the HU 7049 z as its cross. <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24143,24173]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1362,9 +1110,19 @@ rows: [
 { brand: 'GM Genuine (OEM reference)', part: 'Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Wiper Blades \u2014 2010\u20132024 Toyota 4Runner',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 4Runner N280 research, batches 2257-2261). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 2WD vs 4WD, KDSS/X-REAS suspension options and the rare 2010 2.7L take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26251,26491,26916,27133,27360,27570,28216,28458,29233,29425,30428,31595,34172,34420,36005,37455]);
-RPF_REGISTER("g|2019", [
+], [26251,26491,26916,27133,27360,27570,28216,28458,29233,29425,30428,31595,34172,34420,36005,37455,38554]);
+RPF_REGISTER("g|2017", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

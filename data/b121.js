@@ -590,7 +590,7 @@ rows: [
 companion: '<b>Verified for 2024:</b> Kia\'s own 2024 Sportage book, read first-hand this run, names this joint twice — the Explanation of scheduled maintenance items item is printed as <b>steering gear box, linkage & boots/lower arm ball joint</b> (check the dust boots and ball joints for deterioration, cracks, or damage; replace any damaged parts), and the schedule lists <b>Suspension ball joints</b> as an inspection item (severe use: inspect more frequently). Whether the joint is sold separately or only with the lower control arm on this car is <b>NEEDS CONFIRMATION</b> from Kia service information — do not sell a press-in or bolt-on joint for an arm that only comes complete, and do not import the QL-era joint numbers third-party articles stretch across 2017-2024. Taper, thread and number HELD by side and VIN. Grey rows.'
 }
 ], [14208,22514,22554,22594,25598]);
-RPF_REGISTER("g|1646", [
+RPF_REGISTER("g|1645", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Sierra 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Sierra 2500HD Duramax (DEX-COOL 50/50 — 29.0 qt, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -612,7 +612,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Recommended Fluids table (p.61) specifies a <b>50/50 mixture of clean, drinkable water and DEX-COOL coolant only</b>, and its Capacities table (p.64) prints the <b>engine cooling system at 27.5 L / 29.0 qt</b> (read first-hand this run). Drain and fill at <b>150,000 mi or six years</b> (schedule, p.60). <b>2026 change flagged:</b> the 2025 supplement printed 30.1 qt for this system — the 2026 book\'s 29.0 qt governs 2026 trucks. The separate low-temperature circuit has its own entry. <b>Never mix green conventional coolant into DEX-COOL.</b> Grey rows.'
 }
 ], [19654,19832]);
-RPF_REGISTER("g|1753", [
+RPF_REGISTER("g|1752", [
 {
 partId: 'cooling-fan', make: 'Nissan', model: 'Pathfinder', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Cooling Fan — 2026 Nissan Pathfinder 3.5L V6 (CARRIED — Verified for 2025, Same Generation)',
@@ -644,7 +644,7 @@ rows: [
 companion: '2026 Owner Manual (26OPTIQ_enUS_19235780D) Cooling System (p.281): the Single Power Inverter Module, Accessory Power Module and charger module are kept below a maximum temperature by their coolant loop, and <b>if the temperature rises above this temperature, the electric cooling fan will turn on to cool the coolant</b>; the charging section adds that it is normal to hear fans and pumps running while the car is off and charging. Fan, shroud and module numbers are not printed — HELD by VIN. A fan that never runs, or runs constantly, is a loop diagnosis (pump, sensor, module) before it is a fan sale. Grey rows.'
 }
 ], [21937,22118,22149]);
-RPF_REGISTER("g|1806", [
+RPF_REGISTER("g|1805", [
 {
 partId: 'wiper-motor', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wiper Motors — 2026 Ford Mustang Mach-E (Numbers HELD)',
@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22524,22564,22604]);
-RPF_REGISTER("g|2060", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -737,5 +737,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2021-2024 Tahoe is not an EV/hybrid - it has an engine coolant circuit only, no separate EV system coolant. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'EV System Coolant \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2010-2024 4Runner is not an EV/hybrid - it has an engine coolant circuit only, no separate EV system coolant. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31253,34235,34400,34703,38216]);
+], [31116,31253,34235,34400,34703,38216,38529]);

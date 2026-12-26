@@ -587,7 +587,7 @@ rows: [
 companion: '2025 Chevrolet Blazer Owner Manual 87844715 B p.261: the coolant surge tank is in the engine compartment on the driver side, coolant must be visible in it, and the level is filled to the indicated mark with 50/50 DEX-COOL; capacities are 11.0 qt (2.0L) and 13.7 qt (V6) p.330 and <b>include the surge tank as part of the system</b>. Tank, cap and hose numbers HELD by VIN. Grey rows.'
 }
 ], [12564,14335,14563]);
-RPF_REGISTER("g|1434", [
+RPF_REGISTER("g|1433", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'A4', engine: '2.0L TFSI 40', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Audi A4 40 TFSI (VW 508 00, SAE 0W-20, 5.2 L With Filter)',
@@ -609,7 +609,7 @@ rows: [
 companion: 'FY CAR. Carried forward from this catalog\'s live Q5 verification with disclosure: Audi\'s own 2021 service / fluid-capacity data for the Q5 (FY) lists the 2.0L at <b>VW 508 00 (0W-20), 5.2 L (5.5 qt) with filter</b>, and the live 2021-2025 Q5 entry already scopes that spec to 2025 — the facelift B-cycle engine is built around this oil, and the <b>55 TFSI e plug-in hybrid uses the same 2.0L and the same spec</b>. The 2025 sources read this run confirm the FY powertrains carry over unchanged. <b>Traps:</b> do NOT substitute the pre-facelift VW 502 00 5W-40; a generic 0W-20 without the VW 508 00 approval is NOT this oil; one secondary guide prints 5.9 qt — Audi\'s table says 5.2 L and the table governs. The underhood approval sticker is the final word. Grey rows.'
 }
 ], [15328,15589]);
-RPF_REGISTER("g|1521", [
+RPF_REGISTER("g|1520", [
 {
 partId: 'transmission-fluid', make: 'Kia', model: 'Sorento', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 Kia Sorento 2.5L (8-Speed Automatic — ATF SP4M-1, 6.5 L — Verified in the 2026 Owner\'s Manual)',
@@ -631,7 +631,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 8-speed automatic’s fluid — <b>SK ATF SP4M-1, MICHANG ATF SP4M-1, S-OIL ATF SP4M-1 or Kia Genuine ATF SP4M-1, 6.87 US qt (6.5 L)</b> total fill — is carried from this catalog’s live 2023–2025 Sportage entry (NQ5 manual table; the same fluid family and 6.5 L appear in Kia’s NQ5 webhelp table read this run). The printed figure is a total fill, not a drain amount. The book warns a non-specified fluid, even one marked compatible, can cause shift deterioration and transmission failure. SP-IV fluid from the older Sportage is a different spec. Grey rows.'
 }
 ], [16944,17028]);
-RPF_REGISTER("g|1770", [
+RPF_REGISTER("g|1769", [
 {
 partId: 'brake-caliper', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Brake Calipers — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -743,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22055,22106,22139,22218,22301,22418,22504,22544,25718,25760,25780]);
-RPF_REGISTER("g|1963", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Magnetic Transmission Drain Plug — 2013 Hyundai Elantra (6-Speed Automatic)',
@@ -767,7 +767,7 @@ sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> lev
 companion: '<b>Honest position:</b> the one plug on this gearbox that is fully verified is the nylon level plug — and a magnet does not belong in a nylon plug. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
 }
 ], [26114,27641]);
-RPF_REGISTER("g|2098", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -997,5 +997,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2021-2024 Tahoe uses independent rear suspension with coil springs - there are no leaf springs on this vehicle. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Leaf Spring \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2010-2024 4Runner uses coil springs front and rear - there are no leaf springs. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32361,32463,32573,32675,32777,32879,33077,33190,33298,34837,34943,35132,35167,35281,35389,35497,35890,36218,36509,36792,37537,37838,38132]);
+], [32361,32463,32573,32675,32777,32879,33077,33190,33298,34837,34943,35132,35167,35281,35389,35497,35890,36218,36509,36792,37537,37838,38132,38444]);

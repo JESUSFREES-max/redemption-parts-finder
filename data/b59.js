@@ -928,7 +928,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a pad set number to the 2026 U11, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines rear pad set <b>34216860403</b> from BMW NA\'s F48 bulletin — carried only; confirm by VIN and match the shape against your old pads. Pads are replaced as an <b>axle set</b>. <b>Service note (carried):</b> the rear calipers carry the electric parking brake — put them in service mode with a scan tool before pushing pistons back, never force them. Grey rows are placeholders only.'
 }
 ], [14696,15879,22996,23024,23062,23178]);
-RPF_REGISTER("g|1505", [
+RPF_REGISTER("g|1504", [
 {
 partId: 'washer-fluid', make: 'Mazda', model: 'MX-5 Miata', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Mazda MX-5 Miata (Windshield Washer Only — Book Prints No Reservoir Capacity)',
@@ -950,7 +950,7 @@ rows: [
 companion: 'Spec entry: the 2025 books cover the windshield washer in the DIY maintenance items but print <b>no reservoir capacity and no fluid specification</b> beyond ordinary windshield washer fluid (with antifreeze protection where winters require it) — so no litre figure is asserted here rather than borrowed from another Lexus. One reservoir serves the windshield only: this coupe has <b>no rear wiper and no rear washer</b>. Fill to the neck. Grey rows.'
 }
 ], [15970,16015]);
-RPF_REGISTER("g|1878", [
+RPF_REGISTER("g|1877", [
 {
 partId: 'transmission-fluid', make: 'MINI', model: 'Countryman', y0: 2026, y1: 2026,
 title: 'Transmission Fluid — 2026 MINI Countryman Gas (Automatic AM-S7 Gearbox Verified For 2026 — Fluid HELD, As In The Live 2025 U25 Layer)',
@@ -972,7 +972,7 @@ rows: [
 companion: 'Verified for 2026: the gearbox assignment — EPA FuelEconomy.gov lists every 2026 Cooper Hardtop configuration read this run as <b>Automatic (AM-S7)</b>; there is no manual 2026 car in the EPA list, and the live manual-transmission entry ends at 2022, so no manual entry is built for 2026. HELD honestly: the fluid itself — no 2026 primary source read this run prints a fluid name, number or capacity, and the live Cooper Hardtop layer already HELD the dedicated dual-clutch fluid number for its 2019-on DCT cars. <b>Critical trap carried from the live layer:</b> the F56 Aisin Steptronic ATF 6 bottle (83222355599) in the live automatic entry is for those Aisin cars only and must never be poured into a dual-clutch car on a shared listing — resolve by the transmission code on the car, never by model name. Identify by VIN/unit at a MINI counter. Grey rows are placeholders only.'
 }
 ], [23610,24309]);
-RPF_REGISTER("g|1966", [
+RPF_REGISTER("g|1965", [
 {
 partId: 'pump-union-o-ring', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Pump Union O-Ring — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — pump pipe-union sealing not proven either way)',
@@ -1004,7 +1004,7 @@ rows: [
 companion: 'Held: AISIN pumps ship with gasket/o-ring included (RockAuto WPT-100 info: \'Includes Gasket, O-Ring\') but no standalone Toyota o-ring number for a pump union was verified in a primary source in this hunt. The 5VZ thermostat/inlet ring is 16325-62010 (separate entry) — do not duplicate it here without EPC proof. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26146,26411,33502]);
-RPF_REGISTER("g|2042", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'drive-belt', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt on this car is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29771,29977,30192]);
-RPF_REGISTER("g|2070", [
+RPF_REGISTER("g|2067", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Rear Differential Fluid - LSD - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

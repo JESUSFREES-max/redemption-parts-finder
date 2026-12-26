@@ -534,7 +534,7 @@ rows: [
 companion: '<b>Held honestly:</b> no reservoir or cap number for the 2026 truck was verified this run — the same hold as the live 2025 entry. Never remove the cap with the engine hot. The coolant level is checked between the FULL and LOW lines on the reservoir. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13566,13599,17857]);
-RPF_REGISTER("g|1596", [
+RPF_REGISTER("g|1595", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '5.3L V8', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (5.3L V8 L84 — 355 hp / 383 lb-ft, Verified for 2026 in GMC Pressroom Specifications)',
@@ -557,7 +557,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet (read first-hand this run) lists the <b>5.3L V8 standard on Elevation and AT4</b> at <b>355 hp / 383 lb-ft, bore x stroke 3.78 x 3.62 in (96 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b> — the sheet covers the XL by name, so this is XL verification, not a short-Yukon figure borrowed across. The 2026 owner\'s manual (combined Yukon/Yukon XL book) names this engine <b>L84, VIN code D</b>. XL wheelbase is <b>134.1 in (3,407 mm)</b> against the short truck\'s 120.9 in — the engine is shared, the body is not. Grey rows are placeholders only.'
 }
 ], [19131,21244]);
-RPF_REGISTER("g|1693", [
+RPF_REGISTER("g|1692", [
 {
 partId: 'cooling-fan', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Engine Cooling Fan — 2026 GMC Sierra 3500HD (Clutched Fan Verified in Both 2026 Manuals; Number HELD)',
@@ -579,7 +579,7 @@ rows: [
 companion: 'Type <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Engine Fan) states <b>the vehicle has a clutched engine cooling fan</b> — read first-hand this run at the Engine Fan section (the book\'s line: \'The vehicle has a clutched engine cooling fan\'). The 6.6L Duramax supplement (86595977 C, read first-hand this run) carries its own Engine Fan section for the diesel. Fan and clutch numbers are not printed — held by VIN and engine (L8T vs L5P). Grey rows.'
 }
 ], [20209,20242]);
-RPF_REGISTER("g|1695", [
+RPF_REGISTER("g|1694", [
 {
 partId: 'u-joint', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Universal Joint — 2026 GMC Sierra 3500HD (Driveshaft U-Joints Verified as an Inspection Item in the 2026 Owner\'s Manual; Number HELD)',
@@ -601,7 +601,7 @@ rows: [
 companion: 'Item <b>verified as fitted for 2026, size held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Multi-Point Vehicle Inspection, p.367) lists <b>axle boots or driveshaft and u-joints</b> among the systems a trained technician inspects — confirming this HD truck\'s driveshaft u-joints are a service item, while printing <b>no u-joint size, series or part number</b>. Size differs by shaft position, drive and wheelbase — held by VIN and position, measured on the shaft in hand. Grey rows.'
 }
 ], [20225,20244]);
-RPF_REGISTER("g|1789", [
+RPF_REGISTER("g|1788", [
 {
 partId: 'brake-master-cylinder', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Brake Master Cylinder — 2026 Genesis GV70 (Number HELD)',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a master-cylinder number for the 2026 car, and on a modern EV the hydraulic unit may be an integrated brake-boost/master module rather than a standalone cylinder — the GM catalog line by VIN decides what the service part actually is. Do not order a gas-Equinox cylinder on name similarity. Grey rows are placeholders only.'
 }
 ], [22380,22422]);
-RPF_REGISTER("g|2021", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
 title: 'Magnetic Differential Drain Plug (Transfer Case + Rear Differential) — 2016–2020 Kia Sorento AWD',

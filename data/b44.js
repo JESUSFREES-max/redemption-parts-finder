@@ -748,7 +748,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no R53 owner-book page read this run states the drain-plug washer or its torque, so neither a washer number nor a torque is printed — unlike the Murano, whose 2026 book prints both (Batch 985); that car\'s washer practice is <b>not borrowed</b> across models. Treat the washer as a replace-at-service audit item and confirm its number by VIN. Grey rows are placeholders only.'
 }
 ], [13096,13262,14790,21850,21963]);
-RPF_REGISTER("g|1583", [
+RPF_REGISTER("g|1582", [
 {
 partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Chevrolet Colorado (13.3 in / 337 mm, Verified for 2026 in Chevrolet Pressroom — Rotor Number HELD)',
@@ -770,7 +770,7 @@ rows: [
 companion: 'Spec entry — <b>dimensions read for 2026, number held</b>: 2026 Canyon specification data read first-hand this run prints <b>rear brake rotor diameter 13.3 in</b> on the same 4-wheel disc / DuraLife system verified in GM order data. The rear rotor part number was not verified in a GMC catalog line this run, so it stays HELD — measure the disc coming off and confirm by VIN. The rear calipers work with the <b>electric parking brake</b> (the 2026 manual\'s Electric Parking Brake section) — use the service procedure, never force a piston back. Axle pairs. Grey rows.'
 }
 ], [19034,20293]);
-RPF_REGISTER("g|1590", [
+RPF_REGISTER("g|1589", [
 {
 partId: 'tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Tires by Size — 2026 GMC Yukon (275/60R20, 275/50R22, 285/40R24 — Verified for 2026 in GMC Pressroom Specifications)',
@@ -792,7 +792,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>275/60R20, 275/50R22 and 285/40R24</b> for the combined Yukon/Yukon XL line. <b>XL note:</b> the sheet does not split tire sizes by wheelbase, but the XL\'s longer wheelbase DOES change the turning circle (13.2 m on 20/22-in, 13.6 m on 24-in, against 12.0/12.4 m short) — a wheelbase effect, disclosed rather than hidden. The Tire and Loading Information placard on YOUR driver\'s door jamb governs size and cold pressure. Grey rows are placeholders only.'
 }
 ], [19118,21261]);
-RPF_REGISTER("g|1794", [
+RPF_REGISTER("g|1793", [
 {
 partId: 'coolant-reservoir', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Genesis GV70 (Number HELD)',
@@ -814,7 +814,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a reservoir part number for the 2026 N car. Reservoir numbers HELD by VIN; cap pressure and tank shape are read from the part on the car, never from the standard car book. Grey rows are placeholders only.'
 }
 ], [22398,22482]);
-RPF_REGISTER("g|1886", [
+RPF_REGISTER("g|1885", [
 {
 partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Mercedes-Benz EQS SUV (CR2032 3 V — CARRIED From The Live 2023–2025 Layer)',
@@ -836,7 +836,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this cell is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s \'Replacing the key battery\' section states its Requirements plainly: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, use it to open the cover, tap the old cell out, and fit the new cell with the <b>positive pole facing upwards</b>, handled with a lint-free cloth. Mercedes-Benz recommends replacement at a qualified specialist workshop, and the manual\'s danger warning is not decoration: a swallowed button cell can cause severe internal burns within two hours — keep cells away from children and get medical help immediately if one is swallowed. <b>Asymmetry trap, stated plainly:</b> this SUV\'s book names CR2032, so this entry carries it; the EQE SEDAN\'s book retrieved in its own layer never names a cell, so the sedan\'s key entry stays HELD — do not harmonise the two entries in either direction, and do not treat a family claim (\'all EQ keys take CR2032\') as a source for either car. Grey rows.'
 }
 ], [24112,24152]);
-RPF_REGISTER("g|1909", [
+RPF_REGISTER("g|1908", [
 {
 partId: 'washer-fluid', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
 title: 'Windshield Washer Fluid — 2024 BMW X7 (BMW Windshield Washer Concentrate Or Equivalent, One Tank — Minimum Fill 0.4 US gal / 2 Liters, Book pp.376-377 — Verified For 2024)',
@@ -858,7 +858,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25087,25116]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -981,7 +981,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26523,29118,29646,30284,31677,34016,35855,36185,36474,36761,37503,37804]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2007", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1174,7 +1174,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26690,26924,27141,27368,27578,27796,28022,28225,28433,29241,29556,30216,30437,31603,33702,34241,34555,36013,37384]);
-RPF_REGISTER("g|2161", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'rear-brake-shoes', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Rear Brake Shoes — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

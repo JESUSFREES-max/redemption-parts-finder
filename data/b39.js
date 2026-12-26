@@ -1248,7 +1248,7 @@ rows: [
 companion: 'P.9-41 Air Conditioner Maintenance: <b>refrigerant specifications are on a label inside the engine compartment; the wrong type could result in a serious malfunction, and service requires a professional, government certified repairer with a special device</b>. The book prints <b>no type and no charge weight for either engine</b> — both are <b>HELD to the label on the car</b>, never carried forward from earlier CX-50 years as 2025-verified. Grey rows.'
 }
 ], [14107,14124,14243,14261]);
-RPF_REGISTER("g|1442", [
+RPF_REGISTER("g|1441", [
 {
 partId: 'headlight-bulb', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Headlights — 2025 Volvo XC90 (LED Lamp Units, No Replaceable Bulb — Assembly by VIN)',
@@ -1340,7 +1340,7 @@ rows: [
 companion: 'Volvo Car USA 2026 XC40 Specifications page (volvocars.com/us/cars/xc40/specifications, read first-hand this run) lists <b>Pixel Technology Headlights</b> and fog lights among the 2026 car\'s features first-hand, and Volvo Car USA 2026 XC40 model page (volvocars.com/us/cars/xc40, read first-hand this run) shows <b>LED headlights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level, exactly as this catalog\'s live XC40 headlight entries found (low beam, high beam, daytime running lights and fog lamps all LED). Assembly numbers split by side and equipment and stay HELD by VIN. <b>Trap:</b> a halogen bulb bought for an LED car fits nothing. Note the REAR of this car is different — see the exterior bulbs entry. Grey rows are placeholders only.'
 }
 ], [15390,15565,15911,15982,16026,16057,16175,21633,22751]);
-RPF_REGISTER("g|1457", [
+RPF_REGISTER("g|1456", [
 {
 partId: 'engine-specs', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 BMW X7 M60i (4.4L Twin-Turbo V8, S68, 4,395 cm3, 523 hp, 553 lb-ft)',
@@ -1372,7 +1372,7 @@ rows: [
 companion: 'BMW Canada (bmw.ca) BMW X7 (G07) technical data page, read first-hand this run: <b>gasoline 48 Volt mild-hybrid, 523 hp, 553 lb-ft, 8-speed automatic, all-wheel drive, 8 cylinders, 4,395 cm3, tank 83 L</b>. bmwusa.com All BMW Models page, read first-hand this run lists the 2026 X7 M60i alongside the xDrive40i. <b>Trap:</b> the M60i is a separate picker model (\'X7 M60i\') elsewhere in this catalog for its service parts — this entry sits under model X7 per this depth build\'s convention, and the engine field is what separates it. Grey rows, reference entry.'
 }
 ], [15475,15697,22888]);
-RPF_REGISTER("g|1504", [
+RPF_REGISTER("g|1503", [
 {
 partId: 'serpentine-belt', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Drive Belt / Timing — 2025 Mercedes-Benz E-Class (Timing Chain Engines — Belt Number HELD, Order by VIN)',
@@ -1404,7 +1404,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run ties a belt number to the 2026 G60, so none is printed — the same hold as the 2025 layer. Routing and length follow the engine (B48 four and B58 six are two different front-end layouts). Carried G60 context from the 2025 layer: timing is by chain on these engines — there is no timing belt on this car. Order by VIN and engine, and compare the new belt\'s length and rib count against the belt removed before fitting. Grey rows.'
 }
 ], [15886,23004,23043]);
-RPF_REGISTER("g|1672", [
+RPF_REGISTER("g|1671", [
 {
 partId: 'fuel-filler-cap', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel Filler Cap — 2026 Ford F-250 Super Duty (Conventional Screw Cap Verified in the 2026 Owner\'s Manual; Gasoline Lifetime In-Tank Fuel Filter; Number HELD)',
@@ -1436,7 +1436,7 @@ rows: [
 companion: 'Filler fact <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Refueling procedure is written around a removable <b>fuel filler cap — turn it to remove, turn it clockwise until it clicks to replace</b> — a conventional tethered screw cap, not a capless filler. This diesel truck\'s cap seals a DIESEL tank (ULSD/B20 — see the fuel entry); the DEF filler is a separate, smaller filler and takes DEF only. Cap and tether part numbers HELD by VIN. Grey rows.'
 }
 ], [19718,19760,19926]);
-RPF_REGISTER("g|1833", [
+RPF_REGISTER("g|1832", [
 {
 partId: 'spark-plugs', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Audi Q3 (Set of 4; 2026 Number and Gap HELD)',
@@ -1458,7 +1458,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run names a plug, gap or interval for the 2026 car, so none is headlined. This catalog held even the 2019-2020 A3 plugs for lack of an A3-by-name primary source — that hold continues. CARRIED CONTEXT (labelled, not 2026 verification): the live 2015-2018 A3 layer verifies NGK PLFER7A8EG for the 8V cars only. Job quantity <b>set of 4</b>, never a single headline. Order by VIN and match a plug removed. Counterfeit iridium plugs are judged on seller and listing evidence, never price alone. Grey rows.'
 }
 ], [22852,23190]);
-RPF_REGISTER("g|1874", [
+RPF_REGISTER("g|1873", [
 {
 partId: 'cabin-air-filter', make: 'Honda', model: 'Civic Si', engine: '1.5L Turbo', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Honda Civic Si (Number HELD For 2026, Order By VIN)',
@@ -1500,7 +1500,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The live 2025 entry is held on the same discipline and is named here only as context: the 2025 GMC Savana owner manual (GMNA-18528035) mentions a passenger compartment air filter only in its inspection list as <b>if equipped</b> and prints no part number, and no live Savana entry in this catalog names one for this van — so no number is headlined and no absence is asserted as fact. Dealer service pages that speak generically of a cabin filter if equipped are template copy, not a GMC fitment. Confirm by VIN whether the actual van is fitted before ordering anything. Grey rows are placeholders only.'
 }
 ], [23462,23532,23542,23552]);
-RPF_REGISTER("g|1905", [
+RPF_REGISTER("g|1904", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Oil Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, Order By VIN — See Companion)',
@@ -1522,7 +1522,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read this run prints a 2022 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24603,24623]);
-RPF_REGISTER("g|2149", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Outlet Pipe O-Ring — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1562,5 +1562,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Turbo Outlet Pipe O-Ring \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no turbocharger on the 2010-2024 4Runner in this range - there is no turbo outlet. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34192,34606,35852,36182]);
+], [34192,34606,35852,36182,38399]);

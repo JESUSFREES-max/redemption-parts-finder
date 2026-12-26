@@ -522,7 +522,7 @@ rows: [
 companion: '<b>Held honestly:</b> No reservoir number was verified for 2026 this run. This hybrid has more than one coolant circuit (engine and power control unit, live coolant entry) — identify which reservoir is on the car before ordering, and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14763,20750]);
-RPF_REGISTER("g|1494", [
+RPF_REGISTER("g|1493", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Audi Q3 (Type and Charge on the Engine-Compartment Sticker — HELD)',
@@ -544,7 +544,7 @@ rows: [
 companion: '<b>Held honestly:</b> as in the 2025 layer, the manual line for this car does NOT print a refrigerant type or charge — the <b>sticker in the engine compartment provides the type and amount</b>, and the refrigerant is flammable, so the system is serviced by qualified technicians only. No 2026 source read this run changes that. <b>Trap:</b> the live catalog\'s 2017 Q7 entry is an <b>R134a</b> car with gram charges — <b>none of that carries to 2026</b>. Read the sticker before any A/C work; this is a recover-and-charge-by-weight job, not a top-off can. Grey rows are placeholders only.'
 }
 ], [15805,20389]);
-RPF_REGISTER("g|1533", [
+RPF_REGISTER("g|1532", [
 {
 partId: 'thermostat', make: 'Hyundai', model: 'Santa Fe', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Thermostat — 2026 Hyundai Santa Fe 2.5L Turbo (Number HELD)',
@@ -606,7 +606,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat number, opening temperature, housing design or integrated-module form for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed, and no conventional thermostat or housing is sold on habit for this generation. The cooling context IS verified for 2026 (own coolant entry): DEX-COOL 50/50 only, system 6.4 qt (6.1 L). Seal and gasket audit with any cooling work. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [17114,17185,17233,17419,17849,17934]);
-RPF_REGISTER("g|1823", [
+RPF_REGISTER("g|1822", [
 {
 partId: 'turbocharger', make: 'Chevrolet', model: 'Blazer', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Turbocharger — 2026 Chevrolet Blazer 2.0L Turbo (LSY Only; Number HELD)',
@@ -628,7 +628,7 @@ rows: [
 companion: 'audiusa.com 2026 Audi Q3 inventory vehicle pages (Audi USA, read first-hand this run): the one 2026 engine is <b>Turbocharged</b> (I-4 DOHC / 16V / Direct Injection / Turbocharged) — the turbo exists on every 2026 US car. <b>HELD on the number:</b> no Audi primary source read this run pins a turbocharger unit number to the 2026 car, so none is printed and no prior-generation unit is carried forward. Confirm by VIN, and plan the oil/coolant feed seals the job disturbs once the number is confirmed. Grey rows are placeholders only.'
 }
 ], [22822,22886]);
-RPF_REGISTER("g|1935", [
+RPF_REGISTER("g|1934", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Brake Rotors — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -868,5 +868,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-rotors', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Front Brake Rotors \u2014 2010\u20132024 Toyota 4Runner',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 4Runner N280 research, batches 2257-2261). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 2WD vs 4WD, KDSS/X-REAS suspension options and the rare 2010 2.7L take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25861,26136,26345,26802,27087,27309,27518,27957,28127,28863,29352,29665,29890,30091,30311,30716,31478,31697,33855,34536,34631,35880,37357,38122]);
+], [25861,26136,26345,26802,27087,27309,27518,27957,28127,28863,29352,29665,29890,30091,30311,30716,31478,31697,33855,34536,34631,35880,37357,38122,38434]);

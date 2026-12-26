@@ -709,7 +709,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Owner Checks in the 2026 book (p.392) print <b>replace Air Conditioning Desiccant every seven years</b> — a complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Grey rows.'
 }
 ], [12984,13316,13450,14318,19427]);
-RPF_REGISTER("g|1638", [
+RPF_REGISTER("g|1637", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Chevrolet Silverado 2500HD (CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -731,7 +731,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
 ], [19626,19794]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1994", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

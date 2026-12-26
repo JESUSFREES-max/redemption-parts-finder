@@ -354,7 +354,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> the 2024 Kia Sportage Owner Manual specifications chapter, read first-hand this run via its published transcription, lists <b>one gas engine — Smartstream G2.5 GDi, 2,497 cc (152.3 cu in), bore x stroke 88.5 x 101.5 mm, firing order 1-3-4-2, 4 cylinders inline</b>; the book prints the displacement as 2,497 (152.3) under a [cu in (cc)] heading — the unit labels are reversed in the book (the same quirk the live 2025 layer disclosed), values left as the car actually is. Same chapter: <b>wheelbase 108.5 in, GVW 4,674 lb FWD / 4,850 lb AWD</b>. EPA FuelEconomy.gov independently confirms the 2024 US gas car: 2.5 L, 4 cyl, Automatic (S8), Regular Gasoline (FWD 28/25/33 mpg, AWD 25/23/26). <b>Fence:</b> Hybrid/PHEV (1.6 T-GDi, separate book, inverter coolant) never sells here; global 2.0/1.6T/diesel cars are not US gas Sportages, and the 2017-2022 QL car (2.4L/2.0T) is a different generation. Engine code/output are not printed in the specifications table read this run and stay HELD. Tucson and 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13696,13730,25558]);
-RPF_REGISTER("g|1717", [
+RPF_REGISTER("g|1716", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifold — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20758,21020]);
-RPF_REGISTER("g|1970", [
+RPF_REGISTER("g|1969", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26160,26424,29682,29907,31066,31290]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -498,9 +498,19 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid battery pack was offered on the 2021-2024 Tahoe - there is no hybrid battery fan. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Hybrid Battery Cooling Fan \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid battery pack was offered on the 2010-2024 4Runner - there is no hybrid battery fan. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34245,34432,34732,38254]);
-RPF_REGISTER("g|2120", [
+], [31118,31396,34245,34432,34732,38254,38566]);
+RPF_REGISTER("g|2115", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -600,5 +610,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Transmission Dipstick \u2014 2010\u20132024 Toyota 4Runner',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 4Runner N280 research, batches 2257-2261). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 2WD vs 4WD, KDSS/X-REAS suspension options and the rare 2010 2.7L take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111]);
+], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509]);

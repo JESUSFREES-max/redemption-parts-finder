@@ -646,7 +646,7 @@ rows: [
 companion: 'The 2024 Venza parks with an electric parking brake with an automatic mode (the towing procedure, p.440, has the driver release the parking brake and turn automatic mode off before a tow). The book prints <b>no actuator number and no rear-pad service-mode procedure</b> in the pages read — HELD by VIN and side. Put the EPB in service mode before rear pad work; forcing the pistons back damages the actuators. Grey rows.'
 }
 ], [14817,14846]);
-RPF_REGISTER("g|1768", [
+RPF_REGISTER("g|1767", [
 {
 partId: 'lug-nuts', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Lug Nuts — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -688,7 +688,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Ford primary source read this run prints a lug-nut part number, thread size or torque for the 2026 car, so none is printed — the 2021 figures in the existing catalog entry (M14 x 1.5, 150 lb-ft) are scoped to 2021 and are NOT carried onto a 2026 car without the 2026 owner book. Read torque from the book for the actual car. Grey rows are placeholders only.'
 }
 ], [22049,22209,22449,22489]);
-RPF_REGISTER("g|1808", [
+RPF_REGISTER("g|1807", [
 {
 partId: 'cabin-air-filter', make: 'Genesis', model: 'Electrified GV70', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Genesis Electrified GV70 (2026 number HELD)',
@@ -710,7 +710,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 cabin filter number. The existing catalog verifies <b>1EA819669</b> for <b>2021-2024</b> cars (with a separate 2025 entry) — neither scope is stretched to 2026 here, and the standing traps from those entries still apply: Chinese-market ID.4 X / Crozz filter numbers are not the US-car filter, and two-filter kits pair the element with a pre-filter. There is NO engine air filter on this car. Grey rows.'
 }
 ], [22539,22579]);
-RPF_REGISTER("g|1934", [
+RPF_REGISTER("g|1933", [
 {
 partId: 'starter', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Starter Motor — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -732,7 +732,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records that its manual lists only the starter switch among inspection checks, and that the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b>; the live 2025 layer\'s engine-specs entry identifies the gas engine as the <b>6.6L V8 (L8T), VIN code 7</b>, and holds the diesel details to the Duramax supplement. Both carried as context only, never as a 2025 starter source. Confirm by VIN and engine before ordering; test the battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
 }
 ], [25810,25826]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'chassis-lubrication', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Chassis Lubrication - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -754,7 +754,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26475,37332]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2094", [
 {
 partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Glow Plugs - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1014,9 +1014,20 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no diesel engine was offered on the US-market 2018-2022 Accord - gasoline and hybrid engines use spark plugs, not glow plugs. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2257: Toyota 4Runner 2010-2024 (N280) whole-car build - 2026-12-26
+{
+partId: 'glow-plugs', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Glow Plugs \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no diesel was offered on the 2010-2024 4Runner in the US - the 4.0L V6 is gasoline, so there are no glow plugs. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758]);
-RPF_REGISTER("g|2112", [
+], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354]);
+RPF_REGISTER("g|2109", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear View Camera - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',

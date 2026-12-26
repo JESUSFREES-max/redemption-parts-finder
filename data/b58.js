@@ -605,7 +605,7 @@ rows: [
 companion: 'P.392 rear turn 21 W amber, back-up 16 W, rear marker (bulb type) 5 W; stop/tail not in the bulb table and LED per pp.334-335. Trunk-lid sedan lamps — hatchback lamps <b>NEEDS CONFIRMATION</b> at best. Positions HELD by VIN. Grey rows.'
 }
 ], [13692,13779,13828]);
-RPF_REGISTER("g|1681", [
+RPF_REGISTER("g|1680", [
 {
 partId: 'fuses-relays', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Toyota Sequoia (Engine-Compartment Type A and Type B Boxes Plus Passenger-Side Panel — Verified for 2026 in the 2026 Owner\'s Manual; Ratings Held to the Box Covers)',
@@ -627,7 +627,7 @@ rows: [
 companion: 'Boxes and rule <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Checking and replacing fuses, printed p.506): replace a blown fuse with a <b>new fuse of an appropriate amperage rating — the rating is found on the fuse box lid</b> — and <b>always use a genuine Lexus fuse or equivalent</b>; only a type A fuse is removed with the pullout tool. The do-it-yourself list (p.478) repeats the rule: a fuse <b>with the same amperage rating as the original</b>. Individual circuit ratings are HELD to the box lids of the truck in front of you rather than printed from another source. Grey rows.'
 }
 ], [19889,20029]);
-RPF_REGISTER("g|1710", [
+RPF_REGISTER("g|1709", [
 {
 partId: 'tpms-sensor', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Chevrolet Trailblazer (System With Tire Fill Alert Verified for 2026 — Sensor Number HELD)',
@@ -659,7 +659,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20559,20582,20644]);
-RPF_REGISTER("g|2040", [
+RPF_REGISTER("g|2037", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -681,7 +681,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29715,30163]);
-RPF_REGISTER("g|2068", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'clutch-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -731,9 +731,19 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no clutch on the automatic-only 2021-2024 Tahoe - no clutch fluid application. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Clutch Fluid \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no clutch on the automatic-only the 2010-2024 4Runner - no clutch fluid application. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31145,36300,36586,36861,38219]);
-RPF_REGISTER("g|2105", [
+], [31145,36300,36586,36861,38219,38532]);
+RPF_REGISTER("g|2102", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',

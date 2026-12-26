@@ -1349,7 +1349,7 @@ rows: [
 companion: '<b>No rear blade length or number is printed</b> in the 2025 book pages read — the Specifications chapter prints no wiper sizes at all. Length is HELD, matched to the blade coming off the car; retailer size charts for this car conflict in the live catalog\'s earlier research and no chart length is republished here as 2025-verified. Grey rows.'
 }
 ], [14115,14132,14251,14269]);
-RPF_REGISTER("g|1460", [
+RPF_REGISTER("g|1459", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X7', engine: '3.0L Turbo (B58)', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 BMW X7 xDrive40i (LCI B58 Cartridge — Number HELD, Order by VIN)',
@@ -1381,7 +1381,7 @@ rows: [
 companion: 'HELD for 2024, exactly as the live catalog already holds this number for the LCI car in every other year. The 2024 xDrive40i is the <b>LCI (facelift) B58</b> car: the pre-LCI cartridge <b>11428583898</b> is verified in this catalog for the 2019-2022 X7 xDrive40i only, the 2024 book prints no filter number, and no primary source read this run names the LCI cartridge for this car — so <b>no number is headlined rather than borrowed across the facelift</b>. Order by VIN and match the element removed. <b>Fence:</b> the S68 V8 cartridge question (held in its own entry above, under the ecs23 flag) is a different filter on a different engine — nothing crosses. Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15479,15700,25027]);
-RPF_REGISTER("g|1732", [
+RPF_REGISTER("g|1731", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -1423,7 +1423,7 @@ rows: [
 companion: '<b>Held honestly:</b> no stabilizer link number for the Prologue was verified in a primary source this run — this entry is new to the Prologue in this catalog. Front and rear links differ; confirm by end and VIN. Aggregator stabilizer-bar diameters for this car are not verification and are not published. Grey rows are placeholders only.'
 }
 ], [20903,20942,21069,21240]);
-RPF_REGISTER("g|1780", [
+RPF_REGISTER("g|1779", [
 {
 partId: 'ac-compressor', make: 'Cadillac', model: 'Optiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'A/C Compressor — 2026 Cadillac Optiq (Also Cools the High-Voltage Battery — Verified in the 2026 Owner Manual; Number HELD)',
@@ -1466,7 +1466,7 @@ rows: [
 companion: '<b>Held honestly:</b> no a/c compressor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> EPA FuelEconomy.gov lists the 2025 car as all-electric (Auto A1, Electricity) — its compressor is an electric high-voltage unit, never a belt-driven compressor from a gas Toyota. <b>Carried, labelled:</b> the live 2026 bZ4X layer records, from the Toyota USA release, a heat pump system serving both heating and air-conditioning, and the live 2024 bZ4X entry likewise treats this as a heat-pump EV system — carried as corroboration only, never as a 2025 source; a Solterra compressor is a different car\'s part until Toyota service data proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22151,22229,22347,25711]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1981", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor (Upstream) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1488,7 +1488,7 @@ rows: [
 companion: '<b>Held honestly:</b> an upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - proven by signal/heater testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26446,27528]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2152", [
 {
 partId: 'sunroof-motor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
 title: 'Sunroof Motor — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',

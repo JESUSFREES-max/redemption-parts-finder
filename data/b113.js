@@ -1251,7 +1251,7 @@ rows: [
 companion: '2024 Venza Owner Manual p.486, read first-hand: 12-volt battery open voltage is <b>12.0 V or higher at 68 F (20 C)</b> (power switch OFF, high beams on for 30 seconds first); if lower, charge the battery. Charging rates: <b>quick charge 15 A max, slow charge 5 A max</b> — never exceed them. The live car-battery-12v entry carries the battery group at 2021-2024 scope. No charger part number is printed or sold here. Grey rows.'
 }
 ], [14626,14773,14821,14855]);
-RPF_REGISTER("g|1415", [
+RPF_REGISTER("g|1414", [
 {
 partId: 'thermostat', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Thermostat — 2025 Lexus GX 550 — HELD (No Lexus Number Or Opening Temperature Read This Run)',
@@ -1273,7 +1273,7 @@ rows: [
 companion: 'Held entry: no thermostat part number or opening-temperature rating was verified in a 2026 primary source this run, so none is printed. The coolant it works in is verified (Motorcraft Yellow VC-13DL-G, WSS-M97B57-A2 — see coolant entry). Match by VIN. Grey rows are placeholders only.'
 }
 ], [15092,21531]);
-RPF_REGISTER("g|1497", [
+RPF_REGISTER("g|1496", [
 {
 partId: 'cabin-air-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Mercedes-Benz E-Class (Replaced At Service B — Number HELD, Order by VIN)',
@@ -1305,7 +1305,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 cabin filter number, so none is printed — the same hold as the 2025 layer, which also recorded the filter as replaced at Service B (carried W214 service context, not a 2026 print read this run). Confirm the element count and number by VIN before ordering; the W213 two-location system (interior filter plus engine-compartment prefilter) is the old car\'s layout and is not assumed here. Grey rows are placeholders only.'
 }
 ], [15859,16540,22976]);
-RPF_REGISTER("g|1601", [
+RPF_REGISTER("g|1600", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '3.0L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (3.0L Duramax Turbo-Diesel — 305 hp / 495 lb-ft, Verified for 2026 in GMC Pressroom Specifications; Late Availability)',

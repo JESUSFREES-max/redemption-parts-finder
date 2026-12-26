@@ -603,7 +603,7 @@ rows: [
 companion: 'Assembly entry — <b>verified for 2024:</b> Kia\'s own 2024 Sportage (NQ5) owner\'s manual, Light bulbs pages, read first-hand this run: the front lamp positions — <b>headlamp low and high beam, position/daytime running lamp, front turn signal, side marker and front fog lamp — are LED Type</b>, and the book\'s LED replacement rule is verbatim: <b>the LED lamp cannot be replaced as a single component because it is an integrated unit; the LED lamp has to be replaced with the unit</b>, with headlamp aiming adjusted by an authorized Kia dealer after an accident or after the assembly is reinstalled. There is therefore no replaceable headlight bulb on this car — a bulb sold for a 2024 Sportage headlamp is a wrong part (the bulb-serviceable lamps are in batch 1303\'s exterior-light-bulbs entry). <b>Held honestly:</b> assembly design, trim splits and part numbers by side are not printed in the owner book — HELD by side and VIN. Grey rows.'
 }
 ], [13691,14222,25613]);
-RPF_REGISTER("g|1419", [
+RPF_REGISTER("g|1418", [
 {
 partId: 'transmission-filter', make: 'Lexus', model: 'GX 550', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Lexus GX 550 — HELD (No Lexus Filter Number Verified)',
@@ -625,7 +625,7 @@ rows: [
 companion: 'Held entry: the 2026 owner\'s manual Motorcraft Parts table (p.452, read first-hand this run) lists <b>no transmission filter at all</b> — unlike the old-body books that named FT-202 (2018-2019) and FT-215 (2020-2021) in this catalog\'s record. Neither old number is carried into 2026. Confirm filter/pan configuration by VIN before any fluid service; the fluid itself is MERCON ULV (see transmission-fluid entry). Grey rows are placeholders only.'
 }
 ], [15101,21523]);
-RPF_REGISTER("g|1661", [
+RPF_REGISTER("g|1660", [
 {
 partId: 'transfer-case-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 Ford F-250 Super Duty 4WD (MERCON LV XT-10-QLVC, 1.9 qt — Not ULV, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -657,7 +657,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Transfer Case Fluid Capacity and Specification section: <b>variant All 1.9 qt (1.8 L) of Motorcraft MERCON LV, XT-10-QLVC, WSS-M2C938-A</b>. Trap carried from the earlier layers and still true: the automatic transmission takes MERCON ULV, the transfer case takes MERCON LV — different fluids. 4WD only; a 4x2 F-450 has no transfer case. Case model and plug numbers HELD. Grey rows.'
 }
 ], [19697,19739,19907]);
-RPF_REGISTER("g|1824", [
+RPF_REGISTER("g|1823", [
 {
 partId: 'front-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Chevrolet Blazer (Axle Set; 2026 Number HELD)',
@@ -709,7 +709,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared pad entry, narrowed to the only 2026 2.0L trim: no Subaru primary source read this run pins a pad number to the <b>2026 Sport</b>, so none is printed, and the GK car’s pad family is not carried over. Note the 2026 Sport’s standard wheel/brake package differs from the 2024–2025 Sport’s (18-inch fitment line-wide for 2026, subaru.com 2026 Impreza model page (Features / Specs & Trims), read first-hand this run) — match the old pads by shape, note the rotor diameter, and confirm the kit by VIN. Axle set with wear hardware. Grey rows are placeholders only.'
 }
 ], [22827,22869,22904,22946,22966]);
-RPF_REGISTER("g|1826", [
+RPF_REGISTER("g|1825", [
 {
 partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Chevrolet Blazer (2026 Sizes and Numbers HELD)',
@@ -751,7 +751,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 front blade sizes or numbers, so neither is printed rather than carried from the G30 or a size aggregator — the same hold as the 2025 layer\'s wiper-blades entry, which this scope splits out for the front pair. Match the blades coming off the car (length per side and connector type) or confirm by VIN; the two sides are not assumed to be the same length. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22837,23005,23038,23046]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2081", [
 {
 partId: 'liftgate-support-strut', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Liftgate Support Strut - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -793,7 +793,7 @@ rows: [
 companion: '<b>Verified negative:</b> a pickup has no liftgate - the tailgate is counterbalanced by its cables/torsion form; there is no liftgate strut to buy. (Topper/cap struts are accessory forms matched to the cap fitted.) (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31382,34180,34405,34708]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'tire-repair-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Tire Repair Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -815,7 +815,7 @@ rows: [
 companion: '<b>Verified negative:</b> no factory tire repair (sealant) kit was fitted to this truck - it carries a real spare tire and jack instead; an aftermarket plug kit is an accessory choice, not the factory equipment for this vehicle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31405,34254]);
-RPF_REGISTER("g|2094", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'ac-expansion-valve', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'A/C Expansion Valve - 2010-2015 Toyota Prius (HELD)',
@@ -837,7 +837,7 @@ rows: [
 companion: 'No EPC valve number captured in this run - held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31952,33711]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'trunk-lid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Trunk Lid - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -959,7 +959,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32603,32705,32909,33114,33331,34870,35055,35314,35530,36057,36368,37979]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
 title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 1500 (CF104 / GM 52485513)',

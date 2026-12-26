@@ -692,7 +692,7 @@ rows: [
 companion: '2025 Sienna Owner Manual pp.586-587, read first-hand: the air conditioning filter must be changed regularly to maintain air conditioning efficiency — power off, open the glove box, slide off the damper, disconnect the claws, detach the glove box, unlock and remove the filter cover and case, and fit the new filter with the <b>UP marks on the filter pointing up</b>; inspect and replace per the maintenance schedule, earlier in dusty or heavy-traffic use, and a dramatic drop in vent airflow means check the filter first; never run the system without a filter. The 2025 book prints <b>no cabin filter part number</b> — HELD by VIN for 2025; numbers in other entries come from other sources and are not extended by this book. Grey rows.'
 }
 ], [14627,14884,14993]);
-RPF_REGISTER("g|1490", [
+RPF_REGISTER("g|1489", [
 {
 partId: 'fuses-relays', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Land Rover Defender (Ratings by Fuse-Box Diagram — No Universal Rating Published)',
@@ -743,7 +743,7 @@ rows: [
 companion: 'Spec entry — no Audi primary source read this run verifies the 2026 fuse assignments or ratings as a publishable universal table, so <b>no fuse rating or location is published here</b>. Replace a fuse only with the rating printed on the fuse-box diagram for the actual car, and treat a repeatedly blowing fuse as a fault to diagnose, not a rating to increase. Grey rows are placeholders only.'
 }
 ], [15695,15811,16526,22885,23203]);
-RPF_REGISTER("g|1501", [
+RPF_REGISTER("g|1500", [
 {
 partId: 'front-brake-rotors', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Mercedes-Benz E-Class (Disc Size/Number HELD — Measure, Order by VIN)',
@@ -785,7 +785,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a disc number or diameter to the 2026 U11, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front disc <b>34116865713</b> at 330 mm (cross-reference level there) — carried only. Discs split by trim and brake option: measure the disc diameter and thickness on the car (minimum thickness is stamped on the disc) and order by VIN. Rotors are replaced in <b>pairs</b>. Grey rows are placeholders only.'
 }
 ], [15880,22997,23025,23179]);
-RPF_REGISTER("g|1800", [
+RPF_REGISTER("g|1799", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Ford Mustang Mach-E (Cell HELD for 2026)',
@@ -857,7 +857,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 fob cell, so none is printed as 2026 verification — the 2026 sources do confirm every 2026 BRZ uses the access key fob with push-button start (press kit and compare sheet, read first-hand this run), so a fob cell exists on every car. This catalog carries <b>CR2032</b> at the <b>2025</b> scope from the live 2022-2024 BRZ manual record (button battery CR2032 or equivalent, positive side facing upward) — that scope is pointed at, not stretched. Match the cell stamped in the fob in hand: the stamp on the cell removed is the final word, and a thinner cell sits loose while a thicker one must never be forced. No reprogramming is needed after a battery change. Grey rows.'
 }
 ], [22498,22538,22578,22625,22665,22711,22785]);
-RPF_REGISTER("g|1812", [
+RPF_REGISTER("g|1811", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -879,7 +879,7 @@ rows: [
 companion: 'Verified for 2026 first-hand this run: the 2026 BRZ Getting Started Guide (Subaru of America, MSA5B2606A) first-service table lists <b>Replace HVAC System A/C filter</b> as a scheduled service item on the 2026 car — the element is a real replacement part on this year, not an if-equipped guess. <b>Number HELD:</b> no source read this run prints the 2026 element number. This catalog headlines <b>Subaru 72880AJ010</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm by VIN or by matching the filter behind the glove box. <b>Warning, carried:</b> the Impreza / Forester / Outback cabin filters (72880FG000 / FL00A / FL000 families) do NOT fit this car. Grey rows.'
 }
 ], [22651,22772]);
-RPF_REGISTER("g|1888", [
+RPF_REGISTER("g|1887", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Audi SQ7 (4M — G12evo Premix G12E0501GRTU — CARRIED From The Live 2020–2024 Layer)',
@@ -911,7 +911,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>G12evo</b> coolant (VW TL 774-L) for every year of this car — Audi TSB 19-19-98 puts model year 2019+ on G12evo and the RS Q8 starts in 2020, so there is no G13 split year here; genuine premix gallon <b>G12E0501GRTU</b> (50/50, ready to use), concentrate G12E100M2. <b>Capacity HELD:</b> no RS Q8 coolant capacity is printed in the live layer, and none is printed here — top up to the reservoir mark. <b>Trap, carried:</b> Zerex G40 is rated TL 774-G (G12++), NOT TL 774-L, so it is not presented as the exact G12evo equivalent. Grey rows.'
 }
 ], [24136,24146,24176]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'coolant-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Flange Seal - 2016-2021 Honda Civic (HELD)',
@@ -963,7 +963,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29880,30914,31262,31693,37212]);
-RPF_REGISTER("g|2089", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
 title: 'Cam Adjuster Magnet Seal - 2015-2020 Ford F-150 (NOT EQUIPPED)',
@@ -1015,7 +1015,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31438,34185,34285,34594,36171]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2130", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',

@@ -823,7 +823,7 @@ rows: [
 companion: '<b>Held honestly:</b> the filter number is not printed in any source read this run — HELD by VIN. What the 2026 book does carry (its contents and the 2026 manual Q&A read this run) is the same cleaning regime: inspect the traction battery air intake vents for clogs and clean them at once if <b>Maintenance Required for Traction Battery Cooling Parts</b> is displayed — continued driving on that message can restrict hybrid battery output. The detailed rules carried from the 2025 book (pp.589-592) — <b>no water or other liquids on the vents, no air blow gun, exclusive filters only, never run without the filters</b> — are labelled carried context, not 2026-verified text. Grey rows are placeholders only.'
 }
 ], [14775,14981,19009]);
-RPF_REGISTER("g|1441", [
+RPF_REGISTER("g|1440", [
 {
 partId: 'lug-nuts', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Wheel Bolts — 2025 Volvo XC90 (Bolts, Not Lug Nuts; 160 Nm / 118 lb-ft for 2025 — CHANGED from 140 Nm)',
@@ -845,7 +845,7 @@ rows: [
 companion: '2025 Volvo XC60 User Manual (mild hybrid book), printed pp.330-331, section 13.4.3, read first-hand this run: the wheels are fastened with <b>wheel bolts</b>; fasten <b>crosswise</b> and <b>tighten to 160 Nm (118 lb-ft)</b>, check with a torque wrench, <b>never use lubricant on the threads</b>, and re-check the fasteners a few days after a wheel change; the plug-in hybrid book prints the same 160 Nm figure. <b>CHANGE FLAGGED:</b> the live 2018-2024 XC60 wheel entry prints 140 Nm (103 ft-lb) from the earlier books — the 2025 books raise it to 160 Nm, so the old figure must not be carried onto a 2025 car. The OE bolt part number, thread, seat and length are not printed in the 2025 books and stay HELD — order by VIN. Grey rows.'
 }
 ], [15386,15561]);
-RPF_REGISTER("g|1508", [
+RPF_REGISTER("g|1507", [
 {
 partId: 'exterior-light-bulbs', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
 title: 'Exterior Light Bulbs — 2025 Jaguar F-Pace (LED Tail Lights — No Bulb Types Verified; Units by VIN)',
@@ -877,7 +877,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the Mk8.5 facelift redesigned the exterior lighting (this catalog\'s 2025 entry), so no bulb type or lamp number is carried from a pre-facelift car, and no bulb table for the 2026 car was read in any source this run. If a lamp is out, identify the unit fitted and order by VIN. Grey rows are placeholders only.'
 }
 ], [16058,16176,22673]);
-RPF_REGISTER("g|1540", [
+RPF_REGISTER("g|1539", [
 {
 partId: 'ac-refrigerant', make: 'Subaru', model: 'Outback', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Subaru Outback (Type and Charge HELD — Underhood Label Governs)',
@@ -899,7 +899,7 @@ rows: [
 companion: '<b>Held honestly:</b> Subaru owner\'s manuals do not print the refrigerant type or charge — the same hold as this catalog\'s live entries for the prior cars — and no 2026 primary source stating them was read this run, so neither is printed rather than borrowed from another year. <b>The underhood A/C label on YOUR car is the authority</b> for type and weighed charge. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
 ], [17182,17421]);
-RPF_REGISTER("g|1736", [
+RPF_REGISTER("g|1735", [
 {
 partId: 'front-brake-rotors', make: 'Infiniti', model: 'QX80', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Infiniti QX80 — HELD (No Number Verified for 2026)',
@@ -1021,7 +1021,7 @@ rows: [
 companion: 'Ford 2026 Technical Specifications: front brakes are <b>power anti-lock discs with 12.1 in outer / 6.5 in inner rotors</b> on the 2026 Transit — the dimensions are verified, the rotor part number is HELD (no Ford source read this run prints one). Measure the disc on the actual van (diameter and thickness) and confirm by VIN before ordering; rotors are replaced in <b>pairs</b>, with pads as an axle set. Grey rows, hunts owed.'
 }
 ], [20975,22053,22104,22137,22179,22216,22416,22502,22542,22582,22684,22724]);
-RPF_REGISTER("g|1830", [
+RPF_REGISTER("g|1829", [
 {
 partId: 'engine-oil', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Audi Q3 (2026 Grade and Capacity HELD — Sticker Governs)',
@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
 ], [22848,23186,23259]);
-RPF_REGISTER("g|1953", [
+RPF_REGISTER("g|1952", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Cam Follower — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1286,7 +1286,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26027,27302,27511,27739,27950,28576,28978,29391,29734,30137,30358,30577,30762,30954,31348,31523,31843,35930,36542,36820,37573,37874,38173]);
-RPF_REGISTER("g|1980", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Magnetic Transmission Drain Plug (CVT) — 2016 Honda CR-V (2.4L K24W9)',
@@ -1327,7 +1327,7 @@ sizeNote: '<b>Plug:</b> Honda 90081-PX4-003, catalogued as BOLT, PLUG (18MM), wa
 companion: 'The CVT drain plug on this car. A magnetic plug here is worthwhile — CVT wear metal is fine and the factory plug is plain — but Redemption will not print a pitch Honda does not publish. Measure the old plug (an M18 thread gauge reading settles it in seconds) and the M18x1.5 magnetic candidates above become a verified fit. Level is set at the check plug; there is no dipstick (see Transmission Dipstick in this catalog).'
 }
 ], [26387,27202,31665]);
-RPF_REGISTER("g|1985", [
+RPF_REGISTER("g|1984", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1359,7 +1359,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26466,29721,31182]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1549,9 +1549,19 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Rear Wiper Blade \u2014 2010\u20132024 Toyota 4Runner',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 4Runner N280 research, batches 2257-2261). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 2WD vs 4WD, KDSS/X-REAS suspension options and the rare 2010 2.7L take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26721,26918,27135,27813,28012,28647,28845,29235,29427,29588,29994,30209,34722,36007,36323,36607,37635,37934,38244]);
-RPF_REGISTER("g|2035", [
+], [26721,26918,27135,27813,28012,28647,28845,29235,29427,29588,29994,30209,34722,36007,36323,36607,37635,37934,38244,38556]);
+RPF_REGISTER("g|2032", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1583,7 +1593,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the dampers on this car are covered in the front-suspension-strut and rear-shock-absorber entries - order from those entries. This general view exists so the dampers are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29673,29898,30099]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Auxiliary Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

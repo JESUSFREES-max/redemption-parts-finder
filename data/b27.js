@@ -465,7 +465,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints 2026 front blade lengths or numbers, so neither is printed — the same hold as the 2025 layer, which printed the replacement-position procedure but no lengths. Match the blades coming off the car (length per side and connector type) or confirm by VIN. Blades are a <b>pair</b> — the two sides are not assumed to be the same length. Grey rows are placeholders only.'
 }
 ], [14676,14715,23082]);
-RPF_REGISTER("g|1787", [
+RPF_REGISTER("g|1786", [
 {
 partId: 'front-suspension-strut', make: 'Toyota', model: 'Crown Signia', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Front Struts — 2026 Toyota Crown Signia (2.5L Hybrid)',
@@ -487,7 +487,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no GM source read this run prints a front strut number for the 2026 car. Chevrolet Canada verifies only the trim-level context — <b>\'Ride and Handling suspension\'</b> — so strut valving may split by trim/wheel package and is bought by VIN. This is a heavy EV; gas-Equinox struts are a different car and never apply. Job label <b>pair</b> where both sides are replaced. Grey rows are placeholders only.'
 }
 ], [22303,22426]);
-RPF_REGISTER("g|1834", [
+RPF_REGISTER("g|1833", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Coolant — 2026 Audi Q3 (2026 Additive and Capacity HELD)',
@@ -519,7 +519,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 coolant additive standard or system capacity, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2024 A6 C8 layer verifies <b>G12evo (TL 774 L)</b>, genuine premix jug G12E0501GRTU, from that car\'s manual — do not stretch that verification to the new-generation 2026 car; top up only with the additive named for the actual car, and never mix chemistries. Grey rows are placeholders only.'
 }
 ], [22853,23191,23262]);
-RPF_REGISTER("g|1904", [
+RPF_REGISTER("g|1903", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
 title: 'Engine Air Filter — 2021 Mercedes-Benz S-Class (Number HELD For 2021, By Engine/VIN — See Companion)',
@@ -541,7 +541,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read first-hand this run prints an air element number for either 2021 engine, so none is headlined — the same hold the live 2018, 2019 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2021; how many elements a 2021 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. <b>Facelift note:</b> 2021\'s redesigned front fascia and intakes are styling/airflow changes documented in the pressroom release; no 2021 source read this run states an airbox or element change, so none is claimed either way. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24564,24775]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Spark Plug Wire Set - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -631,9 +631,19 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the V8s in this range are coil-on-plug and the Duramax diesel has no ignition system - there are no spark plug wires on this vehicle. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plug-wires', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Spark Plug Wire Set \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 1GR-FE is coil-on-plug - there are no spark plug wires on the 2010-2024 4Runner. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31135,31338,35918,36243,36533,36812,37562,37863,38161]);
-RPF_REGISTER("g|2082", [
+], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473]);
+RPF_REGISTER("g|2079", [
 {
 partId: 'ignition-control-module', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Ignition Control Module - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -723,5 +733,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> ignition control is integrated into the coil-on-plug / ECM system - there is no separate ignition control module on this vehicle. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Ignition Control Module \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> ignition control is integrated into the coil-on-plug / ECM system - there is no separate ignition control module on the 2010-2024 4Runner. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31339,34354,35920,36245,36535,36814,37564,37865,38163]);
+], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475]);

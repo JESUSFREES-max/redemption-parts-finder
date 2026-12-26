@@ -556,7 +556,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM0C087U, Lubrication system, printed p.697, read first-hand this run): <b>oil capacity 7.7 qt. (7.3 L) with filter / 7.4 qt. (7.0 L) without; oil grade ILSAC GF-6A multigrade; recommended viscosity SAE 0W-20</b>. SAE 0W-20 is the best choice for fuel economy and cold starting; if it is not available, SAE 5W-20 may be used but <b>must be replaced with SAE 0W-20 at the next oil change</b>. <b>Trap: do not borrow a Tundra oil figure — this is the Sequoia manual\'s own table for the hybrid V35A-FTS.</b> Grey rows.'
 }
 ], [15072,19859]);
-RPF_REGISTER("g|1515", [
+RPF_REGISTER("g|1514", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2025, y1: 2025,
 title: 'Headlamps — 2025 Subaru Forester (LED, No Serviceable Headlight Bulb — Verified in the 2025 Bulb Chart)',
@@ -578,7 +578,7 @@ rows: [
 companion: 'US 2025 A5 equipment data read this run lists <b>LED headlights</b> as standard (Premium Plus/Prestige add LED Headlights Plus with digital daytime-running-light signatures) — there is no replaceable halogen/xenon bulb to order, and no bulb code is published. A failed lamp is a dealer/VIN assembly matter (see the headlight-assembly entry). Do not order an H7/H11-style bulb for this car. Grey rows.'
 }
 ], [16389,16438]);
-RPF_REGISTER("g|1576", [
+RPF_REGISTER("g|1575", [
 {
 partId: 'washer-fluid', make: 'Nissan', model: 'Pathfinder', motor: 'Gas', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Windshield Washer Fluid — 2026 Nissan Pathfinder (Reservoir 4.8 L / 1-1/4 gal — CHANGED for 2026, Verified in the 2026 Owner Manual)',
@@ -600,7 +600,7 @@ rows: [
 companion: '2026 Nissan Murano Owner\'s Manual OM26EA 0Z53U0 (©2025 Nissan North America; official book read via disclosed mirror — Nissan USA manuals selector is dynamic) p.558: <b>Genuine NISSAN Windshield Washer Concentrate Cleaner & Antifreeze fluid or equivalent</b>, reservoir capacity (approximate) <b>4.8 L (1-1/4 US gal)</b>. Grey rows.'
 }
 ], [18338,21872]);
-RPF_REGISTER("g|1625", [
+RPF_REGISTER("g|1624", [
 // Batch 931: Chevrolet Silverado 2500HD 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
@@ -624,7 +624,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Chevrolet\'s own 2026 Silverado 3500 HD material (chevrolet.com, read first-hand this run) rates the <b>6.6L V8 gas engine at 401 horsepower and 464 lb-ft of torque</b>, paired with the <b>10-speed Allison automatic transmission</b>. The genuine 2026 Owner\'s Manual (86595931 C, GMNA-19457873, read first-hand this run) identifies the engine in its Engine Specifications table (p.373) as <b>6.6L V8 (L8T), VIN code 7</b> (eighth VIN character), with a preset spark plug gap of 0.95-1.10 mm. <b>3500HD capability, from the same Chevrolet 2026 source — never borrow the 2500HD\'s lower maxima:</b> max available payload <b>7,329 lb</b> (the gas Regular Cab chassis cab tops the range; Crew Cab tops at 6,777 lb), max GVWR <b>14,000 lb</b>, max available GCWR <b>40,000 lb</b>. The 3500HD is the HD truck offered with <b>dual rear wheels and as a chassis cab</b> — both get their own entries below. <b>Two engines only for 2026</b> — this L8T gas V8 and the Duramax diesel (own entry). <b>Trap:</b> same 6.6L displacement as the diesel, a completely different engine; and no Silverado 1500 figure is used anywhere in this batch. Grey rows.'
 }
 ], [19606,19774]);
-RPF_REGISTER("g|1843", [
+RPF_REGISTER("g|1842", [
 {
 partId: 'fuel-tank', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Fuel Tank — 2026 Mercedes-Benz E-Class (2026 Capacity HELD — See Companion; Tank Number HELD)',
@@ -646,7 +646,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) tank tables print All models (not plug-in hybrid) at 16.4 gal, the GLC 350 e at 12.9 gal, and an AMG table naming only the <b>Mercedes-AMG GLC 53 4MATIC+ at 16.4 gal, reserve 1.8 gal</b> — <b>no GLC 63 S E PERFORMANCE tank figure is printed in the 2026 book</b>, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer reports the 2025 book\'s AMG E PERFORMANCE table at <b>17.2 gal (65.0 liters), reserve 2.6 gal (10.0 liters)</b> — labelled carried; do not plan range or order tank hardware off it without confirming by VIN. Part numbers HELD. Grey rows.'
 }
 ], [22988,23065]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2131", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2004,
 title: 'Glow Plugs — 2001–2004 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LB7)',

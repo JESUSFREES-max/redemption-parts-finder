@@ -507,7 +507,7 @@ rows: [
 companion: 'No rear shock, mount or bushing number is printed in the 2024 Venza pages read — HELD by VIN. Replace in pairs and audit the mounts on the same job. Do not borrow RAV4 Hybrid rear hardware numbers for this car without VIN confirmation — shared platform is not shared part numbers. Grey rows.'
 }
 ], [14645,14819,14852]);
-RPF_REGISTER("g|1499", [
+RPF_REGISTER("g|1498", [
 {
 partId: 'transmission-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Transmission Filter / Pan Kit — 2025 Mercedes-Benz E-Class (9-Speed — Kit Number HELD, Order by VIN)',
@@ -539,7 +539,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 pan/filter kit number, so none is printed — the same hold as the 2025 layer and as this catalog\'s other 9-speed entries. Confirm the kit number by VIN in the Mercedes EPC before ordering, and pair the service with the VIN-specified fluid (entry above). Grey rows are placeholders only.'
 }
 ], [15866,16548,22983]);
-RPF_REGISTER("g|1615", [
+RPF_REGISTER("g|1614", [
 {
 partId: 'transfer-case-fluid', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 Ram 2500 6.4L HEMI (Mopar Transfer Case Lubricant for Borg Warner 44-44 and 44-45, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -561,7 +561,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L chassis table (p.352) recommends <b>Mopar Transfer Case Lubricant for Borg Warner 44-44 and 44-45</b>. 4WD trucks only — a 4x2 has no transfer case. The gas Maintenance Plan (p.289) carries the inspect/change lines (change at the stated intervals and for police/taxi/fleet/frequent-towing use). Capacity HELD. Grey rows.'
 }
 ], [19535,19577]);
-RPF_REGISTER("g|1719", [
+RPF_REGISTER("g|1718", [
 {
 partId: 'mass-air-flow-sensor', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Mass Air Flow Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>Held honestly:</b> no mass air flow sensor part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 book\'s Motorcraft Parts table (p.416, batch 1311 run) pins the air filter as FA-1883 (the live 2025 engine-air-filter entry) but prints no MAF number; confirm by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20769,20882,20921,21014,21961,25692]);
-RPF_REGISTER("g|1779", [
+RPF_REGISTER("g|1778", [
 {
 partId: 'wheel-rim', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheels / Rims — 2026 Extension — 2026 Subaru Solterra Electric AWD (Number HELD — No Subaru Catalog Line Verified)',
@@ -645,7 +645,7 @@ rows: [
 companion: 'Cadillac Pressroom 2026 OPTIQ Specifications (read first-hand this run): <b>US wheel size 20 in standard, 21 in optional</b>, matched to the 245/50R20 / 275/40R21 self-sealing fitments, and the turning circle changes with the fitment — <b>37 ft (11.25 m) with the 20 in tire, 37.5 ft (11.44 m) with the 21 in</b>. A replacement wheel must match the original\'s load rating, diameter, width and offset; this is a 5,121-5,342 lb car (Pressroom curb weights), so a light-duty crossover wheel is not a substitute. Wheel part numbers by design/trim HELD by VIN. Grey rows.'
 }
 ], [22110,22132]);
-RPF_REGISTER("g|1831", [
+RPF_REGISTER("g|1830", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -697,7 +697,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V car — do not assume it fits the 8Y car; confirm by VIN or match the element removed. Grey rows are placeholders only.'
 }
 ], [22850,22894,22928,22950,23188]);
-RPF_REGISTER("g|1864", [
+RPF_REGISTER("g|1863", [
 {
 partId: 'cabin-air-filter', make: 'Subaru', model: 'WRX', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Subaru WRX (Number HELD For 2026 — Glove Box / Damper Shaft Carried In Companion)',
@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23342,23632,23653]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2020", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -871,7 +871,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2023", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Distributor Cap & Rotor - 1998 Toyota Corolla 1.8L (HELD)',
@@ -893,7 +893,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: only the 4.3L V6 in this range has a distributor cap and rotor - the V8s are distributorless coil-near-plug and take none. On the V6, cap and rotor are renewed together and a crossfire/misfire under load is the cap proven by inspection for carbon tracking first. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28164,34216]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Distributor Cap & Rotor - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -994,9 +994,19 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> ignition on the V8s is coil-on-plug electronic and the diesel has none - there is no distributor on this vehicle. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'Distributor Cap & Rotor \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> ignition is coil-on-plug electronic - there is no distributor on the 2010-2024 4Runner. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162]);
-RPF_REGISTER("g|2160", [
+], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474]);
+RPF_REGISTER("g|2155", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Transfer Case Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',

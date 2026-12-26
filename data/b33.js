@@ -746,7 +746,7 @@ rows: [
 companion: '2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run), notes on brake fluid: <b>only use a brake fluid approved by Mercedes-Benz in accordance with MB-Freigabe or MB-Approval 331.0</b>; have it regularly replaced at a qualified specialist workshop — brake fluid absorbs moisture, the boiling point falls, and vapor pockets under hard braking impair braking. Read first-hand in the 2026 book this run; the note sits in the general operating-fluids text with no variant exception, so it covers the AMG and plug-in hybrid cars too. The book prints no bottle part number and no fixed year interval — HELD on both. Plain DOT 4 without the 331.0 approval is not the spec. Grey rows.'
 }
 ], [14694,15864,16546,23060]);
-RPF_REGISTER("g|1507", [
+RPF_REGISTER("g|1506", [
 {
 partId: 'washer-fluid', make: 'Jaguar', model: 'F-Pace', y0: 2025, y1: 2025,
 title: 'Washer Fluid — 2025 Jaguar F-Pace (Washer Fluid With Frost Protection — Reservoir Capacity HELD)',
@@ -778,7 +778,7 @@ rows: [
 companion: 'Spec entry: use a proper windscreen washer fluid with frost protection (dilute concentrate per its packaging in cold weather); plain water alone freezes and can split the reservoir and lines. Verified system context (Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run)): <b>automatic rain-sensing windshield wipers are standard on every 2026 trim</b>, so the washer system works with the rain sensor — a dry spray is a washer diagnosis, not a sensor purchase. <b>Capacity HELD:</b> no GTI handbook figure was read first-hand this run, so no litre figure is printed — fill to the neck of the reservoir under the hood. Grey rows.'
 }
 ], [16046,16164,22660]);
-RPF_REGISTER("g|1510", [
+RPF_REGISTER("g|1509", [
 {
 partId: 'lug-nuts', make: 'Cadillac', model: 'XT4', y0: 2025, y1: 2025,
 title: 'Wheel Nuts — 2025 Cadillac XT4 (190 Nm / 140 lb-ft — Verified in the 2025 Book; Thread HELD)',
@@ -800,7 +800,7 @@ rows: [
 companion: 'Verified first-hand this run in the 2025 GMC Savana owner manual (GMNA-18528035) Capacities table (p.248): <b>Wheel Nut Torque 190 Nm, 140 lb ft</b> — do not use a generic lighter chart figure on this heavy van. The live Savana record adds the dual-wheel caution from the 2019 book: dual-rear-wheel nut torque is rechecked at 100, 1,000 and 6,000 miles after a wheel service. <b>Held:</b> thread, seat and GM nut number — not printed in the 2025 book and not EPC-verified this run. Grey rows are placeholders only.'
 }
 ], [16213,16292]);
-RPF_REGISTER("g|1677", [
+RPF_REGISTER("g|1676", [
 {
 partId: 'ac-compressor-oil', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'A/C Compressor Oil — 2026 Ford F-250 Super Duty (PAG YN-12-D Carried From the Verified 2024 Layer; Quantity HELD for 2026)',
@@ -832,7 +832,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> <b>Motorcraft PAG refrigerant oil YN-12-D, WSH-M1C231-B</b> is carried from this catalog\'s verified 2024 Super Duty layer, where the 2024 book printed it paired with this truck line\'s R-134a system. No 2026 primary source read this run prints a compressor-oil change — and none prints a 2026 system quantity either, so the 2024 layer\'s system figure is NOT headlined at 2026 scope: oil quantity follows the service procedure for the component being replaced, and the under-hood label governs the refrigerant side. Grey rows.'
 }
 ], [19726,19768,19934]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'cam-adjuster-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Cam Adjuster Seal (CVVT) — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -864,7 +864,7 @@ rows: [
 companion: '<b>Held honestly:</b> cam adjuster / VVT sealing IS present on both engines in this range (form follows the engine fitted); no seal number was verified in this build, so none is printed - adjuster sealing is renewed when the adjuster or cover is disturbed, and a VVT fault is proven by commanded-versus-actual cam evidence first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26108,29853,31102]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Feed Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
@@ -896,7 +896,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo feed sealing washers ARE fitted on the turbocharged KR15DDT (2022-2025) and do not exist on the PR25DD (2021); no washer number was verified in this build, so none is printed - crush washers are one-time-use hardware, renewed every time the joint is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [30510,30891,31107]);
-RPF_REGISTER("g|2154", [
+RPF_REGISTER("g|2149", [
 {
 partId: 'strut-assembly', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Strut Assembly — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

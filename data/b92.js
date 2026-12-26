@@ -772,7 +772,7 @@ rows: [
 companion: 'Verified for 2026: every US 2026 GLC configuration listed by the EPA runs a <b>9-speed automatic</b> (EPA FuelEconomy.gov 2026 Mercedes-Benz GLC-Class listings (fueleconomy.gov, read first-hand this run): Automatic 9-spd on the GLC 300, GLC 300 4MATIC and AMG GLC 43 listings read this run). <b>Held honestly:</b> no source read this run prints the X254 fluid approval or capacity for 2026, so neither is printed — the same hold as the 2025 layer, whose book printed none either. Do not carry the 2016-2022 GLC transmission-fluid entry (X253 9G-Tronic practice, MB 236.17) forward to 2026 on a shared gearbox name. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [14701,15865,16547,22982,23067]);
-RPF_REGISTER("g|1446", [
+RPF_REGISTER("g|1445", [
 {
 partId: 'spark-plugs', make: 'Porsche', model: 'Macan', engine: '2.9L V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Porsche Macan S / GTS (2.9L EA839 V6, Porsche 9A790560150 / NGK 93560)',
@@ -794,7 +794,7 @@ rows: [
 companion: 'Set of 6. Porsche <b>9A790560150</b> (VAG 06M905606F) — NGK <b>93560 / SILKGR9A7ES</b>. Disclosure: the number stands on this catalog\'s earlier CAYENNE-BY-NAME verification (live 2019-2024 spark-plug entry: NGK application data names the Cayenne (9YA) 3.0 against both numbers there); the 2025 sources read this run print no plug number. A 14 mm bi-hex thin-wall socket is required. Plugs are pre-gapped — no gap figure is printed because none was verified for this car. Grey rows.'
 }
 ], [15446,15518]);
-RPF_REGISTER("g|1486", [
+RPF_REGISTER("g|1485", [
 {
 partId: 'wiper-blades', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 Land Rover Defender (Blade Sizes HELD, Order by VIN)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar handbook sections read this run print no front or rear blade lengths and no Land Rover blade numbers, so none are headlined rather than guessed from a retailer fitment chart. Measure the blades on the car (driver, passenger and rear are three different lengths on most SUVs) and order by VIN. Grey rows are placeholders only.'
 }
 ], [15685,15810,16518]);
-RPF_REGISTER("g|1524", [
+RPF_REGISTER("g|1523", [
 {
 partId: 'oil-filter', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Cartridge 26350-2M000 — Carried from the Live Catalog\'s Maker-Verified MQ4 Entry)',
@@ -867,7 +867,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 2026 manual prints no filter number; <b>26350-2M000</b> is carried from this catalog\'s live 2024-2025 Santa Fe Hybrid entry, where WIX\'s WL10473 application data names the Santa Fe Hybrid year by year for 2024 and 2025 — labelled carried for 2026, confirm by VIN. Cartridge service kit — drain the housing cap first; the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Grey rows.'
 }
 ], [16953,16994,17037,17120]);
-RPF_REGISTER("g|1666", [
+RPF_REGISTER("g|1665", [
 {
 partId: 'headlight-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ford F-250 Super Duty (Low Series H11L/9005LL; Mid/High Series LED, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -899,7 +899,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19707,19749,19917]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2076", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -931,7 +931,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no rear wiper on this vehicle - it is a pickup with a fixed rear window in the cab, so there is no rear blade, arm or motor to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31268,34174,34422]);
-RPF_REGISTER("g|2152", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Cam Follower — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -971,5 +971,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'HPFP Cam Follower - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'cam-follower', make: 'Toyota', model: '4Runner', y0: 2010, y1: 2024,
+title: 'HPFP Cam Follower \u2014 2010\u20132024 Toyota 4Runner (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'HPFP Cam Follower - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'HPFP Cam Follower - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'HPFP Cam Follower - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no high-pressure fuel pump on the 2010-2024 4Runner, so there is no HPFP cam follower. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34196,34361,34671,36255]);
+], [34196,34361,34671,36255,38486]);

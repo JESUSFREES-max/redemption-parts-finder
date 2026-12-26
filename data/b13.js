@@ -286,7 +286,7 @@ rows: [
 companion: 'Pp.263-265: non-approved sealant can damage sensors and is not warranty — <b>GM approved tire sealant only</b>; malfunction light flashes about one minute then stays on. Each sensor has a unique ID matched after rotation/replacement with a <b>TPMS relearn tool</b>, order driver-front, passenger-front, passenger-rear, driver-rear; <b>two minutes for first position, five overall</b>. Tire Fill Alert if equipped: one honk at pressure, multiple honks if over by more than 35 kPa (5 psi). Number/frequency HELD. Grey rows.'
 }
 ], [11162,11210]);
-RPF_REGISTER("g|1564", [
+RPF_REGISTER("g|1563", [
 {
 partId: 'front-brake-pads', make: 'Honda', model: 'Accord', y0: 2026, y1: 2026,
 title: 'Front Brake Pads — 2026 Honda Accord (Axle Set, By VIN — Number HELD)',
@@ -338,7 +338,7 @@ rows: [
 companion: '<b>Held honestly:</b> JL front pads split by brake package (the live entries document a heavy-duty package number for 2019–2023 and hold the rest), and no Mopar line pinning a pad number to the 2026 car was verified this run — so none is printed. Pads are an <b>axle set</b>. Confirm package and number by VIN and compare the shape against the pads coming off. Grey rows are placeholders only.'
 }
 ], [17813,17942,17983,18027,18113]);
-RPF_REGISTER("g|1624", [
+RPF_REGISTER("g|1623", [
 {
 partId: 'fuel-filler-cap', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filler — 2026 Ram 2500 6.7L Cummins (Capless Diesel Filler, Separate DEF Cap — Carried From the Verified 2025 Layer, Numbers HELD)',
@@ -360,7 +360,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the capless diesel filler and separate DEF cap are carried from this catalog\'s verified 2025 Ram 3500 diesel layer. What IS 2026-verified in this batch: the DEF fluid standard (ISO 22241) and the 7.5 gal DEF tank (fuel and fuel-tank entries). The 2026 book\'s filler section was not read first-hand this run, so the hardware fact stays labelled carried. Never put the gasoline cap or a diesel nozzle guard from another Ram line on this filler by analogy. Grey rows.'
 }
 ], [19550,19594]);
-RPF_REGISTER("g|1660", [
+RPF_REGISTER("g|1659", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Transmission Filter — 2026 Ford F-250 Super Duty (FT-202 TorqShift-G 10R100 / FT-221 Heavy-Duty TorqShift 10R140, Verified for 2026 in the 2026 Owner\'s Manual Motorcraft Tables)',
@@ -382,7 +382,7 @@ rows: [
 companion: 'Numbers <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s Motorcraft Parts tables (printed pp.491-493), engine-stated: <b>6.8L table: transmission fluid filter FT-202. Diesel table: ten-speed automatic transmission fluid filter (10R140) FT-221. 7.3L table lists BOTH — FT-221 for its 10R140 fitment and FT-202 for its 10R100 fitment</b> — because Ford Media\'s 2026 sheet pairs the 7.3L with either gearbox (TorqShift-G 10R100 or Heavy-Duty TorqShift 10R140) while the 6.8L takes the 10R100 and the diesels take the 10R140. <b>Identify the gearbox before ordering — never order FT-221 for every F-350.</b> Pan gasket and bolts HELD; fluid MERCON ULV. Grey rows.'
 }
 ], [19696,19738]);
-RPF_REGISTER("g|1850", [
+RPF_REGISTER("g|1849", [
 {
 partId: 'fuel', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 BMW 5 Series (Premium Gasoline — EPA 31 Combined 530i / 30 xDrive / 28 540i / 25 + 68 MPGe 550e)',

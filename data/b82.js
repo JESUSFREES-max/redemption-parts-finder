@@ -737,7 +737,7 @@ rows: [
 companion: '<b>Held honestly:</b> no tie rod ends part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> inner and outer ends are different parts and side matters; confirm by side, position and VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14188,14210,20856,20902,20941,21068,21197,21239,22515,22555,22595,22637,25112,25600,25655,25704]);
-RPF_REGISTER("g|1570", [
+RPF_REGISTER("g|1569", [
 {
 partId: 'ac-refrigerant', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Toyota Tacoma (2.4L Turbo, Charge HELD — Underhood Label Controls)',
@@ -759,7 +759,7 @@ rows: [
 companion: '<b>Held honestly:</b> the Ascent owner manuals read for the live entries print NO refrigerant type and NO charge quantity, and no Subaru primary source naming the 2026 car\'s refrigerant was verified this run, so neither is stated. The authority for YOUR car is its <b>underhood A/C label</b> — read it before any service, because R-134a and R-1234yf fittings and oils do not interchange. A/C charging is weighed, licensed work. Grey rows are placeholders only.'
 }
 ], [17847,18180]);
-RPF_REGISTER("g|1575", [
+RPF_REGISTER("g|1574", [
 {
 partId: 'complete-transmission', make: 'Mazda', model: 'Mazda3', y0: 2026, y1: 2026,
 title: 'Complete Transmission — 2026 Mazda3 (Assembly Number HELD)',
@@ -791,7 +791,7 @@ rows: [
 companion: '<b>Held honestly:</b> assembly numbers are by drivetrain (FWD/AWD), build and VIN, and none was verified this run — HELD. What IS on record for this car is the fluid (own entry, carried): Toyota Genuine ATF WS, 7.7 qt reference, for the 8-speed automatic. Never substitute the Hybrid MAX 6-speed or the 2.5L Hybrid eCVT unit or their figures. Grey rows.'
 }
 ], [18159,18242,18324]);
-RPF_REGISTER("g|1762", [
+RPF_REGISTER("g|1761", [
 {
 partId: 'ball-joint', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Ball Joints — 2026 Toyota Tacoma 2.4L Turbo (Numbers HELD — No Toyota Catalog Line Verified)',
