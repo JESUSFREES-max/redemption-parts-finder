@@ -1067,7 +1067,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. U-joints split by shaft position and joint series/size, which differ by drive, cab/bed and engine; a joint is judged by play and rust dust at the caps, and joints on one shaft are renewed together with the carrier bearing judged at the same time. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26453,26866,27020,27680,27893,28534,28986,29479,30155,30376,30592,30780,30973,31359,31541,31865,34049,34383]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2146", [
 {
 partId: 'fuel-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fuel Filler Door - 2017-2022 Honda CR-V (HELD)',
@@ -1287,9 +1287,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The filler door and its hinge/spring are judged together - a door that will not stay closed is usually the latch/spring, proven by hand before the door itself is ordered. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fuel Filler Door — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The fuel door is side/fuel-type specific in this range (Prime charge-port door is a different part) - the car fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31744,32090,32198,32300,32402,32504,32606,32708,32810,32912,33015,33117,33226,33334,34069,34470,34766,34873,34977,35058,35203,35317]);
-RPF_REGISTER("g|2150", [
+], [31744,32090,32198,32300,32402,32504,32606,32708,32810,32912,33015,33117,33226,33334,34069,34470,34766,34873,34977,35058,35203,35317,35425]);
+RPF_REGISTER("g|2149", [
 // Batch1928 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1511,9 +1521,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door glass splits by door and by tempered versus laminated acoustic form on higher trims - the form fitted is the referee, read off the glass bug (maker mark) on the old glass. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Door Window Glass — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Glass is door- and side-specific - the pane being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31747,32093,32201,32303,32405,32507,32609,32711,32813,32915,33018,33120,33229,33337,34072,34473,34769,34876,34980,35079,35206,35320]);
-RPF_REGISTER("g|2187", [
+], [31747,32093,32201,32303,32405,32507,32609,32711,32813,32915,33018,33120,33229,33337,34072,34473,34769,34876,34980,35079,35206,35320,35428]);
+RPF_REGISTER("g|2186", [
 {
 partId: 'spoiler', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Spoiler - 2017-2022 Honda CR-V (HELD)',
@@ -1714,5 +1734,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Spoilers are trim-fit (SE/XSE carry the trunk spoiler form; LE/XLE do not) - adding a spoiler to a plain lid is drilling and sealing work, judged as a body job, and the form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Spoiler — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The rear spoiler is liftgate-mounted and colour-specific on this SUV - paint code from the door jamb label. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31784,32027,32136,32238,32340,32439,32544,32646,32748,32850,32949,33055,33157,33266,33374,34913,35018,35098,35243,35357]);
+], [31784,32027,32136,32238,32340,32439,32544,32646,32748,32850,32949,33055,33157,33266,33374,34913,35018,35098,35243,35357,35465]);

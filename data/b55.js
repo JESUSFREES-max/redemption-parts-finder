@@ -1242,7 +1242,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29849,30511,30892,31108]);
-RPF_REGISTER("g|2138", [
+RPF_REGISTER("g|2137", [
 {
 partId: 'rear-door', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear Door Shell - 2017-2022 Honda CR-V (HELD)',
@@ -1452,9 +1452,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door shells split left/right and ship unpainted, bare - all internals transfer; check the harness boot at the hinge pillar for broken wires whenever a door is apart. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Rear Door Shell — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door shells are side-specific and ship unpainted - side and paint code (door jamb label) are confirmed before ordering; glass/regulator/hardware transfer over. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31733,32079,32187,32289,32391,32493,32595,32697,32799,32901,33004,33215,33323,34060,34459,34755,34862,34967,35047,35192,35306]);
-RPF_REGISTER("g|2139", [
+], [31733,32079,32187,32289,32391,32493,32595,32697,32799,32901,33004,33215,33323,34060,34459,34755,34862,34967,35047,35192,35306,35414]);
+RPF_REGISTER("g|2138", [
 {
 partId: 'door-handle-exterior', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Exterior Door Handle - 2017-2022 Honda CR-V (HELD)',
@@ -1695,9 +1705,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Handles split by side, by front/rear, and by smart-key (touch sensor) versus plain form - the form fitted is the referee; a handle that pulls free is usually the bracket behind it, proven before ordering. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Exterior Door Handle — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Handles differ by side/position and by smart-key sensor fitment - the handle being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31734,31971,32080,32188,32290,32392,32494,32596,32698,32800,32902,33005,33107,33216,33324,33748,34061,34460,34756,34863,34968,35048,35193,35307]);
-RPF_REGISTER("g|2170", [
+], [31734,31971,32080,32188,32290,32392,32494,32596,32698,32800,32902,33005,33107,33216,33324,33748,34061,34460,34756,34863,34968,35048,35193,35307,35415]);
+RPF_REGISTER("g|2169", [
 {
 partId: 'headliner', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Headliner - 2017-2022 Honda CR-V (HELD)',
@@ -1938,9 +1958,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Headliners split by sunroof versus plain-roof form and are trim-code specific - a sagging liner is the foam backing failing, and the board form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Headliner — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Headliners differ by sunroof fitment and colour - the roof and colour fitted are the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31767,32007,32119,32221,32323,32422,32527,32629,32731,32833,32932,33038,33140,33249,33357,33783,34090,34493,34789,34896,35000,35070,35226,35340]);
-RPF_REGISTER("g|2235", [
+], [31767,32007,32119,32221,32323,32422,32527,32629,32731,32833,32932,33038,33140,33249,33357,33783,34090,34493,34789,34896,35000,35070,35226,35340,35448]);
+RPF_REGISTER("g|2234", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Magnetic Transmission Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -2041,5 +2071,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The transmission drain plug thread is measured off the old plug before ordering - fluid level on this sealed 8-speed is set by the factory temperature/overflow procedure at the same time, and the correct Toyota fluid spec is never substituted. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Magnetic Transmission Drain Plug — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. A magnetic plug must match the case thread exactly - thread is proven off the OE plug for the transmission fitted (8-speed vs eCVT) before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33195,33303,34223,34378,34684,34842,34948,35122,35172,35286]);
+], [33195,33303,34223,34378,34684,34842,34948,35122,35172,35286,35394]);

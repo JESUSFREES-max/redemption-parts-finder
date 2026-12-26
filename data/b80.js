@@ -971,7 +971,7 @@ rows: [
 companion: '<b>Held honestly:</b> water-cooled charge-air cooling applies only to forms so equipped in this range; no pump number was verified in this build, so none is printed - the cooling package on the actual truck is the referee, and a pump is condemned on proven flow evidence. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28507,28909,30516,30896]);
-RPF_REGISTER("g|2201", [
+RPF_REGISTER("g|2200", [
 {
 partId: 'steering-wheel-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Steering Wheel Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1171,5 +1171,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: covers must match this wheel diameter and never slip on the rim - a loose cover is a control hazard and is never fitted, stated plainly; heated-wheel trims lose the heat through a thick cover. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Steering Wheel Cover — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers must fit this wheel\'s diameter and never interfere with wheel controls or the airbag - the wheel fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31798,32252,32354,32558,32660,32762,32864,32966,33069,33171,33280,33388,34119,34524,34820,34927,35032,35112,35257,35371]);
+], [31798,32252,32354,32558,32660,32762,32864,32966,33069,33171,33280,33388,34119,34524,34820,34927,35032,35112,35257,35371,35479]);

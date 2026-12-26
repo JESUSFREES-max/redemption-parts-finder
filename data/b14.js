@@ -827,9 +827,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The dipstick is engine-specific - match the engine fitted; a broken handle or a hardened tube seal is judged at the tube, not guessed from a listing photo. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Engine Oil Dipstick — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The dipstick is engine-specific (gas vs Hybrid lengths differ) - match the engine fitted before ordering; a bent or wrong-length stick reads the oil level wrong. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28491,33179,33287,34000,34286,34595,34826,34934,35118,35157,35270]);
-RPF_REGISTER("g|2131", [
+], [28491,33179,33287,34000,34286,34595,34826,34934,35118,35157,35270,35378]);
+RPF_REGISTER("g|2130", [
 {
 partId: 'front-bumper-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Front Bumper Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1049,9 +1059,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers split sharply by trim (LE/XLE versus SE/XSE sport mesh form) and by park-sensor / radar provisions - the trim form fitted is the referee; covers ship unpainted and are test-fit before paint. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Front Bumper Cover — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers differ by trim in this range (LE/XLE vs Adventure/TRD Off-Road styling, sensor holes) - the trim fitted is the referee; covers ship unpainted, paint code from the door jamb label. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207,33315,33878,34451,34854,34960,35039,35184,35298]);
-RPF_REGISTER("g|2163", [
+], [31726,31963,32071,32179,32281,32383,32485,32587,32689,32791,32893,32995,33098,33207,33315,33878,34451,34854,34960,35039,35184,35298,35406]);
+RPF_REGISTER("g|2162", [
 {
 partId: 'seat-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Seat Motor - 2017-2022 Honda CR-V (HELD)',
@@ -1281,5 +1301,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Power-seat motors split by function (slide, recline, lift) - a dead function is proven at the switch and motor before either is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Power Seat Motor — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Motors differ by function (slide/recline/lift) - the function being repaired is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31760,32000,32112,32214,32316,32415,32520,32622,32724,32826,32925,33031,33133,33242,33350,34083,34486,34782,34889,34993,35063,35219,35333]);
+], [31760,32000,32112,32214,32316,32415,32520,32622,32724,32826,32925,33031,33133,33242,33350,34083,34486,34782,34889,34993,35063,35219,35333,35441]);

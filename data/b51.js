@@ -582,7 +582,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the sealant specification only: the oil pan and timing cover on this engine family are sealed with the Toyota-specified formed-in-place gasket sealant - no sealant product number is printed in this build because none was verified in a primary Toyota source read here; the service information for the actual engine is the referee, including bead size and assembly time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29854,30054]);
-RPF_REGISTER("g|2219", [
+RPF_REGISTER("g|2218", [
 {
 partId: 'tailgate', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Tailgate (Truck) - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -722,5 +722,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this Camry is a sedan with a trunk - it has no truck tailgate; the rear closure is the Trunk Lid entry. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Tailgate (Truck) — 2019–2025 Toyota RAV4 (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this RAV4 is an SUV with a liftgate - it has no pickup-style tailgate; see the Liftgate / Hatch entry. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32399,32501,32603,32705,32807,32909,33114,33223,33331,34870,34974,35055,35200,35314]);
+], [32399,32501,32603,32705,32807,32909,33114,33223,33331,34870,34974,35055,35200,35314,35422]);

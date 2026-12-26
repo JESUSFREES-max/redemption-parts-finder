@@ -1285,7 +1285,7 @@ rows: [
 companion: '<b>Held honestly:</b> an electric parking brake actuator IS fitted on the rear calipers of every form in this range; no actuator number was verified in this build, so none is printed - an actuator is condemned on proven motor or gear evidence at that corner, and the EPB service mode is used before rear pad work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26807,27092,27314,27523,27750,27962,28616,28942,29357,29510,29670,29895,30096,30316,30574,30721,31159,31483,31702]);
-RPF_REGISTER("g|2184", [
+RPF_REGISTER("g|2183", [
 {
 partId: 'license-plate-bracket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'License Plate Bracket - 2017-2022 Honda CR-V (HELD)',
@@ -1526,5 +1526,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The front bracket is state-fit (front-plate states) and the rear mount is in the trunk lid - bracket form splits by bumper trim; a stripped rear mount is repaired at the lid inserts, not with oversize screws into the panel. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'License Plate Bracket — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Brackets are front/rear specific - the bracket being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31781,32024,32133,32235,32337,32436,32541,32643,32745,32847,32946,33052,33154,33263,33371,33798,34104,34507,34803,34910,35015,35095,35240,35354]);
+], [31781,32024,32133,32235,32337,32436,32541,32643,32745,32847,32946,33052,33154,33263,33371,33798,34104,34507,34803,34910,35015,35095,35240,35354,35462]);

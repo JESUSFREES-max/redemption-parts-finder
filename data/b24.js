@@ -1363,7 +1363,7 @@ rows: [
 companion: 'Discovery only: GMT800 headlight applications split by year/trim (sealed-beam vs composite) - the LED-everything pick is owed once the verified bulb size for the exact year is read in a primary source; no LED row is printed until then. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26906,27123,27350,27560,27786,28001,28206,28417,28636,28835,29038,29776,29982,30197,30418,30619,30815,31001,31149,31272,31585,31898,33859]);
-RPF_REGISTER("g|2181", [
+RPF_REGISTER("g|2180", [
 {
 partId: 'mud-guards', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Mud Guards / Splash Guards - 2017-2022 Honda CR-V (HELD)',
@@ -1593,9 +1593,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mud guards are sold as front and rear pairs and split by trim (sport rocker forms differ) - the set fitted is the referee, and the mounting clips/screws are renewed with the job. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Mud Guards / Splash Guards — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Guards are corner-specific and sold in sets - the corner/set being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31778,32021,32130,32232,32334,32433,32538,32640,32742,32844,32943,33049,33151,33260,33368,34101,34504,34800,34907,35012,35092,35237,35351]);
-RPF_REGISTER("g|2247", [
+], [31778,32021,32130,32232,32334,32433,32538,32640,32742,32844,32943,33049,33151,33260,33368,34101,34504,34800,34907,35012,35092,35237,35351,35459]);
+RPF_REGISTER("g|2246", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2002,
 title: 'Oil Filter — 2001–2002 Chevrolet Silverado 2500HD (8.1L V8 GAS)',

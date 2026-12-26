@@ -972,9 +972,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Park sensors are option/trim-fit (clearance sonar) and split by position and painted form - the sensor that reports the fault is swapped side to side to prove sensor versus harness before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Park Assist Sensor — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Sensors are position- and colour-specific (front/rear, painted caps) - the position being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31711,31948,32060,32166,32268,32369,32471,32574,32676,32778,32880,33191,34838,34944,35133,35168,35282]);
-RPF_REGISTER("g|2220", [
+], [31711,31948,32060,32166,32268,32369,32471,32574,32676,32778,32880,33191,34838,34944,35133,35168,35282,35390]);
+RPF_REGISTER("g|2219", [
 {
 partId: 'hood-support-strut', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Hood Support Strut - 2014-2018 Subaru Forester (NOT EQUIPPED)',
@@ -1036,7 +1046,7 @@ rows: [
 companion: '<b>Verified negative:</b> the GMT800 hood is held by its hinge springs, not gas struts - there is no hood support strut to buy for this truck. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32475,32680,33306,34177,34395,34698]);
-RPF_REGISTER("g|2231", [
+RPF_REGISTER("g|2230", [
 {
 partId: 'driveshaft', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
 title: 'Driveshaft / Prop Shaft - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (NOT EQUIPPED)',
@@ -1078,7 +1088,7 @@ rows: [
 companion: '<b>Verified negative:</b> this is a front-wheel-drive transaxle car - there is no longitudinal driveshaft or prop shaft; drive reaches the front wheels through the half-shafts (see the half-shaft-drive-axle entry). (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33088,33194,33302,34947]);
-RPF_REGISTER("g|2268", [
+RPF_REGISTER("g|2267", [
 {
 partId: 'strut-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Strut / Shock Mount — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

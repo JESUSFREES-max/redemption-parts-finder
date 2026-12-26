@@ -690,9 +690,20 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Every Camry in this range is automatic (8-speed, or eCVT on Hybrid) - the engine carries a flexplate/drive plate, not a manual flywheel; ring-gear damage is proven at the starter engagement before the plate is condemned, and the transmission comes out to change it. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2170: Toyota RAV4 2019-2025 (XA50) whole-car build - 2026-12-25
+{
+partId: 'flywheel-flexplate', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Flywheel / Flexplate — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The flexplate is transmission-specific (8-speed vs eCVT) - the transmission fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301,34220,34372,34680,34840,34946,35120,35170,35284]);
-RPF_REGISTER("g|2197", [
+], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301,34220,34372,34680,34840,34946,35120,35170,35284,35392]);
+RPF_REGISTER("g|2196", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Phone Mount - 2017-2022 Honda CR-V (HELD)',
@@ -892,9 +903,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: mounts are judged by grip security and by not blocking the vents, the display or any airbag path - a mount that can become a projectile in a crash is never the pick, stated plainly. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Phone Mount — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Worthwhile-accessory standard only: a mount must hold the phone without blocking the driver view or an airbag - junk mounts are out. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116,34520,34816,34923,35028,35108,35253,35367]);
-RPF_REGISTER("g|2227", [
+], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116,34520,34816,34923,35028,35108,35253,35367,35475]);
+RPF_REGISTER("g|2226", [
 {
 partId: 'leaf-spring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Leaf Spring - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -936,7 +957,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear leaf packs split by rating and dually vs single-rear-wheel form; a pack is judged by ride height, broken leaves and bushings together, and U-bolts are renewed with the pack, never reused. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32979,34026,34327,34644]);
-RPF_REGISTER("g|2254", [
+RPF_REGISTER("g|2253", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Headlight Bulb — 1999–2006 Chevrolet Silverado 1500 (9006 low / 9005 high)',

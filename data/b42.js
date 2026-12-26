@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22874,23194]);
-RPF_REGISTER("g|2143", [
+RPF_REGISTER("g|2142", [
 {
 partId: 'grille', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Grille - 2017-2022 Honda CR-V (HELD)',
@@ -1015,9 +1015,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Grilles split sharply by trim - LE/XLE bar form versus SE/XSE sport mesh, and by front-camera provision on higher trims; the forms are not interchangeable, and clips break at removal and are renewed with the job. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Grille — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Grilles differ by trim in this range (LE/XLE vs Adventure/TRD Off-Road, and radar-emblem fitment) - the trim fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111,33220,33328,33879,34464,34760,34867,35052,35197,35311]);
-RPF_REGISTER("g|2152", [
+], [31738,31975,32084,32192,32294,32396,32498,32600,32702,32804,32906,33009,33111,33220,33328,33879,34464,34760,34867,35052,35197,35311,35419]);
+RPF_REGISTER("g|2151", [
 {
 partId: 'window-regulator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Regulator - 2017-2022 Honda CR-V (HELD)',
@@ -1247,9 +1257,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Regulators split by door and are judged with the motor - a slow or tilted window is proven to regulator cables/guides versus the motor before either is ordered. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Window Regulator — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Regulators are door-specific - the door being repaired is matched, and a dead window is proven to the regulator versus the motor and switch first. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31749,31986,32095,32203,32305,32407,32509,32611,32713,32815,32917,33020,33122,33231,33339,33884,34475,34771,34878,34982,35081,35208,35322]);
-RPF_REGISTER("g|2206", [
+], [31749,31986,32095,32203,32305,32407,32509,32611,32713,32815,32917,33020,33122,33231,33339,33884,34475,34771,34878,34982,35081,35208,35322,35430]);
+RPF_REGISTER("g|2205", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',
@@ -1362,7 +1382,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2114-2117). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31940,32668,32770,32872,32974,33078,33183,33291,34017,34315,34625]);
-RPF_REGISTER("g|2262", [
+RPF_REGISTER("g|2261", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Banjo Washer (12 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1384,7 +1404,7 @@ rows: [
 companion: '<b>Verified negative:</b> no separate turbo feed washer service part is catalogued for this slot as a standalone buy - sealing rides with the turbocharger / line assembly entries; the gasoline engines have no turbo at all. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34187,34601]);
-RPF_REGISTER("g|2265", [
+RPF_REGISTER("g|2264", [
 {
 partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Breather Tube Flange Gasket — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

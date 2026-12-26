@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23106,23107,23249]);
-RPF_REGISTER("g|2174", [
+RPF_REGISTER("g|2173", [
 {
 partId: 'airbag-module', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Airbag Module - 2017-2022 Honda CR-V (HELD)',
@@ -942,5 +942,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Airbag modules are VIN-specific safety parts programmed to the car - after any deployment the module and the crash sensors are dealer/programming work, arranged before parts are ordered; never fit a module from another car unverified. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Airbag Module — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Airbag modules are position-specific SRS parts - the position being replaced is matched; SRS work follows factory precautions and crash-sensor state is checked. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31771,32011,32123,32225,32327,32426,32531,32633,32735,32837,32936,33042,33144,33253,33361,34094,34497,34793,34900,35005,35074,35230,35344]);
+], [31771,32011,32123,32225,32327,32426,32531,32633,32735,32837,32936,33042,33144,33253,33361,34094,34497,34793,34900,35005,35074,35230,35344,35452]);

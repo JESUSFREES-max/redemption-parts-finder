@@ -733,7 +733,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter housing sealing arrangement IS fitted in this range - the 3.5L V6 uses a cartridge filter housing whose seals are renewed with the element, and housing-to-engine sealing follows the engine fitted; no gasket number was verified in this build, so none is printed - a housing leak is proven by cleaning and re-checking the leak path before parts are ordered, because a pinched element O-ring mimics a housing gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26102,29853,30497,30878,31097,31236]);
-RPF_REGISTER("g|2164", [
+RPF_REGISTER("g|2163", [
 {
 partId: 'headrest', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Headrest - 2017-2022 Honda CR-V (HELD)',
@@ -974,9 +974,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Headrests split by seat row and trim material - active head restraints on front seats are safety parts and are never modified; the trim code from the door jamb decides the match. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Headrest — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Headrests are seat- and trim/colour-specific - the seat being repaired is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31761,32001,32113,32215,32317,32416,32521,32623,32725,32827,32926,33032,33134,33243,33351,33777,34084,34487,34783,34890,34994,35064,35220,35334]);
-RPF_REGISTER("g|2246", [
+], [31761,32001,32113,32215,32317,32416,32521,32623,32725,32827,32926,33032,33134,33243,33351,33777,34084,34487,34783,34890,34994,35064,35220,35334,35442]);
+RPF_REGISTER("g|2245", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
 title: 'Glow Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL only) (HELD)',

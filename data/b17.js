@@ -807,7 +807,7 @@ rows: [
 companion: 'Amperage/RPO splits (105A/130A/145A era) require a GM Parts Catalog pull by RPO/VIN. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26165,26316,26824,27093,27334,27544,27770,27982,28152,28359,28617,28864,28958,29369,29687,29912,30113,30333,30738,31331,31500,31819,33856,33944,33965]);
-RPF_REGISTER("g|2176", [
+RPF_REGISTER("g|2175", [
 {
 partId: 'shift-knob', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Shift Knob - 2017-2022 Honda CR-V (HELD)',
@@ -1048,5 +1048,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Knobs split by trim material and shift-gate form (Hybrid eCVT cars use a different selector form) - the form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Shift Knob — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Shift Knob - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Knobs differ by transmission/trim - the knob fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31773,32013,32125,32227,32329,32428,32533,32635,32737,32839,32938,33044,33146,33255,33363,33790,34096,34499,34795,34902,35007,35076,35232,35346]);
+], [31773,32013,32125,32227,32329,32428,32533,32635,32737,32839,32938,33044,33146,33255,33363,33790,34096,34499,34795,34902,35007,35076,35232,35346,35454]);

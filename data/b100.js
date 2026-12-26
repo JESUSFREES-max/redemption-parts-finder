@@ -1075,7 +1075,7 @@ rows: [
 companion: '<b>Held honestly:</b> verified as an existing named component - Honda\'s 2022 CR-V Hybrid emissions-warranty parts list names the Intelligent Power Unit Module Fan and the IPU air ducts - but no Honda part number for the fan was read in a Honda catalog in this build, so no number is printed. The owner\'s manual\'s instruction is to keep the IPU air intake clear: a covered intake overheats the battery and limits output, which is the first check on a Hybrid power-limit complaint before any fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26693,29244,29435,29794,30219,30440,30834,31920]);
-RPF_REGISTER("g|2269", [
+RPF_REGISTER("g|2268", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
@@ -1125,5 +1125,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 8-speed automatic (and the Hybrid eCVT) in this range is a sealed design with no owner dipstick - fluid level is set at the filler/overflow plug at a specified fluid temperature with the factory procedure; there is no factory dipstick to buy for this transmission. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Transmission Dipstick — 2019–2025 Toyota RAV4 (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 8-speed automatic and the Hybrid/Prime eCVT in this range are sealed units with no transmission dipstick - fluid level is set through the overflow/level procedure at the pan, not checked with a stick. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34844,34950,35124,35174,35288]);
+], [34844,34950,35124,35174,35288,35396]);

@@ -612,7 +612,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 remote key or transmitter number, so none is printed. A replacement remote is a programming / provisioning job, not just a part sale — confirm by VIN and budget the procedure. (The fob BATTERY is its own entry in this batch, held for 2026 with the 2025 CR2032 figure pointed at, not stretched.) Grey rows are placeholders only.'
 }
 ], [22839,22866,22922]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2139", [
 // Batch1927 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -844,9 +844,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Latches split by door and integrate the lock actuator - a door that will not latch or lock is proven to power and the harness boot before the latch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Door Latch — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Latches are door-specific (each door differs) - the door being repaired is matched, and a dead latch is proven versus the actuator wiring first. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31735,31972,32081,32189,32291,32393,32495,32597,32699,32801,32903,33006,33108,33217,33325,34062,34461,34757,34864,34969,35049,35194,35308]);
-RPF_REGISTER("g|2232", [
+], [31735,31972,32081,32189,32291,32393,32495,32597,32699,32801,32903,33006,33108,33217,33325,34062,34461,34757,34864,34969,35049,35194,35308,35416]);
+RPF_REGISTER("g|2231", [
 {
 partId: 'water-pump-union', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
 title: 'Water Pump Union Pipe - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (NOT EQUIPPED)',

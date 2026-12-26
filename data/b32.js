@@ -1184,7 +1184,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear pads split by rear disc vs rear drum form (both were built in this range) and by cab/bed brake package; the brake form fitted is proven at the wheel before ordering, and pads are renewed per axle with hardware. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26085,26798,27083,27305,27514,27742,27953,28123,28934,29348,29661,29886,30087,30307,30712,31474,31693,33943,33964,34197]);
-RPF_REGISTER("g|2169", [
+RPF_REGISTER("g|2168", [
 {
 partId: 'carpet', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Carpet / Floor Liner - 2017-2022 Honda CR-V (HELD)',
@@ -1415,5 +1415,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Carpet is trim/color-code specific and a big-ticket freight item - a stained or worn carpet is judged against professional cleaning and floor mats first; the color code from the door jamb decides the match. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Carpet / Floor Liner — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Carpet is colour-specific and generation-cut - the colour fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31766,32006,32118,32220,32322,32421,32526,32628,32730,32832,32931,33037,33139,33248,33356,34089,34492,34788,34895,34999,35069,35225,35339]);
+], [31766,32006,32118,32220,32322,32421,32526,32628,32730,32832,32931,33037,33139,33248,33356,34089,34492,34788,34895,34999,35069,35225,35339,35447]);

@@ -913,7 +913,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2020–2024 Audi RS Q8 layer (the live RS Q8 layer has no separate 2025 cabin-air-filter entry), where the record states: activated-charcoal element <b>MANN CUK 31 003</b>, below the glove compartment, <b>311 x 220 x 31 mm</b>; Audi OE family <b>4M0819439</b> (A/B/C suffixes in cross data — exact current US suffix held there, so the verified MANN numbers lead); the basic <b>CU 31 003</b> is the other verified option in the live entry and the premium FP 31 003 fits the same housing. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24143,24173]);
-RPF_REGISTER("g|2188", [
+RPF_REGISTER("g|2187", [
 {
 partId: 'door-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Door Weatherstrip Seal - 2017-2022 Honda CR-V (HELD)',
@@ -1143,5 +1143,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Weatherstrips split by door and by body-side versus door-side form - a wind-noise or water complaint is proven by a paper-drag and water test to the strip versus door adjustment before the strip is condemned. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Door Weatherstrip Seal — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Weatherstrips are door-specific (on-door vs on-body) - the seal being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31785,32028,32137,32239,32341,32440,32545,32647,32749,32851,32950,33056,33158,33267,33375,34108,34511,34807,34914,35019,35099,35244,35358]);
+], [31785,32028,32137,32239,32341,32440,32545,32647,32749,32851,32950,33056,33158,33267,33375,34108,34511,34807,34914,35019,35099,35244,35358,35466]);

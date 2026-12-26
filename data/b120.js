@@ -510,7 +510,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Fuel for Diesel Engines section (p.20) requires <b>Ultra Low Sulfur Fuel — less than 15 ppm sulfur</b> — and states <b>do not use a diesel blend containing more than 20 percent biodiesel by volume</b>; TOP TIER Approved Diesel is recommended and no other aftermarket diesel additives are approved. DEF (pp.15-18, 61): use only <b>DEF meeting ISO 22241 or displaying the API Diesel Exhaust Fluid Certification Mark</b>; tank capacity <b>26.5 L / 7.0 gal</b> (p.64) — do not overfill. <b>Never put gasoline in this truck.</b> Fuel tank capacities are in the unscoped fuel-tank entry (36.0 gal most; 29.4 Double Cab Diesel; 28.0 Regular Cab Diesel long box; 3500 chassis cab 23.5 front plus 40.0 rear). Grey rows are placeholders only.'
 }
 ], [19648,19826]);
-RPF_REGISTER("g|2158", [
+RPF_REGISTER("g|2157", [
 {
 partId: 'sunroof-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Motor - 2017-2022 Honda CR-V (HELD)',
@@ -720,9 +720,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: sunroof-equipped cars only - a dead roof is proven to power, the switch and the motor in that order, and the roof is re-initialized after motor work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Sunroof Motor — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Only sunroof-equipped cars carry this part - the roof fitted is the referee; a dead roof is proven to the motor versus the switch and tracks first. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128,33237,33345,34079,34777,34884,34988,35087,35214,35328]);
-RPF_REGISTER("g|2194", [
+], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128,33237,33345,34079,34777,34884,34988,35087,35214,35328,35436]);
+RPF_REGISTER("g|2193", [
 // Batch1932 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -954,5 +964,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: mats are judged as a full set for this sedan form - the driver mat must use the factory retention posts and never ride over the pedals; carpet versus all-weather is the duty call, stated plainly. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Floor Mats — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mats are generation-cut (2019-2025 XA50) and differ carpet vs all-weather - the set fitted is the referee; driver-mat retention clips are used, never stacked mats. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164,33273,33381,33886,34517,34813,34920,35025,35105,35250,35364]);
+], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164,33273,33381,33886,34517,34813,34920,35025,35105,35250,35364,35472]);

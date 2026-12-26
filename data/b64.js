@@ -1234,7 +1234,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the radiator hoses on this car are covered in the upper-radiator-hose and lower-radiator-hose entries - order from those entries. This general view exists so the hoses are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29652,29865,30070]);
-RPF_REGISTER("g|2236", [
+RPF_REGISTER("g|2235", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Magnetic Differential Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -1334,5 +1334,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On FWD cars the differential is inside the transaxle and shares its fluid - there is no separate front differential plug; AWD cars carry a rear differential whose plug thread is measured off the old plug, and gear oil condition at the plug is the first wear evidence read. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Magnetic Differential Drain Plug — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. AWD rear-differential plugs differ from transfer-case plugs - the unit being serviced is the referee and thread is proven off the OE plug before ordering; FWD cars have no rear differential. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33196,33304,34224,34379,34685,34843,34949,35123,35173,35287]);
+], [33196,33304,34224,34379,34685,34843,34949,35123,35173,35287,35395]);

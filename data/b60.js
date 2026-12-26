@@ -871,7 +871,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
 ], [24130,24140,24170]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cowl Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1101,9 +1101,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The cowl grille panel splits by wiper and washer routing - a cabin water leak at the cowl is proven by a water test before the panel is condemned, and the cabin filter is checked for water damage at the same time. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Cowl Panel — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The cowl panel is generation-specific - clips are renewed with it; a water leak is proven to the cowl versus the windshield seal first. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227,33335,34070,34471,34767,34874,34978,35059,35204,35318]);
-RPF_REGISTER("g|2180", [
+], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227,33335,34070,34471,34767,34874,34978,35059,35204,35318,35426]);
+RPF_REGISTER("g|2179", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fender / Wheel Arch Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1333,9 +1343,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Arch moldings are trim-fit (sport/Nightshade forms differ) and split by corner - the form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Fender / Wheel Arch Molding — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Arch moldings differ by trim in this range (Adventure/TRD wider) and by corner - the trim and corner fitted are the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150,33259,33367,34100,34503,34799,34906,35011,35091,35236,35350]);
-RPF_REGISTER("g|2192", [
+], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150,33259,33367,34100,34503,34799,34906,35011,35091,35236,35350,35458]);
+RPF_REGISTER("g|2191", [
 {
 partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Seal - 2017-2022 Honda CR-V (HELD)',
@@ -1576,5 +1596,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood seals split by position (cowl-side versus front) - a perished seal shows as engine-bay water and noise; the seal length/form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Hood Seal — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood seals are position-specific (front vs cowl side) - the seal being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31789,32032,32141,32243,32345,32444,32549,32651,32753,32855,32954,33060,33162,33271,33379,33807,34112,34515,34811,34918,35023,35103,35248,35362]);
+], [31789,32032,32141,32243,32345,32444,32549,32651,32753,32855,32954,33060,33162,33271,33379,33807,34112,34515,34811,34918,35023,35103,35248,35362,35470]);

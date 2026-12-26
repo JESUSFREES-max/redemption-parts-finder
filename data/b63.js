@@ -684,7 +684,7 @@ rows: [
 companion: 'Live wiper-blades entry already covers front+rear together for 2026; this front-specific scope records the same verified facts: <b>Rainsense automatic front wipers and a heated wiper park / Windshield Wiper Deicer</b>, with the manual deferring type/length to the dealer — sizes HELD, measure the blades coming off. Job label <b>pair</b>. <b>Trap:</b> aggregator lengths for this new model are not printed as fact. Grey rows.'
 }
 ], [22072,22233,22351]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'side-mirror-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Side Mirror Glass - 2017-2022 Honda CR-V (HELD)',
@@ -914,9 +914,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mirror glass splits by side, by heated versus plain, and by blind-spot form - the glass fitted is the referee; the heating element is proven with a test light before the glass is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Side Mirror Glass — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mirror glass differs by side and by heating/blind-spot fitment - the side and options fitted are the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125,33234,33342,34076,34478,34774,34881,34985,35084,35211,35325]);
-RPF_REGISTER("g|2198", [
+], [31752,31989,32098,32206,32308,32410,32512,32614,32716,32818,32920,33023,33125,33234,33342,34076,34478,34774,34881,34985,35084,35211,35325,35433]);
+RPF_REGISTER("g|2197", [
 {
 partId: 'jump-starter', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Portable Jump Starter - 2017-2022 Honda CR-V (HELD)',
@@ -1116,9 +1126,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: a pack is judged by real cranking capacity for this engine size and by clamp quality - capacity claims are read against reviews, and the pack is kept charged on a stated cycle. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Portable Jump Starter — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Worthwhile-accessory standard only: a pack must be rated for a 2.5L gasoline engine with margin - undersized no-name packs are out. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31795,32249,32351,32555,32657,32759,32861,32963,33066,33168,33277,33385,33887,34521,34817,34924,35029,35109,35254,35368]);
-RPF_REGISTER("g|2258", [
+], [31795,32249,32351,32555,32657,32759,32861,32963,33066,33168,33277,33385,33887,34521,34817,34924,35029,35109,35254,35368,35476]);
+RPF_REGISTER("g|2257", [
 {
 partId: 'spark-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
 title: 'Spark Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL) (NOT EQUIPPED)',

@@ -885,9 +885,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Gallery gaskets and seals are engine-specific and are renewed whenever the front of the engine is open for chain or cover work - a seep is proven to the gasket versus the cover seal before parts are ordered. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Oil Gallery Gasket — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Gallery gaskets and seals are engine-specific and are renewed whenever the front of the engine is open for chain or cover work - a seep is proven to the gasket versus the cover seal before parts are ordered. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31017,31089,31221,31639,32016,32100,32156,32258,32362,32464,32564,32666,32768,32870,32972,33077,33178,33286,33416,34179,34270,34575,34933,35269]);
-RPF_REGISTER("g|2195", [
+], [31017,31089,31221,31639,32016,32100,32156,32258,32362,32464,32564,32666,32768,32870,32972,33077,33178,33286,33416,34179,34270,34575,34933,35269,35377]);
+RPF_REGISTER("g|2194", [
 {
 partId: 'seat-covers', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Seat Covers - 2017-2022 Honda CR-V (HELD)',
@@ -1107,5 +1117,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: covers must be seat-airbag compatible (side airbags live in the front seatbacks on this car) - a cover that blocks the airbag seam is never fitted, stated plainly; covers split by trim seat form. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Seat Covers — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers must be airbag-compatible (seat side-airbag seams) - non-compatible covers are never fitted to front seats on this car. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31792,32035,32144,32246,32348,32552,32654,32756,32858,32960,33063,33165,33274,33382,34114,34518,34814,34921,35026,35106,35251,35365]);
+], [31792,32035,32144,32246,32348,32552,32654,32756,32858,32960,33063,33165,33274,33382,34114,34518,34814,34921,35026,35106,35251,35365,35473]);

@@ -585,7 +585,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no separate ignition control module of this form on this vehicle - coil control lives in the powertrain control module and the coils themselves on GAS engines, and the DIESEL has no ignition module, so there is no standalone module to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31337,34352]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'rearview-mirror', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Rearview Mirror - 2017-2022 Honda CR-V (HELD)',
@@ -816,5 +816,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mirrors split by manual dimming versus auto-dimming and by garage-opener (HomeLink) forms - the form fitted is the referee, and a loose mirror is the mount button, not the mirror. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Interior Rearview Mirror — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mirrors differ by fitment (compass/HomeLink/auto-dim) - the mirror fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31753,32099,32207,32309,32411,32513,32615,32717,32819,32921,33024,33126,33235,33343,33769,34077,34479,34775,34882,34986,35085,35212,35326]);
+], [31753,32099,32207,32309,32411,32513,32615,32717,32819,32921,33024,33126,33235,33343,33769,34077,34479,34775,34882,34986,35085,35212,35326,35434]);

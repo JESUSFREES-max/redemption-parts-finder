@@ -646,7 +646,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) tank tables print All models (not plug-in hybrid) at 16.4 gal, the GLC 350 e at 12.9 gal, and an AMG table naming only the <b>Mercedes-AMG GLC 53 4MATIC+ at 16.4 gal, reserve 1.8 gal</b> — <b>no GLC 63 S E PERFORMANCE tank figure is printed in the 2026 book</b>, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer reports the 2025 book\'s AMG E PERFORMANCE table at <b>17.2 gal (65.0 liters), reserve 2.6 gal (10.0 liters)</b> — labelled carried; do not plan range or order tank hardware off it without confirming by VIN. Part numbers HELD. Grey rows.'
 }
 ], [22986,23063]);
-RPF_REGISTER("g|2202", [
+RPF_REGISTER("g|2201", [
 {
 partId: 'key-fob-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Key Fob Cover / Case - 2017-2022 Honda CR-V (HELD)',
@@ -846,9 +846,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: covers split by smart-key button count/form in this range - the fob form fitted is the referee, and a cover must never block the mechanical key release. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Key Fob Cover / Case — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers differ by fob type (smart key buttons differ gas vs Prime) - the fob fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31799,32253,32355,32559,32661,32763,32865,32967,33070,33172,33281,33389,34120,34525,34821,34928,35033,35113,35258,35372]);
-RPF_REGISTER("g|2251", [
+], [31799,32253,32355,32559,32661,32763,32865,32967,33070,33172,33281,33389,34120,34525,34821,34928,35033,35113,35258,35372,35480]);
+RPF_REGISTER("g|2250", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2004,
 title: 'Glow Plugs — 2001–2004 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LB7)',

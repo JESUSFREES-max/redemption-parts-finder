@@ -1522,7 +1522,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read this run prints a 2022 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24601,24621]);
-RPF_REGISTER("g|2199", [
+RPF_REGISTER("g|2198", [
 {
 partId: 'tire-inflator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Portable Tire Inflator - 2017-2022 Honda CR-V (HELD)',
@@ -1722,9 +1722,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: inflators are judged by duty cycle and gauge accuracy - a cheap inflator that overheats before one tire is full is not value, stated plainly; the spare and its pressure are checked at the same time. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Portable Tire Inflator — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Worthwhile-accessory standard only: an inflator must run off the car 12V outlet or its own battery and reach full tire pressure - undersized units are out. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31796,32250,32352,32556,32658,32760,32862,32964,33067,33169,33278,33386,34117,34522,34818,34925,35030,35110,35255,35369]);
-RPF_REGISTER("g|2264", [
+], [31796,32250,32352,32556,32658,32760,32862,32964,33067,33169,33278,33386,34117,34522,34818,34925,35030,35110,35255,35369,35477]);
+RPF_REGISTER("g|2263", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Outlet Pipe O-Ring — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

@@ -1094,7 +1094,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the oxygen / air-fuel sensors on this car are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries - order from those entries. This general view exists so the sensors are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29737,29934,30140]);
-RPF_REGISTER("g|2225", [
+RPF_REGISTER("g|2224", [
 {
 partId: 'side-step', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Running Boards / Side Steps - 2013 Hyundai Elantra (NOT EQUIPPED)',

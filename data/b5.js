@@ -1100,7 +1100,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no reduction gear unit on this conventional drivetrain - transfer case and axle fluids live on their own entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31185,31376,34156,34400,34703]);
-RPF_REGISTER("g|2126", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'wheel-center-cap', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Wheel Center Cap - 2017-2022 Honda CR-V (HELD)',
@@ -1330,5 +1330,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Caps split by wheel diameter and design (steel vs alloy trims) - cap size is measured off the wheel fitted, never matched from a photo of another trim. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Wheel Center Cap — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Cap diameter and clip style differ by wheel (steel vs alloy, wheel size) - the wheel fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31721,31958,32105,32175,32277,32378,32480,32583,32685,32787,32889,32991,33094,33203,33311,34246,34441,34739,34850,34956,35142,35180,35294]);
+], [31721,31958,32105,32175,32277,32378,32480,32583,32685,32787,32889,32991,33094,33203,33311,34246,34441,34739,34850,34956,35142,35180,35294,35402]);

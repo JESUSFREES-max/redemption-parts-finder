@@ -892,7 +892,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the drive belt splits by engine and by accessory form (A/C, vacuum-pump and alternator provisions change the routing and length, most of all on the Duramax) - the routing diagram under the hood and the belt in hand are the referees, and a belt is replaced with its tensioner / idler condition proven at the same time. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25866,26234,26898,27115,27342,27552,27778,27988,28198,28807,29022,29415,29768,29974,30189,30410,30807,31577,31890,34235,34550]);
-RPF_REGISTER("g|2177", [
+RPF_REGISTER("g|2176", [
 {
 partId: 'pedal-pads', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Pedal Pads - 2017-2022 Honda CR-V (HELD)',
@@ -1133,9 +1133,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Pads are wear items judged by grip - a worn-smooth brake pedal pad is a slip hazard and is replaced, never glued; pads split by automatic versus the (not sold here) manual form. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
+title: 'Pedal Pads — 2019–2025 Toyota RAV4',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Pads are pedal-specific (brake vs accelerator) - the pedal being repaired is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31774,32014,32126,32228,32330,32429,32534,32636,32738,32840,32939,33045,33147,33256,33364,33791,34097,34500,34796,34903,35008,35077,35233,35347]);
-RPF_REGISTER("g|2244", [
+], [31774,32014,32126,32228,32330,32429,32534,32636,32738,32840,32939,33045,33147,33256,33364,33791,34097,34500,34796,34903,35008,35077,35233,35347,35455]);
+RPF_REGISTER("g|2243", [
 {
 partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 1500 (HELD)',
