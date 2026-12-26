@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15483,15704,25020]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear View Camera - 2017-2022 Honda CR-V (HELD)',
@@ -1429,263 +1429,29 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Rear View Camera — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) When assembling any electrical connection, add dielectric grease to prevent corrosion. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Rear View Camera — 2021–2024 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) When assembling any electrical connection, add dielectric grease to prevent corrosion. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837,34943,35132,35167,35281,35389,35497]);
-RPF_REGISTER("g|2165", [
-{
-partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Antenna Mast - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a roof antenna (shark-fin form) IS fitted on every form in this range; no antenna number was verified in this build, so none is printed - an antenna is condemned on proven reception evidence at that antenna after its cable is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
-title: 'Antenna Mast - 2010-2015 Toyota Prius (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the roof antenna on this range splits by equipment: the standard mast form and the shark-fin / satellite-radio forms (navigation and SiriusXM-equipped cars) are different parts with different bases, and color matching applies to the fin forms. No antenna number was verified in a primary Toyota catalog in this build. A reception complaint is tested at the base amplifier and cable before the mast is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Antenna Mast - 2016 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this car uses a roof-mounted short mast / fin-form antenna at the rear of the roof for AM/FM (satellite and telematics forms differ by trim); no antenna number was verified in a primary Honda catalog in this build. Dead reception is the mast, its base seal or the coax - tested before the audio unit is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Antenna Mast - 2011 Lexus RX 450h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna system on this car serves radio and satellite/navigation functions from the roof-mounted antenna; a reception complaint is the antenna base seal/amplifier and its coax tested before the head unit, and a leaking roof antenna base stains the headliner at the rear. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Antenna Mast - 2011-2017 Lexus CT 200h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the roof antenna is the shark-fin form on this car carrying radio and (where fitted) satellite/navigation feeds; a reception fault is the fin\'s connections proven before the antenna is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Antenna Mast - 2024-2026 Lexus TX 350 (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the roof antenna is the fin form on this car and splits by equipment (satellite/telematics); a reception fault is the fin and its coax proven before the head unit is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
-title: 'Antenna Mast - 2014-2018 Subaru Forester (HELD)',
-oemBrand: 'Subaru (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Subaru (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna is a roof/shark-fin form on later SJ cars and a mast form earlier, and it carries radio plus (where fitted) satellite/telematics functions - the antenna fitted is the referee, and a reception fault is the cable and base proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Antenna Mast - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Audi (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Audi (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Audi (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna is a roof/shark-fin form on this chassis and it carries radio plus (where fitted) satellite/GPS/telematics functions - the antenna fitted is the referee, and a reception fault is the cable and base proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
-title: 'Antenna Mast - 2013-2017 Honda Accord (2.4L) (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna on this generation is a roof/shark-fin or glass-integrated form split by trim and by satellite/navigation fitment; weak reception is the antenna amplifier and its feed proven before the antenna is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
-title: 'Antenna Mast - 2016-2020 Kia Sorento (HELD)',
-oemBrand: 'Kia (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Kia (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna splits by shark-fin vs mast form and by radio/satellite build; a reception fault is the antenna amplifier and its wiring proven before the antenna is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2018). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Antenna Mast - 2013 Hyundai Elantra (HELD)',
-oemBrand: 'Hyundai (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna splits by form (roof mast vs fin) and equipment (satellite/navigation forms); poor reception is the mast/base and its cable proven before the head unit is blamed. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Antenna Mast - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna mast is the fender-mounted fixed mast form; poor reception is the mast, the cable and the radio ground proven in that order before a mast is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
-title: 'Antenna Mast - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> antennas split by fixed-mast vs power form and by fender vs glass form across the years; poor reception is the mast, the cable and the ground proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
-title: 'Antenna Mast - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna splits by the fender-mast form on early years vs the roof form on later years of this run; a dead radio signal is the mast, the cable and the radio proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Antenna Mast - 1998 Toyota Corolla (1.8L) (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the antenna splits by fender/pillar mast vs power form fitted; poor reception is the mast, the cable and the radio ground proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Antenna Mast — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the mast is the fender-mounted fixed mast on most trucks (power antenna was not a GMT800 pickup fitment); a bent mast is replaced whole, base included where the base is damaged. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Antenna Mast — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2106-2109). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the antenna mast splits by its mount form (fixed mast vs the later forms) and includes the radio antenna story; a dead radio is the mast, its cable and the ground at its base proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
-title: 'Antenna Mast — 2001–2006 Chevrolet Silverado 3500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the antenna mast splits by its mount form (fixed mast vs the later forms) and includes the radio antenna story; a dead radio is the mast, its cable and the ground at its base proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Antenna Mast — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the antenna on this range is a roof fin form carrying radio/satellite content by trim; a fin is matched by its content and paint form - a dead radio is the fin, its cable and the head unit proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Antenna Mast — 2017–2022 Hyundai Ioniq Hybrid',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. antennas split by roof form and content (shark-fin telematics/radio forms differ); a poor radio/GPS complaint is the antenna, its cable and the head unit proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Antenna Mast — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. antennas split by roof form and content (shark-fin telematics/radio/satellite forms differ by year); a poor radio/GPS complaint is the antenna, its cable and the head unit proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Antenna Mast — 2021–2025 Nissan Rogue',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The roof antenna on this range is a shark-fin form carrying radio/GPS/telematics - a reception fault is proven at the fin and its connectors before the head unit is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-// Batch 2168: Toyota Camry 2018-2024 (XV70) whole-car build - 2026-12-25
-{
-partId: 'antenna', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Antenna Mast — 2018–2024 Toyota Camry',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The roof antenna on this range is the shark-fin form (radio/satellite/telematics combined) - a reception fault is proven to the fin and its coax versus the head unit before the fin is condemned; the fin is painted-form, matched to the car. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-// Batch 2174: Toyota RAV4 2019-2025 (XA50) whole-car build - 2026-12-25
-{
-partId: 'antenna', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Antenna Mast — 2019–2025 Toyota RAV4',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The antenna differs by type (shark-fin vs mast) and by radio/satellite fitment - the antenna fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'antenna', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
-title: 'Antenna Mast — 2022–2025 Honda Civic',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Antenna Mast - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [31782,32025,32134,32236,32338,32437,32542,32644,32746,32848,32947,33053,33155,33264,33372,34105,34508,34804,34911,35016,35096,35241,35355,35463,35571]);
-RPF_REGISTER("g|2205", [
+], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837,34943,35132,35167,35281,35389,35497,35604,35712]);
+RPF_REGISTER("g|2152", [
 {
 partId: 'glow-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Glow Plugs - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -1705,5 +1471,16 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Glow Plugs - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2114-2117). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Glow plugs are DIESEL only (6.6L Duramax) - the 6.0L / 8.1L GAS engines use spark plugs on their own entry; never fit glow plugs to a gasoline engine.  (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2181: Ford F-150 2015-2020 (13th gen) whole-car build - 2026-12-26
+{
+partId: 'glow-plugs', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Glow Plugs — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Glow Plugs - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Glow Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Glow Plugs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. DIESEL SPLIT: glow plugs exist only on the 3.0L Power Stroke diesel sold 2018-2020 in this range - every gasoline F-150 (2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6) takes spark plugs, not glow plugs; the engine fitted is the referee. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32970,34563]);
+], [32970,34563,35591]);

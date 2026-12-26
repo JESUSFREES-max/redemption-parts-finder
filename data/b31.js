@@ -732,7 +732,7 @@ rows: [
 companion: '<b>Held honestly:</b> no starter motor part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer records that its manual lists only the starter switch among inspection checks, and that the Duramax supplement adds a <b>wait-to-start / glow-plug system the gas L8T does not have, so cranking parts are not interchangeable between L8T and L5P</b>; the live 2025 layer\'s engine-specs entry identifies the gas engine as the <b>6.6L V8 (L8T), VIN code 7</b>, and holds the diesel details to the Duramax supplement. Both carried as context only, never as a 2025 starter source. Confirm by VIN and engine before ordering; test the battery, cables and grounds before condemning the starter. Grey rows are placeholders only.'
 }
 ], [25808,25824]);
-RPF_REGISTER("g|2192", [
+RPF_REGISTER("g|2139", [
 {
 partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Glow Plugs - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -918,9 +918,20 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> every Civic engine in this range is gasoline (2.0L, 1.5L turbo, 2.0L Hybrid) - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only, and no diesel Civic was sold in the US in this range. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2187: Ford F-150 2021-2024 (14th gen) whole-car build - 2026-12-26
+{
+partId: 'glow-plugs', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Glow Plugs — 2021–2024 Ford F-150 (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> every F-150 engine in this range is gasoline or gasoline-hybrid (2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6, 3.5L PowerBoost Hybrid) - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only, and no diesel F-150 was sold in the US in this range (the 3.0L Power Stroke ended with the prior generation). (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32358,32460,32562,32664,32766,32868,33073,33176,33284,33392,33837,34824,34931,35116,35155,35267,35375,35483]);
-RPF_REGISTER("g|2207", [
+], [32358,32460,32562,32664,32766,32868,33073,33176,33284,33392,33837,34824,34931,35116,35155,35267,35375,35483,35698]);
+RPF_REGISTER("g|2154", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear View Camera - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',

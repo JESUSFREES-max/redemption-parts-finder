@@ -702,7 +702,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26443,27525,31148,33867,33954,33975]);
-RPF_REGISTER("g|2209", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'tailgate', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tailgate (Truck) - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -732,5 +732,25 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. tailgates split by bed form and year trim; the handle, latches, cables/straps and hinges are serviced as one system with the gate - a gate that drops is its support cables proven first, they rust inside their sleeves. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Tailgate (Truck) — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Tailgate (Truck) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Tailgates split by step/handle and camera provisions and ship unpainted - the form fitted is the referee; a tailgate that drops is the cables/supports, proven before the gate itself is ordered. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Tailgate (Truck) — 2021–2024 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Tailgate (Truck) - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Tailgates split by step/handle and camera provisions and ship unpainted - the form fitted is the referee; a tailgate that drops is the cables/supports, proven before the gate itself is ordered. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33012,33881,34467]);
+], [33012,33881,34467,35637,35745]);

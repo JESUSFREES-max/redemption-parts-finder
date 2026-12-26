@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23415,23425,23455,23465,23525,24330]);
-RPF_REGISTER("g|2169", [
+RPF_REGISTER("g|2123", [
 {
 partId: 'trunk-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Trunk / Liftgate / Tailgate Weatherstrip - 2017-2022 Honda CR-V (HELD)',
@@ -1478,5 +1478,25 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip — 2021–2024 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31786,32138,32240,32546,32648,32852,32951,33057,33159,33268,34109,34512,34808,34915,35020,35100,35245,35359,35467,35575]);
+], [31786,32138,32240,32546,32648,32852,32951,33057,33159,33268,34109,34512,34808,34915,35020,35100,35245,35359,35467,35575,35682,35790]);

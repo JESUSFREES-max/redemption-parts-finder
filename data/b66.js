@@ -1019,7 +1019,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26151,26538,26810,27054,27276,27485,27697,27910,28138,28345,28550,28742,28945,29146,29360,30319,30540,30724,30924,31324,31486,31805,33871,33951,33972]);
-RPF_REGISTER("g|2193", [
+RPF_REGISTER("g|2140", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',

@@ -815,7 +815,7 @@ rows: [
 companion: '<b>Verified negative:</b> no factory tire repair (sealant) kit was fitted to this truck - it carries a real spare tire and jack instead; an aftermarket plug kit is an accessory choice, not the factory equipment for this vehicle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31403,34252]);
-RPF_REGISTER("g|2188", [
+RPF_REGISTER("g|2136", [
 {
 partId: 'ac-expansion-valve', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'A/C Expansion Valve - 2010-2015 Toyota Prius (HELD)',
@@ -837,7 +837,7 @@ rows: [
 companion: 'No EPC valve number captured in this run - held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31950,33709]);
-RPF_REGISTER("g|2201", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'trunk-lid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Trunk Lid - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -929,7 +929,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The trunk lid applies to the sedan body only - the hatchback takes a liftgate; the body fitted is the referee. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32601,32703,32907,33112,33329,34868,35053,35312,35528]);
-RPF_REGISTER("g|2234", [
+RPF_REGISTER("g|2181", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
 title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 1500 (CF104 / GM 52485513)',

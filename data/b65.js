@@ -212,249 +212,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — engine airbox element, Audi <b>4M0133843D</b> (the <b>D/E/G suffix family; exact suffix by VIN</b>), verified FOR THE RS Q8 BY NAME there — MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DHUB</b>, this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (the plain Q8 car) and does NOT fit the V8. Grey rows.'
 }
 ], [24147,24177]);
-RPF_REGISTER("g|2126", [
-{
-partId: 'hood-latch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Hood Latch - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a hood latch IS fitted on every form in this range; no latch number was verified in this build, so none is printed - a latch is condemned on proven failure to catch or release at that latch, after its cable is proven. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Hood Latch - 2016 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the hood latch and its release cable split across this generation and no latch number was verified in a primary Honda catalog in this build. A hood that will not latch is checked for a stretched cable and latch alignment before the latch is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Hood Latch - 2011 Lexus RX 450h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the hood latch and its release cable split as separate parts; a hood that will not release is the cable or the latch lever first, tested from the release handle before the latch is condemned. The latch is lubricated and its striker aligned - a slamming hood is an adjustment, not a latch. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Hood Latch - 2011-2017 Lexus CT 200h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch and its cable split across this range; a hood that will not catch is the latch alignment or a stretched cable first - the latch is cleaned and lubed before it is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Hood Latch - 2024-2026 Lexus TX 350 (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch is matched to the release cable and the hood fitted; a hood that will not latch is the latch alignment and cable proven before replacement. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
-title: 'Hood Latch - 2014-2018 Subaru Forester (HELD)',
-oemBrand: 'Subaru (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Subaru (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch and its cable are serviced as a pair on a sticking complaint - a latch that will not release is the cable proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Hood Latch - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Audi (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Audi (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Audi (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the hood latch and its release cable are matched to the B8 front form; a hood that will not release is the cable proven before the latch is cut. When assembling any electrical connection (latch switch), add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
-title: 'Hood Latch - 2013-2017 Honda Accord (2.4L) (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the hood latch carries the primary and secondary catch plus the release cable; a hood that will not latch is the latch, cable and striker alignment proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2005). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
-title: 'Hood Latch - 2016-2020 Kia Sorento (HELD)',
-oemBrand: 'Kia (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Kia (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch carries the release cable and, on some trims, a switch; a hood that will not latch is the latch, cable and alignment proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2013). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Hood Latch - 2013 Hyundai Elantra (HELD)',
-oemBrand: 'Hyundai (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch and its cable/release split by form; a hood that will not latch or release is the latch, cable and striker alignment proven in that order - a hood latch fault is safety work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Hood Latch - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch and its release cable are proven together - a hood that will not open is the cable proven before the latch is condemned, and a hood that will not stay shut is safety work, never driven on a bungee. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
-title: 'Hood Latch - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch splits by the release-cable form; a hood that will not latch or release is the latch, the cable and the striker proven in that order. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
-title: 'Hood Latch - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch splits by the release cable form; a hood that will not latch is the latch, the cable and the striker proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Hood Latch - 1998 Toyota Corolla (1.8L) (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the latch splits by the release cable form fitted; a hood that will not stay shut is a safety item - the latch is replaced, never bent back into service. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Hood Latch — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the latch carries the release cable; a hood that will not latch or release is the latch, cable and alignment proven in that order. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Hood Latch — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the latch and its cable split across the run; a hood that will not latch or release is the latch, cable and striker adjustment proven in that order, and a sticking latch is serviced before it strands the hood shut. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
-title: 'Hood Latch — 2001–2006 Chevrolet Silverado 3500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the latch splits by form across the run; a hood that pops or will not catch is the latch, its cable and the striker proven together - never just the latch by default. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Hood Latch — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the latch splits by form across the run; a hood that pops or will not catch is the latch, its cable and the striker proven together. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Hood Latch — 2017–2022 Hyundai Ioniq Hybrid',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the latch splits by model-year form and cable content; a hood that will not catch is the latch, its cable and the alignment proven in that order. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Hood Latch — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hood latches split by model-year form; a latch complaint is the latch, cable and striker alignment proven together before parts are ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Hood Latch — 2021–2025 Nissan Rogue',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The latch and its release cable are judged together - a hood that will not latch is never tied down; latch fitment splits by year and the safety catch is function-proven after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Hood Latch — 2018–2024 Toyota Camry',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The latch and its release cable are judged together - a hood that will not latch is never tied down; latch fitment splits by year and the safety catch is function-proven after fitting. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Hood Latch — 2019–2025 Toyota RAV4',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The latch and its release cable are proven (latch vs cable vs handle) before parts are ordered. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-latch', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
-title: 'Hood Latch — 2022–2025 Honda Civic',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Hood Latch - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [31725,32070,32178,32280,32382,32484,32586,32688,32790,32892,32994,33097,33206,33314,34054,34450,34746,34853,34959,35038,35183,35297,35405,35513]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'sunroof-glass', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Glass Panel - 2017-2022 Honda CR-V (HELD)',
@@ -684,5 +442,25 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Sunroof Glass Panel — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: only moonroof-equipped trucks (twin-panel form on higher trims) carry this panel - trucks without a roof opening have no sunroof glass; leaks are proven to drains versus seal by a water test first. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Sunroof Glass Panel — 2021–2024 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: only moonroof-equipped trucks (twin-panel form on higher trims) carry this panel - trucks without a roof opening have no sunroof glass; leaks are proven to drains versus seal by a water test first. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31754,32106,32208,32310,32446,32514,32616,32718,32820,32956,33025,33127,33236,33344,34078,34776,34883,34987,35086,35213,35327,35435,35543]);
+], [31754,32106,32208,32310,32446,32514,32616,32718,32820,32956,33025,33127,33236,33344,34078,34776,34883,34987,35086,35213,35327,35435,35543,35650,35758]);

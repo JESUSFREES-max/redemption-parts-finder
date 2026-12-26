@@ -1092,7 +1092,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. washer fluid is a specification, not a part number: a winter-rated fluid is the pick in freezing markets; a dead wash is the pump, nozzles and reservoir proven before parts are bought (the washer pump and reservoir carry their own entries). (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26475,26684,26894,27048,27270,27479,27723,27936,28194,28407,28587,29008,29221,29411,29595,30185,30406,30803,31378,31573,34157,34548]);
-RPF_REGISTER("g|2183", [
+RPF_REGISTER("g|2131", [
 {
 partId: 'car-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Car Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1312,5 +1312,25 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Car Cover — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Car Cover — 2021–2024 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31801,32255,32357,32561,32663,32765,32867,32969,33072,33174,33283,33391,34122,34527,34823,34930,35035,35115,35260,35374,35482,35590]);
+], [31801,32255,32357,32561,32663,32765,32867,32969,33072,33174,33283,33391,34122,34527,34823,34930,35035,35115,35260,35374,35482,35590,35697,35805]);

@@ -736,249 +736,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cabin filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971819429</b> (later forms 971819429B / 976819429 / 9A7819429) is verified in this catalog for the 971 at 2017-2024, with MANN-FILTER FP 32 007 (FreciousPlus) recorded there as the maker cross for the biofunctional carbon element. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s cabin filter (97057362300, MANN CUK 22 005) is a different size and does not fit the 971. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23129,23231,23248,23590,24273,24313,24323]);
-RPF_REGISTER("g|2120", [
-{
-partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Interior Light Bulbs - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs ARE fitted on every form in this range (map, dome and cargo positions); no bulb number was verified in this build, so none is printed. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matched to this car\'s verified bulb size is owed as the De\'s Pick row for this entry, ahead of the stock bulb - the LED hunt is owed behind the best-value gate. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1924-1927). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Interior Light Bulbs - 2016 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs on this car (map, dome, cargo and vanity positions) split by position and socket, and no bulb number was verified in a primary Honda source in this build. An LED upgrade is the house pick for this slot once a listing is verified to the best-value gate - the LED row is owed, and the stock bulb for the position fitted is matched by the bulb removed, never by appearance alone. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1955-1958). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Interior Light Bulbs - 2011 Lexus RX 450h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior lamps split by position - front map lights, front and rear dome/room lamps, vanity, door courtesy/stepwell and luggage-compartment lamps use different small wedge and festoon bulbs, and the LED upgrade pick for this entry must match the bulb fitted, position by position. Published aftermarket charts for this car conflict on the dome and vanity sizes, so the bulb is read off the old bulb before ordering - the LED pick leads once its size is verified, the stock bulb stays listed below it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1963-1966). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Interior Light Bulbs - 2011-2017 Lexus CT 200h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs cover the map, dome, cargo and vanity lamps and split by position/base; the LED upgrade is De\'s Pick for this slot and leads once a verified LED listing passes the gate - the stock bulb stays listed below it. CANbus/bulb-out behaviour is checked after any LED swap. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1971-1975). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Interior Light Bulbs - 2024-2026 Lexus TX 350 (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs are matched by position (map, dome, cargo, vanity); the LED upgrade is De\'s Pick and leads once a verified LED listing passes the best-value gate - until then this row stays grey with the LED hunt owed. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1980-1983). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
-title: 'Interior Light Bulbs - 2014-2018 Subaru Forester (HELD)',
-oemBrand: 'Subaru (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Subaru (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs split by position (map, dome, cargo) and the LED upgrade pick for this car is owed behind the verified-listing gate - the stock bulb stays listed below it once stocked. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1988-1991). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Interior Light Bulbs - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Audi (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Audi (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Audi (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs are matched to each lamp form in the B8 cabin; the LED upgrade leads this entry once a verified listing is stocked - LED is De\'s Pick for every bulb position, with the stock bulb kept listed below it. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 1996-1999). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
-title: 'Interior Light Bulbs - 2013-2017 Honda Accord (2.4L) (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs split by position (map, dome, trunk, vanity) and size; the LED upgrade for this car is matched to the verified bulb size for each position before it is listed, and the stock bulb stays available below it. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2005). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
-title: 'Interior Light Bulbs - 2016-2020 Kia Sorento (HELD)',
-oemBrand: 'Kia (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Kia (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs split by position (map, dome, cargo) and base; the LED upgrade is De\'s Pick where a verified LED listing exists - the stock bulb stays listed below it, and bulb-out warnings on this car are checked after any LED swap. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2013). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Interior Light Bulbs - 2013 Hyundai Elantra (HELD)',
-oemBrand: 'Hyundai (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs split by position (map, dome, trunk) and base; the LED upgrade is De\'s Pick where a verified LED listing exists - the stock bulb stays listed below it, and bulb-out warnings are checked after any LED swap. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2020-2023). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Interior Light Bulbs - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs split by position (dome, map, courtesy, glove box) and each position takes its own verified size. <b>LED upgrade is De\'s Pick direction for every bulb position</b> - the LED row leads once a verified, gate-passing LED listing for the exact size is stocked; the stock bulb stays listed below it. No LED number or listing is printed here until that hunt verifies one. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2028-2031). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
-title: 'Interior Light Bulbs - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs split by position (dome, map, courtesy, trunk) and the LED upgrade is the house pick for this slot once a verified listing is hunted - the stock bulb stays listed below the LED pick; a dead bulb is the bulb, the socket and the door switch proven in that order. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2036-2039). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
-title: 'Interior Light Bulbs - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs split by position (dome, map, cargo, visor) and base form; the LED upgrade is the house pick for this slot once the verified bulb sizes for each position are pinned - LED leads, stock stays listed below it. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Interior Light Bulbs - 1998 Toyota Corolla (1.8L) (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> interior bulbs split by position (dome, map, trunk) and base form. LED upgrade is the house pick for this slot once a verified listing in the correct base is gated - the LED row leads when stocked, the stock bulb stays listed below it. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2053-2056). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Interior Light Bulbs — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2086-2089). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. interior bulbs split by position (dome, map, courtesy, glovebox) and the LED-everything standard applies: a verified LED upgrade in the correct bulb size is De Pick once a gate-passing listing is verified - until then this slot is HELD and the stock bulb size is matched from the bulb chart for the position fitted. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Interior Light Bulbs — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. interior bulbs split by position (dome, map, courtesy, glovebox) and the LED-everything standard applies: a verified LED upgrade in the correct bulb size is De\'s Pick once a gate-passing listing is verified - until then this slot is HELD and the stock bulb size is matched from the bulb chart for the position fitted. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
-title: 'Interior Light Bulbs — 2001–2006 Chevrolet Silverado 3500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. interior bulbs are fitted at map, dome and cargo positions and split by position/base form; the bulb removed is the referee for its replacement. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matched to this car\'s verified bulb size is owed as the De\'s Pick row for this entry, ahead of the stock bulb - the LED hunt is owed behind the best-value gate. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Interior Light Bulbs — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2130-2133). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. interior bulbs are fitted at map, dome and courtesy positions and split by position/base form; the bulb removed is the referee for its replacement. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matched to this car\'s verified bulb size is owed as the De\'s Pick row for this entry, ahead of the stock bulb - the LED hunt is owed behind the best-value gate. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Interior Light Bulbs — 2017–2022 Hyundai Ioniq Hybrid',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2138-2141). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. interior bulbs split by position (map, dome, vanity, cargo forms differ); an LED upgrade matched to the verified bulb size for each position is the house pick and is owed as the lead row for this entry - the stock bulb stays listed below it once hunted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Interior Light Bulbs — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. interior bulbs split by position (map/dome/trunk forms differ) and the LED upgrade is the house pick where a verified LED row exists - the stock bulb stays listed below it; a bulb is matched by the position fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Interior Light Bulbs — 2021–2025 Nissan Rogue',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Interior bulbs are matched to the verified bulb chart for the position (dome, map, cargo) - an LED upgrade is the house pick for this slot once a verified listing passes the gate; the LED hunt is owed and no LED number is printed unverified. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Interior Light Bulbs — 2018–2024 Toyota Camry',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Interior bulbs are matched to the verified bulb chart for the position (dome, map, trunk) - an LED upgrade is the house pick for this slot once a verified listing passes the gate; the LED hunt is owed and no LED number is printed unverified. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Interior Light Bulbs — 2019–2025 Toyota RAV4',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. LED upgrade owed: the LED pick for this slot must match the verified bulb size/base for each interior position - the hunt is owed and the stock bulb stays listed below it when the row stocks. Bulb sizes differ by position (dome/map/cargo) - the position fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'interior-light-bulb', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
-title: 'Interior Light Bulbs — 2022–2025 Honda Civic',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. LED upgrade owed as the De Pick lead row behind the best-value gate - the stock bulb type is verified against the bulb chart before any LED row merges. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [31718,32067,32171,32273,32374,32476,32579,32681,32783,32885,32987,33090,33199,33307,34161,34410,34711,34846,34952,35140,35176,35290,35398,35506]);
-RPF_REGISTER("g|2163", [
+RPF_REGISTER("g|2121", [
 // Batch1931 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1130,5 +888,25 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Running boards are an accessory fit on this SUV and differ by generation fitment - the kit fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Running Boards / Side Steps — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Running boards / side steps are a factory form on many trims of this truck and split by cab length - brackets rust before boards fail, and both are judged together. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Running Boards / Side Steps — 2021–2024 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Running boards / side steps are a factory form on many trims of this truck and split by cab length - brackets rust before boards fail, and both are judged together. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31779,32131,32233,32434,32539,32641,32743,32845,33050,33261,34102,34505,34801,35238,35460]);
+], [31779,32131,32233,32434,32539,32641,32743,32845,33050,33261,34102,34505,34801,35238,35460,35675,35783]);

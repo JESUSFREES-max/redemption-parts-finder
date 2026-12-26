@@ -995,7 +995,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no cam adjuster / variable-valve-timing magnet on any GMT800 3500HD engine - these are fixed-cam pushrod engines, so there is no cam adjuster seal to buy. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31436,34183,34283,34592]);
-RPF_REGISTER("g|2229", [
+RPF_REGISTER("g|2176", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',

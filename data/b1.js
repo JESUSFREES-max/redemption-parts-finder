@@ -357,7 +357,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
 ], [24105,24153]);
-RPF_REGISTER("g|2213", [
+RPF_REGISTER("g|2160", [
 {
 partId: 'water-pump-union', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Water Pump Union Pipe - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -580,5 +580,25 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Water Pump Union Pipe — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Water Pump Union Pipe — 2021–2024 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33182,33290,34531,34560,34829,35002,35135,35143,35144,35145,35146,35147,35148,35149,35150,35151,35152,35153,35154,35273,35381,35489]);
+], [33182,33290,34531,34560,34829,35002,35135,35143,35144,35145,35146,35147,35148,35149,35150,35151,35152,35153,35154,35273,35381,35489,35596,35704]);

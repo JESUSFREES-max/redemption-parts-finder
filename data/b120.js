@@ -510,7 +510,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Fuel for Diesel Engines section (p.20) requires <b>Ultra Low Sulfur Fuel — less than 15 ppm sulfur</b> — and states <b>do not use a diesel blend containing more than 20 percent biodiesel by volume</b>; TOP TIER Approved Diesel is recommended and no other aftermarket diesel additives are approved. DEF (pp.15-18, 61): use only <b>DEF meeting ISO 22241 or displaying the API Diesel Exhaust Fluid Certification Mark</b>; tank capacity <b>26.5 L / 7.0 gal</b> (p.64) — do not overfill. <b>Never put gasoline in this truck.</b> Fuel tank capacities are in the unscoped fuel-tank entry (36.0 gal most; 29.4 Double Cab Diesel; 28.0 Regular Cab Diesel long box; 3500 chassis cab 23.5 front plus 40.0 rear). Grey rows are placeholders only.'
 }
 ], [19648,19826]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'sunroof-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Motor - 2017-2022 Honda CR-V (HELD)',
@@ -740,259 +740,25 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
+title: 'Sunroof Motor — 2015–2020 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: moonroof-equipped trucks only - a dead roof is proven to power, the switch and the motor in that order, and the roof is re-initialized after motor work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) When assembling any electrical connection, add dielectric grease to prevent corrosion. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
+title: 'Sunroof Motor — 2021–2024 Ford F-150',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: moonroof-equipped trucks only - a dead roof is proven to power, the switch and the motor in that order, and the roof is re-initialized after motor work. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) When assembling any electrical connection, add dielectric grease to prevent corrosion. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128,33237,33345,34079,34777,34884,34988,35087,35214,35328,35436,35544]);
-RPF_REGISTER("g|2173", [
-// Batch1932 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
-
-{
-partId: 'floor-mats', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Floor Mats - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats for this car are a worthwhile accessory (all-weather and carpet forms); no mat set number was verified in this build, so none is printed - mats are ordered by the exact 2017-2022 CR-V floor form, and the driver mat must anchor on the factory retention posts. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
-title: 'Floor Mats - 2010-2015 Toyota Prius (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats for this car are floor-pan specific - the driver mat locks to the factory retention posts (a safety fitment: an unanchored mat is the pedal-entrapment hazard behind Toyota own recall history), and mat sets split by color and by standard vs Plug-in forms. No mat set number was verified in a primary Toyota catalog in this build. Only a mat that locks to this car retention posts belongs on the driver floor. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Floor Mats - 2016 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats for this car are floor-pan specific - the driver mat locks to the factory retention posts (a safety fitment: an unanchored mat is a pedal-entrapment hazard), and sets split by colour; no mat set number was verified in a primary Honda catalog in this build. Only a mat that locks to this car\'s retention posts belongs on the driver floor. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Floor Mats - 2011 Lexus RX 450h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats for this car are a worthwhile accessory (all-weather and carpet forms); mats are ordered by the exact 2011 RX 450h floor form, and the driver mat must anchor on the factory retention posts - a mat that can slide under the pedals is never fitted. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Accessory fit is matched to this car (cargo area form, seat airbag seams, fob form) before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Floor Mats - 2011-2017 Lexus CT 200h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats are a worthwhile accessory for this car - the fitted form is the hatchback\'s own mat set, driver mat secured on its retention posts (a loose mat over the pedals is a safety fault, not a style choice). Universal mats are cut-checked against the pedal area before use. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Floor Mats - 2024-2026 Lexus TX 350 (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats for this car are floor-pan specific - the driver mat locks to the factory retention posts (a safety fitment: an unanchored mat is a pedal-entrapment hazard), and sets split by colour and row; only a mat that locks to this car\'s retention posts belongs on the driver floor. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
-title: 'Floor Mats - 2014-2018 Subaru Forester (HELD)',
-oemBrand: 'Subaru (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Subaru (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats for this car are a worthwhile accessory (all-weather and carpet forms); mats are ordered by the exact SJ floor form, and the driver mat must anchor on the factory retention posts - a mat that can slide under the pedals is never fitted. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Floor Mats - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Audi (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Audi (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Audi (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats for this car are a worthwhile accessory (all-weather and carpet forms); mats are ordered by the exact B8 floor form, sedan vs Avant cargo area differing, and the driver mat must anchor on the factory retention posts - a mat that can slide under the pedals is never fitted. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Accessory fit is matched to this car before ordering. Confirm fitment before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
-title: 'Floor Mats - 2013-2017 Honda Accord (2.4L) (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats are an accessory set split by sedan vs coupe floor form and by colour; the mats fitted are matched by body style before ordering. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
-title: 'Floor Mats - 2016-2020 Kia Sorento (HELD)',
-oemBrand: 'Kia (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Kia (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats for this car are a worthwhile accessory (all-weather and carpet forms); mats are ordered by the exact 2016-2020 Sorento floor form (5- vs 7-seat), and the driver mat must anchor on the factory retention posts. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2019). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Floor Mats - 2013 Hyundai Elantra (HELD)',
-oemBrand: 'Hyundai (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats are matched to body form and retention-post form - a mat that can slide under the pedals is a safety hazard; only mats that lock to this car\'s retention posts belong in it. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Floor Mats - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats are a universal-fit accessory slot on this truck - mats are matched to the cab form (regular / SuperCab / Crew Cab) and must never interfere with the pedals; a mat that can ride up under the pedals is a safety defect, not a fit. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
-title: 'Floor Mats - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats are an accessory fit matched to the coupe floor form and the driver-side retention form; mats are worthwhile only as a quality set that stays put, never a loose universal mat under the pedals. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
-title: 'Floor Mats - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> floor mats are a worthwhile accessory only in a quality form matched to this van\'s floor - including the Stow \'n Go wells; no no-name mat set is recommended here, and the mat form is verified before any row goes live. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Floor Mats - 1998 Toyota Corolla (1.8L) (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> mats are an accessory set matched to the sedan floor form; a driver mat must be the anchored form that cannot slide under the pedals. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Floor Mats — 1999–2006 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Floor Mats — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2106-2109). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. floor mats are a worthwhile accessory: mats are ordered by the exact cab/floor form, and the driver mat must anchor so it can never slide under the pedals - a mat that can reach the pedals is never fitted. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
-title: 'Floor Mats — 2001–2006 Chevrolet Silverado 3500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. floor mats are a worthwhile accessory: mats are ordered by the exact cab/floor form, and the driver mat must anchor so it can never slide under the pedals - a mat that can reach the pedals is never fitted. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Floor Mats — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. floor mats are a fitted accessory - mat sets split by drive form (floor contours differ) and colour; a mat set is matched by the floor and colour fitted. No OE number is printed unverified for this accessory slot; live rows are owed behind the best-value gate with the quality floor applied. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Floor Mats — 2017–2022 Hyundai Ioniq Hybrid',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). floor mats are a custom-fit accessory for this car - no Hyundai OE part number is printed for a universal mat; a fitted set is matched by floor form (hybrid floor differs) and the driver mat is always clipped on its retainers, never loose over the pedals. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Floor Mats — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). floor mats are a custom-fit accessory for this car - no Nissan OE part number is printed for a universal mat; a fitted set is matched by floor form (RWD vs AWD floors differ) and the driver mat is always clipped on its retainers, never loose over the pedals. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm fit before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Floor Mats — 2021–2025 Nissan Rogue',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: mats are vehicle-specific molded/carpet forms - the driver mat must anchor on the factory retention posts and never ride over the pedals; universal mats that can slide are not a fit for the driver side. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Floor Mats — 2018–2024 Toyota Camry',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: mats are judged as a full set for this sedan form - the driver mat must use the factory retention posts and never ride over the pedals; carpet versus all-weather is the duty call, stated plainly. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Floor Mats — 2019–2025 Toyota RAV4',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mats are generation-cut (2019-2025 XA50) and differ carpet vs all-weather - the set fitted is the referee; driver-mat retention clips are used, never stacked mats. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'floor-mats', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
-title: 'Floor Mats — 2022–2025 Honda Civic',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Floor Mats - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164,33273,33381,33886,34517,34813,34920,35025,35105,35250,35364,35472,35580]);
+], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128,33237,33345,34079,34777,34884,34988,35087,35214,35328,35436,35544,35651,35759]);

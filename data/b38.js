@@ -1447,7 +1447,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no ICCU on this range - that is an EV charge-control unit; this truck is a conventional gasoline/diesel drivetrain with an alternator charging system. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31392,34240,34427,34727]);
-RPF_REGISTER("g|2187", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',
