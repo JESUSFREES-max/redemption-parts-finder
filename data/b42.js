@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22874,23194]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',
@@ -938,7 +938,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Tacoma research, batches 2222-2226). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - 2.7L and 3.5L V6 take different parts for many types, Access Cab vs Double Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31940,32668,32770,32872,32974,33078,33183,33291,34017,34315,34625,35874,36495,36987]);
-RPF_REGISTER("g|2160", [
+RPF_REGISTER("g|2158", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Banjo Washer (12 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -980,7 +980,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34187,34601,35847,36177]);
-RPF_REGISTER("g|2163", [
+RPF_REGISTER("g|2161", [
 {
 partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Breather Tube Flange Gasket — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

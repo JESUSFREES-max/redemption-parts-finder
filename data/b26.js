@@ -1351,7 +1351,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26612,29148,29675,29900,30101]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1535,7 +1535,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Silverado 1500 is a pickup truck with a cargo bed and tailgate - it has no sedan trunk lid. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420,35635,35743,36648,36918,37025,37133]);
-RPF_REGISTER("g|2141", [
+RPF_REGISTER("g|2139", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

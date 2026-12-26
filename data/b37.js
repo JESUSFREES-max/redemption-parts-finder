@@ -951,8 +951,18 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Coolant Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> coolant flange sealing gaskets / O-rings ARE fitted on every form in this range and are renewed whenever the flange is disturbed; no seal number was verified in this build, so none is printed - a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Coolant Flange Seal — 2019–2024 Ram 1500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Coolant Flange Seal - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Coolant Flange Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Coolant Flange Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29878,30912,31260,31691]);
+], [29878,30912,31260,31691,37210]);
 RPF_REGISTER("g|2100", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
@@ -1005,7 +1015,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31436,34183,34283,34592,36169]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2146", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',

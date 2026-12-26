@@ -1450,7 +1450,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26001,26636,26775,26977,27194,27416,27633,27852,28064,28487,28695,28894,29098,29297,29632,30049,30268,30501,30682,30882,31657,35839,36459,36747]);
-RPF_REGISTER("g|2154", [
+RPF_REGISTER("g|2152", [
 {
 partId: 'fog-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Fog Light Bulbs — 1999–2006 Chevrolet Silverado 1500 (HELD)',

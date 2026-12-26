@@ -1163,7 +1163,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no rear wiper on this vehicle - it is a pickup with a fixed rear window in the cab, so there is no rear blade, arm or motor to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31266,34172,34420]);
-RPF_REGISTER("g|2165", [
+RPF_REGISTER("g|2163", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Cam Follower — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

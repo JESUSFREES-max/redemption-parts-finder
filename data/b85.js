@@ -1172,7 +1172,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. wire sets are GAS only and split by engine (6.0L vs 8.1L coil placement differs); the short coil-near-plug leads are renewed as a set when heat-brittled. DIESEL trucks have no plug wires. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28161,34213,34350,34661]);
-RPF_REGISTER("g|2166", [
+RPF_REGISTER("g|2164", [
 {
 partId: 'hpfp-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Mounting Seal — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

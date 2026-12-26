@@ -638,8 +638,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held: EPC shows NO separate hose seal — radiator hoses seal on the nipples and are secured by clips 90467-37005 (05/1997 onward; 90467-37002 earlier), verified in ToyoDIY EPC. A standalone \'hose seal\' part does not appear; held rather than not-equipped because the sealing function is by clamp, and a dedicated seal search in the full EPC was not completed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2235: Ram 1500 2019-2024 whole-car build - 2026-12-26
+{
+partId: 'radiator-hose-seal', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Radiator Hose Seal — 2019–2024 Ram 1500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Radiator Hose Seal - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Radiator Hose Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26146,26411,29884,30914,31262,32048,33507]);
+], [26146,26411,29884,30914,31262,32048,33507,37268]);
 RPF_REGISTER("g|1988", [
 {
 partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -784,7 +795,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26692,29243,29434,29793,30218,30439,30833,36015,36330,36614,36888]);
-RPF_REGISTER("g|2103", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -956,7 +967,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31740,32086,32194,32296,32398,32500,32602,32806,33222,34973,35199,35421,35529,36056,36367,36649,36919]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2120", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',

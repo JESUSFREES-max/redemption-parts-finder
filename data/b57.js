@@ -1004,7 +1004,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2023-2025 CR-V uses electric power steering (EPS) - there is no hydraulic power steering pump on this car. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31130,36228,36521,36800]);
-RPF_REGISTER("g|2158", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rear Spoiler — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

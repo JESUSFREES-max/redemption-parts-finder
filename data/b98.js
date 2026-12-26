@@ -725,8 +725,18 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Coolant Temp Sensor Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held: no separate ECT sensor seal/gasket number was readable in the primary Toyota sources retrieved — EPC diagrams in this hunt did not list a standalone sensor seal for Tacoma. Do not invent a 90430- number; verify in EPC electrical/ECT diagram before listing. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
+title: 'Coolant Temp Sensor Seal — 2019–2024 Ram 1500',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Coolant Temp Sensor Seal - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Coolant Temp Sensor Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Coolant Temp Sensor Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26142,33496]);
+], [26142,33496,37212]);
 RPF_REGISTER("g|1984", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
