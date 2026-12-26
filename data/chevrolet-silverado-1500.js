@@ -7240,5 +7240,1090 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the heater hoses meet the heater core with quick-connect fittings - the plastic connectors are the known brittle failure on GMT800 trucks and metal replacements are the house-preferred direction where one is verified; the connector is matched to the hose and core stub fitted before ordering. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8 GAS, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2227: Chevrolet Silverado 1500 2019-2024 whole-car build - 2026-12-26
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Glow Plugs — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glow Plugs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Pump — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Oil Gallery Gasket — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Engine Oil Dipstick — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Magnetic Oil Drain Plug — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Grille Shutter (Active Air Flap) — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Water Pump Union Pipe — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Brake Drum — 2019–2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Silverado 1500 is 4-wheel disc with an electronic parking brake at the rear calipers - there are no service brake drums on this truck. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'parking-brake-cable', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Parking Brake Cable — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Steel Brake Line / Line Kit — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Intermediate Steering Shaft — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Coil Spring — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Leaf Spring — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Leaf Spring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Horn — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear View Camera — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Park Assist Sensor — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Exhaust Hanger / Insulator — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Flywheel / Flexplate — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Driveshaft / Prop Shaft — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Magnetic Transmission Drain Plug — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Magnetic Differential Drain Plug — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Transmission Dipstick — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2228: Chevrolet Silverado 1500 2019-2024 whole-car build - 2026-12-26
+{
+partId: 'hood-support-strut', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hood Support Strut — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Interior Light Bulbs — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Wiper Arm — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C Evaporator Core — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'A/C Expansion Valve / Orifice Tube — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Wheel Center Cap — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hood — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hood Hinges — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hood Latch — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Front Bumper Cover — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Bumper Cover — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Front Bumper Reinforcement — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Front Bumper Bracket — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Bumper Reinforcement — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Front Fender — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Quarter Panel — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Front Door Shell — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Door Shell — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Exterior Door Handle — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Door Latch — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Door Hinge — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Door Check Strap — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Check Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2229: Chevrolet Silverado 1500 2019-2024 whole-car build - 2026-12-26
+{
+partId: 'grille', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Grille — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Grille - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Grille - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Trunk Lid — 2019–2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Silverado 1500 is a pickup truck with a cargo bed and tailgate - it has no sedan trunk lid. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Liftgate / Hatch — 2019–2024 Chevrolet Silverado 1500 (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Liftgate / Hatch - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Silverado 1500 is a pickup truck with a tailgate - it has no liftgate / hatch. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Tailgate (Truck) — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tailgate (Truck) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rocker-panel', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rocker Panel — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Emblems & Nameplates — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Fuel Filler Door — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Cowl Panel — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Window Glass (Backlite) — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Door Window Glass — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Quarter Window Glass — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Window Regulator — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Window Motor — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Power Window Switch — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Side Mirror Glass — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Interior Rearview Mirror — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Sunroof Glass Panel — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Sunroof Motor — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Windshield Washer Nozzles — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Seat Belt Assembly — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Seat Belt Buckle — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Seat Track / Adjuster — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2230: Chevrolet Silverado 1500 2019-2024 whole-car build - 2026-12-26
+{
+partId: 'seat-motor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Power Seat Motor — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Headrest — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Dashboard / Instrument Panel — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Instrument Cluster — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Center Console — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Interior Door Panel — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Carpet / Floor Liner — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Headliner — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Sun Visor — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Glove Box Door / Assembly — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Steering Wheel — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Airbag Module — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Clock Spring (SRS) — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Shift Knob — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Shift Knob - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Shift Knob - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Pedal Pads — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Body Side Molding — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Body Side Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Window Surround / Belt Molding — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Fender / Wheel Arch Molding — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Mud Guards / Splash Guards — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Running Boards / Side Steps — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Roof Rails & Cross Bars — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2231: Chevrolet Silverado 1500 2019-2024 whole-car build - 2026-12-26
+{
+partId: 'license-plate-bracket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'License Plate Bracket — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Antenna Mast — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Side Mirror Cover / Cap — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Rear Spoiler — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Door Weatherstrip Seal — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Window Run Channel Seal — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Windshield Seal / Weatherstrip — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Hood Seal — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Sunroof Seal — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Floor Mats — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Seat Covers — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Windshield Sunshade — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Phone Mount — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Portable Jump Starter — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Portable Tire Inflator — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Cargo Organizer / Net — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Steering Wheel Cover — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Key Fob Cover / Case — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Roadside Emergency Kit — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Car Cover — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [35,36,37,38,148,1183,1184,1185,1186,1187,1188,1189,1190,1191,1192,1203,1204,1205,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,7192,7193,7194,7195,7196,7197,7198,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,8371,8372,8373,8374,8375,8376,8377,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,12075,12076,12077,12078,12079,12080,12081,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512,17513,17514,17515,17516,17517,17518,17519,30460,30461,30462,30463,30464,30465,30466,30467,30468,30469,30470,30471,30472,30473,30474,30475,30476,30477,30478,30479,30480,30481,30482,30483,30484,30485,30486,30487,30488,30489,30490,30491,30492,30493,30494,30495,30496,30497,30498,30499,30500,30501,30502,30503,30504,30505,30506,30507,30508,30509,30510,30511,30512,30513,30514,30515,30516,30517,30518,30519,30520,30521,30522,30523,30524,30525,30526,30527,30528,30529,30530,30531,30532,30533,30534,30535,30536,30537,30538,30539,30540,30541,30542,30543,30544,30545,30546,30547,30548,30549,30550,30551,30552,30553,30554,30555,30556,30557,30558,30559,30560,30561,30562,30563,30564,30565,30566,30567,30568,30569,30570,30571,30572,30573,30574,30575,30576,30577,30578,30579,30580,30581,30582,30583,30584,30585,30586,30587,30588,30589,30590,30591,30592,30593,30594,30595,30596,30597,30598,30599,30600,30601,30602,30603,30604,30605,30606,30607,30608,30609,30610,30611,30612,30613,30614,30615,30616,30617,30618,30619,30620,30621,30622,30623,30624,30625,30626,30627,30628,30629,30630,30631,30632,30633,30634,30635,30636,30637,30638,30639,30640,30641,30642,30643,30644,30645,30646,30647,30648,30649,30650,30651,33820,33821,33822,33823,33824,33825,33826,33827,33828,33830,33831,33832,33833,33834,33835,33836,33837,33838,33839,33840,33841,33842,33843,33844,33845,33846,33847,33848,33849,33850,33851,33852,33853,33854,33855,33856,33857,33858,33859,33860,33861,33862,33863,33864,33865,33866,33867,33868,33869,33870,33871,33872,33873,33874,33875,33876,33877,33878,33879,33880,33881,33882,33883,33884,33885,33886,33887,33896,33897,33898,33899,33900,33901,33902,33903,33904,33905,33906,33907,33914,33915,33916,33917,33919,33928,33931,33933,33934,33935,33936,33937,33938,33981,33982,33983,33984,33985,33986,33987,33988,33989,33990,33991,33992,33993,33994,33995,33996,33997,33998,33999,34000,34001,34002,34003,34004,34005,34006,34007,34008,34009,34010,34011,34012,34013,34014,34015,34016,34017,34018,34019,34020,34021,34022,34023,34024,34025,34026,34027,34028,34029,34030,34031,34032,34033,34034,34035,34036,34037,34038,34039,34040,34041,34042,34043,34044,34045,34046,34047,34048,34049,34050,34051,34052,34053,34054,34055,34056,34057,34058,34059,34060,34061,34062,34063,34064,34065,34066,34067,34068,34069,34070,34071,34072,34073,34074,34075,34076,34077,34078,34079,34080,34081,34082,34083,34084,34085,34086,34087,34088,34089,34090,34091,34092,34093,34094,34095,34096,34097,34098,34099,34100,34101,34102,34103,34104,34105,34106,34107,34108,34109,34110,34111,34112,34113,34114,34115,34116,34117,34118,34119,34120,34121,34122,34123,34124,34125,34126,34127,34128,34129,34130,34131,34132,34133,34134,34135,34136,34137,34138,34139,34140,34141,34142,34143,34144,34145,34146,34147,34148,34149,34150,34151,34152,34153,34154,34155,34156,34157,34158,34159,34160,34161,34162,34163,34164,34165,34166,34167,34168,34169,34170,34171,34172,34173,34174,34175,34176,34177,34178,34179,34180,34181,34182,34183,34184,34185,34186,34187,34188,34189,34190,34191,34192,34193,34194,34195,34196,34197,34198,34199,34200,34201,34202,34203,34204,34205,34206,34207,34208,34209,34210,34211,34212,34213,34214,34215,34216,34217,34218,34219,34220,34221,34222,34223,34224,34225,34226,34227,34228,34229,34230,34231,34232,34233,34234,34235,34236,34237,34238,34239,34240,34241,34242,34243,34244,34245,34246,34247,34248,34249,34250,34251,34252,34253,34254,34558,34559,34560,34561,34562]);
+], [35,36,37,38,148,1183,1184,1185,1186,1187,1188,1189,1190,1191,1192,1203,1204,1205,7179,7180,7181,7182,7183,7184,7185,7186,7187,7188,7189,7190,7191,7192,7193,7194,7195,7196,7197,7198,8338,8339,8340,8341,8342,8343,8344,8345,8346,8347,8348,8349,8350,8351,8352,8353,8354,8355,8356,8357,8358,8359,8360,8361,8362,8363,8364,8365,8366,8367,8368,8369,8370,8371,8372,8373,8374,8375,8376,8377,12051,12052,12053,12054,12055,12056,12057,12058,12059,12060,12061,12062,12063,12064,12065,12066,12067,12068,12069,12070,12071,12072,12073,12074,12075,12076,12077,12078,12079,12080,12081,17477,17478,17479,17480,17481,17482,17483,17484,17485,17486,17487,17488,17489,17490,17491,17492,17493,17494,17495,17496,17497,17498,17499,17500,17501,17502,17503,17504,17505,17506,17507,17508,17509,17510,17511,17512,17513,17514,17515,17516,17517,17518,17519,30460,30461,30462,30463,30464,30465,30466,30467,30468,30469,30470,30471,30472,30473,30474,30475,30476,30477,30478,30479,30480,30481,30482,30483,30484,30485,30486,30487,30488,30489,30490,30491,30492,30493,30494,30495,30496,30497,30498,30499,30500,30501,30502,30503,30504,30505,30506,30507,30508,30509,30510,30511,30512,30513,30514,30515,30516,30517,30518,30519,30520,30521,30522,30523,30524,30525,30526,30527,30528,30529,30530,30531,30532,30533,30534,30535,30536,30537,30538,30539,30540,30541,30542,30543,30544,30545,30546,30547,30548,30549,30550,30551,30552,30553,30554,30555,30556,30557,30558,30559,30560,30561,30562,30563,30564,30565,30566,30567,30568,30569,30570,30571,30572,30573,30574,30575,30576,30577,30578,30579,30580,30581,30582,30583,30584,30585,30586,30587,30588,30589,30590,30591,30592,30593,30594,30595,30596,30597,30598,30599,30600,30601,30602,30603,30604,30605,30606,30607,30608,30609,30610,30611,30612,30613,30614,30615,30616,30617,30618,30619,30620,30621,30622,30623,30624,30625,30626,30627,30628,30629,30630,30631,30632,30633,30634,30635,30636,30637,30638,30639,30640,30641,30642,30643,30644,30645,30646,30647,30648,30649,30650,30651,33820,33821,33822,33823,33824,33825,33826,33827,33828,33830,33831,33832,33833,33834,33835,33836,33837,33838,33839,33840,33841,33842,33843,33844,33845,33846,33847,33848,33849,33850,33851,33852,33853,33854,33855,33856,33857,33858,33859,33860,33861,33862,33863,33864,33865,33866,33867,33868,33869,33870,33871,33872,33873,33874,33875,33876,33877,33878,33879,33880,33881,33882,33883,33884,33885,33886,33887,33896,33897,33898,33899,33900,33901,33902,33903,33904,33905,33906,33907,33914,33915,33916,33917,33919,33928,33931,33933,33934,33935,33936,33937,33938,33981,33982,33983,33984,33985,33986,33987,33988,33989,33990,33991,33992,33993,33994,33995,33996,33997,33998,33999,34000,34001,34002,34003,34004,34005,34006,34007,34008,34009,34010,34011,34012,34013,34014,34015,34016,34017,34018,34019,34020,34021,34022,34023,34024,34025,34026,34027,34028,34029,34030,34031,34032,34033,34034,34035,34036,34037,34038,34039,34040,34041,34042,34043,34044,34045,34046,34047,34048,34049,34050,34051,34052,34053,34054,34055,34056,34057,34058,34059,34060,34061,34062,34063,34064,34065,34066,34067,34068,34069,34070,34071,34072,34073,34074,34075,34076,34077,34078,34079,34080,34081,34082,34083,34084,34085,34086,34087,34088,34089,34090,34091,34092,34093,34094,34095,34096,34097,34098,34099,34100,34101,34102,34103,34104,34105,34106,34107,34108,34109,34110,34111,34112,34113,34114,34115,34116,34117,34118,34119,34120,34121,34122,34123,34124,34125,34126,34127,34128,34129,34130,34131,34132,34133,34134,34135,34136,34137,34138,34139,34140,34141,34142,34143,34144,34145,34146,34147,34148,34149,34150,34151,34152,34153,34154,34155,34156,34157,34158,34159,34160,34161,34162,34163,34164,34165,34166,34167,34168,34169,34170,34171,34172,34173,34174,34175,34176,34177,34178,34179,34180,34181,34182,34183,34184,34185,34186,34187,34188,34189,34190,34191,34192,34193,34194,34195,34196,34197,34198,34199,34200,34201,34202,34203,34204,34205,34206,34207,34208,34209,34210,34211,34212,34213,34214,34215,34216,34217,34218,34219,34220,34221,34222,34223,34224,34225,34226,34227,34228,34229,34230,34231,34232,34233,34234,34235,34236,34237,34238,34239,34240,34241,34242,34243,34244,34245,34246,34247,34248,34249,34250,34251,34252,34253,34254,34558,34559,34560,34561,34562,37088,37089,37090,37091,37092,37093,37094,37095,37096,37097,37098,37099,37100,37101,37102,37103,37104,37105,37106,37107,37108,37109,37110,37111,37112,37113,37114,37115,37116,37117,37118,37119,37120,37121,37122,37123,37124,37125,37126,37127,37128,37129,37130,37131,37132,37133,37134,37135,37136,37137,37138,37139,37140,37141,37142,37143,37144,37145,37146,37147,37148,37149,37150,37151,37152,37153,37154,37155,37156,37157,37158,37159,37160,37161,37162,37163,37164,37165,37166,37167,37168,37169,37170,37171,37172,37173,37174,37175,37176,37177,37178,37179,37180,37181,37182,37183,37184,37185,37186,37187,37188,37189,37190,37191,37192,37193,37194,37195]);

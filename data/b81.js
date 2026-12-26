@@ -1260,5 +1260,16 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Glow Plugs - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. DIESEL SPLIT: glow plugs exist only on the 3.0L Power Stroke diesel sold 2018-2020 in this range - every gasoline F-150 (2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6) takes spark plugs, not glow plugs; the engine fitted is the referee. (2015-2020 Ford F-150, 13th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L/3.5L V6 GAS and 3.0L Power Stroke DIESEL 2018-2020 - automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2227: Chevrolet Silverado 1500 2019-2024 whole-car build - 2026-12-26
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
+title: 'Glow Plugs — 2019–2024 Chevrolet Silverado 1500',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glow Plugs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Silverado 1500 research, batches 2227-2231). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Chevrolet Silverado 1500 (T1XX), 2.7L turbo GAS / 4.3L V6 GAS / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL, RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32970,34563,35591]);
+], [32970,34563,35591,37088]);
