@@ -1091,8 +1091,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The cowl grille panel splits by wiper and washer routing - a cabin water leak at the cowl is proven by a water test before the panel is condemned, and the cabin filter is checked for water damage at the same time. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Cowl Panel — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The cowl grille panel splits by wiper and washer routing - a cabin water leak at the cowl is proven by a water test before the panel is condemned, and the cabin filter is checked for water damage at the same time. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227,33335,34070,34471,34767,34874,34978,35059,35204]);
+], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227,33335,34070,34471,34767,34874,34978,35059,35204,35318]);
 RPF_REGISTER("g|2180", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1313,8 +1323,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Arch moldings split by corner and break clips at removal - clips are renewed as a set with the molding job. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Fender / Wheel Arch Molding — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Arch moldings are trim-fit (sport/Nightshade forms differ) and split by corner - the form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150,33259,33367,34100,34503,34799,34906,35011,35091,35236]);
+], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150,33259,33367,34100,34503,34799,34906,35011,35091,35236,35350]);
 RPF_REGISTER("g|2192", [
 {
 partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1546,5 +1566,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood seals split front (cowl/radiator support) versus rear - a seal that has taken a flat set is replaced, not shimmed; engine-bay water at the cowl is proven to this seal versus the cowl panel. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Hood Seal — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood seals split by position (cowl-side versus front) - a perished seal shows as engine-bay water and noise; the seal length/form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31789,32032,32141,32243,32345,32444,32549,32651,32753,32855,32954,33060,33162,33271,33379,33807,34112,34515,34811,34918,35023,35103,35248]);
+], [31789,32032,32141,32243,32345,32444,32549,32651,32753,32855,32954,33060,33162,33271,33379,33807,34112,34515,34811,34918,35023,35103,35248,35362]);

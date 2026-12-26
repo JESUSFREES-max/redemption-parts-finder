@@ -844,8 +844,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Rails are factory-fitted on most trims while cross bars are the accessory part - bar fit splits by rail form; load ratings on the bars are respected, they are not roof structure. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Roof Rails & Cross Bars — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Roof cross bars are the fitment for this sedan (fixed-point mounting under the roof ditch covers) - rails are not a Camry form; bar fitment splits by sunroof versus plain roof for clearance, and the load rating on the bars is never exceeded. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31780,32023,32132,32234,32336,32435,32540,32642,32744,32846,32945,33051,33153,33262,33370,34103,34506,34802,34909,35014,35094,35239]);
+], [31780,32023,32132,32234,32336,32435,32540,32642,32744,32846,32945,33051,33153,33262,33370,34103,34506,34802,34909,35014,35094,35239,35353]);
 RPF_REGISTER("g|2193", [
 {
 partId: 'sunroof-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1056,8 +1066,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: panoramic-roof cars only - a roof leak is proven to clogged drains (the usual cause) versus the seal by a water test before the seal is ordered; drains are cleared first, every time. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Sunroof Seal — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. OPTION-DEPENDENT: sunroof-equipped cars only (panoramic form is a different seal) - a leak is proven to drains versus seal by a water test before the seal is ordered, and drains are cleared first either way. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31790,32033,32142,32244,32346,32445,32550,32652,32754,32856,32955,33061,33163,33272,33380,34113,34812,34919,35024,35104,35249]);
+], [31790,32033,32142,32244,32346,32445,32550,32652,32754,32856,32955,33061,33163,33272,33380,34113,34812,34919,35024,35104,35249,35363]);
 RPF_REGISTER("g|2249", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2004,

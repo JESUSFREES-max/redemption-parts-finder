@@ -907,8 +907,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Trunk Lid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. trunk lids split by model-year form and content (spoiler / camera forms differ); a lid is matched by year and content and painted by the paint code fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Trunk Lid — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Trunk Lid - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Trunk Lid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Trunk Lid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Trunk lids split by spoiler and camera provisions and ship unpainted - the lid form fitted is the referee; the torsion bars/hinges are judged with the lid job. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32601,32703,32907,33112,33329,34868,35053]);
+], [32601,32703,32907,33112,33329,34868,35053,35312]);
 RPF_REGISTER("g|2255", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,

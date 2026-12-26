@@ -1452,8 +1452,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Run channels split by door - a slow or binding window is proven to a dry/swollen channel (silicone care first) versus the regulator before parts are ordered. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Window Run Channel Seal — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Run channels split by door - a slow or binding window is proven to a collapsed or dry channel versus the regulator before either is ordered; channels are lubricated with silicone only, never petroleum grease. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31787,32030,32139,32241,32343,32442,32547,32649,32751,32853,32952,33058,33160,33269,33377,34110,34513,34809,34916,35021,35101,35246]);
+], [31787,32030,32139,32241,32343,32442,32547,32649,32751,32853,32952,33058,33160,33269,33377,34110,34513,34809,34916,35021,35101,35246,35360]);
 RPF_REGISTER("g|2240", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,

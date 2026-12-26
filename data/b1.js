@@ -550,5 +550,15 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this diesel the water pump outlet and coolant joints are gasket and O-ring sealed and see full cooling-system pressure hot - a joint is condemned on a pressure test, never on staining alone; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2000 Ford F-250 Super Duty, 7.3L Power Stroke V8 DIESEL - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Water Pump Union Pipe — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The A25A water pump and its union/pipe connections split by gasoline versus Hybrid form - the plastic union is the known weak point on this family; where a metal upgrade exists it is the house pick, and the connection is proven by pressure test before the pump is condemned. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33182,33290,34531,34560,34829,35002,35135,35143,35144,35145,35146,35147,35148,35149,35150,35151,35152,35153,35154]);
+], [33182,33290,34531,34560,34829,35002,35135,35143,35144,35145,35146,35147,35148,35149,35150,35151,35152,35153,35154,35273]);

@@ -819,8 +819,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The dash panel is trim-code specific and its removal is airbag-adjacent work - battery disconnected and airbag procedures followed; squeaks are proven to mounts/clips before a panel is condemned. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Dashboard / Instrument Panel — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The dash panel is trim-code specific and its removal is airbag-adjacent work - battery disconnected and airbag procedures followed; squeaks are proven to mounts/clips before a panel is condemned. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31762,32002,32114,32216,32318,32417,32522,32624,32726,32828,32927,33033,33135,33244,33352,34085,34488,34784,34891,34995,35065,35221]);
+], [31762,32002,32114,32216,32318,32417,32522,32624,32726,32828,32927,33033,33135,33244,33352,34085,34488,34784,34891,34995,35065,35221,35335]);
 RPF_REGISTER("g|2166", [
 {
 partId: 'instrument-cluster', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1052,5 +1062,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Clusters split by trim (analog versus full digital display in this range) and are mileage/programming parts - a cluster swap is dealer-programming work, arranged before the part is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Instrument Cluster — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Clusters split by trim (analog versus digital display forms in this range) and are mileage/programming parts - a cluster swap is dealer-programming work, arranged before the part is ordered. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31763,32003,32115,32217,32319,32418,32523,32625,32727,32829,32928,33034,33136,33245,33353,33779,34086,34489,34785,34892,34996,35066,35222]);
+], [31763,32003,32115,32217,32319,32418,32523,32625,32727,32829,32928,33034,33136,33245,33353,33779,34086,34489,34785,34892,34996,35066,35222,35336]);

@@ -1277,8 +1277,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The filler door and its hinge/spring are judged together - a door that will not stay closed is usually the latch/spring, proven by hand before the door itself is ordered. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Fuel Filler Door — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The filler door and its hinge/spring are judged together - a door that will not stay closed is usually the latch/spring, proven by hand before the door itself is ordered. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31744,32090,32198,32300,32402,32504,32606,32708,32810,32912,33015,33117,33226,33334,34069,34470,34766,34873,34977,35058,35203]);
+], [31744,32090,32198,32300,32402,32504,32606,32708,32810,32912,33015,33117,33226,33334,34069,34470,34766,34873,34977,35058,35203,35317]);
 RPF_REGISTER("g|2150", [
 // Batch1928 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
@@ -1491,8 +1501,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door glass splits by door and by tempered versus laminated acoustic form on higher trims - the form fitted is the referee, read off the glass bug (maker mark) on the old glass. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Door Window Glass — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Door glass splits by door and by tempered versus laminated acoustic form on higher trims - the form fitted is the referee, read off the glass bug (maker mark) on the old glass. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31747,32093,32201,32303,32405,32507,32609,32711,32813,32915,33018,33120,33229,33337,34072,34473,34769,34876,34980,35079,35206]);
+], [31747,32093,32201,32303,32405,32507,32609,32711,32813,32915,33018,33120,33229,33337,34072,34473,34769,34876,34980,35079,35206,35320]);
 RPF_REGISTER("g|2187", [
 {
 partId: 'spoiler', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1684,5 +1704,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The liftgate spoiler carries the high brake lamp on this range - a lamp fault is proven at the spoiler harness before the spoiler is condemned; spoilers ship unpainted. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Spoiler — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Spoilers are trim-fit (SE/XSE carry the trunk spoiler form; LE/XLE do not) - adding a spoiler to a plain lid is drilling and sealing work, judged as a body job, and the form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31784,32027,32136,32238,32340,32439,32544,32646,32748,32850,32949,33055,33157,33266,33374,34913,35018,35098,35243]);
+], [31784,32027,32136,32238,32340,32439,32544,32646,32748,32850,32949,33055,33157,33266,33374,34913,35018,35098,35243,35357]);

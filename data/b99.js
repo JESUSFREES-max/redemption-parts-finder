@@ -1128,8 +1128,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The rear impact bar is a crash part - replaced, never straightened, after a rear impact; the absorber and brackets are judged with it. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Rear Bumper Reinforcement — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The rear impact bar is a crash part - replaced, never straightened, after a rear impact; the absorber and brackets are judged with it. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211,33319,33741,34058,34455,34751,34858,34963,35043,35188]);
+], [31729,31966,32075,32183,32285,32387,32489,32591,32693,32795,32897,32998,33102,33211,33319,33741,34058,34455,34751,34858,34963,35043,35188,35302]);
 RPF_REGISTER("g|2200", [
 {
 partId: 'cargo-organizer', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1350,8 +1360,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: organizers must fit the cargo floor form and not foul the spare-tire well access or the rear seat fold - measured to the car, not bought by a generic size claim. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Cargo Organizer / Net — 2018–2024 Toyota Camry',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ACCESSORY: trunk organizers and the envelope net are judged by the anchor points this trunk actually has - the net form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31797,32040,32149,32251,32353,32455,32557,32659,32761,32863,32965,33068,33170,33279,33387,34118,34523,34819,34926,35031,35111,35256]);
+], [31797,32040,32149,32251,32353,32455,32557,32659,32761,32863,32965,33068,33170,33279,33387,34118,34523,34819,34926,35031,35111,35256,35370]);
 RPF_REGISTER("g|2259", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

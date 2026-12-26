@@ -1093,5 +1093,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this is a 4-door sedan with a trunk lid (see that entry) - no liftgate or hatch is fitted to this car. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Liftgate / Hatch — 2018–2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Liftgate / Hatch - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this Camry is a sedan - it has a trunk lid, not a liftgate or hatch; the rear closure panel is the Trunk Lid entry. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32704,32908,33011,33113,33330,34066,34466,34762,34869,35054]);
+], [32704,32908,33011,33113,33330,34066,34466,34762,34869,35054,35313]);

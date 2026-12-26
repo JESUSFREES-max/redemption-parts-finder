@@ -1652,5 +1652,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this Rogue uses four-wheel disc brakes with an electronic parking brake acting on the rear calipers - there is no service brake drum on this vehicle; rear braking is the rear pads and rotors entries. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Brake Drum — 2018–2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this Camry uses four-wheel disc brakes with an electronic parking brake acting on the rear calipers - there is no service brake drum on this vehicle; rear braking is the rear pads and rotors entries. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32360,32462,32566,34830,34936,35125,35160]);
+], [32360,32462,32566,34830,34936,35125,35160,35274]);

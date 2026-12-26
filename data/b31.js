@@ -886,8 +886,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> both Rogue engines in this range are gasoline - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only, and no diesel Rogue was sold in the US in this range. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2163: Toyota Camry 2018-2024 (XV70) whole-car build - 2026-12-25
+{
+partId: 'glow-plugs', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
+title: 'Glow Plugs — 2018–2024 Toyota Camry (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> every Camry engine in this range is gasoline (2.5L, 2.5L Hybrid, 3.5L V6) - gasoline engines take spark plugs, not glow plugs; glow plugs are diesel-only, and no diesel Camry was sold in the US in this range. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32358,32460,32562,32664,32766,32868,33073,33176,33284,33392,33837,34824,34931,35116,35155]);
+], [32358,32460,32562,32664,32766,32868,33073,33176,33284,33392,33837,34824,34931,35116,35155,35267]);
 RPF_REGISTER("g|2228", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
