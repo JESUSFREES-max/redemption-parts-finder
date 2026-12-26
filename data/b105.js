@@ -908,8 +908,18 @@ rows: [
 { brand: 'Ford (OEM)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this is a specification entry, not a single buyable part: engine oil grade and capacity follow the engine fitted; no Ford specification line was verified first-hand in this build, so no grade or capacity figure is printed as settled - the owner manual and the oil filler cap on the actual vehicle are the referees. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1908-1911). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Engine Oil — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Engine Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Engine Oil - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26675,26883,27037,27259,27468,27713,27926,28396,29592,29748,29963,30174,30395,30795,31561]);
+], [26675,26883,27037,27259,27468,27713,27926,28396,29592,29748,29963,30174,30395,30795,31561,35974]);
 RPF_REGISTER("g|2064", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,

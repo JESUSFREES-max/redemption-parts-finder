@@ -996,7 +996,7 @@ rows: [
 companion: 'Brake pads appear in NO GM owner-manual replacement-parts table read (1999-2006); a GM Parts Catalog / ACDelco brake-catalog pull by VIN, cab, GVWR and rear drum-vs-disc is owed - HD pad shapes split too much to publish from secondary listings. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26797,27082,27304,27513,27741,27952,28122,29660,29885,30086,30306,30711,31473,31692,33851,33942,33963]);
-RPF_REGISTER("g|2088", [
+RPF_REGISTER("g|2089", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1046,9 +1046,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no electronic limited-slip differential on this range - the locker form is mechanical (G80); see the rear differential fluid entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'e-LSD Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'e-LSD Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this car has no electronic limited-slip rear drive unit - it is front-wheel drive only in this range. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31179,31366,34155,34389,34693]);
-RPF_REGISTER("g|2089", [
+], [31179,31366,34155,34389,34693,35965]);
+RPF_REGISTER("g|2090", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

@@ -732,8 +732,18 @@ rows: [
 { brand: 'Mopar (OEM)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> a high-voltage hybrid traction battery pack of the hybrid-car form is NOT fitted in this range; eTorque forms carry a small 48V battery module for the belt starter-generator system only - no number for either was verified in this build, so none is printed. The system fitted to the actual truck is the referee. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Hybrid Battery Pack — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26692,29243,29434,29793,30218,30439,30833]);
+], [26692,29243,29434,29793,30218,30439,30833,36015]);
 RPF_REGISTER("g|2110", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -864,9 +874,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The liftgate applies to the hatchback body only - the sedan takes a trunk lid; the body fitted is the referee. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Liftgate / Hatch — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31740,32086,32194,32296,32398,32500,32602,32806,33222,34973,35199,35421,35529]);
-RPF_REGISTER("g|2141", [
+], [31740,32086,32194,32296,32398,32500,32602,32806,33222,34973,35199,35421,35529,36056]);
+RPF_REGISTER("g|2139", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',

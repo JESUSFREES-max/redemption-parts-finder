@@ -807,7 +807,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29708,30156]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'intercooler-coolant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Coolant - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

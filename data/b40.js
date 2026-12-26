@@ -1242,7 +1242,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26166,29688,33857,33945,33966]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Return Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',

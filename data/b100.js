@@ -1073,9 +1073,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> verified as an existing named component - Honda\'s 2022 CR-V Hybrid emissions-warranty parts list names the Intelligent Power Unit Module Fan and the IPU air ducts - but no Honda part number for the fan was read in a Honda catalog in this build, so no number is printed. The owner\'s manual\'s instruction is to keep the IPU air intake clear: a covered intake overheats the battery and limits output, which is the first check on a Hybrid power-limit complaint before any fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Hybrid Battery Cooling Fan — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26693,29244,29435,29794,30219,30440,30834,31920]);
-RPF_REGISTER("g|2186", [
+], [26693,29244,29435,29794,30219,30440,30834,31920,36016]);
+RPF_REGISTER("g|2184", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',

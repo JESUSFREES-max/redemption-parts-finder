@@ -919,7 +919,7 @@ rows: [
 companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26448,27530]);
-RPF_REGISTER("g|2158", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'tpms-sensor', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'TPMS Sensor — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',

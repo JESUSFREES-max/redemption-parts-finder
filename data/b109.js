@@ -929,7 +929,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no hybrid battery on this range - the truck is gasoline or diesel only; its 12V batteries live on the car-battery entry. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31115,31393,33704,34242,34429,34729]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbocharger - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -981,7 +981,7 @@ rows: [
 companion: '<b>Verified negative:</b> no US Corolla in this range is turbocharged - the 1.8L and 2.0L engines are naturally aspirated (the turbocharged GR Corolla is a separate model with its own entries). (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31225,33421,33838,34009,35825]);
-RPF_REGISTER("g|2133", [
+RPF_REGISTER("g|2131", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1003,7 +1003,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32363,32567]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2138", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',

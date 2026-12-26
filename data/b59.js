@@ -1036,3 +1036,25 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt on this car is covered in the serpentine-belt entry - order from that entry. This general view exists so the belt is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29769,29975,30190]);
+RPF_REGISTER("g|2087", [
+{
+partId: 'rear-differential-fluid-lsd', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
+title: 'Rear Differential Fluid - LSD - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM)', oemPart: 'Rear Differential Fluid - LSD - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM)', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM)', part: 'Rear Differential Fluid - LSD - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
+],
+companion: '<b>Not equipped:</b> NOT EQUIPPED: the rear differential fitted to AWD forms in this range is an open differential, not a limited-slip unit, so there is no LSD-specific fluid for this car; the rear differential fluid slot for the open unit is the differential-fluid entry, confirmed by VIN. Confirm by VIN before ordering.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Rear Differential Fluid — LSD — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear Differential Fluid — LSD - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear Differential Fluid — LSD - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear Differential Fluid — LSD - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this is a front-wheel-drive car - it has no rear differential and no LSD rear fluid to buy. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [31175,35959]);

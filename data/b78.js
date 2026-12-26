@@ -487,7 +487,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that rear shocks differ SRW vs DRW and by rear axle and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, wheel configuration and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25805,25822]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2107", [
 {
 partId: 'flywheel-flexplate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Flywheel / Flexplate - 2017-2022 Honda CR-V (HELD)',
@@ -745,7 +745,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31714,32063,32371,32473,32576,32678,32780,32882,32984,33087,33193,33301,34220,34372,34680,34840,34946,35120,35170,35284,35392,35500,35607,35715,35943]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'phone-mount', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Phone Mount - 2017-2022 Honda CR-V (HELD)',
@@ -985,9 +985,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Phone Mount — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116,34520,34816,34923,35028,35108,35253,35367,35475,35583,35690,35798]);
-RPF_REGISTER("g|2144", [
+], [31794,32248,32350,32554,32656,32758,32860,32962,33065,33167,33276,33384,34116,34520,34816,34923,35028,35108,35253,35367,35475,35583,35690,35798,36110]);
+RPF_REGISTER("g|2142", [
 {
 partId: 'leaf-spring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Leaf Spring - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -1049,7 +1059,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Rear leaf springs are real on this truck and split by cab/bed, payload and 4WD form - springs are judged in axle pairs, broken leaves or sag are measured against ride height, never matched by eye alone. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32979,34026,34327,34644,35602,35710]);
-RPF_REGISTER("g|2171", [
+RPF_REGISTER("g|2169", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Headlight Bulb — 1999–2006 Chevrolet Silverado 1500 (9006 low / 9005 high)',

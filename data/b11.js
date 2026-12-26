@@ -1430,7 +1430,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26001,26636,26775,26977,27194,27416,27633,27852,28064,28487,28695,28894,29098,29297,29632,30049,30268,30501,30682,30882,31657,35839]);
-RPF_REGISTER("g|2173", [
+RPF_REGISTER("g|2171", [
 {
 partId: 'fog-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Fog Light Bulbs — 1999–2006 Chevrolet Silverado 1500 (HELD)',

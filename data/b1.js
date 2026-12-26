@@ -357,7 +357,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
 ], [24105,24153]);
-RPF_REGISTER("g|2151", [
+RPF_REGISTER("g|2149", [
 {
 partId: 'water-pump-union', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Water Pump Union Pipe - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -600,5 +600,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Water Pump Union Pipe — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33182,33290,34531,34560,34829,35002,35135,35143,35144,35145,35146,35147,35148,35149,35150,35151,35152,35153,35154,35273,35381,35489,35596,35704]);
+], [33182,33290,34531,34560,34829,35002,35135,35143,35144,35145,35146,35147,35148,35149,35150,35151,35152,35153,35154,35273,35381,35489,35596,35704,36118]);

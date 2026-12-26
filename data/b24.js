@@ -1127,8 +1127,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the spare is a full-size tire on a steel wheel carried under the bed on a winch - the size matches the placard, and the winch is exercised and the spare\'s age/pressure checked at every service, because a seized winch or a flat spare is no spare at all. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Spare Tire — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26701,26944,27161,27379,27589,27807,28033,28245,28453,28662,28858,29575,29807,30016,30236,30457,30649,30849,31035,31201,31402,31623,34251,34445]);
+], [26701,26944,27161,27379,27589,27807,28033,28245,28453,28662,28858,29575,29807,30016,30236,30457,30649,30849,31035,31201,31402,31623,34251,34445,36035]);
 RPF_REGISTER("g|2040", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -1361,9 +1371,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Discovery only: GMT800 headlight applications split by year/trim (sealed-beam vs composite) - the LED-everything pick is owed once the verified bulb size for the exact year is read in a primary source; no LED row is printed until then. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Headlight Bulb — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26906,27123,27350,27560,27786,28001,28206,28417,28636,28835,29038,29776,29982,30197,30418,30619,30815,31001,31149,31272,31585,31898,33859]);
-RPF_REGISTER("g|2164", [
+], [26906,27123,27350,27560,27786,28001,28206,28417,28636,28835,29038,29776,29982,30197,30418,30619,30815,31001,31149,31272,31585,31898,33859,35994]);
+RPF_REGISTER("g|2162", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2002,
 title: 'Oil Filter — 2001–2002 Chevrolet Silverado 2500HD (8.1L V8 GAS)',

@@ -573,7 +573,7 @@ rows: [
 companion: '<b>Verified negative:</b> this Corolla is coil-on-plug - each spark plug carries its own ignition coil (the Ignition Coils entry) and there are no plug wires on this vehicle. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31133,31336,35916]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'ignition-control-module', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Ignition Control Module - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

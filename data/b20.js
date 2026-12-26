@@ -798,8 +798,18 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. refrigerant is a specification: this generation uses R-134a, and the charge amount is the underhood label on the truck being serviced - no charge figure is printed here for every cab / system form, and refrigerant is recovered and weighed, never vented or guessed. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'A/C Refrigerant — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'A/C Refrigerant - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26586,26936,27153,27331,27596,27767,27979,28237,28445,28607,29253,29568,30228,30449,31615,34131,34555]);
+], [26586,26936,27153,27331,27596,27767,27979,28237,28445,28607,29253,29568,30228,30449,31615,34131,34555,36027]);
 RPF_REGISTER("g|2015", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
@@ -980,5 +990,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fuel is a specification, not a part number: gasoline engines run regular unleaded gasoline; the 6.6L Duramax DIESEL runs ultra-low-sulfur diesel fuel (seasonally blended / winterized where sold) - never gasoline in the diesel and never diesel in the gasoline truck; the fuel cap and the VIN engine digit are the referees. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Fuel (Spec) — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Fuel (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26620,26836,27068,27290,27727,27938,28369,28564,28815,29596,29722,29924,30125,30346,30750,31831,34158,34536]);
+], [26620,26836,27068,27290,27727,27938,28369,28564,28815,29596,29722,29924,30125,30346,30750,31831,34158,34536,35957]);
