@@ -361,7 +361,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this spec is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual states: only use coolant <b>premixed with the required antifreeze protection</b> and approved for Mercedes-Benz, per the <b>Mercedes-Benz Specifications for Operating Fluids 320.1</b>; antifreeze concentrate proportion <b>minimum 50%</b> (protection to about -35°F / -37°C), <b>maximum 55%</b> (to about -49°F / -45°C). Two circuits, filled separately in that book\'s table: <b>drive system 11.6 US qt (11.0 L) on the 350+, 12.7 US qt (12.0 L) on the 4MATIC models; high-voltage battery 13.7 US qt (13.0 L) on ALL models</b> (the separate AMG EQE 53 table in that book reads the same 12 L drive / 13 L battery). <b>Trim-name flag:</b> those table labels are the PRE-2026 trim names — for 2026 the non-AMG cars are renamed 320+ / 320 4MATIC SUV (see the engine-specs entry), and no 2026 source read this run re-states this table under the new names, so the capacities are carried as the same X294 car\'s figures, not as a 2026 trim-by-trim table. <b>Climate note, carried from the same live-layer manual work:</b> R-1234yf refrigerant only, 1150 ± 10 g on all models, PAG oil 160 ± 10 g — workshop-only, and there is no standalone A/C entry in this layer. <b>Trap:</b> the EQE sedan\'s capacities were never consulted for this entry in the live layer and are not consulted here — every figure is from the EQE SUV\'s own book as carried. Have coolant replaced regularly at a qualified specialist workshop per the manual. Grey rows.'
 }
 ], [24102,24152]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2026", [
 {
 partId: 'water-pump-drive-belt', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Water Pump Drive Belt - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -531,9 +531,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Water Pump Drive Belt — 2023–2025 Honda CR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26705,26900,27117,27344,27554,27780,27990,28200,28630,29024,29417,29976,30191,30809,30996,31892,36590]);
-RPF_REGISTER("g|2066", [
+], [26705,26900,27117,27344,27554,27780,27990,28200,28630,29024,29417,29976,30191,30809,30996,31892,36590,36865]);
+RPF_REGISTER("g|2064", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
 title: 'Engine Air Filter - 2019-2025 Toyota RAV4 (HELD)',

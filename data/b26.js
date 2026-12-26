@@ -1087,7 +1087,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 U11 blade sizes or numbers, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front set <b>61612407288</b> / rear <b>61627356223</b> from BMW NA\'s F48 bulletin, front sizes 650/400 mm at maker-set level there — carried only; the U11 is a different generation, so measure the blades fitted (front pair and the rear blade this SUV carries) before ordering. Grey rows are placeholders only.'
 }
 ], [22916,23181]);
-RPF_REGISTER("g|1998", [
+RPF_REGISTER("g|1997", [
 {
 partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Liftgate Support Strut - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1287,9 +1287,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Liftgate Support Strut — 2023–2025 Honda CR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26478,26687,26897,27051,27273,27726,28017,28197,28590,28806,29257,29414,29552,29973,30188,31190,31889,35984,36302,36588]);
-RPF_REGISTER("g|2009", [
+], [26478,26687,26897,27051,27273,27726,28017,28197,28590,28806,29257,29414,29552,29973,30188,31190,31889,35984,36302,36588,36863]);
+RPF_REGISTER("g|2008", [
 {
 partId: 'tie-rod-end', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Tie Rod End (Outer) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1341,7 +1351,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26612,29148,29675,29900,30101]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1492,9 +1502,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Highlander is a liftgate SUV - it has a liftgate, not a sedan trunk lid. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Trunk Lid — 2023–2025 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2023-2025 CR-V is a liftgate SUV - it has a liftgate, not a sedan trunk lid. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420,35635,35743,36648]);
-RPF_REGISTER("g|2146", [
+], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420,35635,35743,36648,36918]);
+RPF_REGISTER("g|2142", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

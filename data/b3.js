@@ -561,7 +561,7 @@ rows: [
 companion: '<b>Verified negative:</b> this truck has no front suspension struts - see the strut-assembly entry; front damping is by separate shock absorbers. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [25985,34201,34335,34650]);
-RPF_REGISTER("g|2082", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'shift-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Shift Cable / Linkage - 2021-2025 Nissan Rogue (HELD)',

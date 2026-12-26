@@ -962,7 +962,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26035,26888,27042,27264,27473,28189,29407,29546,29967,31375,34146,34399,34702,35977]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'power-steering-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Power Steering Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -992,9 +992,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Highlander uses electric power steering (EPS) - there is no hydraulic power steering pump on this car. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
+title: 'Power Steering Pump — 2023–2025 Honda CR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2023-2025 CR-V uses electric power steering (EPS) - there is no hydraulic power steering pump on this car. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31130,36228,36521]);
-RPF_REGISTER("g|2163", [
+], [31130,36228,36521,36800]);
+RPF_REGISTER("g|2159", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rear Spoiler — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

@@ -599,7 +599,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Nissan primary source read this run prints a dry-fill capacity for the 2026 car, so none is published. What is verified for 2026, from the press kit: the thermal system serves a <b>liquid-cooled 75 kWh pack</b> (a circuit the ZE1 did not have), captures waste heat from the drive motor and on-board charger to warm the battery, and works with a standard heat pump and a battery heater. <b>Do-not-carry context, labelled:</b> the ZE1\'s 5.3 L with-reservoir figure in this catalog\'s live layer is that car\'s motor/inverter/heater loop only, per its manual — it is not a dry-fill figure for a car with a battery cooling circuit, and it is not carried here even as an estimate. A repair fill follows the Nissan service procedure for this car, never a guessed jug count. Grey rows are placeholders only.'
 }
 ], [23557,23597,23647]);
-RPF_REGISTER("g|2101", [
+RPF_REGISTER("g|2099", [
 {
 partId: 'oil-gallery-gasket', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
 title: 'Oil Gallery Gasket - 2015-2020 Ford F-150 (NOT EQUIPPED)',
