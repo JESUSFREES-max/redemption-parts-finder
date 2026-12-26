@@ -822,7 +822,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a radiator part number to the 2026 BRZ — the 2026 Getting Started Guide (read first-hand this run) shows the radiator cap in the engine-compartment layout but prints no radiator number. None is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering. Grey rows are placeholders only.'
 }
 ], [22757,22806]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2000", [
 {
 partId: 'inverter-water-pump', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Water Pump - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -932,5 +932,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-water-pump', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Inverter Water Pump \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Inverter Water Pump - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Inverter Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Inverter Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26530,29336,29651,30069,30289,31682,34015,35860,36190,36478,36765]);
+], [26530,29336,29651,30069,30289,31682,34015,35860,36190,36478,36765,37506]);

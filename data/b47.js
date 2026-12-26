@@ -666,3 +666,25 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Chevrolet/GMC 6.6L Duramax Diesel Engine Supplement (86595977 C, read first-hand this run) prints at p.65: <b>Engine 6.6L 8-Cylinder Turbo Diesel (L5P Engine), VIN Code Y, Type V8</b>. Output is not printed in the supplement; GM\'s own Powered Solutions L5P specification and GMC\'s 2026 Sierra HD pages rate this engine <b>470 hp at 2,800 rpm and 975 lb-ft at 1,600 rpm</b>, compression 16.0:1, common-rail direct injection, B20 compatible. <b>3500HD capability (GMC\'s own 3500 HD spec highlights, read first-hand this run):</b> with this engine in a <b>Regular Cab long-bed dual-rear-wheel</b> truck, max available gooseneck/fifth-wheel towing is <b>36,000 lb</b> and max available payload <b>7,290 lb</b>; Crew Cab DRW rates 31,440 lb gooseneck and 6,658 lb payload, Double Cab DRW 31,580 lb and 6,820 lb — configuration decides, and the truck\'s own labels govern. <b>Trap:</b> the same 6.6L displacement as the L8T gasoline V8 — a completely different engine. Grey rows.'
 }
 ], [19648,19826]);
+RPF_REGISTER("g|2166", [
+{
+partId: 'sunroof-glass', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
+title: 'Sunroof Glass Panel — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
+oemBrand: 'ACDelco (GM OEM)', oemPart: 'Sunroof Glass Panel - NOT EQUIPPED',
+rows: [
+{ brand: 'ACDelco (GM OEM)', part: 'Sunroof Glass Panel - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'ACDelco (GM OEM)', part: 'Sunroof Glass Panel - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no factory sunroof on the 2001-2006 Silverado 2500HD pickup - the sunroof of this era was an SUV fitment, so there is no sunroof glass to buy for this slot; an aftermarket roof is an accessory choice, not this entry. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'sunroof-glass', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Sunroof Glass Panel \u2014 2018\u20132024 Jeep Wrangler JL (NOT EQUIPPED)',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Sunroof Glass Panel - NOT EQUIPPED',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Sunroof Glass Panel - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Sunroof Glass Panel - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no glass sunroof panel was offered on the JL Wrangler - tops are removable hard/soft tops and the fabric Sky One-Touch power top. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [34482,37696]);

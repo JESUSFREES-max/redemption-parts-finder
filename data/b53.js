@@ -294,7 +294,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22399,22465]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'rear-differential-fluid-lsd', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear Differential Fluid — LSD — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -474,9 +474,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Rear Differential Fluid — LSD \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Rear Differential Fluid — LSD - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26032,27685,27898,28538,28990,29483,30160,30381,30596,30784,30977,31363,31546,31869,34153,34387,34691,36569]);
-RPF_REGISTER("g|2047", [
+], [26032,27685,27898,28538,28990,29483,30160,30381,30596,30784,30977,31363,31546,31869,34153,34387,34691,36569,37602]);
+RPF_REGISTER("g|2044", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
@@ -498,7 +508,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29661,29879]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2060", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',

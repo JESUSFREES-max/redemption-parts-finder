@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22882,22945,22965]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1996", [
 // Batches 1389-1391: 2016 Honda CR-V 2.4L K24W9 whole-car layer x22 (final) - built 2026-12-17.
 {
 partId: 'exterior-light-bulbs', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1057,9 +1057,19 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Exterior Light Bulbs \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26490,26719,26915,27132,27359,27569,27795,28010,28215,28424,28645,29586,30427,30465,30824,31010,31594,31916,34170,34553,36003,36135]);
-RPF_REGISTER("g|2176", [
+], [26490,26719,26915,27132,27359,27569,27795,28010,28215,28424,28645,29586,30427,30465,30824,31010,31594,31916,34170,34553,36003,36135,37632]);
+RPF_REGISTER("g|2175", [
 {
 partId: 'trunk-lid', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Trunk Lid — 2019–2024 Ram 1500',

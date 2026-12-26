@@ -801,7 +801,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20578,20826]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'rear-differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1041,9 +1041,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Rear Differential Fluid \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26564,26875,27029,27689,27902,28542,28994,29487,29716,30164,30385,30598,30788,30981,31367,31550,31873,34152,34542,36283,36287,36573,36844,36848]);
-RPF_REGISTER("g|2023", [
+], [26564,26875,27029,27689,27902,28542,28994,29487,29716,30164,30385,30598,30788,30981,31367,31550,31873,34152,34542,36283,36287,36573,36844,36848,37604]);
+RPF_REGISTER("g|2020", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1164,9 +1174,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Cooling Fan \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26695,29246,29437,29796,30221,30442,30836,31922,36018,36333,36617,36891]);
-RPF_REGISTER("g|2170", [
+], [26695,29246,29437,29796,30221,30442,30836,31922,36018,36333,36617,36891,37645]);
+RPF_REGISTER("g|2169", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
@@ -1266,5 +1286,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the CVT and hybrid eCVT in this range are sealed units with no transmission dipstick - fluid level is set through the check/fill plug procedure, not a stick. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Transmission Dipstick \u2014 2018\u20132024 Jeep Wrangler JL (NOT EQUIPPED)',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 8-speed automatic in this range is a sealed unit with no service dipstick, and the 6-speed manual has none either - fluid level is set through the fill/check procedure, not a stick. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839]);
+], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596]);

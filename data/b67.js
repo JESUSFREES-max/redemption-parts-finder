@@ -372,8 +372,18 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Turbocharger - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Turbocharger \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448]);
+], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475]);
 RPF_REGISTER("g|1158", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
@@ -568,7 +578,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25794,25812]);
-RPF_REGISTER("g|1975", [
+RPF_REGISTER("g|1973", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -651,7 +661,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26148,26413,29886,30916,31264,32050,33509,37270]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Dipstick — 2016 Honda CR-V (2.4L K24W9)',
@@ -683,7 +693,7 @@ rows: [
 companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
 }
 ], [26386,27201,31664]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -793,9 +803,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Pack \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890]);
-RPF_REGISTER("g|2103", [
+], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890,37644]);
+RPF_REGISTER("g|2100", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -967,7 +987,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921]);
-RPF_REGISTER("g|2122", [
+RPF_REGISTER("g|2118", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',

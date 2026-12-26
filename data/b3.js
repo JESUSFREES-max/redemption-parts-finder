@@ -559,9 +559,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Front Suspension Strut - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this truck has no front suspension struts - see the strut-assembly entry; front damping is by separate shock absorbers. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-suspension-strut', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Front Suspension Strut \u2014 2018\u20132024 Jeep Wrangler JL (NOT EQUIPPED)',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Front Suspension Strut - NOT EQUIPPED',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Front Suspension Strut - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Front Suspension Strut - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the JL Wrangler uses solid axles with separate coil springs and shock absorbers - there is no front suspension strut on this vehicle. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [25987,34203,34337,34652]);
-RPF_REGISTER("g|2082", [
+], [25987,34203,34337,34652,37549]);
+RPF_REGISTER("g|2079", [
 {
 partId: 'shift-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Shift Cable / Linkage - 2021-2025 Nissan Rogue (HELD)',

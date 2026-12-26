@@ -736,261 +736,7 @@ rows: [
 companion: '<b>Held honestly:</b> no refrigerant type or charge weight naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so neither is printed, and no R-1234yf/R-134a name or gram figure is borrowed from secondary guides or another model year. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records that the 2026 manual\'s Capacities table defers refrigerant type and charge to <b>the refrigerant label under the hood</b> — carried as corroboration of the label-governs rule only, never as a 2025 source. Read the label on YOUR truck before any A/C service; do not top up from a generic chart. Grey rows are placeholders only.'
 }
 ], [25714,25754,25774]);
-RPF_REGISTER("g|1983", [
-{
-partId: 'oxygen-sensor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Oxygen (O2) Sensor — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Oxygen (O2) Sensor — number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Oxygen (O2) Sensor — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Oxygen (O2) Sensor — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted — this closed-loop MPI engine runs an upstream sensor ahead of the catalytic converter and a downstream sensor behind it (the two positions are covered as their own part types in this same batch). The sources read in this build print no part number for either position, and the two positions are NOT interchangeable — confirm position (upstream vs downstream) by VIN before ordering. Quantity: 2 (one per position). Held honestly: no number for this part was verified in a primary Hyundai source read in this build (sources read in the 2026-12-17 whole-car research for these batches: the 2013 Elantra sedan Owner\'s Manual (US edition), the 2013 Elantra (MD) Hyundai service manual — Fuel System, Engine Control, CVVT and Automatic Transaxle sections — and Hyundai\'s 2013 Elantra releases and TSB 13-FL-002, as cited on the face of each entry) — no Hyundai catalog page tying a number to the 2013 Elantra 1.8L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Oxygen (O2) Sensor - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen/air-fuel sensors ARE fitted ahead of and behind the catalysts (the upstream and downstream entries are already in this catalog); this combined entry is held for the same reason - no sensor number tied to the US 2011 RX 450h was verified in this build, and bank/position matter, so a sensor is confirmed by its fault code and position before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1404-1407: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Oxygen (O2) Sensor - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen/air-fuel sensors ARE fitted before and after the converter; this is the tree\'s general sensor listing - the upstream and downstream entries follow below; no separate generic sensor number is printed here. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1427: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Oxygen (O2) Sensor - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen/air-fuel sensors ARE fitted (upstream air/fuel and downstream O2 - see the position entries in batch 1450); their numbers were not verified in this build - a sensor fault is proven by live-data response testing and by ruling out exhaust leaks and wiring first. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1448-1452, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Oxygen (O2) Sensor - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen/air-fuel sensors ARE fitted (upstream air/fuel and downstream O2 - see the position entries below); their numbers were not verified in this build - a sensor fault is proven by live-data response testing and by ruling out exhaust leaks and wiring first. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Oxygen (O2) Sensor - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this is the general oxygen sensor view for this car - the upstream and downstream sensors differ and are covered separately below; do not buy the same sensor twice under two names. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Oxygen (O2) Sensor - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers by bank and position were not verified in this build - see also the upstream and downstream entries for this car, and never buy overlapping sensors twice for the same position. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Oxygen (O2) Sensor - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers by position were not verified in this build - see also the separate upstream and downstream entries for this car, and a sensor fault is proven by signal testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1554-1558). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Oxygen (O2) Sensor - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers by position were not verified in this build - this is the general oxygen sensor view; see also the upstream and downstream entries for this car, and never buy two views for the same sensor. A sensor fault is proven by signal and circuit testing first. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1579-1583, Monte Carlo fuel/exhaust/transmission/filters/belts/lighting). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Oxygen (O2) Sensor - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers by position were not verified in this build - the position (upstream/downstream, bank) is matched to the sensor removed before ordering; see also the upstream and downstream entries for this car. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Oxygen (O2) Sensor - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers were not verified in this build - bank and position are proven with live data before ordering. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-19 whole-car research for batches 1619-1623, Grand Caravan transmission/exhaust/filters/belts). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Oxygen (O2) Sensor - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers by position were not verified in this build - a sensor fault is proven by signal, heater-circuit and circuit testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Oxygen (O2) Sensor — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted; their numbers by position were not verified in this build - a sensor fault is proven by signal, heater-circuit and fuel-trim testing before a sensor is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1659-1663, CT 200h 2ZR-FXE transmission, fuel, exhaust and filters/fluids). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Oxygen (O2) Sensor - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted (upstream and downstream positions are covered in their own entries in this batch); no number is printed here - order by position from those entries. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Oxygen (O2) Sensor - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW caution: oxygen sensors are covered in position in the upstream and downstream entries - order by position from those entries, never from this general view. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1696-1700). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Oxygen (O2) Sensor - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: oxygen / air-fuel sensors for this truck are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries (position is everything on these sensors) - order from those entries. This general view exists so the sensors are findable under either tree name. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Oxygen (O2) Sensor - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> GENERAL VIEW: oxygen sensors for this truck are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries - order from those entries. This general view exists so the sensor is findable under either tree name; the diagnostic standard is the same - proven signal evidence, never a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1802-1806). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Oxygen (O2) Sensor - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted in the exhaust in this range (upstream/downstream forms differ by engine); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven signal / heater evidence at the sensor, not on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1820-1824). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Oxygen (O2) Sensor - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted on the gasoline forms in this range (upstream air/fuel and downstream forms differ and are NOT interchangeable); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven response evidence after exhaust leaks and wiring are ruled out, never on an efficiency code alone, which condemns the converter, not the sensor. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Oxygen (O2) Sensor - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen sensors ARE fitted in the exhaust in this range (positions follow the engine and bank fitted); no sensor number was verified in this build, so none is printed - a sensor is condemned on proven response evidence at that position after wiring, heater-circuit and exhaust-leak causes are ruled out. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Oxygen (O2) Sensor - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> oxygen / air-fuel sensors ARE fitted in the exhaust in this range (upstream air-fuel and downstream oxygen sensors by bank); no sensor number was verified in this build, so none is printed - sensor form follows the position and engine fitted, and a sensor is condemned on proven signal evidence at that position. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-// Batch1937 entries - 2017-2022 Honda CR-V ONLY. CURRENT CAR continuation build. Grey only unless noted.
-
-{
-partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Oxygen (O2) Sensor - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> this car uses an upstream air/fuel ratio sensor and a downstream oxygen sensor - they are not interchangeable; a sensor is condemned on proven signal evidence (live data, heater circuit and wiring checks), never on a code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Oxygen (O2) Sensor — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
-title: 'Oxygen (O2) Sensor — 2020–2024 Toyota Highlander',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
-title: 'Oxygen (O2) Sensor — 2023–2025 Honda CR-V',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Oxygen (O2) Sensor - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26194,26664,26853,27108,27318,27754,27966,28180,28386,28594,28789,29015,29207,29396,29538,30363,30582,30767,30959,31353,31528,31848,35936,36548,36826]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'radiator-hoses', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Radiator Hoses (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1022,7 +768,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the radiator hoses on this car are covered in the upper-radiator-hose and lower-radiator-hose entries - order from those entries. This general view exists so the hoses are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29654,29867,30072]);
-RPF_REGISTER("g|2133", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Magnetic Differential Drain Plug - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -1242,5 +988,15 @@ rows: [
 { brand: 'GM Genuine (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Magnetic Differential Drain Plug \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33198,33306,34226,34381,34687,34845,34951,35125,35175,35289,35397,35505,35612,35720,35952,36277,36563,36838,37002,37110,37256,37390]);
+], [33198,33306,34226,34381,34687,34845,34951,35125,35175,35289,35397,35505,35612,35720,35952,36277,36563,36838,37002,37110,37256,37390,37595]);

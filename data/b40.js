@@ -976,261 +976,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
+title: 'Turbo Oil Return Gasket \u2014 2018\u20132024 Jeep Wrangler JL',
+oemBrand: 'Mopar (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
+rows: [
+{ brand: 'Mopar (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mopar (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26010,28503,28905,29849,30279,30512,30693,30893,31109,31447,31673,34296,36471,36758]);
-RPF_REGISTER("g|1959", [
-{
-partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'High-Pressure Fuel Pump — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'High-Pressure Fuel Pump — number HELD',
-rows: [
-{ brand: 'Ford', part: 'High-Pressure Fuel Pump — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'High-Pressure Fuel Pump — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no high-pressure fuel pump number is printed. The 7.3L uses the HEUI injection system, whose high-pressure oil pump is a different part from a gasoline direct-injection fuel pump, and no pump number for either was verified in a primary Ford source read in this build. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'High Pressure Fuel Pump - 2016 Honda CR-V 2.4L K24W9 (HELD)',
-oemBrand: 'Honda', oemPart: 'High Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Honda', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - it has to be: Honda Newsroom lists Fuel Injection: Direct for every 2016 CR-V trim, and direct injection only works at rail pressures no in-tank pump can make. The pump is the engine-mounted, camshaft-driven mechanical pump on the cylinder head, fed at low pressure by the in-tank module (verified 17045-T1W-A01 in batch 1374, Honda Service Bulletin 24-073), and it is a different part from that in-tank pump - do not let a listing sell you the tank module under this name, or this pump under the fuel-pump name. The pump numbers in circulation for the 2.4L Earth Dreams family come from non-Honda sources only; as already recorded on the fuel-pump entry in batch 1374, this number was not read in a primary Honda source in this build and stays held here. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-17 whole-car research for these batches: Honda Newsroom 2016 CR-V Specifications & Features, the 2016 CR-V Owners Manual Ver.3 00X31-T0A-6401, Honda service information for this car, American Honda Service Bulletins 24-073 / 16-011, and Honda dealer catalog pages via AutoNation Parts) - no Honda catalog page tying a number to the 2016 CR-V 2.4L was read, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'High-Pressure Fuel Pump - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted on this direct-injected engine (cam-driven, feeding the direct injectors); its number was not verified in this build - a pump fault is proven by rail-pressure testing (commanded vs actual) before ordering. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1466-1470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'High-Pressure Fuel Pump - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted - the K24W1 is direct-injected; its number was not verified in this build - condemned only after low-pressure supply, control and pressure testing prove it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'High-Pressure Fuel Pump - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Kia', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on this GDI engine; its number was not verified in this build - a pump fault is proven by high-side pressure testing against specification before ordering, and its mounting seal and follower are inspected at the same time. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1506-1510). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'High-Pressure Fuel Pump - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Kia', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted on this direct-injection engine; its number was not verified in this build - low high-pressure is proven by scan data and testing before ordering, and its seal and follower are counted with the job. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1534-1538). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'High-Pressure Fuel Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted; its number was not verified in this build - a pump is condemned only on proven high-side pressure testing first, and the low-side supply is proven good before the pump is blamed. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1599-1603, TX 350 suspension/fuel/filters/exhaust/heating/brakes). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'High-Pressure Fuel Pump - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted; its number was not verified in this build for the direct-injection system - a pump fault is proven by commanded-vs-actual rail pressure after low-side supply is proven first. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1639-1643, Q50 VR30 fuel, transmission, filters and exhaust). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'High-Pressure Fuel Pump - 2017-2022 Hyundai Ioniq Hybrid 1.6L GDI Hybrid (HELD)',
-oemBrand: 'Hyundai', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Hyundai', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on this GDI engine; its number was not verified in this build - a pump fault is proven by rail-pressure testing against spec before ordering. Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-21 whole-car research for batches 1681-1685). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'High-Pressure Fuel Pump - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injection engines of this generation; its number was not verified in this build - the pump is condemned on proven rail-pressure testing, its mounting seal is renewed whenever it comes off, and fuel-system pressure is relieved before any line is opened. (2.5L, 3.5L V6 and Hybrid forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1716-1720). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'High Pressure Fuel Pump - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'High Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted on the direct-injected turbo engines of this generation (the port-injected 2.0L naturally aspirated engine does not carry one); its number was not verified in this build - a pump is condemned on proven rail-pressure testing, never on a code alone. TURBO ONLY: this part exists only on the turbocharged models of this generation (1.5L Turbo and Type R 2.0L Turbo) - the 2.0L naturally aspirated models do not carry it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'High-Pressure Fuel Pump - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on this D-4S engine family for the direct-injection side; its number was not verified in this build - a pump is condemned on proven rail-pressure testing after the low-pressure supply is proven, and its follower is inspected with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'High-Pressure Fuel Pump - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injection engines in this range (the EcoBoost forms and the dual-injection 5.0L form; port-only forms have no high-pressure pump and nothing to buy here); no pump number was verified in this build - a pump is condemned on proven rail-pressure evidence against commanded pressure, and its follower / tappet is inspected whenever the pump is lifted. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1779-1783). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'High-Pressure Fuel Pump - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump IS fitted on the direct-injected gasoline engines and the Duramax diesel in this range; no pump number was verified in this build - a pump is condemned on proven rail-pressure evidence after the low-pressure supply is proven, never on a rail code alone. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1797-1801). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'High-Pressure Fuel Pump - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump applies on the forms in this range so equipped; no number was verified in this build, so none is printed - the form on the actual truck is proven before a part is ordered. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1815-1819). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'High-Pressure Fuel Pump - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injected gasoline engines and the Duramax diesel in this range; no pump number was verified in this build, so none is printed - a pump is condemned on proven commanded-vs-actual rail-pressure evidence after the low-pressure supply is proven, and its follower / lifter is inspected at the same job. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1833-1837). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'High Pressure Fuel Pump - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'High Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'High Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted for the direct-injection system on both engines in this range (pump form follows the engine fitted); no pump number was verified in this build, so none is printed - a pump is condemned on proven rail-pressure evidence against commanded pressure after the in-tank supply pump, filter and wiring are proven, never on a code alone. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1858-1860). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'High-Pressure Fuel Pump - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a high-pressure fuel pump for direct injection IS fitted on the 3.5L 2GR-FKS only (the 2.7L 2TR-FE is port-injected and has no high-pressure pump); no pump number was verified in this build, so none is printed - a pump is condemned on proven rail-pressure evidence against specification on the engine that has one. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1884-1887). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'High-Pressure Fuel Pump - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a cam-driven high-pressure fuel pump IS fitted on the direct-injection forms in this range (the EcoBoost engines and the dual-injection 3.3L/5.0L forms; the diesel carries its own high-pressure pump); no pump number was verified in this build, so none is printed - pump form follows the engine fitted, and a pump is condemned on proven rail-pressure evidence, never on a pressure code alone. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'High-Pressure Fuel Pump - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the cam-driven high-pressure fuel pump is fitted on the direct-injection forms (1.5L turbo and 2017-2019 2.4L); the 2.0L hybrid uses port injection and has no high-pressure fuel pump of this form - match to the engine fitted. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'High-Pressure Fuel Pump — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2098-2101). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. split by engine in kind, not just number: GAS engines in this range are port-injected and have NO gasoline-direct-injection high-pressure pump (they are fed by the in-tank pump - the fuel-pump entry). The Duramax DIESEL does use a high-pressure injection pump (CP3 form) feeding the common rail - a completely different part. The engine fitted is the referee; no number is printed unverified for either. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
-title: 'High-Pressure Fuel Pump — 2001–2006 Chevrolet Silverado 3500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. on the DIESEL this slot is the gear-driven high-pressure injection pump form (no cam-driven HPFP); GAS engines use in-tank pumps only - see the fuel-pump entry. Rail pressure is proven before any pump is condemned. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'High-Pressure Fuel Pump — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
-title: 'High-Pressure Fuel Pump — 2020–2024 Toyota Highlander',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
-title: 'High-Pressure Fuel Pump — 2023–2025 Honda CR-V',
-oemBrand: 'Honda (OEM reference)', oemPart: 'High-Pressure Fuel Pump - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26026,26439,27301,27510,27738,27949,28575,28977,29390,29733,29842,30136,30357,30571,30761,30953,31140,31347,31522,31842,34360,34670,35929,36541,36819]);
-RPF_REGISTER("g|1980", [
+], [26010,28503,28905,29849,30279,30512,30693,30893,31109,31447,31673,34296,36471,36758,37499]);
+RPF_REGISTER("g|1978", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1292,7 +1050,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26168,29690,33859,33947,33968,37425]);
-RPF_REGISTER("g|2138", [
+RPF_REGISTER("g|2134", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Return Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -1344,7 +1102,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33452,34191,34605,35851,36181]);
-RPF_REGISTER("g|2165", [
+RPF_REGISTER("g|2161", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'High-Pressure Fuel Pump — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
