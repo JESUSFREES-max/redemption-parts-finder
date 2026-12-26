@@ -844,7 +844,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear pad number to the 2025 Hybrid</b>, so none is headlined. The live 2025 Gas layer holds its rear pad number the same way and records that the 2025 car’s parking brake is <b>electric</b> — the caliper service mode must come from Toyota service information before rear calipers are touched, never forced. PRIOR-LAYER CONTEXT (labelled, NOT carried as 2025-verified): the live 2020-2024 Hybrid entry records rear pad kit 04466-02430 on the same FMPC joint row (shim kit 04946-02160, fit kit 04948-02180); its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Pads are priced and replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [25212,25250]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1945", [
 {
 partId: 'tie-rod-inner', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tie Rod Inner — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -886,260 +886,7 @@ rows: [
 companion: 'Inner tie rod (rack end) PNC 45503; Moog EV433 is the catalog cross in the Moog 6-lug package deal (2x EV433, 4WD 1995-2004 / PreRunner 1998-2004). Toyota lead 45503-39075 family appears in steering-gear cross lists (44250-04010 gear cross mentions 45503-39065/39066/39085 variants by year) — exact year number HELD. Count threads / mark the outer end position before removal, then align. Worn inners show as play at 3-and-9 with the boot pulled back. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25935,26154,29901,33536]);
-RPF_REGISTER("g|2033", [
-{
-partId: 'spare-tire', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Spare Tire - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a compact (temporary) spare tire IS fitted to this car - the Lexus 2011 RX 450h release and equipment records list a compact spare, and the owner\'s-manual specifications read in this whole-car build record it as T165/90D18. The spare wheel/tire assembly\'s part number was not verified in this build, so no assembly number is printed; a temporary spare is for short, speed-limited use only. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for batches 1408-1412: Lexus USA Newsroom 2011 RX 450h release via pressroom.lexus.com, re-read this run, the Lexus 2011 RX brochure specifications, the RX 450h owner\'s-manual specification pages, and Lexus dealer catalog searches via parts.lexus.com, which returned no number tied to this car for this part type). Numbers circulating in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
-title: 'Spare Tire - 2017 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a temporary spare tire IS fitted under the cargo floor; its size was not verified in this build - match the size off the spare on the car, and check its pressure and age before relying on it. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1413-1437: the 2017 Forester Owner\'s Manual A8220BE-A specification pages and the Subaru 2017 Forester media specifications, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
-title: 'Spare Tire - 2015 Subaru Forester 2.5L FB25 (HELD)',
-oemBrand: 'Subaru', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Subaru', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a temporary spare tire IS fitted under the cargo floor; its size was not verified in this build - match the size off the spare on the car, and check its pressure and age before relying on it. Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-18 whole-car research for batches 1453-1455, and Subaru dealer catalog searches via parts.subaru.com, which returned no number tied to this car for this part type). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
-title: 'Spare Tire - 2013 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire in the form fitted to this car (temporary spare by trim) IS carried; its size was not verified in this build, so no size is printed - match the size marked on the spare in the trunk well. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1471-1475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
-title: 'Spare Tire - 2017 Honda Accord 2.4L (HELD)',
-oemBrand: 'Honda', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Honda', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire in the form fitted to this car (temporary spare by trim) IS carried; its size was not verified in this build, so no size is printed - match the size marked on the spare in the trunk well. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1491-1495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
-title: 'Spare Tire - 2018 Kia Sorento 2.4L GDI (HELD)',
-oemBrand: 'Kia', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether a spare tire is fitted, and its size if fitted, were not verified in this build - the size is stamped on the spare itself and on the tire placard; match the removed spare exactly and never run a compact spare beyond its marked speed/distance limits. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1516-1519). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Kia', model: 'Sorento', y0: 2020, y1: 2020,
-title: 'Spare Tire - 2020 Kia Sorento 3.3L V6 (HELD)',
-oemBrand: 'Kia', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Kia', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car carries a spare tire was not verified in this build - the equipment actually fitted in this cars load floor governs, and a spare is matched to the road tires fitted. Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-19 whole-car research for batches 1539-1543). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Spare Tire - 1998 Toyota Corolla 1.8L (HELD)',
-oemBrand: 'Toyota', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Toyota', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS fitted; its number was not verified in this build - the spare size is read from the spare in this car and the door placard before ordering; see also the tire entry for this car. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-19 whole-car research for batches 1564-1568, Corolla finish). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Chevrolet', model: 'Monte Carlo', y0: 1998, y1: 1998,
-title: 'Spare Tire - 1998 Chevrolet Monte Carlo 3.1L (HELD)',
-oemBrand: 'Chevrolet', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Chevrolet', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS fitted; its number was not verified in this build - the spare size is read from the spare in this car and the door placard before ordering; see also the tire entry for this car. Held honestly: no number for this part was verified in a primary Chevrolet source read in this build (the 2026-12-19 whole-car research for batches 1584-1587, Monte Carlo wipers/batteries/heating/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Spare Tire - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> whether this car carries a spare tire, and its size, were not verified in this build - fitment and size are confirmed on the car before ordering, and a spare is inspected for age and pressure whenever it is handled. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1604-1608, TX 350 brakes/electrical/ignition/belts/lighting/wipers/batteries/wheels). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Dodge', model: 'Grand Caravan', engine: '3.6L V6', y0: 2011, y1: 2020,
-title: 'Spare Tire - 2011-2020 Dodge Grand Caravan 3.6L V6 (Pentastar) (HELD)',
-oemBrand: 'Dodge', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Dodge', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Dodge', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire form for this van was not verified in this build - the spare size is read from the spare fitted, where equipped, before buying. Held honestly: no number for this part was verified in a primary Mopar/FCA source read in this build (the 2026-12-20 whole-car research for batches 1624-1628, Grand Caravan fuel/HVAC/lighting/wipers/batteries/wheels + year-scoped brakes/electrical). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Spare Tire - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Genuine VW/Audi', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Genuine VW/Audi', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Genuine VW/Audi', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a space-saver spare tire IS fitted on most US cars; its size/number were not verified in this build - the spare size is read from the sidewall of the spare actually in the trunk, and a spare is condemned on age and cracking as well as tread. Held honestly: no number for this part was verified in a primary VW/Audi source read in this build (the 2026-12-21 whole-car research for batches 1701-1705). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Spare Tire - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms of this generation (a temporary spare under the trunk floor - some forms substitute a repair kit, so the trunk floor of the actual car is the referee); no spare size is printed here because it was not verified in this build - the placard on the actual car carries the spare size. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1721-1725). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Spare Tire - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a temporary spare tire IS fitted on the sedan and coupe forms (the hatchback/Type R forms carry the mobility kit instead - see the tire-mobility-kit entry); no size figure or number was verified in this build, so none is printed - the size on the spare and the placard are the referee, and the spare pressure is checked at every service because a flat spare is found only when it is needed. (sedan, coupe and hatchback forms differ by body - the body fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1741-1746). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Spare Tire - 2019-2025 Toyota RAV4 (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS fitted where the spare arrangement is carried (see the spare-tire-kit entry - the equipment in the actual car is the referee); no spare size figure was verified in this build, so none is printed - the spare is condemned on proven age, tread or sidewall evidence read from the tire itself, and its pressure is proven at every service. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1767-1769). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Spare Tire - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms in this range (full-size spare under the bed on most forms; fitment and size follow the form - the equipment on the actual truck is the referee); no spare size or number was verified in this build, so none is printed - the spare is inspected for pressure, age and winch condition at every service, because a spare that cannot be lowered or holds no air is not a spare. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-22 whole-car research for batches 1789-1791). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Spare Tire - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS fitted on the forms in this range so equipped (size follows the truck form - full-size and temporary forms both appear); no spare size or number was verified in this build, so none is printed - the spare and door-jamb label on the actual truck are the referee, and a spare is condemned on proven age, tread or damage evidence and kept inflated to its label pressure. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1807-1809). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Spare Tire - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire applies in this range (size follows the carrier / package fitted - temporary vs full-size forms differ); no size figure was verified in this build, so none is printed as settled - the spare fitted is the referee, and age is checked as well as tread. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1825-1827). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Spare Tire - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS carried on every form in this range (full-size spare on most forms, stowed under the bed; size follows the form fitted); no spare size or number was verified in this build, so none is printed - the spare on the actual truck and the door placard are the referees, and the spare is condemned on the same tread, age and damage evidence as a road tire, checked at every rotation because an aged-out spare is no spare at all. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1843-1845). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Spare Tire - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the temporary spare differs by trim and equipment in this range (the 2025 single-year entry records three temporary sizes for its year); no spare size or number was verified for the full range in this build, so none is printed - match the spare by the size on the tire placard / the spare itself, and check its inflation (temporary spares run high pressure) before relying on it. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
-title: 'Spare Tire - 2016-2023 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS carried under the bed on forms in this range so equipped (size follows the vehicle fitted); no spare number was verified in this build, so none is printed - the spare, its carrier and its pressure are checked on evidence at the spare itself, and a space-saver is never mixed with a full-size road set. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1888-1891). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Spare Tire - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a spare tire IS fitted on most forms in this range (full-size spare under the bed on most forms); no spare size was verified first-hand in this build, so none is printed - fitment and size follow the form fitted, and the spare on the actual truck is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1912-1915). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-// Batch 2093: GMT800 Chevrolet Silverado - 2026-12-25 (batches 2090-2093).
-{
-partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Spare Tire — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the spare is a full-size tire on a steel wheel under the bed on most builds in this range - its size matches the placard on the door jamb, and the spare is included in tire-age checks: an aged-out spare is renewed with the set, not discovered flat on the shoulder. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Spare Tire — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2102-2105). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the spare is a full-size tire on a steel wheel carried under the bed on a winch - the size matches the placard, and the winch is exercised and the spare\'s age/pressure checked at every service, because a seized winch or a flat spare is no spare at all. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'spare-tire', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Spare Tire — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Spare Tire - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26701,26944,27161,27379,27589,27807,28033,28245,28453,28662,28858,29575,29807,30016,30236,30457,30649,30849,31035,31201,31402,31623,34251,34445,36035]);
-RPF_REGISTER("g|2040", [
+RPF_REGISTER("g|2035", [
 {
 partId: 'headlight-bulb', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Headlight Bulb - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1381,9 +1128,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Headlight Bulb — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26906,27123,27350,27560,27786,28001,28206,28417,28636,28835,29038,29776,29982,30197,30418,30619,30815,31001,31149,31272,31585,31898,33859,35994]);
-RPF_REGISTER("g|2162", [
+], [26906,27123,27350,27560,27786,28001,28206,28417,28636,28835,29038,29776,29982,30197,30418,30619,30815,31001,31149,31272,31585,31898,33859,35994,36312]);
+RPF_REGISTER("g|2153", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '8.1L V8 GAS', y0: 2001, y1: 2002,
 title: 'Oil Filter — 2001–2002 Chevrolet Silverado 2500HD (8.1L V8 GAS)',

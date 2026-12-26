@@ -558,7 +558,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25792,25810]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1976", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -630,7 +630,7 @@ rows: [
 companion: 'Held: EPC shows NO separate hose seal — radiator hoses seal on the nipples and are secured by clips 90467-37005 (05/1997 onward; 90467-37002 earlier), verified in ToyoDIY EPC. A standalone \'hose seal\' part does not appear; held rather than not-equipped because the sealing function is by clamp, and a dedicated seal search in the full EPC was not completed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26146,26411,29884,30914,31262,32048,33507]);
-RPF_REGISTER("g|1993", [
+RPF_REGISTER("g|1990", [
 {
 partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Dipstick — 2016 Honda CR-V (2.4L K24W9)',
@@ -662,7 +662,7 @@ rows: [
 companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
 }
 ], [26384,27199,31662]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -742,8 +742,18 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hybrid Battery Pack — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26692,29243,29434,29793,30218,30439,30833,36015]);
+], [26692,29243,29434,29793,30218,30439,30833,36015,36330]);
 RPF_REGISTER("g|2110", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -884,9 +894,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Liftgate / Hatch — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31740,32086,32194,32296,32398,32500,32602,32806,33222,34973,35199,35421,35529,36056]);
-RPF_REGISTER("g|2139", [
+], [31740,32086,32194,32296,32398,32500,32602,32806,33222,34973,35199,35421,35529,36056,36367]);
+RPF_REGISTER("g|2130", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',

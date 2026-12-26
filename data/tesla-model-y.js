@@ -1343,5 +1343,3121 @@ rows: [
 { brand: 'Tesla spec', part: 'Windshield glass assembly (by VIN/configuration) — glass number HELD for 2025', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Held honestly: no Tesla catalog line pinning a windshield glass number to the 2025 Model Y was verified this run — and the 2025 manual itself proves there is more than one: after fitting, Tesla directs <b>Service Mode > Thermal > Configure Windshield — select the part number of the windshield that was just installed from the dropdown menu</b>, so the glass is configuration-specific and the page prints none of the numbers. <b>Verified 2025 service context (Tesla 2025 Model Y Service Manual, Windshield (LHD) (Remove and Replace), correction code 1020030302, FRT 1.80, read first-hand):</b> the bonded glass carries the <b>windshield heater connector, the humidity/temperature sensor and the forward-facing camera</b> — the camera comes off before cutting and goes back with a <b>pitch verification</b> afterwards, the urethane bead opening is <b>8 mm wide x 13 mm tall</b>, the glass is cut out with the WRD Spider 3 kit with the drill clutch set to 1, and the car is driven by the customer afterwards to complete camera calibration (DAS unavailable until then). Glass is a VIN/configuration order through Tesla or a Tesla-approved glass installer — never a year-only order, and pre-refresh glass is not assumed to fit a Juniper car. Grey rows.'
+},
+// Batch 2206: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
+{
+partId: 'engine-air-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Engine Air Filter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Air Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Air Filter - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Air Filter - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plugs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Spark Plugs — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Spark Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Spark Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Spark Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-oil', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Engine Oil — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Oil - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Oil - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Oil - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hybrid Transaxle Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Transaxle Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Transaxle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Transaxle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Power Steering Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Power Steering Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Drain Plug Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Drain Plug Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-coils', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Ignition Coils — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Ignition Coils - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Ignition Coils - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Ignition Coils - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'differential-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Differential Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spare-tire-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Spare Tire — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Exterior Light Bulbs — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Engine Specifications — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Specifications - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Specifications - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Windshield Washer Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Washer Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glow-plugs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Glow Plugs — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Pump — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Timing Belt Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Timing Chain — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Timing Chain - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Timing Chain - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Timing Chain - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Timing Chain Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Timing Chain Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Timing Chain Kit - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Timing Chain Kit - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Timing Chain Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Timing Chain Tensioner - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Timing Chain Tensioner - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Timing Chain Tensioner - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-mount', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Engine Mount — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Valve Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Valve Cover Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Valve Cover Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Valve Cover Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'engine-valve-springs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Engine Valve Springs — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Valve Springs - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Valve Springs - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Valve Springs - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Camshaft Position Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Camshaft Position Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Camshaft Position Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Camshaft Position Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Crankshaft Position Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Crankshaft Position Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Crankshaft Position Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Crankshaft Position Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Coolant Temperature Sensor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Knock Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Knock Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Knock Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Knock Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Mass Air Flow Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Mass Air Flow Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Mass Air Flow Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Mass Air Flow Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Timing Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Timing Cover Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Timing Cover Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Timing Cover Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Gallery Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Gallery Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Gallery Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Gallery Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Pan Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Pan Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pan Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pan Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'head-gasket-set', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Head Gasket Set — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Head Gasket Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Head Gasket Set - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Head Gasket Set - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Intake Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Intake Manifold Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Intake Manifold Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Intake Manifold Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Turbocharger — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Diverter Valve (Turbo Bypass) — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'PCV Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'PCV Valve - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'PCV Valve - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'PCV Valve - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'purge-control-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Purge Control Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Purge Control Valve - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Purge Control Valve - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Purge Control Valve - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'evap-canister', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'EVAP Canister — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'EVAP Canister - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'EVAP Canister - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'EVAP Canister - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'canister-close-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Canister Close Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Canister Close Valve - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Canister Close Valve - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Canister Close Valve - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'pcv-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'PCV Hose — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'PCV Hose - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'PCV Hose - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'PCV Hose - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'crank-position-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Crankshaft Position Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Crankshaft Position Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Crankshaft Position Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Crankshaft Position Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'cam-position-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Camshaft Position Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Camshaft Position Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Camshaft Position Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Camshaft Position Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Throttle Body Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Throttle Body Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Throttle Body Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Throttle Body Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Filter Bracket Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Filter Bracket Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Filter Bracket Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Filter Bracket Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Cooler Gasket — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Crankshaft Front Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Crankshaft Front Seal - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Crankshaft Front Seal - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Crankshaft Front Seal - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-main-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Main Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Main Seal - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Main Seal - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Main Seal - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Cam Adjuster Magnet Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Cam Adjuster Magnet Seal - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Cam Adjuster Magnet Seal - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Cam Adjuster Magnet Seal - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Vacuum Pump Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Vacuum Pump Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Vacuum Pump Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Vacuum Pump Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Dipstick Tube O-Ring — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Dipstick Tube O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Dipstick Tube O-Ring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Dipstick Tube O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'dipstick', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Engine Oil Dipstick — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Engine Oil Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Engine Oil Dipstick - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Engine Oil Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-drain-plug', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Drain Plug & Washer — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Drain Plug & Washer - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug & Washer - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug & Washer - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Magnetic Oil Drain Plug — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Magnetic Oil Drain Plug - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Magnetic Oil Drain Plug - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Magnetic Oil Drain Plug - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2207: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
+{
+partId: 'oil-pan-sealant', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Pan Sealant — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Pan Sealant - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pan Sealant - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pan Sealant - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Turbo Oil Feed O-Ring — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Turbo Banjo Washer (12 mm) — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Turbo Coolant Banjo Washer (14 mm) — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Turbo Oil Return Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Turbo Outlet Pipe O-Ring — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Breather Tube Flange Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Breather Tube Flange Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Breather Tube Flange Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Breather Tube Flange Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Radiator — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hybrid Inverter Radiator — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Water Pump — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Auxiliary Water Pump — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Intercooler Water Pump — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Intercooler Water Pump - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Intercooler Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Intercooler Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-coolant', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Intercooler Coolant — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Inverter Water Pump — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Inverter Water Pump - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Inverter Water Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Thermostat — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Thermostat - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Thermostat - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Upper Radiator Hose — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Radiator Hoses — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Radiator Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Radiator Hoses - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Lower Radiator Hose — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Cooling Fan — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Grille Shutter (Active Air Flap) — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Inverter Coolant Hoses — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Inverter Coolant Hoses - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Inverter Coolant Hoses - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-core-support', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Radiator Core Support — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Radiator Core Support - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Radiator Core Support - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Radiator Cap — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Radiator Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Radiator Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Coolant Reservoir — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Coolant Flange — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Flange - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Flange - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Coolant Temp Sensor Seal & Clip — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Thermostat O-Ring — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Water Pump Union O-Ring — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Water Pump Mounting Gasket — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Brake Drum — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'parking-brake-cable', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Parking Brake Cable — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Steel Brake Line / Line Kit — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Brake Shoes — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Brake Caliper — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Brake Caliper - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Brake Caliper - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Brake Hose — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Brake Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Brake Hose - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Brake Master Cylinder — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Brake Booster — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Brake Booster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Brake Booster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'ABS Wheel Speed Sensor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Electric Parking Brake Actuator — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Intermediate Steering Shaft — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Coil Spring — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Leaf Spring — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Shock Absorber — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Strut Assembly — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Ball Joint — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Ball Joint - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Ball Joint - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Tie Rod End — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Tie Rod End - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Tie Rod End - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Inner Tie Rod — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Sway Bar Bushing — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Strut / Shock Mount — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Control Arm — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Control Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Control Arm - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Suspension Strut — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Shock Absorber — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2208: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
+{
+partId: 'rear-shock-mount', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Shock Mount — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Power Steering Pump — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rack & Pinion Steering Gear — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Horn — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Horn - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Horn - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear View Camera — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Park Assist Sensor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Alternator — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Alternator - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Alternator - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Alternator - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'starter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Starter Motor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Starter Motor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Starter Motor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Starter Motor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-cable-set', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Battery Cables — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Battery Cables - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Battery Cables - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Ignition Switch — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Ignition Switch - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Ignition Switch - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Ignition Switch - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'door-lock-actuator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Door Lock Actuator — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuses & Relays — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuses & Relays - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuses & Relays - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Electrical Connector / Housing — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Ground Strap — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Ground Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Ground Strap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Spark Plug Wire Set — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Distributor Cap & Rotor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Ignition Control Module — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Pump — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Filter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Filter - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Filter - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-injector', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Injector — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Injector - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Injector - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Injector - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Pressure Regulator — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Pressure Regulator - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Pressure Regulator - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Pressure Regulator - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'throttle-body', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Throttle Body — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Throttle Body - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Throttle Body - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Throttle Body - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'maf-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Mass Air Flow (MAF) Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Mass Air Flow (MAF) Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Level Sending Unit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Level Sending Unit - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Level Sending Unit - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Level Sending Unit - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-tank', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Tank — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Tank - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Tank - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Tank - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'High-Pressure Fuel Pump — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'High-Pressure Fuel Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'High-Pressure Fuel Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'High-Pressure Fuel Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'cam-follower', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'HPFP Cam Follower — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'HPFP Cam Follower - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'HPFP Cam Follower - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'HPFP Cam Follower - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'injector-seal-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Injector Seal Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Injector Seal Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Injector Seal Kit - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Injector Seal Kit - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hpfp-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'HPFP Mounting Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'HPFP Mounting Seal - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'HPFP Mounting Seal - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'HPFP Mounting Seal - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Pump Flange Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Pump Flange Seal - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Pump Flange Seal - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Pump Flange Seal - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'exhaust-hanger', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Exhaust Hanger / Insulator — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Exhaust Hanger / Insulator - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Exhaust Hanger / Insulator - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Exhaust Hanger / Insulator - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'catalytic-converter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Catalytic Converter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Catalytic Converter - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Catalytic Converter - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Catalytic Converter - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oxygen (O2) Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oxygen (O2) Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen (O2) Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen (O2) Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oxygen Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oxygen Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oxygen Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oxygen Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'muffler', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Muffler — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Muffler - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Muffler - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Muffler - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'exhaust-manifold', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Exhaust Manifold — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Exhaust Manifold - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Exhaust Manifold - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Exhaust Manifold - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'exhaust-pipe', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Exhaust Pipe / Resonator — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Exhaust Pipe / Resonator - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Exhaust Pipe / Resonator - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Exhaust Pipe / Resonator - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'egr-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'EGR Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'EGR Valve - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'EGR Valve - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'EGR Valve - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Exhaust Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Exhaust Manifold Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Exhaust Manifold Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Exhaust Manifold Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Turbo-to-Catalyst Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Flywheel / Flexplate — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Flywheel / Flexplate - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Flywheel / Flexplate - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Flywheel / Flexplate - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'driveshaft', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Driveshaft / Prop Shaft — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Driveshaft / Prop Shaft - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'cv-axle', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'CV Axle — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'CV Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'CV Axle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Half Shaft / Drive Axle — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Clutch Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Transmission Filter — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Magnetic Transmission Drain Plug — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Magnetic Differential Drain Plug — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Transmission Dipstick — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'torque-converter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Torque Converter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Torque Converter - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Torque Converter - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Torque Converter - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'complete-transmission', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Complete Transmission — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Complete Transmission - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Complete Transmission - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2209: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
+{
+partId: 'u-joint', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Universal Joint (U-Joint) — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-differential-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Differential Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Differential Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Transaxle / e-Motor Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Axle Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Axle Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Differential Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Transfer Case Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Transfer Case Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'e-LSD Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'e-LSD Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'e-LSD Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'e-LSD Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Transmission Mount — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Shift Cable — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Shift Cable - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Shift Cable - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Transmission Axle Seal (Front Diff) — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Transmission Output Shaft Seal — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Transmission Front Pump Seal — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hood Support Strut — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Drain Plug Gasket — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Cabin Air Filter — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'EV System Coolant — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'EV System Coolant - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'EV System Coolant - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'EV System Coolant - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Manual Transmission Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Clutch Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Chassis Lubrication (Spec) — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Washer Reservoir — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Washer Reservoir - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Washer Reservoir - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Filler Cap — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Filler Cap - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Filler Cap - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Filler Cap - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Liftgate Support Strut — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Serpentine Belt — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Serpentine Belt - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Serpentine Belt - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Serpentine Belt - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Drive Belt — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Drive Belt - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Water Pump Drive Belt — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Water Pump Drive Belt - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Drive Belt - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Drive Belt - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'belt-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Belt Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Belt Tensioner - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Belt Tensioner - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Belt Tensioner - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Drive Belt Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Drive Belt Tensioner - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt Tensioner - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt Tensioner - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'idler-pulley', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Idler Pulley — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Idler Pulley - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Idler Pulley - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Idler Pulley - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'heater-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Heater Hose — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Heater Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Heater Hose - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Vacuum Hose — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Vacuum Hose - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Vacuum Hose - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Interior Light Bulbs — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Headlight Bulb — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Headlight Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Headlight Bulb - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Headlight Assembly — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Headlight Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Headlight Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Tail Light Assembly — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Turn Signal Bulb — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Brake Light Bulb — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fog Light — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fog Light - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fog Light - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'License Plate Bulb — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'License Plate Bulb - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'License Plate Bulb - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Wiper Arm — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Wiper Arm - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Wiper Arm - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Wiper Blades — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Wiper Blades - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Wiper Blade — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Wiper Motor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Wiper Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Wiper Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Wiper Linkage — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Wiper Linkage - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Wiper Linkage - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Windshield Washer Pump — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Windshield — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Windshield - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Windshield - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Side Mirror — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Side Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Side Mirror - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Key Fob / Smart Key — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'ICCU (Integrated Charging Control Unit) — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Battery Terminal Ends — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hybrid Battery Pack — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2210: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
+{
+partId: 'hybrid-battery-fan', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hybrid Battery Cooling Fan — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hybrid Battery Fan Filter — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Fan Filter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-charger', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Battery Charger / Maintainer — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'A/C Evaporator Core — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'A/C Expansion Valve / Orifice Tube — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'A/C Compressor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'A/C Compressor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'A/C Compressor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'A/C Condenser — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'A/C Condenser - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'A/C Condenser - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'A/C Desiccant / Receiver-Drier — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Blower Motor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Blower Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Blower Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Heater Core — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Heater Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Heater Core - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Blend Door Actuator — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'A/C Compressor Oil — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'A/C O-Ring (by Size) — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Wheel Center Cap — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Wheel / Rim — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Wheel / Rim - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Wheel / Rim - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Spare Tire — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Spare Tire - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Spare Tire - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Tire Repair Kit — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Tire Mobility Kit — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hood — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hood Hinges — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hood Hinges - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hood Hinges - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hood Latch — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hood Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Bumper Cover — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Bumper Cover — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Bumper Reinforcement — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Bumper Bracket — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Bumper Reinforcement — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Fender — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Fender - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Fender - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Quarter Panel — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Front Door Shell — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Front Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Front Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Door Shell — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Door Shell - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Exterior Door Handle — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Door Latch — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Door Latch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Door Hinge — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Door Hinge - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Door Check Strap — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Door Check Strap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Door Check Strap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Grille — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Grille - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Grille - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Grille - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Trunk Lid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Trunk Lid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Trunk Lid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Trunk Lid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Liftgate / Hatch — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Tailgate (Truck) — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Tailgate (Truck) - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Tailgate (Truck) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rocker-panel', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rocker Panel — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rocker Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Emblems & Nameplates — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fuel Filler Door — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fuel Filler Door - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Filler Door - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fuel Filler Door - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'cowl-panel', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Cowl Panel — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Window Glass (Backlite) — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Door Window Glass — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Door Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Quarter Window Glass — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Window Regulator — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Window Regulator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Window Motor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Power Window Switch — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Side Mirror Glass — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Interior Rearview Mirror — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Sunroof Glass Panel — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Sunroof Motor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2211: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
+{
+partId: 'washer-nozzles', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Windshield Washer Nozzles — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Seat Belt Assembly — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Seat Belt Buckle — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Seat Track / Adjuster — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Power Seat Motor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Power Seat Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Headrest — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Headrest - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Dashboard / Instrument Panel — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Instrument Cluster — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Instrument Cluster - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Center Console — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Center Console - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Interior Door Panel — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Carpet / Floor Liner — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Headliner — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Headliner - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Sun Visor — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Sun Visor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Sun Visor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Glove Box Door / Assembly — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Steering Wheel — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Steering Wheel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Steering Wheel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Airbag Module — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Airbag Module - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Clock Spring (SRS) — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Shift Knob — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Shift Knob - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Shift Knob - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Shift Knob - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'pedal-pads', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Pedal Pads — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Pedal Pads - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Body Side Molding — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Body Side Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Body Side Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Window Surround / Belt Molding — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Fender / Wheel Arch Molding — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Mud Guards / Splash Guards — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Running Boards / Side Steps — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Roof Rails & Cross Bars — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'License Plate Bracket — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'License Plate Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Antenna Mast — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Side Mirror Cover / Cap — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Spoiler — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Spoiler - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Door Weatherstrip Seal — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Window Run Channel Seal — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Windshield Seal / Weatherstrip — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Hood Seal — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Sunroof Seal — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Sunroof Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Floor Mats — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Seat Covers — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Seat Covers - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Windshield Sunshade — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Phone Mount — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Phone Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Portable Jump Starter — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Portable Tire Inflator — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Cargo Organizer / Net — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Steering Wheel Cover — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Key Fob Cover / Case — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Roadside Emergency Kit — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Car Cover — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Water Pump Union Pipe — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Coolant Flange O-Ring — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Flange O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Coolant Pipe — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Pipe - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Coolant Pipe - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Radiator Hose O-Ring — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Radiator Hose O-Ring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Heater Hose Connector & Clip — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Heater Hose Connector & Clip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [2542,2543,2545,2547,2549,2551,2553,2558,2790,2791,2792,2793,2794,2795,2796,2797,2798,2799,2800,2801,2802,2803,2804,2805,2806,2807,2808,2809,21158,21159,21160,21161,21162,21163,21164,21165,21166,21167,21168,21169,21170,21171,21172,21173,21174,21175,21176,21177,21178,21179,21180,21181,21182,21183,21184,21185,21186,21187,21188,21189,21190,21191,21192,21193,21194,21195,21196,21197,21198,21199,25005,25006,25007,25008,25009,25010,25011,25012,25013,25014,25015,25016,25027,25028,25029,25030,25031,25032,25033,25034,25035,25036,25067,25068,25069,25070,25071,25072,25073,25074,25075,25076,25106,25107,25108,25109,25110,25488,25489,25490,25491,25492,25493,25494,25495,25496,25497,25498,25499,25500,25501,25502,25503,25504,25505]);
+], [2542,2543,2545,2547,2549,2551,2553,2558,2790,2791,2792,2793,2794,2795,2796,2797,2798,2799,2800,2801,2802,2803,2804,2805,2806,2807,2808,2809,21158,21159,21160,21161,21162,21163,21164,21165,21166,21167,21168,21169,21170,21171,21172,21173,21174,21175,21176,21177,21178,21179,21180,21181,21182,21183,21184,21185,21186,21187,21188,21189,21190,21191,21192,21193,21194,21195,21196,21197,21198,21199,25005,25006,25007,25008,25009,25010,25011,25012,25013,25014,25015,25016,25027,25028,25029,25030,25031,25032,25033,25034,25035,25036,25067,25068,25069,25070,25071,25072,25073,25074,25075,25076,25106,25107,25108,25109,25110,25488,25489,25490,25491,25492,25493,25494,25495,25496,25497,25498,25499,25500,25501,25502,25503,25504,25505,36123,36124,36125,36126,36127,36128,36129,36130,36131,36132,36133,36134,36135,36136,36137,36138,36139,36140,36141,36142,36143,36144,36145,36146,36147,36148,36149,36150,36151,36152,36153,36154,36155,36156,36157,36158,36159,36160,36161,36162,36163,36164,36165,36166,36167,36168,36169,36170,36171,36172,36173,36174,36175,36176,36177,36178,36179,36180,36181,36182,36183,36184,36185,36186,36187,36188,36189,36190,36191,36192,36193,36194,36195,36196,36197,36198,36199,36200,36201,36202,36203,36204,36205,36206,36207,36208,36209,36210,36211,36212,36213,36214,36215,36216,36217,36218,36219,36220,36221,36222,36223,36224,36225,36226,36227,36228,36229,36230,36231,36232,36233,36234,36235,36236,36237,36238,36239,36240,36241,36242,36243,36244,36245,36246,36247,36248,36249,36250,36251,36252,36253,36254,36255,36256,36257,36258,36259,36260,36261,36262,36263,36264,36265,36266,36267,36268,36269,36270,36271,36272,36273,36274,36275,36276,36277,36278,36279,36280,36281,36282,36283,36284,36285,36286,36287,36288,36289,36290,36291,36292,36293,36294,36295,36296,36297,36298,36299,36300,36301,36302,36303,36304,36305,36306,36307,36308,36309,36310,36311,36312,36313,36314,36315,36316,36317,36318,36319,36320,36321,36322,36323,36324,36325,36326,36327,36328,36329,36330,36331,36332,36333,36334,36335,36336,36337,36338,36339,36340,36341,36342,36343,36344,36345,36346,36347,36348,36349,36350,36351,36352,36353,36354,36355,36356,36357,36358,36359,36360,36361,36362,36363,36364,36365,36366,36367,36368,36369,36370,36371,36372,36373,36374,36375,36376,36377,36378,36379,36380,36381,36382,36383,36384,36385,36386,36387,36388,36389,36390,36391,36392,36393,36394,36395,36396,36397,36398,36399,36400,36401,36402,36403,36404,36405,36406,36407,36408,36409,36410,36411,36412,36413,36414,36415,36416,36417,36418,36419,36420,36421,36422,36423,36424,36425,36426,36427,36428,36429,36430,36431,36432,36433]);

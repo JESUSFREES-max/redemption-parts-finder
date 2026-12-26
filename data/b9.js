@@ -241,7 +241,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that front shocks differ by drive (2WD/4WD), cab and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, drive and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25807,25823]);
-RPF_REGISTER("g|2010", [
+RPF_REGISTER("g|2007", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -291,5 +291,15 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: on this range the AWD rear drive is a conventional mechanical rear differential (including on the Hybrid, whose rear wheels are driven through the propeller shaft), so a rear e-motor fluid call is not printed until a primary Honda source for the exact driveline is read. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Transaxle / e-Motor Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26564,29482,29711,30159,31868]);
+], [26564,29482,29711,30159,31868,36282]);

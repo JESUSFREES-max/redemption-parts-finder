@@ -880,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20202,20237]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'diverter-valve', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Diverter Valve (Turbo Bypass) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -940,9 +940,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no turbocharger on this vehicle (naturally aspirated engines only in this range), so there is no turbo bypass / diverter valve. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Diverter Valve (Turbo Bypass) — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31226,33843,34010,34271,34579,35826]);
-RPF_REGISTER("g|2103", [
+], [31226,33843,34010,34271,34579,35826,36156]);
+RPF_REGISTER("g|2102", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Tire Mobility Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

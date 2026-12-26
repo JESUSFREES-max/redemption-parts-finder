@@ -628,7 +628,7 @@ rows: [
 companion: 'Volkswagen of America 2026 Golf GTI Press Kit (VW Newsroom, media.vw.com, read first-hand this run): <b>GTI S models come standard with performance LED headlights, with Daytime Running Lights (DRLs) and mechanical Adaptive Front-lighting System (AFS) with dynamic cornering lights and integrated static cornering lights</b> — there is no owner bulb to sell for these lamps; service is at the lamp-unit level. Assembly numbers split by side and equipment and are HELD by VIN. <b>Trap:</b> a halogen or HID bulb bought for an LED car fits nothing. Grey rows.'
 }
 ], [22474,22639,22670]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2008", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'A/C Refrigerant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -810,7 +810,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26586,26936,27153,27331,27596,27767,27979,28237,28445,28607,29253,29568,30228,30449,31615,34131,34555,36027]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Fuel (Spec) - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

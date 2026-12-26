@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22988,23031,23109]);
-RPF_REGISTER("g|1958", [
+RPF_REGISTER("g|1957", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Outlet Pipe O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',

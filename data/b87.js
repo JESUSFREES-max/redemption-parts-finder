@@ -432,7 +432,7 @@ rows: [
 companion: 'Held honestly — first A/C condenser coverage for the Highlander Hybrid in this catalog (the partId is live for Highlander only in the 2025 Gas layer): <b>no Toyota primary source read this run pins a condenser number to the 2025 Hybrid</b>, and the Gas layer holds its own number the same way, so none is printed rather than borrowed across powertrains. Condenser fitment follows the car’s A/C system and front-end build — confirm by VIN and match the condenser removed, including its receiver/drier arrangement. Grey rows are placeholders only.'
 }
 ], [25245,25256]);
-RPF_REGISTER("g|1944", [
+RPF_REGISTER("g|1943", [
 {
 partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Drain Plug — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -484,7 +484,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil drain plug IS fitted on every engine in this range (thread and form follow the engine and pan - the V8 pans differ from the 2.7L and diesel pans); no plug number or thread size was verified in this build, so none is printed - the pan on the actual truck is the referee, and a plug is condemned on proven thread or sealing-face damage, never reused with a crushed washer. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25932,26114,29835,30504,30885]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2090", [
 {
 partId: 'water-pump-drive-belt', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Water Pump Drive Belt - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -544,5 +544,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Water Pump Drive Belt - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the water pump on these engines is not driven by a separate belt - there is no water pump drive belt to buy. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Water Pump Drive Belt — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Water Pump Drive Belt - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Drive Belt - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Water Pump Drive Belt - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31191,31382,34140,34404,34707,35987]);
+], [31191,31382,34140,34404,34707,35987,36305]);

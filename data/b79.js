@@ -377,7 +377,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> here, however likely they look — the M20A-FXS installation has not been verified against a primary catalog. Confirm by VIN before ordering. Grey rows.'
 }
 ], [21740,23745]);
-RPF_REGISTER("g|2020", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'rear-axle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Axle Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -567,9 +567,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2118-2121). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. rear axle fluid splits by axle form (single vs dually housings and locker vs open); the glovebox axle code is the referee. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Axle Fluid — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26671,26872,27026,27686,27899,28539,28991,29484,30382,30461,30785,30978,31178,31364,31547,31870,34153,34388,34692]);
-RPF_REGISTER("g|2048", [
+], [26671,26872,27026,27686,27899,28539,28991,29484,30382,30461,30785,30978,31178,31364,31547,31870,34153,34388,34692,36284]);
+RPF_REGISTER("g|2043", [
 {
 partId: 'intercooler-coolant', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Coolant - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -611,7 +621,7 @@ rows: [
 companion: '<b>Held honestly:</b> intercooler coolant applies only to forms with a liquid charge-air cooling circuit in this range; no specification was verified in this build, so none is printed - the circuit on the actual truck is the referee. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28508,28910,30517,30897]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Coolant Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
@@ -643,7 +653,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo coolant sealing washers ARE fitted where the KR15DDT turbo is coolant-cooled (2022-2025) and do not exist on the PR25DD (2021); no washer number was verified in this build, so none is printed - crush washers are one-time-use hardware, renewed every time the joint is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [30509,30890,31106]);
-RPF_REGISTER("g|2153", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Vacuum Pump Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -663,5 +673,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Vacuum Pump Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no standalone vacuum pump on this vehicle - brake boost is by vacuum booster off engine vacuum or by hydroboost off the power steering pump, depending on the truck; neither uses a vacuum pump of this form, so there is no pump gasket to buy. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Vacuum Pump Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Vacuum Pump Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Vacuum Pump Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Vacuum Pump Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33440,34184]);
+], [33440,34184,36170]);

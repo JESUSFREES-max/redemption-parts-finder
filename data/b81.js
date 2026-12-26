@@ -1460,9 +1460,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) When assembling any electrical connection, add dielectric grease to prevent corrosion. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear View Camera — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837,34943,35132,35167,35281,35389,35497,35604,35712,35906]);
-RPF_REGISTER("g|2141", [
+], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837,34943,35132,35167,35281,35389,35497,35604,35712,35906,36231]);
+RPF_REGISTER("g|2132", [
 {
 partId: 'glow-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Glow Plugs - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',

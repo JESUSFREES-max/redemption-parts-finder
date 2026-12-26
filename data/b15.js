@@ -907,7 +907,7 @@ rows: [
 companion: '<b>Held honestly:</b> no engine mount part number, durometer or torque naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Mounts carry very different loads by engine — the <b>gas 6.6L and the Duramax 6.6L mounts are not assumed interchangeable</b> — hold by VIN, engine and position. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 manuals contain no mount specification — carried as corroboration only, never as a 2025 source. Grey rows are placeholders only.'
 }
 ], [25768,25787]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'strut-assembly', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Assembly — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1147,5 +1147,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Strut Assembly — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Strut Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Strut Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26150,26416,26537,26809,27053,27275,27484,27696,27909,28137,28344,28549,28741,28944,29145,29359,30318,30539,30723,30923,31284,31485,31804,35890]);
+], [26150,26416,26537,26809,27053,27275,27484,27696,27909,28137,28344,28549,28741,28944,29145,29359,30318,30539,30723,30923,31284,31485,31804,35890,36218]);

@@ -457,7 +457,7 @@ rows: [
 companion: 'Ford 2026 Transit Order Guide (Ford media site, fromtheroad.ford.com, 04/01/26 and 04/30/26 updates, read first-hand this run) Major Product Changes: <b>Keyless push button Start standard on all models</b> for 2026, and the standard-equipment pages list Push-Button Start on every series (Intelligent Access with push-button start on Passenger Van XLT). No 2026 fob or transmitter number was read first-hand this run, so none is printed. A replacement fob is a programming job, not just a part sale — budget the provisioning procedure and confirm by VIN. (The fob BATTERY is its own entry in this batch.) Grey rows, hunts owed.'
 }
 ], [22575,22662,22708]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1939", [
 {
 partId: 'wheel-hub-assembly', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Wheel Hub Assembly — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -519,7 +519,7 @@ rows: [
 companion: '<b>Held honestly:</b> front wheel hub / bearing assemblies ARE fitted on every form in this range (2WD/4WD forms differ); no hub number was verified in this build, so none is printed - a hub is condemned on proven play, roughness or noise evidence isolated to that corner. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25894,26157,26421,29679,29904,31287]);
-RPF_REGISTER("g|1950", [
+RPF_REGISTER("g|1949", [
 {
 partId: 'front-suspension-strut', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Front Suspension Strut — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (NOT EQUIPPED)',
@@ -561,7 +561,7 @@ rows: [
 companion: '<b>Verified negative:</b> this truck has no front suspension struts - see the strut-assembly entry; front damping is by separate shock absorbers. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [25985,34201,34335,34650]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'shift-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Shift Cable / Linkage - 2021-2025 Nissan Rogue (HELD)',

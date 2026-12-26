@@ -1054,7 +1054,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Audi primary source read this run prints the 2026 oil standard, viscosity or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2019-2025 A6 layer charts the earlier 3.0L V6 at <b>7.6 L with filter</b>, with Audi\'s table listing VW 508 00 / 504 00 / 511 00 for the family and <b>the standard on the car\'s engine-compartment label governing</b> — the 2026 car is a new generation, so confirm standard and fill on the actual car\'s label/book before buying. An oil meeting the wrong VW standard is the wrong oil even at the right viscosity. Grey rows are placeholders only.'
 }
 ], [22846,23184,23257]);
-RPF_REGISTER("g|1963", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'cam-follower', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'HPFP Cam Follower — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1236,7 +1236,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26025,27300,27509,27737,27948,28574,28976,29389,29732,30135,30356,30575,30760,30952,31346,31521,31841,35928]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1991", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Magnetic Transmission Drain Plug (CVT) — 2016 Honda CR-V (2.4L K24W9)',
@@ -1277,7 +1277,7 @@ sizeNote: '<b>Plug:</b> Honda 90081-PX4-003, catalogued as BOLT, PLUG (18MM), wa
 companion: 'The CVT drain plug on this car. A magnetic plug here is worthwhile — CVT wear metal is fine and the factory plug is plain — but Redemption will not print a pitch Honda does not publish. Measure the old plug (an M18 thread gauge reading settles it in seconds) and the M18x1.5 magnetic candidates above become a verified fit. Level is set at the check plug; there is no dipstick (see Transmission Dipstick in this catalog).'
 }
 ], [26385,27200,31663]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1996", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1309,7 +1309,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26464,29719,31180]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2030", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1449,9 +1449,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2199-2204). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Wiper Blade — 2020–2024 Tesla Model Y',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26719,26916,27133,27811,28010,28645,28843,29233,29425,29586,29992,30207,34720,36005]);
-RPF_REGISTER("g|2055", [
+], [26719,26916,27133,27811,28010,28645,28843,29233,29425,29586,29992,30207,34720,36005,36321]);
+RPF_REGISTER("g|2050", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1483,7 +1493,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the dampers on this car are covered in the front-suspension-strut and rear-shock-absorber entries - order from those entries. This general view exists so the dampers are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29671,29896,30097]);
-RPF_REGISTER("g|2094", [
+RPF_REGISTER("g|2093", [
 {
 partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Auxiliary Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
