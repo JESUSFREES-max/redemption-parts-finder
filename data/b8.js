@@ -731,7 +731,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s remote key section (p.17) instructs: insert the new battery positive side facing up and <b>replace with a CR2450 Lithium or equivalent battery</b>; pull the seal by its tab, do not use a metal object to remove the old cell, and reseat the seal in its groove so liquids cannot enter. <b>Trap:</b> CR2450 is larger than the common CR2032 — do not force the common cell in. Fob number HELD. Grey rows.'
 }
 ], [19626,19794]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1992", [
 {
 partId: 'differential-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Differential Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -951,5 +951,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Differential Fluid \u2014 2016\u20132022 Honda Pilot',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2262-2266). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 6-speed vs 9-speed automatic, FWD vs AWD, and mid-range changes (parking brake type, cap vs capless filler, transmission dipstick on the 6-speed only) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26562,26869,27023,27245,27454,27683,27896,28110,28301,28774,29318,30379,31175,31544,34150,34386,35960,36132,37339,37600,37900,38200]);
+], [26562,26869,27023,27245,27454,27683,27896,28110,28301,28774,29318,30379,31175,31544,34150,34386,35960,36132,37339,37600,37900,38200,38823]);

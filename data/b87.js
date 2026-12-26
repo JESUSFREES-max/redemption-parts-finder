@@ -432,7 +432,7 @@ rows: [
 companion: 'Held honestly — first A/C condenser coverage for the Highlander Hybrid in this catalog (the partId is live for Highlander only in the 2025 Gas layer): <b>no Toyota primary source read this run pins a condenser number to the 2025 Hybrid</b>, and the Gas layer holds its own number the same way, so none is printed rather than borrowed across powertrains. Condenser fitment follows the car’s A/C system and front-end build — confirm by VIN and match the condenser removed, including its receiver/drier arrangement. Grey rows are placeholders only.'
 }
 ], [25247,25258]);
-RPF_REGISTER("g|1940", [
+RPF_REGISTER("g|1939", [
 {
 partId: 'oil-drain-plug', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Oil Drain Plug — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -495,7 +495,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25934,26116,29837,30506,30887,36713]);
-RPF_REGISTER("g|2072", [
+RPF_REGISTER("g|2069", [
 {
 partId: 'water-pump-drive-belt', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Water Pump Drive Belt - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -565,5 +565,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Water Pump Drive Belt - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Water Pump Drive Belt \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Water Pump Drive Belt - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Drive Belt - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Drive Belt - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> on the J35 the water pump is driven by the timing belt - there is no separate water-pump drive belt on the 2016-2022 Pilot. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31193,31384,34142,34406,34709,35989,36307]);
+], [31193,31384,34142,34406,34709,35989,36307,38848]);

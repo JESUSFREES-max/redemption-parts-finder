@@ -541,7 +541,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read first-hand this run prints an air element number for either 2021 engine, so none is headlined — the same hold the live 2018, 2019 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2021; how many elements a 2021 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. <b>Facelift note:</b> 2021\'s redesigned front fascia and intakes are styling/airflow changes documented in the pressroom release; no 2021 source read this run states an airbox or element change, so none is claimed either way. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24564,24775]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2059", [
 {
 partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Spark Plug Wire Set - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -641,9 +641,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 1GR-FE is coil-on-plug - there are no spark plug wires on the 2010-2024 4Runner. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plug-wires', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Spark Plug Wire Set \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the J35 is coil-on-plug - there are no spark plug wires on the 2016-2022 Pilot. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473]);
-RPF_REGISTER("g|2079", [
+], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473,38784]);
+RPF_REGISTER("g|2076", [
 {
 partId: 'ignition-control-module', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Ignition Control Module - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -743,5 +753,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> ignition control is integrated into the coil-on-plug / ECM system - there is no separate ignition control module on the 2010-2024 4Runner. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Ignition Control Module \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> ignition control is integrated into the coil-on-plug / ECM system - there is no separate ignition control module on the 2016-2022 Pilot. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475]);
+], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475,38786]);

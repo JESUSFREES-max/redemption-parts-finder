@@ -910,7 +910,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (parts.lexus.com) — current number 15301-37010; the superseded number is 15301-37030. This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2002", [
+RPF_REGISTER("g|1999", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1080,9 +1080,19 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Rear Cabin Air Filter \u2014 2016\u20132022 Honda Pilot',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2262-2266). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 6-speed vs 9-speed automatic, FWD vs AWD, and mid-range changes (parking brake type, cap vs capless filler, transmission dipstick on the 6-speed only) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26676,26884,27038,27714,27927,28189,28581,28799,29002,29216,29406,31882,35975,36297,36582,36857,38214]);
-RPF_REGISTER("g|2077", [
+], [26676,26884,27038,27714,27927,28189,28581,28799,29002,29216,29406,31882,35975,36297,36582,36857,38214,38837]);
+RPF_REGISTER("g|2074", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1174,9 +1184,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no intercooler on the naturally aspirated the 2010-2024 4Runner - there is no intercooler water pump. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Intercooler Water Pump \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no intercooler on the naturally aspirated the 2016-2022 Pilot - there is no intercooler water pump. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33843,34014,34301,34610,35263,35858,38405]);
-RPF_REGISTER("g|2116", [
+], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716]);
+RPF_REGISTER("g|2112", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
 title: 'Timing Chain — 1995–2004 Toyota Tacoma (3.4L 5VZ-FE) (NOT EQUIPPED)',
@@ -1196,5 +1216,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Timing Chain - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Timing Chain \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Chain - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 3.5L J35 V6 in the 2016-2022 Pilot drives its cams with a timing BELT, not a chain - there is no timing chain (the belt kit is catalogued separately). (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33402,36141]);
+], [33402,36141,38669]);

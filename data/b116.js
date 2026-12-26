@@ -1284,8 +1284,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'HPFP Cam Follower \u2014 2016\u20132022 Honda Pilot',
+oemBrand: 'Honda (OEM reference)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2262-2266). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 6-speed vs 9-speed automatic, FWD vs AWD, and mid-range changes (parking brake type, cap vs capless filler, transmission dipstick on the 6-speed only) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26027,27302,27511,27739,27950,28576,28978,29391,29734,30137,30358,30577,30762,30954,31348,31523,31843,35930,36542,36820,37573,37874,38173]);
+], [26027,27302,27511,27739,27950,28576,28978,29391,29734,30137,30358,30577,30762,30954,31348,31523,31843,35930,36542,36820,37573,37874,38173,38796]);
 RPF_REGISTER("g|1979", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1327,7 +1337,7 @@ sizeNote: '<b>Plug:</b> Honda 90081-PX4-003, catalogued as BOLT, PLUG (18MM), wa
 companion: 'The CVT drain plug on this car. A magnetic plug here is worthwhile — CVT wear metal is fine and the factory plug is plain — but Redemption will not print a pitch Honda does not publish. Measure the old plug (an M18 thread gauge reading settles it in seconds) and the M18x1.5 magnetic candidates above become a verified fit. Level is set at the check plug; there is no dipstick (see Transmission Dipstick in this catalog).'
 }
 ], [26387,27202,31665]);
-RPF_REGISTER("g|1984", [
+RPF_REGISTER("g|1983", [
 {
 partId: 'transmission-axle-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Axle Seal - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1359,7 +1369,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26466,29721,31182]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'wiper-blades-rear', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Wiper Blade - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1559,9 +1569,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 4Runner N280 research, batches 2257-2261). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 2WD vs 4WD, KDSS/X-REAS suspension options and the rare 2010 2.7L take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Rear Wiper Blade \u2014 2016\u20132022 Honda Pilot',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2262-2266). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 6-speed vs 9-speed automatic, FWD vs AWD, and mid-range changes (parking brake type, cap vs capless filler, transmission dipstick on the 6-speed only) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26721,26918,27135,27813,28012,28647,28845,29235,29427,29588,29994,30209,34722,36007,36323,36607,37635,37934,38244,38556]);
-RPF_REGISTER("g|2032", [
+], [26721,26918,27135,27813,28012,28647,28845,29235,29427,29588,29994,30209,34722,36007,36323,36607,37635,37934,38244,38556,38864]);
+RPF_REGISTER("g|2029", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1593,7 +1613,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the dampers on this car are covered in the front-suspension-strut and rear-shock-absorber entries - order from those entries. This general view exists so the dampers are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29673,29898,30099]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2072", [
 {
 partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Auxiliary Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
