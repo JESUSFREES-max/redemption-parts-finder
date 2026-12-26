@@ -427,5 +427,128 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the union pipe/connector splits by engine form (VR30 vs VQ37 coolant layouts differ); on these engines the coolant outlet/union area is judged with the water pump and thermostat housing - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and O-rings at every disturbed joint are renewed, never reused. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2153: Water Pump Union Pipe x4 - Toyota Prius / Lexus RX 450h / CT 200h / TX 350 (serviced cars, 329->330) - 2026-12-25
+{
+partId: 'water-pump-union', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
+title: 'Water Pump Union Pipe — 2010–2015 Toyota Prius',
+oemBrand: 'Toyota (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Toyota (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this engine the engine water pump is electric and the coolant joints at the pump and thermostat housing are O-ring sealed; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2010-2015 Toyota Prius, ZVW30, 1.8L 2ZR-FXE GAS hybrid, eCVT - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Lexus', model: 'RX 450h', motor: 'Hybrid', y0: 2011, y1: 2011,
+title: 'Water Pump Union Pipe — 2011 Lexus RX 450h',
+oemBrand: 'Lexus (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Lexus source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this hybrid V6 the belt-driven pump and its housing joints are judged with the inverter coolant loop kept separate - the two loops are never mixed when a union joint is condemned; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2011 Lexus RX 450h, 3.5L 2GR-FXE V6 GAS hybrid, AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
+title: 'Water Pump Union Pipe — 2011–2017 Lexus CT 200h',
+oemBrand: 'Lexus (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Lexus source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. This car shares its hybrid powertrain with the Gen 3 Prius - the engine water pump is electric and the coolant joints at the pump and thermostat housing are O-ring sealed; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE GAS hybrid, eCVT - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
+title: 'Water Pump Union Pipe — 2024–2026 Lexus TX 350',
+oemBrand: 'Lexus (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Lexus (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Lexus (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Lexus source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this turbo engine the coolant union area is judged with the water pump, thermostat housing and turbo coolant feed joints together - a weep at any one joint is proven before parts are ordered; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2024-2026 Lexus TX 350, 2.4L T24A-FTS turbo GAS, AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2154: Water Pump Union Pipe x5 - Honda CR-V 2016 / Accord 2013 / Accord 2017 / Subaru Forester 2015 / Forester 2017 (serviced cars, 329->330) - 2026-12-25
+{
+partId: 'water-pump-union', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
+title: 'Water Pump Union Pipe — 2016 Honda CR-V',
+oemBrand: 'Honda (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this engine the water pump is driven from the accessory side and its housing and outlet joints are O-ring and gasket sealed; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Honda', model: 'Accord', y0: 2013, y1: 2013,
+title: 'Water Pump Union Pipe — 2013 Honda Accord',
+oemBrand: 'Honda (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this engine the water pump and thermostat housing joints are O-ring and gasket sealed and are renewed whenever the joint is opened; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2013 Honda Accord, 9th generation, 2.4L K24W Earth Dreams - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Honda', model: 'Accord', y0: 2017, y1: 2017,
+title: 'Water Pump Union Pipe — 2017 Honda Accord',
+oemBrand: 'Honda (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Honda (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The union/connector form splits by engine fitted, so the entry is matched by the engine in the car, not the badge on the trunk; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2017 Honda Accord, 9th generation - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Subaru', model: 'Forester', y0: 2015, y1: 2015,
+title: 'Water Pump Union Pipe — 2015 Subaru Forester',
+oemBrand: 'Subaru (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this flat-four the water pump is timing-chain driven inside the front cover, so the external coolant union/outlet joints are the serviceable seals - a leak is traced to the exact external joint before the cover is condemned; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2015 Subaru Forester, SJ, 2.5L FB25, CVT, AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
+title: 'Water Pump Union Pipe — 2017 Subaru Forester',
+oemBrand: 'Subaru (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Subaru (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this flat-four the water pump is timing-chain driven inside the front cover, so the external coolant union/outlet joints are the serviceable seals - a leak is traced to the exact external joint before the cover is condemned; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2017 Subaru Forester, SJ, 2.5L FB25, CVT, AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2155: Water Pump Union Pipe x3 - Kia Sorento / Hyundai Elantra 2013 / Ford F-250 Super Duty 2000 (serviced cars, 329->330) - 2026-12-25
+{
+partId: 'water-pump-union', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
+title: 'Water Pump Union Pipe — 2016–2020 Kia Sorento',
+oemBrand: 'Kia (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Kia (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The union/connector form splits by engine fitted (2.4L GDI vs 3.3L V6), so the entry is matched by the engine in the car; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2016-2020 Kia Sorento, UM, 2.4L GDI and 3.3L V6 GAS forms - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
+title: 'Water Pump Union Pipe — 2013 Hyundai Elantra',
+oemBrand: 'Hyundai (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this engine the coolant outlet/union area is judged with the water pump and thermostat housing as one joint family; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2013 Hyundai Elantra, MD, 1.8L Nu GAS - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
+title: 'Water Pump Union Pipe — 2000 Ford F-250 Super Duty',
+oemBrand: 'Ford (OEM)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Ford (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-25 serviced-car union-pipe research, batches 2153-2155). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. On this diesel the water pump outlet and coolant joints are gasket and O-ring sealed and see full cooling-system pressure hot - a joint is condemned on a pressure test, never on staining alone; the water pump union pipe/connector joins coolant passages at the pump and housing joint; where this engine uses one, the joint is O-ring sealed and the rings are renewed, never reused, whenever the joint is disturbed - a coolant leak is pressure-proven to the exact joint before any pipe is condemned, and the pump, thermostat housing and union area are judged together. (2000 Ford F-250 Super Duty, 7.3L Power Stroke V8 DIESEL - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33182,33290,34531,34560,34829,35002,35135]);
+], [33182,33290,34531,34560,34829,35002,35135,35143,35144,35145,35146,35147,35148,35149,35150,35151,35152,35153,35154]);
