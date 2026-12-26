@@ -640,7 +640,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 4</b>; this is a four-cylinder engine, and a single plug is never the job) — the same hold the live 2026 GLB layer carries for this partId. The earlier-year pairing is named here only as do-not-carry context: <b>NGK SILZKFR8F7S (stock 97566), factory gap 0.7 mm preset — do not re-gap</b> — is the plug NGK\'s catalogue assigns to the M260.920 applications and the plug verified in this catalog for the GLB 250 at 2020-2024. It is not asserted for 2025. <b>Holds and traps carried from the live layer:</b> the Mercedes OE plug number is held there too (the only GLB-by-name source for A0001590500 is a secondary marketplace listing, so no Mercedes-box number is printed); NGK 90654 / 95875 are the older M270/M274-era plugs and do NOT fit; NGK 90912 is the 1.3L M282 plug. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24392,24444,24554]);
-RPF_REGISTER("g|2000", [
+RPF_REGISTER("g|1995", [
 {
 partId: 'oxygen-sensor', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -702,7 +702,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26443,27525,31148,33867,33954,33975]);
-RPF_REGISTER("g|2156", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'tailgate', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tailgate (Truck) - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',

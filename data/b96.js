@@ -1221,9 +1221,19 @@ rows: [
 { brand: 'Honda (OEM)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> the front strut mount carries the upper bearing the steering turns on; a mount is condemned on bearing notchiness or grinding felt through the spring on steering, cracked or separated rubber, or clunking over bumps traced to the mount - state front or rear and left or right, and a worn mount found during a strut job is replaced with the strut rather than reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Strut / Shock Mount — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25986,26616,26817,27061,27283,27492,27704,27917,28145,28352,28557,28749,28951,29363,30106,30326,30547,30731,30931,31493,31812]);
-RPF_REGISTER("g|2115", [
+], [25986,26616,26817,27061,27283,27492,27704,27917,28145,28352,28557,28749,28951,29363,30106,30326,30547,30731,30931,31493,31812,35898]);
+RPF_REGISTER("g|2107", [
 {
 partId: 'driveshaft', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Driveshaft / Prop Shaft - 2017-2022 Honda CR-V (HELD)',
@@ -1423,9 +1433,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Prop shafts split by wheelbase, cab and 2WD versus 4WD form - a vibration is proven to the shaft joints and carrier bearing versus tires and wheel bearings before the shaft is condemned. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Driveshaft / Prop Shaft — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31715,32064,32372,32474,32577,32679,32781,32883,32985,34047,34373,34681,34841,35121,35171,35285,35393,35501,35608,35716]);
-RPF_REGISTER("g|2116", [
+], [31715,32064,32372,32474,32577,32679,32781,32883,32985,34047,34373,34681,34841,35121,35171,35285,35393,35501,35608,35716,35944]);
+RPF_REGISTER("g|2108", [
 {
 partId: 'hood-support-strut', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Support Strut - 2017-2022 Honda CR-V (HELD)',
@@ -1617,7 +1637,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31722,32170,32272,32373,32578,32782,32884,32986,33089,33198,34845,34951,35139,35175,35289,35397,35505,35612,35720]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2146", [
 {
 partId: 'park-assist-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Park Assist Sensor - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',

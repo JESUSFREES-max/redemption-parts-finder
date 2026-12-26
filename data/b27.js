@@ -541,7 +541,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read first-hand this run prints an air element number for either 2021 engine, so none is headlined — the same hold the live 2018, 2019 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2021; how many elements a 2021 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. <b>Facelift note:</b> 2021\'s redesigned front fascia and intakes are styling/airflow changes documented in the pressroom release; no 2021 source read this run states an airbox or element change, so none is claimed either way. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24562,24773]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'spark-plug-wires', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Spark Plug Wire Set - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -561,9 +561,19 @@ rows: [
 { brand: 'Toyota (OEM)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Not equipped:</b> NOT EQUIPPED: both engines in this range use coil-on-plug ignition with one coil per cylinder mounted directly on the plug - there are no separate spark plug wires fitted on this range to buy. Confirm by VIN before ordering.'
+},
+{
+partId: 'spark-plug-wires', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Spark Plug Wire Set — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this Corolla is coil-on-plug - each spark plug carries its own ignition coil (the Ignition Coils entry) and there are no plug wires on this vehicle. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31133,31336]);
-RPF_REGISTER("g|2104", [
+], [31133,31336,35916]);
+RPF_REGISTER("g|2097", [
 {
 partId: 'ignition-control-module', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Ignition Control Module - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -583,5 +593,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Ignition Control Module - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no separate ignition control module of this form on this vehicle - coil control lives in the powertrain control module and the coils themselves on GAS engines, and the DIESEL has no ignition module, so there is no standalone module to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Ignition Control Module — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> ignition control on this Corolla lives in the engine ECU driving the coil-on-plug coils - there is no separate service ignition control module on this vehicle. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31337,34352]);
+], [31337,34352,35918]);

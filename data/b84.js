@@ -880,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20202,20237]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'diverter-valve', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Diverter Valve (Turbo Bypass) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -930,9 +930,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no separate turbo diverter / bypass valve service part on this truck - the Duramax turbo is a variable-geometry unit with its own control, and the gasoline engines are naturally aspirated with no turbo at all. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Diverter Valve (Turbo Bypass) — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no turbocharger on this vehicle (naturally aspirated engines only in this range), so there is no turbo bypass / diverter valve. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31226,33843,34010,34271,34579]);
-RPF_REGISTER("g|2109", [
+], [31226,33843,34010,34271,34579,35826]);
+RPF_REGISTER("g|2102", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Tire Mobility Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

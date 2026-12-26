@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15483,15704,25020]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear View Camera - 2017-2022 Honda CR-V (HELD)',
@@ -1449,9 +1449,20 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 F-150 research, batches 2181-2192). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, cab, trim and engine in this range - the vehicle fitted is the referee, proven before ordering. (2021-2024 Ford F-150, 14th generation, engines as catalogued in this range - 2.7L/3.5L EcoBoost, 5.0L V8, 3.3L V6 (2021-2023) GAS and 3.5L PowerBoost Hybrid, 10-speed automatic, RWD or 4WD, Regular/SuperCab/SuperCrew) When assembling any electrical connection, add dielectric grease to prevent corrosion. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2197: Toyota Corolla 2020-2024 (E210) whole-car build - 2026-12-26
+{
+partId: 'backup-camera', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Rear View Camera — 2020–2024 Toyota Corolla',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, body and engine in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) When assembling any electrical connection, add dielectric grease to prevent corrosion. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837,34943,35132,35167,35281,35389,35497,35604,35712]);
-RPF_REGISTER("g|2152", [
+], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837,34943,35132,35167,35281,35389,35497,35604,35712,35906]);
+RPF_REGISTER("g|2143", [
 {
 partId: 'glow-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Glow Plugs - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',

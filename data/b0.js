@@ -910,7 +910,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (parts.lexus.com) — current number 15301-37010; the superseded number is 15301-37030. This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [25285,29102]);
-RPF_REGISTER("g|2028", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'rear-cabin-air-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Cabin Air Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1032,7 +1032,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry is held, not marked not equipped: a separate rear cabin filter provision differs by form and market on this range, so no filter call is printed until a primary Honda source for the exact form is read; the front cabin filter is a separate entry. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26674,26882,27036,27712,27925,28187,28579,28797,29000,29214,29404,31880]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1103,5 +1103,16 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2021 Rogue 2.5L is naturally aspirated - it has no turbocharger and no intercooler, so there is no intercooler water pump; the 2022-2025 VC-Turbo cars use an air-to-air intercooler, covered in their own scope. (2021 Nissan Rogue, T33 generation, 2.5L PR25DD GAS, CVT, FWD or AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2195: Toyota Corolla 2020-2024 (E210) whole-car build - 2026-12-26
+{
+partId: 'intercooler-water-pump', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Intercooler Water Pump — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no turbocharger or intercooler on this vehicle (naturally aspirated engines only in this range), so there is no intercooler water pump. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31308,31452,33841,34012,34299,34608,35261]);
+], [31308,31452,33841,34012,34299,34608,35261,35856]);

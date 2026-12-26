@@ -231,7 +231,7 @@ sizeNote: '<b>Thread:</b> M18 x 1.5 — the eCVT drain and filler plugs are the 
 companion: 'The hybrid transaxle drain plug — same hardware as the Prius eCVT. Gold Plug AP-05 is the verified magnetic replacement. Tracked buy rows are owed. Fresh gasket at every fluid change.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2171", [
+RPF_REGISTER("g|2162", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Engine Oil — 1999–2006 Chevrolet Silverado 2500HD (VERIFIED SPEC)',

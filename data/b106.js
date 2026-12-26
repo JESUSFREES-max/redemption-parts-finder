@@ -432,7 +432,7 @@ rows: [
 companion: 'Spec entry — a 2025 US car is on the <b>R1234yf</b> side of the industry change (R134a and R1234yf systems use different components and service ports and are NOT interchangeable or convertible). <b>Held:</b> the charge amount — no Porsche 2025 source read this run prints one, so none is published. The underhood refrigerant label on YOUR car states both the refrigerant type and the charge and governs over any general guide: match it exactly, and never charge an R134a system with R1234yf or the reverse. Grey rows.'
 }
 ], [15465,15537]);
-RPF_REGISTER("g|2165", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Feed O-Ring — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -462,5 +462,15 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no separate turbo oil feed O-ring service part is catalogued for this slot on the Duramax as a standalone buy - feed-line sealing rides with the turbocharger / line assembly entries; the gasoline engines have no turbo at all. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
+title: 'Turbo Oil Feed O-Ring — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no turbocharger on this vehicle (naturally aspirated engines only in this range), so there is no turbo oil feed line or O-ring. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33447,34186,34600]);
+], [33447,34186,34600,35846]);
