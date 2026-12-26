@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15483,15704,25020]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2114", [
 {
 partId: 'backup-camera', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Rear View Camera - 2017-2022 Honda CR-V (HELD)',
@@ -1419,9 +1419,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The camera is liftgate-mounted and trim-specific (guideline type differs) - the trim fitted is the referee; a dead image is proven to the camera versus the display and harness first. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Rear View Camera — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear View Camera - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837,34943,35132,35167,35281,35389]);
-RPF_REGISTER("g|2184", [
+], [31710,31947,32059,32165,32267,32368,32470,32573,32675,32777,32879,33190,34034,34837,34943,35132,35167,35281,35389,35497]);
+RPF_REGISTER("g|2165", [
 {
 partId: 'antenna', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Antenna Mast - 2017-2022 Honda CR-V (HELD)',
@@ -1663,9 +1673,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The antenna differs by type (shark-fin vs mast) and by radio/satellite fitment - the antenna fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Antenna Mast — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Antenna Mast - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31782,32025,32134,32236,32338,32437,32542,32644,32746,32848,32947,33053,33155,33264,33372,34105,34508,34804,34911,35016,35096,35241,35355,35463]);
-RPF_REGISTER("g|2225", [
+], [31782,32025,32134,32236,32338,32437,32542,32644,32746,32848,32947,33053,33155,33264,33372,34105,34508,34804,34911,35016,35096,35241,35355,35463,35571]);
+RPF_REGISTER("g|2205", [
 {
 partId: 'glow-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Glow Plugs - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',

@@ -854,7 +854,7 @@ rows: [
 companion: '<b>Held honestly:</b> held, not marked not equipped: the IPU module fan on the 2020-2022 CR-V Hybrid is verified to exist, but no Honda source read in this build lists a serviceable battery-fan filter part, replacement item or service interval for this car (unlike Toyota hybrids, which do carry serviceable fan filters). No filter number is printed until a Honda catalog shows one; the service action Honda does publish is keeping the IPU air intake clear of obstruction. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26694,29245,29436,29795,30220,30441,30835,31921]);
-RPF_REGISTER("g|2118", [
+RPF_REGISTER("g|2116", [
 // Batch1925 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1096,5 +1096,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The evaporator is dash-out work - the leak is proven to the evaporator versus the expansion valve and lines before the dash comes apart. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'A/C Evaporator Core — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31712,31949,32061,32173,32275,32376,32478,32581,32683,32785,32887,32989,33092,33201,33309,34125,34433,34733,34848,34954,35136,35178,35292,35400]);
+], [31712,31949,32061,32173,32275,32376,32478,32581,32683,32785,32887,32989,33092,33201,33309,34125,34433,34733,34848,34954,35136,35178,35292,35400,35508]);

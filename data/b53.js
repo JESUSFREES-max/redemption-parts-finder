@@ -762,7 +762,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: front axle fluid on this car is covered in the front-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29952,30160]);
-RPF_REGISTER("g|2158", [
+RPF_REGISTER("g|2149", [
 {
 partId: 'washer-nozzles', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Washer Nozzles - 2017-2022 Honda CR-V (HELD)',
@@ -1003,9 +1003,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Nozzles are hood/cowl position-specific in this range - the nozzle being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Windshield Washer Nozzles — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31756,32108,32210,32312,32448,32516,32618,32720,32822,32958,33027,33129,33238,33346,33772,34080,34482,34778,34885,34989,35088,35215,35329,35437]);
-RPF_REGISTER("g|2190", [
+], [31756,32108,32210,32312,32448,32516,32618,32720,32822,32958,33027,33129,33238,33346,33772,34080,34482,34778,34885,34989,35088,35215,35329,35437,35545]);
+RPF_REGISTER("g|2171", [
 {
 partId: 'windshield-weatherstrip', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Windshield Seal / Weatherstrip - 2017-2022 Honda CR-V (HELD)',
@@ -1245,5 +1255,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The windshield molding/seal is glass-work - a leak is proven to the seal versus the cowl before the glass is disturbed. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Windshield Seal / Weatherstrip — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31788,32031,32140,32242,32344,32443,32548,32650,32752,32854,32953,33059,33161,33270,33378,34111,34514,34810,34917,35022,35102,35247,35361,35469]);
+], [31788,32031,32140,32242,32344,32443,32548,32650,32752,32854,32953,33059,33161,33270,33378,34111,34514,34810,34917,35022,35102,35247,35361,35469,35577]);

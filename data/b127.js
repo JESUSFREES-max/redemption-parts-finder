@@ -1436,7 +1436,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. transmission fluid is a specification and splits hard by the transmission fitted: the gasoline trucks’ 4-speed automatic and the Duramax trucks’ Allison 1000 follow different fluid specifications - the Allison follows its own TES specification list; the transmission is identified first and the fluid bought to its specification, never the other way round. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26887,27041,27263,27472,27716,27929,28400,29751,30178,30399,31566,34544]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2113", [
 {
 partId: 'coil-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Coil Spring - 2017-2022 Honda CR-V (HELD)',
@@ -1676,9 +1676,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Springs are sold and replaced in axle pairs and differ by trim/drivetrain (FWD vs AWD ride height) - the trim fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Coil Spring — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Coil Spring - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31707,31944,32056,32162,32264,32366,32468,32570,32672,32774,32876,32978,33082,33187,33295,34025,34326,34643,34834,34940,35129,35164,35278,35386]);
-RPF_REGISTER("g|2127", [
+], [31707,31944,32056,32162,32264,32366,32468,32570,32672,32774,32876,32978,33082,33187,33295,34025,34326,34643,34834,34940,35129,35164,35278,35386,35494]);
+RPF_REGISTER("g|2124", [
 // Batch1926 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -1920,9 +1930,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood panels are generation-specific (2019-2025 XA50) and ship unpainted - paint code is taken from the door jamb label before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Hood — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hood - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31723,31960,32068,32176,32278,32380,32482,32584,32686,32788,32890,32992,33095,33204,33312,33877,34448,34744,34851,34957,35036,35181,35295,35403]);
-RPF_REGISTER("g|2167", [
+], [31723,31960,32068,32176,32278,32380,32482,32584,32686,32788,32890,32992,33095,33204,33312,33877,34448,34744,34851,34957,35036,35181,35295,35403,35511]);
+RPF_REGISTER("g|2155", [
 {
 partId: 'door-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Interior Door Panel - 2017-2022 Honda CR-V (HELD)',
@@ -2162,9 +2182,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Panels are door-, trim- and colour-specific - the panel being replaced is matched before ordering; clips are renewed with it. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Interior Door Panel — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Interior Door Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31765,32005,32117,32219,32321,32420,32525,32627,32729,32831,32930,33036,33138,33247,33355,34088,34491,34787,34894,34998,35068,35224,35338,35446]);
-RPF_REGISTER("g|2202", [
+], [31765,32005,32117,32219,32321,32420,32525,32627,32729,32831,32930,33036,33138,33247,33355,34088,34491,34787,34894,34998,35068,35224,35338,35446,35554]);
+RPF_REGISTER("g|2182", [
 {
 partId: 'roadside-kit', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Roadside Emergency Kit - 2017-2022 Honda CR-V (HELD)',
@@ -2374,9 +2404,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Worthwhile-accessory standard only: a real kit with the basics (cables, light, first aid, warning) - filler kits are out. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Roadside Emergency Kit — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31800,32254,32356,32560,32662,32764,32866,32968,33071,33173,33282,33390,34121,34526,34822,34929,35034,35114,35259,35373,35481]);
-RPF_REGISTER("g|2210", [
+], [31800,32254,32356,32560,32662,32764,32866,32968,33071,33173,33282,33390,34121,34526,34822,34929,35034,35114,35259,35373,35481,35589]);
+RPF_REGISTER("g|2190", [
 {
 partId: 'front-bumper-bracket', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Front Bumper Bracket - 2010-2015 Toyota Prius (HELD)',
@@ -2621,5 +2661,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Brackets are side- and position-specific - the bracket being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Front Bumper Bracket — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32015,32046,32074,32182,32284,32386,32488,32590,32692,32794,32896,32999,33101,33210,33318,33740,34056,34454,34750,34857,35042,35187,35301,35409]);
+], [32015,32046,32074,32182,32284,32386,32488,32590,32692,32794,32896,32999,33101,33210,33318,33740,34056,34454,34750,34857,35042,35187,35301,35409,35517]);

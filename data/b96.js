@@ -1223,7 +1223,7 @@ rows: [
 companion: '<b>Held honestly:</b> the front strut mount carries the upper bearing the steering turns on; a mount is condemned on bearing notchiness or grinding felt through the spring on steering, cracked or separated rubber, or clunking over bumps traced to the mount - state front or rear and left or right, and a worn mount found during a strut job is replaced with the strut rather than reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1933-1937). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25986,26616,26817,27061,27283,27492,27704,27917,28145,28352,28557,28749,28951,29363,30106,30326,30547,30731,30931,31493,31812]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'driveshaft', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Driveshaft / Prop Shaft - 2017-2022 Honda CR-V (HELD)',
@@ -1393,9 +1393,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Only AWD cars carry a rear driveshaft - FWD cars have none. On AWD cars the shaft is proven (U-joints/carrier) versus the rear differential before it is condemned. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Driveshaft / Prop Shaft — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31715,32064,32372,32474,32577,32679,32781,32883,32985,34047,34373,34681,34841,35121,35171,35285,35393]);
-RPF_REGISTER("g|2126", [
+], [31715,32064,32372,32474,32577,32679,32781,32883,32985,34047,34373,34681,34841,35121,35171,35285,35393,35501]);
+RPF_REGISTER("g|2123", [
 {
 partId: 'hood-support-strut', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Hood Support Strut - 2017-2022 Honda CR-V (HELD)',
@@ -1555,9 +1565,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Struts are side-specific and sold by lift force - the side being replaced is matched, and worn struts are replaced in pairs. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Hood Support Strut — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hood Support Strut - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31722,32170,32272,32373,32578,32782,32884,32986,33089,33198,34845,34951,35139,35175,35289,35397]);
-RPF_REGISTER("g|2228", [
+], [31722,32170,32272,32373,32578,32782,32884,32986,33089,33198,34845,34951,35139,35175,35289,35397,35505]);
+RPF_REGISTER("g|2208", [
 {
 partId: 'park-assist-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Park Assist Sensor - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',

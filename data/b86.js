@@ -750,7 +750,7 @@ rows: [
 companion: 'HNBR R-134a O-ring kit is universal-fit service material; no Tacoma-specific EPC kit number captured - held. Always replace O-rings when a joint is opened, lubricate with PAG oil. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26509,31030,31302,33719]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -832,7 +832,7 @@ rows: [
 companion: 'All GMT800 HD engines - GAS V8s and the 6.6L Duramax DIESEL - are timing-CHAIN driven; no timing belt exists on this truck. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31086,31208,31405,33395,33396,33842,33959,33980]);
-RPF_REGISTER("g|2204", [
+RPF_REGISTER("g|2184", [
 // Batch1933 entries - 2017-2022 Honda CR-V ONLY. CURRENT CAR continuation build. Grey only unless noted.
 
 {
@@ -924,5 +924,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Active grille shutter fitment and whether the car carries one varies by trim and year in this range - the trim fitted is the referee; a shutter fault is proven to the actuator versus the grille assembly before parts are ordered. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Grille Shutter (Active Air Flap) — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31802,32259,32565,32769,34828,35134,35159,35272,35380]);
+], [31802,32259,32565,32769,34828,35134,35159,35272,35380,35488]);

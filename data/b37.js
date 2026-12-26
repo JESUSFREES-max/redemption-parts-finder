@@ -953,7 +953,7 @@ rows: [
 companion: '<b>Held honestly:</b> coolant flange sealing gaskets / O-rings ARE fitted on every form in this range and are renewed whenever the flange is disturbed; no seal number was verified in this build, so none is printed - a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29878,30912,31260,31691]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
 title: 'Cam Adjuster Magnet Seal - 2015-2020 Ford F-150 (NOT EQUIPPED)',
@@ -995,7 +995,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no cam adjuster / variable-valve-timing magnet on any GMT800 3500HD engine - these are fixed-cam pushrod engines, so there is no cam adjuster seal to buy. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31436,34183,34283,34592]);
-RPF_REGISTER("g|2249", [
+RPF_REGISTER("g|2229", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',

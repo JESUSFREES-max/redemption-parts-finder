@@ -646,7 +646,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> the 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) tank tables print All models (not plug-in hybrid) at 16.4 gal, the GLC 350 e at 12.9 gal, and an AMG table naming only the <b>Mercedes-AMG GLC 53 4MATIC+ at 16.4 gal, reserve 1.8 gal</b> — <b>no GLC 63 S E PERFORMANCE tank figure is printed in the 2026 book</b>, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live 2025 layer reports the 2025 book\'s AMG E PERFORMANCE table at <b>17.2 gal (65.0 liters), reserve 2.6 gal (10.0 liters)</b> — labelled carried; do not plan range or order tank hardware off it without confirming by VIN. Part numbers HELD. Grey rows.'
 }
 ], [22986,23063]);
-RPF_REGISTER("g|2201", [
+RPF_REGISTER("g|2181", [
 {
 partId: 'key-fob-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Key Fob Cover / Case - 2017-2022 Honda CR-V (HELD)',
@@ -856,9 +856,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers differ by fob type (smart key buttons differ gas vs Prime) - the fob fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Key Fob Cover / Case — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31799,32253,32355,32559,32661,32763,32865,32967,33070,33172,33281,33389,34120,34525,34821,34928,35033,35113,35258,35372,35480]);
-RPF_REGISTER("g|2250", [
+], [31799,32253,32355,32559,32661,32763,32865,32967,33070,33172,33281,33389,34120,34525,34821,34928,35033,35113,35258,35372,35480,35588]);
+RPF_REGISTER("g|2230", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2004,
 title: 'Glow Plugs — 2001–2004 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL, LB7)',

@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20611,22510,22550,22590,22633]);
-RPF_REGISTER("g|2153", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'window-switch', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Power Window Switch - 2017-2022 Honda CR-V (HELD)',
@@ -1214,5 +1214,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Switches differ (master driver switch vs single-door switches) - the switch being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Power Window Switch — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Power Window Switch - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31751,32097,32205,32307,32409,32511,32613,32715,32817,32919,33022,33124,33233,33341,33767,34075,34477,34773,34880,34984,35083,35210,35324,35432]);
+], [31751,32097,32205,32307,32409,32511,32613,32715,32817,32919,33022,33124,33233,33341,33767,34075,34477,34773,34880,34984,35083,35210,35324,35432,35540]);

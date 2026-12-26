@@ -510,7 +510,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement\'s Fuel for Diesel Engines section (p.20) requires <b>Ultra Low Sulfur Fuel — less than 15 ppm sulfur</b> — and states <b>do not use a diesel blend containing more than 20 percent biodiesel by volume</b>; TOP TIER Approved Diesel is recommended and no other aftermarket diesel additives are approved. DEF (pp.15-18, 61): use only <b>DEF meeting ISO 22241 or displaying the API Diesel Exhaust Fluid Certification Mark</b>; tank capacity <b>26.5 L / 7.0 gal</b> (p.64) — do not overfill. <b>Never put gasoline in this truck.</b> Fuel tank capacities are in the unscoped fuel-tank entry (36.0 gal most; 29.4 Double Cab Diesel; 28.0 Regular Cab Diesel long box; 3500 chassis cab 23.5 front plus 40.0 rear). Grey rows are placeholders only.'
 }
 ], [19648,19826]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'sunroof-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Sunroof Motor - 2017-2022 Honda CR-V (HELD)',
@@ -730,9 +730,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Only sunroof-equipped cars carry this part - the roof fitted is the referee; a dead roof is proven to the motor versus the switch and tracks first. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Sunroof Motor — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Sunroof Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128,33237,33345,34079,34777,34884,34988,35087,35214,35328,35436]);
-RPF_REGISTER("g|2193", [
+], [31755,32107,32209,32311,32447,32515,32617,32719,32821,32957,33026,33128,33237,33345,34079,34777,34884,34988,35087,35214,35328,35436,35544]);
+RPF_REGISTER("g|2173", [
 // Batch1932 entries - 2017-2022 Honda CR-V ONLY. Taxonomy-expansion build (CURRENT CAR). Grey only unless noted.
 
 {
@@ -974,5 +984,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Mats are generation-cut (2019-2025 XA50) and differ carpet vs all-weather - the set fitted is the referee; driver-mat retention clips are used, never stacked mats. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Floor Mats — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Floor Mats - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164,33273,33381,33886,34517,34813,34920,35025,35105,35250,35364,35472]);
+], [31791,32034,32143,32245,32347,32449,32551,32653,32755,32857,32959,33062,33164,33273,33381,33886,34517,34813,34920,35025,35105,35250,35364,35472,35580]);

@@ -802,7 +802,7 @@ rows: [
 companion: 'Held: no standalone heater hose connector verified in primary Toyota sources in this hunt. Related verified context: HPS kit cross lists heater hoses 87245-04150, 87245-04160, 87245-04110 for 4-cyl Tacoma (retailer cross only). Heater control valve exists (2RZ/3RZ/5VZ 1995-2000, Yota1 genuine listing) but its number was not primary-verified here. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26147,26412,29869,30915,31264,32047,33508]);
-RPF_REGISTER("g|2117", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'park-assist-sensor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Park Assist Sensor - 2017-2022 Honda CR-V (HELD)',
@@ -982,9 +982,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Sensors are position- and colour-specific (front/rear, painted caps) - the position being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Park Assist Sensor — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31711,31948,32060,32166,32268,32369,32471,32574,32676,32778,32880,33191,34838,34944,35133,35168,35282,35390]);
-RPF_REGISTER("g|2219", [
+], [31711,31948,32060,32166,32268,32369,32471,32574,32676,32778,32880,33191,34838,34944,35133,35168,35282,35390,35498]);
+RPF_REGISTER("g|2199", [
 {
 partId: 'hood-support-strut', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Hood Support Strut - 2014-2018 Subaru Forester (NOT EQUIPPED)',
@@ -1046,7 +1056,7 @@ rows: [
 companion: '<b>Verified negative:</b> the GMT800 hood is held by its hinge springs, not gas struts - there is no hood support strut to buy for this truck. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32475,32680,33306,34177,34395,34698]);
-RPF_REGISTER("g|2230", [
+RPF_REGISTER("g|2210", [
 {
 partId: 'driveshaft', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
 title: 'Driveshaft / Prop Shaft - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (NOT EQUIPPED)',
@@ -1088,7 +1098,7 @@ rows: [
 companion: '<b>Verified negative:</b> this is a front-wheel-drive transaxle car - there is no longitudinal driveshaft or prop shaft; drive reaches the front wheels through the half-shafts (see the half-shaft-drive-axle entry). (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this car, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33088,33194,33302,34947]);
-RPF_REGISTER("g|2267", [
+RPF_REGISTER("g|2247", [
 {
 partId: 'strut-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Strut / Shock Mount — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

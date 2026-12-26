@@ -358,7 +358,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm thread length, 17 mm hex — factory 
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26109,27636]);
-RPF_REGISTER("g|2152", [
+RPF_REGISTER("g|2143", [
 {
 partId: 'window-motor', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Window Motor - 2017-2022 Honda CR-V (HELD)',
@@ -588,5 +588,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Motors are door-specific - the door being repaired is matched, and power/ground at the motor is proven before it is condemned. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Window Motor — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Window Motor - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31750,31987,32096,32204,32306,32408,32510,32612,32714,32816,33021,33123,33232,33340,34074,34476,34772,34879,34983,35082,35209,35323,35431]);
+], [31750,31987,32096,32204,32306,32408,32510,32612,32714,32816,33021,33123,33232,33340,34074,34476,34772,34879,34983,35082,35209,35323,35431,35539]);

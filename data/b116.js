@@ -1463,7 +1463,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the dampers on this car are covered in the front-suspension-strut and rear-shock-absorber entries - order from those entries. This general view exists so the dampers are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29671,29896,30097]);
-RPF_REGISTER("g|2101", [
+RPF_REGISTER("g|2100", [
 {
 partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Auxiliary Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1495,7 +1495,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no auxiliary electric water pump on this truck - engine cooling is by the single belt-driven water pump on its own entry. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31250,34298,34607]);
-RPF_REGISTER("g|2185", [
+RPF_REGISTER("g|2166", [
 {
 partId: 'mirror-cap', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Side Mirror Cover / Cap - 2017-2022 Honda CR-V (HELD)',
@@ -1735,5 +1735,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Caps are side- and colour-specific - the side and paint code are confirmed before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Side Mirror Cover / Cap — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31783,32026,32135,32237,32339,32438,32543,32645,32747,32849,32948,33054,33156,33265,33373,34106,34509,34805,34912,35017,35097,35242,35356,35464]);
+], [31783,32026,32135,32237,32339,32438,32543,32645,32747,32849,32948,33054,33156,33265,33373,34106,34509,34805,34912,35017,35097,35242,35356,35464,35572]);

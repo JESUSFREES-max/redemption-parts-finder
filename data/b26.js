@@ -1311,7 +1311,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26612,29148,29675,29900,30101]);
-RPF_REGISTER("g|2145", [
+RPF_REGISTER("g|2137", [
 {
 partId: 'emblems', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Emblems & Nameplates - 2017-2022 Honda CR-V (HELD)',
@@ -1541,9 +1541,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Emblems differ by position and trim (radar-sensing front emblem is a different part) - the emblem being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Emblems & Nameplates — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31743,32089,32197,32299,32401,32503,32605,32707,32809,32911,33014,33116,33225,33333,34068,34469,34765,34872,34976,35057,35202,35316,35424]);
-RPF_REGISTER("g|2217", [
+], [31743,32089,32197,32299,32401,32503,32605,32707,32809,32911,33014,33116,33225,33333,34068,34469,34765,34872,34976,35057,35202,35316,35424,35532]);
+RPF_REGISTER("g|2197", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1666,7 +1676,7 @@ rows: [
 companion: '<b>Verified negative:</b> this RAV4 is an SUV with a one-piece liftgate - there is no sedan trunk lid on this car; see the Liftgate / Hatch entry. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32397,32499,32805,33010,33221,33755,34065,34465,34761,34972,35198,35420]);
-RPF_REGISTER("g|2242", [
+RPF_REGISTER("g|2222", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

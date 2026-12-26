@@ -871,7 +871,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — <b>VW 511 00, 0W-40 (5W-40 also approved), 9.5 L with filter</b> — nearly two litres more than the V6 car takes, and a different specification entirely, so a V6 oil order leaves a V8 short and wrong; the underhood sticker on the individual car is the final word on the standard. The 2026 car keeps the same 4.0L twin-turbo V8 at the Performance tune (verified for 2026 in the engine-specs entry), but the oil standard and capacity are still carried, not 2026-verified. Filter: MANN HU 7049 z (entry in this batch). Grey rows.'
 }
 ], [24130,24140,24170]);
-RPF_REGISTER("g|2147", [
+RPF_REGISTER("g|2139", [
 {
 partId: 'cowl-panel', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Cowl Panel - 2017-2022 Honda CR-V (HELD)',
@@ -1111,9 +1111,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The cowl panel is generation-specific - clips are renewed with it; a water leak is proven to the cowl versus the windshield seal first. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Cowl Panel — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Cowl Panel - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227,33335,34070,34471,34767,34874,34978,35059,35204,35318,35426]);
-RPF_REGISTER("g|2179", [
+], [31745,31982,32091,32199,32301,32403,32505,32607,32709,32811,32913,33016,33118,33227,33335,34070,34471,34767,34874,34978,35059,35204,35318,35426,35534]);
+RPF_REGISTER("g|2161", [
 {
 partId: 'wheel-arch-molding', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Fender / Wheel Arch Molding - 2017-2022 Honda CR-V (HELD)',
@@ -1353,258 +1363,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Arch moldings differ by trim in this range (Adventure/TRD wider) and by corner - the trim and corner fitted are the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Fender / Wheel Arch Molding — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150,33259,33367,34100,34503,34799,34906,35011,35091,35236,35350,35458]);
-RPF_REGISTER("g|2191", [
-{
-partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Hood Seal - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals ARE fitted on every form in this range; no seal number was verified in this build, so none is printed. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 taxonomy-expansion research for batches 1928-1932). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
-title: 'Hood Seal - 2010-2015 Toyota Prius (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the hood seals on this range are the cowl-side and hood-edge rubber seals that keep water and debris out of the engine bay and off the cowl intake; they split by position and no seal number was verified in a primary Toyota catalog in this build. Water at the cowl on this car is checked here first, because the cowl drains and the cabin filter sit directly behind these seals. (1.8L 2ZR-FXE gasoline hybrid, front-wheel drive, ZVW30 - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 research for batches 1951-1954). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
-title: 'Hood Seal - 2016 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals are the rubber strips at the cowl and along the hood edges that keep water and debris out of the engine bay; no seal number was verified in a primary Honda catalog in this build. (2016 Honda CR-V, 4th generation, 2.4L K24W9 Earth Dreams, CVT - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 research for batches 1959-1962). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Hood Seal - 2011 Lexus RX 450h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals are the rubber strips at the cowl and front of the hood that keep water and debris out of the engine bay; a perished cowl-side seal puts water and leaves at the cabin intake - the seal position fitted is matched before ordering. (2011 Lexus RX 450h, 3rd generation AL10, 3.5L 2GR-FXE V6 Atkinson-cycle hybrid, e-CVT, FWD or AWD E-Four - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-23 research for batches 1967-1970). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Hood Seal - 2011-2017 Lexus CT 200h (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split by position (front edge and cowl-side forms); a missing seal shows as water and debris in the engine bay - the seal position fitted is matched before ordering. (2011-2017 Lexus CT 200h, ZWA10, 1.8L 2ZR-FXE Atkinson-cycle hybrid, e-CVT, FWD 5-door hatchback - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1976-1979). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Hood Seal - 2024-2026 Lexus TX 350 (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals are the rubber strips at the cowl and hood edges that keep water and debris out of the engine bay; they split by position along the hood. (2024-2026 Lexus TX 350, GA10, 2.4L T24A-FTS turbo, 8-speed automatic, FWD/AWD 3-row SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Lexus source read in this build (the 2026-12-24 research for batches 1984-1987). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
-title: 'Hood Seal - 2014-2018 Subaru Forester (HELD)',
-oemBrand: 'Subaru (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Subaru (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split front vs rear (cowl) position; a perished seal lets water and fumes past the cowl - it is matched by position to the car. (2014-2018 Subaru Forester, SJ, 2.5L FB25 naturally aspirated, CVT or 6-speed manual, AWD wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Subaru source read in this build (the 2026-12-24 research for batches 1992-1995). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
-title: 'Hood Seal - 2009-2016 Audi A4 (2.0T) (HELD)',
-oemBrand: 'Audi (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Audi (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Audi (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split front vs rear (plenum/cowl) position; a perished seal lets water and fumes past the cowl - it is matched by position to the car. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Audi source read in this build (the 2026-12-24 research for batches 2000-2003). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
-title: 'Hood Seal - 2013-2017 Honda Accord (2.4L) (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split by front vs cowl-side position; the seal fitted is matched by position before ordering. (2013-2017 Honda Accord, 9th generation, 2.4L K24W gasoline, CVT or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-24 research for batch 2010). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Kia', model: 'Sorento', y0: 2016, y1: 2020,
-title: 'Hood Seal - 2016-2020 Kia Sorento (HELD)',
-oemBrand: 'Kia (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Kia (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split by front vs cowl-side position; the seal fitted is matched by position before ordering. (2016-2020 Kia Sorento, UM generation, 2.4L GDI, 2.0L turbo or 3.3L V6 gasoline, automatic, front-wheel drive or all-wheel drive, 5- or 7-seat SUV - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Kia source read in this build (the 2026-12-24 research for batch 2018). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
-title: 'Hood Seal - 2013 Hyundai Elantra (HELD)',
-oemBrand: 'Hyundai (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split by position (front vs cowl-side forms); a deteriorated seal lets water and debris onto the engine - it is matched to the hood form fitted. (2013 Hyundai Elantra, MD generation, 1.8L Nu MPI gasoline, automatic or manual, front-wheel drive, sedan or coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Hyundai source read in this build (the 2026-12-24 research for batches 2024-2027). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Hood Seal - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split by position (cowl-side vs front); a hood-area water or dust complaint is the seals and the cowl drains proven before a seal is blamed. (2000 Ford F-250 Super Duty, first-generation Super Duty, 7.3L Power Stroke V8 turbo diesel, 4R100 automatic or ZF 6-speed manual, 2WD or 4WD, regular cab / SuperCab / Crew Cab, short or long bed - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-24 research for batches 2032-2035). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
-title: 'Hood Seal - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split by position (front vs cowl side); a seal is matched to the position fitted. (1995-1999 Chevrolet Monte Carlo, W-body, 3.1L 3100 V6 (VIN M) gasoline, 4-speed automatic, front-wheel drive, 2-door coupe - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-24 research for batches 2040-2044). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
-title: 'Hood Seal - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split by position (cowl vs perimeter form); the seal is matched to the position before ordering. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2049-2052). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
-title: 'Hood Seal - 1998 Toyota Corolla (1.8L) (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> hood seals split by position (front vs cowl side); a perished seal lets water and noise into the bay/cowl area and is matched by position. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
-title: 'Hood Seal — 1995–2004 Toyota Tacoma (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-sizeNote: 'Universal profile seal by the metre is the value fix for a perished hood seal.',
-companion: 'Rubber seals at hood rear/cowl and front hood-to-radiator-support area; simple profile strips, often sold by length aftermarket. No OEM number verified. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Hood Seal — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hood seals split by position (cowl-side vs front); a perished seal is renewed whole, not patched. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Hood Seal — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2106-2109). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hood seals split by position/form across the run; a seal is matched to the hood and cowl form fitted. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2001, y1: 2006,
-title: 'Hood Seal — 2001–2006 Chevrolet Silverado 3500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2126-2129). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hood seals split by position/form across the run; a seal is matched to the hood and cowl form fitted. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Hood Seal — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2134-2137). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hood seals split by position (front vs cowl-side forms differ); a seal is matched by position fitted. (2014-2024 Infiniti Q50, V37 generation, 3.7L VQ37VHR GAS, 3.5L V6 hybrid GAS, 2.0L turbo GAS or 3.0L VR30DDTT twin-turbo GAS - all gasoline, automatic, RWD or AWD sedan - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hybrid', y0: 2017, y1: 2022,
-title: 'Hood Seal — 2017–2022 Hyundai Ioniq Hybrid',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-25 Ioniq Hybrid research, batches 2142-2145). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hood seals split by position along the cowl/hood edge; a seal is matched by position fitted. (2017-2022 Hyundai Ioniq Hybrid, AE generation, 1.6L G4FD GDI Atkinson-cycle GAS hybrid, 6-speed dual-clutch automatic, FWD 5-door hatchback - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
-title: 'Hood Seal — 2014–2024 Infiniti Q50',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Q50 research, batches 2147-2152). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. hood seals split by position along the cowl/hood edge; a seal is matched by position fitted. (2014-2024 Infiniti Q50, V37 4-door sedan - engines 3.7L VQ37VHR 2014-2015, 3.5L Hybrid 2014-2018, 2.0t 2016-2019, 3.0L VR30DDTT twin-turbo 2016-2024, RWD/AWD - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Hood Seal — 2021–2025 Nissan Rogue',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-25 Rogue research, batches 2156-2159). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood seals split front (cowl/radiator support) versus rear - a seal that has taken a flat set is replaced, not shimmed; engine-bay water at the cowl is proven to this seal versus the cowl panel. (2021-2025 Nissan Rogue, T33 generation, 2021 2.5L PR25DD GAS or 2022-2025 1.5L KR15DDT VC-Turbo GAS, CVT, FWD or AWD crossover SUV - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Hood Seal — 2018–2024 Toyota Camry',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 Camry research, batches 2163-2168). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood seals split by position (cowl-side versus front) - a perished seal shows as engine-bay water and noise; the seal length/form fitted is the referee. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'hood-seal', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
-title: 'Hood Seal — 2019–2025 Toyota RAV4',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Hood Seal - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Hood Seal - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Hood seals are position-specific (front vs cowl side) - the seal being replaced is matched before ordering. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [31789,32032,32141,32243,32345,32444,32549,32651,32753,32855,32954,33060,33162,33271,33379,33807,34112,34515,34811,34918,35023,35103,35248,35362,35470]);
+], [31777,32020,32129,32231,32333,32432,32537,32639,32741,32843,32942,33048,33150,33259,33367,34100,34503,34799,34906,35011,35091,35236,35350,35458,35566]);

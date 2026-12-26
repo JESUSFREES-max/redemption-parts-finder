@@ -1432,7 +1432,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. front differential fluid is a specification for 4WD trucks only (2WD trucks have no front differential): the weight and capacity follow the axle fitted and the owner-manual specification for that axle - the spec is read off the truck, not assumed, and this slot carries no printed fluid number. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26561,26868,27022,27244,27453,27682,27895,28109,28300,28535,28773,28987,29317,29480,29709,30157,30378,30593,30781,30974,31360,31543,31866,34149,34539]);
-RPF_REGISTER("g|2171", [
+RPF_REGISTER("g|2157", [
 {
 partId: 'glove-box', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Glove Box Door / Assembly - 2017-2022 Honda CR-V (HELD)',
@@ -1672,5 +1672,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The glove box door is colour-specific - the colour fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Glove Box Door / Assembly — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31769,32009,32121,32223,32325,32424,32529,32631,32733,32835,32934,33040,33142,33251,33359,34092,34495,34791,34898,35003,35072,35228,35342,35450]);
+], [31769,32009,32121,32223,32325,32424,32529,32631,32733,32835,32934,33040,33142,33251,33359,34092,34495,34791,34898,35003,35072,35228,35342,35450,35558]);

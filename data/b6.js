@@ -1092,7 +1092,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. washer fluid is a specification, not a part number: a winter-rated fluid is the pick in freezing markets; a dead wash is the pump, nozzles and reservoir proven before parts are bought (the washer pump and reservoir carry their own entries). (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26475,26684,26894,27048,27270,27479,27723,27936,28194,28407,28587,29008,29221,29411,29595,30185,30406,30803,31378,31573,34157,34548]);
-RPF_REGISTER("g|2203", [
+RPF_REGISTER("g|2183", [
 {
 partId: 'car-cover', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Car Cover - 2017-2022 Honda CR-V (HELD)',
@@ -1302,5 +1302,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Covers are size/fit specific to this SUV and differ indoor vs outdoor duty - the use fitted is the referee. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Car Cover — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Car Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31801,32255,32357,32561,32663,32765,32867,32969,33072,33174,33283,33391,34122,34527,34823,34930,35035,35115,35260,35374,35482]);
+], [31801,32255,32357,32561,32663,32765,32867,32969,33072,33174,33283,33391,34122,34527,34823,34930,35035,35115,35260,35374,35482,35590]);

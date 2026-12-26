@@ -1075,7 +1075,7 @@ rows: [
 companion: '<b>Held honestly:</b> verified as an existing named component - Honda\'s 2022 CR-V Hybrid emissions-warranty parts list names the Intelligent Power Unit Module Fan and the IPU air ducts - but no Honda part number for the fan was read in a Honda catalog in this build, so no number is printed. The owner\'s manual\'s instruction is to keep the IPU air intake clear: a covered intake overheats the battery and limits output, which is the first check on a Hybrid power-limit complaint before any fan is condemned. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 closing research for batches 1943-1946). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26693,29244,29435,29794,30219,30440,30834,31920]);
-RPF_REGISTER("g|2268", [
+RPF_REGISTER("g|2248", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
@@ -1135,5 +1135,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 8-speed automatic and the Hybrid/Prime eCVT in this range are sealed units with no transmission dipstick - fluid level is set through the overflow/level procedure at the pan, not checked with a stick. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Transmission Dipstick — 2022–2025 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the CVT and the 6-speed manual in this range are sealed units with no transmission dipstick - fluid level is checked at the check bolt, not a dipstick. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34844,34950,35124,35174,35288,35396]);
+], [34844,34950,35124,35174,35288,35396,35504]);

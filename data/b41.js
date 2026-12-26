@@ -1094,7 +1094,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the oxygen / air-fuel sensors on this car are covered in the oxygen-sensor-upstream and oxygen-sensor-downstream entries - order from those entries. This general view exists so the sensors are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29737,29934,30140]);
-RPF_REGISTER("g|2224", [
+RPF_REGISTER("g|2204", [
 {
 partId: 'side-step', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Running Boards / Side Steps - 2013 Hyundai Elantra (NOT EQUIPPED)',
@@ -1164,5 +1164,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Running Boards / Side Steps - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this Camry is a low sedan - Toyota sells no running boards or side steps for it in this range and there is no factory mounting provision; side steps are a truck/SUV part and are not equipped on this vehicle. (2018-2024 Toyota Camry, XV70 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L and 3.5L V6 trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD sedan; AWD sold 2020-2024 on 2.5L trims) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'side-step', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Running Boards / Side Steps — 2022–2025 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Running Boards / Side Steps - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Running Boards / Side Steps - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Running Boards / Side Steps - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Civic is a low sedan/hatchback in this range - no factory side step / running board is fitted. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32944,33152,33369,34908,35013,35093,35352]);
+], [32944,33152,33369,34908,35013,35093,35352,35568]);

@@ -1091,7 +1091,7 @@ rows: [
 companion: 'Held honestly: no number was verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Note the 2004-2006 Parallel Hybrid Truck (RPO HP2) has an SGCM coolant pump circuit - hybrid-only, under GM SGCM naming; non-hybrid trucks have no auxiliary electric water pump. Confirm by VIN / RPO before ordering. Grey rows - live rows owed behind the best-value gate.'
 }
 ], [25969,26123,28079,28506,28709,28908,29117,29331,29492,29646,30064,30284,30515,30697,30895,31113,31451,31677,34011]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1123,7 +1123,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no rear wiper on this vehicle - it is a pickup with a fixed rear window in the cab, so there is no rear blade, arm or motor to buy for this slot. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31266,34172,34420]);
-RPF_REGISTER("g|2174", [
+RPF_REGISTER("g|2159", [
 {
 partId: 'clock-spring', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Clock Spring (SRS) - 2017-2022 Honda CR-V (HELD)',
@@ -1363,9 +1363,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-25 RAV4 research, batches 2169-2174). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. The clock spring is column-specific and SRS - wheel controls/horn faults are proven to the spring versus the switches first; SRS precautions apply. (2019-2025 Toyota RAV4, XA50 generation, 2.5L A25A-FKS GAS 4-cylinder as catalogued - Hybrid 2.5L eCVT and RAV4 Prime plug-in hybrid trims exist in this range and the engine/trim fitted is the referee, 8-speed automatic, FWD/AWD SUV) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Clock Spring (SRS) — 2022–2025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-25 Civic research, batches 2175-2180). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. (2022-2025 Honda Civic, 11th generation FE/FL, 2.0L K20C2 GAS 4-cylinder as catalogued - 1.5L L15 turbo GAS and 2025 2.0L Hybrid trims exist in this range and the engine/body fitted is the referee, CVT or 6-speed manual, FWD sedan or hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31772,32012,32124,32226,32328,32427,32532,32634,32736,32838,32937,33043,33145,33254,33362,34095,34498,34794,34901,35006,35075,35231,35345,35453]);
-RPF_REGISTER("g|2265", [
+], [31772,32012,32124,32226,32328,32427,32532,32634,32736,32838,32937,33043,33145,33254,33362,34095,34498,34794,34901,35006,35075,35231,35345,35453,35561]);
+RPF_REGISTER("g|2245", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Cam Follower — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
