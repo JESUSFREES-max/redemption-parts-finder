@@ -1518,5 +1518,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Sunroof Motor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has a fixed glass roof with no opening sunroof - there is no sunroof motor. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'sunroof-motor', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+title: 'Sunroof Motor \u2014 2021\u20132025 Ford Bronco (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Sunroof Motor - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Motor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Sunroof Motor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Bronco has removable roof panels, not a sunroof - there is no sunroof motor. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34483,37697,39228]);
+], [34483,37697,39228,45162]);

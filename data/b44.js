@@ -1504,5 +1504,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the DN8 Sonata is 4-wheel disc - there is no rear brake shoes. (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+title: 'Rear Brake Shoes \u2014 2021\u20132025 Ford Bronco (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Bronco is 4-wheel disc - there is no rear brake shoes. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36209,38121,39045,39968,40267,40576,40875,41179,41483,41780,42078,42375,42660,42951,43240,43513,43796,44103,44410,44710]);
+], [36209,38121,39045,39968,40267,40576,40875,41179,41483,41780,42078,42375,42660,42951,43240,43513,43796,44103,44410,44710,45010]);

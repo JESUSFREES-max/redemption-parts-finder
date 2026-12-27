@@ -1159,5 +1159,15 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid variant is catalogued for this generation - every generation entry is scoped to the conventional gasoline engines (2.4L / 3.2L / 2.0L Turbo), so there is no hybrid inverter radiator. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-radiator', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+title: 'Hybrid Inverter Radiator \u2014 2021\u20132025 Ford Bronco (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Bronco has no hybrid inverter system and its intercooler is air-to-air - there is no hybrid inverter radiator. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31112,31309,31451,33842,34299,34608,38090,38402,38714,39323,39634,39941,40548,40851,41150,41753,42051]);
+], [31112,31309,31451,33842,34299,34608,38090,38402,38714,39323,39634,39941,40548,40851,41150,41753,42051,44991]);

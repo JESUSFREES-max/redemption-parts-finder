@@ -1070,5 +1070,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> every catalogued DN8 engine is timing-chain driven - there is no timing belt. (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+title: 'Timing Belt Kit \u2014 2021\u20132025 Ford Bronco (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> every catalogued Bronco engine is timing-chain driven - there is no timing belt. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641]);
+], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641,44948]);

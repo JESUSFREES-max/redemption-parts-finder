@@ -1212,8 +1212,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the DN8 Sonata uses electric power steering (MDPS) - there is no hydraulic power steering pump. (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+title: 'Power Steering Pump \u2014 2021\u20132025 Ford Bronco (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Bronco uses electric power-assisted steering - there is no hydraulic power steering pump. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901,41203,41804,42102,42397,42684,42970,43259,43531,43822,44129,44435,44736]);
+], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901,41203,41804,42102,42397,42684,42970,43259,43531,43822,44129,44435,44736,45026]);
 RPF_REGISTER("g|2116", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

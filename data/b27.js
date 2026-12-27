@@ -811,8 +811,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued DN8 engines are coil-on-plug with no distributor - there is no spark plug wire set. (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plug-wires', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+title: 'Spark Plug Wire Set \u2014 2021\u20132025 Ford Bronco (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Bronco engines are coil-on-plug with no distributor - there is no spark plug wire set. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473,38784,39082,39389,39704,40003,40304,40615,40914,41216,41518,41815,43270,43541,43836,44142,44449,44750]);
+], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473,38784,39082,39389,39704,40003,40304,40615,40914,41216,41518,41815,43270,43541,43836,44142,44449,44750,45037]);
 RPF_REGISTER("g|2059", [
 {
 partId: 'ignition-control-module', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1083,8 +1093,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued DN8 engines are coil-on-plug with no distributor - there is no ignition control module. (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Ford', model: 'Bronco', y0: 2021, y1: 2025,
+title: 'Ignition Control Module \u2014 2021\u20132025 Ford Bronco (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Bronco engines are coil-on-plug with no distributor - there is no ignition control module. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475,38786,39084,39391,39706,40005,40306,40617,40916,41218,41520,41817,43272,43543,43838,44144,44451,44752]);
+], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475,38786,39084,39391,39706,40005,40306,40617,40916,41218,41520,41817,43272,43543,43838,44144,44451,44752,45039]);
 RPF_REGISTER("g|2155", [
 {
 partId: 'pcv-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
