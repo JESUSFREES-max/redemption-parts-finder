@@ -712,3 +712,25 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23108,23109,23251]);
+RPF_REGISTER("g|2203", [
+{
+partId: 'egr-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'EGR Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'EGR Valve - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'EGR Valve - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'EGR Valve - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'egr-valve', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'EGR Valve \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'EGR Valve - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'EGR Valve - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'EGR Valve - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no egr valve. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36267,39107]);

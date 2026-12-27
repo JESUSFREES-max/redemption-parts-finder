@@ -404,3 +404,25 @@ rows: [
 companion: 'EPA FuelEconomy.gov 2026 BMW X1 listings (fueleconomy.gov, read first-hand this run): <b>every 2026 X1 runs Premium Gasoline</b> — xDrive28i <b>28 MPG combined (25 city / 34 hwy), 400-mile total range</b>; M35i <b>27 MPG combined (24 city / 32 hwy), 386-mile total range</b>. No tank capacity or octane number is printed in the EPA pages read this run, so neither is headlined here — do not borrow the F48 tank figure or another BMW model\'s octane line. <b>Trap:</b> the X2 and X3 EPA figures are different cars and never transfer. Grey rows.'
 }
 ], [23027,23184]);
+RPF_REGISTER("g|2180", [
+{
+partId: 'oil-drain-plug', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Drain Plug & Washer — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Drain Plug & Washer - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug & Washer - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug & Washer - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-drain-plug', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Oil Drain Plug & Washer \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Drain Plug & Washer - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug & Washer - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Drain Plug & Washer - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has no engine oil - there is no oil drain plug & washer (drive-unit oil is catalogued as reduction-gear fluid). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36175,39010]);

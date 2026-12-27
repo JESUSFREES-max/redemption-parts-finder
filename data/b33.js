@@ -896,7 +896,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo feed sealing washers ARE fitted on the turbocharged KR15DDT (2022-2025) and do not exist on the PR25DD (2021); no washer number was verified in this build, so none is printed - crush washers are one-time-use hardware, renewed every time the joint is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [30510,30891,31107]);
-RPF_REGISTER("g|2145", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'strut-assembly', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Strut Assembly — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -938,3 +938,25 @@ rows: [
 companion: '<b>Verified negative:</b> the JL Wrangler uses solid axles with separate coil springs and shock absorbers - there are no strut assemblies on this vehicle. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34200,34330,34647,37539]);
+RPF_REGISTER("g|2166", [
+{
+partId: 'oil-pan-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oil Pan Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Pan Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pan Gasket - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pan Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Oil Pan Gasket \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oil Pan Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pan Gasket - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oil Pan Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no oil pan gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36154,38989]);

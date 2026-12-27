@@ -907,7 +907,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22670,22783]);
-RPF_REGISTER("g|2135", [
+RPF_REGISTER("g|2134", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rack & Pinion Steering Gear — 1999–2006 Chevrolet Silverado 1500',
@@ -939,3 +939,25 @@ rows: [
 companion: '<b>Verified negative:</b> this range steers by a recirculating-ball steering box with a linkage, not a rack and pinion - there is no steering rack to buy for this truck; box and linkage parts live on their own entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34034,34341,34654]);
+RPF_REGISTER("g|2198", [
+{
+partId: 'catalytic-converter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Catalytic Converter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Catalytic Converter - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Catalytic Converter - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Catalytic Converter - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'catalytic-converter', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Catalytic Converter \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Catalytic Converter - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Catalytic Converter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Catalytic Converter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no catalytic converter. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36260,39100]);

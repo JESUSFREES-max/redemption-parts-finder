@@ -520,7 +520,7 @@ rows: [
 companion: '<b>Verified negative:</b> no hybrid battery pack was offered on the 2016-2022 Pilot - there is no hybrid battery fan. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31118,31396,34245,34432,34732,38254,38566,38874]);
-RPF_REGISTER("g|2111", [
+RPF_REGISTER("g|2110", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',

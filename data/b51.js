@@ -582,7 +582,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the sealant specification only: the oil pan and timing cover on this engine family are sealed with the Toyota-specified formed-in-place gasket sealant - no sealant product number is printed in this build because none was verified in a primary Toyota source read here; the service information for the actual engine is the referee, including bead size and assembly time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29856,30056]);
-RPF_REGISTER("g|2097", [
+RPF_REGISTER("g|2096", [
 {
 partId: 'tailgate', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Tailgate (Truck) - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -813,5 +813,37 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2016-2022 Pilot closes with a liftgate - it has no pickup tailgate. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Tailgate (Truck) \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a sedan - it has no pickup tailgate (its trunk lid is catalogued separately). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912]);
+], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912,39214]);
+RPF_REGISTER("g|2177", [
+{
+partId: 'rear-main-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Rear Main Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Main Seal - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Main Seal - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Main Seal - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-main-seal', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Rear Main Seal \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Rear Main Seal - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Rear Main Seal - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Rear Main Seal - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no rear main seal. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36170,39005]);

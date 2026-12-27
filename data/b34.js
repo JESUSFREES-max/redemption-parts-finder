@@ -1278,7 +1278,29 @@ rows: [
 companion: 'HELD honestly for 2026: no Genesis/Hyundai primary source read this run prints a 2026 2.5T filter number, so none is headlined. This is not a new gap — the live layer\'s Batch 213 research already held the 2.5T filter for 2024, the only earlier 2.5T year, so there is no verified 2.5T number at ANY year in this catalog to carry. <b>Warnings:</b> do NOT order the 2.0T car\'s spin-on can (Hyundai 26300-35505, live 2019-2023) for this engine — the 2.0L is a different, discontinued engine — and do NOT order the 3.3T cartridge (own entry) either; the two 2026 engines do not share a filter. Match the filter removed or confirm by VIN at a Genesis parts counter. Grey rows are placeholders only.'
 }
 ], [23417,23427,23457,23467,23527,24332]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2210", [
+{
+partId: 'drive-belt', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Drive Belt — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Drive Belt - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Drive Belt \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Drive Belt - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no combustion-engine accessory drive on the 2017-2023 Model 3 - there is no drive belt. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36306,39150]);
+RPF_REGISTER("g|2218", [
 {
 partId: 'liftgate', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Liftgate / Hatch — 2019–2024 Ram 1500',

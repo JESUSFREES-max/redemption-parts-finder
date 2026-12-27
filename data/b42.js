@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22876,23196]);
-RPF_REGISTER("g|2086", [
+RPF_REGISTER("g|2085", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',
@@ -938,7 +938,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Tacoma research, batches 2222-2226). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - 2.7L and 3.5L V6 take different parts for many types, Access Cab vs Double Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31942,32670,32772,32874,32976,33080,33185,33293,34019,34317,34627,35876,36497,36989]);
-RPF_REGISTER("g|2138", [
+RPF_REGISTER("g|2137", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Banjo Washer (12 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -998,9 +998,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no turbocharger on the 2016-2022 Pilot - there is no turbo feed line. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no turbo banjo washer (12 mm). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34189,34603,35849,36179,38396,38708]);
-RPF_REGISTER("g|2141", [
+], [34189,34603,35849,36179,38396,38708,39015]);
+RPF_REGISTER("g|2140", [
 {
 partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Breather Tube Flange Gasket — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1030,5 +1040,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Breather Tube Flange Gasket - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Breather Tube Flange Gasket \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Breather Tube Flange Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Breather Tube Flange Gasket - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Breather Tube Flange Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no breather tube flange gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34193,34607,36183]);
+], [34193,34607,36183,39019]);

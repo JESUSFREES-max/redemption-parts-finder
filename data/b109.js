@@ -1039,9 +1039,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 3.5L V6 in the 2016-2022 Pilot is naturally aspirated - no turbocharger was fitted in this range. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Turbocharger \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no turbocharger. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31227,33423,33840,34011,35827,36157,38373,38685]);
-RPF_REGISTER("g|2094", [
+], [31227,33423,33840,34011,35827,36157,38373,38685,38992]);
+RPF_REGISTER("g|2093", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1063,7 +1073,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32365,32569]);
-RPF_REGISTER("g|2101", [
+RPF_REGISTER("g|2100", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',
@@ -1233,5 +1243,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2018-2022 Accord is a sedan with a trunk - it has no liftgate / hatch. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Liftgate / Hatch \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Liftgate / Hatch - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Liftgate / Hatch - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a sedan that closes with a trunk lid - it has no liftgate / hatch. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32706,32910,33013,33115,33332,34068,34468,34764,34871,35056,35315,35638,35746,37028,37136,37682,37980]);
+], [32706,32910,33013,33115,33332,34068,34468,34764,34871,35056,35315,35638,35746,37028,37136,37682,37980,39213]);

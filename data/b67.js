@@ -833,8 +833,18 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Hybrid Battery Pack \u2014 2017\u20132023 Tesla Model 3',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890,37644,37943]);
+], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890,37644,37943,39176]);
 RPF_REGISTER("g|2084", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
@@ -1039,7 +1049,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2262-2266). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 6-speed vs 9-speed automatic, FWD vs AWD, and mid-range changes (parking brake type, cap vs capless filler, transmission dipstick on the 6-speed only) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921,38292,38604,38911]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',
@@ -1062,3 +1072,25 @@ sizeNote: 'Usually cheaper and less labour to buy regulator+motor assembly than 
 companion: 'Power-window trucks only; manual-window trucks have no motor. Motor is often sold with the regulator (driver motor cross: Toyota 85710-35040 family per aftermarket interchange — held, not verified on a primary Toyota page in this pass). 2-pin motor on aftermarket units. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32920,33768]);
+RPF_REGISTER("g|2212", [
+{
+partId: 'drive-belt-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Drive Belt Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Drive Belt Tensioner - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt Tensioner - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt Tensioner - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Drive Belt Tensioner \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Drive Belt Tensioner - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt Tensioner - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Drive Belt Tensioner - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no combustion-engine accessory drive on the 2017-2023 Model 3 - there is no drive belt tensioner. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36309,39153]);

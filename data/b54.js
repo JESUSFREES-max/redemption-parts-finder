@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
 ], [22653,22733,22774]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2004,
 title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.3L V6 GAS)',
@@ -676,3 +676,25 @@ rows: [
 companion: 'ACDelco GF626 listed for VIN G in the 2001-2003 gasoline tables. Scoped 2001-2004 as read. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
 }
 ], [33916,33917,33918,33919,33920]);
+RPF_REGISTER("g|2167", [
+{
+partId: 'head-gasket-set', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Head Gasket Set — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Head Gasket Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Head Gasket Set - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Head Gasket Set - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'head-gasket-set', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Head Gasket Set \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Head Gasket Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Head Gasket Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Head Gasket Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no head gasket set. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36155,38990]);

@@ -815,7 +815,7 @@ rows: [
 companion: '<b>Verified negative:</b> no factory tire repair (sealant) kit was fitted to this truck - it carries a real spare tire and jack instead; an aftermarket plug kit is an accessory choice, not the factory equipment for this vehicle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31405,34254]);
-RPF_REGISTER("g|2088", [
+RPF_REGISTER("g|2087", [
 {
 partId: 'ac-expansion-valve', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'A/C Expansion Valve - 2010-2015 Toyota Prius (HELD)',
@@ -837,7 +837,7 @@ rows: [
 companion: 'No EPC valve number captured in this run - held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31952,33711]);
-RPF_REGISTER("g|2100", [
+RPF_REGISTER("g|2099", [
 {
 partId: 'trunk-lid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Trunk Lid - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -957,9 +957,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Trunk Lid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Trunk Lid \u2014 2017\u20132023 Tesla Model 3',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Trunk Lid - number HELD',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Trunk Lid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Trunk Lid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32603,32705,32909,33114,33331,34870,35055,35314,35530,36057,36368,37979]);
-RPF_REGISTER("g|2131", [
+], [32603,32705,32909,33114,33331,34870,35055,35314,35530,36057,36368,37979,39212]);
+RPF_REGISTER("g|2130", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
 title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 1500 (CF104 / GM 52485513)',

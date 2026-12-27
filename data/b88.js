@@ -1488,7 +1488,7 @@ rows: [
 companion: '<b>Held honestly:</b> an upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - proven by signal/heater testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26446,27528]);
-RPF_REGISTER("g|2148", [
+RPF_REGISTER("g|2147", [
 {
 partId: 'sunroof-motor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
 title: 'Sunroof Motor — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',
@@ -1508,5 +1508,15 @@ rows: [
 { brand: 'Mopar (OEM reference)', part: 'Sunroof Motor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no glass sunroof was offered on the JL Wrangler, so there is no sunroof motor of that type on this vehicle. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'sunroof-motor', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Sunroof Motor \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Sunroof Motor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Sunroof Motor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Sunroof Motor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has a fixed glass roof with no opening sunroof - there is no sunroof motor. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34483,37697]);
+], [34483,37697,39228]);

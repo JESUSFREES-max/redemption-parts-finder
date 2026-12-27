@@ -736,3 +736,25 @@ rows: [
 companion: '<b>Held honestly:</b> the coolant temperature sensor seal is a small single-use O-ring/washer at the sensor\'s threaded or push-in joint; it is replaced whenever the sensor is removed and is never reused to chase a coolant weep. When assembling any electrical connection, add dielectric grease to prevent corrosion. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; FWD and AWD differ - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 continuation research for batches 1938-1942). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29882,30910,31258,31859]);
+RPF_REGISTER("g|2199", [
+{
+partId: 'oxygen-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Oxygen (O2) Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oxygen (O2) Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen (O2) Sensor - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen (O2) Sensor - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oxygen-sensor', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
+title: 'Oxygen (O2) Sensor \u2014 2017\u20132023 Tesla Model 3 (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Oxygen (O2) Sensor - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen (O2) Sensor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Oxygen (O2) Sensor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no oxygen (o2) sensor. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36261,39101]);
