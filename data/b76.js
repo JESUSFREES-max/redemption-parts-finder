@@ -310,7 +310,7 @@ rows: [
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
 ], [13129,14379,14444]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Turbo-to-Catalyst Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -520,5 +520,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Outback 2020-2025 research, batches 2298-2302). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.4L FA24 Turbo (XT / Wilderness, 2020-2025); the 2.5L FB25 is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L FB25 / 2.4L FA24 Turbo XT-Wilderness), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2025,
+title: 'Turbo-to-Catalyst Gasket \u2014 2020\u20132025 Ford Explorer',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28602,29023,30371,30588,30775,30969,31172,31536,31856,34373,34681,36555,36832,37587,37888,38187,39416,40029,40329,40641,40940]);
+], [28602,29023,30371,30588,30775,30969,31172,31536,31856,34373,34681,36555,36832,37587,37888,38187,39416,40029,40329,40641,40940,41544]);

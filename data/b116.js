@@ -1127,7 +1127,7 @@ rows: [
 companion: '<b>Held honestly:</b> the CVT transaxle axle seals are side-specific (left and right differ) and are replaced when a half-shaft is removed or a seal weeps CVT fluid; no seal number was verified in this build, so none is printed - order the seal for the side being serviced, confirmed by VIN. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1864-1866). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26466,29721,31182]);
-RPF_REGISTER("g|2022", [
+RPF_REGISTER("g|2021", [
 {
 partId: 'shock-absorber', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Shock Absorber (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1159,7 +1159,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the dampers on this car are covered in the front-suspension-strut and rear-shock-absorber entries - order from those entries. This general view exists so the dampers are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29673,29898,30099]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2064", [
 {
 partId: 'auxiliary-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Auxiliary Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

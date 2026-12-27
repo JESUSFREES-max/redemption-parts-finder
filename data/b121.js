@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22524,22564,22604]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -819,7 +819,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no EV or hybrid system to cool - its only coolant circuit is the engine circuit, catalogued on the coolant entry. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31116,31253,34235,34400,34703,38216,38529,38839,39446,39759,40057,40669,40967,41269]);
-RPF_REGISTER("g|2146", [
+RPF_REGISTER("g|2145", [
 {
 partId: 'power-steering-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Power Steering Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

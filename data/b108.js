@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26160,26424,29682,29907,31066,31290]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -580,7 +580,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no hybrid powertrain in this generation (gasoline only) - there is no hybrid battery cooling fan. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -760,5 +760,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Forester 2019-2024 research, batches 2303-2307). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and trim take different parts for many types (Wilderness 2022+ splits noted where the catalogued entries carry them), and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2025,
+title: 'Transmission Dipstick \u2014 2020\u20132025 Ford Explorer',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509,38819,39739,40038,40338,40650,40949,41250]);
+], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509,38819,39739,40038,40338,40650,40949,41250,41553]);
