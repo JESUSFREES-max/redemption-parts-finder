@@ -866,7 +866,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
 ], [25215,25241,25254]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1049,7 +1049,7 @@ rows: [
 companion: '<b>Verified negative:</b> no hybrid or electric variant of the Telluride was catalogued for 2020-2025 (the hybrid arrives with the 2027 redesign, a separate entry range) - there is no hybrid battery pack. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002,41303,41905,42204,42777]);
-RPF_REGISTER("g|2059", [
+RPF_REGISTER("g|2058", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbocharger - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1171,7 +1171,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 3.8L V6 is naturally aspirated across 2020-2025 - there is no turbocharger hardware on this car, so there is no turbocharger. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605,41121,42611]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2080", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1193,7 +1193,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32365,32569]);
-RPF_REGISTER("g|2088", [
+RPF_REGISTER("g|2087", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',

@@ -1158,8 +1158,18 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Ignition Control Module - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Telluride 2020-2025 research, batches 2329-2333). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-control-module', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Ignition Control Module \u2014 2022\u20132025 Hyundai Tucson',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Ignition Control Module - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Ignition Control Module - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Ignition Control Module - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Tucson NX4 2022-2025 research, batches 2334-2338). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L gas vs 1.6T Hybrid/PHEV - oil filters, air filters, coolant circuits and ATF specs differ and never cross), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL and hybrid-scoped on this car, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Hyundai Tucson NX4 (2.5L Smartstream GDI gasoline naturally aspirated / 1.6L Turbo Hybrid and Plug-in Hybrid G1.6 T-GDI as catalogued - no diesel catalogued for this generation, automatic only: gas 8-speed ATF SP-IV / hybrid 6-speed ATF SP4M-1, never interchangeable, front-wheel drive or AWD, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes with electric parking brake, DOT-4 LV brake fluid (the prior TL generation DOT 3-or-4 allowance does NOT carry over), front lighting all LED, R-1234yf refrigerant) as catalogued for this range - never import TL 2016-2021 specs) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26663,26837,27106,27387,27604,27823,28002,28165,28370,29381,30751,30947,31138,34217,34665,42116,42410,42697]);
+], [26663,26837,27106,27387,27604,27823,28002,28165,28370,29381,30751,30947,31138,34217,34665,42116,42410,42697,42983]);
 RPF_REGISTER("g|2008", [
 {
 partId: 'spark-plug-wires', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
@@ -1230,9 +1240,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Spark Plug Wire Set - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Telluride 2020-2025 research, batches 2329-2333). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Spark Plug Wire Set \u2014 2022\u20132025 Hyundai Tucson',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Spark Plug Wire Set - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Spark Plug Wire Set - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Spark Plug Wire Set - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Tucson NX4 2022-2025 research, batches 2334-2338). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L gas vs 1.6T Hybrid/PHEV - oil filters, air filters, coolant circuits and ATF specs differ and never cross), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL and hybrid-scoped on this car, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Hyundai Tucson NX4 (2.5L Smartstream GDI gasoline naturally aspirated / 1.6L Turbo Hybrid and Plug-in Hybrid G1.6 T-GDI as catalogued - no diesel catalogued for this generation, automatic only: gas 8-speed ATF SP-IV / hybrid 6-speed ATF SP4M-1, never interchangeable, front-wheel drive or AWD, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes with electric parking brake, DOT-4 LV brake fluid (the prior TL generation DOT 3-or-4 allowance does NOT carry over), front lighting all LED, R-1234yf refrigerant) as catalogued for this range - never import TL 2016-2021 specs) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28163,34215,34352,34663,42114,42408,42695]);
-RPF_REGISTER("g|2131", [
+], [28163,34215,34352,34663,42114,42408,42695,42981]);
+RPF_REGISTER("g|2130", [
 {
 partId: 'hpfp-seal', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Mounting Seal — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1274,7 +1294,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no hpfp mounting seal. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34197,36257,38488,39097]);
-RPF_REGISTER("g|2149", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'engine-valve-springs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Engine Valve Springs — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1296,7 +1316,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no engine valve springs. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36146,38981]);
-RPF_REGISTER("g|2170", [
+RPF_REGISTER("g|2169", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Magnetic Oil Drain Plug — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

@@ -383,7 +383,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27501,37363]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2035", [
 {
 partId: 'engine-air-filter', make: 'Toyota', model: 'RAV4', y0: 2019, y1: 2025,
 title: 'Engine Air Filter - 2019-2025 Toyota RAV4 (HELD)',
@@ -435,7 +435,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2110-2113). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the air filter form splits by engine and year - gasoline trucks and Duramax trucks use different elements and housings, and the Duramax housing form changed inside the generation; the element fitted is matched by shape in hand before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [30173,30395,31560,34161,34544]);
-RPF_REGISTER("g|2159", [
+RPF_REGISTER("g|2158", [
 {
 partId: 'purge-control-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Purge Control Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

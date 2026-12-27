@@ -1498,9 +1498,19 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2022\u20132025 Hyundai Tucson',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Tucson NX4 2022-2025 research, batches 2334-2338). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L gas vs 1.6T Hybrid/PHEV - oil filters, air filters, coolant circuits and ATF specs differ and never cross), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL and hybrid-scoped on this car, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Hyundai Tucson NX4 (2.5L Smartstream GDI gasoline naturally aspirated / 1.6L Turbo Hybrid and Plug-in Hybrid G1.6 T-GDI as catalogued - no diesel catalogued for this generation, automatic only: gas 8-speed ATF SP-IV / hybrid 6-speed ATF SP4M-1, never interchangeable, front-wheel drive or AWD, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes with electric parking brake, DOT-4 LV brake fluid (the prior TL generation DOT 3-or-4 allowance does NOT carry over), front lighting all LED, R-1234yf refrigerant) as catalogued for this range - never import TL 2016-2021 specs) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26008,28501,28903,30277,30691,31445,31671,34294,36469,36756,37497,37798,38084,39317,39935,40233,40542,40845,41450,41747,42045,42343]);
-RPF_REGISTER("g|2080", [
+], [26008,28501,28903,30277,30691,31445,31671,34294,36469,36756,37497,37798,38084,39317,39935,40233,40542,40845,41450,41747,42045,42343,42922]);
+RPF_REGISTER("g|2079", [
 {
 partId: 'brake-drum', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Brake Drum - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1830,9 +1840,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Telluride is 4-wheel disc on the catalogued pad/rotor entries for 2020-2025 - there are no service brake drums. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
+title: 'Brake Drum \u2014 2022\u20132025 Hyundai Tucson (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Tucson NX4 is 4-wheel disc on the catalogued pad/rotor entries - there are no service brake drums. (2022-2025 Hyundai Tucson NX4 (2.5L Smartstream GDI gasoline naturally aspirated / 1.6L Turbo Hybrid and Plug-in Hybrid G1.6 T-GDI as catalogued - no diesel catalogued for this generation, automatic only: gas 8-speed ATF SP-IV / hybrid 6-speed ATF SP4M-1, never interchangeable, front-wheel drive or AWD, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes with electric parking brake, DOT-4 LV brake fluid (the prior TL generation DOT 3-or-4 allowance does NOT carry over), front lighting all LED, R-1234yf refrigerant) as catalogued for this range - never import TL 2016-2021 specs) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32362,32464,32568,34832,34938,35127,35162,35276,35384,35492,35599,35707,36206,36783,37097,37525,37826,38116,38428,38739,39042,39344,39659,39965,40264,40573,40872,41176,41480,41777,42075,42372,42657]);
-RPF_REGISTER("g|2160", [
+], [32362,32464,32568,34832,34938,35127,35162,35276,35384,35492,35599,35707,36206,36783,37097,37525,37826,38116,38428,38739,39042,39344,39659,39965,40264,40573,40872,41176,41480,41777,42075,42372,42657,42948]);
+RPF_REGISTER("g|2159", [
 {
 partId: 'evap-canister', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'EVAP Canister — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1854,7 +1874,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no evap canister. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36161,38996]);
-RPF_REGISTER("g|2203", [
+RPF_REGISTER("g|2202", [
 {
 partId: 'grille', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Grille — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

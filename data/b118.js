@@ -751,7 +751,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints 2026 front blade sizes or numbers, so neither is printed rather than carried from the G30 or a size aggregator — the same hold as the 2025 layer\'s wiper-blades entry, which this scope splits out for the front pair. Match the blades coming off the car (length per side and connector type) or confirm by VIN; the two sides are not assumed to be the same length. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22837,23005,23038,23046]);
-RPF_REGISTER("g|2067", [
+RPF_REGISTER("g|2066", [
 {
 partId: 'liftgate-support-strut', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Liftgate Support Strut - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -803,7 +803,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2025 Altima (L34) is a sedan that closes with a trunk lid - it has no liftgate. (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31382,34180,34405,34708,40676]);
-RPF_REGISTER("g|2069", [
+RPF_REGISTER("g|2068", [
 {
 partId: 'tire-repair-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Tire Repair Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Verified negative:</b> no factory tire repair (sealant) kit was fitted to this truck - it carries a real spare tire and jack instead; an aftermarket plug kit is an accessory choice, not the factory equipment for this vehicle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31405,34254]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'ac-expansion-valve', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'A/C Expansion Valve - 2010-2015 Toyota Prius (HELD)',
@@ -847,7 +847,7 @@ rows: [
 companion: 'No EPC valve number captured in this run - held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31952,33711]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'trunk-lid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Trunk Lid - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -999,7 +999,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32603,32705,32909,33114,33331,34870,35055,35314,35530,36057,36368,37979,39212,40740,42240]);
-RPF_REGISTER("g|2118", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
 title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 1500 (CF104 / GM 52485513)',

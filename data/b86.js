@@ -780,7 +780,7 @@ rows: [
 companion: 'HNBR R-134a O-ring kit is universal-fit service material; no Tacoma-specific EPC kit number captured - held. Always replace O-rings when a joint is opened, lubricate with PAG oil. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26511,31032,31304,33721]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',

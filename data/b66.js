@@ -767,7 +767,7 @@ sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> lev
 companion: '<b>Honest position:</b> the one plug on this gearbox that is fully verified is the nylon level plug — and a magnet does not belong in a nylon plug. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
 }
 ], [26114,27641]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1099,7 +1099,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) uses coil springs / struts all around - there are no leaf springs. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32361,32463,32573,32675,32777,32879,33077,33190,33298,34837,34943,35132,35167,35281,35389,35497,35890,36218,36509,36792,37537,37838,38132,38444,38755,39053,39360,39675,39977,40276,40587,40886,41188]);
-RPF_REGISTER("g|2194", [
+RPF_REGISTER("g|2193", [
 {
 partId: 'flywheel-flexplate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Flywheel / Flexplate — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

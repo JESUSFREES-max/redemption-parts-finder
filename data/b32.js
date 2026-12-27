@@ -1234,7 +1234,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2277-2281). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26087,26800,27085,27307,27516,27744,27955,28125,29350,29663,29888,30089,30309,30714,31476,31695,33945,33966,34199,37403,38120,38432,38743,39348,39663]);
-RPF_REGISTER("g|2158", [
+RPF_REGISTER("g|2157", [
 {
 partId: 'pcv-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'PCV Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

@@ -973,7 +973,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a sway (stabilizer) bar link number for the 2026 car, or separates link part numbers by axle. Verified architecture only: double-joint spring strut front / five-link rear (press release) — links are bought by axle and VIN, and M50 chassis tuning is not assumed to share the 30 link. Grey rows are placeholders only.'
 }
 ], [20613,22512,22552,22592,22635]);
-RPF_REGISTER("g|2168", [
+RPF_REGISTER("g|2167", [
 {
 partId: 'dipstick', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Engine Oil Dipstick — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

@@ -595,7 +595,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2082-2085). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fobs split by 3-button vs 4-button form and by year (1999-2002 vs 2003-2006 systems differ, and 2007 Classic carries the later form); a dead fob is its battery and reprogramming proven before the fob is condemned, and a replacement fob needs programming to the truck. When assembling any electrical connection, add dielectric grease to prevent corrosion. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26497,33703,34125]);
-RPF_REGISTER("g|2145", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'oil-pump', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oil Pump — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
