@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23342,23632,23653]);
-RPF_REGISTER("g|2008", [
+RPF_REGISTER("g|2007", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -891,7 +891,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 Odyssey 2018-2025 research, batches 2314-2318). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (Honda 10-speed vs ZF 9-speed 2018-2019 - ATF-Type 2.0 vs 3.1, never interchangeable), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745,40348,41860]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Distributor Cap & Rotor - 1998 Toyota Corolla 1.8L (HELD)',
@@ -911,9 +911,19 @@ rows: [
 { brand: 'ACDelco (GM OEM)', part: 'Distributor Cap & Rotor - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: only the 4.3L V6 in this range has a distributor cap and rotor - the V8s are distributorless coil-near-plug and take none. On the V6, cap and rotor are renewed together and a crossfire/misfire under load is the cap proven by inspection for carbon tracking first. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Jeep', model: 'Cherokee', y0: 2019, y1: 2023,
+title: 'Distributor Cap & Rotor \u2014 2019\u20132023 Jeep Cherokee',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Distributor Cap & Rotor - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Distributor Cap & Rotor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Distributor Cap & Rotor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28164,34216]);
-RPF_REGISTER("g|2051", [
+], [28164,34216,42115]);
+RPF_REGISTER("g|2050", [
 {
 partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Distributor Cap & Rotor - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1136,7 +1146,7 @@ rows: [
 companion: '<b>Verified negative:</b> the Odyssey uses coil-on-plug ignition (30520-5G0-A01, one coil per cylinder, catalogued) - there is no distributor cap & rotor. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2139", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Transfer Case Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',

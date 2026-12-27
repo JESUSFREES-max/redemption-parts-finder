@@ -1480,9 +1480,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 Odyssey 2018-2025 research, batches 2314-2318). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (Honda 10-speed vs ZF 9-speed 2018-2019 - ATF-Type 2.0 vs 3.1, never interchangeable), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Jeep', model: 'Cherokee', y0: 2019, y1: 2023,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2019\u20132023 Jeep Cherokee',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757,37498,37799,38085,39318,39936,40234,40543,40846,41451,41748]);
-RPF_REGISTER("g|2028", [
+], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757,37498,37799,38085,39318,39936,40234,40543,40846,41451,41748,42046]);
+RPF_REGISTER("g|2027", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1514,7 +1524,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29774,29980,30195]);
-RPF_REGISTER("g|2195", [
+RPF_REGISTER("g|2194", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Exhaust Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

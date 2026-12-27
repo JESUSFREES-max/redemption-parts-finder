@@ -952,7 +952,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; the gasoline engine headlined in this layer is a V6, and a single plug is never the job). This entry is scoped to the 2.9L V6 only, mirroring Batch 1173 and the live layer\'s engine-split plug entries; the live 2026 (972) layer holds the number too, so there is no 972 number to carry. The earlier-year pairing is named here only as do-not-carry context: <b>9A790560150, paired in the live layer with NGK 93560 / SILKGR9A7ES, Porsche schedule 30,000 miles / 4 years, 14 mm bi-hex thin-wall socket required</b>, verified in this catalog for the 971 V6 cars at 2017-2023. It is not asserted for 2025. <b>Fences:</b> the live layer\'s 4.0L V8 plug (NGK 96220, set of 8) belongs to the 971 V8 variants and is not carried here either — the 2025 GTS is a real 2025 car (see engine-specs), but no 2025 V8 plug source was read this run, so no V8 plug entry is built in this batch; and gap figures were not printed in the live layer (single-source), so none is printed here either. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24395,24426]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'inverter-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Water Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1112,5 +1112,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid variant is catalogued for this generation - every generation entry is scoped to the conventional 3.5L gasoline V6, so there is no inverter water pump. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Jeep', model: 'Cherokee', y0: 2019, y1: 2023,
+title: 'Inverter Water Pump \u2014 2019\u20132023 Jeep Cherokee (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid variant is catalogued for this generation - every generation entry is scoped to the conventional gasoline engines (2.4L / 3.2L / 2.0L Turbo), so there is no inverter water pump. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31113,31312,31456,33841,34302,34612,38095,38407,38718,39328,39638,39945,40552,40856,41155,41757]);
+], [31113,31312,31456,33841,34302,34612,38095,38407,38718,39328,39638,39945,40552,40856,41155,41757,42055]);

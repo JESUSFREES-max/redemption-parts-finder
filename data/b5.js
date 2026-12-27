@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22851,22929,22951,23189]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1056,7 +1056,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2277-2281). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26799,27084,27306,27515,27743,27954,28124,29662,29887,30088,30308,30713,31475,31694,33853,33944,33965,37356,38119,38431,38742,39347,39662]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1238,7 +1238,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no electric LSD unit - the AWD rear differential fluid is catalogued on the differential entries. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749,40048,40349,40660,40958,41260]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2057", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1400,7 +1400,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no EV/hybrid reduction gear unit - it is a gasoline CVT car. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448,39761,40059,40671,40969,41271]);
-RPF_REGISTER("g|2150", [
+RPF_REGISTER("g|2149", [
 {
 partId: 'valve-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Valve Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

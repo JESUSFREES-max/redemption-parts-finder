@@ -801,7 +801,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20578,20826]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -974,7 +974,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. HYBRID SCOPING: the 3.3L gasoline and 3.3L HEV powertrains exist in the catalogued material only as Police/fleet units explicitly not built as retail here - no retail hybrid entry is catalogued for this generation, so this type is HELD with that scoping, never closed as a generation negative in this build. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26695,29246,29437,29796,30221,30442,30836,31922,36018,36333,36617,36891,37645,37944,39177,40394,41607]);
-RPF_REGISTER("g|2139", [
+RPF_REGISTER("g|2138", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
@@ -1124,5 +1124,15 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the automatics on the 2011-2021 Grand Cherokee (WK2) are sealed fill-for-life units with no consumer dipstick. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Jeep', model: 'Cherokee', y0: 2019, y1: 2023,
+title: 'Transmission Dipstick \u2014 2019\u20132023 Jeep Cherokee (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the transmission-fluid entry states outright there is no dipstick on the 948TE - level is set at a specified fluid temperature with a special tool and scan tool. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425]);
+], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149]);

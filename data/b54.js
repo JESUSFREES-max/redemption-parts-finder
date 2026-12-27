@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
 ], [22653,22733,22774]);
-RPF_REGISTER("g|2114", [
+RPF_REGISTER("g|2113", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2004,
 title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.3L V6 GAS)',
@@ -676,7 +676,7 @@ rows: [
 companion: 'ACDelco GF626 listed for VIN G in the 2001-2003 gasoline tables. Scoped 2001-2004 as read. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
 }
 ], [33916,33917,33918,33919,33920]);
-RPF_REGISTER("g|2158", [
+RPF_REGISTER("g|2157", [
 {
 partId: 'head-gasket-set', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Head Gasket Set — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
