@@ -1036,8 +1036,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Nissan', model: 'Altima', y0: 2019, y1: 2025,
+title: 'Turbo Oil Return Gasket \u2014 2019\u20132025 Nissan Altima',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-26 Altima 2019-2025 research, batches 2293-2297). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.0L VC-Turbo KR20DDET (2019-2024); the 2.5L PR25DD is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L PR25DD / 2.0L VC-Turbo 2019-2024), drivetrain (FWD vs AWD - AWD is 2.5L only and AWD-only hardware does not exist on FWD cars), year (2025 is 2.5L only, with the 2.5L oil capacity step) and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26010,28503,28905,29849,30279,30512,30693,30893,31109,31447,31673,34296,36471,36758,37499,37800,38086,39319,39937,40235]);
+], [26010,28503,28905,29849,30279,30512,30693,30893,31109,31447,31673,34296,36471,36758,37499,37800,38086,39319,39937,40235,40544]);
 RPF_REGISTER("g|1969", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
@@ -1100,7 +1110,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26168,29690,33859,33947,33968,37425]);
-RPF_REGISTER("g|2109", [
+RPF_REGISTER("g|2108", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Return Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -1192,7 +1202,7 @@ rows: [
 companion: '<b>Verified negative:</b> No turbocharger is fitted, so no turbo oil return gasket exists on this car. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
 ], [33452,34191,34605,35851,36181,38398,38710,39017,39630]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'High-Pressure Fuel Pump — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1234,7 +1244,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no high-pressure fuel pump. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34195,36254,38485,39094]);
-RPF_REGISTER("g|2190", [
+RPF_REGISTER("g|2189", [
 {
 partId: 'injector-seal-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Injector Seal Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

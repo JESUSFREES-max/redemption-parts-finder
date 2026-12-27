@@ -422,8 +422,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Nissan', model: 'Altima', y0: 2019, y1: 2025,
+title: 'Turbocharger \u2014 2019\u20132025 Nissan Altima',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-26 Altima 2019-2025 research, batches 2293-2297). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.0L VC-Turbo KR20DDET (2019-2024); the 2.5L PR25DD is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L PR25DD / 2.0L VC-Turbo 2019-2024), drivetrain (FWD vs AWD - AWD is 2.5L only and AWD-only hardware does not exist on FWD cars), year (2025 is 2.5L only, with the 2.5L oil capacity step) and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475,38061,39294,39912,40210]);
+], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475,38061,39294,39912,40210,40519]);
 RPF_REGISTER("g|1157", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
@@ -885,7 +895,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. POWERTRAIN SCOPING: the hybrid battery pack is REAL on the 2.5L Hybrid and 2.5L Plug-In Hybrid cars (the PHEV pack is the larger one); gasoline-only cars have no hybrid battery - this entry is HELD, not a generation negative, so the hybrid years/trims are not misclosed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890,37644,37943,39176,40393]);
-RPF_REGISTER("g|2079", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -1130,7 +1140,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921,38292,38604,38911,39524,39831,40129,40433]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',
@@ -1153,7 +1163,7 @@ sizeNote: 'Usually cheaper and less labour to buy regulator+motor assembly than 
 companion: 'Power-window trucks only; manual-window trucks have no motor. Motor is often sold with the regulator (driver motor cross: Toyota 85710-35040 family per aftermarket interchange — held, not verified on a primary Toyota page in this pass). 2-pin motor on aftermarket units. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32920,33768]);
-RPF_REGISTER("g|2207", [
+RPF_REGISTER("g|2206", [
 {
 partId: 'drive-belt-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Drive Belt Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
