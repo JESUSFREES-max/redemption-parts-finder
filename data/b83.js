@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; hold by VIN and engine (gas vs Duramax fitments are not assumed to share a fan or clutch). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from both 2026 books, that the truck has a <b>clutched engine cooling fan</b> whose clutch engages under heavy loading, towing or high outside temperatures — carried as corroboration of fan type only, never as a 2025 source or number, and not a basis for an electric-fan conversion. Grey rows are placeholders only.'
 }
 ], [25767,25786]);
-RPF_REGISTER("g|2100", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 1500 (HELD)',
@@ -712,7 +712,7 @@ rows: [
 companion: 'When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [33877,33949,33970]);
-RPF_REGISTER("g|2204", [
+RPF_REGISTER("g|2202", [
 {
 partId: 'water-pump-union', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
 title: 'water-pump-union \u2014 2018\u20132023 Subaru Crosstrek',
@@ -742,5 +742,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Chevrolet', model: 'Malibu', y0: 2016, y1: 2022,
+title: 'water-pump-union \u2014 2016\u20132022 Chevrolet Malibu',
+oemBrand: 'GM (OEM reference)', oemPart: 'water-pump-union - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Malibu 2016-2022 research, batches 2380-2384). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L Turbo / 2.0L Turbo / 1.8L Hybrid 2016-2019), transmission (automatic vs CVT), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger types are REAL on the 1.5L and 2.0L turbo engines, timing-chain types are REAL on every catalogued Malibu engine, and hybrid/inverter types are REAL on the 1.8L Hybrid cars only, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [44943,45211,45537]);
+], [44943,45211,45537,45873]);

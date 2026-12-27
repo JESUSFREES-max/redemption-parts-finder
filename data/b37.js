@@ -911,7 +911,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>G12evo</b> coolant (VW TL 774-L) for every year of this car — Audi TSB 19-19-98 puts model year 2019+ on G12evo and the RS Q8 starts in 2020, so there is no G13 split year here; genuine premix gallon <b>G12E0501GRTU</b> (50/50, ready to use), concentrate G12E100M2. <b>Capacity HELD:</b> no RS Q8 coolant capacity is printed in the live layer, and none is printed here — top up to the reservoir mark. <b>Trap, carried:</b> Zerex G40 is rated TL 774-G (G12++), NOT TL 774-L, so it is not presented as the exact G12evo equivalent. Grey rows.'
 }
 ], [24136,24146,24176]);
-RPF_REGISTER("g|2024", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'coolant-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Flange Seal - 2016-2021 Honda Civic (HELD)',
@@ -991,9 +991,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Chevrolet', model: 'Malibu', y0: 2016, y1: 2022,
+title: 'coolant-flange-seal \u2014 2016\u20132022 Chevrolet Malibu',
+oemBrand: 'GM (OEM reference)', oemPart: 'coolant-flange-seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Malibu 2016-2022 research, batches 2380-2384). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L Turbo / 2.0L Turbo / 1.8L Hybrid 2016-2019), transmission (automatic vs CVT), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger types are REAL on the 1.5L and 2.0L turbo engines, timing-chain types are REAL on every catalogued Malibu engine, and hybrid/inverter types are REAL on the 1.8L Hybrid cars only, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [29880,30914,31262,31693,37212,44941,45209,45535]);
-RPF_REGISTER("g|2066", [
+], [29880,30914,31262,31693,37212,44941,45209,45535,45871]);
+RPF_REGISTER("g|2064", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
 title: 'Cam Adjuster Magnet Seal - 2015-2020 Ford F-150 (NOT EQUIPPED)',
@@ -1055,7 +1065,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no cam adjuster magnet seal. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31438,34185,34285,34594,36171,39006]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2104", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',
@@ -1077,7 +1087,7 @@ rows: [
 companion: 'Current ACDelco service catalog number TP3018 - GM/ACDelco Duramax Maintenance Parts Guide (c)2019, Fuel Filters table: TP3018 for Silverado/Sierra 2500HD/3500HD LB7 2001-2006, LLY 2004-2006, LBZ 2006-2007. Period note: period GM manuals for the same 6.6L engine listed TP1298A / GM 97385488 (read in Kodiak manuals, same engine, different model) - TP3018 is the current catalog number, not a claim about what the period supplement printed; check supersession by VIN before ordering. DIESEL only. Grey rows - live rows owed.'
 }
 ], [33922,33926]);
-RPF_REGISTER("g|2133", [
+RPF_REGISTER("g|2131", [
 {
 partId: 'spark-plugs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Spark Plugs — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1099,7 +1109,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no spark plugs. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36126,39080]);
-RPF_REGISTER("g|2140", [
+RPF_REGISTER("g|2138", [
 {
 partId: 'timing-chain-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Chain Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

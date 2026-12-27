@@ -767,7 +767,7 @@ sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> lev
 companion: '<b>Honest position:</b> the one plug on this gearbox that is fully verified is the nylon level plug — and a magnet does not belong in a nylon plug. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
 }
 ], [26114,27641]);
-RPF_REGISTER("g|2073", [
+RPF_REGISTER("g|2071", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1177,9 +1177,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Mustang uses coil springs front and rear - there are no leaf springs. (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Chevrolet', model: 'Malibu', y0: 2016, y1: 2022,
+title: 'Leaf Spring \u2014 2016\u20132022 Chevrolet Malibu (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Malibu uses coil springs front and rear - there are no leaf springs. (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32361,32463,32573,32675,32777,32879,33077,33190,33298,34837,34943,35132,35167,35281,35389,35497,35890,36218,36509,36792,37537,37838,38132,38444,38755,39053,39360,39675,39977,40276,40587,40886,41188,43249,43521,43807,44114,44420,44721,45016,45299]);
-RPF_REGISTER("g|2187", [
+], [32361,32463,32573,32675,32777,32879,33077,33190,33298,34837,34943,35132,35167,35281,35389,35497,35890,36218,36509,36792,37537,37838,38132,38444,38755,39053,39360,39675,39977,40276,40587,40886,41188,43249,43521,43807,44114,44420,44721,45016,45299,45635]);
+RPF_REGISTER("g|2185", [
 {
 partId: 'flywheel-flexplate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Flywheel / Flexplate — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

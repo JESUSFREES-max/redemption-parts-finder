@@ -948,9 +948,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Engine Oil - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Chevrolet', model: 'Malibu', y0: 2016, y1: 2022,
+title: 'Engine Oil \u2014 2016\u20132022 Chevrolet Malibu',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Oil - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Oil - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Malibu 2016-2022 research, batches 2380-2384). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L Turbo / 2.0L Turbo / 1.8L Hybrid 2016-2019), transmission (automatic vs CVT), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger types are REAL on the 1.5L and 2.0L turbo engines, timing-chain types are REAL on every catalogued Malibu engine, and hybrid/inverter types are REAL on the 1.8L Hybrid cars only, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26677,26885,27039,27261,27470,27715,27928,28398,29594,29750,29965,30176,30397,30797,31563,35976,37351,39444,45385]);
-RPF_REGISTER("g|2021", [
+], [26677,26885,27039,27261,27470,27715,27928,28398,29594,29750,29965,30176,30397,30797,31563,35976,37351,39444,45385,45721]);
+RPF_REGISTER("g|2019", [
 {
 partId: 'drain-plug-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Drain Plug Gasket (general view) - 2016-2021 Honda Civic (HELD)',

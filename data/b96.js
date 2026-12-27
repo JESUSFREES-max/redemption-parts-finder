@@ -1011,7 +1011,7 @@ rows: [
 companion: 'CARRIED honestly for 2026: no 2026 BMW primary source read this run prints a brake-fluid grade or bottle number. CARRIED CONTEXT (labelled): this catalog\'s live 2025 X6 layer records <b>DOT 4 LV (low-viscosity DOT 4, ISO 4925 Class 6), bottle BMW 83132405977</b> (current use-number 83135A82511 per the live X6 M60i entry), identified there from BMW AG\'s own part table as the 1-litre DOT 4 LV bottle for this DSC generation; the 2025 book itself prints no grade and verifies brake fluid only as a Condition Based Service item. <b>Traps:</b> plain non-LV DOT 4 is not the carried spec for this car\'s DSC/ABS hydraulics, and silicone DOT 5 is never acceptable. Only new fluid from a sealed container. Confirm by VIN before buying. Grey rows.'
 }
 ], [23282,23359]);
-RPF_REGISTER("g|2088", [
+RPF_REGISTER("g|2086", [
 {
 partId: 'park-assist-sensor', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Park Assist Sensor - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',
@@ -1073,7 +1073,7 @@ rows: [
 companion: '<b>Verified negative:</b> no factory park-assist sensor system was fitted to this 2001-2006 range - there is no factory sensor to buy for this slot. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32984,33087,33301,34206,34344,34657]);
-RPF_REGISTER("g|2195", [
+RPF_REGISTER("g|2193", [
 {
 partId: 'idler-pulley', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Idler Pulley — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

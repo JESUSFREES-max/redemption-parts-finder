@@ -1139,7 +1139,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26614,29150,29677,29902,30103]);
-RPF_REGISTER("g|2077", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1533,7 +1533,7 @@ rows: [
 companion: '<b>Verified negative:</b> the Bronco is an SUV with a rear swing gate - there is no trunk lid. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135,37681,38291,38603,38910,39523,39830,40128,40432,41039,41340,41644,41942,42530,42813,43102,43386,43649,43964,44269,44576,45146]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

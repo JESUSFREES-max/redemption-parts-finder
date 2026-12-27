@@ -754,7 +754,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26475,37332]);
-RPF_REGISTER("g|2072", [
+RPF_REGISTER("g|2070", [
 {
 partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Glow Plugs - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1245,9 +1245,20 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> all catalogued Mustang engines are gasoline - there is no diesel and no glow plugs. (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2380: Chevrolet Malibu 2016-2022 whole-car build - 2026-12-27
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Malibu', y0: 2016, y1: 2022,
+title: 'Glow Plugs \u2014 2016\u20132022 Chevrolet Malibu (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> all catalogued Malibu engines are gasoline - there is no diesel and no glow plugs. (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593,42881,43449,43717,44027,44332,44639,44946,45214]);
-RPF_REGISTER("g|2087", [
+], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593,42881,43449,43717,44027,44332,44639,44946,45214,45550]);
+RPF_REGISTER("g|2085", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear View Camera - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',
@@ -1299,7 +1310,7 @@ rows: [
 companion: '<b>Verified negative:</b> no factory rear view camera was offered on this 2001-2006 range - any camera on a given truck is an aftermarket accessory form, not a factory part for this slot. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32983,33086,33300,34343,34656]);
-RPF_REGISTER("g|2170", [
+RPF_REGISTER("g|2168", [
 {
 partId: 'fuel-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Filter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

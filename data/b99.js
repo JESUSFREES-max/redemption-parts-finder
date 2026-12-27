@@ -907,7 +907,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22670,22783]);
-RPF_REGISTER("g|2115", [
+RPF_REGISTER("g|2113", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rack & Pinion Steering Gear — 1999–2006 Chevrolet Silverado 1500',
@@ -939,7 +939,7 @@ rows: [
 companion: '<b>Verified negative:</b> this range steers by a recirculating-ball steering box with a linkage, not a rack and pinion - there is no steering rack to buy for this truck; box and linkage parts live on their own entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34034,34341,34654]);
-RPF_REGISTER("g|2180", [
+RPF_REGISTER("g|2178", [
 {
 partId: 'catalytic-converter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Catalytic Converter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
