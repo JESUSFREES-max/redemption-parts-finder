@@ -820,7 +820,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a wheel-speed-sensor number. Sensors split by corner and are HELD by VIN; the Genesis US window sticker read this run verifies only the driver-assist context these sensors feed (Forward Collision-Avoidance Assist, Blind-Spot Collision Avoidance-Assist, Parking Distance Warning). Grey rows are placeholders only.'
 }
 ], [22035,22068,22109,22144,22192,22332,22381]);
-RPF_REGISTER("g|1952", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'transmission-fluid-manual', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Manual Transmission Fluid — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -972,7 +972,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26037,26890,27044,27266,27475,28191,29409,29548,29969,31377,34148,34401,34704,35979,37750]);
-RPF_REGISTER("g|2052", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'power-steering-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Power Steering Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1072,9 +1072,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2019-2025 Altima (L34) steering is electric power steering (the catalogued power-steering-fluid entry is itself NONE: Electric Assist) - there is no power steering pump. (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
+title: 'Power Steering Pump \u2014 2020\u20132025 Subaru Outback (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2025 Outback (BT) steering is electric power steering - there is no hydraulic power steering pump. (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602]);
-RPF_REGISTER("g|2129", [
+], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901]);
+RPF_REGISTER("g|2128", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rear Spoiler — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

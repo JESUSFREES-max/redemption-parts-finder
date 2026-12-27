@@ -432,8 +432,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-26 Altima 2019-2025 research, batches 2293-2297). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.0L VC-Turbo KR20DDET (2019-2024); the 2.5L PR25DD is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L PR25DD / 2.0L VC-Turbo 2019-2024), drivetrain (FWD vs AWD - AWD is 2.5L only and AWD-only hardware does not exist on FWD cars), year (2025 is 2.5L only, with the 2.5L oil capacity step) and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
+title: 'Turbocharger \u2014 2020\u20132025 Subaru Outback',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Outback 2020-2025 research, batches 2298-2302). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.4L FA24 Turbo (XT / Wilderness, 2020-2025); the 2.5L FB25 is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L FB25 / 2.4L FA24 Turbo XT-Wilderness), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475,38061,39294,39912,40210,40519]);
+], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475,38061,39294,39912,40210,40519,40822]);
 RPF_REGISTER("g|1157", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
@@ -628,7 +638,7 @@ rows: [
 companion: '<b>Held honestly:</b> no fuel injector part number naming the 2025 Sierra 3500HD — for either engine — was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis and warns, from the 2026 Duramax supplement, that <b>poor diesel fuel quality, water in fuel and wrong biodiesel damage the diesel injection system</b> — gas direct-injection and Duramax common-rail diesel injectors are entirely different parts; carried as corroboration only, never as a 2025 source. The live 2025 layer\'s fuel entry records the gas side\'s fuel (regular unleaded 87 octane, E85 only where the truck is FlexFuel-equipped) — carried as system context only. Never cross L8T and L5P fuel parts; confirm by engine and VIN, and replace injectors in the quantity the job actually needs. Grey rows are placeholders only.'
 }
 ], [25794,25812]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'radiator-hose-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Radiator Hose Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — no separate hose seal proven)',
@@ -711,7 +721,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26148,26413,29886,30916,31264,32050,33509,37270]);
-RPF_REGISTER("g|1976", [
+RPF_REGISTER("g|1975", [
 {
 partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Transmission Dipstick — 2016 Honda CR-V (2.4L K24W9)',
@@ -743,7 +753,7 @@ rows: [
 companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
 }
 ], [26386,27201,31664]);
-RPF_REGISTER("g|2001", [
+RPF_REGISTER("g|2000", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -895,7 +905,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. POWERTRAIN SCOPING: the hybrid battery pack is REAL on the 2.5L Hybrid and 2.5L Plug-In Hybrid cars (the PHEV pack is the larger one); gasoline-only cars have no hybrid battery - this entry is HELD, not a generation negative, so the hybrid years/trims are not misclosed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890,37644,37943,39176,40393]);
-RPF_REGISTER("g|2078", [
+RPF_REGISTER("g|2077", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -1138,9 +1148,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
+title: 'Liftgate / Hatch \u2014 2020\u20132025 Subaru Outback',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Outback 2020-2025 research, batches 2298-2302). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L FB25 / 2.4L FA24 Turbo XT-Wilderness), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921,38292,38604,38911,39524,39831,40129,40433]);
-RPF_REGISTER("g|2095", [
+], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921,38292,38604,38911,39524,39831,40129,40433,41040]);
+RPF_REGISTER("g|2094", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',

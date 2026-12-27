@@ -1280,7 +1280,7 @@ sizeNote: '2026-12-24: TEQSPORT stainless magnetic plug $14.99 leads GoldPlug AP
 companion: 'Aftermarket-only part type (Toyota offers no OE magnetic plug; the headline number is the factory plug the magnetic unit replaces). Thread discipline per instruction: rows are stocked ONLY in the verified OE thread M12 x 1.25 (from OE plug 90341-12012 - see oil-drain-plug entry). GoldPlug\'s own catalog confirms AP03 (M12x1.25, 15mm hex, SW03 washer included) services Toyota 90341-12012/90341-A0007; TEQSPORT\'s stainless neodymium plug likewise lists 90341-12012/12023/A0007 and M12x1.25 fitment. Held because the part type itself has no primary Toyota number - the thread and crosses are verified, the part is aftermarket.'
 }
 ], [25286,25291,26641,29103,33445,33446]);
-RPF_REGISTER("g|1949", [
+RPF_REGISTER("g|1948", [
 {
 partId: 'turbo-coolant-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1450,9 +1450,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-26 Altima 2019-2025 research, batches 2293-2297). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.0L VC-Turbo KR20DDET (2019-2024); the 2.5L PR25DD is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L PR25DD / 2.0L VC-Turbo 2019-2024), drivetrain (FWD vs AWD - AWD is 2.5L only and AWD-only hardware does not exist on FWD cars), year (2025 is 2.5L only, with the 2.5L oil capacity step) and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2020\u20132025 Subaru Outback',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Outback 2020-2025 research, batches 2298-2302). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.4L FA24 Turbo (XT / Wilderness, 2020-2025); the 2.5L FB25 is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L FB25 / 2.4L FA24 Turbo XT-Wilderness), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757,37498,37799,38085,39318,39936,40234,40543]);
-RPF_REGISTER("g|2031", [
+], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757,37498,37799,38085,39318,39936,40234,40543,40846]);
+RPF_REGISTER("g|2030", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',

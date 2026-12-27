@@ -917,7 +917,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 element number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>971129620</b> (revisions A / B) is the one long panel element verified in this catalog for every 971 engine at 2017-2023, with MAHLE LX 6118 / LX 6232 recorded there as the maker crosses for the same element class. It is not asserted for 2026 — different generation (972). <b>Warning carried from the live layer:</b> the 970 car\'s element (97011022001) is a different, smaller filter and will not fit the 971 airbox; do not assume it fits the 972 either. Porsche\'s schedule in the live layer replaces the element at 80,000 miles / 4 years — carried as schedule context only. Match the element removed or confirm by VIN. Grey rows are placeholders only.'
 }
 ], [23423,23453,23463,23473,23533,23573,23613,23623,24274,24304,24314,24324]);
-RPF_REGISTER("g|1966", [
+RPF_REGISTER("g|1965", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Electric Parking Brake Actuator — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (NOT EQUIPPED)',
@@ -989,7 +989,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2010-2024 4Runner uses a cable-operated drum-in-hat parking brake - there is no electric parking brake actuator. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [26150,31325,33527,33846,34326,34643,38441]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'inverter-radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Inverter Radiator - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1119,5 +1119,15 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2019-2025 Altima (L34) has no hybrid or EV powertrain in this generation (gasoline only) - there is no inverter cooling circuit. (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-radiator', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
+title: 'Hybrid Inverter Radiator \u2014 2020\u20132025 Subaru Outback (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2025 Outback (BT) has no hybrid or EV powertrain in this generation (gasoline only) - there is no inverter cooling circuit. (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31112,31309,31451,33842,34299,34608,38090,38402,38714,39323,39634,39941,40548]);
+], [31112,31309,31451,33842,34299,34608,38090,38402,38714,39323,39634,39941,40548,40851]);

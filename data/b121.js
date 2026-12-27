@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22524,22564,22604]);
-RPF_REGISTER("g|2048", [
+RPF_REGISTER("g|2047", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -797,5 +797,37 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2019-2025 Altima (L34) has no EV or hybrid system to cool - its only coolant circuit is the engine circuit, catalogued on the coolant entry. (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
+title: 'EV System Coolant \u2014 2020\u20132025 Subaru Outback (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2025 Outback (BT) has no EV or hybrid system to cool - its only coolant circuit is the engine circuit, catalogued on the coolant entry. (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31253,34235,34400,34703,38216,38529,38839,39446,39759,40057,40669]);
+], [31116,31253,34235,34400,34703,38216,38529,38839,39446,39759,40057,40669,40967]);
+RPF_REGISTER("g|2147", [
+{
+partId: 'power-steering-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
+title: 'Power Steering Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
+oemBrand: 'Tesla (OEM reference)', oemPart: 'Power Steering Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Tesla (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Tesla (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '—', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2024 Tesla Model Y is a battery-electric vehicle with electric drive units only - it has no internal-combustion engine, fuel system, exhaust system or accessory belt drive, so this part type does not exist on this car. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-fluid', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
+title: 'Power Steering Fluid \u2014 2020\u20132025 Subaru Outback (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Power Steering Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2025 Outback (BT) steering is electric power steering - there is no power steering fluid, reservoir or hydraulic pump (NONE: Electric Assist). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [36129,40972]);
