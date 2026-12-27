@@ -866,7 +866,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
 ], [25215,25241,25254]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1059,7 +1059,7 @@ rows: [
 companion: '<b>Verified negative:</b> no hybrid or electric variant is catalogued for the US KF CX-5 - there is no hybrid battery pack. (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002,41303,41905,42204,42777,43350]);
-RPF_REGISTER("g|2058", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbocharger - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1191,7 +1191,7 @@ rows: [
 companion: '<b>Verified negative:</b> the A25A-FXS is naturally aspirated - there is no turbocharger and no turbocharger. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605,41121,42611,43467]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2078", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1213,7 +1213,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32365,32569]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2085", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',

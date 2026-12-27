@@ -377,7 +377,7 @@ rows: [
 companion: 'HELD honestly for 2026, exactly as the live layer held it for 2025: the 2025 UX 300h Owner Manual pages read print <b>no oil filter part number</b>, and no 2026 Lexus primary source read this run prints one either — HELD by VIN for 2026. The Toyota cartridge/spin-on numbers carried in this catalog for the sibling NX 350h and RX 350h hybrids are <b>not extended to the UX 300h</b> here, however likely they look — the M20A-FXS installation has not been verified against a primary catalog. Confirm by VIN before ordering. Grey rows.'
 }
 ], [21742,23747]);
-RPF_REGISTER("g|2011", [
+RPF_REGISTER("g|2009", [
 {
 partId: 'intercooler-coolant', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Coolant - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -517,9 +517,19 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Intercooler Coolant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Tucson NX4 2022-2025 research, batches 2334-2338). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L gas vs 1.6T Hybrid/PHEV - oil filters, air filters, coolant circuits and ATF specs differ and never cross), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL and hybrid-scoped on this car, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Hyundai Tucson NX4 (2.5L Smartstream GDI gasoline naturally aspirated / 1.6L Turbo Hybrid and Plug-in Hybrid G1.6 T-GDI as catalogued - no diesel catalogued for this generation, automatic only: gas 8-speed ATF SP-IV / hybrid 6-speed ATF SP4M-1, never interchangeable, front-wheel drive or AWD, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes with electric parking brake, DOT-4 LV brake fluid (the prior TL generation DOT 3-or-4 allowance does NOT carry over), front lighting all LED, R-1234yf refrigerant) as catalogued for this range - never import TL 2016-2021 specs) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-coolant', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Intercooler Coolant \u2014 2021\u20132025 Kia Sorento',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Intercooler Coolant - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Intercooler Coolant - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Intercooler Coolant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Sorento MQ4 2021-2025 research, batches 2349-2353). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L / 2.5L Turbo DCT / 1.6L Turbo Hybrid-PHEV), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on this car, never negatives. Timing types stay HELD on this evidence (chain-driven Smartstream, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Kia Sorento MQ4 (2.5L Smartstream GDI GAS / 2.5L Turbo GDI GAS 8-speed wet DCT / 1.6L Turbo Hybrid + Plug-in Hybrid 6-speed automatic as catalogued, front-wheel drive or AWD, MDPS electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28510,28912,30519,30899,36477,36764,37749,38094,41459,41756,42054,42351,42642,42931]);
-RPF_REGISTER("g|2037", [
+], [28510,28912,30519,30899,36477,36764,37749,38094,41459,41756,42054,42351,42642,42931,43769]);
+RPF_REGISTER("g|2035", [
 {
 partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
 title: 'Turbo Coolant Washer - 2019-2024 Chevrolet Silverado 1500 (HELD)',
@@ -551,7 +561,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo coolant sealing washers ARE fitted where the KR15DDT turbo is coolant-cooled (2022-2025) and do not exist on the PR25DD (2021); no washer number was verified in this build, so none is printed - crush washers are one-time-use hardware, renewed every time the joint is opened. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [30511,30892,31108]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'vacuum-pump-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Vacuum Pump Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',

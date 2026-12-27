@@ -801,7 +801,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20578,20826]);
-RPF_REGISTER("g|1997", [
+RPF_REGISTER("g|1995", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1002,9 +1002,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-27 Sienna XL40 2021-2025 research, batches 2344-2348). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drive (FWD vs AWD - the rear electric motor types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid and inverter types are REAL on this car, never negatives. The high-pressure fuel pump types are REAL (A25A-FXS D-4S direct injection), never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Hybrid Battery Cooling Fan \u2014 2021\u20132025 Kia Sorento',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Hybrid Battery Cooling Fan - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Sorento MQ4 2021-2025 research, batches 2349-2353). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L / 2.5L Turbo DCT / 1.6L Turbo Hybrid-PHEV), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on this car, never negatives. Timing types stay HELD on this evidence (chain-driven Smartstream, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Kia Sorento MQ4 (2.5L Smartstream GDI GAS / 2.5L Turbo GDI GAS 8-speed wet DCT / 1.6L Turbo Hybrid + Plug-in Hybrid 6-speed automatic as catalogued, front-wheel drive or AWD, MDPS electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26695,29246,29437,29796,30221,30442,30836,31922,36018,36333,36617,36891,37645,37944,39177,40394,41607,42495,43067,43619]);
-RPF_REGISTER("g|2136", [
+], [26695,29246,29437,29796,30221,30442,30836,31922,36018,36333,36617,36891,37645,37944,39177,40394,41607,42495,43067,43619,43928]);
+RPF_REGISTER("g|2134", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',

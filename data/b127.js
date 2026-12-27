@@ -950,7 +950,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: CARTRIDGE element <b>MANN HU 7049 z</b> (Audi <b>06M115561H</b> family, kit <b>06M198405F</b>), verified FOR THE RS Q8 BY NAME there — MAHLE application data for the <b>OX 1184D</b> names the Q8 (4MN) RS Mild Hybrid quattro, 3996, and gives OE refs 06M115561E / 06M115561H with the HU 7049 z as its cross. <b>Conflicts already disclosed in the live entries and kept:</b> MAHLE North America\'s OX1348 listing and the FRAM cross conflict with the TecDoc-verified OX 1184D, so neither is printed. <b>Traps:</b> 079-prefix numbers are the old 4.2 V8, 06E is the supercharged V6, and 06L115562B / HU 6013 z is the 2.0T cartridge. Confirm by VIN before ordering. Grey rows.'
 }
 ], [24143,24173]);
-RPF_REGISTER("g|1970", [
+RPF_REGISTER("g|1968", [
 {
 partId: 'wiper-blades', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Wiper Blades — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1142,7 +1142,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mazda source read in this build (2026-12-27 CX-5 KF 2017-2025 research, batches 2339-2343). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L naturally aspirated vs 2.5L Turbo - oil filters, air filters, plugs and coolant circuits differ and never cross; the cylinder-deactivation plug split is real), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo types are REAL on the 2.5T, never negatives. Glow plugs stay HELD: a 2019-only US diesel sat outside the catalogued entries. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26251,26491,26916,27133,27360,27570,28216,28458,29233,29425,30428,31595,34172,34420,36005,37455,38554,39473,43341]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2001", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',

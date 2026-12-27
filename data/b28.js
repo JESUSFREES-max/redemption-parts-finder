@@ -1280,7 +1280,7 @@ sizeNote: '2026-12-24: TEQSPORT stainless magnetic plug $14.99 leads GoldPlug AP
 companion: 'Aftermarket-only part type (Toyota offers no OE magnetic plug; the headline number is the factory plug the magnetic unit replaces). Thread discipline per instruction: rows are stocked ONLY in the verified OE thread M12 x 1.25 (from OE plug 90341-12012 - see oil-drain-plug entry). GoldPlug\'s own catalog confirms AP03 (M12x1.25, 15mm hex, SW03 washer included) services Toyota 90341-12012/90341-A0007; TEQSPORT\'s stainless neodymium plug likewise lists 90341-12012/12023/A0007 and M12x1.25 fitment. Held because the part type itself has no primary Toyota number - the thread and crosses are verified, the part is aftermarket.'
 }
 ], [25286,25291,26641,29103,33445,33446]);
-RPF_REGISTER("g|1947", [
+RPF_REGISTER("g|1946", [
 {
 partId: 'turbo-coolant-washer', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Coolant Banjo Washer (14 mm) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1520,9 +1520,19 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Mazda source read in this build (2026-12-27 CX-5 KF 2017-2025 research, batches 2339-2343). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L naturally aspirated vs 2.5L Turbo - oil filters, air filters, plugs and coolant circuits differ and never cross; the cylinder-deactivation plug split is real), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo types are REAL on the 2.5T, never negatives. Glow plugs stay HELD: a 2019-only US diesel sat outside the catalogued entries. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2021\u20132025 Kia Sorento',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Sorento MQ4 2021-2025 research, batches 2349-2353). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L / 2.5L Turbo DCT / 1.6L Turbo Hybrid-PHEV), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on this car, never negatives. Timing types stay HELD on this evidence (chain-driven Smartstream, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Kia Sorento MQ4 (2.5L Smartstream GDI GAS / 2.5L Turbo GDI GAS 8-speed wet DCT / 1.6L Turbo Hybrid + Plug-in Hybrid 6-speed automatic as catalogued, front-wheel drive or AWD, MDPS electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757,37498,37799,38085,39318,39936,40234,40543,40846,41451,41748,42046,42344,42923,43209]);
-RPF_REGISTER("g|2025", [
+], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757,37498,37799,38085,39318,39936,40234,40543,40846,41451,41748,42046,42344,42923,43209,43760]);
+RPF_REGISTER("g|2023", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1554,7 +1564,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29774,29980,30195]);
-RPF_REGISTER("g|2192", [
+RPF_REGISTER("g|2190", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Exhaust Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
