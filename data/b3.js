@@ -571,7 +571,7 @@ rows: [
 companion: '<b>Verified negative:</b> the JL Wrangler uses solid axles with separate coil springs and shock absorbers - there is no front suspension strut on this vehicle. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [25987,34203,34337,34652,37549]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'shift-cable', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Shift Cable / Linkage - 2021-2025 Nissan Rogue (HELD)',
@@ -593,7 +593,7 @@ rows: [
 companion: '<b>Held honestly:</b> shift actuation in this range is by cable or electronic rotary shifter by year and trim (later forms are shift-by-wire with no service cable run to the transmission); no cable number was verified in this build, so none is printed - whether a cable exists at all follows the shifter form fitted to the actual vehicle, which is the referee. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1904-1907). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31146,31554]);
-RPF_REGISTER("g|2191", [
+RPF_REGISTER("g|2189", [
 {
 partId: 'belt-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Belt Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

@@ -803,7 +803,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20578,20826]);
-RPF_REGISTER("g|1991", [
+RPF_REGISTER("g|1989", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1056,7 +1056,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Malibu 2016-2022 research, batches 2380-2384). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L Turbo / 2.0L Turbo / 1.8L Hybrid 2016-2019), transmission (automatic vs CVT), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger types are REAL on the 1.5L and 2.0L turbo engines, timing-chain types are REAL on every catalogued Malibu engine, and hybrid/inverter types are REAL on the 1.8L Hybrid cars only, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26695,29246,29437,29796,30221,30442,30836,31922,36018,36333,36617,36891,37645,37944,39177,40394,41607,42495,43067,43619,43928,44232,44540,44842,45768]);
-RPF_REGISTER("g|2128", [
+RPF_REGISTER("g|2126", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
@@ -1256,5 +1256,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Malibu automatic and CVT transmissions are sealed units with no service dipstick - there is no transmission dipstick. (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Transmission Dipstick \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued HR-V CVT is a sealed unit with a check plug and no service dipstick - there is no transmission dipstick. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066,45364,45700]);
+], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066,45364,45700,46026]);

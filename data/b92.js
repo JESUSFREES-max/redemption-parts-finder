@@ -899,7 +899,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19707,19749,19917]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2052", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -941,7 +941,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2025 Altima (L34) is a sedan with no rear-window wiper - there are no rear wiper blade. (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31268,34174,34422,40694]);
-RPF_REGISTER("g|2121", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Cam Follower — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

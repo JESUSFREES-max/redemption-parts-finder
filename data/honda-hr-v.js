@@ -1314,5 +1314,3240 @@ rows: [
 { brand: 'Honda', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Held honestly:</b> the 2026 book\'s malfunction-indicator coverage addresses the emissions control system (a blinking indicator means misfire is detected), but it prints no oxygen sensor number and no upstream/downstream split — HELD by VIN and position. Diagnose with scan data before replacing a sensor. Grey rows are placeholders only.'
+},
+// Batch 2385: Honda HR-V 2016-2022 whole-car build - 2026-12-27
+{
+partId: 'glow-plugs', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Glow Plugs \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued HR-V engine is gasoline - there is no diesel and no glow plugs. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Pump \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-belt-kit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Timing Belt Kit \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued HR-V engine is timing-chain driven - there is no timing belt. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Timing Chain \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Timing Chain Kit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Timing Chain Tensioner \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Engine Mount \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Valve Cover Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Valve Cover Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Valve Cover Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Engine Valve Springs \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Valve Springs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Valve Springs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Camshaft Position Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Crankshaft Position Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Coolant Temperature Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Knock Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Knock Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Knock Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Mass Air Flow Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Mass Air Flow Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Mass Air Flow Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Timing Cover Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Cover Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Cover Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Gallery Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Pan Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Pan Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Pan Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Head Gasket Set \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Head Gasket Set - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Head Gasket Set - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Intake Manifold Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Intake Manifold Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Intake Manifold Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Turbocharger \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no turbocharged engine was offered on this US HR-V generation - there is no turbocharger. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Diverter Valve (Turbo Bypass) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'PCV Valve \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'PCV Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'PCV Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Purge Control Valve \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Purge Control Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Purge Control Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'EVAP Canister \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'EVAP Canister - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'EVAP Canister - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Canister Close Valve \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Canister Close Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Canister Close Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'PCV Hose \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'PCV Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'PCV Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Crankshaft Position Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Camshaft Position Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Throttle Body Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Throttle Body Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Throttle Body Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Filter Bracket Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Filter Bracket Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Filter Bracket Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Cooler Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Crankshaft Front Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Crankshaft Front Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Crankshaft Front Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Main Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Main Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Main Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Cam Adjuster Magnet Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Vacuum Pump Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Vacuum Pump Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Vacuum Pump Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Dipstick Tube O-Ring \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Dipstick Tube O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Dipstick Tube O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Engine Oil Dipstick \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Drain Plug & Washer \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Drain Plug & Washer - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Drain Plug & Washer - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Magnetic Oil Drain Plug \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Drain Plug Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Pan Sealant \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Pan Sealant - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Pan Sealant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Turbo Oil Feed O-Ring \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Turbo Oil Return Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Turbo Outlet Pipe O-Ring \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Breather Tube Flange Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Breather Tube Flange Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Breather Tube Flange Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Radiator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hybrid Inverter Radiator \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US HR-V generation - there is no hybrid inverter radiator. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Water Pump \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Auxiliary Water Pump \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Intercooler Water Pump \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no turbocharged engine on this US generation - there is no intercooler water pump. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Intercooler Coolant \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no turbocharged engine on this US generation - there is no intercooler coolant. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Inverter Water Pump \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US HR-V generation - there is no inverter water pump. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Thermostat \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Thermostat - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Thermostat - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Upper Radiator Hose \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Radiator Hoses \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Radiator Hoses - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Radiator Hoses - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Lower Radiator Hose \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Cooling Fan \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Cooling Fan - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Cooling Fan - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Grille Shutter (Active Air Flap) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Inverter Coolant Hoses \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US HR-V generation - there is no inverter coolant hoses. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Radiator Core Support \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Radiator Core Support - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Radiator Core Support - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Radiator Cap \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Radiator Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Radiator Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Coolant Reservoir \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Coolant Flange \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Coolant Flange - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Coolant Flange - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2386: Honda HR-V 2016-2022 whole-car build - 2026-12-27
+{
+partId: 'coolant-temp-sensor-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Coolant Temp Sensor Seal & Clip \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Thermostat O-Ring \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Water Pump Union O-Ring \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Water Pump Mounting Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Brake Drum \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the HR-V is 4-wheel disc - there is no brake drum. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'parking-brake-cable', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Parking Brake Cable \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Steel Brake Line / Line Kit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Brake Pads \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Brake Pads \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Brake Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Brake Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Brake Shoes \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the HR-V is 4-wheel disc - there is no rear brake shoes. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Brake Rotors \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Brake Rotors \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Brake Caliper \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Brake Caliper - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Brake Caliper - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Brake Hose \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Brake Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Brake Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Brake Master Cylinder \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Brake Booster \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Brake Booster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Brake Booster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'ABS Wheel Speed Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Electric Parking Brake Actuator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Intermediate Steering Shaft \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Coil Spring \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Leaf Spring \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the HR-V uses coil springs - there are no leaf springs. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Shock Absorber \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Shock Absorber - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Shock Absorber - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Strut Assembly \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Strut Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Strut Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Control Arm \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Control Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Control Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Ball Joint \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Ball Joint - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Ball Joint - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Tie Rod End \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Tie Rod End - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Tie Rod End - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Inner Tie Rod \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Sway Bar Link \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Sway Bar Link - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Sway Bar Link - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Sway Bar Bushing \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Wheel Bearing & Hub Assembly \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Strut / Shock Mount \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Control Arm \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Control Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Control Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Suspension Strut \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Shock Absorber \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Shock Mount \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Power Steering Pump \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the HR-V uses electric power-assisted steering - there is no hydraulic power steering pump. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rack & Pinion Steering Gear \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Horn \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Horn - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Horn - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear View Camera \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear View Camera - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear View Camera - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Park Assist Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Alternator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Alternator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Alternator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Starter Motor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Starter Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Starter Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Battery Cables \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Battery Cables - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Battery Cables - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Ignition Switch \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Ignition Switch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Ignition Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Door Lock Actuator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuses & Relays \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuses & Relays - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuses & Relays - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Electrical Connector / Housing \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Ground Strap \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Ground Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Ground Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Ignition Coils \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Ignition Coils - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Ignition Coils - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Spark Plug Wire Set \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued HR-V engine is coil-on-plug with no distributor - there is no spark plug wire set. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Distributor Cap & Rotor \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued HR-V engine is coil-on-plug with no distributor - there is no distributor cap & rotor. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Ignition Control Module \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued HR-V engine is coil-on-plug with no distributor - there is no ignition control module. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel (Spec) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel (Spec) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel (Spec) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Pump \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Filter \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Injector \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Injector - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Injector - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Pressure Regulator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Pressure Regulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Pressure Regulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Throttle Body \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Throttle Body - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Throttle Body - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Mass Air Flow (MAF) Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Level Sending Unit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Level Sending Unit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Level Sending Unit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Tank \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Tank - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Tank - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'High-Pressure Fuel Pump \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'HPFP Cam Follower \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Injector Seal Kit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Injector Seal Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Injector Seal Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'HPFP Mounting Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'HPFP Mounting Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'HPFP Mounting Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2387: Honda HR-V 2016-2022 whole-car build - 2026-12-27
+{
+partId: 'fuel-pump-flange-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Pump Flange Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Pump Flange Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Pump Flange Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Exhaust Hanger / Insulator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Catalytic Converter \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Catalytic Converter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Catalytic Converter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oxygen (O2) Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oxygen Sensor — Upstream (Air/Fuel) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oxygen Sensor — Downstream \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oxygen Sensor — Downstream - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oxygen Sensor — Downstream - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oxygen Sensor — Downstream - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Muffler \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Muffler - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Muffler - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Exhaust Manifold \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Exhaust Manifold - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Exhaust Manifold - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Exhaust Pipe / Resonator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Exhaust Pipe / Resonator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Exhaust Pipe / Resonator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'EGR Valve \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'EGR Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'EGR Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Exhaust Manifold Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Exhaust Manifold Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Exhaust Manifold Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Turbo-to-Catalyst Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Flywheel / Flexplate \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Driveshaft / Prop Shaft \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'CV Axle \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'CV Axle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'CV Axle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Half Shaft / Drive Axle \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Clutch Kit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Clutch Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Clutch Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Clutch Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-filter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Transmission Filter \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Magnetic Transmission Drain Plug \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Magnetic Differential Drain Plug \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Transmission Dipstick \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued HR-V CVT is a sealed unit with a check plug and no service dipstick - there is no transmission dipstick. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'torque-converter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Torque Converter \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Torque Converter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Torque Converter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Complete Transmission \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Complete Transmission - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Complete Transmission - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Universal Joint (U-Joint) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Universal Joint (U-Joint) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Universal Joint (U-Joint) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Differential Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Differential Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Differential Fluid — LSD \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Differential Fluid — LSD - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Axle Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Axle Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Differential Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Transfer Case Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'e-LSD Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'e-LSD Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'e-LSD Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'e-LSD Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Transmission Mount \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Shift Cable \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Shift Cable - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Shift Cable - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Transmission Axle Seal (Front Diff) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Transmission Output Shaft Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Transmission Front Pump Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hood Support Strut \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Oil Drain Plug Gasket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Cabin Air Filter \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-oil', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Engine Oil \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Oil - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Oil - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Oil - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Engine Specifications \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Engine Specifications - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Engine Specifications - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'EV System Coolant \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US HR-V generation - there is no ev system coolant. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Manual Transmission Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Reduction Gear Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Reduction Gear Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Reduction Gear Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Reduction Gear Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Clutch Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Clutch Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Clutch Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'chassis-lubrication', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Chassis Lubrication (Spec) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Power Steering Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-fluid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Windshield Washer Fluid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Windshield Washer Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Windshield Washer Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Windshield Washer Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Washer Reservoir \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Washer Reservoir - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Washer Reservoir - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Filler Cap \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Filler Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Filler Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Liftgate Support Strut \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Serpentine Belt \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Drive Belt \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Drive Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Drive Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Water Pump Drive Belt \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Belt Tensioner \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Belt Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Belt Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Drive Belt Tensioner \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Idler Pulley \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Idler Pulley - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Idler Pulley - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Heater Hose \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Heater Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Heater Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Vacuum Hose \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Vacuum Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Vacuum Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Interior Light Bulbs \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Headlight Bulb \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Headlight Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Headlight Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Headlight Assembly \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Headlight Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Headlight Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Tail Light Assembly \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2388: Honda HR-V 2016-2022 whole-car build - 2026-12-27
+{
+partId: 'turn-signal-bulb', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Turn Signal Bulb \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Brake Light Bulb \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fog Light \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fog Light - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fog Light - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'License Plate Bulb \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'License Plate Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'License Plate Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exterior-light-bulbs', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Exterior Light Bulbs \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Wiper Arm \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Wiper Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Wiper Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Wiper Blades \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Wiper Blades \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Wiper Blades - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Wiper Blade \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Wiper Motor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Wiper Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Wiper Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Wiper Linkage \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Wiper Linkage - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Wiper Linkage - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Windshield Washer Pump \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Windshield \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Windshield - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Windshield - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Side Mirror \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Side Mirror - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Side Mirror - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-battery-12v', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: '12V Car Battery \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: '12V Car Battery - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: '12V Car Battery - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: '12V Car Battery - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Key Fob Battery \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Key Fob Battery - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Key Fob Battery - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Key Fob / Smart Key \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the ICCU is a Hyundai/Kia EV unit - the HR-V has no iccu (integrated charging control unit). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Battery Terminal Ends \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hybrid Battery Pack \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US HR-V generation - there is no hybrid battery pack. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hybrid Battery Cooling Fan \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US HR-V generation - there is no hybrid battery cooling fan. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hybrid Battery Fan Filter \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US HR-V generation - there is no hybrid battery fan filter. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-charger', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Battery Charger / Maintainer \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'A/C Evaporator Core \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'A/C Expansion Valve / Orifice Tube \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'A/C Compressor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C Compressor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C Compressor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'A/C Condenser \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C Condenser - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C Condenser - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'A/C Desiccant / Receiver-Drier \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Blower Motor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Blower Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Blower Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Heater Core \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Heater Core - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Heater Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Blend Door Actuator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-refrigerant', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'A/C Refrigerant \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C Refrigerant - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C Refrigerant - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C Refrigerant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'A/C Compressor Oil \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'A/C O-Ring (by Size) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Wheel Center Cap \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Tire \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Tire - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Tire - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Wheel / Rim \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Wheel / Rim - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Wheel / Rim - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lug-nuts', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Lug Nuts \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Lug Nuts - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Lug Nuts - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Lug Nuts - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'TPMS Sensor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Spare Tire & Jack Kit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Spare Tire & Jack Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Spare Tire & Jack Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Spare Tire \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Spare Tire - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Spare Tire - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Tire Repair Kit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Tire Mobility Kit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hood \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hood Hinges \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hood Hinges - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hood Hinges - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hood Latch \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Bumper Cover \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Bumper Cover \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Bumper Reinforcement \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Bumper Bracket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Bumper Reinforcement \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Fender \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Fender - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Fender - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Quarter Panel \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Front Door Shell \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Front Door Shell - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Front Door Shell - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Door Shell \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Door Shell - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Door Shell - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Exterior Door Handle \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Door Latch \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Door Hinge \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Door Check Strap \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Grille \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Grille - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Grille - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Trunk Lid \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Trunk Lid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Trunk Lid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Trunk Lid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Liftgate / Hatch \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Tailgate (Truck) \u2014 2016\u20132022 Honda HR-V (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the HR-V is a liftgate hatch crossover - there is no tailgate. (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rocker-panel', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rocker Panel \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2389: Honda HR-V 2016-2022 whole-car build - 2026-12-27
+{
+partId: 'emblems', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Emblems & Nameplates \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fuel Filler Door \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Cowl Panel \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Cowl Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Cowl Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Window Glass (Backlite) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Door Window Glass \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Door Window Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Door Window Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Quarter Window Glass \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Window Regulator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Window Regulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Window Regulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Window Motor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Power Window Switch \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Side Mirror Glass \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Interior Rearview Mirror \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Sunroof Glass Panel \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Sunroof Motor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Sunroof Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Sunroof Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Windshield Washer Nozzles \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Seat Belt Assembly \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Seat Belt Buckle \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Seat Track / Adjuster \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Power Seat Motor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Headrest \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Headrest - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Headrest - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Dashboard / Instrument Panel \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Instrument Cluster \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Center Console \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Center Console - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Center Console - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Interior Door Panel \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Carpet / Floor Liner \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Headliner \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Headliner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Headliner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Sun Visor \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Glove Box Door / Assembly \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Steering Wheel \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Steering Wheel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Steering Wheel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Airbag Module \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Clock Spring (SRS) \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Shift Knob \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Shift Knob - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Shift Knob - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Pedal Pads \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Body Side Molding \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Body Side Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Body Side Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Window Surround / Belt Molding \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Fender / Wheel Arch Molding \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Mud Guards / Splash Guards \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Running Boards / Side Steps \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Roof Rails & Cross Bars \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'License Plate Bracket \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'License Plate Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'License Plate Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Antenna Mast \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Side Mirror Cover / Cap \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Rear Spoiler \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Spoiler - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Spoiler - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Door Weatherstrip Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Window Run Channel Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Windshield Seal / Weatherstrip \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Hood Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Sunroof Seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Floor Mats \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Seat Covers \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Seat Covers - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Seat Covers - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Windshield Sunshade \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Phone Mount \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Portable Jump Starter \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Portable Tire Inflator \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Cargo Organizer / Net \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Steering Wheel Cover \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Key Fob Cover / Case \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Roadside Emergency Kit \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'Car Cover \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'coolant-flange-seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'coolant-flange-seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'coolant-pipe \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'coolant-pipe - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'coolant-pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'coolant-pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'water-pump-union \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'water-pump-union - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'radiator-hose-seal \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'radiator-hose-seal - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Honda', model: 'HR-V', y0: 2016, y1: 2022,
+title: 'heater-hose-connector \u2014 2016\u20132022 Honda HR-V',
+oemBrand: 'Honda (OEM reference)', oemPart: 'heater-hose-connector - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'heater-hose-connector - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'heater-hose-connector - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 HR-V 2016-2022 research, batches 2385-2389). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD), transmission (CVT vs 6-speed manual 2016-2018 FWD), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain types are REAL on the catalogued HR-V engine, clutch and manual-transmission types are REAL on the 2016-2018 FWD manual cars only, and sunroof types are REAL on the trims equipped with a moonroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda HR-V first generation (subcompact crossover as catalogued for this range; 1.8L I4 GAS only in the US market, timing-chain driven, CVT automatic (6-speed manual on FWD 2016-2018 only), front-wheel drive or all-wheel drive, electric power-assisted steering, 4-wheel disc brakes, liftgate hatch body; no diesel, no turbo and no hybrid on this US generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [219,220,221,222,2387,2388,2389,2390,2391,2392,2393,2394,4680,4681,4682,4683,4684,4685,4686,4687,4688,4689,7719,7720,7721,7722,7723,7724,7725,7726,7727,7728,7729,7730,9786,9787,9788,9789,9790,9791,9792,9793,9794,9795,9796,9797,9798,9799,9800,9801,9802,9803,9804,9805,9806,14339,14340,14341,14342,14343,14344,14345,14346,14347,14348,14349,14350,14351,14352,14353,14354,14355,14356,14357,14358,14359,14360,14361,14362,14363,14364,14365,14366,14367,14368,14369,14370,14371,14372,18939,18940,18941,18942,18943,18944,18945,18946,18947,18948,18949,18950,18951,18952,18953,18954,18955,18956,18957,18958,18959,18960,18961,18962,18963,18964,18965,18966,18967,18968,18969,18970,18971,18972,18973,18974,18975,18976,18977,18978]);
+], [219,220,221,222,2387,2388,2389,2390,2391,2392,2393,2394,4680,4681,4682,4683,4684,4685,4686,4687,4688,4689,7719,7720,7721,7722,7723,7724,7725,7726,7727,7728,7729,7730,9786,9787,9788,9789,9790,9791,9792,9793,9794,9795,9796,9797,9798,9799,9800,9801,9802,9803,9804,9805,9806,14339,14340,14341,14342,14343,14344,14345,14346,14347,14348,14349,14350,14351,14352,14353,14354,14355,14356,14357,14358,14359,14360,14361,14362,14363,14364,14365,14366,14367,14368,14369,14370,14371,14372,18939,18940,18941,18942,18943,18944,18945,18946,18947,18948,18949,18950,18951,18952,18953,18954,18955,18956,18957,18958,18959,18960,18961,18962,18963,18964,18965,18966,18967,18968,18969,18970,18971,18972,18973,18974,18975,18976,18977,18978,45876,45877,45878,45879,45880,45881,45882,45883,45884,45885,45886,45887,45888,45889,45890,45891,45892,45893,45894,45895,45896,45897,45898,45899,45900,45901,45902,45903,45904,45905,45906,45907,45908,45909,45910,45911,45912,45913,45914,45915,45916,45917,45918,45919,45920,45921,45922,45923,45924,45925,45926,45927,45928,45929,45930,45931,45932,45933,45934,45935,45936,45937,45938,45939,45940,45941,45942,45943,45944,45945,45946,45947,45948,45949,45950,45951,45952,45953,45954,45955,45956,45957,45958,45959,45960,45961,45962,45963,45964,45965,45966,45967,45968,45969,45970,45971,45972,45973,45974,45975,45976,45977,45978,45979,45980,45981,45982,45983,45984,45985,45986,45987,45988,45989,45990,45991,45992,45993,45994,45995,45996,45997,45998,45999,46000,46001,46002,46003,46004,46005,46006,46007,46008,46009,46010,46011,46012,46013,46014,46015,46016,46017,46018,46019,46020,46021,46022,46023,46024,46025,46026,46027,46028,46029,46030,46031,46032,46033,46034,46035,46036,46037,46038,46039,46040,46041,46042,46043,46044,46045,46046,46047,46048,46049,46050,46051,46052,46053,46054,46055,46056,46057,46058,46059,46060,46061,46062,46063,46064,46065,46066,46067,46068,46069,46070,46071,46072,46073,46074,46075,46076,46077,46078,46079,46080,46081,46082,46083,46084,46085,46086,46087,46088,46089,46090,46091,46092,46093,46094,46095,46096,46097,46098,46099,46100,46101,46102,46103,46104,46105,46106,46107,46108,46109,46110,46111,46112,46113,46114,46115,46116,46117,46118,46119,46120,46121,46122,46123,46124,46125,46126,46127,46128,46129,46130,46131,46132,46133,46134,46135,46136,46137,46138,46139,46140,46141,46142,46143,46144,46145,46146,46147,46148,46149,46150,46151,46152,46153,46154,46155,46156,46157,46158,46159,46160,46161,46162,46163,46164,46165,46166,46167,46168,46169,46170,46171,46172,46173,46174,46175,46176,46177,46178,46179,46180,46181,46182,46183,46184,46185,46186,46187,46188,46189,46190,46191,46192,46193,46194,46195,46196,46197,46198]);

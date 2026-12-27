@@ -231,7 +231,7 @@ sizeNote: '<b>Thread:</b> M18 x 1.5 — the eCVT drain and filler plugs are the 
 companion: 'The hybrid transaxle drain plug — same hardware as the Prius eCVT. Gold Plug AP-05 is the verified magnetic replacement. Tracked buy rows are owed. Fresh gasket at every fluid change.'
 }
 ], [25289,29106]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2097", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Engine Oil — 1999–2006 Chevrolet Silverado 2500HD (VERIFIED SPEC)',
@@ -253,7 +253,7 @@ rows: [
 companion: 'VERIFIED SPEC for GAS engines from GM owner manuals: SAE 5W-30 preferred, 6.0 qt with filter for the 6.0L V8 GAS. The 6.6L Duramax DIESEL takes its oil specification from the Duramax Diesel Supplement for the year - do not use the gas spec on a diesel. Fuel type is in the selection labels for this truck: choose GAS or DIESEL engine before ordering any part. Spec entry.'
 }
 ], [33890,33894]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'sunroof-seal', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
 title: 'Sunroof Seal — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',

@@ -702,7 +702,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26445,27527,31150,33869,33956,33977]);
-RPF_REGISTER("g|2087", [
+RPF_REGISTER("g|2085", [
 {
 partId: 'tailgate', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Tailgate (Truck) - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -834,7 +834,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Bronco U725 2021-2025 research, batches 2369-2373). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L / 2.7L / 3.0L Raptor), transmission (7-speed manual on the 2.3L vs 10-speed automatic), body (2-door vs 4-door), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and timing-chain types are REAL on every catalogued Bronco engine, and clutch / manual-transmission types are REAL on the 2.3L manual, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [33014,33883,34469,35639,35747,36370,37029,37137,37297,37434,37683,42242,45148]);
-RPF_REGISTER("g|2173", [
+RPF_REGISTER("g|2171", [
 {
 partId: 'fuel-level-sending-unit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Level Sending Unit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
