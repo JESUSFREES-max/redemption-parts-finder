@@ -294,7 +294,7 @@ rows: [
 companion: 'Spec entry — the Bronco manual\'s materials table names <b>Motorcraft Premium Windshield Wash Concentrate with Bitterant, ZC-32-B2 (U.S.), spec WSS-M14P19-A</b> (Canada: CXC-37-F/M), quantity <b>fill as required</b>; the table serves every engine and this entry scopes the record to the 2.3L trucks. Any ready-to-use washer fluid meeting the same spec is the practical fill, and a winter-rated fluid is the right fill where temperatures freeze; this entry exists so the spec is on record. No verified specific listing yet — grey rows.'
 }
 ], [7633,8169]);
-RPF_REGISTER("g|1373", [
+RPF_REGISTER("g|1374", [
 {
 partId: 'rear-brake-rotors', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Nissan Versa (1.6L, Rear DRUM — No Rear Rotors)',
@@ -316,7 +316,7 @@ rows: [
 companion: 'No rear rotor is fitted — the rear brakes are drums (see the rear-brake-pads and rear-brake-shoes entries). No drum diameter or drum part number is printed in the owner\'s manual, so none is claimed here; drums are measured and confirmed by VIN at service time. Grey rows.'
 }
 ], [14511,16628]);
-RPF_REGISTER("g|1397", [
+RPF_REGISTER("g|1398", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Lexus UX 300h — Number HELD For 2025',
@@ -348,7 +348,7 @@ rows: [
 companion: 'The 2025 Sienna Owner Manual prints <b>no oil filter part number</b> in the pages read — the lubrication table (p.689) is a capacity table (4.5 qt with filter / 4.2 qt without), and the DIY section covers checking and adding oil, not the filter number. Filter number is therefore HELD from this source; the live 2021-2026 oil-filter entry carries its number from catalog sources, which this batch neither repeats nor extends. Change the filter with the oil and dispose of used oil and filters only in a safe and acceptable manner (book warning, DIY section). Grey rows.'
 }
 ], [14757,14929,14966]);
-RPF_REGISTER("g|1471", [
+RPF_REGISTER("g|1472", [
 {
 partId: 'ac-refrigerant', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 BMW X7 — HELD / NEEDS CONFIRMATION (Read the Underhood Label)',
@@ -380,7 +380,7 @@ rows: [
 companion: '<b>Held honestly — NEEDS CONFIRMATION:</b> the 2025 Owner\'s Manual read first-hand this run prints no refrigerant type and no charge amount in the sections read, and no BMW primary source read this run states one for the 2025 G70 — so neither is published here rather than asserted from the model line\'s general practice. The underhood refrigerant label on YOUR car states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
 }
 ], [15507,15728,16606]);
-RPF_REGISTER("g|1486", [
+RPF_REGISTER("g|1487", [
 {
 partId: 'differential-fluid', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Differential Fluid — 2025 Land Rover Defender (Specification HELD, Order by VIN)',
@@ -401,7 +401,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> no Land Rover primary source read this run prints the Velar front or rear differential fluid specification or capacity, so none is headlined. Front and rear units on AWD Land Rovers do not automatically share a fluid — do not fill either axle on a generic gear-oil assumption. Confirm both specifications by VIN at a Land Rover retailer. Grey rows are placeholders only.'
 }
 ], [15692,16506]);
-RPF_REGISTER("g|1501", [
+RPF_REGISTER("g|1502", [
 {
 partId: 'ac-refrigerant', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Mercedes-Benz E-Class (Type And Charge On The Hood Label — HELD)',
@@ -433,7 +433,7 @@ rows: [
 companion: '<b>HELD honestly — NEEDS CONFIRMATION:</b> no BMW primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted — the same hold as the 2025 layer. The <b>underhood refrigerant label on YOUR car</b> states both the type and the charge and governs over any general guide: match it exactly, and never charge one refrigerant type into a system built for another. A/C service is certified-technician work. Grey rows are placeholders only.'
 }
 ], [15883,23000,23040]);
-RPF_REGISTER("g|1661", [
+RPF_REGISTER("g|1662", [
 {
 partId: 'power-steering-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Ford F-250 Super Duty (Motorcraft High Temperature PSF XL-22 Now Primary for 2026; MERCON LV Compatible, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -465,7 +465,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026, with a change</b>: the genuine 2026 owner\'s manual\'s Steering section now recommends <b>Motorcraft High Temperature Power Steering Fluid XL-22, WSS-M2C184-A1</b> to fill or top off the hydraulic system, fill as required, and states <b>MERCON LV ATF is also compatible</b> with it. The 2024 book headlined MERCON LV itself — at 2026 scope HT PSF leads and LV is the compatible alternative, the reverse of the older layer\'s order. Steering is hydraulic power-assisted with a recirculating-ball gear per Ford Media\'s 2026 sheet — there IS a reservoir and fluid on this truck. Pump, gear and hose numbers HELD. Grey rows.'
 }
 ], [19701,19743,19911]);
-RPF_REGISTER("g|1930", [
+RPF_REGISTER("g|1931", [
 {
 partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Rear Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -487,7 +487,7 @@ rows: [
 companion: '<b>Held honestly:</b> no rear shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that rear shocks differ SRW vs DRW and by rear axle and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, wheel configuration and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25807,25824]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'leaf-spring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Leaf Spring - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -617,9 +617,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Leaf Spring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Leaf Spring \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Leaf Spring - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Leaf Spring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Leaf Spring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32981,34028,34329,34646,35604,35712,36994,37102,37253,37386,41492,41789,42087]);
-RPF_REGISTER("g|2118", [
+], [32981,34028,34329,34646,35604,35712,36994,37102,37253,37386,41492,41789,42087,42384]);
+RPF_REGISTER("g|2117", [
 {
 partId: 'headlight-bulb', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Headlight Bulb — 1999–2006 Chevrolet Silverado 1500 (9006 low / 9005 high)',

@@ -654,7 +654,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> water pump <b>19200-RDV-J01</b> (comes with its gasket), carried from this catalog\'s live 2018-2025 Odyssey entry (verified there from the Honda Dream Shop-derived 2019 Odyssey parts list and the genuine-parts timing kit listing with explicit Odyssey 2018-2023 fitment; the same pump is headlined for the SOHC Pilot / Ridgeline) and labelled carried for 2026, confirm by VIN. The pump is <b>timing-belt driven</b> and sits behind the belt — the 2026 manual\'s Maintenance Minder sub item 4 pairs the belt with \'inspect water pump\' (verified for 2026 this run), and the standard job replaces it with the belt, tensioner and idler rather than paying the labor twice. Coolant is Honda Type 2 (see that entry; 2026 change capacity 1.70 US gal including the reserve tank). No verified specific listing yet — grey rows.'
 }
 ], [6208,6612,15168,15200,18479]);
-RPF_REGISTER("g|1148", [
+RPF_REGISTER("g|1149", [
 {
 partId: 'differential-fluid', make: 'Chevrolet', model: 'Blazer', y0: 2025, y1: 2025,
 title: 'Rear Axle Fluid — 2025 Chevrolet Blazer AWD (See Dealer; 150,000 Normal / 75,000 Severe)',
@@ -696,7 +696,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) Recommended Fluids table (p.324) lists the rear axle (all-wheel drive) only as <b>see your dealer</b> — no grade or capacity is printed, so none is printed here. Verified schedule context (p.320): change rear axle fluid if equipped with AWD every <b>150,000 mi normal service / 75,000 mi severe service</b>, with the power-wash warning for the axle output seals quoted on the transfer case entry. FWD cars have no rear axle to service. Grey rows are placeholders only.'
 }
 ], [12392,12423,12666,22825]);
-RPF_REGISTER("g|1212", [
+RPF_REGISTER("g|1213", [
 {
 partId: 'oil-drain-plug-gasket', make: 'Nissan', model: 'Frontier', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Oil Drain Plug Washer \u2014 2025 Frontier (New Washer Every Change)',
@@ -748,7 +748,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no R53 owner-book page read this run states the drain-plug washer or its torque, so neither a washer number nor a torque is printed — unlike the Murano, whose 2026 book prints both (Batch 985); that car\'s washer practice is <b>not borrowed</b> across models. Treat the washer as a replace-at-service audit item and confirm its number by VIN. Grey rows are placeholders only.'
 }
 ], [13096,13262,14790,21850,21963]);
-RPF_REGISTER("g|1581", [
+RPF_REGISTER("g|1582", [
 {
 partId: 'rear-brake-rotors', make: 'Chevrolet', model: 'Colorado', engine: '2.7L Turbo', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 Chevrolet Colorado (13.3 in / 337 mm, Verified for 2026 in Chevrolet Pressroom — Rotor Number HELD)',
@@ -770,7 +770,7 @@ rows: [
 companion: 'Spec entry — <b>dimensions read for 2026, number held</b>: 2026 Canyon specification data read first-hand this run prints <b>rear brake rotor diameter 13.3 in</b> on the same 4-wheel disc / DuraLife system verified in GM order data. The rear rotor part number was not verified in a GMC catalog line this run, so it stays HELD — measure the disc coming off and confirm by VIN. The rear calipers work with the <b>electric parking brake</b> (the 2026 manual\'s Electric Parking Brake section) — use the service procedure, never force a piston back. Axle pairs. Grey rows.'
 }
 ], [19034,20293]);
-RPF_REGISTER("g|1588", [
+RPF_REGISTER("g|1589", [
 {
 partId: 'tire', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Tires by Size — 2026 GMC Yukon (275/60R20, 275/50R22, 285/40R24 — Verified for 2026 in GMC Pressroom Specifications)',
@@ -792,7 +792,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>275/60R20, 275/50R22 and 285/40R24</b> for the combined Yukon/Yukon XL line. <b>XL note:</b> the sheet does not split tire sizes by wheelbase, but the XL\'s longer wheelbase DOES change the turning circle (13.2 m on 20/22-in, 13.6 m on 24-in, against 12.0/12.4 m short) — a wheelbase effect, disclosed rather than hidden. The Tire and Loading Information placard on YOUR driver\'s door jamb governs size and cold pressure. Grey rows are placeholders only.'
 }
 ], [19118,21261]);
-RPF_REGISTER("g|1792", [
+RPF_REGISTER("g|1793", [
 {
 partId: 'coolant-reservoir', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Genesis GV70 (Number HELD)',
@@ -814,7 +814,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a reservoir part number for the 2026 N car. Reservoir numbers HELD by VIN; cap pressure and tank shape are read from the part on the car, never from the standard car book. Grey rows are placeholders only.'
 }
 ], [22398,22482]);
-RPF_REGISTER("g|1884", [
+RPF_REGISTER("g|1885", [
 {
 partId: 'key-fob-battery', make: 'Mercedes-Benz', model: 'EQS SUV', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Mercedes-Benz EQS SUV (CR2032 3 V — CARRIED From The Live 2023–2025 Layer)',
@@ -836,7 +836,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this cell is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s \'Replacing the key battery\' section states its Requirements plainly: \' <b>You require a CR 2032 3 V cell battery</b>\' — remove the emergency key, use it to open the cover, tap the old cell out, and fit the new cell with the <b>positive pole facing upwards</b>, handled with a lint-free cloth. Mercedes-Benz recommends replacement at a qualified specialist workshop, and the manual\'s danger warning is not decoration: a swallowed button cell can cause severe internal burns within two hours — keep cells away from children and get medical help immediately if one is swallowed. <b>Asymmetry trap, stated plainly:</b> this SUV\'s book names CR2032, so this entry carries it; the EQE SEDAN\'s book retrieved in its own layer never names a cell, so the sedan\'s key entry stays HELD — do not harmonise the two entries in either direction, and do not treat a family claim (\'all EQ keys take CR2032\') as a source for either car. Grey rows.'
 }
 ], [24112,24152]);
-RPF_REGISTER("g|1907", [
+RPF_REGISTER("g|1908", [
 {
 partId: 'washer-fluid', make: 'BMW', model: 'X7', y0: 2024, y1: 2024,
 title: 'Windshield Washer Fluid — 2024 BMW X7 (BMW Windshield Washer Concentrate Or Equivalent, One Tank — Minimum Fill 0.4 US gal / 2 Liters, Book pp.376-377 — Verified For 2024)',
@@ -858,7 +858,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25087,25116]);
-RPF_REGISTER("g|1984", [
+RPF_REGISTER("g|1983", [
 {
 partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
@@ -1009,9 +1009,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. HYBRID SCOPING: the 3.3L gasoline and 3.3L HEV powertrains exist in the catalogued material only as Police/fleet units explicitly not built as retail here - no retail hybrid entry is catalogued for this generation, so this type is HELD with that scoping, never closed as a generation negative in this build. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Hybrid Inverter Radiator \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26523,29118,29646,30284,31677,34016,35855,36185,36474,36761,37503,37804,39021,40239,41456]);
-RPF_REGISTER("g|1996", [
+], [26523,29118,29646,30284,31677,34016,35855,36185,36474,36761,37503,37804,39021,40239,41456,42348]);
+RPF_REGISTER("g|1995", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1214,7 +1224,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Grand Cherokee WK2 2011-2021 research, batches 2272-2276). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (3.6L / 5.7L / 6.4L / 6.2L supercharged / 3.0L EcoDiesel), year (2011-2013 vs 2014-2015 facelift vs 2016-2021), drivetrain and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26690,26924,27141,27368,27578,27796,28022,28225,28433,29241,29556,30216,30437,31603,33702,34241,34555,36013,37384,39481]);
-RPF_REGISTER("g|2173", [
+RPF_REGISTER("g|2172", [
 {
 partId: 'rear-brake-shoes', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Rear Brake Shoes — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1324,5 +1334,15 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> rear service brakes are discs working with the electric parking brake - there are no rear brake shoes. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Rear Brake Shoes \u2014 2021\u20132023 Hyundai Santa Fe (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> rear service brakes are discs working with the electric parking brake (rear-brake-pads entry) - there are no rear brake shoes. (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36209,38121,39045,39968,40267,40576,40875,41179,41483,41780,42078]);
+], [36209,38121,39045,39968,40267,40576,40875,41179,41483,41780,42078,42375]);

@@ -465,7 +465,7 @@ rows: [
 companion: 'Pp.168-169: <b>the vehicle has electric power steering; it does not have power steering fluid; regular maintenance is not required</b>. Variable effort by speed; assist loss means increased effort, and holding full lock with force for an extended period may reduce assist. Do not buy steering fluid or a hydraulic pump. Rack/column numbers HELD by VIN. Grey rows are placeholders only.'
 }
 ], [10476,11172,11218]);
-RPF_REGISTER("g|1183", [
+RPF_REGISTER("g|1184", [
 {
 partId: 'transmission-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Chevrolet Malibu CVT (Severe 45,000 mi, With Fluid)',
@@ -507,7 +507,7 @@ rows: [
 companion: 'The book covers CVT fluid (p.763, HCF-2, 2.9 US qt change) and Minder sub 3, but the pages read <b>name no owner-serviceable CVT filter, pan or gasket</b> — internal strainer/filter serviceability is <b>NEEDS CONFIRMATION</b> from Honda service information before selling any filter kit. Grey rows. Grey rows.'
 }
 ], [12722,13900,13934,13968]);
-RPF_REGISTER("g|1269", [
+RPF_REGISTER("g|1270", [
 {
 partId: 'wheel-rim', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Road Wheels — 2025 Nissan Rogue (17/18/19 x 7.5J, 40 mm Offset)',
@@ -549,7 +549,7 @@ rows: [
 companion: 'Specs p.599: <b>225/50R17 94V on 17 x 7 1/2J at 33/32 psi, or 235/40R19 96V on 19 x 8 1/2J at 35 front / 32 rear</b> — pressure follows the size, original size on the doorjamb label. No spare in the table (live tire-repair-kit entry; B service checks the kit bottle date p.512). Pattern, offset and designs HELD. Grey rows.'
 }
 ], [13525,13628,13645,13659]);
-RPF_REGISTER("g|1378", [
+RPF_REGISTER("g|1379", [
 {
 partId: 'headlight-bulb', make: 'Mazda', model: 'Mazda3', y0: 2025, y1: 2025,
 title: 'Headlight Bulbs — 2025 Mazda3 (None — LED Integrated Unit)',
@@ -601,7 +601,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s lights table (p.564) lists <b>headlight high beams LED and low beams LED, bulb number a dash</b> — there is no replaceable headlight bulb on this truck. A dead headlight is a lamp-unit and fuse diagnosis; the assembly number is HELD by VIN and side. Grey rows.'
 }
 ], [14609,14634,14797,18139,19500]);
-RPF_REGISTER("g|1515", [
+RPF_REGISTER("g|1516", [
 {
 partId: 'rear-brake-rotors', make: 'Mercedes-Benz', model: 'S-Class', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Mercedes-Benz S-Class (By VIN / Brake System) — HELD',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>Held honestly:</b> no 2026 source read this run prints a rear rotor number or dimensions — held at 2025 scope too. The rear calipers work with the <b>electric parking brake</b> (verified, own entry): use the service procedure and EPB service mode, never force a piston back. Measure the disc coming off, match it, and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
 }
 ], [16564,19007]);
-RPF_REGISTER("g|1557", [
+RPF_REGISTER("g|1558", [
 {
 partId: 'brake-caliper', make: 'Nissan', model: 'Rogue', y0: 2026, y1: 2026,
 title: 'Brake Calipers — 2026 Nissan Rogue (By Corner, EPB Rear — Numbers HELD)',
@@ -695,7 +695,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Tesla catalog line pinning a front or rear caliper number to the Model Y was verified in any year, and none for 2025 this run — the same hold the live 2026 layer carries. Service context carried from that layer\'s first-hand record: Tesla\'s current DIY guide prescribes <b>cleaning and lubricating brake calipers every year or 12,500 miles in salted-road areas</b>; a secondary schedule source reports cars built after February 2025 are exempt from that item — treat the exemption as unconfirmed until your car\'s manual says so (on a 2025 car that build line is exactly the pre-refresh / Juniper split, so check the door-jamb label). Base and Performance cars use different calipers (the rear pad entries split Base vs Sport for the same reason) and rear calipers integrate the electric parking brake. Confirm by VIN, corner and caliper make before ordering. Grey rows are placeholders only.'
 }
 ], [17757,20778,21058,21194,21234,22630,25073]);
-RPF_REGISTER("g|1615", [
+RPF_REGISTER("g|1616", [
 {
 partId: 'exterior-light-bulbs', make: 'Ram', model: '2500', y0: 2026, y1: 2026,
 title: 'Exterior Bulbs — 2026 Ram 2500 (Headlamps, Fog, Turn and Front Markers ALL LED for 2026; Base Rear 3157K / W21/5W / PWY24W, CHMSL 921, Verified for 2026 in the 2026 Owner\'s Manual Bulb Chart)',
@@ -717,7 +717,7 @@ rows: [
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 manual (pp.320-323): <b>Low & High Beam LED, front position LED, front side marker LED, front fog LED, turn signal LED</b> — LED lamps are dealer-serviced assemblies. Serviceable bulbs: <b>base rear tail/turn/stop 3157K, base tail/backup W21/5W, base turn/tail PWY24W, CHMSL 921</b>; premium rear lamps, cab roof clearance lamps, rear lamp bar and license lamp are LED. <b>3500-specific:</b> the book carries a replacement procedure for the <b>DRW side marker lamps</b> on the dually fenders (pp.322-323) — a lamp a 2500 never has. <b>2026 change:</b> the halogen H11LL/9005LL headlamp bulbs in this catalog\'s 2019-2025 layers do NOT carry into 2026 — the 2026 book lists no halogen headlamp. Aluminum-base bulbs are not approved. Grey rows.'
 }
 ], [19542,19585]);
-RPF_REGISTER("g|1657", [
+RPF_REGISTER("g|1658", [
 {
 partId: 'transmission-fluid', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Automatic Transmission Fluid — 2026 Ford F-250 Super Duty (MERCON ULV XT-12-QULV Only; Totals 13.2 qt TorqShift-G / 18.1 qt Heavy-Duty TorqShift, Verified for 2026)',
@@ -739,7 +739,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 owner\'s manual\'s Automatic Transmission Fluid Capacity and Specification section (printed p.236) names <b>Motorcraft MERCON ULV, XT-12-QULV, WSS-M2C949-A</b> and no other fluid — only ULV where ULV is required. Ford Media\'s 2026 Technical Specifications print the gearbox totals: <b>TorqShift-G 10R100 oil capacity 13.2 qt (12.5 L); Heavy-Duty TorqShift 10R140 18.1 qt (17.1 L)</b> — whole-gearbox totals, a drain-and-fill takes less. The transfer case and steering take MERCON LV or HT PSF, different fluids (own entries). Never borrow an F-150 fill figure. Grey rows.'
 }
 ], [19695,19737]);
-RPF_REGISTER("g|1846", [
+RPF_REGISTER("g|1847", [
 {
 partId: 'coolant-antifreeze', make: 'BMW', model: '5 Series', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 BMW 5 Series (2026 Spec HELD — See Companion)',
@@ -761,7 +761,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 coolant specification or a canister number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer records the split <b>LC-87 blue to Dec 2018 / LC-18 HT-12 green (canister 83192468442) from Jan 2019</b> — F48-era context, carried only; confirm the U11 spec and the colour in your reservoir before any fill, and never mix blue and green coolants. Total system capacity was printed in neither layer. Grey rows.'
 }
 ], [23019,23173]);
-RPF_REGISTER("g|2184", [
+RPF_REGISTER("g|2183", [
 {
 partId: 'fuel-tank', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Tank — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

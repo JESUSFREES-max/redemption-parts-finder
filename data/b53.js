@@ -174,7 +174,7 @@ rows: [
 companion: 'Spec entry — the 2019 CX-5 owner manual\'s Lubricant Quality table verifies <b>Brake fluid/Clutch fluid — SAE J1703 or FMVSS116 DOT-3</b> for this car, turbo included. That is the whole spec: Mazda does <b>not</b> call for DOT 4 on this generation, so do not \'upgrade\' to DOT 4 or use silicone DOT 5 on the strength of a generic chart. No system capacity is printed in the owner manual, so none is stated — fill to the reservoir MAX line. No verified specific listing — grey rows.'
 }
 ], [5069,7362,7522,8098,8323]);
-RPF_REGISTER("g|985", [
+RPF_REGISTER("g|986", [
 {
 partId: 'power-steering-fluid', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Power Steering Fluid — 2026 Cadillac Vistiq (NONE; Electric Power Steering)',
@@ -196,7 +196,7 @@ rows: [
 companion: 'Manual p.659: <b>Electric Power Steering (EPS) system</b> — if the indicator comes on, stop in a safe place and restart; if it stays on, have the car inspected. Repeated accelerator blips at idle can also light it and make steering harder. There is no hydraulic pump, reservoir or power steering fluid to buy for this car; heavy steering is an EPS, voltage or alignment diagnosis. Rack numbers HELD. Grey rows.'
 }
 ], [11193,11388]);
-RPF_REGISTER("g|1040", [
+RPF_REGISTER("g|1041", [
 {
 partId: 'transmission-filter', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Transmission Filter — 2024 Ford F-350 (6.8L FT-202; 7.3L/Diesel 10R140 FT-221)',
@@ -218,7 +218,7 @@ rows: [
 companion: 'Manual Motorcraft Parts tables pp.523-525, engine-stated: <b>6.8L transmission fluid filter FT-202</b>; <b>7.3L and 6.7L diesel ten-speed 10R140 filter FT-221</b>. Engine decides — never order FT-221 for every F-250. Pan gasket, bolts, fluid quantity HELD; fluid MERCON ULV. Grey rows.'
 }
 ], [11712,11760]);
-RPF_REGISTER("g|1322", [
+RPF_REGISTER("g|1323", [
 {
 partId: 'fuses-relays', make: 'Subaru', model: 'Crosstrek', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Fuses — 2025 Subaru Crosstrek 2.5L',
@@ -250,7 +250,7 @@ rows: [
 companion: 'Fuse ratings are read from the exact-year panels and covers on the car, never guessed or uprated, and never copied from the Hybrid book (separate 540-page book) or the Elantra N book. Panel locations follow the 2025 CN7_PE book for this car only. Grey rows.'
 }
 ], [13928,13962,14018]);
-RPF_REGISTER("g|1598", [
+RPF_REGISTER("g|1599", [
 {
 partId: 'coolant-antifreeze', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 GMC Yukon (6.2L V8 L87 — DEX-COOL 50/50, 15.1 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -272,7 +272,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: the 2026 combined Yukon/Yukon XL manual prints <b>6.2L V8 cooling system 15.1 US qt (14.3 L)</b> of <b>DEX-COOL 50/50</b> — the 6.2L holds about half a quart LESS than the 5.3L, a split that is easy to get backwards, so check which engine your XL carries before filling. Grey rows are placeholders only.'
 }
 ], [19138,21250]);
-RPF_REGISTER("g|1793", [
+RPF_REGISTER("g|1794", [
 {
 partId: 'steering-rack', make: 'Genesis', model: 'GV70', y0: 2026, y1: 2026,
 title: 'Steering Rack — 2026 Genesis GV70 (Number HELD)',
@@ -294,7 +294,7 @@ rows: [
 companion: '<b>HELD honestly:</b> Hyundai North America (read this run) describes <b>upgraded steering precision and mount damping</b> in the reengineered N chassis, but prints no rack part number or ratio — none is printed. Rack numbers HELD by VIN; never borrow an Ioniq 5, EV6 or standard Ioniq 6 rack on E-GMP similarity. Grey rows are placeholders only.'
 }
 ], [22399,22465]);
-RPF_REGISTER("g|2018", [
+RPF_REGISTER("g|2017", [
 {
 partId: 'coolant-flange', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Coolant Flange / Outlet - 2018-2024 Toyota Camry (HELD)',
@@ -316,7 +316,7 @@ rows: [
 companion: '<b>Held honestly:</b> a coolant outlet/flange IS fitted at the cylinder-head coolant joint (form differs by engine); its number was not verified in this build - a flange is condemned on proven leak evidence at its joint after its seal is proven, and a plastic flange that has heat-cycled is renewed with its seal, never resealed alone. (2.0L naturally aspirated, 1.5L Turbo and Type R 2.0L Turbo forms differ by engine - the engine fitted to the actual car is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1731-1735). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29661,29879]);
-RPF_REGISTER("g|2034", [
+RPF_REGISTER("g|2033", [
 {
 partId: 'front-axle-fluid', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Front Axle Fluid (general view) - 2016-2021 Honda Civic (HELD)',

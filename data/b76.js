@@ -214,7 +214,7 @@ rows: [
 companion: 'Spec <b>carried</b> from the verified 2025 Prologue layer: <b>automotive windshield washer fluid that meets regional freeze protection requirements</b>; <b>do not use fluid with any water repellent coating</b> (blade chatter/skip), no engine coolant, do not dilute ready-to-use fluid, and <b>fill only three-quarters full when very cold</b> for freeze expansion. Reservoir capacity was not printed in the pages read in any year — HELD. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
 ], [10885,11012,11056,11158,21217]);
-RPF_REGISTER("g|1019", [
+RPF_REGISTER("g|1020", [
 {
 partId: 'ac-refrigerant', make: 'Lexus', model: 'NX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant \u2014 2025 Lexus NX 350h (Hood Label Governs; Type HELD)',
@@ -256,7 +256,7 @@ rows: [
 companion: 'Manual pp.294-295: refrigerant label on the hood shows system, lubricant type, registered-technician and <b>flammable refrigerant</b> symbols — the pages read print no refrigerant name or charge, so both HELD rather than assumed. A/C part repair/replacement by the dealer per the book, replaced evaporator must be new. Read your hood label. Grey rows.'
 }
 ], [11585,11609,11632,11870]);
-RPF_REGISTER("g|1052", [
+RPF_REGISTER("g|1053", [
 {
 partId: 'turn-signal-bulb', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Turn Signal Bulbs — 2024 Ford F-350 (Front 4257NA Low; Rear 3175K Pickup Low/Mid)',
@@ -278,7 +278,7 @@ rows: [
 companion: 'Manual p.460: front turn/parking low <b>4257NA 30/7 W</b>, mid/high LED; pickup rear turn low/mid <b>3175K 27/7</b> (brake/rear is 3157K — one-digit trap), high LED. Position and series decide. Grey rows.'
 }
 ], [11728,11776]);
-RPF_REGISTER("g|1217", [
+RPF_REGISTER("g|1218", [
 {
 partId: 'fuel-filler-cap', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Fuel Tank Cap — 2025 Toyota 4Runner 2.4L Turbo (Has a Cap — Not Capless)',
@@ -310,7 +310,7 @@ rows: [
 companion: 'This year HAS a cap — it is not capless. Owner Manual pp.5-95 to 5-96: press the rear center edge of the fuel filler door (door unlocks with the driver door), <b>turn the fuel tank cap counterclockwise to remove it, place it on the fuel filler door, and on closing turn it clockwise until it clicks one time</b>. The schedule inspects the vapor hose and fuel filler cap p.9-13, and the maintenance explanation p.9-19 covers the same inspection. Cap part number HELD by VIN. Grey rows.'
 }
 ], [13129,14379,14444]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2013", [
 {
 partId: 'turbo-outlet-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Turbo-to-Catalyst Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -550,5 +550,15 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Turbo-to-Catalyst Gasket \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [28602,29023,30371,30588,30775,30969,31172,31536,31856,34373,34681,36555,36832,37587,37888,38187,39416,40029,40329,40641,40940,41544,41840,42140]);
+], [28602,29023,30371,30588,30775,30969,31172,31536,31856,34373,34681,36555,36832,37587,37888,38187,39416,40029,40329,40641,40940,41544,41840,42140,42433]);

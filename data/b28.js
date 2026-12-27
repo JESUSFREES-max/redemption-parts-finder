@@ -1064,7 +1064,7 @@ rows: [
 companion: 'Manual p.429: front and rear <b>disc-type self-adjusting brakes</b>, audible wear indicators heard in motion whether pedal depressed or not. Rear pad/FMSI/rotor numbers not printed and HELD by VIN — <b>QX50 D2191/D4060-5NA0A NOT borrowed</b>. Parking brake uses shoes (next entry). Price axle set. Grey rows.'
 }
 ], [11103,11833]);
-RPF_REGISTER("g|1011", [
+RPF_REGISTER("g|1012", [
 {
 partId: 'fuel', make: 'Lexus', model: 'RX 500h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel \u2014 2025 Lexus RX 500h (Unleaded Only; Octane Table HELD)',
@@ -1086,7 +1086,7 @@ rows: [
 companion: 'Manual p.240: tank opening <b>only accommodates the special nozzle on unleaded fuel pumps</b>; pressurized tank needs several seconds after opener switch, finish within <b>30 minutes</b> or internal valve closes and fuel may overflow, do not top off. Octane/ethanol tables pp.566/575 were not retrieved and are HELD — do not borrow RX 500h premium requirement or other years. Grey rows.'
 }
 ], [11533,11588]);
-RPF_REGISTER("g|1092", [
+RPF_REGISTER("g|1093", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Chevrolet Silverado 1500 (2.7L Turbo, DEX-COOL, 12.4 qt)',
@@ -1108,7 +1108,7 @@ rows: [
 companion: 'Manual 87855280 B p.353 only <b>50/50 DEX-COOL meeting GMW3420</b> and clean drinkable water; p.431 repeats; p.435 entire system <b>12.4 qt (11.8 L)</b>. P.354 L3B <b>own automatic coolant service-fill/air-removal</b> (charger, service mode, accelerator+brake, about 15 min); p.356 2.7L shuts down automatically on ENGINE OVERHEATED STOP ENGINE. <b>Conflict disclosed:</b> p.353 designed to remain 5 years or 150,000 mi vs p.428 drain/fill every 150,000 mi <b>or six years</b> — follow schedule/dealer, do not silently pick one. Surge tank driver side p.353; numbers HELD. Grey rows.'
 }
 ], [12063,12209]);
-RPF_REGISTER("g|1159", [
+RPF_REGISTER("g|1160", [
 {
 partId: 'transmission-fluid-manual', make: 'Cadillac', model: 'CT5', engine: '6.2L V8 LT4 (V-Series Blackwing)', y0: 2025, y1: 2025,
 title: 'Manual Transmission Fluid — 2025 Cadillac CT5-V Blackwing 6-Speed (DEXRON III ATF)',
@@ -1130,7 +1130,7 @@ rows: [
 companion: 'Manual p.375: <b>manual transmission — DEXRON III Automatic Transmission Fluid</b>. 6-speed manual (plate code 6 p.377) takes neither gear oil nor HP/ULV. P.302 check not necessary absent leak; p.372 severe <b>45,000 mi</b> if equipped. Capacity/gearbox/clutch/seals HELD. Grey rows.'
 }
 ], [12453,12604]);
-RPF_REGISTER("g|1272", [
+RPF_REGISTER("g|1273", [
 {
 partId: 'head-gasket-set', make: 'Honda', model: 'CR-V', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Head Gasket Set — 2025 Honda CR-V 1.5L Turbo',
@@ -1152,7 +1152,7 @@ rows: [
 companion: 'P.780 3,471 cm3 V6 displacement and plugs; p.691 sub item 4 timing belt and water pump inspection, with footnote <b>60,000 miles in very high/low temperatures or towing</b>. The book prints no gasket material, head-bolt reuse rule or set contents — a complete set vs base set plus missing seals is priced only after Honda contents are confirmed, never two overlapping sets. Grey rows.'
 }
 ], [13544,13790]);
-RPF_REGISTER("g|1900", [
+RPF_REGISTER("g|1901", [
 {
 partId: 'engine-air-filter', make: 'Buick', model: 'Envision', y0: 2024, y1: 2024,
 title: 'Engine Air Filter — 2024 Buick Envision (Number HELD For 2024, Order By VIN, See Companion)',
@@ -1174,7 +1174,7 @@ rows: [
 companion: 'HELD honestly for 2024 on the number and on the interval: no Audi primary source read first-hand this run prints an air element number or a 2024 interval for the 8Y car, so neither is headlined — the same hold the live 2026 A3 layer carries for this partId. <b>SECONDARY (labelled, not 2024 verification):</b> a dealer-compiled reproduction of the MY2024 Audi schedule prints the air filter at 60,000 miles for all models except the RS 6 / RS 7 — the same interval the live 2022 layer verified from the MY2022 schedule — recorded here as a lead only, not as a verified 2024 fact. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V cars — a different airbox generation; do not assume it fits the 8Y car. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24524,24835]);
-RPF_REGISTER("g|1904", [
+RPF_REGISTER("g|1905", [
 {
 partId: 'engine-air-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2022, y1: 2022,
 title: 'Engine Air Filter — 2022 Mercedes-Benz S-Class (Number HELD For 2022, By Engine/VIN — See Companion)',
@@ -1196,7 +1196,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read first-hand this run prints an air element number for either 2022 engine, so none is headlined — the same hold the live 2018, 2019, 2020, 2021 and 2026 LS layers carry for this partId. The previous-generation element in this catalog is named here only as do-not-carry context: <b>17801-38010</b> was verified for the 2007-2017 LS 460 V8 only (two per car, one per bank, on that car) — the fifth-generation cars breathe through different airboxes, and neither that number nor that car\'s two-element layout is carried into 2022; how many elements a 2022 car takes, and whether the gas and hybrid cars share one, is NEEDS CONFIRMATION by VIN. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24604,24805]);
-RPF_REGISTER("g|1914", [
+RPF_REGISTER("g|1915", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Magnetic Oil Drain Plug — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
@@ -1490,9 +1490,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757,37498,37799,38085,39318,39936,40234,40543,40846,41451,41748,42046]);
-RPF_REGISTER("g|2027", [
+], [26009,28502,28904,30278,30692,31446,31672,34295,36470,36757,37498,37799,38085,39318,39936,40234,40543,40846,41451,41748,42046,42344]);
+RPF_REGISTER("g|2026", [
 {
 partId: 'drive-belt-tensioner', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Drive Belt Tensioner (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -1524,7 +1534,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the drive belt tensioner on this car is covered in the belt-tensioner entry - order from that entry. This general view exists so the tensioner is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1762-1766). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29774,29980,30195]);
-RPF_REGISTER("g|2194", [
+RPF_REGISTER("g|2193", [
 {
 partId: 'exhaust-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Exhaust Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

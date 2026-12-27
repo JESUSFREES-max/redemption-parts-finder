@@ -816,7 +816,7 @@ rows: [
 companion: 'Spec entry — read directly from the 2025 Yukon manual\'s Recommended Fuel (5.3L Engine) page (p.283): <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater is recommended</b>, and GM recommends TOP TIER detergent gasoline (p.283); if TOP TIER is unavailable, add ACDelco Fuel System Treatment Plus – Gasoline at every oil change or 15,000 km (9,000 mi) (p.284). <b>Prohibited:</b> no E85/FlexFuel and no gasoline over 15% ethanol (p.284). Tank capacity (p.411): <b>24.0 gal (90.8 L)</b> — that is the SHORT-wheelbase Yukon figure; the long-wheelbase Yukon XL holds 28.0 gal, so do not quote one tank size for both trucks. <b>Engine trap:</b> the 6.2L in this same truck is a premium-fuel engine — see its own entry. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [6334,6433]);
-RPF_REGISTER("g|1034", [
+RPF_REGISTER("g|1035", [
 {
 partId: 'cabin-air-filter', make: 'Genesis', model: 'G90', y0: 2026, y1: 2026,
 title: 'Cabin Air Filters — 2026 Genesis G90 (TWO: Glove Box Arrow Down + Engine Compartment Arrow Up)',
@@ -838,7 +838,7 @@ rows: [
 companion: 'Manual pp.9-27 to 9-29, the trap on this car: <b>two cabin air filter locations</b> — behind the <b>glove box</b> (support rod, both stoppers, left lock) and in the <b>engine compartment</b> (screwed air filter cover, left lock). Directions are opposite: <b>glove box arrow down, engine compartment arrow up</b>. Severe pollution/dusty rough roads means inspect more often and replace immediately (p.9-27). Normal-schedule R columns and whether both elements share one number HELD — do not sell one filter as the whole job. Grey rows.'
 }
 ], [11695,11814]);
-RPF_REGISTER("g|1098", [
+RPF_REGISTER("g|1099", [
 {
 partId: 'engine-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Chevrolet Silverado 1500 (Gas, Filter-Life System; Performance Intake Split)',
@@ -1050,7 +1050,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 element number, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines panel element <b>13718513944</b> for the F48 airbox — carried only; the U11 airbox is a different generation, so match the element removed and confirm by VIN. Grey rows are placeholders only.'
 }
 ], [12070,12216,12236,12273,12356,12418,12719,12783,12848,12849,14028,17444,18722,18723,20454,20495,20543,20628,20971,21381,23170]);
-RPF_REGISTER("g|1143", [
+RPF_REGISTER("g|1144", [
 {
 partId: 'headlight-assembly', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Headlamp Assembly — 2025 Buick Envision (All-LED, No Serviceable Bulbs)',
@@ -1092,7 +1092,7 @@ rows: [
 companion: 'Lighting <b>verified for 2026</b>: the 2026 manual LED Lighting section states <b>this vehicle is equipped with LED light sources for all exterior lights</b> — there is no serviceable headlamp bulb to sell for this car (see the headlight-bulb entry). A failed unit is an assembly, ordered by side and VIN; assembly numbers HELD. Trim/option split NEEDS CONFIRMATION by VIN. Grey rows.'
 }
 ], [12373,12464,13349,20507]);
-RPF_REGISTER("g|1251", [
+RPF_REGISTER("g|1252", [
 {
 partId: 'heater-hose', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Heater Hoses — 2025 Hyundai Palisade (Front and Rear Climate)',
@@ -1114,7 +1114,7 @@ rows: [
 companion: 'Manual p.8-7: at least every 6 months check the <b>radiator, heater and air conditioning hoses for leaks or damage</b>; cooling system p.8-14. Radiator hoses are live; heater hoses, rear-climate routing if equipped, clamps and connectors HELD by VIN. Grey rows.'
 }
 ], [13415,13447]);
-RPF_REGISTER("g|1258", [
+RPF_REGISTER("g|1259", [
 {
 partId: 'fuel-filler-cap', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Fuel Filler — 2025 Nissan Rogue (Capless — No Fuel Cap)',
@@ -1136,7 +1136,7 @@ rows: [
 companion: 'Manual How to Refuel topic: <b>your fuel tank is not equipped with a fuel filler cap; the tank seals itself again when you pull out the nozzle</b>. Minimum add <b>1.3 US gal (5 L)</b> if not filling full, repeated smaller fills may light the malfunction lamp; smaller siphon tubes can damage the filler opening. Specifications: <b>unleaded 87 octane or higher, 14 US gal (53 L)</b> — a dealer page claiming 91 recommended contradicts Honda. A catalog gas cap is a wrong part; filler/door hardware HELD. Grey rows.'
 }
 ], [13501,13528]);
-RPF_REGISTER("g|1571", [
+RPF_REGISTER("g|1572", [
 {
 partId: 'spark-plugs', make: 'Toyota', model: 'Corolla', engine: '2.0L', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Toyota Corolla (2.0L: DENSO FC20HR-Q8, Gap 0.032 in — Type Verified in the 2026 Owner Manual, Toyota Number 90919-01297 Carried)',
@@ -1158,7 +1158,7 @@ rows: [
 companion: 'Set of 4. The plug TYPE and GAP are <b>verified for 2026</b>: the 2026 Owner\'s Manual (OM0A034U, Ignition system p.443, read first-hand this run) prints <b>make DENSO FC20HR-Q8, gap 0.031 in. (0.8 mm)</b>, iridium-tipped — do not adjust the gap. The Toyota-box number <b>90919-01297</b> is <b>carried</b> from this catalog\'s live 2022-2025 Corolla Cross entry (Toyota\'s spark-plug chart there) and labelled carried for 2026. <b>Big trap:</b> most listings push 90919-01289 / FC16HR-Q8 for \'Corolla Cross\' — that is the HYBRID (M20A-FXS) plug and is WRONG for the gas car. No NGK row — no NGK primary-catalog pairing to this plug was verified. Counterfeit caution on iridium plugs — buy traceable. Grey rows.'
 }
 ], [18017,18578]);
-RPF_REGISTER("g|1652", [
+RPF_REGISTER("g|1653", [
 // Batch 933: Ford F-250 Super Duty 2026 first layer — built 2026-12-13.
 {
 partId: 'engine-specs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
@@ -1182,7 +1182,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Ford Media\'s 2026 F-Series Super Duty Pickup Technical Specifications (fromtheroad.ford.com, 02/27/26 V 1.0, read first-hand this run) print the same four engines for the whole Super Duty pickup line — <b>6.8L PFI gas V8 405 hp @ 5,000 / 445 lb-ft @ 4,000; 7.3L PFI gas V8 430 hp @ 5,500 / 485 lb-ft @ 4,000; 6.7L Power Stroke V8 turbo diesel 475 hp @ 2,600 / 1,050 lb-ft @ 1,600; High-Output 6.7L Power Stroke 500 hp @ 2,600 / 1,200 lb-ft @ 1,600</b>. Displacements 6.8/415, 7.3/445, 6.7/406 cu in; bore x stroke 4.22 x 3.68 (6.8L), 4.22 x 3.98 (7.3L), 3.90 x 4.25 (6.7L); compression 10.8:1 / 10.5:1 / 15.2:1. The genuine 2026 owner\'s manual (Super Duty TFH, Canada/United States enUSA, Edition 202506, read first-hand this run) prints the same architecture (printed pp.488-490): diesel firing order 1-3-7-2-6-5-4-8, gas firing order 1-5-4-8-6-3-7-2, 6.8L coil-on-plug, 7.3L coil-near-plug with plug wires. <b>F-350-SPECIFIC capability, from the same media sheet\'s F-350 payload tables (NOT the F-250 tables): F-350 SRW GVWR runs to 12,400 lb (Crew Cab 175.9-in, 18-in all-terrain table, diesel) with maximum SRW payload 5,137 lb; F-350 DRW GVWR is 14,000 lb across the table with maximum DRW payload 7,774 lb (4x2 Regular Cab 6.8L, requires the F-350 Gas Heavy-Duty Payload Package) and 6,952 lb for the DRW diesel.</b> The F-250\'s ceilings (11,400 lb GVWR / 4,246 lb payload) are the smaller truck\'s and are NOT claimed here. Trims XL / XLT / Lariat / King Ranch / Platinum. Grey rows.'
 }
 ], [19690,19732]);
-RPF_REGISTER("g|1673", [
+RPF_REGISTER("g|1674", [
 {
 partId: 'fuses-relays', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Ford F-250 Super Duty (Under-Hood, Interior and Battery Fuse Boxes — Carried Types, Gas/Diesel Ratings Differ, Confirm in the 2026 Book)',
@@ -1214,7 +1214,7 @@ rows: [
 companion: '<b>Carried, basis stated plainly:</b> the fuse-type set is carried from this catalog\'s verified 2024 Super Duty layer (Micro 2, Micro 3, Maxi, Mini, M Case, J Case, J Case Low Profile, Slotted M Case across the under-hood and interior boxes, with diesel-only circuits such as the DEF heater and glow plugs live on this all-diesel truck). The genuine 2026 owner\'s manual keeps a full Fuses chapter and adds a <b>Battery Fuse Box</b> section the 2024 layer did not headline — but its rating tables were not read line-by-line this run, so individual 2026 ratings are NOT headlined here: match the rating printed in YOUR truck\'s box and in the 2026 book, never fit a higher amperage, and disconnect the batteries (this diesel carries two) before servicing high-current fuses. Relay numbers HELD. Grey rows.'
 }
 ], [19722,19764,19930]);
-RPF_REGISTER("g|1844", [
+RPF_REGISTER("g|1845", [
 {
 partId: 'engine-oil', make: 'BMW', model: '5 Series', engine: '2.0L Turbo', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 BMW 530i (2026 Approval And Capacity HELD — See Companion)',
@@ -1256,7 +1256,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no BMW primary source read this run prints the 2026 U11 oil approval, viscosity grade or capacity, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live F48 layer reports <b>BMW Longlife-17 FE+ at SAE 0W-20, 5.25 litres with filter</b> for the earlier B46 car — F48 figures, carried only; the U11 approval and capacity must be confirmed in the 2026 book for your VIN before buying. <b>Generation trap:</b> the live earlier layer is the F48 (2016-2022) — the 2026 car is the U11 generation (in the US since 2023), a different car; no F48 number is headlined here and every F48 figure below is labelled CARRIED context only, confirm by VIN before buying for a 2026 car. Grey rows.'
 }
 ], [23010,23011,23012,23168]);
-RPF_REGISTER("g|1896", [
+RPF_REGISTER("g|1897", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'GLC', y0: 2024, y1: 2024,
 title: 'Oil Filter — 2024 Mercedes-Benz GLC (Spec-Compliant Filter Only) — HELD',
@@ -1488,9 +1488,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26008,28501,28903,30277,30691,31445,31671,34294,36469,36756,37497,37798,38084,39317,39935,40233,40542,40845,41450,41747,42045]);
-RPF_REGISTER("g|2081", [
+], [26008,28501,28903,30277,30691,31445,31671,34294,36469,36756,37497,37798,38084,39317,39935,40233,40542,40845,41450,41747,42045,42343]);
+RPF_REGISTER("g|2080", [
 {
 partId: 'brake-drum', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Brake Drum - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1800,9 +1810,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Cherokee is 4-wheel disc on the catalogued pad/rotor entries for 2019-2023 - there are no service brake drums. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Brake Drum \u2014 2021\u20132023 Hyundai Santa Fe (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Santa Fe is 4-wheel disc on the catalogued pad/rotor entries for 2021-2023 - there are no service brake drums. (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32362,32464,32568,34832,34938,35127,35162,35276,35384,35492,35599,35707,36206,36783,37097,37525,37826,38116,38428,38739,39042,39344,39659,39965,40264,40573,40872,41176,41480,41777,42075]);
-RPF_REGISTER("g|2161", [
+], [32362,32464,32568,34832,34938,35127,35162,35276,35384,35492,35599,35707,36206,36783,37097,37525,37826,38116,38428,38739,39042,39344,39659,39965,40264,40573,40872,41176,41480,41777,42075,42372]);
+RPF_REGISTER("g|2160", [
 {
 partId: 'evap-canister', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'EVAP Canister — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1824,7 +1844,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no evap canister. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36161,38996]);
-RPF_REGISTER("g|2204", [
+RPF_REGISTER("g|2203", [
 {
 partId: 'grille', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Grille — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

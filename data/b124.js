@@ -329,7 +329,7 @@ note: '2023–2026 AWD: HCF-2 change <b>4.1 US qt (3.9 L)</b> per the current ma
 companion: 'Spec entry — the Honda manuals specify <b>Honda HCF-2</b> CVT fluid; the quart bottle is <b>08200-HCF2</b>, named in Honda Service Bulletin 20-125. <b>Never substitute</b> a universal CVT fluid, Honda CVT Type 2.0, or DW-1 ATF — HCF-2 is its own fluid (the same warning this catalog carries on the Accord CVT entry). 2017–2022 2WD change: <b>3.9 US qt (3.7 L)</b>. No verified specific listing yet — grey rows.'
 }
 ], [3729,4123]);
-RPF_REGISTER("g|1088", [
+RPF_REGISTER("g|1089", [
 {
 partId: 'engine-oil', make: 'Chevrolet', model: 'Silverado 1500', engine: '2.7L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Chevrolet Silverado 1500 (2.7L Turbo, SAE 5W-30 dexos1, 6.0 qt)',
@@ -431,7 +431,7 @@ rows: [
 companion: 'Verified for 2024 from the truck\'s own book, read first-hand this run: the <b>2024 GMC Sierra/Sierra Denali 1500 Owner Manual (GMNA-Localizing-U.S./Canada/Mexico-17382743) - 2024</b> p.349 prints <b>full synthetic dexos1, SAE 5W-30 for the 2.7L L4</b> (SAE 0W-30 may be used below -29 C / -20 F), and its Capacities table (p.436) prints <b>6.0 qt (5.7 L) with filter</b>. <b>Not the V8s\' 0W-20.</b> Oil-life system: change within 600 mi of the message and at least yearly; no additives or flushes (p.349). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [12057,12203,12379,12588,12651,12680,12873,18205,22810,24985]);
-RPF_REGISTER("g|1399", [
+RPF_REGISTER("g|1400", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'UX 300h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Hybrid Battery (Traction Battery) — 2025 Lexus UX 300h (Lithium-Ion, 60 Cells, 222 V Nominal)',
@@ -514,7 +514,7 @@ rows: [
 companion: 'A dealer-published 2026 Pacifica Plug-in Hybrid specification summary read first-hand this run (Johnsons of Kingfisher, summarizing the 2026 hybrid book) gives the pack as <b>16 kWh, 96-cell lithium-ion, 360 V nominal</b>, and the 2026 owner\'s manual read this run (p.311) verifies the pack has its own OAT coolant loop (4.5 qt, p.314). Pack, module and service numbers are NOT printed in any source read — HELD. High-voltage work is certified-technician territory. <b>Context:</b> the plug-in hybrid was discontinued during the 2026 model year (multiple 2026 buyer guides read this run) — the 2026 vans built are real, but availability/support planning belongs in the conversation before any pack money moves. Grey rows.'
 }
 ], [14774,14822,17335,17461,17543,17594,22021,22172]);
-RPF_REGISTER("g|1572", [
+RPF_REGISTER("g|1573", [
 {
 partId: 'oil-filter', make: 'Jeep', model: 'Grand Cherokee', engine: '3.6L', y0: 2026, y1: 2026,
 title: 'Oil Filter (Cartridge) — 2026 Jeep Grand Cherokee (3.6L Pentastar V6 — Mopar 68191349AC, CARRIED From the Live WL Entry)',
@@ -536,7 +536,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> cartridge element <b>68191349AC</b>, carried from this catalog\'s live 2019–2024 JL 3.6L entries — labelled carried for 2026, confirm by VIN. Note the live 2025 Wrangler entry HELD this number for that year; the number itself is the verified JL Pentastar cartridge from the earlier entries, and the engine is unchanged. <b>Trap:</b> the 2.0L takes a spin-on, not this cartridge. Changed with the oil (5 qt 0W-20, own entry). Grey rows.'
 }
 ], [18051,18095]);
-RPF_REGISTER("g|1627", [
+RPF_REGISTER("g|1628", [
 {
 partId: 'fuel', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Fuel — 2026 Chevrolet Silverado 2500HD 6.6L Gas (87 Octane, E15 Max Unless Yellow FlexFuel Sticker, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -558,7 +558,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fuel (p.267) recommends <b>regular unleaded gasoline meeting ASTM D4814 with a posted octane rating (R+M)/2 of 87 or greater</b>, TOP TIER Approved Gasoline highly recommended (ACDelco Fuel System Cleaner at every oil change or 7,500 miles where TOP TIER is unavailable). <b>Only a truck with a yellow sticker on the fuel door may use E85/FlexFuel</b> (p.268); all other trucks are capped at 15 percent ethanol, and E85 is unsuitable below -18 degrees C. Grey rows are placeholders only — there is nothing to buy here.'
 }
 ], [19610,19778]);
-RPF_REGISTER("g|1819", [
+RPF_REGISTER("g|1820", [
 {
 partId: 'tpms-sensor', make: 'Subaru', model: 'BRZ', y0: 2026, y1: 2026,
 title: 'TPMS Sensor — 2026 Subaru BRZ (System Verified for 2026 With Individual Pressure Display; Sensor Number HELD)',
@@ -580,7 +580,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 sensor number is printed — held at the 2025 scope in this catalog as well, where the system is a direct Tire Pressure Monitor. Confirm the sensor by VIN before selling one, and reset / relearn the system after a sensor or rotation service per the car\'s manual. A persistent warning with correct placard pressures is a system diagnosis first. Grey rows are placeholders only.'
 }
 ], [22800,22915]);
-RPF_REGISTER("g|1867", [
+RPF_REGISTER("g|1868", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Aviator', y0: 2026, y1: 2026,
 title: 'Spark Plugs — 2026 Lincoln Aviator (Number HELD For 2026 — Set Of 6, Order By VIN)',
@@ -612,7 +612,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; this is a V6, and a single plug is never the job). The earlier-year pairing is named here only as do-not-carry context: <b>18852-09070 (NGK stock 97976, dealer-only)</b> is verified in this catalog for the G70 3.3T at 2019-2022 ONLY — the live entry itself holds 2023-2024, so it is not asserted for 2026 either. The live entry also records the Genesis schedule interval of <b>42,000 miles</b> for the turbo cars, carried here as schedule context, not 2026 verification. <b>Warnings:</b> do not substitute the 2.0T or 2.5T plugs. Order by VIN and match the number on a plug removed from the car; buy genuine — counterfeit risk is judged on seller and listing evidence, never price alone. Grey rows are placeholders only.'
 }
 ], [23404,24326,24335]);
-RPF_REGISTER("g|1944", [
+RPF_REGISTER("g|1945", [
 {
 partId: 'diverter-valve', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Diverter Valve (Turbo Bypass) — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -832,9 +832,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'diverter-valve', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Diverter Valve (Turbo Bypass) \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26001,28476,28885,30258,30491,30671,30871,31425,31646,36449,36737,37476,37777,38062,39295,39913,40211,40520,40823,41428,41726,42025]);
-RPF_REGISTER("g|2166", [
+], [26001,28476,28885,30258,30491,30671,30871,31425,31646,36449,36737,37476,37777,38062,39295,39913,40211,40520,40823,41428,41726,42025,42323]);
+RPF_REGISTER("g|2165", [
 {
 partId: 'crankshaft-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Crankshaft Front Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

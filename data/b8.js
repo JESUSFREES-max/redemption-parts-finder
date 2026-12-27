@@ -603,7 +603,7 @@ rows: [
 companion: 'Ford.com names this application directly: <b>"Ford Engine Auxiliary Water Pump 2.0L Bronco Sport/Escape/Maverick — LX6Z18D473P."</b> Read the title carefully: this is the <b>auxiliary (electric) pump</b> — it circulates coolant for the turbocharger after shutdown and supports heater-core flow — not the main belt-driven water pump (Motorcraft PW609, own entry). The two pumps fail independently; a truck can need either, or both, and neither substitutes for the other. <b>Scope disclosure:</b> the Ford.com listing names model and engine, not years — the 2022–2025 scope is this generation\'s run; confirm by VIN. No verified specific listing yet — grey rows.'
 }
 ], [5626,6870]);
-RPF_REGISTER("g|1050", [
+RPF_REGISTER("g|1051", [
 {
 partId: 'spare-tire', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Spare Tire — 2024 Ford F-350 (SRW Outward; DRW Inner/Outboard Orientation Flips)',
@@ -625,7 +625,7 @@ rows: [
 companion: 'Manual Changing a Road Wheel, section headed <b>F-250 and F-350 Single Rear Wheel Vehicles</b> (pp.513-515): spare valve stem <b>facing outward front, and outward for single-rear-wheel rear position</b>; dual-rear-wheel flip in the shared book not applied to F-250. Winch stow minimum three clicks, tire flat against frame. Tire/wheel size, load rating, TPMS HELD to door label/VIN. Grey rows.'
 }
 ], [11725,11773]);
-RPF_REGISTER("g|1194", [
+RPF_REGISTER("g|1195", [
 {
 partId: 'engine-oil', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Volkswagen Tiguan 2.0L TSI (Spec on Car Label — 10,000-Mile Interval)',
@@ -657,7 +657,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, from the VW USA Warranty and Maintenance booklet 25VWGASWMUSENV3 (05.2025) pp.29–30: <b>engine oil and filter at every Minor and Standard service — 10,000 miles or one year</b>, sooner under severe conditions. <b>Spec HELD honestly:</b> no US primary read prints the standard for this generation — VW 508 00 0W-20 is a dealer-reported lead only and <b>NEEDS CONFIRMATION</b> against the underhood/filler label, which governs; secondary capacity figures conflict (5.7–6.3 qt) and none is printed. Grey rows.'
 }
 ], [12935,14273,21899]);
-RPF_REGISTER("g|1204", [
+RPF_REGISTER("g|1205", [
 {
 partId: 'ac-desiccant', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'A/C Desiccant — 2025 Buick Enclave (Every Seven Years)',
@@ -709,7 +709,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: Owner Checks in the 2026 book (p.392) print <b>replace Air Conditioning Desiccant every seven years</b> — a complex service, see dealer. Location (separate vs condenser-integrated), seals and number HELD — confirm the integrated assembly by VIN before selling a loose part. Grey rows.'
 }
 ], [12984,13316,13450,14318,19427]);
-RPF_REGISTER("g|1636", [
+RPF_REGISTER("g|1637", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Chevrolet Silverado 2500HD (CR2450, Verified for 2026 in the 2026 Owner\'s Manual)',

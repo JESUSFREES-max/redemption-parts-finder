@@ -516,7 +516,7 @@ rows: [
 companion: 'Spec entry — the 2022 manual\'s Brakes table (§8-1, p.504) prints BOTH fluid families for this car: <b>SAE J1703 or FMVSS No.116 DOT 3, or SAE J1704 or FMVSS No.116 DOT 4</b>. The genuine Toyota DOT 3 bottle is <b>00475-1BF03</b>, already verified in this catalog. The same table prints the service limits that belong with any brake job on this car: <b>pedal clearance 3.7 in. (94 mm) minimum</b>, <b>pedal free play 0.04–0.24 in. (1–6 mm)</b> and <b>brake pad wear limit 0.04 in. (1 mm)</b>. <b>Trap:</b> the Hybrid book prints pedal clearance 3.6 in. (91 mm) — that figure is the hybrid car\'s, not this one\'s. Never use DOT 5 (silicone) in either family. No capacity is printed in the owner manual, so none is stated. No verified specific listing — grey rows.'
 }
 ], [7422,7541]);
-RPF_REGISTER("g|1093", [
+RPF_REGISTER("g|1094", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', engine: '5.3L V8', y0: 2025, y1: 2025,
 title: 'Coolant — 2025 Chevrolet Silverado 1500 (5.3L V8, DEX-COOL, 13.8 qt)',
@@ -538,7 +538,7 @@ rows: [
 companion: 'Manual 87855280 B p.353 only <b>50/50 DEX-COOL meeting GMW3420</b> and clean drinkable water; p.431 repeats; p.435 entire system <b>13.8 qt (13.1 L)</b>. Pp.354-355 gasoline-except-L3B fill, run to about 90 C (195 F), recheck cold. Largest gas capacity. <b>Conflict disclosed:</b> p.353 designed to remain 5 years or 150,000 mi vs p.428 drain/fill every 150,000 mi <b>or six years</b> — follow schedule/dealer, do not silently pick one. Surge tank driver side p.353; numbers HELD. Grey rows.'
 }
 ], [12064,12210]);
-RPF_REGISTER("g|1248", [
+RPF_REGISTER("g|1249", [
 {
 partId: 'crankshaft-seal', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Front Crankshaft Seal — 2025 Hyundai Palisade 3.8L GDI',
@@ -560,7 +560,7 @@ rows: [
 companion: 'Engine oil and filter pp.8-13/8-16; this book names no crank seal, so location in a cover versus a loose seal, size and number are HELD for Kia service parts. Never sold from a generic Lambda listing. Grey rows.'
 }
 ], [13407,13453]);
-RPF_REGISTER("g|1263", [
+RPF_REGISTER("g|1264", [
 {
 partId: 'tie-rod-end', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Outer Tie Rod Ends — 2025 Nissan Rogue (Linkage Inspection)',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>Held honestly:</b> no outer tie rod end number for the 2026 Rogue was verified from a Nissan primary source this run — the same hold as this catalog\'s live 2025 Rogue entry — so none is printed. <b>Context carried from the live entry:</b> the steering linkage is inspected for damage, looseness and leakage on the manual\'s schedule; the inner tie rod is its own (held) entry, so inner and outer are never merged into one vague listing. Side, thread and boot/clamp details are held with the numbers, and any tie rod work is finished with an alignment. <b>Trap carried from the live inner-rod entry:</b> T32 tie rod hardware (the ES800582/ES800583 family) fits the old car, not this one. Confirm by side and VIN. Grey rows are placeholders only.'
 }
 ], [13510,13577,17767]);
-RPF_REGISTER("g|1274", [
+RPF_REGISTER("g|1275", [
 {
 partId: 'washer-pump', make: 'Honda', model: 'CR-V', y0: 2025, y1: 2025,
 title: 'Washer Pump — 2025 Honda CR-V',
@@ -684,7 +684,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer pump part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> a pump that runs but does not spray is a nozzle/line diagnosis first, not an automatic pump sale — check fluid level, nozzles and lines before ordering. <b>Carried, labelled:</b> the live 2026 bZ4X washer-pump entry holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13560,13784,14221,14382,22238,22318,22357,25612,25744]);
-RPF_REGISTER("g|1514", [
+RPF_REGISTER("g|1515", [
 {
 partId: 'front-brake-rotors', make: 'Mercedes-Benz', model: 'S-Class', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Mercedes-Benz S-Class (By VIN / Brake System) — HELD',
@@ -706,7 +706,7 @@ rows: [
 companion: '<b>Held honestly:</b> no 2026 source read this run prints a front rotor number, diameter, thickness or minimum-thickness service limit — the 2026 book\'s brake section prints pedal figures and the 1.0 mm pad wear limit only (own entries). Rotors were held at 2025 scope for the same reason. Measure the disc coming off the car, match it, and confirm by VIN at a Toyota parts counter. Rotors are serviced in axle pairs; pads are their own entry. Grey rows are placeholders only.'
 }
 ], [16563,19006]);
-RPF_REGISTER("g|1669", [
+RPF_REGISTER("g|1670", [
 {
 partId: 'fuel-filter', make: 'Ford', model: 'F-250 Super Duty', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Fuel Filter — 2026 Ford F-250 Super Duty 6.7L Diesel (Motorcraft FD-4647 — CHANGED for 2026, Verified in the 2026 Owner\'s Manual Motorcraft Table)',
@@ -738,7 +738,7 @@ rows: [
 companion: 'Number <b>verified for 2026 — and CHANGED</b>: the 6.7L Diesel Motorcraft Parts table of the genuine 2026 owner\'s manual prints <b>fuel filter FD-4647</b>. The 2023-2025 books printed FD-4625AA, and a dealer claim of FD-4647 was rejected in those years precisely because it was not in the book — <b>for 2026 the genuine book itself prints FD-4647, so FD-4625AA does NOT carry into 2026 scope</b>. The book\'s diesel chapter requires the filters be changed at the correct service interval or when the low-fuel-pressure message appears, and its water-trap draining procedure applies; the scheduled-maintenance section splits the diesel set into engine-mounted and frame-mounted filters. Applies to standard and High-Output 6.7L alike — and every F-450 pickup is one of the two. Grey rows.'
 }
 ], [19717,19759,19925]);
-RPF_REGISTER("g|1743", [
+RPF_REGISTER("g|1744", [
 {
 partId: 'water-pump', make: 'Audi', model: 'Q5', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 Audi Q5 — HELD (No GU Number Verified)',
@@ -760,7 +760,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run pins a water pump number to the 2026 GTI, so none is printed rather than borrowed from a Mk7 GTI, a Golf R or another EA888 application. Confirm by VIN and engine before ordering, and plan the coolant and the seals the job disturbs with it. Grey rows are placeholders only.'
 }
 ], [21404,22676]);
-RPF_REGISTER("g|1826", [
+RPF_REGISTER("g|1827", [
 {
 partId: 'headlight-assembly', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Headlamps — 2026 Chevrolet Blazer (LED Daytime Running Lamps Verified; Assembly Number HELD)',
@@ -792,7 +792,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 lamp assembly number, so none is printed. Service is at the LED lamp-unit level, by side, confirmed by VIN (see also the headlight-bulb entry in this batch — there is no replaceable bulb). <b>Trap:</b> left and right units are not interchangeable, and trim / option level changes the unit. Grey rows are placeholders only.'
 }
 ], [22839,22878,22926]);
-RPF_REGISTER("g|1865", [
+RPF_REGISTER("g|1866", [
 {
 partId: 'oil-filter', make: 'Cadillac', model: 'CT4', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Cadillac CT4 (Spin-On, By Engine/VIN — Number HELD For 2026, Order By VIN)',
@@ -814,7 +814,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 filter number, so none is headlined. This catalog\'s live 2025 XT5 layer HELD this same scope on the same basis — the 2025 book prints no replacement-parts table and no filter number (fluids and capacities only), for either engine. <b>Do-not-carry warning:</b> the numbers verified in this catalog for earlier XT5 years — <b>ACDelco PF66 (GM 55495105) for the 2020-2024 2.0L and UPF63R (GM 12693541) for the 2020-2024 3.6L, with PF63E on the 2017-2019 V6</b> — are NOT carried into 2026 on assumption; thread and any heavy-duty requirement are part of what must be confirmed. The filter changes with the oil, on the oil-life system. Match the number on the filter removed or confirm by VIN in the GM catalog before buying. Grey rows are placeholders only.'
 }
 ], [23387,23477]);
-RPF_REGISTER("g|1905", [
+RPF_REGISTER("g|1906", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2023, y1: 2023,
 title: 'Oil Filter — 2023 Mercedes-Benz S-Class (Number HELD For 2023, Order By VIN — See Companion)',
@@ -836,259 +836,7 @@ rows: [
 companion: 'HELD honestly for 2023: no primary source read this run prints a 2023 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2022, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24643,24663]);
-RPF_REGISTER("g|1948", [
-{
-partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
-title: 'Turbo Oil Return Gasket — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
-oemBrand: 'Ford', oemPart: 'Turbo Oil Return Gasket — number HELD',
-rows: [
-{ brand: 'Ford', part: 'Turbo Oil Return Gasket — number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford', part: 'Turbo Oil Return Gasket — number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> no turbo oil return gasket number was verified in a primary Ford source read in this build, so none is printed. Held honestly: no number for this part was verified in a primary Ford source read in the whole-car build (Ford 7.3L Diesel Supplement (c)2000 and 2000 Super Duty Owner Guide, read first-hand in batches 1328-1339) — no Ford catalog page tying a number to the 2000 F-250 7.3L was read, so no number is printed rather than guessed. Grey rows are placeholders only — live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
-title: 'Turbo Oil Return Gasket - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
-oemBrand: 'Lexus', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return gasket IS fitted (turbo engine); its number was not verified in this build - the gasket form is matched to the one removed before ordering. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-19 whole-car research for batches 1589-1593, TX 350 engine/cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Infiniti', model: 'Q50', engine: '3.0L Twin-Turbo V6 (VR30DDTT)', y0: 2016, y1: 2022,
-title: 'Turbo Oil Return Gasket - 2016-2022 Infiniti Q50 3.0L Twin-Turbo V6 (VR30DDTT) (HELD)',
-oemBrand: 'Infiniti', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Infiniti', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Infiniti', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> turbo oil return gaskets ARE fitted; their number was not verified in this build - gaskets are renewed whenever a return pipe is removed. Held honestly: no number for this part was verified in a primary Nissan/Infiniti source read in this build (the 2026-12-20 whole-car research for batches 1629-1633, Q50 VR30 engine + cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
-title: 'Turbo Oil Return Gasket - 2016-2021 Honda Civic (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return gasket IS fitted at the return flange on the turbo models; its number was not verified in this build - the gasket is renewed whenever the return pipe comes off, never reused, because a return leak imitates a turbo failure. TURBO ONLY: this part exists only on the turbocharged models of this generation (1.5L Turbo and Type R 2.0L Turbo) - the 2.0L naturally aspirated models do not carry it. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-21 whole-car research for batches 1726-1730). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Turbo Oil Return Gasket - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return gasket IS fitted on the EcoBoost and PowerBoost forms only; no gasket number was verified in this build - the return gasket is renewed whenever the return pipe is disturbed, and a return leak is proven against the feed and the turbo centre housing before the turbo itself is blamed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1770-1773). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 2019, y1: 2024,
-title: 'Turbo Oil Return Gasket - 2019-2024 Chevrolet Silverado 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return (drain) gasket applies to the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax); no gasket number was verified in this build, so none is printed - a return leak is proven by trace evidence, and a restricted return line is ruled out before a turbo is condemned for oil passing its seals. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1792-1796). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
-title: 'Turbo Oil Return Gasket - 2019-2024 Ram 1500 (HELD)',
-oemBrand: 'Mopar (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Mopar (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return gasket applies ONLY on the 3.0L EcoDiesel form in this range; no gasket number was verified in this build, so none is printed - every disturbed return line gets a new gasket, and a return restriction is ruled out before the turbo seals are blamed. (engines differ - 3.6L V6 Pentastar eTorque, 5.7L V8 HEMI / eTorque, 6.2L supercharged V8 TRX 2021-2024, 3.0L EcoDiesel V6 2020-2023 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-22 whole-car research for batches 1810-1814). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'GMC', model: 'Sierra 1500', y0: 2019, y1: 2024,
-title: 'Turbo Oil Return Gasket - 2019-2024 GMC Sierra 1500 (HELD)',
-oemBrand: 'GM (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'GM (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return (drain) gasket applies to the turbocharged engines in this range (2.7L Turbo and 3.0L Duramax); no gasket number was verified in this build, so none is printed - a return leak is proven by trace evidence, and a restricted return line is ruled out before a turbo is condemned for oil passing its seals. (engines differ - 2.7L Turbo L3B, 4.3L V6 LV3, 5.3L V8 L82/L84, 6.2L V8 L87, 3.0L Duramax diesel LM2/LZ0 - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary GM source read in this build (the 2026-12-22 whole-car research for batches 1828-1832). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
-title: 'Turbo Oil Return Gasket - 2021-2025 Nissan Rogue (HELD)',
-oemBrand: 'Nissan (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Nissan (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return gasket IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no gasket number was verified in this build, so none is printed - a return leak is proven to the joint, and a restricted return impersonates a failed turbo seal, so the return path is proven clear first. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
-title: 'Turbo Oil Return Gasket - 2015-2020 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return gasket IS fitted only on the turbocharged engines in this range, at the turbo-to-block/oil-pan return joint; no gasket number was verified in this build, so none is printed - a return leak is condemned on proven oil tracking at that joint, never assumed from oil elsewhere. (engines differ - 3.5L V6 2015-2017 / 3.3L V6 2018-2020, 2.7L EcoBoost V6, 3.5L EcoBoost V6, 5.0L V8 and 3.0L Power Stroke diesel V6 2018-2020 in the US range catalogued here; turbocharged forms are the EcoBoost and diesel engines only; no hybrid form exists in this range - the hybrid PowerBoost arrives for 2021; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-23 whole-car research for batches 1896-1899). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Turbo Oil Return Gasket - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a turbo oil return gasket is fitted on the 1.5L turbo forms only in this range; the 2.4L and hybrid forms have no turbo and no such part; no number was verified in this build, so none is printed - these seals are renewed whenever the line is disturbed, and a disturbed seal is never reused. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
-title: 'Turbo Oil Return Gasket — 2001–2006 Chevrolet Silverado 2500HD',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2094-2097). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. turbo oil return gasket split by engine (6.0L / 8.1L GAS vs 6.6L Duramax DIESEL), drive and cab/bed form where it applies; the part fitted is proven on the truck before ordering. (2001-2006 Chevrolet Silverado 2500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
-title: 'Turbo Oil Return Gasket — 2020–2024 Toyota Highlander',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
-title: 'Turbo Oil Return Gasket — 2023–2025 Honda CR-V',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
-title: 'Turbo Oil Return Gasket \u2014 2018\u20132024 Jeep Wrangler JL',
-oemBrand: 'Mopar (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Mopar (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
-title: 'Turbo Oil Return Gasket \u2014 2018\u20132022 Honda Accord',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Chevrolet', model: 'Tahoe', y0: 2021, y1: 2024,
-title: 'Turbo Oil Return Gasket \u2014 2021\u20132024 Chevrolet Tahoe',
-oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'GM (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
-title: 'Turbo Oil Return Gasket \u2014 2011\u20132021 Jeep Grand Cherokee',
-oemBrand: 'Jeep (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Jeep (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Jeep (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Grand Cherokee WK2 2011-2021 research, batches 2272-2276). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (3.6L / 5.7L / 6.4L / 6.2L supercharged / 3.0L EcoDiesel), year (2011-2013 vs 2014-2015 facelift vs 2016-2021), drivetrain and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
-title: 'Turbo Oil Return Gasket \u2014 2018\u20132024 Chevrolet Equinox',
-oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
-title: 'Turbo Oil Return Gasket \u2014 2020\u20132025 Ford Escape',
-oemBrand: 'Ford (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Ford (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Nissan', model: 'Altima', y0: 2019, y1: 2025,
-title: 'Turbo Oil Return Gasket \u2014 2019\u20132025 Nissan Altima',
-oemBrand: 'Nissan (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Nissan (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Nissan (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-26 Altima 2019-2025 research, batches 2293-2297). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.0L VC-Turbo KR20DDET (2019-2024); the 2.5L PR25DD is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L PR25DD / 2.0L VC-Turbo 2019-2024), drivetrain (FWD vs AWD - AWD is 2.5L only and AWD-only hardware does not exist on FWD cars), year (2025 is 2.5L only, with the 2.5L oil capacity step) and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Subaru', model: 'Outback', y0: 2020, y1: 2025,
-title: 'Turbo Oil Return Gasket \u2014 2020\u20132025 Subaru Outback',
-oemBrand: 'Subaru (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Subaru (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Outback 2020-2025 research, batches 2298-2302). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.4L FA24 Turbo (XT / Wilderness, 2020-2025); the 2.5L FB25 is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L FB25 / 2.4L FA24 Turbo XT-Wilderness), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2025,
-title: 'Turbo Oil Return Gasket \u2014 2020\u20132025 Ford Explorer',
-oemBrand: 'Ford (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Ford (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
-title: 'Turbo Oil Return Gasket \u2014 2018\u20132025 Honda Odyssey',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 Odyssey 2018-2025 research, batches 2314-2318). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (Honda 10-speed vs ZF 9-speed 2018-2019 - ATF-Type 2.0 vs 3.1, never interchangeable), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'turbo-oil-return-gasket', make: 'Jeep', model: 'Cherokee', y0: 2019, y1: 2023,
-title: 'Turbo Oil Return Gasket \u2014 2019\u20132023 Jeep Cherokee',
-oemBrand: 'Jeep (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
-rows: [
-{ brand: 'Jeep (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Jeep (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26010,28503,28905,29849,30279,30512,30693,30893,31109,31447,31673,34296,36471,36758,37499,37800,38086,39319,39937,40235,40544,40847,41452,41749,42047]);
-RPF_REGISTER("g|1967", [
+RPF_REGISTER("g|1966", [
 {
 partId: 'starter', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Starter — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -1150,7 +898,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26168,29690,33859,33947,33968,37425]);
-RPF_REGISTER("g|2103", [
+RPF_REGISTER("g|2102", [
 {
 partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Return Gasket — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -1252,7 +1000,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no turbo variant in this generation (the turbo Forester XT ended with the previous generation; every SK car is the naturally aspirated FB25) - there is no turbo oil return gasket. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33452,34191,34605,35851,36181,38398,38710,39017,39630,41146]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'High-Pressure Fuel Pump — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1294,7 +1042,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no high-pressure fuel pump. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34195,36254,38485,39094]);
-RPF_REGISTER("g|2185", [
+RPF_REGISTER("g|2184", [
 {
 partId: 'injector-seal-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Injector Seal Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

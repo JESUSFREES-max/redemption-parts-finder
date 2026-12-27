@@ -966,7 +966,7 @@ rows: [
 companion: '<b>Held honestly on the capacity:</b> no Lexus manual or primary source stating a washer reservoir capacity for the RX 350 was verified in any year — this entry is new to the RX 350 in this catalog — so no capacity is printed. Use an appropriate non-abrasive windshield washer fluid, fill to the neck and stop, and never run the pump dry. Generic capacity sites print RX washer numbers with no manual citation — not verification. Grey rows are placeholders only.'
 }
 ], [6391,21139,21140,21141,21142,21143,21144,21145,21146,21147,21148,21149,21150,21151,21152,21153,21154,21155,21156,21157,21158,21159]);
-RPF_REGISTER("g|1020", [
+RPF_REGISTER("g|1021", [
 {
 partId: 'fuel-filler-cap', make: 'Lexus', model: 'RX 350h', motor: 'Hybrid', y0: 2025, y1: 2025,
 title: 'Fuel Filler Cap — 2025 Lexus RX 350h (Screw Cap, Click; Pressurized Tank)',
@@ -988,7 +988,7 @@ rows: [
 companion: 'Owner manual contents p.163: <b>opening the fuel tank cap p.205</b> — this car is documented with a cap section, not sold as capless. Guide p.48: fuel tank cap gasket visually inspect for <b>cracks, deterioration and damage</b>, replace if necessary; charts inspect cap gasket with fuel system. Cap/gasket numbers and tether HELD; no universal cap claim. Grey rows.'
 }
 ], [11589,12188]);
-RPF_REGISTER("g|1036", [
+RPF_REGISTER("g|1037", [
 {
 partId: 'engine-oil', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Engine Oil — 2024 Ford F-350 (Gas 5W-30 8.0 qt; Diesel 10W-30 WSS-M2C171-F1 15.0 qt)',
@@ -1010,7 +1010,7 @@ rows: [
 companion: 'Manual engine-oil sections pp.526-531, variant All for each stated engine: 6.8L and 7.3L gas each <b>8.0 qt (7.57 L) with filter, SAE 5W-30 WSS-M2C961-A1</b> XO-5W30-Q1SP/Q1FS, 0W-30 WSS-M2C963-A1 extreme cold only. 6.7L diesel <b>15.0 qt (14.2 L), SAE 10W-30 WSS-M2C171-F1</b> XO-10W30-QSDF; 5W-40 severe duty/B20, 15W-40 B20 alternative, 0W-40 extreme cold, all F1. No supplemental additives. Grey rows.'
 }
 ], [11707,11755]);
-RPF_REGISTER("g|1060", [
+RPF_REGISTER("g|1061", [
 {
 partId: 'spark-plugs', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lincoln Navigator (Set of 6; Number and Gap HELD)',
@@ -1092,7 +1092,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11902,27819,27998,29377,30343,31941,34213,37423]);
-RPF_REGISTER("g|1316", [
+RPF_REGISTER("g|1317", [
 {
 partId: 'transmission-filter', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Transmission Filter — 2025 Toyota Corolla CVT (Serviceability Not Printed)',
@@ -1114,7 +1114,7 @@ rows: [
 companion: 'The 2025 book covers CVT fluid at pp.511 and 454 and inspects CVT fluid in the schedule (pp.495-507) but <b>names no owner-serviceable CVT filter, strainer, pan or gasket</b> — internal and external filter serviceability is <b>NEEDS CONFIRMATION</b> from Nissan service information before any filter kit is sold for this car. Do not confuse this with the in-tank fuel filter, which the book calls maintenance-free at p.492. Grey rows.'
 }
 ], [13802,14138]);
-RPF_REGISTER("g|1367", [
+RPF_REGISTER("g|1368", [
 {
 partId: 'coolant-reservoir', make: 'Toyota', model: 'Highlander', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Coolant Reservoir — 2025 Toyota Highlander 2.4L Turbo (FULL / LOW Lines)',
@@ -1216,7 +1216,7 @@ rows: [
 companion: '<b>Held honestly:</b> no coolant reservoir part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the genuine 2025 Owner Manual (p.405-406, read first-hand in the batch 1311 run) gives the system this reservoir serves — <b>15.5 qt (14.7 L) standard duty trailer tow; 15.85 qt (15 L) heavy duty trailer tow</b>, Motorcraft Yellow Prediluted VC-13DL-G to WSS-M97B57-A2. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14377,14463,14496,14529,14584,14656,14824,17629,22198,25682]);
-RPF_REGISTER("g|2120", [
+RPF_REGISTER("g|2119", [
 {
 partId: 'fog-light-bulbs', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Fog Light Bulbs — 1999–2006 Chevrolet Silverado 1500 (HELD)',
@@ -1238,7 +1238,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. fog lamps were an option form on this range - trucks without the option have no fog bulb to buy; on fitted trucks the bulb splits by lamp form. LED EVERYTHING (De, 2026-12-22): a verified LED upgrade matched to this car\'s verified bulb size is owed as the De\'s Pick row for this entry, ahead of the stock bulb - the LED hunt is owed behind the best-value gate. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [33940,34718]);
-RPF_REGISTER("g|2209", [
+RPF_REGISTER("g|2208", [
 {
 partId: 'transmission-dipstick', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Transmission Dipstick — 2019–2024 Ram 1500',

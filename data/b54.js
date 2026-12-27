@@ -298,7 +298,7 @@ rows: [
 companion: '<b>Held on the rating, carried on the rule:</b> the 2025 layer verified <b>electric vehicle cooling system pressure caps are tamper-resistant and must be fully installed on the coolant surge tanks at all times</b>; coolant only by a qualified technician. There are separate HV battery, power-electronics and cabin-heater loops — <b>not one radiator cap</b> like a gas Honda. Pressure rating and cap numbers were never verified — HELD. Grey rows are placeholders only.'
 }
 ], [10886,10922,21223]);
-RPF_REGISTER("g|993", [
+RPF_REGISTER("g|994", [
 {
 partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2025, y1: 2025,
 title: 'Chassis Lubrication — 2025 Silverado 2500HD (NLGI #2 LB or GC-LB)',
@@ -340,7 +340,7 @@ rows: [
 companion: 'Spec <b>verified for 2026</b>: the 2026 manual Recommended Fluids table (p.291) specifies <b>chassis lubrication — lubricant meeting requirements of NLGI #2, Category LB or GC-LB</b> (hood latch assembly takes the same spec); key lock cylinders and hinges take Multi-Purpose Lubricant, Superlube. This is a specification entry, not a grease part-number claim. Grey rows.'
 }
 ], [11340,11671,11743,20509]);
-RPF_REGISTER("g|1196", [
+RPF_REGISTER("g|1197", [
 {
 partId: 'spark-plugs', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Volkswagen Tiguan 2.0L TSI (80,000 Miles or 6 Years)',
@@ -362,7 +362,7 @@ rows: [
 companion: 'Booklet Additional Maintenance table, Jetta named in the 2025 schedule summaries: <b>spark plugs every 80,000 miles or 6 years</b> — the Golf R in the same table is 40,000/4 years, do not borrow its interval or plug. Four plugs, replaced as a set. <b>Number HELD for 2025:</b> this catalog carries VW 05E 905 602 = NGK ILKER7A8EGS (95929) for 2022-2024 with its own VIN caveat; no 2025 primary confirms it — <b>NEEDS CONFIRMATION</b>. Gap and torque also held. Grey rows.'
 }
 ], [12942,14277]);
-RPF_REGISTER("g|1344", [
+RPF_REGISTER("g|1345", [
 {
 partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Wheel Hubs / Bearings — 2025 Chevrolet Equinox 1.5L Turbo LSD (By Corner)',
@@ -434,7 +434,7 @@ rows: [
 companion: '<b>Verified for 2024:</b> the 2024 Sportage book\'s Tires and wheels table, read first-hand this run via its published transcription, prints the wheel lug nut torque for any wheel work on this car: <b>79 ~ 94 lbf-ft (11 ~ 13 kgf-m, 107 ~ 127 N-m)</b>. Hub and bearing numbers, bolt patterns and ABS tone integration are <b>not printed</b> in that book — HELD by corner, drive and VIN; driven vs non-driven hub sameness (front hubs drive on both cars; the rear hubs drive only on AWD) is <b>NEEDS CONFIRMATION</b> — never sell a front hub for a rear corner, or an FWD rear hub for an AWD car, on look-alike. Grey rows.'
 }
 ], [14186,14213,22517,22557,22597,22639,25603]);
-RPF_REGISTER("g|1380", [
+RPF_REGISTER("g|1381", [
 {
 partId: 'cooling-fan', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Cooling Fan — 2025 Volkswagen ID.4 (Temperature-Controlled, Can Start By Itself) — HELD',
@@ -476,7 +476,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Hyundai primary source read this run prints a cooling-fan number for the 2026 Ioniq 5. Fan/shroud splits with trim and heat-pump equipment are service data, HELD by VIN; an EV6 fan module is <b>NEEDS CONFIRMATION</b>, never assumed interchangeable. Grey rows are placeholders only.'
 }
 ], [14619,14764,14829,22081]);
-RPF_REGISTER("g|1390", [
+RPF_REGISTER("g|1391", [
 {
 partId: 'front-brake-pads', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Front Brake Pads — 2025 Mercedes-Benz GLC (By Variant/VIN) — HELD',
@@ -538,7 +538,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a pad set number to the 2026 U11, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front pad set <b>34106876245</b> from BMW NA\'s F48 bulletin — carried only. Pads split by trim and brake option: the M35i\'s brakes are not assumed to be the xDrive28i\'s — read the caliper and order by VIN and brake option. Pads are replaced as an <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [14695,15878,22995,23023,23061,23177]);
-RPF_REGISTER("g|1450", [
+RPF_REGISTER("g|1451", [
 {
 partId: 'washer-fluid', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Windshield Washer Fluid — 2025 Porsche Macan (Washer Fluid Only — Reservoir Capacity HELD)',
@@ -570,7 +570,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the reservoir capacity — no Porsche primary source read this run prints one for 2026, so none is published; fill to the neck and check for leaks if the level drops repeatedly. Fill the washer reservoir with <b>windshield washer fluid only</b> (a water/washer-fluid mix suited to the season; never engine coolant, never plain water in freezing weather). Headlight-washer cars draw from the same reservoir (carried context from the 2025 layer). Grey rows are placeholders only.'
 }
 ], [15468,15538,23118]);
-RPF_REGISTER("g|1516", [
+RPF_REGISTER("g|1517", [
 {
 partId: 'ac-compressor', make: 'Mercedes-Benz', model: 'S-Class', y0: 2025, y1: 2025,
 title: 'A/C Compressor — 2025 Mercedes-Benz S-Class (By VIN) — HELD',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Genesis primary source read this run prints a part number for this item on the 2026 car. Compressor numbers are HELD by VIN. (Refrigerant spec itself is already catalogued for 2022-2025 and is not repeated or re-dressed here.) Grey rows are placeholders only.'
 }
 ], [16567,22392]);
-RPF_REGISTER("g|1811", [
+RPF_REGISTER("g|1812", [
 {
 partId: 'ignition-coils', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -624,7 +624,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a coil number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. One pencil coil per cylinder (4 total), each on its plug; there are no plug wires. Confirm by VIN in the Subaru parts catalog and match against the part removed before ordering; swap a suspect coil to another cylinder to see whether the misfire follows it before buying anything. Grey rows are placeholders only.'
 }
 ], [22653,22733,22774]);
-RPF_REGISTER("g|2113", [
+RPF_REGISTER("g|2112", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 1500', engine: '4.3L V6 GAS', y0: 1999, y1: 2004,
 title: 'Fuel Filter — 1999–2004 Chevrolet Silverado 1500 (4.3L V6 GAS)',
@@ -676,7 +676,7 @@ rows: [
 companion: 'ACDelco GF626 listed for VIN G in the 2001-2003 gasoline tables. Scoped 2001-2004 as read. Verified in the Chevrolet Silverado owner manual Normal Maintenance Replacement Parts table for that year (read first-hand in this build). Scoped exactly as the manual scopes it - do not carry this number to other years. Confirm by VIN before ordering. Grey rows - live rows owed behind the best-value gate.'
 }
 ], [33916,33917,33918,33919,33920]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'head-gasket-set', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Head Gasket Set — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

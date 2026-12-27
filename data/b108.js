@@ -225,7 +225,7 @@ rows: [
 companion: 'Spec <b>carried</b> from the verified 2024–2025 Prologue layer: at every <b>12,000 km (7,500 mi)</b> tire rotation, <b>lubricate body components</b>; the 2025 manual\'s fluids table names <b>Key Lock Cylinders, Hood and Liftgate Hinges — Multi-Purpose Lubricant, Superlube</b>. This is hinges/latches/body hardware, <b>not</b> a chassis grease-zerk service and not suspension grease. Part number HELD in every year. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
 ], [10888,10943,21212]);
-RPF_REGISTER("g|1122", [
+RPF_REGISTER("g|1123", [
 {
 partId: 'spare-tire', make: 'GMC', model: 'Terrain', y0: 2025, y1: 2025,
 title: 'Compact Spare Tire — 2025 GMC Terrain (If Equipped; AWD Limits)',
@@ -297,7 +297,7 @@ rows: [
 companion: 'Disclosure: the spare rules here are <b>CARRIED</b> — they stand on this catalog\'s 2025 Encore GX verification (compact spare if equipped at <b>60 psi</b>, temporary use, <b>50 mph</b> limit, full-size tire fitted as soon as possible), and Buick Pressroom\'s 2026 sheet confirms the spare-if-equipped framing (the TPMS tire fill alert <b>excludes the spare tire, if equipped</b>) — carried, not re-verified page-by-page for 2026. Whether YOUR car carries a spare, and its size, are by equipment/label — <b>NEEDS CONFIRMATION</b> on the car, size HELD. Grey rows.'
 }
 ], [12257,12289,12992,13151,20477,20560,20645]);
-RPF_REGISTER("g|1250", [
+RPF_REGISTER("g|1251", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Palisade', y0: 2025, y1: 2025,
 title: 'Exhaust Pipe / Mid-Pipe — 2025 Hyundai Palisade',
@@ -319,7 +319,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust pipe part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 manual (p.188, batch 1311 run) splits this truck by body length — 23.6 gal Base / 27.8 gal Expedition MAX tank — and exhaust sections split the same way; confirm body length and VIN, never quote one section size for both bodies. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13412,25687]);
-RPF_REGISTER("g|1294", [
+RPF_REGISTER("g|1295", [
 // Batch 773: Hyundai Tucson 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
@@ -354,7 +354,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2024:</b> the 2024 Kia Sportage Owner Manual specifications chapter, read first-hand this run via its published transcription, lists <b>one gas engine — Smartstream G2.5 GDi, 2,497 cc (152.3 cu in), bore x stroke 88.5 x 101.5 mm, firing order 1-3-4-2, 4 cylinders inline</b>; the book prints the displacement as 2,497 (152.3) under a [cu in (cc)] heading — the unit labels are reversed in the book (the same quirk the live 2025 layer disclosed), values left as the car actually is. Same chapter: <b>wheelbase 108.5 in, GVW 4,674 lb FWD / 4,850 lb AWD</b>. EPA FuelEconomy.gov independently confirms the 2024 US gas car: 2.5 L, 4 cyl, Automatic (S8), Regular Gasoline (FWD 28/25/33 mpg, AWD 25/23/26). <b>Fence:</b> Hybrid/PHEV (1.6 T-GDi, separate book, inverter coolant) never sells here; global 2.0/1.6T/diesel cars are not US gas Sportages, and the 2017-2022 QL car (2.4L/2.0T) is a different generation. Engine code/output are not printed in the specifications table read this run and stay HELD. Tucson and 2023/2025 interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13696,13730,25558]);
-RPF_REGISTER("g|1715", [
+RPF_REGISTER("g|1716", [
 {
 partId: 'exhaust-manifold', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Exhaust Manifold — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -376,7 +376,7 @@ rows: [
 companion: '<b>Held honestly:</b> no exhaust manifold or manifold-gasket number for the 2026 Atlas was verified this run. The manifold feeds the turbocharger — order by VIN and plan gaskets and one-time-use hardware with the job. Grey rows are placeholders only.'
 }
 ], [20758,21020]);
-RPF_REGISTER("g|1965", [
+RPF_REGISTER("g|1964", [
 {
 partId: 'strut-mount', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Strut Mount — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26160,26424,29682,29907,31066,31290]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2045", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -600,7 +600,7 @@ rows: [
 companion: '<b>Verified negative:</b> no hybrid variant is catalogued for this generation - every generation entry is scoped to the conventional gasoline engines (2.4L / 3.2L / 2.0L Turbo), so there is no hybrid battery cooling fan. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -800,5 +800,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 Odyssey 2018-2025 research, batches 2314-2318). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (Honda 10-speed vs ZF 9-speed 2018-2019 - ATF-Type 2.0 vs 3.1, never interchangeable), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Transmission Dipstick \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509,38819,39739,40038,40338,40650,40949,41250,41553,41849]);
+], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509,38819,39739,40038,40338,40650,40949,41250,41553,41849,42442]);

@@ -509,7 +509,7 @@ rows: [
 companion: 'Manual p.217 warning: cooling fan <b>may start at any time, including during charging</b>; when working near it disconnect fan motor lead and place start button OFF; temperature-controlled. Fuse <b>F07 100 Amp RAD FAN</b> (p.223). Keep radiator/condenser front clean, gently spray condenser vertically if dirty (pp.217/219). Active grille shutter shares F69 10 A among loads (p.227). Fan diameter, motor/module, shroud and part numbers HELD; 100 A fuse is circuit protection, not a motor rating to shop by. Grey rows.'
 }
 ], [10903,11243]);
-RPF_REGISTER("g|1145", [
+RPF_REGISTER("g|1146", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Blazer 3.6L V6 (LGX, VIN S, Automatic)',
@@ -541,7 +541,7 @@ rows: [
 companion: '2025 GM Cadillac XT6 Owner Manual 87847590 C (GMNA-Localizing-U.S./Canada-18213716, 2024 GM LLC, GM contentdelivery) p.366 lists <b>3.6L V6 (LGX), VIN code S, Automatic</b>, plug gap 0.80-0.90 mm. P.364: eighth VIN character is the engine code. Belt routing p.367. Towing p.276 is equipment-split: <b>without Trailer Package 1,000 lb, GCWR 6,001 lb, tongue 100 lb; with Trailer Package 4,000 lb (1,814 kg), GCWR 9,094 lb, tongue 400 lb</b> — verify the package by VIN/RPO, never by engine alone. Output, trims and gear count HELD; earlier-year interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12377,12649,12871]);
-RPF_REGISTER("g|1226", [
+RPF_REGISTER("g|1227", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Sonata', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Hyundai Sonata 2.5L (Set Of 4, Number Held)',
@@ -573,7 +573,7 @@ rows: [
 companion: 'Plan pp.323-326: <b>replace spark plugs — 2.0L, mileage-based only, yearly intervals do not apply</b> (footnote). Set of 4. No plug number, gap, heat range or torque in this book — HELD; never borrow the live 3.6L plug or a Wrangler 4xe plug, interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13228,13366,13369]);
-RPF_REGISTER("g|1293", [
+RPF_REGISTER("g|1294", [
 {
 partId: 'tail-light-assembly', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
 title: 'Rear Lamp Assemblies — 2025 Ford Bronco (By Side/Equipment)',
@@ -605,7 +605,7 @@ rows: [
 companion: 'P.392 rear turn 21 W amber, back-up 16 W, rear marker (bulb type) 5 W; stop/tail not in the bulb table and LED per pp.334-335. Trunk-lid sedan lamps — hatchback lamps <b>NEEDS CONFIRMATION</b> at best. Positions HELD by VIN. Grey rows.'
 }
 ], [13692,13779,13828]);
-RPF_REGISTER("g|1679", [
+RPF_REGISTER("g|1680", [
 {
 partId: 'fuses-relays', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Toyota Sequoia (Engine-Compartment Type A and Type B Boxes Plus Passenger-Side Panel — Verified for 2026 in the 2026 Owner\'s Manual; Ratings Held to the Box Covers)',
@@ -627,7 +627,7 @@ rows: [
 companion: 'Boxes and rule <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Checking and replacing fuses, printed p.506): replace a blown fuse with a <b>new fuse of an appropriate amperage rating — the rating is found on the fuse box lid</b> — and <b>always use a genuine Lexus fuse or equivalent</b>; only a type A fuse is removed with the pullout tool. The do-it-yourself list (p.478) repeats the rule: a fuse <b>with the same amperage rating as the original</b>. Individual circuit ratings are HELD to the box lids of the truck in front of you rather than printed from another source. Grey rows.'
 }
 ], [19889,20029]);
-RPF_REGISTER("g|1708", [
+RPF_REGISTER("g|1709", [
 {
 partId: 'tpms-sensor', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Chevrolet Trailblazer (System With Tire Fill Alert Verified for 2026 — Sensor Number HELD)',
@@ -659,7 +659,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20559,20582,20644]);
-RPF_REGISTER("g|1941", [
+RPF_REGISTER("g|1942", [
 {
 partId: 'timing-belt-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Belt Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -709,9 +709,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Timing Belt Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-belt-kit', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Timing Belt Kit \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Timing Belt Kit - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Timing Belt Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Timing Belt Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25961,38668,39588,41410,42007]);
-RPF_REGISTER("g|2024", [
+], [25961,38668,39588,41410,42007,42305]);
+RPF_REGISTER("g|2023", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -733,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29715,30163]);
-RPF_REGISTER("g|2052", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'clutch-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -913,9 +923,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> every KL Cherokee runs the ZF 948TE 9-speed automatic (transmission-fluid entry) - there is no clutch fluid. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Clutch Fluid \u2014 2021\u20132023 Hyundai Santa Fe (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual transmission is catalogued for this generation - the catalogued gearboxes are the 8-speed automatic, the 2.5T 8-speed wet DCT and the hybrid 6-speed automatic - there is no clutch fluid. (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574,41873,42172]);
-RPF_REGISTER("g|2087", [
+], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574,41873,42172,42464]);
+RPF_REGISTER("g|2086", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',

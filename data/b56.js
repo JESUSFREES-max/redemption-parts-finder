@@ -278,7 +278,7 @@ rows: [
 companion: '<b>CR2450 is carried</b> from this catalog\'s live Tundra entries — verified there from the 2022-2024 manuals and printed again in the live 2025 entry from the 2025 book (CR2450, plus terminal up); the 2026 key-battery page was not paged first-hand this run, so the cell is labelled carried, confirm against the cell coming out of YOUR key. <b>Trap:</b> not the CR2032 most Toyota fob listings assume — the cells do not interchange. Grey rows.'
 }
 ], [6481,17298,17346,17473,17604]);
-RPF_REGISTER("g|1186", [
+RPF_REGISTER("g|1187", [
 {
 partId: 'power-steering-fluid', make: 'Chevrolet', model: 'Malibu', y0: 2025, y1: 2025,
 title: 'Power Steering Fluid — 2025 Chevrolet Malibu (NONE: Electric EPS)',
@@ -520,7 +520,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Murano in this catalog\'s Batch 746 from the 2025 Owner\'s Manual OM25EA 0Z53U1, same new generation; not yet re-read in the 2026 book, so treat as carried, not 2026-verified. 2025 book p.418: <b>electric power steering</b>, and the capacities table carries no steering fluid at all — a change from the 2015-2024 Murano, whose books specified Genuine NISSAN E-PSF. <b>Do not sell E-PSF for this car.</b> Heavy steering is an electrical diagnosis. Rack/column type and numbers HELD. Grey rows are placeholders only.'
 }
 ], [12734,12764,12804,12831,12896,12929,12988,13046,13145,13184,13204,13250,13318,13344,13483,17305,17348,17365,17475,17519,17558,17914,19429,21876]);
-RPF_REGISTER("g|1496", [
+RPF_REGISTER("g|1497", [
 {
 partId: 'spark-plugs', make: 'Mercedes-Benz', model: 'E-Class', engine: '3.0L I6 (M256)', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Mercedes-Benz E 450 4MATIC (Set of 6 — Plug Number HELD, Order by VIN)',
@@ -592,7 +592,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 number, so none is printed or gap for the 2026 B58 cars, so neither is printed — the same hold as the 2025 layer, which refused to carry the pre-LCI B58 plug across generations or models. Job quantity <b>set of 6</b>; this entry serves both B58 cars. Order by VIN and match a plug removed. Grey rows.'
 }
 ], [15861,15862,16541,21979,22978,22979,23018]);
-RPF_REGISTER("g|1724", [
+RPF_REGISTER("g|1725", [
 {
 partId: 'valve-cover-gasket', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Valve Cover Gaskets — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -614,7 +614,7 @@ rows: [
 companion: '<b>Held honestly:</b> no valve cover gasket number for either bank of the 2026 Expedition\'s V6 was verified this run. The job quantity is a <b>pair — one gasket per bank</b> — plus plug-tube seals where fitted, all by VIN; a seal audit is owed with the job. Grey rows are placeholders only.'
 }
 ], [20884,20923]);
-RPF_REGISTER("g|1725", [
+RPF_REGISTER("g|1726", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Turbochargers — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -636,7 +636,7 @@ rows: [
 companion: '<b>Held honestly:</b> the <b>twin-turbo 3.5L EcoBoost application is verified for 2026</b> (live engine-specs entry: standard <b>400 hp / 480 lb-ft</b>, High-Output <b>440 hp / 510 lb-ft</b>), but no turbocharger number for either side was verified this run. Left and right are separate numbers — confirm by side and VIN, and plan feed/return seals and gaskets with the job. Grey rows are placeholders only.'
 }
 ], [20886,20925]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'crank-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Crankshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -668,7 +668,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the crankshaft position sensor on this car is covered in the crankshaft-position-sensor entry - order from that entry. This general view exists so the sensor is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29473,29627,30044]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'cam-position-sensor', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Camshaft Position Sensor (general view) - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -700,3 +700,26 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the camshaft position sensors on this car are covered in the camshaft-position-sensor entry - order from that entry. This general view exists so the sensors are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29474,29628,30045]);
+RPF_REGISTER("g|2210", [
+{
+partId: 'headlight-bulb', make: 'Jeep', model: 'Cherokee', y0: 2019, y1: 2023,
+title: 'Headlight Bulb \u2014 2019\u20132023 Jeep Cherokee (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Headlight Bulb - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Headlight Bulb - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Headlight Bulb - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the exterior-light-bulbs entry states exterior lamps are LED and there is no replaceable headlamp bulb to order - a dead headlamp is an LED-assembly / power / ground / module diagnosis. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2327: Hyundai Santa Fe 2021-2023 whole-car build - 2026-12-27
+{
+partId: 'headlight-bulb', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Headlight Bulb \u2014 2021\u20132023 Hyundai Santa Fe (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Headlight Bulb - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Headlight Bulb - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Headlight Bulb - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the exterior-light-bulbs entry lists LED headlamps for 2021-2023 - there is no replaceable headlamp bulb to order (serviceable signal bulbs are catalogued separately); a dead headlamp is an LED-assembly / power / ground / module diagnosis. (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+}
+], [42186,42477]);

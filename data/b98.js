@@ -277,7 +277,7 @@ rows: [
 companion: 'Schedule p.293: <b>replace Air Conditioning Desiccant every seven years</b>; system requires maintenance every seven years, desiccant helps longevity and efficient operation, service can be complex — see dealer. This loop also supports HV battery cooling (p.240), so refrigerant work is not cabin-only. Location, seals, oil and number HELD. Grey rows.'
 }
 ], [10776,11035,11156,11207]);
-RPF_REGISTER("g|983", [
+RPF_REGISTER("g|984", [
 {
 partId: 'transmission-fluid', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Electric Drive Unit Fluid — 2026 Cadillac Vistiq (DEXRON ULV; Severe Service 45,000 Miles)',
@@ -309,7 +309,7 @@ rows: [
 companion: 'Manual p.371: automatic transmission <b>DEXRON ULV</b> — not DEXRON-VI, not DEXRON-HP, and emphatically not the DEXRON III the same table assigns to the manual gearbox. P.296: no dipstick, a leak is the only reason for fluid loss, a special check/change procedure, wrong fluid may damage the vehicle. P.368 severe service: <b>fluid and filter every 45,000 mi</b>; no normal-service automatic interval was read in the pp.366-368 normal list, so none is claimed. Which automatics sit behind LSY, LGY and LT4 (Blackwing plate says 10-speed, p.374), capacities, filter form and seals HELD by VIN. Grey rows.'
 }
 ], [11176,11739,12452]);
-RPF_REGISTER("g|1023", [
+RPF_REGISTER("g|1024", [
 {
 partId: 'spark-plugs', make: 'Lexus', model: 'IS 500', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Lexus IS 500 (DENSO FK20HBR-J8 Iridium, 0.8 mm, Do Not Gap)',
@@ -331,7 +331,7 @@ rows: [
 companion: 'Manual p.443, LC500 column: <b>DENSO FK20HBR-J8</b>, gap <b>0.031 in. (0.8 mm)</b>; <b>iridium-tipped only, do not adjust the gap</b>. Price a set of 8. <b>Trap in the same table:</b> LC500h is FK20HBR8 without the -J, same gap — easy to cross, different plug. Toyota-box number and interval HELD. Counterfeit floor on any hunt. Grey rows.'
 }
 ], [11612,11850]);
-RPF_REGISTER("g|1231", [
+RPF_REGISTER("g|1232", [
 // Batch 761: Cadillac Escalade 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Cadillac', model: 'Escalade', engine: '6.2L V8', y0: 2025, y1: 2025,
@@ -354,7 +354,7 @@ rows: [
 companion: 'Manual p.412: <b>6.2L V8 L87, VIN code L, spark plug gap 0.95-1.10 mm (0.037-0.043 in)</b> — the same gap as the 5.3L in this book, preset, do not re-gap. The 6.2L has its own fuel page (premium recommended, see the live fuel entry) and its own coolant capacity (15.1 qt, split entry below). Diesel fenced to the Duramax supplement. Grey rows.'
 }
 ], [13293,14305]);
-RPF_REGISTER("g|1358", [
+RPF_REGISTER("g|1359", [
 // Batch 792: Honda HR-V 2025 — built 2026-12-11.
 {
 partId: 'rear-brake-pads', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
@@ -387,7 +387,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Honda catalog or brake-maker line pinning a rear pad set number to the Prologue was verified in any year. The rear calipers integrate the electric parking brake — put the EPB in service mode before pushing pistons back. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14339,21053,21225]);
-RPF_REGISTER("g|1369", [
+RPF_REGISTER("g|1370", [
 {
 partId: 'spark-plugs', make: 'Ford', model: 'Maverick', motor: 'Gas', engine: '2.0L EcoBoost', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Ford Maverick 2.0L EcoBoost (SP-597-X, Set of 4)',
@@ -429,7 +429,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> Motorcraft <b>SP-597-X</b> and the gap <b>0.65-0.75 mm (0.026-0.030 in)</b> are carried from this catalog\'s live 2025 Maverick EcoBoost entry (2025 manual Motorcraft Parts table p.370 and Engine Specifications p.368) — the 2026 book\'s parts table (p.375) and engine-specification pages (pp.373-374) were located in its table of contents this run but their contents were not read first-hand, so both number and gap are labelled carried for 2026, confirm by VIN. Job quantity is a <b>set of 4</b>. <b>Trap:</b> the 2022-2024 EcoBoost plug was SP-594. Counterfeit caution applies to iridium plugs — buy traceable. Grey rows.'
 }
 ], [14416,14726,16460,18259]);
-RPF_REGISTER("g|1375", [
+RPF_REGISTER("g|1376", [
 {
 partId: 'cooling-fan', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
 title: 'Cooling Fan — 2025 Nissan Versa (1.6L, Automatic Electric Fan) — HELD',
@@ -461,7 +461,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cooling fan part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 book (p.405) splits cooling capacity by tow duty — <b>15.5 qt standard / 15.85 qt heavy duty trailer tow</b> — so fan and shroud hardware is confirmed by tow equipment and VIN, never by model name alone. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [14531,14564,25683]);
-RPF_REGISTER("g|1407", [
+RPF_REGISTER("g|1408", [
 {
 partId: 'headlight-bulb', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
 title: 'Headlight Bulbs — 2025 Lexus ES (NONE: LED, Dealer Replacement; Single-Beam vs Triple-Beam)',
@@ -503,7 +503,7 @@ rows: [
 companion: '2025 Sorento gas Owner Manual, Specifications Bulb wattage table, read first-hand: on <b>both lamp types (Type A and Type B), high beam, low beam, position/daytime running lamps and front fog lamps are all LED</b> — there is no replaceable headlight bulb on the 2025 gas car, and no H11, 9005 or similar bulb should be bought for it. The only front bulb on the car is the Type A turn signal (see the exterior-light-bulbs entry). A failed headlight is a lamp-unit diagnosis by VIN — assembly numbers HELD. Grey rows.'
 }
 ], [14886,14949,14990,15024]);
-RPF_REGISTER("g|1526", [
+RPF_REGISTER("g|1527", [
 {
 partId: 'oil-filter', make: 'Hyundai', model: 'Tucson', engine: '2.5L', motor: 'Gas', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Hyundai Tucson 2.5L (Cartridge 26350-2S000 — Carried from the Live Catalog Maker-Verified NX4 Entry)',
@@ -525,7 +525,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 2026 owner\'s manual prints no oil-filter part number, so this entry carries <b>26350-2S000</b> (current kit 26350-2S001) from this catalog\'s live 2024-2025 Santa Fe entry, where WIX / Premium Guard application data for this filter family names the Santa Fe 2.5L through 2026 — labelled carried for this entry, confirm by VIN. Cartridge service kit — drain the housing cap first. <b>Trap:</b> the Hybrid takes a different cartridge, 26350-2M000 (own entry), and no spin-on fits this generation. Changed with the oil at every service. No verified specific listing yet — grey rows.'
 }
 ], [16982,17106]);
-RPF_REGISTER("g|1732", [
+RPF_REGISTER("g|1733", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Electric Parking Brake — 2026 Toyota Sequoia (Switch-Operated Electric Parking Brake Verified for 2026 in the 2026 Owner\'s Manual — Actuator Numbers HELD)',
@@ -547,7 +547,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: 2026 Expedition specification data read this run lists <b>4-wheel disc brakes with an electric parking brake</b> as standard equipment across the trims — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand (rear pads are held in their own live entry). Actuator, caliper and switch numbers and the service procedure are HELD for Ford service information. Grey rows are placeholders only.'
 }
 ], [20906,20947]);
-RPF_REGISTER("g|1758", [
+RPF_REGISTER("g|1759", [
 {
 partId: 'inverter-water-pump', make: 'Toyota', model: 'Tacoma', motor: 'Hybrid', engine: '2.4L Hybrid', y0: 2026, y1: 2026,
 title: 'Inverter / Power Control Unit Water Pump — 2026 Toyota Tacoma Hybrid i-FORCE MAX (Separate 2.4 qt SLLC Circuit — Number HELD) (CARRIED — Verified for 2026 in Batch 886, Same Generation)',
@@ -569,7 +569,7 @@ rows: [
 companion: 'The power control unit has its own coolant circuit and reservoir under the hood (motor-compartment layout verified in the Solterra manual\'s component list) and an electric pump serving it, but <b>no pump number or 2026 circuit capacity was read in a Subaru primary source this run</b> — HELD. The outgoing car\'s PCU figures are not carried into this new-platform car.'
 }
 ], [22024,22098]);
-RPF_REGISTER("g|1770", [
+RPF_REGISTER("g|1771", [
 {
 partId: 'front-suspension-strut', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Front Struts — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -601,7 +601,7 @@ rows: [
 companion: 'Kia Media 2026 K4 Hatchback Specifications (read first-hand this run) and Kia.com sedan material (search-read this run) agree: <b>front suspension is a MacPherson strut design on every 2026 trim</b>, and Kia.com adds that GT-Line cars run a <b>sport-tuned suspension</b> — a GT-Line strut is not assumed identical to a base car strut. Strut numbers HELD by trim/VIN. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22061,22112,22259]);
-RPF_REGISTER("g|1809", [
+RPF_REGISTER("g|1810", [
 {
 partId: 'engine-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 air-filter number, so none is printed. The 2026 Getting Started Guide (Subaru of America, read first-hand this run) shows the air cleaner element in the engine-compartment layout but prints no number. This catalog headlines <b>Subaru 16546AA170</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm the 2026 number by VIN or by matching the element removed. <b>Traps, carried as warnings:</b> 16546AA16A is the Outback / Forester / Ascent element — NOT the BRZ — and 15208AA170 is this car oil filter, not its air filter. Grey rows are placeholders only.'
 }
 ], [22650,22771]);
-RPF_REGISTER("g|1959", [
+RPF_REGISTER("g|1958", [
 {
 partId: 'breather-flange-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Breather Flange Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -705,7 +705,7 @@ rows: [
 companion: 'Held: crankcase breathing on these engines routes through the PCV valve (12204-series) and its grommet 90480-18001 in the valve cover - no separate breather flange gasket was identified in a primary Toyota source in this pass. Do not stock a generic breather gasket under this type without an EPC read. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26123,29852,30062,30514,30895,31111,31250,33454]);
-RPF_REGISTER("g|1960", [
+RPF_REGISTER("g|1959", [
 {
 partId: 'coolant-temp-sensor-seal', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Coolant Temp Sensor Seal — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -737,7 +737,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26144,33498,37214]);
-RPF_REGISTER("g|1970", [
+RPF_REGISTER("g|1969", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -899,7 +899,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26205,26864,27018,27240,27449,28105,29313,29478,29945,31358,34224,34378,34685,35949,37592,37892]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1049,9 +1049,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. HYBRID SCOPING: the 3.3L gasoline and 3.3L HEV powertrains exist in the catalogued material only as Police/fleet units explicitly not built as retail here - no retail hybrid entry is catalogued for this generation, so this type is HELD with that scoping, never closed as a generation negative in this build. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Inverter Coolant Hoses \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Inverter Coolant Hoses - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Inverter Coolant Hoses - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Inverter Coolant Hoses - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26596,29126,29657,30075,30295,31688,35867,36197,36484,36770,37512,37813,39033,40250,41466]);
-RPF_REGISTER("g|1995", [
+], [26596,29126,29657,30075,30295,31688,35867,36197,36484,36770,37512,37813,39033,40250,41466,42358]);
+RPF_REGISTER("g|1994", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

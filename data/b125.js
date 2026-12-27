@@ -631,7 +631,7 @@ rows: [
 companion: '2025 manual pp.276-277: best storage is left plugged in (12V maintained daily); long-term <b>keep HV state of charge at 30%, attach an AGM/VRLA compatible tender to the 12-volt battery, keep the remote key more than 3 m (10 ft) away, and do not disconnect the 12-volt battery during storage</b>. BATTERY TOO COLD, PLUG IN TO WARM needs a level 2 charger (p.275 area). Pack kWh/chemistry/numbers HELD, not taken from press specs. Grey rows.'
 }
 ], [10896,10914]);
-RPF_REGISTER("g|1259", [
+RPF_REGISTER("g|1260", [
 {
 partId: 'complete-transmission', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'CVT Transmission — 2025 Nissan Rogue (FWD And AWD, NS-3)',
@@ -653,7 +653,7 @@ rows: [
 companion: 'Specifications: <b>Honda HCF-2, change 3.7 US qt (3.5 L) / 4.1 US qt (3.9 L) by drivetrain footnote</b> (live fluid entry); Info Center ratio <b>2.645-0.405, reverse 2.645-1.800, final drive 5.64</b>, idle-stop. Hybrid two-motor unit (HEVF-Type 1, 4.438) is a different transmission entirely. Code, torque converter and AWD transfer integration HELD; interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13506,13531]);
-RPF_REGISTER("g|1485", [
+RPF_REGISTER("g|1486", [
 {
 partId: 'drive-belt', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Drive Belt — 2025 Land Rover Defender (Belt Number HELD, Order by Engine and VIN)',
@@ -674,7 +674,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> no Land Rover primary source read this run pins a drive (serpentine) belt number to either Velar engine, and the P400 six carries extra mild-hybrid drive hardware the four does not — the two engines do not automatically share a belt. Order by engine and VIN, and photograph the belt routing before removal. Grey rows are placeholders only.'
 }
 ], [15691,16511]);
-RPF_REGISTER("g|1612", [
+RPF_REGISTER("g|1613", [
 {
 partId: 'transmission-fluid', make: 'Ram', model: '2500', engine: '6.7L Diesel', y0: 2026, y1: 2026,
 title: 'Transmission Fluid, Automatic — 2026 Ram 2500 6.7L Cummins (TorqueFlite HD 8-Speed: Mopar ATF 818 Only, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -696,7 +696,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026 in the 2026 manual\'s diesel chassis table</b> (p.353): for the <b>8-Speed Automatic TorqueFlite, use only Mopar ATF 818, or equivalent</b>. This is a DIFFERENT fluid from the gas truck\'s ZF 8 & 9 Speed ATF — the two 2026 transmissions do not share a fluid, and swapping them is exactly the error this split exists to prevent. Capacity, pan and filter numbers HELD. Grey rows.'
 }
 ], [19534,19576]);
-RPF_REGISTER("g|1631", [
+RPF_REGISTER("g|1632", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L V8 Gas', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Chevrolet Silverado 2500HD 6.6L Gas (DEX-COOL 50/50, 15.4 qt, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -728,7 +728,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Recommended Fluids table (p.373) specifies a <b>50/50 mixture of clean, drinkable water and only DEX-COOL coolant</b>, and its Capacities table (p.377) prints the <b>engine cooling system at 14.6 L / 15.4 qt</b>. Drain and fill at 150,000 mi or six years per the manual\'s schedule. <b>Trap:</b> the Duramax system is 29.0 qt plus a separate 2.0 qt low-temperature circuit (own entries) — never size a diesel fill from this figure, and never mix green conventional coolant into DEX-COOL. Grey rows.'
 }
 ], [19617,19785,19822]);
-RPF_REGISTER("g|1723", [
+RPF_REGISTER("g|1724", [
 {
 partId: 'fuel-injector', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Fuel Injectors — 2026 Toyota Sequoia — HELD (No Numbers Verified for 2026)',
@@ -750,7 +750,7 @@ rows: [
 companion: '<b>Held honestly:</b> no injector number for the 2026 Expedition was verified in a primary source this run. Verified context only: 2026 specification data read this run lists this engine\'s fuel system as <b>port/direct injection</b> — two injector families on one engine — and the V6 job quantity is a <b>set of 6</b> per family where injectors are replaced as a set. Plan injector seals with the job, all by VIN. Grey rows are placeholders only.'
 }
 ], [20879,20918]);
-RPF_REGISTER("g|1808", [
+RPF_REGISTER("g|1809", [
 {
 partId: 'oil-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -772,7 +772,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [22649,22892]);
-RPF_REGISTER("g|1999", [
+RPF_REGISTER("g|1998", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -942,5 +942,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Hybrid Battery Fan Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. HYBRID SCOPING: the 3.3L gasoline and 3.3L HEV powertrains exist in the catalogued material only as Police/fleet units explicitly not built as retail here - no retail hybrid entry is catalogued for this generation, so this type is HELD with that scoping, never closed as a generation negative in this build. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Hybrid Battery Fan Filter \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Battery Fan Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Battery Fan Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26696,29247,29438,29797,30222,30443,30837,31923,36019,36334,36618,36892,37646,37945,39178,40395,41608]);
+], [26696,29247,29438,29797,30222,30443,30837,31923,36019,36334,36618,36892,37646,37945,39178,40395,41608,42496]);

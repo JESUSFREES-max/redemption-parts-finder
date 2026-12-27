@@ -315,7 +315,29 @@ rows: [
 companion: 'Spec entry, <b>carried</b> from the verified 2024–2025 Prologue layer, in Honda\'s own words: <b>the vehicle has no spare tire, no tire changing equipment, and no place to store a tire</b>. With 255/60R19 or 275/45R21 tires, <b>only textile traction devices, such as tire snow socks</b>, proper size, drive axle only — steel chains are not the book answer. <b>Trap:</b> a donut-spare listing for this car has no factory well, jack or lug wrench behind it, and load rating matters on a heavy EV. Carried from the verified 2024–2025 layer of this same vehicle (labelled carried, not dressed as 2026-verified). Grey rows are placeholders only.'
 }
 ], [10878,10949,21213]);
-RPF_REGISTER("g|1066", [
+RPF_REGISTER("g|982", [
+{
+partId: 'iccu', make: 'Hyundai', model: 'Ioniq 9', motor: 'Electric', y0: 2026, y1: 2026,
+title: 'ICCU (On-Board Charger + DC-DC) — 2026 Hyundai Ioniq 9 (OBC 10.5 kW / LDC 2.4 kW)',
+oemBrand: 'Hyundai spec', oemPart: 'ICCU integrated charging control unit — number HELD',
+rows: [
+{ brand: 'Hyundai spec', part: 'ICCU (On-Board Charger + DC-DC) (by VIN)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai spec', part: 'ICCU (On-Board Charger + DC-DC) (by VIN)', price: '—', where: 'eBay', nolisting: true },
+],
+companion: 'Hyundai Emergency Response Guide IONIQ 9 2026MY+ (Dec 2024) HV system: <b>ICCU = OBC + LDC; OBC charges HV battery during slow charging (AC to DC), LDC converts HV to low voltage to charge 12V battery; max output OBC 10.5 kW, LDC 2.4 kW</b>. <b>Conflict disclosed:</b> QRG p.20 says vehicle can accept up to <b>10.9 kW AC</b> (110-240V/48A port label) — both Hyundai figures shown, neither silently corrected. ICCU number, fuse and coolant connections HELD; no Ioniq 5 ICCU assumed. Grey rows.'
+},
+{
+partId: 'iccu', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [11116,42492]);
+RPF_REGISTER("g|1067", [
 {
 partId: 'fuel', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2025, y1: 2025,
 title: 'Fuel — 2025 Ram 2500 6.4L HEMI (87 Octane, E15 Max, No E-85)',
@@ -357,7 +379,7 @@ rows: [
 companion: 'Manual pp.378-380 and p.384: <b>87 octane, 0-15% ethanol, do not use E-85</b>, no methanol/MMT, TOP TIER recommended, no CNG/LP conversions. No premium requirement printed. Grey rows.'
 }
 ], [11935,12117,12294,12475]);
-RPF_REGISTER("g|1408", [
+RPF_REGISTER("g|1409", [
 {
 partId: 'tpms-sensor', make: 'Lexus', model: 'ES', y0: 2025, y1: 2025,
 title: 'TPMS Sensor — 2025 Lexus ES — HELD (2025 Fitment Not Verified This Run)',
@@ -399,7 +421,7 @@ rows: [
 companion: 'The 2025 Sorento gas Owner Manual sections read print <b>no TPMS sensor number or frequency</b> — 2025 sensor fitment is HELD, not extended from a maker catalog by one model year on inference. The book does put tire pressure on the Owner maintenance schedule (check all tires including the spare at least monthly, pressures per the Specifications tire table in the tire entry). Confirm the sensor by VIN before ordering; a sensor for another market or generation is not interchangeable on this evidence. Grey rows.'
 }
 ], [14890,14948,14989,15033]);
-RPF_REGISTER("g|1421", [
+RPF_REGISTER("g|1422", [
 {
 partId: 'ignition-coils', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
 title: 'Ignition Coils — 2025 Honda Passport (3.5L V6, Honda 30520-5G0-A01, Superseded by 30520-5G0-S01)',
@@ -421,7 +443,7 @@ rows: [
 companion: 'Coil-on-plug, one coil per cylinder, sold singly. Honda <b>30520-5G0-A01, superseded by 30520-5G0-S01</b> — the number already verified for the 2017-2025 Ridgeline in this catalog\'s depth build; the 2025 Owner\'s Manual prints no coil number (disclosed), so this 2025-scope entry carries the catalog\'s existing Ridgeline verification forward at the new year scope and adds nothing new. Swap-test a suspect coil to another cylinder and see whether the misfire follows it before buying. Grey rows.'
 }
 ], [15148,15201]);
-RPF_REGISTER("g|1449", [
+RPF_REGISTER("g|1450", [
 {
 partId: 'ac-refrigerant', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant — 2025 Porsche Macan (R1234yf Class — Charge Amount HELD, Read the Underhood Label)',
@@ -443,7 +465,7 @@ rows: [
 companion: 'Spec entry — a 2025 US car is on the <b>R1234yf</b> side of the industry change (R134a and R1234yf systems use different components and service ports and are NOT interchangeable or convertible). <b>Held:</b> the charge amount — no Porsche 2025 source read this run prints one, so none is published. The underhood refrigerant label on YOUR car states both the refrigerant type and the charge and governs over any general guide: match it exactly, and never charge an R134a system with R1234yf or the reverse. Grey rows.'
 }
 ], [15467,15539]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Feed O-Ring — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',

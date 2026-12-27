@@ -31,7 +31,7 @@ rows: [
 companion: 'Behind the glove box. <b>72880FN00A</b> is carried from this catalog\'s existing verified GU Impreza cabin-filter entry — the number documented from the fitted element in a 2024–2026 Impreza, with FRAM\'s <b>CF12157</b> fit list naming the Impreza 2024–2026 as its cross; the owner manuals do not print its number. <b>Generation traps:</b> the GK car\'s <b>72880FL00A</b> does NOT fit the GU — and note the CF12157 cross that was a listing error on the GK car is the CORRECT cross here; the two generations swap which claim is the trap. 72880FG000 is older still. Note the airflow arrow on the old filter before it comes out and match it on the new one. No verified specific listing yet — grey rows.'
 }
 ], [5976,6922,8813]);
-RPF_REGISTER("g|984", [
+RPF_REGISTER("g|985", [
 {
 partId: 'headlight-assembly', make: 'Cadillac', model: 'Vistiq', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Headlight Assemblies — 2026 Cadillac Vistiq (All-LED, No Serviceable Bulbs)',
@@ -83,7 +83,7 @@ rows: [
 companion: 'Equipment <b>verified for 2026</b>: the <b>2026 Press Kit</b> lists <b>LED low beam, LED high beam, LED daytime running lights and LED rear combination lights as standard on S/SV/SR</b> (SR adds the LED signature lamp) — there is <b>no serviceable headlight bulb to sell</b> on this car, and halogen H11/9005 listings for a 2026 Kicks are wrong-body (Play/old-gen) red flags. Assembly numbers differ by trim and side and are HELD — order by VIN and side. <b>2026 SPLIT: this is the NEW-generation Kicks only. Kicks Play is a SEPARATE old-generation (1.6L) car — Nissan published a separate Kicks Play owner\'s manual for 2025 and no 2026 Kicks Play book was found this run; Play is fenced/HELD and never covered here — never use this entry for a Kicks Play, and interchange with 2018-2024 Kicks or Kicks Play NEEDS CONFIRMATION</b> by VIN in Nissan catalog data. Grey rows, hunts owed.'
 }
 ], [11186,11497,12100,12545,20677]);
-RPF_REGISTER("g|1180", [
+RPF_REGISTER("g|1181", [
 {
 partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Chevrolet Suburban (Pair, Button-Release; Sizes HELD)',
@@ -135,7 +135,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front blade length or number for the 2026 Suburban was verified in a GM source this run, so none is printed — continuing the 2025 hold. Carried fitment context, basis stated: this catalog\'s 2025 entry records the book\'s <b>button-release</b> front attachment (press the button in the middle of the arm connector, pull the blade away; never let a bare arm touch the glass) and its proper-type-and-size, see-dealer wording. Sold as a <b>pair</b>. Measure YOUR truck\'s blades before ordering. Grey rows are placeholders only.'
 }
 ], [12644,14369,14504,14540,19308]);
-RPF_REGISTER("g|1211", [
+RPF_REGISTER("g|1212", [
 {
 partId: 'key-fob', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
 title: 'Vehicle Key — 2025 Volkswagen Atlas (Keyless Access, Equipment-Dependent)',
@@ -177,7 +177,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 key or transmitter number, so none is printed — the same hold as the 2025 layer. A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
 ], [13057,14632,15877,22994]);
-RPF_REGISTER("g|1334", [
+RPF_REGISTER("g|1335", [
 {
 partId: 'complete-transmission', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Mazda CX-5 2.5L (Automatic Transaxle Assembly, By VIN)',
@@ -219,7 +219,7 @@ rows: [
 companion: 'Mazda\'s 2025 CX-50 Specification Deck names the gearbox a <b>SKYACTIV-Drive 6-speed automatic</b>; the owner book gives the turbo transaxle its own fluid and fill — <b>Mazda Genuine ATF FZ, 8.0 L (8.5 US qt)</b> at pp.10-64/10-65 (see the scoped transmission-fluid entry). <b>No assembly or converter number is printed</b> — no assembly number is published, and turbo/non-turbo assemblies are never assumed interchangeable: the 2025 non-turbo car takes a different fluid (ATF A7) and Mazda sells separate converters across that split. An assembly sale is a failure diagnosis by VIN. <b>Fence:</b> the Hybrid\'s e-CVT is a different powertrain. Grey rows.'
 }
 ], [14105,14122,14240,14258]);
-RPF_REGISTER("g|1931", [
+RPF_REGISTER("g|1932", [
 {
 partId: 'shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Front Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -241,7 +241,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that front shocks differ by drive (2WD/4WD), cab and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, drive and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25809,25825]);
-RPF_REGISTER("g|1986", [
+RPF_REGISTER("g|1985", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -371,5 +371,15 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Jeep/Mopar source read in this build (2026-12-27 Cherokee 2019-2023 research, batches 2319-2323). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L 2019-2023 / 3.2L 2019-2022 only / 2.0L Turbo), drive (FWD vs 4WD with PTU/RDM), model year and trim take different parts for many types - turbo hardware is 2.0L-scoped only, timing drive is HELD (no catalogued entry states belt vs chain), the A/C refrigerant split (R-134a vs R-1234yf) is HELD with the underhood label as referee, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2021\u20132023 Hyundai Santa Fe',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26566,29484,29713,30161,31870,36284,36570,36845,39125,40345,41559,41856,42156]);
+], [26566,29484,29713,30161,31870,36284,36570,36845,39125,40345,41559,41856,42156,42449]);

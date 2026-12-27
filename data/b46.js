@@ -224,7 +224,7 @@ rows: [
 companion: 'Owner manual bulb chart, read first-hand this run: <b>license plate lights are W5W, 5 W, clear wedge-base bulbs</b> — the same W5W the chart lists for parking and front side-marker lights. Two bulbs light the plate. Grey rows.'
 }
 ], [6944,25445]);
-RPF_REGISTER("g|1078", [
+RPF_REGISTER("g|1079", [
 {
 partId: 'oil-filter', make: 'Ford', model: 'F-150', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Ford F-150 (Six Motorcraft Tables; Number HELD)',
@@ -336,7 +336,7 @@ rows: [
 companion: '10-speed SelectShift verified for both gasoline engines, RWD and AWD, but no 2026 Motorcraft transmission-filter line was read first-hand this run and serviceability for this year is unestablished. The live 2020-2024 filter number is pointed at, not stretched. HELD by VIN. No 2026 Motorcraft table or capacities page from the US owner manual was read first-hand this run (the 2026 book is listed at 588 pages, September 2025, but its Motorcraft pages were not obtained in readable form), so manual-only numbers are HELD rather than borrowed from 2020-2024, 2025, Transit Connect or secondary summaries. Grey rows, hunts owed.'
 }
 ], [12030,12031,12032,12321,12322,12323,12327,22690,22691,22692,22697]);
-RPF_REGISTER("g|1113", [
+RPF_REGISTER("g|1114", [
 {
 partId: 'engine-oil', make: 'GMC', model: 'Terrain', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 GMC Terrain (SAE 0W-20 dexos1; FWD 4.2 qt vs AWD 5.3 qt)',
@@ -378,7 +378,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual specifies <b>SAE 0W-20 viscosity grade</b> and <b>engine oil meeting the dexos1 specification, ACDelco dexos1 full synthetic recommended</b> (Engine Oil pp.219-221; Recommended Fluids p.285), changed on the Oil Life System and <b>at least once a year</b>. <b>The trap, Capacities p.288: with filter, FWD is 4.2 qt (4.0 L) and AWD is 5.3 qt (5.0 L)</b> — same engine code, over a quart apart, so verify drivetrain before filling and never copy one figure to the other. Do not add anything to the oil. <b>Generation trap:</b> the 5W-30 answers in the 2018-2024 Terrain entries belong to the previous car — this generation takes 0W-20. The oil FILTER is its own entry (number held). Grey rows.'
 }
 ], [12231,12742,17909,20447]);
-RPF_REGISTER("g|1299", [
+RPF_REGISTER("g|1300", [
 {
 partId: 'fuel-filter', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Fuel Filter — 2025 Hyundai Tucson Gas (Maintenance Free, Tank Air Filter Separate)',
@@ -580,7 +580,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record, plainly: the <b>fuel filter is considered maintenance free</b>, with periodic inspection by fuel quality and immediate replacement for flow restriction, surging, loss of power or hard starting; the <b>fuel tank air filter is a separate scheduled item — never merge the two into one filter sale</b> — carried across to the 2024 car of the same generation and labelled carried; <b>no 2024-book maintenance page was read first-hand this run</b>. <b>Wide-range note:</b> a wide-range 2023-2024 fuel-filter entry already exists in this catalog (number held; no inline service filter is listed in the owner manual\'s maintenance material, and a fuel-delivery complaint starts with pressure/volume testing and in-tank pump diagnosis, not a filter swap) — consistent with this entry. <b>Held honestly:</b> filter location/integration and part number stay HELD. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13709,13745,13776,13812,13913,13947,13981,14006,14046,14076,14192,14351,14445,14486,14520,14566,14596,21009,21924,25574]);
-RPF_REGISTER("g|1341", [
+RPF_REGISTER("g|1342", [
 {
 partId: 'electric-parking-brake-actuator', make: 'Nissan', model: 'Altima', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Electronic Parking Brake — 2025 Nissan Altima 2.5L (Switch-Type EPB, Auto Release)',
@@ -643,7 +643,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mopar catalog line pinning an EPB actuator number to the 2026 Pacifica was verified this run. What matters at purchase time: the rear calipers are serviced with the parking-brake actuator, and the pistons are never forced back without the EPB service procedure from Chrysler service information. Actuator, caliper and switch numbers HELD by VIN. Grey rows are placeholders only.'
 }
 ], [14146,22007,22059,22108,22143,22184]);
-RPF_REGISTER("g|1372", [
+RPF_REGISTER("g|1373", [
 // Batch 797: Nissan Versa 2025 — built 2026-12-11.
 {
 partId: 'rear-brake-pads', make: 'Nissan', model: 'Versa', engine: '1.6L', y0: 2025, y1: 2025,
@@ -666,7 +666,7 @@ rows: [
 companion: 'There is no rear pad set on this car: the Mirage\'s service brakes are <b>front disc / rear drum</b> — the owner\'s manual\'s maintenance coverage names disc brake pads for the front only, and the rear service part is the shoe set (own entry). Any listing selling rear brake pads for a 2024 Mirage or Mirage G4 is wrong for the car. Grey rows.'
 }
 ], [14510,16627]);
-RPF_REGISTER("g|1459", [
+RPF_REGISTER("g|1460", [
 {
 partId: 'engine-air-filter', make: 'BMW', model: 'X7', engine: '4.4L V8 (S68)', y0: 2025, y1: 2025,
 title: 'Engine Air Filters (Pair) — 2025 BMW X7 M60i (BMW 13718091495 + 13718091496)',
@@ -688,7 +688,7 @@ rows: [
 companion: 'TWO different elements, one per bank — <b>13718091495 (cyl 1-4)</b> and <b>13718091496 (cyl 5-8)</b>; order both. Disclosure: the numbers stand on this catalog\'s earlier X6-BY-NAME verification (live X6 M60i 2024-2025 engine-air-filter entry: ETK-derived catalog data, G06N M60iX rows — that live entry already scopes 2025 under the separate \'X6 M60i\' picker model); the 2025 book prints no element numbers and no maker cross was verified for the pair, so none is printed. <b>Traps:</b> the B58 car\'s single element does NOT fit, the N63 pair 13718613250/251 does not carry over, and 13719845089/090 seen in some listings are intake silencers, not filter elements. Grey rows.'
 }
 ], [15482,15703]);
-RPF_REGISTER("g|1527", [
+RPF_REGISTER("g|1528", [
 {
 partId: 'ignition-coils', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Ignition Coils — 2026 Hyundai Tucson Hybrid and Plug-In Hybrid (HELD — OE Cross Number Not Verified)',
@@ -710,7 +710,7 @@ rows: [
 companion: '<b>Verified for 2026</b> in the 2026 owner\'s manual (Engine Specifications, p.290): the matching spark plug gap is <b>0.60-0.70 mm (0.024-0.028 in), preset by the manufacturer — re-gapping is not recommended</b> (the plugs themselves already cover 2026 in this catalog and are not repeated here). Coils are a set of 4, the quantity the job needs. <b>Held honestly:</b> no coil number or design detail for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 entry — so none is printed. <b>Carried from the live 2025 entry:</b> plugs are a 60,000 mi schedule item and coil boots are inspected with them — carried for 2026. Grey rows are placeholders only.'
 }
 ], [17003,17926]);
-RPF_REGISTER("g|1528", [
+RPF_REGISTER("g|1529", [
 {
 partId: 'engine-specs', make: 'Hyundai', model: 'Tucson', engine: '1.6L Turbo Hybrid', motor: 'Plug-In Hybrid', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 Hyundai Tucson Plug-In Hybrid 1.6L Turbo (SEL, Limited AWD — 268 hp Combined, 32-Mile Electric Range)',
@@ -732,7 +732,7 @@ rows: [
 companion: '<b>Verified for 2026:</b> the plug-in car is uprated to <b>268 hp combined</b> with a larger traction motor than the 2025 car’s (Kia 2026 Sportage PHEV data; 271 lb-ft, 6-speed automatic, AWD only, trims X-Line and X-Line Prestige). Electric range is printed <b>34 miles</b> in 2026 Kia data (some pages print 33 — disclosed, 34 headlined). Battery energy is printed 13.8 kWh in Kia specification data (see the battery entry). <b>Trap:</b> 261 hp is the 2023–2025 PHEV figure — do not carry it into a 2026 car. Grey rows.'
 }
 ], [17004,17035]);
-RPF_REGISTER("g|1597", [
+RPF_REGISTER("g|1598", [
 {
 partId: 'engine-specs', make: 'GMC', model: 'Yukon', engine: '6.2L V8', y0: 2026, y1: 2026,
 title: 'Engine Specifications — 2026 GMC Yukon (6.2L V8 L87 — 420 hp / 460 lb-ft, Verified for 2026 in GMC Pressroom Specifications)',
@@ -754,7 +754,7 @@ rows: [
 companion: 'Spec entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>6.2L V8 standard on AT4 Ultimate, Denali and Denali Ultimate, optional on AT4</b> at <b>420 hp / 460 lb-ft, bore x stroke 4.06 x 3.62 in (103.25 x 92 mm), cast aluminum block and head, direct injection with Dynamic Fuel Management</b>. The 2026 owner\'s manual names this engine <b>L87, VIN code L</b>. Grey rows are placeholders only.'
 }
 ], [19136,21245]);
-RPF_REGISTER("g|1654", [
+RPF_REGISTER("g|1655", [
 {
 partId: 'fuel', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Fuel and DEF — 2026 Ford F-250 Super Duty (Gas 87 Minimum, E15 Max, No E85 in the 2026 Book; Diesel ULSD Up To B20; DEF WSS-M99C130-A 7.5 gal, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -776,7 +776,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Fuel Quality (printed pp.210-213) and Diesel Exhaust Fluid Capacity and Specification (p.228): <b>GASOLINE — regular unleaded, minimum pump octane 87; premium 91 or higher recommended for best performance and towing; do NOT use diesel, kerosene/paraffin fuels, methanol, metallic additives, leaded fuel, or fuel over 15 percent ethanol (E15) or E85.</b> <b>2026 CHANGE FLAG: the 2024 book\'s 6.8L flex-fuel E85 provision does NOT appear in the 2026 book — its single gasoline section lists E85 in the do-not-use list for gasoline trucks, so no E85 claim is made at 2026 scope; the fuel cap and filler identifiers on the individual truck govern.</b> <b>DIESEL — ultra-low sulfur 1-D or 2-D, 15 ppm sulfur maximum, up to 20 percent biodiesel (B20) meeting ASTM D975 or ASTM D7467; never blend used oil or gasoline into diesel.</b> <b>DEF (diesel only): Motorcraft Diesel Exhaust Fluid PM-27-GAL/PM-27-JUG to WSS-M99C130-A; complete-vehicle tank 7.5 gal (28.4 L)</b> (incomplete vehicle 7.2 gal). Gas trucks have no DEF system. Grey rows.'
 }
 ], [19692,19734]);
-RPF_REGISTER("g|2043", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Coolant Hoses - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -949,7 +949,7 @@ rows: [
 companion: '<b>Verified negative:</b> no hybrid variant is catalogued for this generation - every generation entry is scoped to the conventional gasoline engines (2.4L / 3.2L / 2.0L Turbo), so there is no inverter coolant hoses. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1129,9 +1129,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> every KL Cherokee runs the ZF 948TE 9-speed automatic (transmission-fluid entry) - there is no clutch kit. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
+title: 'Clutch Kit \u2014 2021\u20132023 Hyundai Santa Fe (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual transmission is catalogued for this generation - the catalogued gearboxes are the 8-speed automatic, the 2.5T 8-speed wet DCT and the hybrid 6-speed automatic - there is no clutch kit. (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145]);
-RPF_REGISTER("g|2165", [
+], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438]);
+RPF_REGISTER("g|2164", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oil Filter Bracket Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

@@ -508,7 +508,7 @@ url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https
 companion: 'DRiV/Monroe lists <b>172665 Challenger front qty 2, 3.6L 2012–2016 then 2017–2023 RWD</b>, scoped 2015–2023: spring, mount, insulators, bump stop and hardware included, passive, <b>25.5 in extended / 20.36 in compressed / 5.14 in travel</b>. <b>No V8 or AWD lines</b>, and the indexed table showed no standard-vs-sport suspension footnote — confirm your suspension code and ride height before ordering. Replace in pairs, alignment after. No verified specific listing yet — grey rows.'
 }
 ], [9327,9487]);
-RPF_REGISTER("g|1055", [
+RPF_REGISTER("g|1056", [
 {
 partId: 'oil-filter', make: 'Lexus', model: 'LC 500', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Lexus LC 500 (Number HELD; 9.1 qt With Filter)',
@@ -631,7 +631,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11849,11873,11901,11959,12011,12085,30393,31558,33826,33892,33896,37395]);
-RPF_REGISTER("g|1207", [
+RPF_REGISTER("g|1208", [
 {
 partId: 'liftgate-support-strut', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Gas Struts — 2025 Buick Enclave (100,000 mi Or 10 Years)',
@@ -673,7 +673,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 schedule (p.391) prints <b>replace hood and/or body lift support gas struts every 100,000 mi or 10 years</b>, and the Vehicle Care section covers the hood/liftgate gas struts that lift and hold those panels open. Inspect for wear/cracks; a failing strut is a serious-injury warning. Positions and numbers HELD. Grey rows.'
 }
 ], [12995,13326,14330,19437]);
-RPF_REGISTER("g|1561", [
+RPF_REGISTER("g|1562", [
 {
 partId: 'ac-compressor-oil', make: 'Honda', model: 'Accord', engine: '2.0L Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'A/C Compressor Oil — 2026 Honda Accord Hybrid (ND-OIL 11 POE, 7.32–8.24 cu-in — Verified in the 2026 Owner Manual)',
@@ -695,7 +695,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the 2026 Civic Hybrid owner manual Specifications (Honda TechInfo, read first-hand this run): the hybrid\'s A/C compressor lubricant is <b>ND-OIL 11 (POE)</b>, total quantity <b>7.32–8.24 cu-in (120–135 cm3)</b>. The quantity is the TOTAL system charge, not a top-up amount; how much goes back in depends on which component was replaced. The gas car\'s oil is ND-OIL 14 — a different oil for its compressor. Grey rows.'
 }
 ], [17792,17960]);
-RPF_REGISTER("g|1582", [
+RPF_REGISTER("g|1583", [
 {
 partId: 'engine-oil', make: 'Ram', model: '1500', engine: '5.7L Hemi V8', y0: 2026, y1: 2026,
 title: 'Engine Oil — 2026 Ram 1500 5.7L HEMI V8 (SAE 0W-20 MS-6395 Full Synthetic, 7 qt With Filter, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -717,7 +717,7 @@ rows: [
 companion: '2026 Dodge Durango Owner\'s Manual 26_WD_OM_EN_USC (First Edition, © FCA US LLC; official book read via disclosed mirror at manua.ls — Mopar\'s own manual access is a sign-in selector) p.279: <b>5.7L engine oil with filter 7 qt (6.6 L)</b>; oil selection grouped with the 3.6L at p.234 → p.276 (0W-20 MS-6395, API Starburst — see the 3.6L entry for the mirror-page disclosure). <b>Trap:</b> older 5.7L habit was 5W-20 — the current Durango books print 0W-20. Cap 10,000 mi / 12 months / 350 hours. Grey rows.'
 }
 ], [19068,21972]);
-RPF_REGISTER("g|1601", [
+RPF_REGISTER("g|1602", [
 {
 partId: 'front-brake-rotors', make: 'Ford', model: 'Mustang', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 Ford Mustang (Rotor Dimensions Verified for 2026 in Ford Media Specifications; Number HELD)',
@@ -799,7 +799,7 @@ rows: [
 companion: '<b>Dimensions verified for 2026, number held:</b> Ford Media\'s 2026 Technical Specifications\' F-450 column prints the rear brakes as <b>400 x 20 mm vented rotors, sliding dual-piston calipers, 64 mm pistons</b> — the largest rear brake in the Super Duty pickup line. <b>The F-250/F-350 column\'s 363 x 20 mm rear rotor is NOT claimed here.</b> <b>Held honestly:</b> no primary source read this run pinned a rear rotor part number to the 2026 F-450, so none is printed — measure and confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [19447,19448,19702,19703,19744,19745,19912,19913]);
-RPF_REGISTER("g|1767", [
+RPF_REGISTER("g|1768", [
 {
 partId: 'tire-mobility-kit', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Tire Mobility Kit — 2026 Hyundai Ioniq 5 (Verified on Hyundai USA)',
@@ -821,7 +821,7 @@ rows: [
 companion: 'Live spare-tire entry verifies plainly: <b>no spare, no tire-changing equipment, no place to store a tire; self-sealing tires are the factory answer</b>, and TPMS context requires <b>GM approved sealant only</b>. Whether a given car carries a separate inflator/sealant kit, and any kit number, is HELD by VIN — do not sell a generic kit as the factory kit. Grey rows.'
 }
 ], [22051,22359]);
-RPF_REGISTER("g|1781", [
+RPF_REGISTER("g|1782", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Wiper Blade — 2026 Toyota bZ4X (Number HELD)',
@@ -843,7 +843,7 @@ rows: [
 companion: 'Live wiper-blades entry verifies a <b>rear intermittent wiper</b> on this car; the manual prints no rear blade length and defers to the dealer, so the size is HELD — measure the blade coming off. Never borrow a Lyriq rear blade length on Cadillac-EV logic. Grey rows.'
 }
 ], [22236,22354]);
-RPF_REGISTER("g|1782", [
+RPF_REGISTER("g|1783", [
 {
 partId: 'washer-reservoir', make: 'Toyota', model: 'bZ4X', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Washer Reservoir — 2026 Toyota bZ4X (Number HELD)',
@@ -885,7 +885,7 @@ rows: [
 companion: '<b>Held honestly:</b> no washer reservoir part number or capacity naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so neither is printed. <b>Context:</b> reservoir, cap and any level-sensor splits are by VIN — match the reservoir removed. <b>Carried, labelled:</b> the live 2026 bZ4X washer-reservoir entry holds this same part on this same basis, and the live 2024 washer-fluid entry carries the fluid rule for the system this reservoir serves (washer fluid only); carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22239,22319,22358,25745]);
-RPF_REGISTER("g|1813", [
+RPF_REGISTER("g|1814", [
 {
 partId: 'wiper-blades-front', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Front Wiper Blades — 2026 Volkswagen Golf GTI (Rain-Sensing Wipers Verified; Sizes HELD)',
@@ -907,7 +907,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the wiper system itself is verified for 2026 — the subaru.com 2026 Compare Specs sheet (read first-hand this run) lists two-speed windshield wipers with variable-intermittent mode and mist feature as standard — but no source read this run prints 2026 blade sizes or numbers, so both are HELD. This catalog carries <b>22 in driver / 20 in passenger</b> at the <b>2025</b> scope from maker fit data recorded in the live 2022-2024 BRZ entry — that scope is pointed at, not stretched. There is no rear wiper on this coupe. Measure the old blades if in doubt, or confirm by VIN. Grey rows.'
 }
 ], [22670,22783]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2122", [
 {
 partId: 'steering-rack', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rack & Pinion Steering Gear — 1999–2006 Chevrolet Silverado 1500',
@@ -939,7 +939,7 @@ rows: [
 companion: '<b>Verified negative:</b> this range steers by a recirculating-ball steering box with a linkage, not a rack and pinion - there is no steering rack to buy for this truck; box and linkage parts live on their own entries. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34034,34341,34654]);
-RPF_REGISTER("g|2188", [
+RPF_REGISTER("g|2187", [
 {
 partId: 'catalytic-converter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Catalytic Converter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
