@@ -436,7 +436,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Tire Chains cautions (pp.353-354, read first-hand this run) name this truck\'s factory tire sizes — <b>265/65R18, 275/55R20, 275/60R20, 275/50R22 and 285/40R24</b> — and Chevrolet Pressroom\'s 2026 wheel ladder (18-in standard, 20-in, 22-in, 24-in available) matches those sizes rim for rim. The base fitment is <b>265/65R18</b>, carried as the headline from this catalog\'s live 2021-2025 entry. Bolt pattern 6x139.7 mm per the live record. <b>Cold pressure is not printed here</b> — it lives on the Tire and Loading Information label in YOUR truck\'s driver door opening, and it splits by size and load. <b>Suburban trap, disclosed:</b> these are Tahoe fitments as printed for this truck; nothing here is scoped to the Suburban model entry. Grey rows.'
 }
 ], [5507,5902,19257]);
-RPF_REGISTER("g|1139", [
+RPF_REGISTER("g|1138", [
 {
 partId: 'transmission-fluid', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Buick Envision (DEXRON-VI, Severe 45,000 mi With Filter)',
@@ -488,7 +488,7 @@ rows: [
 companion: '2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.324: automatic transmission fluid is <b>DEXRON-VI Automatic Transmission Fluid</b>; p.254: it is not necessary to check the fluid level — a leak is the only reason for loss, and level checks go to the dealer. P.320 (Severe Service): <b>change automatic transmission fluid every 45,000 mi</b>. No capacity is printed in the pages read, so capacity is HELD, and no normal-service interval is printed in the schedule pages read, so none is invented. <b>Trap:</b> the pressroom splits the gearbox by engine (9T60 on the 2.0L, 9T65 on the 3.6L) — fluid spec is DEXRON-VI for both, hardware is not interchangeable on that basis alone. Grey rows.'
 }
 ], [12358,12390,12664,20497,22823]);
-RPF_REGISTER("g|1240", [
+RPF_REGISTER("g|1239", [
 {
 partId: 'brake-caliper', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Brake Calipers — 2025 Ford Explorer (By Corner And VIN)',
@@ -540,7 +540,7 @@ rows: [
 companion: '2024 Venza Owner Manual p.487 prints the brake service limits around the calipers: <b>brake pad wear limit 0.04 in (1.0 mm)</b>, pedal clearance 5.1 in (129 mm) minimum, pedal free play 0.04-0.24 in (1.0-6.0 mm). Caliper numbers are not printed — HELD by VIN and corner. The live front/rear brake-pads entries carry the pad numbers at 2021-2024 scope (04465-33480 front, 04466-42080 rear). Rear calipers carry the parking brake actuators — see the EPB entry. Grey rows.'
 }
 ], [13341,13478,14387,14814,14844]);
-RPF_REGISTER("g|1419", [
+RPF_REGISTER("g|1418", [
 // Batch 815: Honda Passport 2025 — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Honda', model: 'Passport', engine: '3.5L', y0: 2025, y1: 2025,
@@ -564,7 +564,7 @@ rows: [
 companion: '2025 Honda Ridgeline Owner\'s Manual, Specifications, printed pp.552-553, read first-hand this run via the manua.ls mirror: <b>displacement 211.8 cu-in (3,471 cm3)</b> and <b>spark plugs NGK DILZKR7B11G</b> are the engine figures this page prints for the J35Y6. The mirror text of this page does not expose a compression ratio, bore/stroke, firing order or any horsepower/torque figure, so <b>output and compression are HELD from this source</b> — the live 2017-2025 engine-specs entry stands on its own earlier sources and is not re-cited here. One powertrain only (3.5L V6, ZF 9-speed, AWD). Grey rows.'
 }
 ], [15142,15178]);
-RPF_REGISTER("g|1435", [
+RPF_REGISTER("g|1434", [
 {
 partId: 'engine-oil', make: 'Volvo', model: 'XC90', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Volvo XC90 (VCC C6SP SAE 0W-20 — B5/B6 6.1 L / T8 5.6 L With Filter)',
@@ -586,7 +586,7 @@ rows: [
 companion: 'BOTH 2025 books read first-hand this run prescribe the NEW spec: mild hybrid book printed p.385 and plug-in hybrid book printed p.408 both read <b>fully synthetic engine oil, at least 0W-20 C6 (API SP), must be used — Volvo recommends VCC C6SP SAE 0W-20</b> (Castrol Edge Professional V 0W-20 is the named grade). <b>Volume splits by powertrain:</b> mild book <b>approx 6.1 litre incl filter</b>; plug-in book <b>approx 5.6 litre incl filter</b>. <b>Traps:</b> VCC C6SP replaced VCC RBS0-2AE for 2025 — the live 2018-2024 oil entry\'s spec does not carry forward; and a T8 filled to the B-car 6.1 L is overfilled by half a litre. No dipstick — the level is checked in the centre display (mild book section 13.5.2.1). No oil additives. Grey rows.'
 }
 ], [15364,15549]);
-RPF_REGISTER("g|1554", [
+RPF_REGISTER("g|1553", [
 {
 partId: 'blower-motor', make: 'Hyundai', model: 'Palisade', y0: 2026, y1: 2026,
 title: 'Blower Motor — 2026 Hyundai Palisade, Both Powertrains (Number HELD — Confirm By VIN)',
@@ -708,7 +708,7 @@ rows: [
 companion: '<b>Held honestly:</b> no blower motor part number naming the 2025 Silverado 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — carried as corroboration only, never as a 2025 source. Separate a control/resistor complaint from the motor itself before ordering, check the cabin air filter first on a weak-airflow complaint, and confirm by VIN and HVAC configuration (single-zone vs dual-zone). Grey rows are placeholders only.'
 }
 ], [17635,20776,21952,22030,22078,22122,22154,22231,22315,22350,25717,25758]);
-RPF_REGISTER("g|1776", [
+RPF_REGISTER("g|1775", [
 {
 partId: 'coolant-reservoir', make: 'Hyundai', model: 'Ioniq 5', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Coolant Reservoir — 2026 Hyundai Ioniq 5 (Number HELD)',
@@ -730,7 +730,7 @@ rows: [
 companion: 'The manual\'s motor-compartment list (read this run via the manual mirror) names <b>two reservoirs — heater coolant reservoir and power control unit coolant reservoir</b> — checked between their MAX and MIN lines with the EV system cold. The two reservoirs serve different coolant classes and are not interchangeable by shape. Reservoir and cap numbers HELD by VIN and circuit.'
 }
 ], [22082,22119]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'heater-hose-connector', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Heater Hose Connector — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD — separate connector fitting not proven)',
@@ -812,7 +812,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26149,26414,29871,30917,31266,32049,33510,37242]);
-RPF_REGISTER("g|2088", [
+RPF_REGISTER("g|2087", [
 {
 partId: 'hood-support-strut', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Hood Support Strut - 2014-2018 Subaru Forester (NOT EQUIPPED)',
@@ -874,7 +874,7 @@ rows: [
 companion: '<b>Verified negative:</b> the GMT800 hood is held by its hinge springs, not gas struts - there is no hood support strut to buy for this truck. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32477,32682,33308,34179,34397,34700]);
-RPF_REGISTER("g|2099", [
+RPF_REGISTER("g|2098", [
 {
 partId: 'driveshaft', make: 'Chevrolet', model: 'Monte Carlo', engine: '3.1L V6', y0: 1995, y1: 1999,
 title: 'Driveshaft / Prop Shaft - 1995-1999 Chevrolet Monte Carlo (3.1L V6) (NOT EQUIPPED)',
@@ -946,7 +946,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 uses electric drive units with a single-speed reduction gear - there is no driveshaft / prop shaft. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33090,33196,33304,34949,36271,37890,39111]);
-RPF_REGISTER("g|2136", [
+RPF_REGISTER("g|2135", [
 {
 partId: 'strut-mount', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Strut / Shock Mount — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

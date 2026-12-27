@@ -640,7 +640,7 @@ rows: [
 companion: 'Manual pp.273-275: <b>coolant surge tank in engine compartment on driver side</b>, check level on level surface, fill 50/50 DEX-COOL to <b>top rib on middle of tank</b> when cool; if coolant not visible, contact dealer per book. P.341 whole cooling system 16.9 L (17.9 qt). Tank, sensor and hoses HELD. Grey rows.'
 }
 ], [11241,12152]);
-RPF_REGISTER("g|1107", [
+RPF_REGISTER("g|1106", [
 {
 partId: 'ac-refrigerant', make: 'Chevrolet', model: 'Silverado 1500', y0: 2025, y1: 2025,
 title: 'A/C Refrigerant and Desiccant — 2025 Chevrolet Silverado 1500 (Label Under Hood; Desiccant 7 Years)',
@@ -842,7 +842,7 @@ rows: [
 companion: 'Deferral <b>verified for 2026</b>: the 2026 manual Capacities section (p.295) states <b>for the air conditioning system refrigerant type and charge amount, see the refrigerant label under the hood</b> — so neither R-1234yf nor any charge weight is claimed here from Equinox, Terrain or earlier Envision data. Compressor oil and seal numbers HELD. Grey rows.'
 }
 ], [12080,12226,12247,12284,12368,12399,12429,12465,12567,12615,12672,12698,12730,12759,12805,12893,17923,18222,20467,20504]);
-RPF_REGISTER("g|1452", [
+RPF_REGISTER("g|1451", [
 {
 partId: 'power-steering-fluid', make: 'Porsche', model: 'Macan', y0: 2025, y1: 2025,
 title: 'Power Steering — 2025 Porsche Macan (Electric Power Steering — No Hydraulic Fluid)',
@@ -864,7 +864,7 @@ rows: [
 companion: 'Spec entry — US specification data for the 2025 car, read this run, lists <b>electric power-assist speed-sensing steering</b>: this car has <b>no hydraulic power-steering pump, no reservoir and no power-steering fluid to buy or top up</b>. Heavy steering or a steering warning on a 2025 Cayenne is an electrical/sensor diagnosis, not a fluid top-up — do not add hydraulic fluid anywhere on the strength of an older car\'s layout. Grey rows.'
 }
 ], [15469,15547]);
-RPF_REGISTER("g|1664", [
+RPF_REGISTER("g|1663", [
 {
 partId: 'exterior-light-bulbs', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Exterior Light Bulbs — 2026 Ford F-250 Super Duty Pickup (Series Split Chart Verified for 2026 in the 2026 Owner\'s Manual Bulb Chart)',
@@ -896,7 +896,7 @@ rows: [
 companion: 'Bulb chart <b>verified for 2026</b> in the genuine 2026 owner\'s manual (Exterior Bulb Specification Chart, printed pp.480-481), pickup lines: <b>front side marker W5W low series (LED mid/high); reverse WT21W low series; license 168 low series (LED high); pickup rear brake/tail/side-marker 3157K and rear turn 3175K low/mid series (high series all-LED); cargo lamp 912 or LED; clearance and identification lamps LED</b>. Chassis-cab combined lines in the shared book are not applied to this pickup. <b>LED lamps are not serviceable items</b> per the book. Assembly numbers HELD. Grey rows.'
 }
 ], [19706,19748,19916]);
-RPF_REGISTER("g|1979", [
+RPF_REGISTER("g|1978", [
 // Batches 1385-1388: 2016 Honda CR-V 2.4L K24W9 whole-car layer x40 - built 2026-12-17.
 {
 partId: 'exhaust-pipe', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -919,7 +919,7 @@ rows: [
 companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26450,27532]);
-RPF_REGISTER("g|2107", [
+RPF_REGISTER("g|2106", [
 {
 partId: 'tpms-sensor', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'TPMS Sensor — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -942,7 +942,7 @@ rows: [
 companion: 'Direct TPMS was not fitted to GMT800 Silverado 1500 1999-2006 in this form (TPMS arrives on the GMT900 generation) - verified negative for a direct in-wheel sensor entry. Confirm by VIN/trim. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33728,33847]);
-RPF_REGISTER("g|2182", [
+RPF_REGISTER("g|2181", [
 {
 partId: 'fuel-pressure-regulator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Pressure Regulator — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

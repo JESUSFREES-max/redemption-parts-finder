@@ -717,7 +717,7 @@ sizeNote: '<b>Thread:</b> M16 x 1.5 — the TR580 CVT drain plug is the same plu
 companion: 'The CVT drain plug — unusually, it is the same M16x1.5 plug as the engine on this car, so the magnetic upgrade path is the same hardware. Confirm thread length on the old plug before fitting any candidate; a plug that is too long can foul inside the case.'
 }
 ], [9281,26780,26783]);
-RPF_REGISTER("g|1058", [
+RPF_REGISTER("g|1057", [
 // Batch 713: Toyota Tundra 2025 gas — built 2026-12-11.
 {
 partId: 'engine-specs', make: 'Toyota', model: 'Tundra', y0: 2025, y1: 2025,
@@ -741,7 +741,7 @@ rows: [
 companion: 'Lexus GX 550 Owner Manual, Specifications, viewer p.563 (printed p.560), read first-hand: <b>model 3.5 L V6 (V35A-FTS)</b> — the book name for the engine Lexus markets as 3.4L — <b>6-cylinder V type, 4-cycle, gasoline, with turbocharger; bore and stroke 3.37 x 3.94 in. (85.5 x 100.0 mm); displacement 210.2 cu.in. (3445 cm3); valve clearance automatic adjustment; drive belt tension automatic adjustment</b>. Horsepower and torque are not printed in this table — HELD, not borrowed from press material. Grey rows.'
 }
 ], [11871,15071]);
-RPF_REGISTER("g|1239", [
+RPF_REGISTER("g|1238", [
 {
 partId: 'rear-brake-rotors', make: 'Ford', model: 'Explorer', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Ford Explorer (Pair, EPB)',
@@ -913,7 +913,7 @@ rows: [
 companion: '<b>Held honestly:</b> No rear rotor dimension or number was verified for the 2026 Trax in a primary source this run. The rear calipers work with the electric parking brake — use the service procedure, never force a piston. Measure and confirm by VIN. Axle pairs. Grey rows are placeholders only.'
 }
 ], [13340,13475,13511,13636,13684,13719,13818,13887,13922,13956,13989,14058,14670,14942,18184,18732,20604]);
-RPF_REGISTER("g|1255", [
+RPF_REGISTER("g|1254", [
 {
 partId: 'key-fob', make: 'Kia', model: 'Telluride', engine: '3.8L V6', y0: 2025, y1: 2025,
 title: 'Smart Key Fob — 2025 Kia Telluride (Digital Key Separate)',
@@ -965,7 +965,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 SmartKey or transmitter number, so none is printed — the same hold as the 2025 layer. Book-verified key fact for 2026: the battery is a CR 2032 3 V cell (live 2026 key-fob-battery entry, read in the 2026 book this run). A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
 ], [13458,14473,14708,15021,23074]);
-RPF_REGISTER("g|1844", [
+RPF_REGISTER("g|1843", [
 {
 partId: 'headlight-assembly', make: 'Mercedes-Benz', model: 'E-Class', y0: 2026, y1: 2026,
 title: 'Headlamp Assembly — 2026 Mercedes-Benz E-Class (LED Unit, Each Side By VIN — Number HELD)',
@@ -987,7 +987,7 @@ rows: [
 companion: 'HELD on the number: no primary source read this run prints a 2026 headlamp assembly number, so none is printed. Verified equipment for 2026 in the Owner\'s Manual (OMF6051U, pp.692-693, read first-hand this run): headlights are LED dealer-replacement units — the assembly splits by side and equipment, so confirm by VIN before ordering. This scope is new in the 2026 layer (the live earlier-year layer carried the lighting entry under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23003,23166]);
-RPF_REGISTER("g|1902", [
+RPF_REGISTER("g|1901", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'S-Class', y0: 2021, y1: 2021,
 title: 'Oil Filter — 2021 Mercedes-Benz S-Class (Number HELD For 2021, Order By VIN — See Companion)',
@@ -1009,7 +1009,7 @@ rows: [
 companion: 'HELD honestly for 2021: no primary source read this run prints a 2021 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2026 G80 layer carries for this partId (its 2025 layer records \'Filter number HELD\' too). <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24563,24583]);
-RPF_REGISTER("g|1919", [
+RPF_REGISTER("g|1918", [
 {
 partId: 'magnetic-differential-drain-plug', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Magnetic Differential Drain Plug — 2010–2015 Toyota Prius (Hybrid)',
@@ -1031,7 +1031,7 @@ rows: [
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
 ], [25290,29107]);
-RPF_REGISTER("g|1946", [
+RPF_REGISTER("g|1945", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Turbo Oil Feed O-Ring — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -1261,9 +1261,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'Turbo Oil Feed O-Ring \u2014 2018\u20132025 Honda Odyssey',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 Odyssey 2018-2025 research, batches 2314-2318). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (Honda 10-speed vs ZF 9-speed 2018-2019 - ATF-Type 2.0 vs 3.1, never interchangeable), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26007,28500,28902,29848,30276,30509,30690,30890,31106,31444,31669,34293,36468,36755,37496,37797,38083,39316,39934,40232,40541,40844,41449]);
-RPF_REGISTER("g|2071", [
+], [26007,28500,28902,29848,30276,30509,30690,30890,31106,31444,31669,34293,36468,36755,37496,37797,38083,39316,39934,40232,40541,40844,41449,41746]);
+RPF_REGISTER("g|2070", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'ICCU (Integrated Charging Control Unit) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1483,9 +1493,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the ICCU (Integrated Charging Control Unit) is a Hyundai/Kia EV unit - it does not exist on this Ford. (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'iccu', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2018\u20132025 Honda Odyssey (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the ICCU (Integrated Charging Control Unit) is a Hyundai/Kia EV unit - it does not exist on this Honda. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34242,34429,34729,36015,36330,36614,36888,37642,37941,38251,38563,38871,39174,39483,39791,40089,40391,40701,41000,41301,41604]);
-RPF_REGISTER("g|2077", [
+], [31394,34242,34429,34729,36015,36330,36614,36888,37642,37941,38251,38563,38871,39174,39483,39791,40089,40391,40701,41000,41301,41604,41903]);
+RPF_REGISTER("g|2076", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',

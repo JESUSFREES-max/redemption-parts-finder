@@ -83,7 +83,7 @@ rows: [
 companion: 'Equipment <b>verified for 2026</b>: the <b>2026 Press Kit</b> lists <b>LED low beam, LED high beam, LED daytime running lights and LED rear combination lights as standard on S/SV/SR</b> (SR adds the LED signature lamp) — there is <b>no serviceable headlight bulb to sell</b> on this car, and halogen H11/9005 listings for a 2026 Kicks are wrong-body (Play/old-gen) red flags. Assembly numbers differ by trim and side and are HELD — order by VIN and side. <b>2026 SPLIT: this is the NEW-generation Kicks only. Kicks Play is a SEPARATE old-generation (1.6L) car — Nissan published a separate Kicks Play owner\'s manual for 2025 and no 2026 Kicks Play book was found this run; Play is fenced/HELD and never covered here — never use this entry for a Kicks Play, and interchange with 2018-2024 Kicks or Kicks Play NEEDS CONFIRMATION</b> by VIN in Nissan catalog data. Grey rows, hunts owed.'
 }
 ], [11186,11497,12100,12545,20677]);
-RPF_REGISTER("g|1181", [
+RPF_REGISTER("g|1180", [
 {
 partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Front Wiper Blades — 2025 Chevrolet Suburban (Pair, Button-Release; Sizes HELD)',
@@ -135,7 +135,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front blade length or number for the 2026 Suburban was verified in a GM source this run, so none is printed — continuing the 2025 hold. Carried fitment context, basis stated: this catalog\'s 2025 entry records the book\'s <b>button-release</b> front attachment (press the button in the middle of the arm connector, pull the blade away; never let a bare arm touch the glass) and its proper-type-and-size, see-dealer wording. Sold as a <b>pair</b>. Measure YOUR truck\'s blades before ordering. Grey rows are placeholders only.'
 }
 ], [12644,14369,14504,14540,19308]);
-RPF_REGISTER("g|1212", [
+RPF_REGISTER("g|1211", [
 {
 partId: 'key-fob', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
 title: 'Vehicle Key — 2025 Volkswagen Atlas (Keyless Access, Equipment-Dependent)',
@@ -177,7 +177,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 key or transmitter number, so none is printed — the same hold as the 2025 layer. A replacement key is a programming/provisioning job, not just a part sale — confirm by VIN and budget the procedure. Grey rows are placeholders only.'
 }
 ], [13057,14632,15877,22994]);
-RPF_REGISTER("g|1335", [
+RPF_REGISTER("g|1334", [
 {
 partId: 'complete-transmission', make: 'Mazda', model: 'CX-5', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Transmission — 2025 Mazda CX-5 2.5L (Automatic Transaxle Assembly, By VIN)',
@@ -219,7 +219,7 @@ rows: [
 companion: 'Mazda\'s 2025 CX-50 Specification Deck names the gearbox a <b>SKYACTIV-Drive 6-speed automatic</b>; the owner book gives the turbo transaxle its own fluid and fill — <b>Mazda Genuine ATF FZ, 8.0 L (8.5 US qt)</b> at pp.10-64/10-65 (see the scoped transmission-fluid entry). <b>No assembly or converter number is printed</b> — no assembly number is published, and turbo/non-turbo assemblies are never assumed interchangeable: the 2025 non-turbo car takes a different fluid (ATF A7) and Mazda sells separate converters across that split. An assembly sale is a failure diagnosis by VIN. <b>Fence:</b> the Hybrid\'s e-CVT is a different powertrain. Grey rows.'
 }
 ], [14105,14122,14240,14258]);
-RPF_REGISTER("g|1932", [
+RPF_REGISTER("g|1931", [
 {
 partId: 'shock-absorber', make: 'Chevrolet', model: 'Silverado 3500HD', y0: 2025, y1: 2025,
 title: 'Front Shock Absorber — 2025 Chevrolet Silverado 3500HD (HELD — No Number Verified for 2025 in a Primary Source Read This Run)',
@@ -241,7 +241,7 @@ rows: [
 companion: '<b>Held honestly:</b> no front shock absorber part number, length or valving naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. <b>Carried, labelled:</b> the live 2026 layer holds this same part on this same basis — its manual lists shocks and struts only as a Multi-Point Inspection visible-leak item — and records that front shocks differ by drive (2WD/4WD), cab and suspension package; carried as corroboration only, never as a 2025 source. Confirm by VIN, drive and suspension package, and replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [25809,25825]);
-RPF_REGISTER("g|1988", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'rear-transaxle-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Rear Transaxle / e-Motor Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -351,5 +351,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. HYBRID SCOPING: the 3.3L gasoline and 3.3L HEV powertrains exist in the catalogued material only as Police/fleet units explicitly not built as retail here - no retail hybrid entry is catalogued for this generation, so this type is HELD with that scoping, never closed as a generation negative in this build. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2018\u20132025 Honda Odyssey',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 Odyssey 2018-2025 research, batches 2314-2318). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (Honda 10-speed vs ZF 9-speed 2018-2019 - ATF-Type 2.0 vs 3.1, never interchangeable), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26566,29484,29713,30161,31870,36284,36570,36845,39125,40345,41559]);
+], [26566,29484,29713,30161,31870,36284,36570,36845,39125,40345,41559,41856]);

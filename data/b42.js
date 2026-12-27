@@ -469,7 +469,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>FMVSS No. 116, DOT 3 or DOT 4</b>, no capacity printed (reservoir filled to its mark), carried from this catalog\'s live 2023–2025 Ascent entry — labelled carried for 2026. Do not mix DOT 3 and DOT 4 or brands per the live entry\'s manual caution; use fresh fluid from a sealed container, never DOT 5 silicone, and keep it off paint. Grey rows.'
 }
 ], [7971,8591,8713,8818,17169,18168]);
-RPF_REGISTER("g|1206", [
+RPF_REGISTER("g|1205", [
 {
 partId: 'tire', make: 'Buick', model: 'Enclave', engine: '2.5L Turbo', y0: 2025, y1: 2025,
 title: 'Tires — 2025 Buick Enclave (Placard Sizes, All-Season)',
@@ -501,7 +501,7 @@ rows: [
 companion: 'Tire safety pp.394-409: size, load and pressures from the <b>driver B-pillar placard / certification label pp.190, 398</b>; example sizes in the sizing chart (P215/65R15 etc.) are illustrations, never this vehicle. Rotate at first irregular wear even before the oil indicator. No trim size table printed; matched set discipline on 4WD. Grey rows.'
 }
 ], [12991,13322,13388]);
-RPF_REGISTER("g|1268", [
+RPF_REGISTER("g|1267", [
 {
 partId: 'headlight-assembly', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Headlight Assemblies — 2025 Nissan Rogue (Fog Inside Lens Can Be Normal)',
@@ -653,7 +653,7 @@ rows: [
 companion: '<b>Held honestly:</b> No headlight assembly number naming the 2026 Trax was verified this run. Left and right are separate numbers; confirm by side, VIN and trim before ordering, and note the manual\'s headlamp desiccant is a separate service item from the A/C desiccant. Grey rows are placeholders only.'
 }
 ], [13520,13592,13626,13654,13728,13827,13930,13964,13997,14020,14066,14095,14166,17777,20609]);
-RPF_REGISTER("g|1550", [
+RPF_REGISTER("g|1549", [
 {
 partId: 'key-fob-battery', make: 'Chevrolet', model: 'Traverse', engine: '2.5L Turbo', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Chevrolet Traverse (CR2450 Lithium — Verified in the 2026 Manual)',
@@ -675,7 +675,7 @@ rows: [
 companion: '<b>Verified for 2026</b> from the 2026 GM Silverado 1500 Owner Manual 86595939 C (GMNA 19411156) remote-key battery replacement procedure, read first-hand this run: <b>replace with a CR2450 Lithium or equivalent battery</b>, positive side facing up. Replace the cell when the Driver Information Center displays REPLACE BATTERY IN REMOTE KEY. <b>Trap — carried from the live entries:</b> pre-refresh trucks (2019-2021 and the 2022 LTD) take a CR2032; the refreshed truck\'s larger CR2450 does not substitute backwards. No verified specific listing yet — grey rows.'
 }
 ], [17356,17515]);
-RPF_REGISTER("g|1570", [
+RPF_REGISTER("g|1569", [
 {
 partId: 'rear-differential-fluid', make: 'Mazda', model: 'CX-5', engine: '2.5L', y0: 2026, y1: 2026,
 title: 'Rear Differential Oil (AWD) — 2026 Mazda CX-5 2.5L (SG1, 0.37 Qt — Carried from the Live Catalog\'s 2025 Entry)',
@@ -707,7 +707,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> <b>SG1, 0.35 L (0.37 US qt)</b>, carried from the live 2025 entry and labelled carried for 2026. Do not import a larger CX-5/CX-9 capacity because the engine family is shared. Coupling, seals and bottle number HELD. Grey rows.'
 }
 ], [17878,18706,18707]);
-RPF_REGISTER("g|1634", [
+RPF_REGISTER("g|1633", [
 {
 partId: 'intercooler-coolant', make: 'Chevrolet', model: 'Silverado 2500HD', motor: 'Diesel', engine: '6.6L Duramax Diesel', y0: 2026, y1: 2026,
 title: 'Low-Temperature Cooling Circuit — 2026 Chevrolet Silverado 2500HD Duramax (Separate 2.0 qt Reservoir, Verified for 2026 in the 2026 Duramax Supplement)',
@@ -729,7 +729,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 Duramax supplement labels a separate <b>low temperature cooling circuit coolant reservoir and pressure cap</b> beside the engine surge tank (p.51), gives the circuit its own cooling chapter (p.53), and lists it separately in Capacities (p.64) at <b>1.9 L / 2.0 qt</b> on top of the 29.0 qt engine circuit, on the same DEX-COOL 50/50 fluid. Two reservoirs means check both levels. Pump, reservoir and cap numbers HELD. Grey rows.'
 }
 ], [19619,19787]);
-RPF_REGISTER("g|1695", [
+RPF_REGISTER("g|1694", [
 {
 partId: 'transmission-filter', make: 'GMC', model: 'Sierra 3500HD', y0: 2026, y1: 2026,
 title: 'Transmission Filter — 2026 GMC Sierra 3500HD (Severe-Service Fluid and Filter Change Verified in the 2026 Owner\'s Manual; Filter Number HELD)',
@@ -751,7 +751,7 @@ rows: [
 companion: 'Service <b>verified for 2026, filter number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) requires, under <b>Additional Required Services — Severe Service, every 45,000 mi: change automatic transmission fluid and filter</b> (p.366), and specifies <b>DEXRON ULV automatic transmission fluid</b> (Recommended Fluids, p.368). The 6.6L Duramax supplement (86595977 C, read first-hand this run) (p.61) specifies the same DEXRON ULV for the diesel\'s transmission. Filter number is printed in neither book — held by VIN and transmission. Grey rows.'
 }
 ], [20226,20245]);
-RPF_REGISTER("g|1817", [
+RPF_REGISTER("g|1816", [
 {
 partId: 'water-pump', make: 'Volvo', model: 'XC40', y0: 2026, y1: 2026,
 title: 'Water Pump — 2026 Volvo XC40 B4 / B5 — HELD (No XC40 Primary Number Verified)',
@@ -773,7 +773,7 @@ rows: [
 companion: '<b>Held honestly:</b> no Subaru primary source read this run pins a water pump number to the 2026 BRZ, so none is headlined rather than borrowed from the Toyota GR86 twin, another Subaru, or a retailer fit list — GR86 and cross-model numbers are NOT verified for the BRZ. This item was likewise HELD at the 2025 scope in this catalog. Confirm by VIN in the Subaru parts catalog before ordering, and plan the coolant and the seals the job disturbs with it. Grey rows are placeholders only.'
 }
 ], [22756,22797]);
-RPF_REGISTER("g|1837", [
+RPF_REGISTER("g|1836", [
 {
 partId: 'ac-refrigerant', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'A/C Refrigerant — 2026 Audi Q3 (Type and Charge HELD — Sticker Governs)',
@@ -795,7 +795,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 refrigerant type or charge, so neither is asserted. Read the type and charge from the sticker in the engine compartment of the actual car and charge by weight, never by pressure alone. Pressurised system — qualified technicians only. Grey rows are placeholders only.'
 }
 ], [22876,23196]);
-RPF_REGISTER("g|2076", [
+RPF_REGISTER("g|2075", [
 {
 partId: 'brake-drum', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Brake Drum - 2010-2015 Toyota Prius (HELD)',
@@ -938,7 +938,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Tacoma research, batches 2222-2226). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - 2.7L and 3.5L V6 take different parts for many types, Access Cab vs Double Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2016-2023 Toyota Tacoma (3rd generation, N300), 2.7L 2TR-FE GAS or 3.5L 2GR-FKS V6 GAS, RWD or 4WD, 6-speed automatic or 6-speed manual (manual on select trims) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31942,32670,32772,32874,32976,33080,33185,33293,34019,34317,34627,35876,36497,36989]);
-RPF_REGISTER("g|2128", [
+RPF_REGISTER("g|2127", [
 {
 partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Banjo Washer (12 mm) — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1030,7 +1030,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no turbo variant in this generation (the turbo Forester XT ended with the previous generation; every SK car is the naturally aspirated FB25) - there is no turbo banjo washer (12 mm). (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34189,34603,35849,36179,38396,38708,39015,39628,41144]);
-RPF_REGISTER("g|2131", [
+RPF_REGISTER("g|2130", [
 {
 partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Breather Tube Flange Gasket — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

@@ -509,7 +509,7 @@ rows: [
 companion: 'Manual p.217 warning: cooling fan <b>may start at any time, including during charging</b>; when working near it disconnect fan motor lead and place start button OFF; temperature-controlled. Fuse <b>F07 100 Amp RAD FAN</b> (p.223). Keep radiator/condenser front clean, gently spray condenser vertically if dirty (pp.217/219). Active grille shutter shares F69 10 A among loads (p.227). Fan diameter, motor/module, shroud and part numbers HELD; 100 A fuse is circuit protection, not a motor rating to shop by. Grey rows.'
 }
 ], [10903,11243]);
-RPF_REGISTER("g|1146", [
+RPF_REGISTER("g|1145", [
 {
 partId: 'engine-specs', make: 'Chevrolet', model: 'Blazer', engine: '3.6L V6', y0: 2025, y1: 2025,
 title: 'Engine Specifications — 2025 Chevrolet Blazer 3.6L V6 (LGX, VIN S, Automatic)',
@@ -541,7 +541,7 @@ rows: [
 companion: '2025 GM Cadillac XT6 Owner Manual 87847590 C (GMNA-Localizing-U.S./Canada-18213716, 2024 GM LLC, GM contentdelivery) p.366 lists <b>3.6L V6 (LGX), VIN code S, Automatic</b>, plug gap 0.80-0.90 mm. P.364: eighth VIN character is the engine code. Belt routing p.367. Towing p.276 is equipment-split: <b>without Trailer Package 1,000 lb, GCWR 6,001 lb, tongue 100 lb; with Trailer Package 4,000 lb (1,814 kg), GCWR 9,094 lb, tongue 400 lb</b> — verify the package by VIN/RPO, never by engine alone. Output, trims and gear count HELD; earlier-year interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12377,12649,12871]);
-RPF_REGISTER("g|1227", [
+RPF_REGISTER("g|1226", [
 {
 partId: 'spark-plugs', make: 'Hyundai', model: 'Sonata', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Hyundai Sonata 2.5L (Set Of 4, Number Held)',
@@ -573,7 +573,7 @@ rows: [
 companion: 'Plan pp.323-326: <b>replace spark plugs — 2.0L, mileage-based only, yearly intervals do not apply</b> (footnote). Set of 4. No plug number, gap, heat range or torque in this book — HELD; never borrow the live 3.6L plug or a Wrangler 4xe plug, interchange <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [13228,13366,13369]);
-RPF_REGISTER("g|1294", [
+RPF_REGISTER("g|1293", [
 {
 partId: 'tail-light-assembly', make: 'Ford', model: 'Bronco', y0: 2025, y1: 2025,
 title: 'Rear Lamp Assemblies — 2025 Ford Bronco (By Side/Equipment)',
@@ -605,7 +605,7 @@ rows: [
 companion: 'P.392 rear turn 21 W amber, back-up 16 W, rear marker (bulb type) 5 W; stop/tail not in the bulb table and LED per pp.334-335. Trunk-lid sedan lamps — hatchback lamps <b>NEEDS CONFIRMATION</b> at best. Positions HELD by VIN. Grey rows.'
 }
 ], [13692,13779,13828]);
-RPF_REGISTER("g|1680", [
+RPF_REGISTER("g|1679", [
 {
 partId: 'fuses-relays', make: 'Toyota', model: 'Sequoia', y0: 2026, y1: 2026,
 title: 'Fuses — 2026 Toyota Sequoia (Engine-Compartment Type A and Type B Boxes Plus Passenger-Side Panel — Verified for 2026 in the 2026 Owner\'s Manual; Ratings Held to the Box Covers)',
@@ -627,7 +627,7 @@ rows: [
 companion: 'Boxes and rule <b>verified for 2026</b> in the genuine 2026 owner\'s manual (OM60U55U, read first-hand this run) (Checking and replacing fuses, printed p.506): replace a blown fuse with a <b>new fuse of an appropriate amperage rating — the rating is found on the fuse box lid</b> — and <b>always use a genuine Lexus fuse or equivalent</b>; only a type A fuse is removed with the pullout tool. The do-it-yourself list (p.478) repeats the rule: a fuse <b>with the same amperage rating as the original</b>. Individual circuit ratings are HELD to the box lids of the truck in front of you rather than printed from another source. Grey rows.'
 }
 ], [19889,20029]);
-RPF_REGISTER("g|1709", [
+RPF_REGISTER("g|1708", [
 {
 partId: 'tpms-sensor', make: 'Chevrolet', model: 'Trailblazer', y0: 2026, y1: 2026,
 title: 'TPMS Sensors — 2026 Chevrolet Trailblazer (System With Tire Fill Alert Verified for 2026 — Sensor Number HELD)',
@@ -659,7 +659,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: Buick Pressroom\'s 2026 sheet lists a <b>standard Tire Pressure Monitor System including tire fill alert (excludes the spare tire, if equipped)</b>. No primary source read this run printed a sensor part number for the 2026 car, so none is printed rather than borrowed from a sibling. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20559,20582,20644]);
-RPF_REGISTER("g|1942", [
+RPF_REGISTER("g|1941", [
 {
 partId: 'timing-belt-kit', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Timing Belt Kit — 2000 Ford F-250 Super Duty 7.3L Power Stroke Diesel (HELD)',
@@ -701,7 +701,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. TIMING SCOPING: the timing drive is not stated in any catalogued entry for this generation, so this type is HELD pending a primary-source check, never closed as a negative on inference in this build. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25961,38668,39588,41410]);
-RPF_REGISTER("g|2026", [
+RPF_REGISTER("g|2025", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Rear Axle Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -723,7 +723,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: rear axle fluid on this car is covered in the rear-differential-fluid entry - order from that entry. This general view exists so the fluid is findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29715,30163]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'clutch-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -883,9 +883,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2025 Explorer was sold with the 10-speed automatic only in the US - there is no clutch fluid. (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'Clutch Fluid \u2014 2018\u20132025 Honda Odyssey (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the van was sold with two automatics only (Honda 10-speed; ZF 9-speed on 2018-2019 LX/EX/EX-L) - there is no clutch fluid. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574]);
-RPF_REGISTER("g|2089", [
+], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574,41873]);
+RPF_REGISTER("g|2088", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,
 title: 'Grille Shutter (Active Air Flap) - 2014-2018 Subaru Forester (NOT EQUIPPED)',

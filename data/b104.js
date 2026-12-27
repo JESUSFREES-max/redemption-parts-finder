@@ -317,7 +317,7 @@ rows: [
 companion: 'HELD honestly for 2026 — the part number is held, exactly as the live prior-year layer holds it. Carried context, labelled: the live 2022–2025 Audi Q4 e-tron entry records that Audi of America\'s published maintenance schedule puts the <b>dust and pollen filter replacement at every 20,000 miles or 2 years</b> on this car. There is NO engine air filter on this car (no combustion engine). <b>Held:</b> the filter\'s Audi part number — no Audi source behind the live layer publishes it for the Q4 e-tron, and aggregator pages attaching VW ID.4 or Golf-family filter numbers to this car were NOT verified from an Audi source naming the Q4 e-tron, so none is printed. <b>Trap:</b> the Q4 shares its MEB platform with the ID.4, but platform kinship is not a part-number verification — do not order an ID.4 cabin filter for this car on platform logic alone. Grey rows are placeholders only.'
 }
 ], [3283,3292,24026]);
-RPF_REGISTER("g|1044", [
+RPF_REGISTER("g|1043", [
 {
 partId: 'brake-fluid', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Brake Fluid — 2024 Ford F-350 (DOT 4 LV High Performance PM-20)',
@@ -339,7 +339,7 @@ rows: [
 companion: 'Manual Brake Fluid section, variant All fill as required: <b>DOT 4 Low Viscosity High Performance, WSS-M6C65-A2 or ISO 4925 Class 6, PM-20</b>. Other fluid could cause reduced brake performance; keep clean/dry. Pads/rotors/calipers HELD by VIN — not borrowed from F-350. Grey rows.'
 }
 ], [11716,11764]);
-RPF_REGISTER("g|1158", [
+RPF_REGISTER("g|1157", [
 {
 partId: 'fuel-filler-cap', make: 'Cadillac', model: 'CT5', y0: 2025, y1: 2025,
 title: 'Fuel Filler and Tank — 2025 Cadillac CT5 (Capless, No Cap; Tank 17.5 gal)',
@@ -361,7 +361,7 @@ rows: [
 companion: 'Manual p.281: <b>capless system does not have a fuel cap — no cap to sell</b>; portable container needs latched capless funnel adapter. P.380: <b>tank 17.5 gal (66.0 L)</b>, one line, no engine/drivetrain split printed — tank/pump/sender interchange still <b>NEEDS CONFIRMATION</b> by VIN. Numbers/seals HELD. Grey rows.'
 }
 ], [12449,12599]);
-RPF_REGISTER("g|1318", [
+RPF_REGISTER("g|1317", [
 {
 partId: 'steering-rack', make: 'Toyota', model: 'Corolla', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Steering Rack (EPS) — 2025 Toyota Corolla Gas',
@@ -413,7 +413,7 @@ rows: [
 companion: 'Electric Power Steering p.165: <b>the vehicle has electric power steering and no power steering fluid</b>; assist can reduce after extended holding at full lock and returns as the system cools. Rack ratio, motor and module integration and any trim tuning are not printed and are HELD. Never a hydraulic rack or pump. Alignment and driver-assistance camera checks ride with the job. Grey rows.'
 }
 ], [13816,13884,13920,13954,14053]);
-RPF_REGISTER("g|1348", [
+RPF_REGISTER("g|1347", [
 {
 partId: 'oil-drain-plug', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Oil Drain Plug — 2025 Chevrolet Equinox 1.5L Turbo LSD (Thread Held)',
@@ -475,7 +475,7 @@ rows: [
 companion: '<b>Verified for 2024:</b> the 2024 Sportage book read first-hand this run specifies the oil this plug seals — <b>full synthetic SAE 0W-20, API SN PLUS/SP or ILSAC GF-6, drain-and-refill 6.13 US qt (5.8 L)</b> for the Smartstream G2.5 GDi — and its schedule replaces engine oil and filter at every 8,000-mile interval normal use (5,000 mi / 6 months severe). Plug thread, head, torque and integrated-seal or separate-gasket design are <b>not printed</b> in that book — HELD by VIN; match the plug coming out, and replace the sealing washer/gasket with every change per Kia service information. A drain-plug torque figure circulating on third-party spec sites was <b>not</b> verified from a primary source this run and is not printed here. Grey rows.'
 }
 ], [14194,14228,14389,17637,21962,25607]);
-RPF_REGISTER("g|1387", [
+RPF_REGISTER("g|1386", [
 {
 partId: 'rear-shock-absorber', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Rear Shock Absorbers — 2025 Volkswagen ID.4 (Pair) — HELD',
@@ -507,7 +507,7 @@ rows: [
 companion: 'No rear shock, mount or bushing number is printed in the 2024 Venza pages read — HELD by VIN. Replace in pairs and audit the mounts on the same job. Do not borrow RAV4 Hybrid rear hardware numbers for this car without VIN confirmation — shared platform is not shared part numbers. Grey rows.'
 }
 ], [14645,14819,14852]);
-RPF_REGISTER("g|1498", [
+RPF_REGISTER("g|1497", [
 {
 partId: 'transmission-filter', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Transmission Filter / Pan Kit — 2025 Mercedes-Benz E-Class (9-Speed — Kit Number HELD, Order by VIN)',
@@ -539,7 +539,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 pan/filter kit number, so none is printed — the same hold as the 2025 layer and as this catalog\'s other 9-speed entries. Confirm the kit number by VIN in the Mercedes EPC before ordering, and pair the service with the VIN-specified fluid (entry above). Grey rows are placeholders only.'
 }
 ], [15866,16548,22983]);
-RPF_REGISTER("g|1614", [
+RPF_REGISTER("g|1613", [
 {
 partId: 'transfer-case-fluid', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2026, y1: 2026,
 title: 'Transfer Case Fluid — 2026 Ram 2500 6.4L HEMI (Mopar Transfer Case Lubricant for Borg Warner 44-44 and 44-45, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -561,7 +561,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s 6.4L chassis table (p.352) recommends <b>Mopar Transfer Case Lubricant for Borg Warner 44-44 and 44-45</b>. 4WD trucks only — a 4x2 has no transfer case. The gas Maintenance Plan (p.289) carries the inspect/change lines (change at the stated intervals and for police/taxi/fleet/frequent-towing use). Capacity HELD. Grey rows.'
 }
 ], [19535,19577]);
-RPF_REGISTER("g|1718", [
+RPF_REGISTER("g|1717", [
 {
 partId: 'mass-air-flow-sensor', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Mass Air Flow Sensor — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -623,7 +623,7 @@ rows: [
 companion: '<b>Held honestly:</b> no mass air flow sensor part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> the 2025 book\'s Motorcraft Parts table (p.416, batch 1311 run) pins the air filter as FA-1883 (the live 2025 engine-air-filter entry) but prints no MAF number; confirm by VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [20769,20882,20921,21014,21961,25692]);
-RPF_REGISTER("g|1778", [
+RPF_REGISTER("g|1777", [
 {
 partId: 'wheel-rim', make: 'Subaru', model: 'Solterra', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Wheels / Rims — 2026 Extension — 2026 Subaru Solterra Electric AWD (Number HELD — No Subaru Catalog Line Verified)',
@@ -645,7 +645,7 @@ rows: [
 companion: 'Cadillac Pressroom 2026 OPTIQ Specifications (read first-hand this run): <b>US wheel size 20 in standard, 21 in optional</b>, matched to the 245/50R20 / 275/40R21 self-sealing fitments, and the turning circle changes with the fitment — <b>37 ft (11.25 m) with the 20 in tire, 37.5 ft (11.44 m) with the 21 in</b>. A replacement wheel must match the original\'s load rating, diameter, width and offset; this is a 5,121-5,342 lb car (Pressroom curb weights), so a light-duty crossover wheel is not a substitute. Wheel part numbers by design/trim HELD by VIN. Grey rows.'
 }
 ], [22110,22132]);
-RPF_REGISTER("g|1830", [
+RPF_REGISTER("g|1829", [
 {
 partId: 'engine-air-filter', make: 'Audi', model: 'Q3', y0: 2026, y1: 2026,
 title: 'Engine Air Filter — 2026 Audi Q3 (2026 Number HELD)',
@@ -697,7 +697,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies panel element <b>5Q0129620B</b> for the 8V car — do not assume it fits the 8Y car; confirm by VIN or match the element removed. Grey rows are placeholders only.'
 }
 ], [22850,22894,22928,22950,23188]);
-RPF_REGISTER("g|1863", [
+RPF_REGISTER("g|1862", [
 {
 partId: 'cabin-air-filter', make: 'Subaru', model: 'WRX', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Subaru WRX (Number HELD For 2026 — Glove Box / Damper Shaft Carried In Companion)',
@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23342,23632,23653]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2008", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -879,9 +879,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'Transfer Case Fluid \u2014 2018\u20132025 Honda Odyssey',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 Odyssey 2018-2025 research, batches 2314-2318). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (Honda 10-speed vs ZF 9-speed 2018-2019 - ATF-Type 2.0 vs 3.1, never interchangeable), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745,40348]);
-RPF_REGISTER("g|2012", [
+], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745,40348,41860]);
+RPF_REGISTER("g|2011", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Distributor Cap & Rotor - 1998 Toyota Corolla 1.8L (HELD)',
@@ -903,7 +913,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: only the 4.3L V6 in this range has a distributor cap and rotor - the V8s are distributorless coil-near-plug and take none. On the V6, cap and rotor are renewed together and a crossfire/misfire under load is the cap proven by inspection for carbon tracking first. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28164,34216]);
-RPF_REGISTER("g|2052", [
+RPF_REGISTER("g|2051", [
 {
 partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Distributor Cap & Rotor - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1114,9 +1124,19 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2025 Explorer uses coil-on-plug ignition on both catalogued engines - there is no distributor cap & rotor. (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'Distributor Cap & Rotor \u2014 2018\u20132025 Honda Odyssey (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Odyssey uses coil-on-plug ignition (30520-5G0-A01, one coil per cylinder, catalogued) - there is no distributor cap & rotor. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519]);
-RPF_REGISTER("g|2141", [
+], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816]);
+RPF_REGISTER("g|2140", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Transfer Case Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',

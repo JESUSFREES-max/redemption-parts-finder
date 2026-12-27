@@ -288,7 +288,7 @@ rows: [
 companion: '2025 manual pp.368-370: each new wheel same <b>load-carrying capacity, diameter, width, offset</b>, mounted same way; <b>new GM original equipment</b> wheels/bolts/nuts/TPMS, used wheel warned against; loose nuts = wheel+bolts+nuts. <b>Chain trap: LT275/50R24 — do not use tire chains, not enough clearance; textile traction devices only, proper size, rear axle only.</b> Bolt pattern/offset/numbers HELD. Grey rows.'
 }
 ], [11018,11045,11062]);
-RPF_REGISTER("g|1062", [
+RPF_REGISTER("g|1061", [
 {
 partId: 'cabin-air-filter', make: 'Lincoln', model: 'Navigator', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Lincoln Navigator (Number HELD; Redesign, FP-92 Not Carried Over)',
@@ -410,7 +410,7 @@ rows: [
 companion: 'Discovery only: cabin filter fitment splits across GMT800 years/trims (early trucks have a serviceable filter, later trucks may not) - held until the year split is verified in a primary GM source. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 opening research, batches 2070-2073). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [11904,11952,11981,12087,12132,12171,12307,19093,25872,30174,31561,33876]);
-RPF_REGISTER("g|1130", [
+RPF_REGISTER("g|1129", [
 {
 partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Trailblazer', engine: '1.2L Turbo', y0: 2025, y1: 2025,
 title: 'Timing Belt — 2025 Chevrolet Trailblazer 1.2L LBP (150,000 mi / 15 Years, With Oil Pump Drive Belt)',
@@ -442,7 +442,7 @@ rows: [
 companion: 'Interval <b>verified for 2026</b>: the 2026 manual\'s schedule (p.289) states, for the <b>1.2L L3 LBP engine only</b>, <b>replace the oil pump drive belt and timing belt every 150,000 mi or 15 years</b> — this wet-belt engine HAS a timing belt, and no such line is printed for the 1.3L. Note the year limits differ by job: belts are 15 years, coolant is six. <b>Held:</b> belt, tensioner, seal and one-time-hardware numbers, and any LBP-vs-LIH kit commonality — a complete kit hunt is owed and no sibling kit is borrowed. Grey rows.'
 }
 ], [12272,20542,20626]);
-RPF_REGISTER("g|1183", [
+RPF_REGISTER("g|1182", [
 {
 partId: 'oil-filter', make: 'Chevrolet', model: 'Malibu', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Chevrolet Malibu 1.5L Turbo (Number HELD)',
@@ -656,7 +656,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Mercedes-Benz primary source read this run prints a 2026 oil-filter number for any GLC variant, so none is printed — the same hold as the 2025 layer. The 2026 GLC Operator\'s Manual (F254 0219 13, June 2026 edition, mbusa.com / Mercedes-Benz static PDF, read first-hand this run) warns: do not use engine oils or oil filters other than those which meet the specifications necessary for the prescribed service intervals, and its printed filling quantities refer to an oil change with replacement of the oil filter. Do not carry the 2016-2022 GLC 300 cartridge number (A2701800109 family) forward to the X254 car — that number was verified for the X253 engines only. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [12712,12775,12808,12840,12841,12874,12875,13796,14026,14545,14687,17437,17454,17569,17585,18718,18719,20970,21380,21849,23053]);
-RPF_REGISTER("g|1211", [
+RPF_REGISTER("g|1210", [
 {
 partId: 'steering-rack', make: 'Volkswagen', model: 'Atlas', y0: 2025, y1: 2025,
 title: 'Steering Rack — 2025 Volkswagen Atlas (Electromechanical)',
@@ -688,7 +688,7 @@ rows: [
 companion: '<b>Held honestly:</b> no steering gear part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The partId name is the catalog registry name: <b>carried, labelled</b> — the live 2026 layer records that its manual does not describe a rack-and-pinion unit for this HD truck and instead covers power steering as a fluid system, and the live 2025 layer\'s power-steering-fluid entry verifies for 2025 a <b>hydraulic system using GM Power Steering Fluid, 2.1 qt (2.0 L)</b>, checked only when a leak or unusual noise is suspected. Both carried as context only, never as a 2025 gear source. The actual gear type and number are held by VIN rather than asserted; an alignment follows any gear replacement. Grey rows are placeholders only.'
 }
 ], [13047,21073,25827]);
-RPF_REGISTER("g|1246", [
+RPF_REGISTER("g|1245", [
 {
 partId: 'fuses-relays', make: 'Jeep', model: 'Grand Cherokee', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Jeep Grand Cherokee (Gas and Hybrid Charts Differ)',
@@ -720,7 +720,7 @@ rows: [
 companion: '<b>Held honestly:</b> fuse and relay ratings live in the manual\'s Power Distribution Center charts, by cavity — the live 2025 entry\'s rule stands: <b>the PDC cover is the map</b>. No fuse-box or relay number was verified this run, so none is printed. Always replace a fuse with the chart\'s rating for that cavity, never a higher-rated fuse. Grey rows are placeholders only.'
 }
 ], [13383,18070,18117]);
-RPF_REGISTER("g|1393", [
+RPF_REGISTER("g|1392", [
 {
 partId: 'transmission-fluid', make: 'Mercedes-Benz', model: 'GLC', y0: 2025, y1: 2025,
 title: 'Transmission Fluid — 2025 Mercedes-Benz GLC (No Spec Printed In The Book) — HELD',
@@ -772,7 +772,7 @@ rows: [
 companion: 'Verified for 2026: every US 2026 GLC configuration listed by the EPA runs a <b>9-speed automatic</b> (EPA FuelEconomy.gov 2026 Mercedes-Benz GLC-Class listings (fueleconomy.gov, read first-hand this run): Automatic 9-spd on the GLC 300, GLC 300 4MATIC and AMG GLC 43 listings read this run). <b>Held honestly:</b> no source read this run prints the X254 fluid approval or capacity for 2026, so neither is printed — the same hold as the 2025 layer, whose book printed none either. Do not carry the 2016-2022 GLC transmission-fluid entry (X253 9G-Tronic practice, MB 236.17) forward to 2026 on a shared gearbox name. Fluid service is by VIN-specified fluid only. Grey rows are placeholders only.'
 }
 ], [14701,15865,16547,22982,23067]);
-RPF_REGISTER("g|1445", [
+RPF_REGISTER("g|1444", [
 {
 partId: 'spark-plugs', make: 'Porsche', model: 'Macan', engine: '2.9L V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Porsche Macan S / GTS (2.9L EA839 V6, Porsche 9A790560150 / NGK 93560)',
@@ -794,7 +794,7 @@ rows: [
 companion: 'Set of 6. Porsche <b>9A790560150</b> (VAG 06M905606F) — NGK <b>93560 / SILKGR9A7ES</b>. Disclosure: the number stands on this catalog\'s earlier CAYENNE-BY-NAME verification (live 2019-2024 spark-plug entry: NGK application data names the Cayenne (9YA) 3.0 against both numbers there); the 2025 sources read this run print no plug number. A 14 mm bi-hex thin-wall socket is required. Plugs are pre-gapped — no gap figure is printed because none was verified for this car. Grey rows.'
 }
 ], [15446,15518]);
-RPF_REGISTER("g|1485", [
+RPF_REGISTER("g|1484", [
 {
 partId: 'wiper-blades', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Wiper Blades — 2025 Land Rover Defender (Blade Sizes HELD, Order by VIN)',
@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar handbook sections read this run print no front or rear blade lengths and no Land Rover blade numbers, so none are headlined rather than guessed from a retailer fitment chart. Measure the blades on the car (driver, passenger and rear are three different lengths on most SUVs) and order by VIN. Grey rows are placeholders only.'
 }
 ], [15685,15810,16518]);
-RPF_REGISTER("g|1523", [
+RPF_REGISTER("g|1522", [
 {
 partId: 'oil-filter', make: 'Kia', model: 'Sorento', engine: '1.6L Turbo Hybrid', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 Kia Sorento Hybrid & Plug-In Hybrid (Cartridge 26350-2M000 — Carried from the Live Catalog\'s Maker-Verified MQ4 Entry)',
@@ -867,7 +867,7 @@ rows: [
 companion: '<b>Carried, stated plainly:</b> the 2026 manual prints no filter number; <b>26350-2M000</b> is carried from this catalog\'s live 2024-2025 Santa Fe Hybrid entry, where WIX\'s WL10473 application data names the Santa Fe Hybrid year by year for 2024 and 2025 — labelled carried for 2026, confirm by VIN. Cartridge service kit — drain the housing cap first; the cap plug twists to lock and is cotter-pinned. <b>Trap:</b> the gas 2.5L\'s 26350-2S000 cartridge does NOT fit this engine. Grey rows.'
 }
 ], [16953,16994,17037,17120]);
-RPF_REGISTER("g|1665", [
+RPF_REGISTER("g|1664", [
 {
 partId: 'headlight-bulb', make: 'Ford', model: 'F-250 Super Duty', y0: 2026, y1: 2026,
 title: 'Headlight Bulbs — 2026 Ford F-250 Super Duty (Low Series H11L/9005LL; Mid/High Series LED, Verified for 2026 in the 2026 Owner\'s Manual)',
@@ -899,7 +899,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19707,19749,19917]);
-RPF_REGISTER("g|2065", [
+RPF_REGISTER("g|2064", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -941,7 +941,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2025 Altima (L34) is a sedan with no rear-window wiper - there are no rear wiper blade. (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31268,34174,34422,40694]);
-RPF_REGISTER("g|2133", [
+RPF_REGISTER("g|2132", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Cam Follower — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

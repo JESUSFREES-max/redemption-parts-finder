@@ -375,7 +375,7 @@ rows: [
 companion: 'Manual p.406 L8T VIN 7: spark plug gap <b>0.95-1.10 mm (0.037-0.043 in)</b>, preset by manufacturer; <b>re-gapping is not recommended and can damage the plug</b>. Diesel has no spark plugs in this entry. Plug/coil/wire numbers were not in pages read and are HELD by VIN; price any hunt as a set of 8, counterfeit floor checked on seller evidence. Grey rows.'
 }
 ], [11464,11732]);
-RPF_REGISTER("g|1145", [
+RPF_REGISTER("g|1144", [
 {
 partId: 'key-fob-battery', make: 'Buick', model: 'Envision', y0: 2025, y1: 2025,
 title: 'Key Fob Battery — 2025 Buick Envision (CR2450 Lithium — Not CR2032)',
@@ -507,7 +507,7 @@ rows: [
 companion: 'Cell <b>verified for 2026</b>: the 2026 manual Remote Key battery procedure states <b>insert the new battery with the positive side facing up; replace with a CR2450 Lithium or equivalent battery</b>. <b>Trap:</b> the 2019-2020 Envision fob in this catalog took CR2032 — this generation takes the larger CR2450. Confirm against the cell that comes out of YOUR fob. Grey rows.'
 }
 ], [12374,12462,12612,12647,12704,12767,12798,12981,13314,17913,19305,19425,20508]);
-RPF_REGISTER("g|1222", [
+RPF_REGISTER("g|1221", [
 {
 partId: 'thermostat', make: 'Toyota', model: '4Runner', motor: 'Gas', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Thermostat — 2025 Toyota 4Runner 2.4L Turbo (Integration Held)',
@@ -630,7 +630,7 @@ rows: [
 companion: '<b>Held honestly:</b> no thermostat part number, opening temperature, or housing arrangement for the L84/L87 was verified from a primary GM source naming the 2025 Yukon in this run, so none is printed — confirm whether the thermostat is serviced alone or as a housing assembly by VIN before ordering. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, splits the engine cooling system by engine — <b>5.3L V8 14.8 L (15.6 qt); 6.2L V8 14.3 L (15.1 qt)</b> — and the live 2025 coolant-antifreeze entries carry the DEX-COOL 50/50 (GMW3420) spec from the same book. <b>Carried, labelled:</b> the live 2026 Yukon layer holds this same thermostat number on this same basis; carried as corroboration only. Modern GM V8s may integrate the thermostat into a housing/module, so do not assume a standalone old-style thermostat or borrow an earlier truck\'s part. Grey rows are placeholders only.'
 }
 ], [13156,13700,13902,13936,13970,14036,20587,20836,20866,20989,21002,25627]);
-RPF_REGISTER("g|1468", [
+RPF_REGISTER("g|1467", [
 {
 partId: 'tire-mobility-kit', make: 'BMW', model: 'X7', y0: 2025, y1: 2025,
 title: 'Tire Repair Set — 2025 BMW X7 (Sealant Bottle + Compressor, Book p.358 — Kit Number HELD)',
@@ -672,7 +672,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the BMW kit number — no BMW primary source read this run prints one for 2026, so none is published, the same hold as the 2025 layer (whose book describes the set: sealant bottle with filler hose and a compressor, stored in the cargo area — carried G60 context). The set temporarily seals minor tire damage so driving can continue. Check the sealant bottle\'s expiry date whenever the set is checked and replace an expired or used bottle by VIN. Grey rows.'
 }
 ], [15499,15720,16598,23032]);
-RPF_REGISTER("g|1501", [
+RPF_REGISTER("g|1500", [
 {
 partId: 'rear-brake-rotors', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Rear Brake Rotors — 2025 Mercedes-Benz E-Class (Disc Size/Number HELD — Measure, Order by VIN)',
@@ -714,7 +714,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a disc number or diameter to the 2026 U11, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines rear disc <b>34216799369</b> at 300 mm (cross-reference level there) — carried only. Measure the disc on the car and order by VIN. Rotors are replaced in <b>pairs</b>. Grey rows are placeholders only.'
 }
 ], [15881,22998,23026,23180]);
-RPF_REGISTER("g|1512", [
+RPF_REGISTER("g|1511", [
 {
 partId: 'spare-tire', make: 'Toyota', model: 'GR86', y0: 2025, y1: 2025,
 title: 'Spare Tire — 2025 Toyota GR86 — HELD (No Factory Spare Verified; Check the Trunk Well)',
@@ -746,7 +746,7 @@ rows: [
 companion: '<b>Held honestly:</b> no source read this run verifies a factory spare tire size for the US 2026 GR86, and the 2026 manual\'s flat-tire procedure works through the emergency tire puncture repair kit rather than a spare swap — so no size is headlined. Check what is actually in the trunk well of your car before ordering anything; if the car carries the repair kit, see the tire-repair-kit entry. Grey rows are placeholders only.'
 }
 ], [16366,16447,16756]);
-RPF_REGISTER("g|1518", [
+RPF_REGISTER("g|1517", [
 {
 partId: 'complete-transmission', make: 'Hyundai', model: 'Palisade', engine: '3.5L V6', y0: 2026, y1: 2026,
 title: 'Transmission — 2026 Hyundai Palisade 3.5L V6 (8-Speed Automatic, Shift-by-Wire — Assembly Number HELD)',
@@ -798,7 +798,7 @@ rows: [
 companion: '<b>Verified:</b> the 2027 gas car routes power through an <b>8-speed automatic</b> to the front wheels or available AWD (Kia America 2027 release, read first-hand; fluid and 7.5 qt capacity in the 2027 owner\'s manual). <b>Held honestly:</b> no assembly number for the new unit was read on a Kia primary page this run, so none is printed. Assembly, converter and calibration are by VIN. Grey rows.'
 }
 ], [16830,17111,17324,17369,17448]);
-RPF_REGISTER("g|1593", [
+RPF_REGISTER("g|1592", [
 {
 partId: 'rear-brake-rotors', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Rear Brake Rotors — 2026 GMC Yukon (13.6 x 1.0 in / 345 x 20.0 mm, Verified for 2026 in GMC Pressroom — Rotor Number HELD)',
@@ -820,7 +820,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists the <b>rear disc at 13.6 x 1.0 in (345 x 20.0 mm), vented Duralife</b>. No GM rotor number was verified for 2026, so none is printed. The rear calipers carry the electric parking brake — put them in service mode before piston work. Grey rows are placeholders only.'
 }
 ], [19122,21264]);
-RPF_REGISTER("g|1802", [
+RPF_REGISTER("g|1801", [
 {
 partId: 'rear-shock-absorber', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Rear Shock Absorbers — 2026 Ford Mustang Mach-E (Integral link; numbers HELD)',
@@ -862,7 +862,7 @@ rows: [
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): the rear axle is a <b>five-link axle in lightweight aluminum/steel construction</b> on both models, with M-specific elastokinematics and electronically controlled Adaptive M dampers on the M50. Damper numbers HELD by model, suspension option and VIN — never sell an M50 electronic damper as a 30 part or the reverse. Job label <b>pair</b> where both sides are replaced. Grey rows.'
 }
 ], [22511,22551,22591,22634]);
-RPF_REGISTER("g|1865", [
+RPF_REGISTER("g|1864", [
 {
 partId: 'oil-filter', make: 'BMW', model: 'X6', y0: 2026, y1: 2026,
 title: 'Oil Filter — 2026 BMW X6 (Cartridge, By Engine/VIN — Numbers HELD For 2026, Order By VIN)',
@@ -884,7 +884,7 @@ rows: [
 companion: 'HELD honestly for 2026: no primary source read this run prints a 2026 cartridge number for any engine in this merged scope, and the V8 / OCTA numbers were HELD in this catalog\'s live 2025 layer too, so no number is headlined here. CARRIED CONTEXT (labelled, not 2026 headlines): the live layer carries the Ingenium cartridges <b>LR073669</b> for the 2.0L P300 (90/110) and <b>LR133455</b> for the 3.0L I6 (P400 AND the six-cylinder 130 P300) — named here only so the carried context is auditable; neither is asserted for 2026, and neither fits a V8 car. The filter CAP LR133514 is a separate service part, not the filter. <b>Trap:</b> the two Ingenium elements do not interchange — a 130 P300 ordered as a 2.0L car gets the wrong cartridge. Order by VIN and match the number on the element removed. Grey rows are placeholders only.'
 }
 ], [23357,23377]);
-RPF_REGISTER("g|1916", [
+RPF_REGISTER("g|1915", [
 {
 partId: 'dipstick', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Engine Oil Dipstick — 2010–2015 Toyota Prius (1.8L 2ZR-FXE Hybrid)',
@@ -910,7 +910,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (parts.lexus.com) — current number 15301-37010; the superseded number is 15301-37030. This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2066", [
+RPF_REGISTER("g|2065", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1084,7 +1084,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no turbocharger and no liquid intercooler circuit - there is no intercooler water pump. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153]);
-RPF_REGISTER("g|2102", [
+RPF_REGISTER("g|2101", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
 title: 'Timing Chain — 1995–2004 Toyota Tacoma (3.4L 5VZ-FE) (NOT EQUIPPED)',
@@ -1134,9 +1134,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Timing Chain - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> The 3.5L J35 V6 drives its cams with a timing belt, not a chain — no timing chain is fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'timing-chain', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'Timing Chain \u2014 2018\u20132025 Honda Odyssey (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Chain - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the engine-specs entry states this engine stayed SOHC with a timing belt through 2025 (belt 14400-R9P-A01 catalogued) - there is no timing chain. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33402,36141,38669,38976,39589]);
-RPF_REGISTER("g|2147", [
+], [33402,36141,38669,38976,39589,41709]);
+RPF_REGISTER("g|2146", [
 {
 partId: 'ignition-coils', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Ignition Coils — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

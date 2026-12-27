@@ -452,7 +452,7 @@ rows: [
 companion: 'Spec entry — verified FOR THE CROSS SPORT BY NAME: the VW Atlas oil application guide lists <b>\'2024–2026 VW Atlas Cross Sport 2.0T — VW 508 00, SAE 0W-20\'</b> verbatim; capacity <b>5.7 L (6.0 US qt)</b> with filter, unchanged from the earlier 2.0L car. The 2024 redesign changed the oil standard, not the quantity — and there is <b>no VR6 from 2024</b>: the Cross Sport is 2.0L only. A generic 0W-20 without the printed VW 508 00 approval is not enough; if 508 00 is unavailable, VW\'s guidance allows a VW 504 00 0W-30 oil as the fallback — confirm in your manual. <b>Also held for this car:</b> its spark plugs — no NGK primary application naming the DRKB Cross Sport was verified, so no Gen4 plug entry is printed; match the old plugs and confirm by VIN. No verified specific listing yet — grey rows.'
 }
 ], [3951,5449,5837]);
-RPF_REGISTER("g|1052", [
+RPF_REGISTER("g|1051", [
 {
 partId: 'headlight-bulb', make: 'Ford', model: 'F-350 Super Duty', y0: 2024, y1: 2024,
 title: 'Headlamp Bulbs — 2024 Ford F-350 (Low H11L/9005LL, Mid/High LED)',
@@ -474,7 +474,7 @@ rows: [
 companion: 'Manual p.460: low-series headlamp <b>H11L/9005LL 62/69 W</b>, fog H11 62 W or LED; <b>mid/high headlamp LED</b>, not a bulb swap. DOT-marked correct bulbs only; right access remove air intake pipe, diesel left remove washer filler tube (p.462). Confirm series first. Grey rows.'
 }
 ], [11727,11775]);
-RPF_REGISTER("g|1263", [
+RPF_REGISTER("g|1262", [
 {
 partId: 'steering-rack', make: 'Nissan', model: 'Rogue', y0: 2025, y1: 2025,
 title: 'Steering Gear (Electric) — 2025 Nissan Rogue',
@@ -526,7 +526,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a 2026 steering gear number or type, so none is claimed. There is no power steering fluid to sell for this electric-steering car — the live catalog power-steering-fluid entry is a <b>2025</b>-scoped explainer, not a 2026 fluid spec. Gear number and calibration HELD by VIN. Grey rows.'
 }
 ], [13509,13686,14100,14185,22596]);
-RPF_REGISTER("g|1283", [
+RPF_REGISTER("g|1282", [
 {
 partId: 'steering-rack', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2025, y1: 2025,
 title: 'Steering Rack (Electric) — 2025 Toyota Tacoma',
@@ -608,7 +608,7 @@ rows: [
 companion: '<b>Held honestly:</b> no steering rack/gear, motor, tie-rod or boot part number for the 2025 Yukon was verified from a primary GM source naming the 2025 Yukon in this run, so no number is headlined. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Electric Power Steering, p.185), read first-hand this run, states verbatim in substance: <b>the vehicle is equipped with an electric power steering system, it does not have power steering fluid, and regular maintenance is not required</b> — there is no hydraulic pump, reservoir or fluid to service on this truck (the live 2025 power-steering-fluid entry carries the same book fact), so heavy steering or lost assist here is an electrical diagnosis, never a fluid top-up. <b>Carried, labelled:</b> the live 2026 Yukon layer records the steering type as electric power-assisted rack-and-pinion from GMC Pressroom\'s 2026 specifications and holds the rack number on that basis; the rack-and-pinion wording and that hold are carried here as corroboration only, NOT as a 2025-verified type claim — the 2025 book itself verifies electric assist, and no more is claimed from it. Confirm by VIN, and expect a steering learn/calibration procedure after replacement per GM service information (procedure HELD). Grey rows are placeholders only.'
 }
 ], [13610,13717,13753,20781,21200,25110,25582,25652]);
-RPF_REGISTER("g|1360", [
+RPF_REGISTER("g|1359", [
 {
 partId: 'brake-caliper', make: 'Honda', model: 'HR-V', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'Brake Calipers — 2025 Honda HR-V (2.0L, By Side/Position) — HELD',
@@ -660,7 +660,7 @@ rows: [
 companion: '<b>Held honestly:</b> no caliper number and no front/rear or left/right split was verified for 2026 this run, mirroring the held live 2025 entry. Calipers are by side, position and VIN. Any caliper job is finished with DOT 3 or DOT 4 fluid (own entry) and a full bleed. Grey rows are placeholders only.'
 }
 ], [14342,14477,14558,14587,18185]);
-RPF_REGISTER("g|1384", [
+RPF_REGISTER("g|1383", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'ID.4', motor: 'Electric', y0: 2025, y1: 2025,
 title: 'Cabin Air Filter — 2025 Volkswagen ID.4 — Number HELD For 2025',
@@ -692,7 +692,7 @@ rows: [
 companion: '2025 Sienna Owner Manual pp.586-587, read first-hand: the air conditioning filter must be changed regularly to maintain air conditioning efficiency — power off, open the glove box, slide off the damper, disconnect the claws, detach the glove box, unlock and remove the filter cover and case, and fit the new filter with the <b>UP marks on the filter pointing up</b>; inspect and replace per the maintenance schedule, earlier in dusty or heavy-traffic use, and a dramatic drop in vent airflow means check the filter first; never run the system without a filter. The 2025 book prints <b>no cabin filter part number</b> — HELD by VIN for 2025; numbers in other entries come from other sources and are not extended by this book. Grey rows.'
 }
 ], [14627,14884,14993]);
-RPF_REGISTER("g|1489", [
+RPF_REGISTER("g|1488", [
 {
 partId: 'fuses-relays', make: 'Land Rover', model: 'Defender', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Land Rover Defender (Ratings by Fuse-Box Diagram — No Universal Rating Published)',
@@ -743,7 +743,7 @@ rows: [
 companion: 'Spec entry — no Audi primary source read this run verifies the 2026 fuse assignments or ratings as a publishable universal table, so <b>no fuse rating or location is published here</b>. Replace a fuse only with the rating printed on the fuse-box diagram for the actual car, and treat a repeatedly blowing fuse as a fault to diagnose, not a rating to increase. Grey rows are placeholders only.'
 }
 ], [15695,15811,16526,22885,23203]);
-RPF_REGISTER("g|1500", [
+RPF_REGISTER("g|1499", [
 {
 partId: 'front-brake-rotors', make: 'Mercedes-Benz', model: 'E-Class', y0: 2025, y1: 2025,
 title: 'Front Brake Rotors — 2025 Mercedes-Benz E-Class (Disc Size/Number HELD — Measure, Order by VIN)',
@@ -785,7 +785,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run pins a disc number or diameter to the 2026 U11, so neither is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines front disc <b>34116865713</b> at 330 mm (cross-reference level there) — carried only. Discs split by trim and brake option: measure the disc diameter and thickness on the car (minimum thickness is stamped on the disc) and order by VIN. Rotors are replaced in <b>pairs</b>. Grey rows are placeholders only.'
 }
 ], [15880,22997,23025,23179]);
-RPF_REGISTER("g|1799", [
+RPF_REGISTER("g|1798", [
 {
 partId: 'key-fob-battery', make: 'Ford', model: 'Mustang Mach-E', motor: 'Electric', y0: 2026, y1: 2026,
 title: 'Key Fob Battery — 2026 Ford Mustang Mach-E (Cell HELD for 2026)',
@@ -857,7 +857,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Subaru primary source read this run prints the 2026 fob cell, so none is printed as 2026 verification — the 2026 sources do confirm every 2026 BRZ uses the access key fob with push-button start (press kit and compare sheet, read first-hand this run), so a fob cell exists on every car. This catalog carries <b>CR2032</b> at the <b>2025</b> scope from the live 2022-2024 BRZ manual record (button battery CR2032 or equivalent, positive side facing upward) — that scope is pointed at, not stretched. Match the cell stamped in the fob in hand: the stamp on the cell removed is the final word, and a thinner cell sits loose while a thicker one must never be forced. No reprogramming is needed after a battery change. Grey rows.'
 }
 ], [22498,22538,22578,22625,22665,22711,22785]);
-RPF_REGISTER("g|1811", [
+RPF_REGISTER("g|1810", [
 {
 partId: 'cabin-air-filter', make: 'Volkswagen', model: 'Golf GTI', y0: 2026, y1: 2026,
 title: 'Cabin Air Filter — 2026 Volkswagen Golf GTI (2026 Number HELD)',
@@ -879,7 +879,7 @@ rows: [
 companion: 'Verified for 2026 first-hand this run: the 2026 BRZ Getting Started Guide (Subaru of America, MSA5B2606A) first-service table lists <b>Replace HVAC System A/C filter</b> as a scheduled service item on the 2026 car — the element is a real replacement part on this year, not an if-equipped guess. <b>Number HELD:</b> no source read this run prints the 2026 element number. This catalog headlines <b>Subaru 72880AJ010</b> at the <b>2025</b> scope, carried there from the live 2022-2024 BRZ entry — that scope is pointed at, not stretched: confirm by VIN or by matching the filter behind the glove box. <b>Warning, carried:</b> the Impreza / Forester / Outback cabin filters (72880FG000 / FL00A / FL000 families) do NOT fit this car. Grey rows.'
 }
 ], [22651,22772]);
-RPF_REGISTER("g|1887", [
+RPF_REGISTER("g|1886", [
 {
 partId: 'coolant-antifreeze', make: 'Audi', model: 'SQ7', y0: 2026, y1: 2026,
 title: 'Coolant / Antifreeze — 2026 Audi SQ7 (4M — G12evo Premix G12E0501GRTU — CARRIED From The Live 2020–2024 Layer)',
@@ -911,7 +911,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 manual was read this run, so this spec is carried from the live 2020–2024 Audi RS Q8 layer, where the record states: <b>G12evo</b> coolant (VW TL 774-L) for every year of this car — Audi TSB 19-19-98 puts model year 2019+ on G12evo and the RS Q8 starts in 2020, so there is no G13 split year here; genuine premix gallon <b>G12E0501GRTU</b> (50/50, ready to use), concentrate G12E100M2. <b>Capacity HELD:</b> no RS Q8 coolant capacity is printed in the live layer, and none is printed here — top up to the reservoir mark. <b>Trap, carried:</b> Zerex G40 is rated TL 774-G (G12++), NOT TL 774-L, so it is not presented as the exact G12evo equivalent. Grey rows.'
 }
 ], [24136,24146,24176]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'coolant-flange-seal', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Coolant Flange Seal - 2016-2021 Honda Civic (HELD)',
@@ -963,7 +963,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29880,30914,31262,31693,37212]);
-RPF_REGISTER("g|2075", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'cam-adjuster-seal', make: 'Ford', model: 'F-150', y0: 2015, y1: 2020,
 title: 'Cam Adjuster Magnet Seal - 2015-2020 Ford F-150 (NOT EQUIPPED)',
@@ -1025,7 +1025,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no cam adjuster magnet seal. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31438,34185,34285,34594,36171,39006]);
-RPF_REGISTER("g|2116", [
+RPF_REGISTER("g|2115", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',
@@ -1047,7 +1047,7 @@ rows: [
 companion: 'Current ACDelco service catalog number TP3018 - GM/ACDelco Duramax Maintenance Parts Guide (c)2019, Fuel Filters table: TP3018 for Silverado/Sierra 2500HD/3500HD LB7 2001-2006, LLY 2004-2006, LBZ 2006-2007. Period note: period GM manuals for the same 6.6L engine listed TP1298A / GM 97385488 (read in Kodiak manuals, same engine, different model) - TP3018 is the current catalog number, not a claim about what the period supplement printed; check supersession by VIN before ordering. DIESEL only. Grey rows - live rows owed.'
 }
 ], [33922,33926]);
-RPF_REGISTER("g|2143", [
+RPF_REGISTER("g|2142", [
 {
 partId: 'spark-plugs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Spark Plugs — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1069,7 +1069,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no spark plugs. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36126,39080]);
-RPF_REGISTER("g|2150", [
+RPF_REGISTER("g|2149", [
 {
 partId: 'timing-chain-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Chain Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1109,5 +1109,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Timing Chain Tensioner - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> Timing-belt engine — the belt has its own tensioner; no chain tensioner is fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'Timing Chain Tensioner \u2014 2018\u20132025 Honda Odyssey (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Chain Tensioner - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain Tensioner - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Chain Tensioner - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the engine-specs entry states this engine stayed SOHC with a timing belt through 2025 (belt 14400-R9P-A01 catalogued) - there is no timing chain tensioner. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36143,38671,38978,39591]);
+], [36143,38671,38978,39591,41711]);

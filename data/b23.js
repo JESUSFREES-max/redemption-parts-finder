@@ -211,7 +211,7 @@ rows: [
 companion: 'Spec <b>verified for 2026</b> in the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) Recommended Fluids table (p.369): <b>Windshield Washer — automotive windshield washer fluid that meets regional freeze protection requirements</b>. No brand or part number is claimed — any washer fluid meeting that freeze-protection requirement satisfies the manual. Washer-fluid was NOT in the first 2026 layer (batch 935 swapped in tpms-sensor instead), so this is a new second-layer entry with zero overlap. Grey rows.'
 }
 ], [9990,10123,10213,20125,20248]);
-RPF_REGISTER("g|1066", [
+RPF_REGISTER("g|1065", [
 {
 partId: 'engine-oil', make: 'Ram', model: '2500', engine: '6.4L Hemi V8', y0: 2025, y1: 2025,
 title: 'Engine Oil — 2025 Ram 2500 6.4L HEMI (0W-40 Full Synthetic MS-A0921, 7 qt)',
@@ -243,7 +243,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the genuine 2026 manual\'s Engine Fluids table (p.349) recommends <b>Mopar API Certified SAE 0W-40 Full Synthetic meeting MS-A0921</b> (equivalent full synthetic 0W-40 must carry the API Donut), and its Capacities table (p.353) prints <b>Engine Oil With Filter — 6.4L Engine: 7 qt (6.6 L)</b>. The 2026 gas Maintenance Plan (p.288) caps oil-change intervals at <b>8,000 miles / 12 months / 350 hours</b>, whichever comes first. <b>Not 0W-20</b> — that is the Ram 1500 HEMI\'s oil, a different truck. Grey rows.'
 }
 ], [11929,19524,19566]);
-RPF_REGISTER("g|1178", [
+RPF_REGISTER("g|1177", [
 {
 partId: 'tail-light-assembly', make: 'Buick', model: 'Envista', y0: 2025, y1: 2025,
 title: 'Tail Light Assembly — 2025 Buick Envista (LED Tail, W21W/W16W Bulbs)',
@@ -295,7 +295,7 @@ rows: [
 companion: 'Manual p.414 lists <b>tail lights/stop lights and tail lights among the dealer-replaced lights</b>, built from multiple LEDs — if any LED burns out the vehicle goes to the dealer for the light to be replaced. Temporary condensation inside the lens is not a malfunction p.414. Side, trim and number splits are not printed — HELD by VIN. The owner-replaceable rear wedge bulbs (turn, back-up, license) are separate entries. Grey rows.'
 }
 ], [12585,13350,14322,14372,14400]);
-RPF_REGISTER("g|1194", [
+RPF_REGISTER("g|1193", [
 {
 partId: 'fuses-relays', make: 'Chevrolet', model: 'Corvette', y0: 2025, y1: 2025,
 title: 'Fuses and Relays — 2025 Corvette (Instrument Panel + Rear Compartment Blocks)',
@@ -447,7 +447,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b>: the 2026 book covers the engine compartment, instrument panel and rear compartment fuse blocks; replace with the <b>identical size and rating</b> to GM original fuse specifications, using the puller and spares provided. Ratings are read from the blocks and covers on YOUR truck — no chart figure is headlined here. Grey rows.'
 }
 ], [12931,12990,13320,14324,14348,14438,14455,14483,14570,14593,18158,18188,18256,18489,19431]);
-RPF_REGISTER("g|1198", [
+RPF_REGISTER("g|1197", [
 {
 partId: 'engine-air-filter', make: 'Volkswagen', model: 'Tiguan', engine: '2.0L TSI', y0: 2025, y1: 2025,
 title: 'Engine Air Filter — 2025 Volkswagen Tiguan (60,000 Miles or 6 Years)',
@@ -479,7 +479,7 @@ rows: [
 companion: 'CARRIED — verified for the 2025 Tiguan in this catalog’s Batch 750, same third generation; not re-read in a 2026 primary this run, so treat as carried, not 2026-verified. Batch 750, booklet p.31: <b>air filter replaced and screen cleaned every 60,000 miles or 6 years</b>, all vehicles; sooner in excessive dust. No element number printed — <b>HELD</b> by VIN; 5Q0-family numbers verified here for 2018–2021 do not transfer, <b>NEEDS CONFIRMATION</b>. Grey rows.'
 }
 ], [12943,14275,21907]);
-RPF_REGISTER("g|1303", [
+RPF_REGISTER("g|1302", [
 {
 partId: 'exhaust-pipe', make: 'Hyundai', model: 'Tucson', motor: 'Gas', engine: '2.5L', y0: 2025, y1: 2025,
 title: 'Exhaust Pipe — 2025 Hyundai Tucson Gas',
@@ -521,7 +521,7 @@ rows: [
 companion: 'Spec entry — <b>the inspection duty is verified for 2024:</b> Kia\'s own 2024 Sportage owner\'s manual (ownersmanual.kia.com, 24MY en_US), read first-hand this run, lists the Exhaust system in its Explanation of scheduled maintenance items: <b>visually inspect the exhaust pipes, muffler and hangers for cracks, deterioration, or damage; start the engine and listen carefully for any exhaust gas leakage; tighten connections or replace parts as necessary</b>. <b>Carried, labelled:</b> the live 2025 Sportage entry records that the AWD propeller shaft shares the tunnel (2025 book ch.8), so <b>FWD/AWD routing is NEEDS CONFIRMATION, never assumed same</b> — carried across and labelled. <b>Held honestly:</b> every pipe-section part number stays HELD — no primary Kia catalog line pinning one to the 2024 car was read this run. Hangers, gaskets and hardware audited with the job. Grey rows are placeholders only.'
 }
 ], [13714,13750,13772,25579]);
-RPF_REGISTER("g|1346", [
+RPF_REGISTER("g|1345", [
 {
 partId: 'sway-bar-link', make: 'Chevrolet', model: 'Equinox', motor: 'Gas', engine: '1.5L Turbo', y0: 2025, y1: 2025,
 title: 'Sway Bar Links — 2025 Chevrolet Equinox 1.5L Turbo LSD (By Corner)',
@@ -553,7 +553,7 @@ rows: [
 companion: 'Spec entry, <b>carried — coverage disclosed:</b> this carries the live 2025 Sportage record — suspension mounting bolts are a named ch.8 inspection item in the 2025 book (p.8-13); bar, link design and numbers are <b>not printed</b> in that owner book — carried across to the 2024 car of the same generation and labelled carried. The 2024 book read this run likewise names only the generic <b>suspension mounting bolts</b> check (check the suspension connections for looseness or damage; retighten to the specified torque) and prints no link design or number — so no 2024-specific link fact is promoted here. Front and rear link sameness is <b>NEEDS CONFIRMATION</b>, never assumed; replace links in axle pairs and check joint play with the suspension loaded. <b>Overlap disclosed:</b> a wide engine-less 2023-2024 sway-bar-link HELD entry already exists in this catalog — it also holds the number; nothing conflicts. Numbers HELD by corner and VIN. Grey rows.'
 }
 ], [14187,14209,25599]);
-RPF_REGISTER("g|1590", [
+RPF_REGISTER("g|1589", [
 {
 partId: 'wheel-rim', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Wheels — 2026 GMC Yukon (20-in Standard, 22-in Available, 24-in Denali Ultimate — Verified for 2026 in GMC Pressroom Specifications)',
@@ -575,7 +575,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b>: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>20-in aluminum standard, 22-in aluminum available, 24-in standard on Denali Ultimate</b>. No GM wheel part number or offset was verified for 2026, so none is printed — confirm by VIN and match the size stamped on the wheel coming off. Grey rows are placeholders only.'
 }
 ], [19119,21262]);
-RPF_REGISTER("g|1678", [
+RPF_REGISTER("g|1677", [
 {
 partId: 'complete-transmission', make: 'Toyota', model: 'Sequoia', engine: '3.4L V6 Twin-Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Complete Transmission — 2026 Toyota Sequoia (10-Speed Automatic With Bell-Housing Motor Generator, Verified for 2026 in Toyota Pressroom; Assembly Number HELD)',
@@ -597,7 +597,7 @@ rows: [
 companion: 'Unit <b>verified for 2026, number held</b>: Toyota\'s 2026 Tundra release material (read in search extract this run) describes the i-FORCE MAX hybrid\'s <b>10-speed automatic with the motor generator within the bell housing between the twin-turbo engine and the transmission</b> — a conventional automatic, not an e-CVT; the genuine 2026 hybrid manual (OM0C085U) verifies its fluid as Toyota Genuine ATF WS, 12.4 qt. reference (printed p.572) — the hybrid figure, not the gas book\'s 11.7 qt. <b>Held honestly: no primary source read this run printed a complete-transmission assembly number for the 2026 hybrid Tundra, so none is printed — a complete unit is priced by VIN.</b> The gas truck\'s complete transmission has its own live entry. Grey rows.'
 }
 ], [19874,19986]);
-RPF_REGISTER("g|1760", [
+RPF_REGISTER("g|1759", [
 {
 partId: 'inverter-radiator', make: 'Toyota', model: 'Tacoma', motor: 'Hybrid', engine: '2.4L Hybrid', y0: 2026, y1: 2026,
 title: 'Inverter / Power Control Unit Radiator — 2026 Toyota Tacoma Hybrid i-FORCE MAX (Separate PCU Circuit — Number HELD) (CARRIED — Verified for 2026 in Batch 886, Same Generation)',
@@ -619,7 +619,7 @@ rows: [
 companion: 'The PCU cooling circuit rejects its heat through its own low-temperature radiator, distinct from the heater-circuit radiator — but the 2026 car sits on a <b>new platform</b> (Subaru U.S. Media Center 2026 Solterra press kit (read first-hand this run)) and no PCU radiator number was verified from a Subaru catalog line this run: HELD by VIN. Hoses and seals in the audit with any listing.'
 }
 ], [22025,22099]);
-RPF_REGISTER("g|1920", [
+RPF_REGISTER("g|1919", [
 {
 partId: 'washer-pump', make: 'Toyota', model: 'Prius', submodel: 'Prius', motor: 'Hybrid', y0: 2010, y1: 2015,
 title: 'Windshield Washer Pump — 2010–2015 Toyota Prius (Number HELD)',
@@ -671,7 +671,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 3500HD research, batches 2122-2125). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. the washer pump rides in the reservoir; a silent pump is power at the pump proven before it is condemned, and the reservoir grommet is renewed with it. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [25451,26494,31911,33698,34725]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1953", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Oil Filter Housing Gasket — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -733,7 +733,7 @@ rows: [
 companion: '<b>Held honestly:</b> an oil filter housing sealing arrangement IS fitted in this range - the 3.5L V6 uses a cartridge filter housing whose seals are renewed with the element, and housing-to-engine sealing follows the engine fitted; no gasket number was verified in this build, so none is printed - a housing leak is proven by cleaning and re-checking the leak path before parts are ordered, because a pinched element O-ring mimics a housing gasket failure. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-22 whole-car research for batches 1871-1873). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26104,29855,30499,30880,31099,31238]);
-RPF_REGISTER("g|2106", [
+RPF_REGISTER("g|2105", [
 {
 partId: 'washer-fluid', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Washer Fluid — 1995–2004 Toyota Tacoma (HELD)',
@@ -756,7 +756,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [33665,37442]);
-RPF_REGISTER("g|2112", [
+RPF_REGISTER("g|2111", [
 {
 partId: 'glow-plugs', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 1999, y1: 2006,
 title: 'Glow Plugs — 1999–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL only) (HELD)',

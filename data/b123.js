@@ -482,7 +482,7 @@ rows: [
 companion: 'Disclosure: the <b>every-seven-years</b> desiccant interval is carried from this catalog live 2019-2024 XT4 desiccant entry (2024 manual Owner Checks, recorded there); the 2025 schedule extracts read this run did not re-print that line first-hand, so the interval is presented as carried, not as read from the 2025 book. The desiccant or condenser part number was not verified in a GM catalog this run and stays HELD. Do not order a generic receiver-drier by XT4 year alone — confirm whether the service part is separate or condenser-integrated by VIN. Grey rows are placeholders only.'
 }
 ], [9989,10122,10212,16204]);
-RPF_REGISTER("g|1180", [
+RPF_REGISTER("g|1179", [
 {
 partId: 'front-axle-fluid', make: 'Chevrolet', model: 'Suburban', y0: 2025, y1: 2025,
 title: 'Front Axle Fluid — 2025 Chevrolet Suburban 4WD (See Dealer — No Grade Printed)',
@@ -514,7 +514,7 @@ rows: [
 companion: '<b>Held honestly, deferral verified for 2026:</b> the genuine 2026 Chevrolet Tahoe/Suburban Owner\'s Manual (26Tahoe_Suburban_enUS_19431973C, GMNA-Localizing-U.S./Canada/Mexico-19431973, (c)2026 General Motors LLC), read first-hand this run\'s Recommended Fluids table (p.390) lists <b>Front Axle (4WD Only) and Rear Axle — See your dealer</b>. No viscosity, spec or capacity is printed in the 2026 book, so none is printed here — the deferral itself is the verified 2026 fact, continuing the hold recorded at 2025 scope. <b>Twin trap:</b> no Tahoe, Yukon or Yukon XL axle figure is borrowed to fill the gap. Get the spec by VIN before draining anything. Grey rows are placeholders only.'
 }
 ], [12635,12689,19297]);
-RPF_REGISTER("g|1327", [
+RPF_REGISTER("g|1326", [
 {
 partId: 'cv-axle', make: 'Honda', model: 'Civic', motor: 'Gas', engine: '2.0L', y0: 2025, y1: 2025,
 title: 'CV Axles — 2025 Honda Civic 2.0L FWD (Pair, By Side)',
@@ -586,7 +586,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cv axles part number naming the 2025 Expedition was verified in a primary Ford source read first-hand this run — the genuine 2025 Owner Manual\'s Motorcraft Parts table (p.416, read first-hand in the batch 1311 run) prints no number for this part — so none is printed. <b>Context:</b> EPA lists the 2025 truck in 2WD and 4WD (batch 1311 run, first-hand) — front CV axles exist only on 4WD trucks and split by side; confirm drivetrain, side and VIN. <b>Carried, labelled:</b> the live 2026 Expedition layer holds this same part on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [13986,14011,14052,14160,14182,20600,25684]);
-RPF_REGISTER("g|1495", [
+RPF_REGISTER("g|1494", [
 {
 partId: 'oil-filter', make: 'Mercedes-Benz', model: 'E-Class', engine: '2.0L (M264)', y0: 2025, y1: 2025,
 title: 'Oil Filter — 2025 Mercedes-Benz E 350 (Cartridge — Number HELD, Order by VIN)',
@@ -678,7 +678,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints a 2026 U11 number, so none is printed. CARRIED CONTEXT (labelled, not 2026 verification): the live F48 layer headlines cartridge kit <b>11428593186</b> (earlier MAHLE-housing cars 11428570590) for the transverse F48 — carried only, never assumed for the U11; order by VIN and match the cartridge removed. <b>Generation trap:</b> the live earlier layer is the F48 (2016-2022) — the 2026 car is the U11 generation (in the US since 2023), a different car; no F48 number is headlined here and every F48 figure below is labelled CARRIED context only, confirm by VIN before buying for a 2026 car. Grey rows are placeholders only.'
 }
 ], [15856,15857,16537,16538,22973,22974,23013,23014,23169]);
-RPF_REGISTER("g|1555", [
+RPF_REGISTER("g|1554", [
 {
 partId: 'hybrid-battery-fan', make: 'Hyundai', model: 'Palisade', engine: '2.5L Turbo Hybrid', y0: 2026, y1: 2026,
 title: 'Hybrid Battery Cooling Fan — 2026 Hyundai Palisade Hybrid (Number HELD)',
@@ -720,7 +720,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Toyota primary source read this run prints a battery cooling fan number for the 2026 Crown Signia. The related intake FILTER is a verified service item in this catalog (inspected every 5,000 mi, cleaned every 20,000 mi) whose own number is also held — clean/check the filter before condemning a fan, and never borrow the Prius G92DH-series hardware. Fan number HELD by VIN. Grey rows are placeholders only.'
 }
 ], [17652,22022,22201,22322]);
-RPF_REGISTER("g|1592", [
+RPF_REGISTER("g|1591", [
 {
 partId: 'front-brake-rotors', make: 'GMC', model: 'Yukon', engine: '5.3L + 6.2L V8', y0: 2026, y1: 2026,
 title: 'Front Brake Rotors — 2026 GMC Yukon (13.5 x 1.2 in / 343 x 30.4 mm, Verified for 2026 in GMC Pressroom — Rotor Number HELD)',
@@ -742,7 +742,7 @@ rows: [
 companion: 'Fitment entry, <b>verified for 2026</b> on size: GMC Pressroom\'s 2026 Yukon/Yukon XL spec sheet lists <b>four-wheel disc with vented Duralife rotors, front 13.5 x 1.2 in (343 x 30.4 mm)</b> for the combined line — the sheet does not split rotor size by wheelbase. No GM rotor number was verified for 2026, so none is printed — confirm by VIN and measure the old disc. Sold each; replace in axle pairs. Grey rows are placeholders only.'
 }
 ], [19121,21263]);
-RPF_REGISTER("g|1652", [
+RPF_REGISTER("g|1651", [
 {
 partId: 'ac-desiccant', make: 'GMC', model: 'Sierra 2500HD', y0: 2026, y1: 2026,
 title: 'A/C Desiccant — 2026 GMC Sierra 2500HD (Replace Every Seven Years, Verified for 2026 in the 2026 Manual\'s Schedule — Desiccant Number HELD)',
@@ -764,7 +764,7 @@ rows: [
 companion: '<b>Service verified for 2026, number held:</b> the genuine 2026 manual\'s Additional Required Services schedule carries <b>Replace Air Conditioning Desiccant every seven years</b> (to help the longevity and efficient operation of the air conditioning system). The desiccant part number is not printed in the book and is HELD — it is serviced with receiver/drier work by VIN. Refrigerant type and charge stay on the underhood label (own entry). Grey rows.'
 }
 ], [19682,19846]);
-RPF_REGISTER("g|1719", [
+RPF_REGISTER("g|1718", [
 {
 partId: 'fuel-injector', make: 'Toyota', model: 'Land Cruiser', motor: 'Hybrid', y0: 2026, y1: 2026,
 title: 'Fuel Injectors — 2026 Toyota Land Cruiser (2.4L Turbo Hybrid — HELD)',
@@ -786,7 +786,7 @@ rows: [
 companion: '<b>Held honestly:</b> no injector number for the 2026 Atlas was verified in a primary source this run. The job quantity on this four-cylinder is a <b>set of 4</b> where injectors are replaced as a set; plan injector seals with the job, all by VIN. Grey rows are placeholders only.'
 }
 ], [20771,21011]);
-RPF_REGISTER("g|1756", [
+RPF_REGISTER("g|1755", [
 {
 partId: 'sway-bar-link', make: 'Toyota', model: 'Tacoma', motor: 'Turbo', engine: '2.4L Turbo', y0: 2026, y1: 2026,
 title: 'Sway Bar Links — 2026 Toyota Tacoma 2.4L Turbo (Stabilizer Disconnect Trims Split — Verified on Toyota.com; Numbers HELD)',
@@ -898,7 +898,7 @@ rows: [
 companion: '<b>Held honestly:</b> no sway bar link part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> links are bought by position (front / rear) and VIN, not by year alone, and are normally replaced in axle pairs — match the link removed for length and stud orientation before ordering; a link listed for a gasoline Toyota or for the platform-mate Solterra is not this car\'s verified part. <b>Carried, labelled:</b> the live 2026 bZ4X layer holds this same part HELD on this same basis; carried as corroboration only, never as a 2025 source. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22015,22063,22114,22188,22225,22264,22308,22342,22428,22464,25738]);
-RPF_REGISTER("g|1824", [
+RPF_REGISTER("g|1823", [
 {
 partId: 'rear-brake-pads', make: 'Chevrolet', model: 'Blazer', y0: 2026, y1: 2026,
 title: 'Rear Brake Pads — 2026 Chevrolet Blazer (Axle Set; Electric Parking Brake; 2026 Number HELD)',
@@ -930,7 +930,7 @@ rows: [
 companion: '<b>HELD honestly:</b> as on the front entry — held at the 2025 scope, held for 2026, confirm by VIN on the actual car. Rear calipers carry the electric parking brake: use the service procedure / scan tool before pushing pistons back, never force them. Job label <b>axle set</b>. Grey rows are placeholders only.'
 }
 ], [22828,22870,22905]);
-RPF_REGISTER("g|1893", [
+RPF_REGISTER("g|1892", [
 {
 partId: 'spark-plugs', make: 'Genesis', model: 'G70', motor: 'Gas', engine: '3.3L T-GDI V6', y0: 2025, y1: 2025,
 title: 'Spark Plugs — 2025 Genesis G70 (3.3L T-GDI V6 / 3.3T — Number HELD For 2025 — Set Of 6, Order By VIN)',
@@ -952,7 +952,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; the gasoline engine headlined in this layer is a V6, and a single plug is never the job). This entry is scoped to the 2.9L V6 only, mirroring Batch 1173 and the live layer\'s engine-split plug entries; the live 2026 (972) layer holds the number too, so there is no 972 number to carry. The earlier-year pairing is named here only as do-not-carry context: <b>9A790560150, paired in the live layer with NGK 93560 / SILKGR9A7ES, Porsche schedule 30,000 miles / 4 years, 14 mm bi-hex thin-wall socket required</b>, verified in this catalog for the 971 V6 cars at 2017-2023. It is not asserted for 2025. <b>Fences:</b> the live layer\'s 4.0L V8 plug (NGK 96220, set of 8) belongs to the 971 V8 variants and is not carried here either — the 2025 GTS is a real 2025 car (see engine-specs), but no 2025 V8 plug source was read this run, so no V8 plug entry is built in this batch; and gap figures were not printed in the live layer (single-source), so none is printed here either. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24395,24426]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2043", [
 {
 partId: 'inverter-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Water Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1102,5 +1102,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no hybrid or EV powertrain in this generation (gasoline only) - there is no inverter cooling circuit. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Honda', model: 'Odyssey', y0: 2018, y1: 2025,
+title: 'Inverter Water Pump \u2014 2018\u20132025 Honda Odyssey (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid variant is catalogued for this generation - every generation entry is scoped to the conventional 3.5L gasoline V6, so there is no inverter water pump. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31113,31312,31456,33841,34302,34612,38095,38407,38718,39328,39638,39945,40552,40856,41155]);
+], [31113,31312,31456,33841,34302,34612,38095,38407,38718,39328,39638,39945,40552,40856,41155,41757]);
