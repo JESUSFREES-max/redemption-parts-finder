@@ -1152,8 +1152,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the CX-5 uses electric power steering - there is no hydraulic pump, fluid or reservoir. (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+title: 'Power Steering Pump \u2014 2021\u20132025 Toyota Sienna (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Sienna uses electric power steering (the catalogued power-steering-fluid entry is NONE: electric EPS) - there is no hydraulic pump. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901,41203,41804,42102,42397,42684,42970,43259]);
+], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901,41203,41804,42102,42397,42684,42970,43259,43531]);
 RPF_REGISTER("g|2122", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
@@ -1207,8 +1217,18 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 uses electric drive units with a single-speed reduction gear - there is no universal joint (u-joint). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'u-joint', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+title: 'Universal Joint (U-Joint) \u2014 2021\u20132025 Toyota Sienna (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> there is no propeller shaft on this car - the catalogued CV-axle entry states the AWD rear is electric (front axles only), so there is no universal joint (u-joint). (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36281,39121]);
+], [36281,39121,43574]);
 RPF_REGISTER("g|2203", [
 {
 partId: 'fuel-door', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

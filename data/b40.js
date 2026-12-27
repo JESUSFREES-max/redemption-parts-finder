@@ -1008,8 +1008,18 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 3.8L V6 is naturally aspirated across 2020-2025 - there is no turbocharger hardware on this car, so there is no turbo oil return gasket. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+title: 'Turbo Oil Return Gasket \u2014 2021\u20132025 Toyota Sienna (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Turbo Oil Return Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Turbo Oil Return Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the A25A-FXS is naturally aspirated - there is no turbocharger and no turbo oil return gasket. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33452,34191,34605,35851,36181,38398,38710,39017,39630,41146,42635]);
+], [33452,34191,34605,35851,36181,38398,38710,39017,39630,41146,42635,43490]);
 RPF_REGISTER("g|2128", [
 {
 partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

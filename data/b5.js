@@ -1246,8 +1246,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued AWD system uses a conventional rear differential with no e-LSD fluid type. (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+title: 'e-LSD Fluid \u2014 2021\u20132025 Toyota Sienna (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'e-LSD Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued AWD system has no e-LSD - the rear electric motor unit takes its own rear-transaxle-fluid type. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749,40048,40349,40660,40958,41260,43311]);
+], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749,40048,40349,40660,40958,41260,43311,43582]);
 RPF_REGISTER("g|2055", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,

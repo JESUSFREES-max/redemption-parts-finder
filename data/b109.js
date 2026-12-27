@@ -1179,8 +1179,18 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 3.8L V6 is naturally aspirated across 2020-2025 - there is no turbocharger hardware on this car, so there is no turbocharger. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+title: 'Turbocharger \u2014 2021\u20132025 Toyota Sienna (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the A25A-FXS is naturally aspirated - there is no turbocharger and no turbocharger. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605,41121,42611]);
+], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605,41121,42611,43467]);
 RPF_REGISTER("g|2080", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,

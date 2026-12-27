@@ -1291,8 +1291,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the ICCU is a Hyundai/Kia EV unit - no Mazda CX-5 carries one. (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'iccu', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2021\u20132025 Toyota Sienna (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the ICCU is a Hyundai/Kia EV unit - no Toyota Sienna carries one. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34242,34429,34729,36015,36330,36614,36888,37642,37941,38251,38563,38871,39174,39483,39791,40089,40391,40701,41000,41301,41604,41903,42202,42775,43348]);
+], [31394,34242,34429,34729,36015,36330,36614,36888,37642,37941,38251,38563,38871,39174,39483,39791,40089,40391,40701,41000,41301,41604,41903,42202,42775,43348,43617]);
 RPF_REGISTER("g|2073", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,

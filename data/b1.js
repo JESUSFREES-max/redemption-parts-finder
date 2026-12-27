@@ -399,5 +399,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Torque Converter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 uses electric drive units with a single-speed reduction gear - there is no torque converter. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'torque-converter', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+title: 'Torque Converter \u2014 2021\u20132025 Toyota Sienna (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Torque Converter - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Torque Converter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Torque Converter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the hybrid eCVT uses a planetary power-split device driven by the motor-generators - there is no torque converter. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36279,39119]);
+], [36279,39119,43572]);

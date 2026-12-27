@@ -1298,8 +1298,18 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no combustion-engine accessory drive on the 2017-2023 Model 3 - there is no drive belt. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'drive-belt', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
+title: 'Drive Belt \u2014 2021\u20132025 Toyota Sienna (NOT EQUIPPED)',
+oemBrand: 'Toyota (OEM reference)', oemPart: 'Drive Belt - NOT EQUIPPED',
+rows: [
+{ brand: 'Toyota (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Toyota (OEM reference)', part: 'Drive Belt - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued serpentine-belt entry for this car is NONE: no belt fitted - the water pump is electric and there is no drive belt. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36306,39150]);
+], [36306,39150,43598]);
 RPF_REGISTER("g|2206", [
 {
 partId: 'liftgate', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
