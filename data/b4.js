@@ -829,7 +829,7 @@ rows: [
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): <b>DSC including ABS, DTC, Cornering Brake Control and Dynamic Brake Control</b> is standard on both models, networked with xDrive — every one of those systems reads wheel speed, so one sensor fault surfaces across several systems at once. <b>HELD:</b> no source read this run prints a sensor number; diagnose the corner before selling parts, and buy by corner and VIN. Grey rows.'
 }
 ], [22509,22549,22589,22632]);
-RPF_REGISTER("g|2076", [
+RPF_REGISTER("g|2074", [
 {
 partId: 'turbo-outlet-gasket', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbo-to-Catalyst Gasket - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -899,5 +899,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no turbo-to-catalyst gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Turbo-to-Catalyst Gasket \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> Turbo-to-catalyst gasket — no turbocharger is fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
-], [31356,34194,35944,36269,38500,38810,39109]);
+], [31356,34194,35944,36269,38500,38810,39109,39730]);

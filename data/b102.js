@@ -1420,7 +1420,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Grand Cherokee WK2 2011-2021 research, batches 2272-2276). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (3.6L / 5.7L / 6.4L / 6.2L supercharged / 3.0L EcoDiesel), year (2011-2013 vs 2014-2015 facelift vs 2016-2021), drivetrain and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26008,28501,28903,30277,30691,31445,31671,34294,36469,36756,37497,37798,38084,39317]);
-RPF_REGISTER("g|2091", [
+RPF_REGISTER("g|2089", [
 {
 partId: 'brake-drum', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Brake Drum - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1640,9 +1640,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) is 4-wheel disc - there are no service brake drums (the parking brake is a drum-in-hat inside the rear rotor, catalogued as parking shoes). (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Brake Drum \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> Four-wheel disc brakes; the only drum is the drum-in-hat parking-brake mechanism inside the rear rotors, which is not a service brake drum. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
-], [32362,32464,32568,34832,34938,35127,35162,35276,35384,35492,35599,35707,36206,36783,37097,37525,37826,38116,38428,38739,39042,39344]);
-RPF_REGISTER("g|2170", [
+], [32362,32464,32568,34832,34938,35127,35162,35276,35384,35492,35599,35707,36206,36783,37097,37525,37826,38116,38428,38739,39042,39344,39659]);
+RPF_REGISTER("g|2168", [
 {
 partId: 'evap-canister', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'EVAP Canister — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1664,7 +1674,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no evap canister. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36161,38996]);
-RPF_REGISTER("g|2213", [
+RPF_REGISTER("g|2211", [
 {
 partId: 'grille', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Grille — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

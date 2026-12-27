@@ -743,7 +743,7 @@ rows: [
 companion: '<b>Held honestly:</b> no brake caliper part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. Calipers vary by position, single- vs dual-rear-wheel and brake package; confirm by position and VIN, with seal/hardware audit owed on any caliper listing. <b>Carried, labelled:</b> the existing 2025 front-brake-pads entry records the pad life system and axle-set service from the 2025 manual, and the live 2026 Sierra 3500HD layer holds calipers on this same held basis with DOT 4 fluid — carried as labelled context only, never as a 2025 caliper number. GMC Pressroom\'s 2025 specifications (read first-hand this run) confirm four-wheel disc brakes. Grey rows are placeholders only.'
 }
 ], [22055,22106,22139,22218,22301,22418,22504,22544,25718,25760,25780]);
-RPF_REGISTER("g|1962", [
+RPF_REGISTER("g|1960", [
 {
 partId: 'magnetic-transmission-drain-plug', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Magnetic Transmission Drain Plug — 2013 Hyundai Elantra (6-Speed Automatic)',
@@ -767,7 +767,7 @@ sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> lev
 companion: '<b>Honest position:</b> the one plug on this gearbox that is fully verified is the nylon level plug — and a magnet does not belong in a nylon plug. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
 }
 ], [26114,27641]);
-RPF_REGISTER("g|2090", [
+RPF_REGISTER("g|2088", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1037,9 +1037,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) uses coil springs (or Quadra-Lift air suspension) - there are no leaf springs. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Leaf Spring \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> Coil springs and struts all around — no leaf springs are fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
-], [32361,32463,32573,32675,32777,32879,33077,33190,33298,34837,34943,35132,35167,35281,35389,35497,35890,36218,36509,36792,37537,37838,38132,38444,38755,39053,39360]);
-RPF_REGISTER("g|2204", [
+], [32361,32463,32573,32675,32777,32879,33077,33190,33298,34837,34943,35132,35167,35281,35389,35497,35890,36218,36509,36792,37537,37838,38132,38444,38755,39053,39360,39675]);
+RPF_REGISTER("g|2202", [
 {
 partId: 'flywheel-flexplate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Flywheel / Flexplate — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

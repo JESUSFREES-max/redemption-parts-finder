@@ -776,7 +776,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Fuel Quality (printed pp.210-213) and Diesel Exhaust Fluid Capacity and Specification (p.228): <b>GASOLINE — regular unleaded, minimum pump octane 87; premium 91 or higher recommended for best performance and towing; do NOT use diesel, kerosene/paraffin fuels, methanol, metallic additives, leaded fuel, or fuel over 15 percent ethanol (E15) or E85.</b> <b>2026 CHANGE FLAG: the 2024 book\'s 6.8L flex-fuel E85 provision does NOT appear in the 2026 book — its single gasoline section lists E85 in the do-not-use list for gasoline trucks, so no E85 claim is made at 2026 scope; the fuel cap and filler identifiers on the individual truck govern.</b> <b>DIESEL — ultra-low sulfur 1-D or 2-D, 15 ppm sulfur maximum, up to 20 percent biodiesel (B20) meeting ASTM D975 or ASTM D7467; never blend used oil or gasoline into diesel.</b> <b>DEF (diesel only): Motorcraft Diesel Exhaust Fluid PM-27-GAL/PM-27-JUG to WSS-M99C130-A; complete-vehicle tank 7.5 gal (28.4 L)</b> (incomplete vehicle 7.2 gal). Gas trucks have no DEF system. Grey rows.'
 }
 ], [19692,19734]);
-RPF_REGISTER("g|2052", [
+RPF_REGISTER("g|2050", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Coolant Hoses - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -876,9 +876,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) was never sold as a hybrid or EV in this generation - there is no inverter coolant hoses. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Inverter Coolant Hoses \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> No hybrid inverter circuit — no inverter coolant hoses are fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
-], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335]);
-RPF_REGISTER("g|2060", [
+], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645]);
+RPF_REGISTER("g|2058", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -968,9 +978,19 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) was sold with automatic transmissions only in the US - there is no clutch kit. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'Honda', model: 'Pilot', y0: 2016, y1: 2022,
+title: 'Clutch Kit \u2014 2016\u20132022 Honda Pilot (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> No manual transmission was offered — 6-speed and 9-speed automatic only, so no clutch kit is fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
-], [31142,36274,36560,36836,38192,38505,38815,39114,39421]);
-RPF_REGISTER("g|2174", [
+], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735]);
+RPF_REGISTER("g|2172", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oil Filter Bracket Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

@@ -867,7 +867,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) has a single cabin air filter - there is no separate rear cabin filter. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [25983,31189,31375,34162,34399,34702,37613,37913,38527,39443]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2010", [
 {
 partId: 'coolant-antifreeze', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Coolant / Antifreeze - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -979,7 +979,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26887,27041,27263,27472,28400,29752,29967,30178,30399,31565,37336]);
-RPF_REGISTER("g|2020", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Intercooler Water Pump - 2024-2026 Lexus TX 350 2.4L Turbo (T24A-FTS) (HELD)',
@@ -1091,7 +1091,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28509,28911,30518,30898,36188,36476,36763,37505,37806,38093,39024]);
-RPF_REGISTER("g|2167", [
+RPF_REGISTER("g|2165", [
 {
 partId: 'intake-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Intake Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

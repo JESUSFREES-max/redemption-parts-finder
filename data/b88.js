@@ -1466,7 +1466,7 @@ rows: [
 companion: '<b>Held honestly:</b> no a/c compressor part number naming the 2025 bZ4X was verified in a primary Toyota source read first-hand this run, so none is printed. <b>Context:</b> EPA FuelEconomy.gov lists the 2025 car as all-electric (Auto A1, Electricity) — its compressor is an electric high-voltage unit, never a belt-driven compressor from a gas Toyota. <b>Carried, labelled:</b> the live 2026 bZ4X layer records, from the Toyota USA release, a heat pump system serving both heating and air-conditioning, and the live 2024 bZ4X entry likewise treats this as a heat-pump EV system — carried as corroboration only, never as a 2025 source; a Solterra compressor is a different car\'s part until Toyota service data proves otherwise. Confirm by VIN. Grey rows are placeholders only.'
 }
 ], [22151,22229,22347,25711]);
-RPF_REGISTER("g|1981", [
+RPF_REGISTER("g|1979", [
 {
 partId: 'oxygen-sensor-upstream', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Oxygen Sensor (Upstream) - 2016 Honda CR-V 2.4L K24W9 (HELD)',
@@ -1488,7 +1488,7 @@ rows: [
 companion: '<b>Held honestly:</b> an upstream (pre-cat) oxygen/air-fuel sensor IS fitted; its number was not verified in this build - proven by signal/heater testing before ordering. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26446,27528]);
-RPF_REGISTER("g|2146", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'sunroof-motor', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 2001, y1: 2006,
 title: 'Sunroof Motor — 2001–2006 Chevrolet Silverado 2500HD (NOT EQUIPPED)',

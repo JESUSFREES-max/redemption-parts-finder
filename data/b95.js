@@ -757,7 +757,7 @@ rows: [
 companion: 'HELD honestly for 2026: no 2026 primary source read this run prints a PHEV oil-filter number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 CX-70 layer headlines the smaller spin-on <b>1WPY-14-302</b> for the 2.5L PHEV, assigned by the Mazda-authorized CX-70 listing in explicit contrast to the six-cylinder\'s filter — confirm by VIN before buying for a 2026 car. <b>Traps:</b> SH01-14-302A is the six-cylinder\'s filter, not this car\'s; older Skyactiv 2.5L filter numbers (PE01-14-302 family) are not headlined — no CX-70 PHEV source names them for this car. Grey rows are placeholders only.'
 }
 ], [23129,23229,23230]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'grille-shutter', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Grille Shutter - 2024-2026 Lexus TX 350 (HELD)',
@@ -789,7 +789,7 @@ rows: [
 companion: '<b>Held honestly:</b> active grille shutters were not standard across this run and split by trim and year fitted; a van without shutters takes none, and a shutter fault is the actuator and the shutter vanes proven separately. (2011-2020 Dodge Grand Caravan, RT platform, 3.6L Pentastar V6 gasoline, 6-speed 62TE automatic, front-wheel drive, minivan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Mopar source read in this build (the 2026-12-24 research for batches 2045-2048). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32381,32669,33183]);
-RPF_REGISTER("g|2160", [
+RPF_REGISTER("g|2158", [
 {
 partId: 'camshaft-position-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Camshaft Position Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -831,7 +831,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no camshaft position sensor. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36147,36165,38982,39000]);
-RPF_REGISTER("g|2161", [
+RPF_REGISTER("g|2159", [
 {
 partId: 'crankshaft-position-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Crankshaft Position Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -873,7 +873,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no crankshaft position sensor. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36148,36164,38983,38999]);
-RPF_REGISTER("g|2183", [
+RPF_REGISTER("g|2181", [
 {
 partId: 'alternator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Alternator — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -895,7 +895,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has no combustion engine to crank or charge from - there is no alternator (the low-voltage system is fed by a DC-DC converter). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36235,39072]);
-RPF_REGISTER("g|2215", [
+RPF_REGISTER("g|2213", [
 {
 partId: 'shift-knob', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Shift Knob — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
