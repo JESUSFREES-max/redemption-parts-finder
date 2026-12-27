@@ -746,8 +746,18 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Clutch Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Crosstrek GT 2018-2023 research, batches 2359-2363). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.0L FB20 / 2.5L FB25 / Hybrid plug-in hybrid), transmission (CVT vs 6-speed manual - clutch and manual-fluid types are manual only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid/inverter types are REAL on the 2019-2023 Crosstrek Hybrid, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Ford', model: 'Mustang', y0: 2015, y1: 2023,
+title: 'Clutch Fluid \u2014 2015\u20132023 Ford Mustang',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Clutch Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Clutch Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26893,27047,27269,27478,28193,29550,29971,34149,34403,34706,35981,37616,37916,44506]);
+], [26038,26893,27047,27269,27478,28193,29550,29971,34149,34403,34706,35981,37616,37916,44506,45393]);
 RPF_REGISTER("g|1977", [
 {
 partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -1080,5 +1090,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> every catalogued Bronco engine is timing-chain driven - there is no timing belt. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Ford', model: 'Mustang', y0: 2015, y1: 2023,
+title: 'Timing Belt Kit \u2014 2015\u20132023 Ford Mustang (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> every catalogued Mustang engine is timing-chain driven - there is no timing belt. (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641,44948]);
+], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641,44948,45216]);

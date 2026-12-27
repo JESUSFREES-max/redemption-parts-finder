@@ -958,8 +958,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Bronco has no hybrid inverter system and its intercooler is air-to-air - there is no inverter coolant hoses. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Ford', model: 'Mustang', y0: 2015, y1: 2023,
+title: 'Inverter Coolant Hoses \u2014 2015\u20132023 Ford Mustang (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Mustang has no hybrid inverter system and its EcoBoost intercooler is air-to-air - there is no inverter coolant hoses. (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000]);
+], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274]);
 RPF_REGISTER("g|2044", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,

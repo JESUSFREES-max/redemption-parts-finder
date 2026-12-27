@@ -977,8 +977,18 @@ rows: [
 { brand: 'GM Genuine (OEM reference)', part: 'Coolant / Antifreeze - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-antifreeze', make: 'Ford', model: 'Mustang', y0: 2015, y1: 2023,
+title: 'Coolant / Antifreeze \u2014 2015\u20132023 Ford Mustang',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Coolant / Antifreeze - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Coolant / Antifreeze - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Coolant / Antifreeze - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26887,27041,27263,27472,28400,29752,29967,30178,30399,31565,37336]);
+], [26887,27041,27263,27472,28400,29752,29967,30178,30399,31565,37336,45387]);
 RPF_REGISTER("g|2005", [
 {
 partId: 'intercooler-water-pump', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,

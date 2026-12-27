@@ -20,16 +20,14 @@ partId: 'spark-plugs', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
 title: 'Spark Plugs — 2015–2020 Acura TLX (2.4L)',
 oemBrand: 'Honda / Acura (OEM)', oemPart: '12290-5A2-A01',
 rows: [
-{ brand: 'NGK', part: '91578 (DILKAR7G11GS)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '96964 (DILKAR7H11GS) (each — spark plug sold individually; buy 4 for the job) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fbxklnlm-acura-tlx-spark-plug.html' },
 { brand: 'DENSO', part: '3492 (DXE22HQR-D11S)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198741121227?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Honda / Acura (OEM)', part: '12290-5A2-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+%2F+Acura+12290-5A2-A01+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3492 (DXE22HQR-D11S) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3492' }
 ],
-companion: 'Set of 4, iridium. The TLX owner\'s guide 4-cylinder specs name NGK <b>DILKAR7G11GS</b> (also DILKAR7H11GS / 96964) and DENSO <b>DXE22HQR-D11S</b> — Acura number <b>12290-5A2-A01</b> — verified for the TLX independently, not assumed from the ILX. <b>Trap:</b> the V6 TLX takes DILZKR7B11G plugs.'
+companion: 'Set of 4, iridium. The TLX owner\'s guide 4-cylinder specs name NGK <b>DILKAR7G11GS</b> (also DILKAR7H11GS / 96964) and DENSO <b>DXE22HQR-D11S</b> — Acura number <b>12290-5A2-A01</b> — verified for the TLX independently, not assumed from the ILX. <b>Trap:</b> the V6 TLX takes DILZKR7B11G plugs. <b>Supersession (checked 2026-12-27):</b> the current service plug is NGK <b>96964</b> (DILKAR7H11GS), which supersedes the original DILKAR7G11GS / 91578 — gap 0.044 in. <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> NGK 96964 live at PartsGeek via the tracked CJ route at <b>$15.97 each</b> read on PartsGeek\'s TLX page 2026-12-27 (job takes 4 = $63.88). <b>\u26a0\ufe0f COUNTERFEIT WARNING:</b> eBay \u201cGenuine NGK 96964\u201d 4-packs at $43.89\u2013$47.99 (items 365020505376, 318473565431, 317221477286) ALL ship from China \u2014 that is the counterfeit pattern for this plug; buy only through authorized channels like the tracked rows here.'
 }
 ], [683,687]);
 RPF_REGISTER("g|347", [
@@ -1140,8 +1138,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Mazda source read in this build (2026-12-27 CX-5 KF 2017-2025 research, batches 2339-2343). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L naturally aspirated vs 2.5L Turbo - oil filters, air filters, plugs and coolant circuits differ and never cross; the cylinder-deactivation plug split is real), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo types are REAL on the 2.5T, never negatives. Glow plugs stay HELD: a 2019-only US diesel sat outside the catalogued entries. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'Ford', model: 'Mustang', y0: 2015, y1: 2023,
+title: 'Wiper Blades \u2014 2015\u20132023 Ford Mustang',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26251,26491,26916,27133,27360,27570,28216,28458,29233,29425,30428,31595,34172,34420,36005,37455,38554,39473,43341]);
+], [26251,26491,26916,27133,27360,27570,28216,28458,29233,29425,30428,31595,34172,34420,36005,37455,38554,39473,43341,45418]);
 RPF_REGISTER("g|1998", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
@@ -1282,5 +1290,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid', make: 'Ford', model: 'Mustang', y0: 2015, y1: 2023,
+title: 'Transmission Fluid \u2014 2015\u20132023 Ford Mustang',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Mustang S550 2015-2023 research, batches 2375-2379). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.3L EcoBoost / 3.7L V6 / 5.0L V8 / 5.2L Shelby), transmission (6-speed manual vs automatic), body (coupe vs convertible), model year and trim (including Performance Pack / Shelby) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger type is REAL on the 2.3L EcoBoost only, timing-chain types are REAL on every catalogued Mustang engine, and clutch / manual-transmission types are REAL on the manual cars, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26889,27043,27265,27474,27718,27931,28402,29753,30180,30401,31568,34546,37439,39142]);
+], [26889,27043,27265,27474,27718,27931,28402,29753,30180,30401,31568,34546,37439,39142,45389]);

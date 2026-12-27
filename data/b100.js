@@ -505,10 +505,12 @@ partId: 'valve-cover-gasket', make: 'Acura', model: 'TLX', engine: '2.4L', y0: 2
 title: 'Valve Cover Gasket Set — 2015–2020 Acura TLX 2.4L',
 oemBrand: 'FEL-PRO', oemPart: 'VS 50953 R-1 — PermaDry molded rubber, one-piece',
 rows: [
+{ brand: 'Mahle', part: 'VS50916 (gasket only) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fskv9ym7-acura-tlx-valve-cover-gasket.html' },
 { brand: 'FEL-PRO', part: 'VS 50953 R-1', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'FEL-PRO', part: 'VS 50953 R-1', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'DRiV/FEL-PRO: <b>VS 50953 R-1, TLX 2015–2020 2.4L 2356cc</b>, qty 1. Beck/Arnley 036-0046 is the whole cover with gasket on the same application (material not established — no metal/plastic claim). Confirm tube seals/grommets in the box before teardown. No verified specific listing yet — grey rows.'
+companion: 'DRiV/FEL-PRO: <b>VS 50953 R-1, TLX 2015–2020 2.4L 2356cc</b>, qty 1. Beck/Arnley 036-0046 is the whole cover with gasket on the same application (material not established — no metal/plastic claim). Confirm tube seals/grommets in the box before teardown. OE numbers (checked 2026-12-27): the head-cover gasket itself is Honda <b>12341-5A2-A01</b> (MSRP $21.92); the full set with seals is <b>12030-5A2-A01</b>. <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> Mahle <b>VS50916</b> live at PartsGeek via the tracked CJ route at <b>$14.98</b> read 2026-12-27; genuine Honda at AutoNation Parts $16.67 (unmonetized benchmark). On an injector or plug job this gasket is INSPECT-ONLY — it is not disturbed by manifold R&amp;R; replace only if it is seeping at the cover rail or oil is in the plug tubes.'
 },
 {
 partId: 'valve-cover-gasket', make: 'Acura', model: 'ILX', y0: 2016, y1: 2022,
@@ -1224,5 +1226,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> both catalogued Bronco transmissions are sealed units with no service dipstick - there is no transmission dipstick. (2021-2025 Ford Bronco sixth generation U725 (full-size SUV as catalogued for this range; 2.3L EcoBoost I4 GAS / 2.7L EcoBoost V6 GAS / 3.0L EcoBoost V6 GAS Raptor, all turbocharged timing-chain gasoline engines, 7-speed manual on the 2.3L only or 10-speed automatic, part-time four-wheel drive with transfer case, electric power-assisted steering, 4-wheel disc brakes, 2-door and 4-door with removable roof and doors and a rear swing gate; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Ford', model: 'Mustang', y0: 2015, y1: 2023,
+title: 'Transmission Dipstick \u2014 2015\u20132023 Ford Mustang (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Mustang automatic transmissions are sealed units with no service dipstick - there is no transmission dipstick. (2015-2023 Ford Mustang sixth generation S550 (coupe and convertible as catalogued for this range; 2.3L EcoBoost I4 GAS turbocharged / 3.7L V6 GAS 2015-2017 / 5.0L Coyote V8 GAS / 5.2L Shelby V8 GAS, all timing-chain gasoline engines, 6-speed manual or 6-speed automatic on early cars or 10-speed automatic, rear-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no hybrid, no diesel and no factory sunroof on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066]);
+], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066,45364]);

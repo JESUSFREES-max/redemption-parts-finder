@@ -41,16 +41,14 @@ partId: 'spark-plugs', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
 title: 'Spark Plugs — 2015–2020 Acura TLX (2.4L)',
 oemBrand: 'Honda / Acura (OEM)', oemPart: '12290-5A2-A01',
 rows: [
-{ brand: 'NGK', part: '91578 (DILKAR7G11GS)', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=NGK+91578+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
+{ brand: 'NGK', part: '96964 (DILKAR7H11GS) (each — spark plug sold individually; buy 4 for the job) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fbxklnlm-acura-tlx-spark-plug.html' },
 { brand: 'DENSO', part: '3492 (DXE22HQR-D11S)', price: 'See today\'s price', where: 'eBay',
 url: 'https://www.ebay.com/itm/198741121227?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
-{ brand: 'Honda / Acura (OEM)', part: '12290-5A2-A01', price: 'See today\'s price', where: 'eBay',
-url: 'https://www.ebay.com/sch/i.html?_nkw=Honda+%2F+Acura+12290-5A2-A01+Spark+Plugs&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339257663&toolid=10001&mkevt=1' },
 { brand: 'DENSO', part: '3492 (DXE22HQR-D11S) (each — spark plug sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Fspark-plug%2Fdenso%2Fnp3492' }
 ],
-companion: 'Set of 4, iridium. The TLX owner\'s guide 4-cylinder specs name NGK <b>DILKAR7G11GS</b> (also DILKAR7H11GS / 96964) and DENSO <b>DXE22HQR-D11S</b> — Acura number <b>12290-5A2-A01</b> — verified for the TLX independently, not assumed from the ILX. <b>Trap:</b> the V6 TLX takes DILZKR7B11G plugs.'
+companion: 'Set of 4, iridium. The TLX owner\'s guide 4-cylinder specs name NGK <b>DILKAR7G11GS</b> (also DILKAR7H11GS / 96964) and DENSO <b>DXE22HQR-D11S</b> — Acura number <b>12290-5A2-A01</b> — verified for the TLX independently, not assumed from the ILX. <b>Trap:</b> the V6 TLX takes DILZKR7B11G plugs. <b>Supersession (checked 2026-12-27):</b> the current service plug is NGK <b>96964</b> (DILKAR7H11GS), which supersedes the original DILKAR7G11GS / 91578 — gap 0.044 in. <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> NGK 96964 live at PartsGeek via the tracked CJ route at <b>$15.97 each</b> read on PartsGeek\'s TLX page 2026-12-27 (job takes 4 = $63.88). <b>\u26a0\ufe0f COUNTERFEIT WARNING:</b> eBay \u201cGenuine NGK 96964\u201d 4-packs at $43.89\u2013$47.99 (items 365020505376, 318473565431, 317221477286) ALL ship from China \u2014 that is the counterfeit pattern for this plug; buy only through authorized channels like the tracked rows here.'
 },
 // Batch 320: Acura TLX depth (10) + Lexus ES 2019-2025 depth (10) — built 2026-12-08.
 {
@@ -91,7 +89,8 @@ partId: 'transmission-fluid', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
 title: 'Transmission Fluid — 2015–2020 Acura TLX (ATF-TYPE 2 DCT / ATF-TYPE 3 9AT)',
 oemBrand: 'Acura (OEM)', oemPart: 'Acura ATF-TYPE 2 (2.4L 8-speed DCT)',
 rows: [
-{ brand: 'Acura (OEM)', part: 'ATF-TYPE 2 (8DCT)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda / Acura (OEM)', part: '08200-9015 ATF-Type 2.0 (quart) (2.4L 8-speed DCT — order 5 qt for a drain & fill)', price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0876YJJDM?tag=redemptionm06-20' },
 { brand: 'Acura (OEM)', part: 'ATF-TYPE 2 (8DCT)', price: '—', where: 'eBay', nolisting: true }
 ],
 qualifier: {
@@ -107,7 +106,7 @@ rows: [
 note: 'V6 9AT cars take <b>Acura ATF-TYPE 3</b> per the owner\'s manual Specifications, change capacity <b>3.5 US qt (3.3 L)</b>. <b>Conflict disclosed:</b> secondary parts sources call this fluid "ATF Type 3.1" (P/N 08200-9017A) — the manual itself prints TYPE 3, so confirm the bottle designation at an Acura parts counter before a fluid service.' }
 ]
 },
-companion: 'Spec entry — 2.4L 8DCT change capacity <b>4.1 US qt (3.9 L)</b> of <b>ATF-TYPE 2</b> (the 2015 Owner\'s Guide prints the same fluid as "ATF TYPE 2.0" — same family, different printing). <b>Biggest trap on this car:</b> ATF DW-1 is NOT specified for either TLX gearbox in the manual. The 2021–2025 10-speed automatic\'s fluid is <b>held</b> — it sits on the same unretrieved 2022 manual spec page as the oil capacity. No verified specific listing yet — grey rows.'
+companion: 'Spec entry — 2.4L 8DCT change capacity <b>4.1 US qt (3.9 L)</b> of <b>ATF-TYPE 2</b> (the 2015 Owner\'s Guide prints the same fluid as "ATF TYPE 2.0" — same family, different printing). <b>Biggest trap on this car:</b> ATF DW-1 is NOT specified for either TLX gearbox in the manual. The 2021–2025 10-speed automatic\'s fluid is <b>held</b> — it sits on the same unretrieved 2022 manual spec page as the oil capacity. DCT service detail (checked 2026-12-27): the 2.4L 8-speed DCT service is a drain &amp; fill of <b>ATF-Type 2.0 (08200-9015)</b>, 4.3 qt off the drain, so order <b>5 qt</b>; both drain and fill plugs take a new <b>90471-PX4-000</b> washer (18 mm, x2 per service). <b>\u26a0\ufe0f This DCT has NO serviceable external or cooler-line filter and NO pan gasket</b> \u2014 the CR-V CVT cooler-line filter <b>25450-P4V-013 does NOT fit this transmission</b>; its only filters are internal (strainer 25420-5WB-003, element 25450-PWR-003) and are overhaul-only parts, held here rather than sold as service items. The Honda-bottle Amazon row above is the verified listing for the DCT fluid (dated reads only — Amazon shows the live price).'
 },
 {
 partId: 'brake-fluid', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
@@ -283,10 +282,12 @@ partId: 'valve-cover-gasket', make: 'Acura', model: 'TLX', engine: '2.4L', y0: 2
 title: 'Valve Cover Gasket Set — 2015–2020 Acura TLX 2.4L',
 oemBrand: 'FEL-PRO', oemPart: 'VS 50953 R-1 — PermaDry molded rubber, one-piece',
 rows: [
+{ brand: 'Mahle', part: 'VS50916 (gasket only) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fskv9ym7-acura-tlx-valve-cover-gasket.html' },
 { brand: 'FEL-PRO', part: 'VS 50953 R-1', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'FEL-PRO', part: 'VS 50953 R-1', price: '—', where: 'eBay', nolisting: true },
 ],
-companion: 'DRiV/FEL-PRO: <b>VS 50953 R-1, TLX 2015–2020 2.4L 2356cc</b>, qty 1. Beck/Arnley 036-0046 is the whole cover with gasket on the same application (material not established — no metal/plastic claim). Confirm tube seals/grommets in the box before teardown. No verified specific listing yet — grey rows.'
+companion: 'DRiV/FEL-PRO: <b>VS 50953 R-1, TLX 2015–2020 2.4L 2356cc</b>, qty 1. Beck/Arnley 036-0046 is the whole cover with gasket on the same application (material not established — no metal/plastic claim). Confirm tube seals/grommets in the box before teardown. OE numbers (checked 2026-12-27): the head-cover gasket itself is Honda <b>12341-5A2-A01</b> (MSRP $21.92); the full set with seals is <b>12030-5A2-A01</b>. <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> Mahle <b>VS50916</b> live at PartsGeek via the tracked CJ route at <b>$14.98</b> read 2026-12-27; genuine Honda at AutoNation Parts $16.67 (unmonetized benchmark). On an injector or plug job this gasket is INSPECT-ONLY — it is not disturbed by manifold R&amp;R; replace only if it is seeping at the cover rail or oil is in the plug tubes.'
 },
 {
 partId: 'valve-cover-gasket', make: 'Acura', model: 'TLX', engine: '3.5L V6', y0: 2015, y1: 2020,
@@ -413,5 +414,117 @@ rows: [
 url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2Ftie-rod-end%2Fmoog%2Fmoev800896' }
 ],
 companion: 'DRiV/MOOG: <b>EV800896 TLX 2015–2020 2.4L only</b> — V6 inner tie rod not proven, do not cross engines. Outer right ES801000 has overlapping FWD catalog rows and left mate is held, so no outer entry yet. Alignment after. No verified specific listing yet — grey rows.'
+},
+{
+partId: 'ignition-coils', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Ignition Coils — 2015–2020 Acura TLX (2.4L)',
+oemBrand: 'Honda / Acura (OEM)', oemPart: '30520-5A2-A01',
+rows: [
+{ brand: 'Delphi', part: 'GN10732 (each — ignition coil sold individually; buy 4 for the job) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2F8ryq9n5-honda-crv-ignition-coil.html' },
+{ brand: 'Delphi', part: 'GN10732 (each — ignition coil sold individually; buy 4 for the job)', price: 'See today\'s price', where: 'CarParts.com',
+url: 'https://click.linksynergy.com/deeplink?id=OsxjxD8Dok8&mid=53571&murl=https%3A%2F%2Fwww.carparts.com%2Fdetails%2FAcura%2FILX%2FDelphi%2FIgnition_Coil%2F2021%2FDELGN10732.html' },
+{ brand: 'Delphi', part: 'GN10732', price: '—', where: 'Amazon', nolisting: true }
+],
+companion: 'Coil-on-plug, one per cylinder — Acura <b>30520-5A2-A01</b>, the SAME number Honda sells for the 2013–2017 Accord 2.4L, 2015–2019 CR-V 2.4L and 2016–2022 ILX 2.4L (MSRP $107.48 in both channels — there is no cheaper Honda-only number; the OE maker is DENSO, coil body code 099700-212, DENSO aftermarket 673-2315). Crosses: SMP UF-712, NGK 48893 (U5277), Hitachi IGC0205, Beck/Arnley 178-8539. <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> Delphi <b>GN10732</b> live at PartsGeek via the tracked CJ route at <b>$33.97 each</b> ($135.88 for 4) read 2026-12-27, and at CarParts at $41.99 each read the same day; genuine Honda reads $74.16 each at HondaPartsNow (unmonetized benchmark). Delphi replaces both the A01 and the same-application S01 coil — no functional split. <b>\u26a0\ufe0f Counterfeit class:</b> no-name coil 4-packs at $40–60 a set on eBay/Amazon are failure-prone — never stock them; Delphi/SMP/DENSO/NGK from tracked retailers only.'
+},
+{
+partId: 'fuel-injector', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Fuel Injectors (GDI) — 2015–2020 Acura TLX (2.4L)',
+oemBrand: 'Honda / Acura (OEM)', oemPart: '16450-5A2-A01',
+rows: [
+{ brand: 'Aurus', part: '16450-5LA-A01 (each — sold individually; order 4 for the set)', dePick: true, price: 'See today\'s price', where: 'Amazon',
+url: 'https://www.amazon.com/dp/B0DPTTZLHG?tag=redemptionm06-20' },
+{ brand: 'Beck/Arnley', part: '159-1073 (each — fuel injector sold individually; buy 4 for the job) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fjlxzg1b-acura-tlx-fuel-injector.html' },
+{ brand: 'GB Remanufacturing', part: '845-12109 (each — remanufactured; new O-rings/seals included; refundable core charge applies) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D130175-05917945' },
+{ brand: 'Standard Motor Products', part: 'FJ1208 (each — new; includes O-ring, Teflon seal and bracket) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3DFJ1208' },
+{ brand: 'Standard Motor Products', part: 'FJ1208', price: '—', where: 'CarParts.com', nolisting: true }
+],
+companion: 'Direct-injection (GDI) injectors, Keihin-built (body code AN0090) — Acura <b>16450-5A2-A01</b>; the Honda-badged alias <b>16450-5LA-A01</b> is the SAME injector (Accord/CR-V/ILX 2.4L), and Honda also sells it as service kit <b>06160-5A2-305</b>. Crosses: SMP FJ1208, GB Remanufacturing 845-12109, Beck/Arnley 159-1073. <b>\u2605 De\'s Pick — the Aurus remanufactured injector (purple row):</b> remanufactured genuine Honda/Keihin cores with the manufacturer\'s lifetime warranty — the part De picked and ran on a real 2015 TLX job in December 2026; sold each, order 4 for the set ($43.64 each on Amazon read 2026-12-27 — Amazon shows the live price). <b>Value record (dated 2026-12-27, per set of 4, checked across PartsGeek/Amazon/dealer channels):</b> Aurus reman $174.56/set of 4 leads; Beck/Arnley <b>159-1073 NEW</b> at PartsGeek $74.97 each = $299.88/4 with no core charge is the best NEW-part route (for buyers who want new instead of remanufactured); GB reman $117.97 each = $471.88/4 plus $116.80 refundable cores; SMP FJ1208 new is $419.97 EACH at PartsGeek — priced out of this job; the genuine Honda set 16010-5LA-305 reads $577.57 and still needs the joint pipe below. <b>REQUIRED companion — the fuel joint pipe 16012-5A2-325 is ONE-TIME-USE</b> (Honda ServiceNews A19060B: never reuse it — fuel leak/fire risk); it is a dealer-channel part (read $182.83 at Larry H. Miller Honda Parts, 2026-12-27, MSRP $272.06; no tracked route, so no buy row here — order it with the injectors). Injector seals: SMP SK152 kit / Honda 16453-5A2-A00; retainer clips SMP SK185 — see the Fuel Injector Seal Kit entry. <b>\u26a0\ufe0f Counterfeit class:</b> unbranded GDI injector sets at $45–53 a set are rejected here on evidence — a buyer review on this exact part family reports a cheap set that misfired all four cylinders; the rows above are the tracked routes we stand behind.'
+},
+{
+partId: 'injector-seal-kit', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Fuel Injector Seal Kit & Retainer Clips — 2015–2020 Acura TLX (2.4L)',
+oemBrand: 'Honda / Acura (OEM)', oemPart: '16453-5A2-A00',
+rows: [
+{ brand: 'Standard Motor Products', part: 'SK185 (retainer clip kit) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3DSK185' }
+],
+companion: 'The seal kit for reseating or replacing the GDI injectors: Honda <b>16453-5A2-A00</b>, crossed by SMP <b>SK152</b> (services all 4 injectors; genuine reads $193.30 at HondaPartsNow, MSRP $280.15 — Honda also folds the seals into service kit 06160-5A2-305). Retainer clips are SMP <b>SK185</b> — <b>stocked 2026-12-27 (value record, dated 2026-12-27)</b> at <b>$12.97</b> read on PartsGeek 2026-12-27; the OE clip is 16451-RNV-M00 ($8.25 each). Which pieces you need depends on the injector route: SMP FJ1208 includes its O-ring + Teflon seal + bracket (clips NOT included), GB 845-12109 ships with new seals installed, and the Beck/Arnley 159-1073 listing does not state seals/clips — SK185 is the standby buy for that route. Honda\'s procedure replaces the retainer clips when the injector, rail or head is replaced.'
+},
+{
+partId: 'belt-tensioner', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Drive Belt Tensioner — 2015–2020 Acura TLX (2.4L)',
+oemBrand: 'Honda / Acura (OEM)', oemPart: '31170-5A2-A03',
+rows: [
+{ brand: 'Gates', part: '39339 (tensioner assembly) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D130175-02134598' }
+],
+companion: 'Automatic tensioner ASSEMBLY — Honda <b>31170-5A2-A03</b> (supersedes 31170-5A2-A01/A02; MSRP $277.13). Honda sells the assembly only — there is no Honda pulley-only part for this car, and the pulley is part of this assembly. Crosses: Litens 999828A. <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> Gates <b>39339</b> live at PartsGeek via the tracked CJ route at <b>$84.97</b>, 7 in stock, read 2026-12-27. A squealing belt on this engine points here first — see the Idler Pulley entry for why there is no separate idler to blame.'
+},
+{
+partId: 'drive-belt', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Serpentine Drive Belt — 2015–2020 Acura TLX (2.4L)',
+oemBrand: 'Honda / Acura (OEM)', oemPart: '31110-5A2-A01',
+rows: [
+{ brand: 'Bando', part: '7PK1440 - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fcdmzdpy-acura-tlx-accessory-drive-belt.html' }
+],
+companion: 'Alternator drive belt — Honda <b>31110-5A2-A01</b>, Bando-made (Bando is the OE supplier; MSRP $70.62). Size <b>7PK1440</b> — 7 ribs x 1440 mm (56.69 in). Crosses: Gates K070566, Dayco 5070567, Continental 4070567. <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> the Bando <b>7PK1440</b> itself, live at PartsGeek via the tracked CJ route at <b>$20.97</b> read on PartsGeek\'s TLX page 2026-12-27.'
+},
+{
+partId: 'idler-pulley', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Idler Pulley — 2015–2020 Acura TLX (2.4L) — NOT EQUIPPED',
+oemBrand: 'Honda / Acura (OEM)', oemPart: 'Idler Pulley — NOT EQUIPPED on the 2.4L (the K24W7 belt drive has no standalone idler pulley; the only idler-type pulley is the tensioner\'s, replaced with the 31170-5A2-A03 assembly)',
+rows: [
+{ brand: 'Honda / Acura (OEM)', part: 'Idler Pulley — NOT EQUIPPED (2.4L)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda / Acura (OEM)', part: 'Idler Pulley — NOT EQUIPPED (2.4L)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative (checked 2026-12-27): the K24W7 belt drive has <b>NO standalone idler pulley</b> — Honda\'s TLX alternator-bracket/tensioner diagram lists the belt and the tensioner assembly only, PartsGeek\'s full 2015 TLX catalog scopes every idler row to the 3.5L V6, and the Dayco 2.4L kit 5070567K1 is belt + tensioner only. <b>Trap:</b> the 31190-RCA-A01 idler that turns up in searches is a J-series V6 part — do NOT cross it to the 2.4L. Belt noise on this engine is the tensioner assembly (31170-5A2-A03) or the belt itself.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Intake Manifold Gasket Set — 2015–2020 Acura TLX (2.4L)',
+oemBrand: 'Honda / Acura (OEM)', oemPart: '17115-5A2-A01',
+rows: [
+{ brand: 'Fel-Pro', part: 'MS 97595 (lower + upper set) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fcx7mp4b-acura-tlx-intake-manifold-gasket-set.html' },
+{ brand: 'Mahle', part: 'MS20401 (set, molded rubber) - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2F3wkzw13-acura-tlx-intake-manifold-gasket-set.html' }
+],
+companion: 'Required whenever the intake manifold comes off — including for the fuel-injector job (Honda TSB A14-039 lists the manifold gasket in the required parts for the same-access work). OE build-up: runner gaskets <b>17115-5A2-A01</b> x4 ($7.00 each) + base gasket 17105-R9P-A01 + rear manifold base gasket 17065-R9P-A01 ($23.48). <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> Fel-Pro <b>MS 97595</b> (lower + upper set) live at PartsGeek via the tracked CJ route at <b>$13.97</b>, in stock, read 2026-12-27 — the value route against piecing the OE gaskets together; Mahle MS20401 at $47.97 is the alternate set.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'Throttle Body Gasket — 2015–2020 Acura TLX (2.4L)',
+oemBrand: 'Honda / Acura (OEM)', oemPart: '17107-R40-A01',
+rows: [
+{ brand: 'Fel-Pro', part: '61557 - PartsGeek', price: 'See today\'s price', where: 'PartsGeek',
+url: 'https://www.kqzyfj.com/click-101936016-15733452?url=https%3A%2F%2Fwww.partsgeek.com%2Fss%2F%3Fi%3D1%26ssq%3D61557' }
+],
+companion: 'Required when the throttle body comes off — and it does come off ahead of the intake manifold on the injector job (Honda TSB A14-039 parts table includes it). OE <b>17107-R40-A01</b>, MSRP $9.40. Crosses: Mahle G32057, Victor Reinz 71-15842-00. <b>Stocked 2026-12-27 (value record, dated 2026-12-27):</b> Fel-Pro <b>61557</b> at PartsGeek via the tracked CJ route; the same gasket read $4.99 at Summit Racing the same day (unmonetized benchmark). While the throttle body is on the bench, clean the bore and plan an idle relearn after reassembly.'
+},
+{
+partId: 'egr-valve', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'EGR Valve — 2015–2020 Acura TLX (2.4L) — NOT EQUIPPED',
+oemBrand: 'Honda / Acura (OEM)', oemPart: 'EGR Valve — NOT EQUIPPED on the petrol 2.4L (NOx control is internal EGR via VTC cam phasing / valve overlap; Honda lists no EGR valve or passages for the petrol K24W7)',
+rows: [
+{ brand: 'Honda / Acura (OEM)', part: 'EGR Valve — NOT EQUIPPED (2.4L petrol)', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda / Acura (OEM)', part: 'EGR Valve — NOT EQUIPPED (2.4L petrol)', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'Verified negative (checked 2026-12-27): the petrol K24W7 has <b>NO external EGR valve or EGR passages</b> — NOx control is internal EGR via VTC cam phasing and valve overlap, and Honda\'s factory service information and parts catalogs list no EGR hardware for this engine. There is nothing to clean and no gasket to buy — do not let a parts store sell you an EGR valve for this car.'
+},
+{
+partId: 'pcv-valve', make: 'Acura', model: 'TLX', y0: 2015, y1: 2020,
+title: 'PCV Valve — 2015–2020 Acura TLX (2.4L)',
+oemBrand: 'Honda / Acura (OEM)', oemPart: '17130-5A2-A01',
+rows: [
+{ brand: 'Honda / Acura (OEM)', part: '17130-5A2-A01', price: '—', where: 'Amazon', nolisting: true },
+{ brand: 'Honda / Acura (OEM)', part: '17130-5A2-A01', price: '—', where: 'eBay', nolisting: true }
+],
+companion: 'PCV valve — Honda <b>17130-5A2-A01</b>, living in the cylinder head cover (head-cover diagram item #7), the same work area as the plugs and coils. Its vacuum hose lands on top of the intake manifold — give the hose a visual check whenever the manifold is off. No verified specific listing yet — grey rows.'
 }
-], [684,685,686,687,3769,3770,3771,3772,3773,3774,3775,3776,3777,3778,9503,9504,9505,9506,9507,9508,9509,9510,9511,9512,9513,9514,9515,9516,9517,9518,9519,9520,9521,9522,9523,9524]);
+], [684,685,686,687,3769,3770,3771,3772,3773,3774,3775,3776,3777,3778,9503,9504,9505,9506,9507,9508,9509,9510,9511,9512,9513,9514,9515,9516,9517,9518,9519,9520,9521,9522,9523,9524,45540,45541,45542,45543,45544,45545,45546,45547,45548,45549]);
