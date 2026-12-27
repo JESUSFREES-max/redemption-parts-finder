@@ -598,8 +598,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid variant is catalogued for this generation - every generation entry is scoped to the conventional gasoline engines (2.4L / 3.2L / 2.0L Turbo), so there is no hybrid battery cooling fan. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+title: 'Hybrid Battery Cooling Fan \u2014 2020\u20132025 Kia Telluride (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid or electric variant of the Telluride was catalogued for 2020-2025 (the hybrid arrives with the 2027 redesign, a separate entry range) - there is no hybrid battery cooling fan. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205]);
+], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778]);
 RPF_REGISTER("g|2098", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
@@ -810,5 +820,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+title: 'Transmission Dipstick \u2014 2020\u20132025 Kia Telluride',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Telluride 2020-2025 research, batches 2329-2333). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509,38819,39739,40038,40338,40650,40949,41250,41553,41849,42442]);
+], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509,38819,39739,40038,40338,40650,40949,41250,41553,41849,42442,42727]);

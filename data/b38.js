@@ -1271,8 +1271,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the ICCU (Integrated Charging Control Unit) is a Hyundai/Kia EV unit - it does not exist on this Jeep. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'iccu', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2020\u20132025 Kia Telluride (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid or electric variant of the Telluride was catalogued for 2020-2025 (the hybrid arrives with the 2027 redesign, a separate entry range) - there is no iccu (integrated charging control unit). (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34242,34429,34729,36015,36330,36614,36888,37642,37941,38251,38563,38871,39174,39483,39791,40089,40391,40701,41000,41301,41604,41903,42202]);
+], [31394,34242,34429,34729,36015,36330,36614,36888,37642,37941,38251,38563,38871,39174,39483,39791,40089,40391,40701,41000,41301,41604,41903,42202,42775]);
 RPF_REGISTER("g|2074", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,

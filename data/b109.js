@@ -1037,8 +1037,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid variant is catalogued for this generation - every generation entry is scoped to the conventional gasoline engines (2.4L / 3.2L / 2.0L Turbo), so there is no hybrid battery pack. (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+title: 'Hybrid Battery Pack \u2014 2020\u20132025 Kia Telluride (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid or electric variant of the Telluride was catalogued for 2020-2025 (the hybrid arrives with the 2027 redesign, a separate entry range) - there is no hybrid battery pack. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002,41303,41905,42204]);
+], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002,41303,41905,42204,42777]);
 RPF_REGISTER("g|2059", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1149,8 +1159,18 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no turbo variant in this generation (the turbo Forester XT ended with the previous generation; every SK car is the naturally aspirated FB25) - there is no turbocharger. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbocharger', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+title: 'Turbocharger \u2014 2020\u20132025 Kia Telluride (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 3.8L V6 is naturally aspirated across 2020-2025 - there is no turbocharger hardware on this car, so there is no turbocharger. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605,41121]);
+], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605,41121,42611]);
 RPF_REGISTER("g|2081", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,

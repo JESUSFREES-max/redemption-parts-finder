@@ -1146,8 +1146,19 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> every catalogued powertrain is gasoline or gasoline-hybrid (fuel entry states unleaded gasoline 87+) - there are no glow plugs. (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2329: Kia Telluride 2020-2025 whole-car build - 2026-12-27
+{
+partId: 'glow-plugs', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
+title: 'Glow Plugs \u2014 2020\u20132025 Kia Telluride (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> every catalogued Telluride powertrain is the gasoline 3.8L V6 (fuel entry states unleaded gasoline 87+) - there are no glow plugs. (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303]);
+], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593]);
 RPF_REGISTER("g|2093", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
