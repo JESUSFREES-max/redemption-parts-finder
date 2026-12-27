@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19615,19783]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1987", [
 {
 partId: 'ev-system-coolant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EV System Coolant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1216,9 +1216,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'EV System Coolant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Sorento MQ4 2021-2025 research, batches 2349-2353). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L / 2.5L Turbo DCT / 1.6L Turbo Hybrid-PHEV), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on this car, never negatives. Timing types stay HELD on this evidence (chain-driven Smartstream, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Kia Sorento MQ4 (2.5L Smartstream GDI GAS / 2.5L Turbo GDI GAS 8-speed wet DCT / 1.6L Turbo Hybrid + Plug-in Hybrid 6-speed automatic as catalogued, front-wheel drive or AWD, MDPS electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Jeep', model: 'Grand Cherokee', y0: 2021, y1: 2025,
+title: 'EV System Coolant \u2014 2021\u20132025 Jeep Grand Cherokee',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'EV System Coolant - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'EV System Coolant - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'EV System Coolant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-27 Grand Cherokee WL 2021-2025 research, batches 2354-2358). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (3.6L V6 / 5.7L V8 / 2.0L Turbo 4xe plug-in hybrid), drive (RWD vs 4x4 - transfer-case and differential types are 4x4 only), body (two-row WL74 vs three-row L WL75), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on the 4xe, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Jeep Grand Cherokee WL (three-row Grand Cherokee L WL75 from 2021 and two-row WL74 from 2022, as catalogued for this range; 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 2.0L Turbo 4xe plug-in hybrid GAS, 8-speed automatic only, rear-wheel drive or 4x4, electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26679,29217,29408,30179,30400,31883,35978,36298,36583,36858,37614,37914,40359,41571,42461,43034,43590,43890]);
-RPF_REGISTER("g|2005", [
+], [26679,29217,29408,30179,30400,31883,35978,36298,36583,36858,37614,37914,40359,41571,42461,43034,43590,43890,44196]);
+RPF_REGISTER("g|2002", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -1370,7 +1380,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Sorento MQ4 2021-2025 research, batches 2349-2353). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L / 2.5L Turbo DCT / 1.6L Turbo Hybrid-PHEV), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on this car, never negatives. Timing types stay HELD on this evidence (chain-driven Smartstream, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Kia Sorento MQ4 (2.5L Smartstream GDI GAS / 2.5L Turbo GDI GAS 8-speed wet DCT / 1.6L Turbo Hybrid + Plug-in Hybrid 6-speed automatic as catalogued, front-wheel drive or AWD, MDPS electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27724,27937,28195,28408,29009,29412,29596,30407,34147,34549,37748,38221,40364,41576,43895]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Turbo Outlet O-Ring - 2016-2021 Honda Civic (HELD)',
@@ -1412,7 +1422,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29851,30513,30894,31110]);
-RPF_REGISTER("g|2194", [
+RPF_REGISTER("g|2190", [
 {
 partId: 'transmission-fluid-manual', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Manual Transmission Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1642,5 +1652,15 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no manual transmission is catalogued for this generation - the catalogued gearboxes are the 8-speed automatic, 8-speed wet DCT and hybrid 6-speed automatic - there is no manual transmission fluid. (2021-2025 Kia Sorento MQ4 (2.5L Smartstream GDI GAS / 2.5L Turbo GDI GAS 8-speed wet DCT / 1.6L Turbo Hybrid + Plug-in Hybrid 6-speed automatic as catalogued, front-wheel drive or AWD, MDPS electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Jeep', model: 'Grand Cherokee', y0: 2021, y1: 2025,
+title: 'Manual Transmission Fluid \u2014 2021\u20132025 Jeep Grand Cherokee (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual transmission is catalogued for this generation - every WL uses an 8-speed automatic (8P75PH hybrid automatic on the 4xe) - there is no manual transmission fluid. (2021-2025 Jeep Grand Cherokee WL (three-row Grand Cherokee L WL75 from 2021 and two-row WL74 from 2022, as catalogued for this range; 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 2.0L Turbo 4xe plug-in hybrid GAS, 8-speed automatic only, rear-wheel drive or 4x4, electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36299,36584,36859,38217,38530,38840,39143,39447,39760,40058,40360,40670,40968,41270,41572,41871,42170,42462,42747,43035,43320,43591,43891]);
+], [36299,36584,36859,38217,38530,38840,39143,39447,39760,40058,40360,40670,40968,41270,41572,41871,42170,42462,42747,43035,43320,43591,43891,44197]);

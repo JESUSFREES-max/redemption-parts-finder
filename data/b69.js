@@ -438,7 +438,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no 2026 rear blade size or number was primary-verified this run. <b>Body-style trap:</b> the E-Class sedan has no rear wiper — a rear blade belongs to the wagon cars (the E 450 4MATIC All-Terrain and, new for 2026 in EPA listings, the AMG E 53 wagon) only; a sedan listing for a rear blade is wrong. Match the blade coming off the car or confirm by VIN. This scope is new in the 2026 layer. Grey rows are placeholders only.'
 }
 ], [22838,22884,23006]);
-RPF_REGISTER("g|1954", [
+RPF_REGISTER("g|1951", [
 {
 partId: 'transmission-dipstick', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Transmission Dipstick — 2013 Hyundai Elantra (6-Speed Automatic)',
@@ -460,7 +460,7 @@ rows: [
 companion: 'This automatic has <b>no transmission dipstick</b> — level is set at the level/overflow plug. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
 }
 ], [26113,27640]);
-RPF_REGISTER("g|2178", [
+RPF_REGISTER("g|2174", [
 {
 partId: 'maf-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Mass Air Flow (MAF) Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

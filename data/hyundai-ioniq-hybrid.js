@@ -2640,6 +2640,7 @@ partId: 'front-bumper-cover', make: 'Hyundai', model: 'Ioniq Hybrid', motor: 'Hy
 title: 'Front Bumper Cover — 2017–2022 Hyundai Ioniq Hybrid',
 oemBrand: 'Hyundai (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
 rows: [
+{ brand: 'BUMPERS THAT DELIVER - Painted to match (2017-2019, HY1000222) - paint code from your door-jamb label, picked at order', part: 'HY1000222.BTD.P painted', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0DFCZFKQ9?tag=redemptionm06-20' },
 { brand: 'Hyundai (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Hyundai (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true }
 ],

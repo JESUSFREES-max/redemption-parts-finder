@@ -357,7 +357,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 EQE SUV manual was read this run, so this torque is carried from the live 2023–2025 Mercedes-Benz EQE SUV layer, where the EQE SUV Operator\'s Manual\'s wheel-change procedure states: slide the wheel onto the centering pin, tighten the bolts evenly in a diagonal pattern in the order 1 to 5, first to an <b>initial maximum of 59 lb-ft (80 Nm)</b> with the vehicle lowered, then to the <b>specified tightening torque of 111 lb-ft (150 Nm)</b>. This SUV uses wheel BOLTS, not lug nuts. Never oil or grease the threads; tighten fully only with the vehicle on the ground, and use only wheel bolts approved by Mercedes-Benz for the wheel in question. <b>Trap carried from the live layer:</b> 150 Nm was verified in the EQE SUV\'s own manual — it was not assumed from the EQS SUV, even though the bigger SUV\'s book prints the same figure. <b>Held:</b> the bolt\'s own Mercedes-Benz part number — not published in the owner\'s literature, in the live layer or this run. Grey rows.'
 }
 ], [24107,24155]);
-RPF_REGISTER("g|2177", [
+RPF_REGISTER("g|2173", [
 {
 partId: 'throttle-body', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Throttle Body — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -379,7 +379,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no throttle body. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36250,39090]);
-RPF_REGISTER("g|2192", [
+RPF_REGISTER("g|2188", [
 {
 partId: 'torque-converter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Torque Converter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

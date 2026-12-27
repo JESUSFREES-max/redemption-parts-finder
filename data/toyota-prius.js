@@ -4416,6 +4416,8 @@ partId: 'front-bumper-cover', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015
 title: 'Front Bumper Cover - 2010-2015 Toyota Prius (HELD)',
 oemBrand: 'Toyota (OEM)', oemPart: 'Front Bumper Cover - number HELD',
 rows: [
+{ brand: 'BUMPERS THAT DELIVER - Painted to match (2012-2015, TO1000394) - paint code from your door-jamb label, picked at order', part: 'TO1000394.BTD.P painted', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B09SBY7C5D?tag=redemptionm06-20' },
+{ brand: 'MBI Auto (BUMPERS THAT DELIVER) - Painted to match (2010-2011, TO1000359) - paint code from your door-jamb label, picked at order', part: 'TO1000359.BTD.P painted', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B07JGDW2X1?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: 'Front Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
@@ -4426,6 +4428,7 @@ partId: 'rear-bumper-cover', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Rear Bumper Cover - 2010-2015 Toyota Prius (HELD)',
 oemBrand: 'Toyota (OEM)', oemPart: 'Rear Bumper Cover - number HELD',
 rows: [
+{ brand: 'BUMPERS THAT DELIVER - Painted to match (w/ spoiler, TO1100280) - paint code from your door-jamb label, picked at order', part: 'TO1100280.BTD.P painted', price: 'See today\'s price', where: 'Amazon', url: 'https://www.amazon.com/dp/B0HLT8MJT2?tag=redemptionm06-20' },
 { brand: 'Toyota (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'Amazon', nolisting: true },
 { brand: 'Toyota (OEM)', part: 'Rear Bumper Cover - number HELD', price: '—', where: 'eBay', nolisting: true },
 ],
