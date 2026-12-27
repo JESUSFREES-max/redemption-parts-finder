@@ -1993,5 +1993,2990 @@ rows: [
 { brand: 'GM spec', part: 'CV axle (each, by side/VIN) — numbers HELD, see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no axle length, spline count or part number for the 2026 car was verified this run — the same hold as this catalog\'s live 2025 Equinox entry — so none is printed. The drive split is the trap, verified for 2026: <b>FWD cars are front-drive only (CVT); AWD cars (8-speed automatic) add a transfer case and rear drive</b> — a rear CV axle sold for a FWD car is a wrong part, and transfer case capacity (0.53 qt) is an AWD-only figure verified in the 2026 manual. Boots, clamps, axle seals and one-time-use hardware are audited with the job. Confirm by side, drivetrain and VIN. Grey rows are placeholders only.'
+},
+// Batch 2282: Chevrolet Equinox 2018-2024 whole-car build - 2026-12-26
+{
+partId: 'glow-plugs', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Glow Plugs \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Glow Plugs - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. YEAR/ENGINE SCOPING: glow plugs are REAL on the 1.6L LH7 diesel cars (2018-2019 only); the 2021 representative pick (1.5L gasoline) has none, and gasoline cars never do - this entry is HELD, not a generation negative, so the diesel years are not misclosed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Pump \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-belt-kit', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Timing Belt Kit \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> every the 2018-2024 Equinox engine (1.5L LYX, 2.0L LTG, 1.6L LH7 diesel) is timing-CHAIN driven - there is no timing belt kit. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Timing Chain \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Chain - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Chain - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Timing Chain Kit \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Chain Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Chain Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Timing Chain Tensioner \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Chain Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Chain Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Engine Mount \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Valve Cover Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Valve Cover Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Valve Cover Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Engine Valve Springs \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Valve Springs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Valve Springs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Camshaft Position Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Crankshaft Position Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Coolant Temperature Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Knock Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Knock Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Knock Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Mass Air Flow Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Mass Air Flow Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Mass Air Flow Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Timing Cover Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Cover Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Timing Cover Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Gallery Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Pan Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Pan Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Pan Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Head Gasket Set \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Head Gasket Set - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Head Gasket Set - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Intake Manifold Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Intake Manifold Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Intake Manifold Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Turbocharger \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'diverter-valve', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Diverter Valve (Turbo Bypass) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'PCV Valve \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'PCV Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'PCV Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Purge Control Valve \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Purge Control Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Purge Control Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'EVAP Canister \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'EVAP Canister - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'EVAP Canister - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Canister Close Valve \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Canister Close Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Canister Close Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'PCV Hose \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'PCV Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'PCV Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Crankshaft Position Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Camshaft Position Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Throttle Body Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Throttle Body Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Throttle Body Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Filter Bracket Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Filter Bracket Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Filter Bracket Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Cooler Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Crankshaft Front Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Crankshaft Front Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Crankshaft Front Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Main Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Main Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Main Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Cam Adjuster Magnet Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Vacuum Pump Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Vacuum Pump Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Vacuum Pump Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Dipstick Tube O-Ring \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Dipstick Tube O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Dipstick Tube O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Engine Oil Dipstick \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Drain Plug & Washer \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Drain Plug & Washer - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Drain Plug & Washer - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Magnetic Oil Drain Plug \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Drain Plug Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Pan Sealant \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Pan Sealant - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Pan Sealant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Turbo Oil Feed O-Ring \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Turbo Oil Return Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Turbo Outlet Pipe O-Ring \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Breather Tube Flange Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Breather Tube Flange Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Breather Tube Flange Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Radiator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hybrid Inverter Radiator \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no hybrid inverter radiator. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Auxiliary Water Pump \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Intercooler Water Pump \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox turbo engines are air-to-air intercooled - there is no liquid intercooler circuit. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Intercooler Coolant \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox turbo engines are air-to-air intercooled - there is no liquid intercooler circuit. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Inverter Water Pump \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no inverter water pump. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'upper-radiator-hose', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Upper Radiator Hose \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Radiator Hoses \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator Hoses - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator Hoses - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Lower Radiator Hose \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Cooling Fan \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Cooling Fan - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Cooling Fan - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Grille Shutter (Active Air Flap) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Inverter Coolant Hoses \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no inverter coolant hoses. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Radiator Core Support \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator Core Support - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator Core Support - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2283: Chevrolet Equinox 2018-2024 whole-car build - 2026-12-26
+{
+partId: 'radiator-cap', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Radiator Cap \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Coolant Reservoir \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Coolant Flange \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Flange - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Flange - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Coolant Flange O-Ring \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Coolant Flange O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Flange O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Flange O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Coolant Pipe \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Coolant Pipe - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Coolant Temp Sensor Seal & Clip \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Thermostat O-Ring \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Water Pump Union O-Ring \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Water Pump Union Pipe \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Water Pump Union Pipe - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Water Pump Union Pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Water Pump Mounting Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Radiator Hose O-Ring \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Radiator Hose O-Ring - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator Hose O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Radiator Hose O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Heater Hose Connector & Clip \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Heater Hose Connector & Clip - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Heater Hose Connector & Clip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Heater Hose Connector & Clip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Brake Drum \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox is 4-wheel disc - there are no service brake drums. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'parking-brake-cable', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Parking Brake Cable \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Steel Brake Line / Line Kit \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Brake Shoes \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox rear service brakes are discs working with the electric parking brake - there are no rear brake shoes. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-caliper', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Brake Caliper \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Caliper - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Caliper - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Brake Hose \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Brake Master Cylinder \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Brake Booster \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Booster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Booster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'ABS Wheel Speed Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Electric Parking Brake Actuator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Intermediate Steering Shaft \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Coil Spring \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Leaf Spring \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox uses coil springs / struts all around - there are no leaf springs. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Shock Absorber \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Shock Absorber - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Shock Absorber - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Strut Assembly \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Strut Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Strut Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Control Arm \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Control Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Control Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Ball Joint \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Ball Joint - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Ball Joint - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Tie Rod End \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Tie Rod End - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Tie Rod End - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Inner Tie Rod \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Sway Bar Link \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Sway Bar Link - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Sway Bar Link - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Sway Bar Bushing \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Wheel Bearing & Hub Assembly \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Strut / Shock Mount \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Control Arm \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Control Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Control Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Suspension Strut \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Shock Absorber \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Shock Mount \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Power Steering Pump \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox has electric power steering - the catalogued power-steering-fluid entry itself states there is no pump, reservoir or fluid. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rack & Pinion Steering Gear \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Horn \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Horn - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Horn - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear View Camera \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear View Camera - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear View Camera - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Park Assist Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Battery Cables \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Battery Cables - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Battery Cables - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Ignition Switch \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Ignition Switch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Ignition Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Door Lock Actuator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuses & Relays \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuses & Relays - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuses & Relays - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Electrical Connector / Housing \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Ground Strap \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Ground Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Ground Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Spark Plug Wire Set \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox uses coil-on-plug ignition on its gasoline engines (the diesel has no ignition system) - there is no spark plug wire set. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Distributor Cap & Rotor \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox uses coil-on-plug ignition on its gasoline engines (the diesel has no ignition system) - there is no distributor cap & rotor. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Ignition Control Module \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox uses coil-on-plug ignition on its gasoline engines (the diesel has no ignition system) - there is no ignition control module. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel-pump', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Pump \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Filter \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Injector \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Injector - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Injector - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Pressure Regulator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Pressure Regulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Pressure Regulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Throttle Body \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Throttle Body - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Throttle Body - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Mass Air Flow (MAF) Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Level Sending Unit \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Level Sending Unit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Level Sending Unit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2284: Chevrolet Equinox 2018-2024 whole-car build - 2026-12-26
+{
+partId: 'fuel-tank', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Tank \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Tank - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Tank - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'High-Pressure Fuel Pump \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'HPFP Cam Follower \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Injector Seal Kit \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Injector Seal Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Injector Seal Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'HPFP Mounting Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'HPFP Mounting Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'HPFP Mounting Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Pump Flange Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Pump Flange Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Pump Flange Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Exhaust Hanger / Insulator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Catalytic Converter \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Catalytic Converter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Catalytic Converter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oxygen (O2) Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oxygen Sensor — Upstream (Air/Fuel) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oxygen Sensor — Downstream \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oxygen Sensor — Downstream - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oxygen Sensor — Downstream - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oxygen Sensor — Downstream - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Muffler \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Muffler - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Muffler - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Exhaust Manifold \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Exhaust Manifold - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Exhaust Manifold - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Exhaust Pipe / Resonator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Exhaust Pipe / Resonator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Exhaust Pipe / Resonator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'EGR Valve \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'EGR Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'EGR Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Exhaust Manifold Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Exhaust Manifold Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Exhaust Manifold Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Turbo-to-Catalyst Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Flywheel / Flexplate \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Driveshaft / Prop Shaft \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'CV Axle \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'CV Axle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'CV Axle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Half Shaft / Drive Axle \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Clutch Kit \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was sold with automatic transmissions only in the US - there is no clutch kit. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Transmission Filter \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Magnetic Transmission Drain Plug \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Magnetic Differential Drain Plug \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Transmission Dipstick \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'torque-converter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Torque Converter \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Torque Converter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Torque Converter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Complete Transmission \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Complete Transmission - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Complete Transmission - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Universal Joint (U-Joint) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Universal Joint (U-Joint) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Universal Joint (U-Joint) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Differential Fluid \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Differential Fluid \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Differential Fluid — LSD \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Differential Fluid — LSD - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox has no rear transaxle / e-motor unit - the AWD rear differential is a conventional unit catalogued as rear-differential-fluid. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-axle-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Axle Fluid \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Axle Fluid \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'e-LSD Fluid \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'e-LSD Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox has no electric LSD unit. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-mount', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Transmission Mount \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Shift Cable \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Shift Cable - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Shift Cable - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Transmission Axle Seal (Front Diff) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Transmission Output Shaft Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Transmission Front Pump Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hood Support Strut \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Oil Drain Plug Gasket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Cabin Air Filter \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'EV System Coolant \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no ev system coolant. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Manual Transmission Fluid \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was sold with automatic transmissions only in the US - there is no manual transmission fluid. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Reduction Gear Fluid \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no reduction gear fluid. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Clutch Fluid \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was sold with automatic transmissions only in the US - there is no clutch fluid. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Chassis Lubrication (Spec) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Washer Reservoir \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Washer Reservoir - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Washer Reservoir - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Filler Cap \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Filler Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Filler Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Liftgate Support Strut \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Drive Belt \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Drive Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Drive Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Water Pump Drive Belt \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Belt Tensioner \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Belt Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Belt Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Drive Belt Tensioner \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Idler Pulley \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Idler Pulley - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Idler Pulley - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Heater Hose \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Heater Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Heater Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Vacuum Hose \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Vacuum Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Vacuum Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Interior Light Bulbs \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2285: Chevrolet Equinox 2018-2024 whole-car build - 2026-12-26
+{
+partId: 'headlight-bulb', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Headlight Bulb \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Headlight Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Headlight Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Headlight Assembly \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Headlight Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Headlight Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Tail Light Assembly \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Turn Signal Bulb \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Brake Light Bulb \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fog Light \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fog Light - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fog Light - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'License Plate Bulb \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'License Plate Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'License Plate Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Wiper Arm \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Wiper Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Wiper Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Wiper Blades \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Wiper Blades - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Wiper Blade \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Wiper Motor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Wiper Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Wiper Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Wiper Linkage \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Wiper Linkage - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Wiper Linkage - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Windshield Washer Pump \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Windshield \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Side Mirror \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Side Mirror - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Side Mirror - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Key Fob / Smart Key \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the ICCU (Integrated Charging Control Unit) is a Hyundai/Kia EV unit - it does not exist on this Chevrolet. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Battery Terminal Ends \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Pack \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no hybrid battery pack. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Cooling Fan \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no hybrid battery cooling fan. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Fan Filter \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no hybrid battery fan filter. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-charger', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Battery Charger / Maintainer \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'A/C Evaporator Core \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'A/C Expansion Valve / Orifice Tube \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'A/C Compressor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Compressor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Compressor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'A/C Condenser \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Condenser - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Condenser - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'A/C Desiccant / Receiver-Drier \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Blower Motor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Blower Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Blower Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Heater Core \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Heater Core - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Heater Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Blend Door Actuator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'A/C Compressor Oil \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'A/C O-Ring (by Size) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Wheel Center Cap \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Wheel / Rim \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Wheel / Rim - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Wheel / Rim - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'TPMS Sensor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Spare Tire \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Spare Tire - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Spare Tire - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Tire Repair Kit \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Tire Mobility Kit \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hood \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hood Hinges \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood Hinges - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood Hinges - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hood Latch \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Bumper Cover \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Bumper Cover \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Bumper Reinforcement \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Bumper Bracket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Bumper Reinforcement \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Fender \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Fender - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Fender - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Quarter Panel \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Front Door Shell \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Door Shell - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Front Door Shell - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Door Shell \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Door Shell - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Door Shell - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Exterior Door Handle \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Door Latch \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Door Hinge \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Door Check Strap \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Grille \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Grille - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Grille - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Trunk Lid \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox is an SUV that closes with a liftgate - it has no trunk lid. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Liftgate / Hatch \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Tailgate (Truck) \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox is an SUV with a liftgate - it has no pickup tailgate. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rocker-panel', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rocker Panel \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Emblems & Nameplates \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2286: Chevrolet Equinox 2018-2024 whole-car build - 2026-12-26
+{
+partId: 'fuel-door', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fuel Filler Door \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Cowl Panel \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Cowl Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Cowl Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Window Glass (Backlite) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Door Window Glass \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Window Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Window Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Quarter Window Glass \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Window Regulator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Window Regulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Window Regulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Window Motor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Power Window Switch \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Side Mirror Glass \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Interior Rearview Mirror \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Sunroof Glass Panel \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Sunroof Motor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Sunroof Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Sunroof Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Windshield Washer Nozzles \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Seat Belt Assembly \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Seat Belt Buckle \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Seat Track / Adjuster \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Power Seat Motor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Headrest \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Headrest - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Headrest - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Dashboard / Instrument Panel \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Instrument Cluster \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Center Console \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Center Console - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Center Console - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Interior Door Panel \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Carpet / Floor Liner \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Headliner \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Headliner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Headliner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Sun Visor \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Glove Box Door / Assembly \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Steering Wheel \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Steering Wheel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Steering Wheel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Airbag Module \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Clock Spring (SRS) \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Shift Knob \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Shift Knob - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Shift Knob - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Pedal Pads \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Body Side Molding \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Body Side Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Body Side Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Window Surround / Belt Molding \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Fender / Wheel Arch Molding \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Mud Guards / Splash Guards \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Running Boards / Side Steps \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Roof Rails & Cross Bars \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'License Plate Bracket \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'License Plate Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'License Plate Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Antenna Mast \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Side Mirror Cover / Cap \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Rear Spoiler \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Spoiler - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Rear Spoiler - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Door Weatherstrip Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Window Run Channel Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Windshield Seal / Weatherstrip \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hood Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Sunroof Seal \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Floor Mats \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Seat Covers \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Seat Covers - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Seat Covers - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Windshield Sunshade \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Phone Mount \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Portable Jump Starter \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Portable Tire Inflator \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Cargo Organizer / Net \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Steering Wheel Cover \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Key Fob Cover / Case \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Roadside Emergency Kit \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Car Cover \u2014 2018\u20132024 Chevrolet Equinox',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [59,60,61,62,63,150,182,183,184,185,186,187,820,821,822,823,824,825,826,827,7081,7082,7083,7084,7085,7086,7087,7088,7089,7090,7091,7092,7093,7094,7095,7096,7097,7098,7099,7100,7599,7600,7601,7602,7603,7604,7605,7606,7607,7608,7609,7610,7611,7612,7613,7614,7615,7616,7617,7618,7989,7990,7991,8545,8546,8547,8548,8549,8550,8551,8552,8553,8554,8555,8556,8557,8558,8559,8560,8561,8562,8563,8564,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755,12756,12757,12758,12759,12760,12761,12762,12763,12764,12765,12766,12767,12768,12769,12770,12771,12772,14169,14170,14171,14172,14173,14174,14175,14176,14177,14178,14179,14180,14181,14182,14183,14184,14185,14186,14187,14188,14189,14190,14191,14192,14193,14194,14195,14196,14197,14198,14199,14200,14201,14202,17908,17909,17910,17911,17912,17913,17914,17915,17916,17917,17918,17919,17920,17921,17922,17923,17924,17925,17926,17927,17928,17929,17930,17931,17932,17933,17934,17935,17936,17937,17938,17939,17940,17941,17942,17943,17944,17945,17946,17947,17948,17949]);
+], [59,60,61,62,63,150,182,183,184,185,186,187,820,821,822,823,824,825,826,827,7081,7082,7083,7084,7085,7086,7087,7088,7089,7090,7091,7092,7093,7094,7095,7096,7097,7098,7099,7100,7599,7600,7601,7602,7603,7604,7605,7606,7607,7608,7609,7610,7611,7612,7613,7614,7615,7616,7617,7618,7989,7990,7991,8545,8546,8547,8548,8549,8550,8551,8552,8553,8554,8555,8556,8557,8558,8559,8560,8561,8562,8563,8564,12741,12742,12743,12744,12745,12746,12747,12748,12749,12750,12751,12752,12753,12754,12755,12756,12757,12758,12759,12760,12761,12762,12763,12764,12765,12766,12767,12768,12769,12770,12771,12772,14169,14170,14171,14172,14173,14174,14175,14176,14177,14178,14179,14180,14181,14182,14183,14184,14185,14186,14187,14188,14189,14190,14191,14192,14193,14194,14195,14196,14197,14198,14199,14200,14201,14202,17908,17909,17910,17911,17912,17913,17914,17915,17916,17917,17918,17919,17920,17921,17922,17923,17924,17925,17926,17927,17928,17929,17930,17931,17932,17933,17934,17935,17936,17937,17938,17939,17940,17941,17942,17943,17944,17945,17946,17947,17948,17949,39893,39894,39895,39896,39897,39898,39899,39900,39901,39902,39903,39904,39905,39906,39907,39908,39909,39910,39911,39912,39913,39914,39915,39916,39917,39918,39919,39920,39921,39922,39923,39924,39925,39926,39927,39928,39929,39930,39931,39932,39933,39934,39935,39936,39937,39938,39939,39940,39941,39942,39943,39944,39945,39946,39947,39948,39949,39950,39951,39952,39953,39954,39955,39956,39957,39958,39959,39960,39961,39962,39963,39964,39965,39966,39967,39968,39969,39970,39971,39972,39973,39974,39975,39976,39977,39978,39979,39980,39981,39982,39983,39984,39985,39986,39987,39988,39989,39990,39991,39992,39993,39994,39995,39996,39997,39998,39999,40000,40001,40002,40003,40004,40005,40006,40007,40008,40009,40010,40011,40012,40013,40014,40015,40016,40017,40018,40019,40020,40021,40022,40023,40024,40025,40026,40027,40028,40029,40030,40031,40032,40033,40034,40035,40036,40037,40038,40039,40040,40041,40042,40043,40044,40045,40046,40047,40048,40049,40050,40051,40052,40053,40054,40055,40056,40057,40058,40059,40060,40061,40062,40063,40064,40065,40066,40067,40068,40069,40070,40071,40072,40073,40074,40075,40076,40077,40078,40079,40080,40081,40082,40083,40084,40085,40086,40087,40088,40089,40090,40091,40092,40093,40094,40095,40096,40097,40098,40099,40100,40101,40102,40103,40104,40105,40106,40107,40108,40109,40110,40111,40112,40113,40114,40115,40116,40117,40118,40119,40120,40121,40122,40123,40124,40125,40126,40127,40128,40129,40130,40131,40132,40133,40134,40135,40136,40137,40138,40139,40140,40141,40142,40143,40144,40145,40146,40147,40148,40149,40150,40151,40152,40153,40154,40155,40156,40157,40158,40159,40160,40161,40162,40163,40164,40165,40166,40167,40168,40169,40170,40171,40172,40173,40174,40175,40176,40177,40178,40179,40180,40181,40182,40183,40184,40185,40186,40187,40188,40189,40190]);

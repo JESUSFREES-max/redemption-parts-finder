@@ -560,7 +560,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no belt number is printed for the 2026 LGX in any source read this run. Verified context (2026 Chevrolet Blazer Owner Manual 86333000 A (GMNA-Localizing-U.S./Canada-20433720, ©2025 General Motors LLC, GM contentdelivery, read first-hand this run) p.329): the manual prints a <b>separate Engine Drive Belt Routing diagram for the 3.6L V6 Engine (LGX)</b> — the V6 routing is its own diagram and is never copied from the 2.0L page. Confirm by VIN, compare rib count and length against the belt removed, and inspect the tensioner. Grey rows are placeholders only.'
 }
 ], [22759,22795,22835,22836]);
-RPF_REGISTER("g|2037", [
+RPF_REGISTER("g|2036", [
 {
 partId: 'oil-pan-sealant', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Oil Pan Sealant (Spec) - 2016-2021 Honda Civic (HELD)',
@@ -582,7 +582,7 @@ rows: [
 companion: '<b>Held honestly:</b> this entry carries the sealant specification only: the oil pan and timing cover on this engine family are sealed with the Toyota-specified formed-in-place gasket sealant - no sealant product number is printed in this build because none was verified in a primary Toyota source read here; the service information for the actual engine is the referee, including bead size and assembly time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29856,30056]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'tailgate', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Tailgate (Truck) - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -844,9 +844,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> Pickup part — the Pilot closes with a liftgate, not a tailgate. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'tailgate', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Tailgate (Truck) \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox is an SUV with a liftgate - it has no pickup tailgate. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912,39214,39525,39832]);
-RPF_REGISTER("g|2174", [
+], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912,39214,39525,39832,40130]);
+RPF_REGISTER("g|2173", [
 {
 partId: 'rear-main-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Rear Main Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

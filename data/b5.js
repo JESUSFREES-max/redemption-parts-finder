@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22851,22929,22951,23189]);
-RPF_REGISTER("g|2009", [
+RPF_REGISTER("g|2008", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1056,7 +1056,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2277-2281). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26799,27084,27306,27515,27743,27954,28124,29662,29887,30088,30308,30713,31475,31694,33853,33944,33965,37356,38119,38431,38742,39347,39662]);
-RPF_REGISTER("g|2063", [
+RPF_REGISTER("g|2062", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1186,9 +1186,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> No electric LSD unit; the AWD rear differential uses DPSF-II, already catalogued. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'e-LSD Fluid \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'e-LSD Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox has no electric LSD unit. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749]);
-RPF_REGISTER("g|2064", [
+], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749,40048]);
+RPF_REGISTER("g|2063", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1308,9 +1318,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> No EV or hybrid reduction gearbox — conventional automatic, transfer assembly and differentials only. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Reduction Gear Fluid \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no reduction gear fluid. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448,39761]);
-RPF_REGISTER("g|2156", [
+], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448,39761,40059]);
+RPF_REGISTER("g|2155", [
 {
 partId: 'valve-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Valve Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

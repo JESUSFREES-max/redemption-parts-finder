@@ -579,7 +579,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26384,27199,31662]);
-RPF_REGISTER("g|2054", [
+RPF_REGISTER("g|2053", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Fan Filter - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -690,5 +690,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> No hybrid battery fan or filter is fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Fan Filter \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no hybrid battery fan filter. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795]);
+], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093]);

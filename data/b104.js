@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23342,23632,23653]);
-RPF_REGISTER("g|2014", [
+RPF_REGISTER("g|2013", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -871,7 +871,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Distributor Cap & Rotor - 1998 Toyota Corolla 1.8L (HELD)',
@@ -893,7 +893,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: only the 4.3L V6 in this range has a distributor cap and rotor - the V8s are distributorless coil-near-plug and take none. On the V6, cap and rotor are renewed together and a crossfire/misfire under load is the cap proven by inspection for carbon tracking first. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28164,34216]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Distributor Cap & Rotor - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1044,9 +1044,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> Coil-on-plug ignition — no distributor is fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Chevrolet', model: 'Equinox', y0: 2018, y1: 2024,
+title: 'Distributor Cap & Rotor \u2014 2018\u20132024 Chevrolet Equinox (NOT EQUIPPED)',
+oemBrand: 'Chevrolet (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Chevrolet (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Chevrolet (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2018-2024 Equinox uses coil-on-plug ignition on its gasoline engines (the diesel has no ignition system) - there is no distributor cap & rotor. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705]);
-RPF_REGISTER("g|2147", [
+], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004]);
+RPF_REGISTER("g|2146", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Transfer Case Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
