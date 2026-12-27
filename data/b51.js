@@ -996,8 +996,18 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Crosstrek is an SUV with a rear liftgate - there is no truck tailgate. (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'tailgate', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
+title: 'Tailgate (Truck) \u2014 2018\u20132023 Subaru Crosstrek (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Sonata is a sedan with a trunk - there is no truck tailgate. (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912,39214,39525,39832,40130,40434,40742,41041,41342,41646,41944,42532,42815,43104,43388,43651,43966,44271,44578]);
+], [32401,32503,32605,32707,32809,32911,33116,33225,33333,34872,34976,35057,35202,35316,35424,35532,36059,36652,36922,37981,38293,38605,38912,39214,39525,39832,40130,40434,40742,41041,41342,41646,41944,42532,42815,43104,43388,43651,43966,44271,44578,44880]);
 RPF_REGISTER("g|2159", [
 {
 partId: 'rear-main-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

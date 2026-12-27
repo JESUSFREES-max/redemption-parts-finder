@@ -1199,8 +1199,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no manual transmission is catalogued for this generation - every WL uses an 8-speed automatic (8P75PH hybrid automatic on the 4xe) - there is no clutch kit. (2021-2025 Jeep Grand Cherokee WL (three-row Grand Cherokee L WL75 from 2021 and two-row WL74 from 2022, as catalogued for this range; 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 2.0L Turbo 4xe plug-in hybrid GAS, 8-speed automatic only, rear-wheel drive or 4x4, electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
+title: 'Clutch Kit \u2014 2018\u20132023 Subaru Crosstrek (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no manual transmission was catalogued for the US DN8 Sonata - there is no clutch kit. (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173]);
+], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781]);
 RPF_REGISTER("g|2157", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
