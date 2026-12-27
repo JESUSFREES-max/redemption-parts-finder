@@ -1102,8 +1102,18 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the naturally aspirated A25A-FXS has no intercooler - there is no intercooler water pump. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
+title: 'Intercooler Water Pump \u2014 2018\u20132023 Subaru Crosstrek (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no turbocharged or intercooled Crosstrek was catalogued for the US GT generation - every catalogued engine is naturally aspirated, so there is no intercooler water pump. (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153,43215,43495]);
+], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153,43215,43495,44383]);
 RPF_REGISTER("g|2092", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,

@@ -889,8 +889,18 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-27 Odyssey 2018-2025 research, batches 2314-2318). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by transmission (Honda 10-speed vs ZF 9-speed 2018-2019 - ATF-Type 2.0 vs 3.1, never interchangeable), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
+title: 'Transfer Case Fluid \u2014 2018\u20132023 Subaru Crosstrek',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Crosstrek GT 2018-2023 research, batches 2359-2363). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.0L FB20 / 2.5L FB25 / Hybrid plug-in hybrid), transmission (CVT vs 6-speed manual - clutch and manual-fluid types are manual only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid/inverter types are REAL on the 2019-2023 Crosstrek Hybrid, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745,40348,41860]);
+], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745,40348,41860,44493]);
 RPF_REGISTER("g|2004", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
@@ -1214,8 +1224,18 @@ rows: [
 { brand: 'Jeep (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued WL engines are coil-on-plug with no distributor - there is no distributor cap & rotor. (2021-2025 Jeep Grand Cherokee WL (three-row Grand Cherokee L WL75 from 2021 and two-row WL74 from 2022, as catalogued for this range; 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 2.0L Turbo 4xe plug-in hybrid GAS, 8-speed automatic only, rear-wheel drive or 4x4, electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
+title: 'Distributor Cap & Rotor \u2014 2018\u20132023 Subaru Crosstrek (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued FB engines are coil-on-plug with no distributor - there is no distributor cap & rotor. (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816,43271,43542,43837,44143]);
+], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816,43271,43542,43837,44143,44450]);
 RPF_REGISTER("g|2131", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,

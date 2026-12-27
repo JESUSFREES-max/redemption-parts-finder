@@ -939,5 +939,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the A25A-FXS is naturally aspirated - there is no turbocharger and no turbo-to-catalyst gasket. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
+title: 'Turbo-to-Catalyst Gasket \u2014 2018\u20132023 Subaru Crosstrek (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no turbocharged or intercooled Crosstrek was catalogued for the US GT generation - every catalogued engine is naturally aspirated, so there is no turbo-to-catalyst gasket. (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31356,34194,35944,36269,38500,38810,39109,39730,41241,42719,43564]);
+], [31356,34194,35944,36269,38500,38810,39109,39730,41241,42719,43564,44475]);

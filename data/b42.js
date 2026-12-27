@@ -1048,8 +1048,18 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the A25A-FXS is naturally aspirated - there is no turbocharger and no turbo banjo washer (12 mm). (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-feed-washer', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2018\u20132023 Subaru Crosstrek (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no turbocharged or intercooled Crosstrek was catalogued for the US GT generation - every catalogued engine is naturally aspirated, so there is no turbo banjo washer (12 mm). (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34189,34603,35849,36179,38396,38708,39015,39628,41144,42633,43488]);
+], [34189,34603,35849,36179,38396,38708,39015,39628,41144,42633,43488,44374]);
 RPF_REGISTER("g|2121", [
 {
 partId: 'breather-flange-gasket', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

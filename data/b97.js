@@ -775,8 +775,18 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the naturally aspirated A25A-FXS has no intercooler - there is no intercooler coolant. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
+title: 'Intercooler Coolant \u2014 2018\u20132023 Subaru Crosstrek (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no turbocharged or intercooled Crosstrek was catalogued for the US GT generation - every catalogued engine is naturally aspirated, so there is no intercooler coolant. (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31311,31455,34143,34530,34611,35264,35859,36189,38406,38717,39025,39327,39637,39944,40242,40551,40855,41154,43216,43496]);
+], [31311,31455,34143,34530,34611,35264,35859,36189,38406,38717,39025,39327,39637,39944,40242,40551,40855,41154,43216,43496,44384]);
 RPF_REGISTER("g|2178", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
