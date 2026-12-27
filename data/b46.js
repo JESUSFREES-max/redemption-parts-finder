@@ -776,7 +776,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Fuel Quality (printed pp.210-213) and Diesel Exhaust Fluid Capacity and Specification (p.228): <b>GASOLINE — regular unleaded, minimum pump octane 87; premium 91 or higher recommended for best performance and towing; do NOT use diesel, kerosene/paraffin fuels, methanol, metallic additives, leaded fuel, or fuel over 15 percent ethanol (E15) or E85.</b> <b>2026 CHANGE FLAG: the 2024 book\'s 6.8L flex-fuel E85 provision does NOT appear in the 2026 book — its single gasoline section lists E85 in the do-not-use list for gasoline trucks, so no E85 claim is made at 2026 scope; the fuel cap and filler identifiers on the individual truck govern.</b> <b>DIESEL — ultra-low sulfur 1-D or 2-D, 15 ppm sulfur maximum, up to 20 percent biodiesel (B20) meeting ASTM D975 or ASTM D7467; never blend used oil or gasoline into diesel.</b> <b>DEF (diesel only): Motorcraft Diesel Exhaust Fluid PM-27-GAL/PM-27-JUG to WSS-M99C130-A; complete-vehicle tank 7.5 gal (28.4 L)</b> (incomplete vehicle 7.2 gal). Gas trucks have no DEF system. Grey rows.'
 }
 ], [19692,19734]);
-RPF_REGISTER("g|2049", [
+RPF_REGISTER("g|2048", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Coolant Hoses - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -898,7 +898,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2018-2024 Equinox was never sold as a hybrid or EV in this generation (the Equinox EV is a separate model) - there is no inverter coolant hoses. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1008,9 +1008,19 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2018-2024 Equinox was sold with automatic transmissions only in the US - there is no clutch kit. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
+title: 'Clutch Kit \u2014 2020\u20132025 Ford Escape (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2025 Escape was sold with automatic transmissions only in the US (8-speed automatic or hybrid eCVT) - there is no clutch kit. (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034]);
-RPF_REGISTER("g|2171", [
+], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334]);
+RPF_REGISTER("g|2170", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oil Filter Bracket Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

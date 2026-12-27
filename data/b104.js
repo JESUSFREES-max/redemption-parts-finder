@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23342,23632,23653]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'transfer-case-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Transfer Case Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -869,9 +869,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
+title: 'Transfer Case Fluid \u2014 2020\u20132025 Ford Escape',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745]);
-RPF_REGISTER("g|2016", [
+], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745,40348]);
+RPF_REGISTER("g|2015", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Distributor Cap & Rotor - 1998 Toyota Corolla 1.8L (HELD)',
@@ -893,7 +903,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-25 GMT800 research, batches 2090-2093). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. SPLIT: only the 4.3L V6 in this range has a distributor cap and rotor - the V8s are distributorless coil-near-plug and take none. On the V6, cap and rotor are renewed together and a crossfire/misfire under load is the cap proven by inspection for carbon tracking first. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28164,34216]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Distributor Cap & Rotor - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1054,9 +1064,19 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2018-2024 Equinox uses coil-on-plug ignition on its gasoline engines (the diesel has no ignition system) - there is no distributor cap & rotor. (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
+title: 'Distributor Cap & Rotor \u2014 2020\u20132025 Ford Escape (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2020-2025 Escape uses coil-on-plug ignition - there is no distributor cap & rotor. (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004]);
-RPF_REGISTER("g|2146", [
+], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305]);
+RPF_REGISTER("g|2145", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Transfer Case Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',

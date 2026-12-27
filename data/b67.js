@@ -412,8 +412,18 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
+title: 'Turbocharger \u2014 2020\u20132025 Ford Escape',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475,38061,39294,39912]);
+], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475,38061,39294,39912,40210]);
 RPF_REGISTER("g|1157", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
@@ -863,9 +873,19 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
+title: 'Hybrid Battery Pack \u2014 2020\u20132025 Ford Escape',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Hybrid Battery Pack - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Hybrid Battery Pack - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. POWERTRAIN SCOPING: the hybrid battery pack is REAL on the 2.5L Hybrid and 2.5L Plug-In Hybrid cars (the PHEV pack is the larger one); gasoline-only cars have no hybrid battery - this entry is HELD, not a generation negative, so the hybrid years/trims are not misclosed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890,37644,37943,39176]);
-RPF_REGISTER("g|2080", [
+], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890,37644,37943,39176,40393]);
+RPF_REGISTER("g|2079", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -1098,9 +1118,19 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Equinox 2018-2024 research, batches 2282-2286). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L LYX / 2.0L LTG 2018-2020 / 1.6L LH7 diesel 2018-2019), transmission (6-speed vs 9-speed automatic), drivetrain (FWD vs AWD), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Chevrolet Equinox mid-size SUV (1.5L Turbo LYX GAS / 2.0L Turbo LTG GAS 2018-2020 / 1.6L LH7 DIESEL 2018-2019, 6-speed automatic (1.5L) / 9-speed automatic (2.0L), FWD / AWD, electric power steering, air-to-air intercooled turbos, direct injection) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
+title: 'Liftgate / Hatch \u2014 2020\u20132025 Ford Escape',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921,38292,38604,38911,39524,39831,40129]);
-RPF_REGISTER("g|2097", [
+], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921,38292,38604,38911,39524,39831,40129,40433]);
+RPF_REGISTER("g|2096", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',
@@ -1123,7 +1153,7 @@ sizeNote: 'Usually cheaper and less labour to buy regulator+motor assembly than 
 companion: 'Power-window trucks only; manual-window trucks have no motor. Motor is often sold with the regulator (driver motor cross: Toyota 85710-35040 family per aftermarket interchange — held, not verified on a primary Toyota page in this pass). 2-pin motor on aftermarket units. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32920,33768]);
-RPF_REGISTER("g|2208", [
+RPF_REGISTER("g|2207", [
 {
 partId: 'drive-belt-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Drive Belt Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

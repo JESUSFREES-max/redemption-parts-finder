@@ -857,7 +857,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Porsche primary source read this run prints a 2026 lamp assembly number or lighting type, so neither is printed. The assembly splits by side and by lighting equipment, so confirm by VIN and by the lamp fitted to the actual car before ordering. Carried context from the 2025 layer, labelled as such: that layer records LED units serviced at the assembly level. This scope is new in the 2026 layer (the 2025 layer carried lighting under headlight-bulb only). Grey rows are placeholders only.'
 }
 ], [23045,23125]);
-RPF_REGISTER("g|2085", [
+RPF_REGISTER("g|2084", [
 {
 partId: 'trunk-weatherstrip', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Trunk / Liftgate Weatherstrip - 2010-2015 Toyota Prius (HELD)',
@@ -909,7 +909,7 @@ rows: [
 companion: '<b>Held honestly:</b> the trunk seal is the sedan deck-lid seal; water in the trunk is the seal, the tail-light gaskets and the lid alignment proven in that order. (1998 Toyota Corolla, E110 platform, 1.8L 1ZZ-FE gasoline 4-cylinder, front-wheel drive, 4-door sedan - the vehicle fitted is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 research for batches 2057-2060). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32031,32344,32443,32752,33378]);
-RPF_REGISTER("g|2181", [
+RPF_REGISTER("g|2180", [
 {
 partId: 'starter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Starter Motor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
