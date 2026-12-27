@@ -1236,8 +1236,18 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no electric LSD unit - the AWD rear differential fluid is catalogued on the differential entries. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Mazda', model: 'CX-5', y0: 2017, y1: 2025,
+title: 'e-LSD Fluid \u2014 2017\u20132025 Mazda CX-5 (NOT EQUIPPED)',
+oemBrand: 'Mazda (OEM reference)', oemPart: 'e-LSD Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Mazda (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mazda (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued AWD system uses a conventional rear differential with no e-LSD fluid type. (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749,40048,40349,40660,40958,41260]);
+], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749,40048,40349,40660,40958,41260,43311]);
 RPF_REGISTER("g|2055", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
