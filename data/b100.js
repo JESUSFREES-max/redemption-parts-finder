@@ -801,7 +801,7 @@ rows: [
 companion: 'System <b>verified for 2026, hardware held</b>: the genuine <b>2026 Owner\'s Manual (19431985C) carries the <b>Electric Parking Brake</b> (p.214, with its own warning and service lights, p.119) — rear pad service on this truck is EPB service-mode work; never force a rear caliper piston by hand. The manual also warns the EPB cannot be released on a dead 12-volt battery. Actuator, caliper and switch numbers and the service procedure are HELD for GM service information. Grey rows are placeholders only.'
 }
 ], [20578,20826]);
-RPF_REGISTER("g|2006", [
+RPF_REGISTER("g|2005", [
 {
 partId: 'hybrid-battery-fan', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Cooling Fan - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -954,7 +954,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26695,29246,29437,29796,30221,30442,30836,31922,36018,36333,36617,36891,37645,37944,39177]);
-RPF_REGISTER("g|2149", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'transmission-dipstick', make: 'Infiniti', model: 'Q50', y0: 2014, y1: 2024,
 title: 'Transmission Dipstick — 2014–2024 Infiniti Q50 (NOT EQUIPPED)',
@@ -1094,5 +1094,15 @@ rows: [
 { brand: 'Tesla (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 uses electric drive units with a single-speed reduction gear - there is no transmission dipstick. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
+title: 'Transmission Dipstick \u2014 2011\u20132021 Jeep Grand Cherokee (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the automatics on the 2011-2021 Grand Cherokee (WK2) are sealed fill-for-life units with no consumer dipstick. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118]);
+], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425]);

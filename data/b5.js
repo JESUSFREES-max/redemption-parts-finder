@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22851,22929,22951,23189]);
-RPF_REGISTER("g|2012", [
+RPF_REGISTER("g|2011", [
 {
 partId: 'front-brake-pads', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Front Brake Pads - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1034,9 +1034,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2262-2266). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 6-speed vs 9-speed automatic, FWD vs AWD, and mid-range changes (parking brake type, cap vs capless filler, transmission dipstick on the 6-speed only) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
+title: 'Front Brake Pads \u2014 2011\u20132021 Jeep Grand Cherokee',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Grand Cherokee WK2 2011-2021 research, batches 2272-2276). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (3.6L / 5.7L / 6.4L / 6.2L supercharged / 3.0L EcoDiesel), year (2011-2013 vs 2014-2015 facelift vs 2016-2021), drivetrain and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26799,27084,27306,27515,27743,27954,28124,29662,29887,30088,30308,30713,31475,31694,33853,33944,33965,37356,38119,38431,38742]);
-RPF_REGISTER("g|2066", [
+], [26799,27084,27306,27515,27743,27954,28124,29662,29887,30088,30308,30713,31475,31694,33853,33944,33965,37356,38119,38431,38742,39347]);
+RPF_REGISTER("g|2065", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1146,9 +1156,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2016-2022 Pilot uses a conventional AWD rear differential on DPSF-II - there is no electronic LSD unit with its own fluid. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'e-lsd-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
+title: 'e-LSD Fluid \u2014 2011\u20132021 Jeep Grand Cherokee (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'e-LSD Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'e-LSD Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) was never sold as a hybrid or EV in this generation - there is no e-lsd fluid. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829]);
-RPF_REGISTER("g|2067", [
+], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435]);
+RPF_REGISTER("g|2066", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1248,9 +1268,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no EV/hybrid reduction gearbox on the 2016-2022 Pilot - it uses a conventional automatic, transfer assembly and differentials. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
+title: 'Reduction Gear Fluid \u2014 2011\u20132021 Jeep Grand Cherokee (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) was never sold as a hybrid or EV in this generation - there is no reduction gear fluid. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841]);
-RPF_REGISTER("g|2159", [
+], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448]);
+RPF_REGISTER("g|2158", [
 {
 partId: 'valve-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Valve Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

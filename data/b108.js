@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26160,26424,29682,29907,31066,31290]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -518,9 +518,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid battery pack was offered on the 2016-2022 Pilot - there is no hybrid battery fan. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
+title: 'Hybrid Battery Cooling Fan \u2014 2011\u20132021 Jeep Grand Cherokee (NOT EQUIPPED)',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2011-2021 Grand Cherokee (WK2) was never sold as a hybrid or EV in this generation - there is no hybrid battery cooling fan. (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34245,34432,34732,38254,38566,38874]);
-RPF_REGISTER("g|2110", [
+], [31118,31396,34245,34432,34732,38254,38566,38874,39486]);
+RPF_REGISTER("g|2109", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',

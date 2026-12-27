@@ -899,7 +899,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26205,26864,27018,27240,27449,28105,29313,29478,29945,31358,34224,34378,34685,35949,37592,37892]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1994", [
 {
 partId: 'inverter-coolant-hoses', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Inverter Coolant Hoses - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1031,7 +1031,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26596,29126,29657,30075,30295,31688,35867,36197,36484,36770,37512,37813,39033]);
-RPF_REGISTER("g|2003", [
+RPF_REGISTER("g|2002", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

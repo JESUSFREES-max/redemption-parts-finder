@@ -938,7 +938,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar is AWD with a single-speed transfer box, but no Land Rover primary source read this run prints its fluid specification or capacity, so none is headlined. Secondary compilations print workshop fluid codes for earlier Velars, but those are not primary evidence and are not carried here. Confirm the specification by VIN at a Land Rover retailer before any service. Grey rows are placeholders only.'
 }
 ], [15693,16505]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'timing-chain-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Chain Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -970,7 +970,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no timing chain kit. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36142,38670,38977]);
-RPF_REGISTER("g|2172", [
+RPF_REGISTER("g|2171", [
 {
 partId: 'canister-close-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Canister Close Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

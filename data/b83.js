@@ -920,9 +920,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 4Runner N280 research, batches 2257-2261). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 2WD vs 4WD, KDSS/X-REAS suspension options and the rare 2010 2.7L take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
+title: 'Serpentine Belt \u2014 2011\u20132021 Jeep Grand Cherokee',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Grand Cherokee WK2 2011-2021 research, batches 2272-2276). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (3.6L / 5.7L / 6.4L / 6.2L supercharged / 3.0L EcoDiesel), year (2011-2013 vs 2014-2015 facelift vs 2016-2021), drivetrain and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [25868,26236,26900,27117,27344,27554,27780,27990,28200,28809,29417,29770,29976,30191,30412,30809,31579,31892,34237,34552,35987,37419,38225,38537]);
-RPF_REGISTER("g|2119", [
+], [25868,26236,26900,27117,27344,27554,27780,27990,28200,28809,29417,29770,29976,30191,30412,30809,31579,31892,34237,34552,35987,37419,38225,38537,39455]);
+RPF_REGISTER("g|2118", [
 {
 partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 1500 (HELD)',

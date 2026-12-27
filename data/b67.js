@@ -392,8 +392,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 Tahoe T1XX research, batches 2252-2256). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 5.3L GAS, 6.2L GAS and 3.0L Duramax DIESEL take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2021-2024 Chevrolet Tahoe full-size SUV (T1XX), 5.3L EcoTec3 V8 GAS (L84) / 6.2L EcoTec3 V8 GAS (L87) / 3.0L Duramax I6 DIESEL (LM2 2021-2022, LZ0 2023-2024), rear-wheel drive or 4WD, 10-speed automatic only as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
+title: 'Turbocharger \u2014 2011\u20132021 Jeep Grand Cherokee',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Grand Cherokee WK2 2011-2021 research, batches 2272-2276). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (3.6L / 5.7L / 6.4L / 6.2L supercharged / 3.0L EcoDiesel), year (2011-2013 vs 2014-2015 facelift vs 2016-2021), drivetrain and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475,38061]);
+], [11484,12140,25527,25864,28475,28884,29844,30257,30490,30670,30870,31159,31424,31645,34270,34580,36448,37475,38061,39294]);
 RPF_REGISTER("g|1157", [
 {
 partId: 'fuel', make: 'Cadillac', model: 'CT5', engine: '3.0L Twin-Turbo V6', y0: 2025, y1: 2025,
@@ -703,7 +713,7 @@ rows: [
 companion: 'This CVT has <b>no transmission dipstick</b> — fluid level is set at the check/overflow plug with the fluid at temperature. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox (their kits are for rear-drive domestic automatics), so there is no verified retrofit to sell you. Anyone listing a dipstick for this CVT is selling a guess.'
 }
 ], [26386,27201,31664]);
-RPF_REGISTER("g|2005", [
+RPF_REGISTER("g|2004", [
 {
 partId: 'hybrid-battery-pack', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Pack - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -845,7 +855,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26694,29245,29436,29795,30220,30441,30835,36017,36332,36616,36890,37644,37943,39176]);
-RPF_REGISTER("g|2084", [
+RPF_REGISTER("g|2083", [
 {
 partId: 'liftgate', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
 title: 'Liftgate / Hatch - 2017-2022 Honda CR-V (HELD)',
@@ -1047,9 +1057,20 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Pilot 2016-2022 research, batches 2262-2266). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim and drivetrain in this range - 6-speed vs 9-speed automatic, FWD vs AWD, and mid-range changes (parking brake type, cap vs capless filler, transmission dipstick on the 6-speed only) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2016-2022 Honda Pilot mid-size 3-row SUV, 3.5L V6 GAS (J35, direct injection, timing-BELT driven) as catalogued for this range, 6-speed or 9-speed automatic only, front-wheel drive or AWD (i-VTM4)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2276: Jeep Grand Cherokee WK2 2011-2021 whole-car build - 2026-12-26
+{
+partId: 'liftgate', make: 'Jeep', model: 'Grand Cherokee', y0: 2011, y1: 2021,
+title: 'Liftgate / Hatch \u2014 2011\u20132021 Jeep Grand Cherokee',
+oemBrand: 'Jeep (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'Jeep (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Jeep (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Grand Cherokee WK2 2011-2021 research, batches 2272-2276). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (3.6L / 5.7L / 6.4L / 6.2L supercharged / 3.0L EcoDiesel), year (2011-2013 vs 2014-2015 facelift vs 2016-2021), drivetrain and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2011-2021 Jeep Grand Cherokee WK2 SUV (3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 6.4L HEMI V8 GAS SRT / 6.2L supercharged V8 GAS Trackhawk 2018-2021 / 3.0L EcoDiesel V6 DIESEL 2014-2019, automatic only, RWD/4WD/Quadra-Drive) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921,38292,38604,38911]);
-RPF_REGISTER("g|2101", [
+], [31742,32088,32196,32298,32400,32502,32604,32808,33224,34975,35201,35423,35531,36058,36369,36651,36921,38292,38604,38911,39524]);
+RPF_REGISTER("g|2100", [
 {
 partId: 'window-motor', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Power Window Motor - 2013 Hyundai Elantra (HELD)',
@@ -1072,7 +1093,7 @@ sizeNote: 'Usually cheaper and less labour to buy regulator+motor assembly than 
 companion: 'Power-window trucks only; manual-window trucks have no motor. Motor is often sold with the regulator (driver motor cross: Toyota 85710-35040 family per aftermarket interchange — held, not verified on a primary Toyota page in this pass). 2-pin motor on aftermarket units. When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32920,33768]);
-RPF_REGISTER("g|2212", [
+RPF_REGISTER("g|2211", [
 {
 partId: 'drive-belt-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Drive Belt Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
