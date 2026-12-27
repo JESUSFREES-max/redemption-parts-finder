@@ -768,7 +768,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the radiator hoses on this car are covered in the upper-radiator-hose and lower-radiator-hose entries - order from those entries. This general view exists so the hoses are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29654,29867,30072]);
-RPF_REGISTER("g|2168", [
+RPF_REGISTER("g|2167", [
 {
 partId: 'throttle-body-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Throttle Body Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

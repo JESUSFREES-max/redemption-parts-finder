@@ -1022,5 +1022,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2025 Outback (BT) has no rear transaxle / e-motor unit - its AWD running gear is a front differential integral with the CVT plus a rear differential, both already catalogued on their own entries. (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2019\u20132024 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no rear transaxle / e-motor unit - its AWD rear unit is a conventional differential already catalogued as rear-differential-fluid. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31178,31364,34156,34388,34692,35962,37603,37903,38203,38515,38826,39431,39746,40045,40656,40954]);
+], [31178,31364,34156,34388,34692,35962,37603,37903,38203,38515,38826,39431,39746,40045,40656,40954,41256]);

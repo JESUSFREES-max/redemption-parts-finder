@@ -1091,7 +1091,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28509,28911,30518,30898,36188,36476,36763,37505,37806,38093,39024]);
-RPF_REGISTER("g|2162", [
+RPF_REGISTER("g|2161", [
 {
 partId: 'intake-manifold-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Intake Manifold Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

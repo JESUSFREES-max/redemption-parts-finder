@@ -1025,7 +1025,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no cam adjuster magnet seal. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31438,34185,34285,34594,36171,39006]);
-RPF_REGISTER("g|2118", [
+RPF_REGISTER("g|2117", [
 {
 partId: 'fuel-filter', make: 'Chevrolet', model: 'Silverado 2500HD', engine: '6.6L Duramax DIESEL', y0: 2001, y1: 2006,
 title: 'Fuel Filter — 2001–2006 Chevrolet Silverado 2500HD (6.6L Duramax DIESEL)',
@@ -1047,7 +1047,7 @@ rows: [
 companion: 'Current ACDelco service catalog number TP3018 - GM/ACDelco Duramax Maintenance Parts Guide (c)2019, Fuel Filters table: TP3018 for Silverado/Sierra 2500HD/3500HD LB7 2001-2006, LLY 2004-2006, LBZ 2006-2007. Period note: period GM manuals for the same 6.6L engine listed TP1298A / GM 97385488 (read in Kodiak manuals, same engine, different model) - TP3018 is the current catalog number, not a claim about what the period supplement printed; check supersession by VIN before ordering. DIESEL only. Grey rows - live rows owed.'
 }
 ], [33922,33926]);
-RPF_REGISTER("g|2145", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'spark-plugs', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Spark Plugs — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1069,7 +1069,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no spark plugs. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36126,39080]);
-RPF_REGISTER("g|2152", [
+RPF_REGISTER("g|2151", [
 {
 partId: 'timing-chain-tensioner', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Chain Tensioner — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

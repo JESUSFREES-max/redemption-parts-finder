@@ -1007,8 +1007,18 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2025 Outback (BT) has no hybrid powertrain in this generation (gasoline only) - there is no hybrid battery pack. (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Pack \u2014 2019\u20132024 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no hybrid powertrain in this generation (gasoline only) - there is no hybrid battery pack. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002]);
+], [31117,31395,33706,34244,34431,34731,38253,38565,38873,39485,39793,40091,40703,41002,41303]);
 RPF_REGISTER("g|2063", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1109,9 +1119,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> Naturally aspirated only — no turbo variant was offered in this range. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
+},
+{
+partId: 'turbocharger', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Turbocharger \u2014 2019\u20132024 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Turbocharger - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Turbocharger - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no turbo variant in this generation (the turbo Forester XT ended with the previous generation; every SK car is the naturally aspirated FB25) - there is no turbocharger. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605]);
-RPF_REGISTER("g|2086", [
+], [31227,33423,33840,34011,35827,36157,38373,38685,38992,39605,41121]);
+RPF_REGISTER("g|2085", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1133,7 +1153,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32365,32569]);
-RPF_REGISTER("g|2093", [
+RPF_REGISTER("g|2092", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',

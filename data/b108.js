@@ -568,9 +568,19 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2025 Outback (BT) has no hybrid powertrain in this generation (gasoline only) - there is no hybrid battery cooling fan. (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Cooling Fan \u2014 2019\u20132024 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no hybrid powertrain in this generation (gasoline only) - there is no hybrid battery cooling fan. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003]);
-RPF_REGISTER("g|2103", [
+], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304]);
+RPF_REGISTER("g|2102", [
 {
 partId: 'transmission-dipstick', make: 'Dodge', model: 'Grand Caravan', y0: 2011, y1: 2020,
 title: 'Transmission Dipstick - 2011-2020 Dodge Grand Caravan (3.6L V6) (HELD)',
@@ -740,5 +750,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Outback 2020-2025 research, batches 2298-2302). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L FB25 / 2.4L FA24 Turbo XT-Wilderness), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Transmission Dipstick \u2014 2019\u20132024 Subaru Forester',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transmission Dipstick - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transmission Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Forester 2019-2024 research, batches 2303-2307). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and trim take different parts for many types (Wilderness 2022+ splits noted where the catalogued entries carry them), and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509,38819,39739,40038,40338,40650,40949]);
+], [33199,33307,34227,34382,34688,35613,35953,36564,37003,37111,38509,38819,39739,40038,40338,40650,40949,41250]);

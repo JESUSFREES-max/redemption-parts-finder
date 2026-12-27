@@ -720,5 +720,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the 2020-2025 Outback (BT) has no hybrid powertrain in this generation (gasoline only) - there is no hybrid battery fan filter. (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Hybrid Battery Fan Filter \u2014 2019\u20132024 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no hybrid powertrain in this generation (gasoline only) - there is no hybrid battery fan filter. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093,40705,41004]);
+], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093,40705,41004,41305]);

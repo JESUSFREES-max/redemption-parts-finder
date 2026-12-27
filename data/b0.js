@@ -1150,8 +1150,18 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Outback 2020-2025 research, batches 2298-2302). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L FB25 / 2.4L FA24 Turbo XT-Wilderness), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Rear Cabin Air Filter \u2014 2019\u20132024 Subaru Forester',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Forester 2019-2024 research, batches 2303-2307). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and trim take different parts for many types (Wilderness 2022+ splits noted where the catalogued entries carry them), and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26676,26884,27038,27714,27927,28189,28581,28799,29002,29216,29406,31882,35975,36297,36582,36857,38214,38837,39139,39757,40056,40357,40668,40966]);
+], [26676,26884,27038,27714,27927,28189,28581,28799,29002,29216,29406,31882,35975,36297,36582,36857,38214,38837,39139,39757,40056,40357,40668,40966,41268]);
 RPF_REGISTER("g|2067", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1314,9 +1324,19 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the the 2020-2025 Outback (BT) 2.4L Turbo is air-to-air intercooled (top-mount) - there is no liquid intercooler circuit (the 2.5L is naturally aspirated). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Subaru', model: 'Forester', y0: 2019, y1: 2024,
+title: 'Intercooler Water Pump \u2014 2019\u20132024 Subaru Forester (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the 2019-2024 Forester (SK) has no turbocharger and no liquid intercooler circuit - there is no intercooler water pump. (2019-2024 Subaru Forester (SK) crossover wagon (2.5L FB25 GAS 2019-2024, naturally aspirated direct-injection, Lineartronic CVT (TR580) only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854]);
-RPF_REGISTER("g|2104", [
+], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153]);
+RPF_REGISTER("g|2103", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
 title: 'Timing Chain — 1995–2004 Toyota Tacoma (3.4L 5VZ-FE) (NOT EQUIPPED)',
@@ -1368,7 +1388,7 @@ rows: [
 companion: '<b>Verified negative:</b> The 3.5L J35 V6 drives its cams with a timing belt, not a chain — no timing chain is fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
 ], [33402,36141,38669,38976,39589]);
-RPF_REGISTER("g|2149", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'ignition-coils', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Ignition Coils — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

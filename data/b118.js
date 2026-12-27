@@ -825,7 +825,7 @@ rows: [
 companion: '<b>Verified negative:</b> no factory tire repair (sealant) kit was fitted to this truck - it carries a real spare tire and jack instead; an aftermarket plug kit is an accessory choice, not the factory equipment for this vehicle. (1999-2006 Chevrolet Silverado 1500, GMT800 generation, 4.3L V6 / 4.8L / 5.3L / 6.0L gasoline V8, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31405,34254]);
-RPF_REGISTER("g|2080", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'ac-expansion-valve', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'A/C Expansion Valve - 2010-2015 Toyota Prius (HELD)',
@@ -847,7 +847,7 @@ rows: [
 companion: 'No EPC valve number captured in this run - held rather than guessed. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [31952,33711]);
-RPF_REGISTER("g|2092", [
+RPF_REGISTER("g|2091", [
 {
 partId: 'trunk-lid', make: 'Audi', model: 'A4', y0: 2009, y1: 2016,
 title: 'Trunk Lid - 2009-2016 Audi A4 (2.0T) (HELD)',
@@ -989,7 +989,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-26 Altima 2019-2025 research, batches 2293-2297). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L PR25DD / 2.0L VC-Turbo 2019-2024), drivetrain (FWD vs AWD - AWD is 2.5L only and AWD-only hardware does not exist on FWD cars), year (2025 is 2.5L only, with the 2.5L oil capacity step) and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2025 Nissan Altima (L34) mid-size sedan (2.5L PR25DD GAS 2019-2025 / 2.0L VC-Turbo KR20DDET GAS 2019-2024 only - 2025 is 2.5L only, Xtronic CVT only, FWD / AWD (AWD on the 2.5L only; the VC-Turbo is FWD only), electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [32603,32705,32909,33114,33331,34870,35055,35314,35530,36057,36368,37979,39212,40740]);
-RPF_REGISTER("g|2123", [
+RPF_REGISTER("g|2122", [
 {
 partId: 'cabin-air-filter', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2002,
 title: 'Cabin Air Filter — 1999–2002 Chevrolet Silverado 1500 (CF104 / GM 52485513)',

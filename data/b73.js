@@ -1280,7 +1280,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-26 Outback 2020-2025 research, batches 2298-2302). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. ENGINE SCOPING: turbo hardware is REAL only on the 2.4L FA24 Turbo (XT / Wilderness, 2020-2025); the 2.5L FB25 is naturally aspirated and has no turbo parts - this entry is HELD with that scoping, not a generation negative. Fitment splits by engine (2.5L FB25 / 2.4L FA24 Turbo XT-Wilderness), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Subaru Outback (BT) mid-size wagon (2.5L FB25 GAS 2020-2025 / 2.4L FA24 Turbo GAS (XT / Wilderness) 2020-2025, Lineartronic CVT only, Symmetrical All-Wheel Drive only, electric power steering) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26011,28504,28906,30280,30694,31448,31674,34297,36472,36759,37500,37801,38087,39320,39938,40236,40545,40848]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'knock-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Knock Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1302,7 +1302,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no knock sensor. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36150,38985]);
-RPF_REGISTER("g|2159", [
+RPF_REGISTER("g|2158", [
 {
 partId: 'timing-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1324,7 +1324,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no timing cover gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36152,38987]);
-RPF_REGISTER("g|2211", [
+RPF_REGISTER("g|2210", [
 {
 partId: 'brake-drum', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Brake Drum — 2019–2024 Ram 1500',

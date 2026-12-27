@@ -597,7 +597,7 @@ rows: [
 companion: '<b>Verified negative:</b> On the J35 the water pump is driven by the timing belt; there is no separate water-pump drive belt. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
 ], [31193,31384,34142,34406,34709,35989,36307,38848,39151,39768]);
-RPF_REGISTER("g|2144", [
+RPF_REGISTER("g|2143", [
 // Batch 2206: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
 {
 partId: 'engine-air-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

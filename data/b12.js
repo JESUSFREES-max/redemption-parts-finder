@@ -631,7 +631,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no oil gallery gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31420,36153,38988]);
-RPF_REGISTER("g|2180", [
+RPF_REGISTER("g|2179", [
 {
 partId: 'ignition-switch', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Ignition Switch — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

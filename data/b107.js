@@ -623,7 +623,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is battery-electric and charges through a charge port - there is no fuel filler cap. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31191,36303,39147]);
-RPF_REGISTER("g|2125", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Battery (12V) — 1999–2006 Chevrolet Silverado 2500HD (HELD)',

@@ -938,7 +938,7 @@ rows: [
 companion: '<b>Held honestly, matching the live 2025 Defender hold:</b> the Velar is AWD with a single-speed transfer box, but no Land Rover primary source read this run prints its fluid specification or capacity, so none is headlined. Secondary compilations print workshop fluid codes for earlier Velars, but those are not primary evidence and are not carried here. Confirm the specification by VIN at a Land Rover retailer before any service. Grey rows are placeholders only.'
 }
 ], [15693,16505]);
-RPF_REGISTER("g|2151", [
+RPF_REGISTER("g|2150", [
 {
 partId: 'timing-chain-kit', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Chain Kit — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -980,7 +980,7 @@ rows: [
 companion: '<b>Verified negative:</b> Timing-belt engine — no timing chain kit is fitted. This entry closes the type honestly for the 2016-2022 Pilot — there is no part to buy. (2016-2022 Honda Pilot mid-size SUV (3.5L V6 GAS, J35 family, direct-injected, timing-belt driven, 6-speed automatic / 9-speed automatic, FWD / AWD (i-VTM4), electric power steering) as catalogued for this range) Confirm by VIN before ordering.'
 }
 ], [36142,38670,38977,39590]);
-RPF_REGISTER("g|2166", [
+RPF_REGISTER("g|2165", [
 {
 partId: 'canister-close-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Canister Close Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
