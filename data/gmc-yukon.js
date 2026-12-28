@@ -2017,5 +2017,3210 @@ rows: [
 { brand: 'GM Genuine Parts', part: 'Hub assembly (each, by corner/VIN) — numbers HELD', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: '<b>Held honestly:</b> no wheel hub or bearing part number for any corner of the 2025 Yukon was verified from a primary GM/ACDelco catalog source in this run, so no number is printed for any corner. Hubs are sold <b>each, by corner</b> — never quote a single-corner price as a pair or axle job. <b>VERIFIED for 2025:</b> the genuine 2025 Owner Manual (GMNA-17942154, Capacities, p.411), read first-hand this run, prints <b>wheel nut torque 140 lb ft (190 N·m)</b> — the torque every hub job on this truck finishes at, in a star sequence (the wide-range 2021-2025 lug-nuts entry carries the same figure live). <b>Carried, labelled:</b> the live 2026 Yukon layer holds these same hub numbers on this same basis and records, carried here as corroboration only, that front and rear hubs are different parts and 2WD/4WD fronts differ — confirm by corner, drivetrain and VIN and match the hub removed, including the ABS sensor provision. Do NOT borrow a Tahoe/Suburban or Silverado/Sierra hub number for this truck. Grey rows are placeholders only.'
+},
+// Batch 2491: GMC Yukon 2021-2024 whole-car build - 2026-12-28
+{
+partId: 'glow-plugs', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Glow Plugs \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glow Plugs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Pump \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-belt-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Timing Belt Kit \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> all catalogued Yukon engines are timing-chain driven - there is no timing belt kit. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Timing Chain \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Chain - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Chain - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Timing Chain Kit \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Chain Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Chain Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Timing Chain Tensioner \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Chain Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Chain Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Engine Mount \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Valve Cover Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Valve Cover Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Valve Cover Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Engine Valve Springs \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Valve Springs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Valve Springs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Camshaft Position Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Crankshaft Position Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Coolant Temperature Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Knock Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Knock Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Knock Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Mass Air Flow Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Mass Air Flow Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Mass Air Flow Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Timing Cover Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Cover Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Cover Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Gallery Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Pan Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Pan Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Pan Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Head Gasket Set \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Head Gasket Set - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Head Gasket Set - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Intake Manifold Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intake Manifold Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intake Manifold Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Turbocharger \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'diverter-valve', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Diverter Valve (Turbo Bypass) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'PCV Valve \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'PCV Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'PCV Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Purge Control Valve \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Purge Control Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Purge Control Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'EVAP Canister \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'EVAP Canister - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'EVAP Canister - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Canister Close Valve \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Canister Close Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Canister Close Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'PCV Hose \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'PCV Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'PCV Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Crankshaft Position Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Camshaft Position Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Throttle Body Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Throttle Body Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Throttle Body Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Filter Bracket Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Filter Bracket Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Filter Bracket Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Cooler Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Crankshaft Front Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Front Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Front Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Main Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Main Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Main Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Cam Adjuster Magnet Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Vacuum Pump Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Vacuum Pump Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Vacuum Pump Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Dipstick Tube O-Ring \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Dipstick Tube O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Dipstick Tube O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Engine Oil Dipstick \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Drain Plug & Washer \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug & Washer - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug & Washer - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Magnetic Oil Drain Plug \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Drain Plug Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Pan Sealant \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Pan Sealant - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Pan Sealant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Turbo Oil Feed O-Ring \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-feed-washer', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Turbo Oil Return Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Turbo Outlet Pipe O-Ring \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'breather-flange-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Breather Tube Flange Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Breather Tube Flange Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Breather Tube Flange Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Radiator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hybrid Inverter Radiator \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Yukon has no hybrid inverter cooling circuit - there is no hybrid inverter radiator. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Water Pump \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Auxiliary Water Pump \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-water-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Intercooler Water Pump \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued diesel Yukon uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler water pump. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Intercooler Coolant \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued diesel Yukon uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler coolant. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Inverter Water Pump \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Yukon has no hybrid inverter cooling circuit - there is no inverter water pump. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Thermostat \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Thermostat - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Thermostat - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Upper Radiator Hose \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Radiator Hoses \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Radiator Hoses - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Radiator Hoses - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Lower Radiator Hose \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Cooling Fan \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cooling Fan - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cooling Fan - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Grille Shutter (Active Air Flap) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Inverter Coolant Hoses \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Yukon has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Radiator Core Support \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Radiator Core Support - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Radiator Core Support - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Radiator Cap \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Radiator Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Radiator Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-reservoir', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Coolant Reservoir \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2492: GMC Yukon 2021-2024 whole-car build - 2026-12-28
+{
+partId: 'coolant-flange', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Coolant Flange \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coolant Flange - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coolant Flange - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Coolant Temp Sensor Seal & Clip \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Thermostat O-Ring \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Water Pump Union O-Ring \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Water Pump Mounting Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Brake Drum \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon has four-wheel disc brakes - there is no brake drum. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'parking-brake-cable', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Parking Brake Cable \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Steel Brake Line / Line Kit \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Brake Shoes \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon has four-wheel disc brakes - there is no rear brake shoes. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Brake Rotors \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Brake Rotors \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Brake Caliper \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Caliper - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Caliper - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Brake Hose \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Brake Master Cylinder \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Brake Booster \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Booster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Booster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'ABS Wheel Speed Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Electric Parking Brake Actuator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Intermediate Steering Shaft \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Coil Spring \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Leaf Spring \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon uses coil springs - there is no leaf spring. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Shock Absorber \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Shock Absorber - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Shock Absorber - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Strut Assembly \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Strut Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Strut Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Control Arm \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Control Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Control Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Ball Joint \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ball Joint - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ball Joint - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Tie Rod End \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tie Rod End - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tie Rod End - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Inner Tie Rod \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Sway Bar Link \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sway Bar Link - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sway Bar Link - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Sway Bar Bushing \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Wheel Bearing & Hub Assembly \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Strut / Shock Mount \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Control Arm \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Control Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Control Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Suspension Strut \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Shock Absorber \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Shock Mount \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Power Steering Pump \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon uses electric power steering - there is no hydraulic power steering pump. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rack & Pinion Steering Gear \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Horn \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Horn - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Horn - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear View Camera \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear View Camera - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear View Camera - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Park Assist Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Alternator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Alternator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Alternator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Starter Motor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Starter Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Starter Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Battery Cables \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Battery Cables - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Battery Cables - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Ignition Switch \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ignition Switch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ignition Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Door Lock Actuator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuses & Relays \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuses & Relays - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuses & Relays - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Electrical Connector / Housing \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Ground Strap \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ground Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ground Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Ignition Coils \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ignition Coils - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ignition Coils - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Spark Plug Wire Set \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Yukon engines are coil-on-plug - there is no spark plug wire set. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Distributor Cap & Rotor \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Yukon engines are coil-on-plug - there is no distributor cap & rotor. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Ignition Control Module \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Yukon engines are coil-on-plug - there is no ignition control module. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel (Spec) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel (Spec) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel (Spec) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Pump \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Injector \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Injector - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Injector - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Pressure Regulator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Pressure Regulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Pressure Regulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Throttle Body \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Throttle Body - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Throttle Body - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Mass Air Flow (MAF) Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Level Sending Unit \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Level Sending Unit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Level Sending Unit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Tank \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Tank - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Tank - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'high-pressure-fuel-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'High-Pressure Fuel Pump \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'HPFP Cam Follower \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Injector Seal Kit \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Injector Seal Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Injector Seal Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'HPFP Mounting Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'HPFP Mounting Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'HPFP Mounting Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Pump Flange Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Pump Flange Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Pump Flange Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2493: GMC Yukon 2021-2024 whole-car build - 2026-12-28
+{
+partId: 'exhaust-hanger', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Exhaust Hanger / Insulator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Catalytic Converter \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Catalytic Converter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Catalytic Converter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oxygen (O2) Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oxygen Sensor — Upstream (Air/Fuel) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oxygen Sensor — Downstream \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oxygen Sensor — Downstream - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oxygen Sensor — Downstream - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oxygen Sensor — Downstream - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Muffler \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Muffler - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Muffler - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Exhaust Manifold \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Manifold - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Manifold - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Exhaust Pipe / Resonator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Pipe / Resonator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Pipe / Resonator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'EGR Valve \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'EGR Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'EGR Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Exhaust Manifold Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Manifold Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Manifold Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Turbo-to-Catalyst Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Flywheel / Flexplate \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Driveshaft / Prop Shaft \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'CV Axle \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'CV Axle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'CV Axle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Half Shaft / Drive Axle \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Clutch Kit \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> US Yukons for this generation are automatic only - there is no clutch kit. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Transmission Filter \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Magnetic Transmission Drain Plug \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Magnetic Differential Drain Plug \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Transmission Dipstick \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Yukon automatic transmission is sealed with no service transmission dipstick. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'torque-converter', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Torque Converter \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Torque Converter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Torque Converter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Complete Transmission \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Complete Transmission - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Complete Transmission - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Universal Joint (U-Joint) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Universal Joint (U-Joint) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Universal Joint (U-Joint) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Differential Fluid \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Differential Fluid \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Differential Fluid — LSD \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Differential Fluid — LSD - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Axle Fluid \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Differential Fluid \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'e-LSD Fluid \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'e-LSD Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'e-LSD Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'e-LSD Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Transmission Mount \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Shift Cable \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Shift Cable - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Shift Cable - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Transmission Axle Seal (Front Diff) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Transmission Output Shaft Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Transmission Front Pump Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hood Support Strut \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Oil Drain Plug Gasket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Cabin Air Filter \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Engine Specifications \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Specifications - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Specifications - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'EV System Coolant \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Yukon has no hybrid inverter cooling circuit - there is no ev system coolant. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Manual Transmission Fluid \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> US Yukons for this generation are automatic only - there is no manual transmission fluid. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Reduction Gear Fluid \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Yukon has no EV reduction gear - there is no reduction gear fluid. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Clutch Fluid \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> US Yukons for this generation are automatic only - there is no clutch fluid. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Chassis Lubrication (Spec) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Power Steering Fluid \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Washer Reservoir \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Washer Reservoir - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Washer Reservoir - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Filler Cap \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Liftgate Support Strut \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Serpentine Belt \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Drive Belt \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Drive Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Drive Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Water Pump Drive Belt \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Belt Tensioner \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Belt Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Belt Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Drive Belt Tensioner \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Idler Pulley \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Idler Pulley - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Idler Pulley - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Heater Hose \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Heater Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Heater Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Vacuum Hose \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Vacuum Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Vacuum Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Interior Light Bulbs \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-bulb', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Headlight Bulb \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headlight Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headlight Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Headlight Assembly \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headlight Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headlight Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Tail Light Assembly \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Turn Signal Bulb \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Brake Light Bulb \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fog Light \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fog Light - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fog Light - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'License Plate Bulb \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'License Plate Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'License Plate Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2494: GMC Yukon 2021-2024 whole-car build - 2026-12-28
+{
+partId: 'exterior-light-bulbs', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Exterior Light Bulbs \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exterior Light Bulbs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exterior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Wiper Arm \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Wiper Blades \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Wiper Blade \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Wiper Motor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Wiper Linkage \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Linkage - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Linkage - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Windshield Washer Pump \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Windshield \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Side Mirror \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Side Mirror - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Side Mirror - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-battery', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Key Fob Battery \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Key Fob Battery - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Key Fob Battery - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Key Fob Battery - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Key Fob / Smart Key \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Yukon has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Battery Terminal Ends \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hybrid Battery Pack \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon is not a hybrid for this generation in the US - there is no hybrid battery pack. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hybrid Battery Cooling Fan \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon is not a hybrid for this generation in the US - there is no hybrid battery cooling fan. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hybrid Battery Fan Filter \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-charger', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Battery Charger / Maintainer \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'A/C Evaporator Core \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'A/C Expansion Valve / Orifice Tube \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'A/C Compressor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Compressor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Compressor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'A/C Condenser \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Condenser - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Condenser - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'A/C Desiccant / Receiver-Drier \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Blower Motor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Blower Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Blower Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Heater Core \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Heater Core - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Heater Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Blend Door Actuator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'A/C Compressor Oil \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'A/C O-Ring (by Size) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Wheel Center Cap \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Tire \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tire - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tire - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tire - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Wheel / Rim \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wheel / Rim - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wheel / Rim - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'TPMS Sensor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Spare Tire & Jack Kit \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Spare Tire & Jack Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Spare Tire & Jack Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Spare Tire \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Spare Tire - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Spare Tire - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Tire Repair Kit \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Tire Mobility Kit \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hood \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hood Hinges \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Hinges - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Hinges - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hood Latch \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Bumper Cover \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Bumper Cover \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Bumper Reinforcement \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Bumper Bracket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Bumper Reinforcement \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Fender \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Fender - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Fender - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Quarter Panel \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Door Shell \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Door Shell - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Door Shell - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Door Shell \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Door Shell - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Door Shell - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Exterior Door Handle \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Door Latch \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Door Hinge \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Door Check Strap \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Grille \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Grille - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Grille - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Trunk Lid \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon is an SUV with a liftgate - there is no trunk lid. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Liftgate / Hatch \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Tailgate (Truck) \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon is an SUV with a liftgate - there is no tailgate (truck). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rocker-panel', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rocker Panel \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Emblems & Nameplates \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fuel Filler Door \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cowl-panel', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Cowl Panel \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cowl Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cowl Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Window Glass (Backlite) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-glass-left', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Door Glass \u2014 Left (Driver) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Door Glass \u2014 Left (Driver) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Door Glass \u2014 Left (Driver) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Door Glass \u2014 Left (Driver) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-glass-right', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Door Glass \u2014 Right (Passenger) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Door Glass \u2014 Right (Passenger) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door-glass-left', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Door Glass \u2014 Left (Driver) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Door Glass \u2014 Left (Driver) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Door Glass \u2014 Left (Driver) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Door Glass \u2014 Left (Driver) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door-glass-right', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Door Glass \u2014 Right (Passenger) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Door Glass \u2014 Right (Passenger) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2495: GMC Yukon 2021-2024 whole-car build - 2026-12-28
+{
+partId: 'quarter-window-glass-left', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Quarter Window Glass \u2014 Left \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Quarter Window Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass-right', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Quarter Window Glass \u2014 Right \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Quarter Window Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-quarter-glass-left', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Door Fixed Glass \u2014 Left \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Door Fixed Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-quarter-glass-right', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Door Fixed Glass \u2014 Right \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Door Fixed Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door-quarter-glass-left', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Door Fixed Glass \u2014 Left \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Door Fixed Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door-quarter-glass-right', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Door Fixed Glass \u2014 Right \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Door Fixed Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Window Regulator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Regulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Regulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Window Motor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Power Window Switch \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Side Mirror Glass \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Interior Rearview Mirror \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Sunroof Glass Panel \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Sunroof Motor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Windshield Washer Nozzles \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Seat Belt Assembly \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Seat Belt Buckle \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Seat Track / Adjuster \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Power Seat Motor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Headrest \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headrest - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headrest - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Dashboard / Instrument Panel \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Instrument Cluster \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Center Console \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Center Console - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Center Console - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Interior Door Panel \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Carpet / Floor Liner \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Headliner \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headliner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headliner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Sun Visor \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Glove Box Door / Assembly \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Steering Wheel \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Airbag Module \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Clock Spring (SRS) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Shift Knob \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Shift Knob - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Shift Knob - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Pedal Pads \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Body Side Molding \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Body Side Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Body Side Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Window Surround / Belt Molding \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Fender / Wheel Arch Molding \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Mud Guards / Splash Guards \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Running Boards / Side Steps \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Roof Rails & Cross Bars \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'License Plate Bracket \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'License Plate Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'License Plate Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Antenna Mast \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Side Mirror Cover / Cap \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Spoiler \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Spoiler - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Spoiler - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Door Weatherstrip Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Window Run Channel Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Windshield Seal / Weatherstrip \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hood Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Sunroof Seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Floor Mats \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Seat Covers \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Covers - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Covers - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Windshield Sunshade \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Phone Mount \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Portable Jump Starter \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Portable Tire Inflator \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Cargo Organizer / Net \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Steering Wheel Cover \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Key Fob Cover / Case \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Roadside Emergency Kit \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Car Cover \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'coolant-flange-seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'coolant-flange-seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'coolant-pipe \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'coolant-pipe - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'coolant-pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'coolant-pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'water-pump-union \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'water-pump-union - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'radiator-hose-seal \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'radiator-hose-seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'heater-hose-connector \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'heater-hose-connector - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'heater-hose-connector - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'heater-hose-connector - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [330,331,332,333,334,976,977,978,979,980,981,6116,6117,6118,6119,6120,6121,6122,6123,6124,6125,6126,6127,6128,6129,6130,6131,6132,6133,6134,6135,6136,6428,6429,6430,6431,6432,6433,6434,6435,6436,6437,14304,14305,14306,14307,14308,14309,14310,14311,14312,14313,14314,14315,14316,14317,14318,14319,14320,14321,14322,14323,14324,14325,14326,14327,14328,14329,14330,14331,14332,14333,14334,14335,14336,14337,14338,19103,19104,19105,19106,19107,19108,19109,19110,19111,19112,19113,19114,19115,19116,19117,19118,19119,19120,19121,19122,19123,19124,19125,19126,19127,19128,19129,19130,19131,19132,19133,19134,19135,19136,19137,19138,19139,19140,19141,19142,19143,19144,20824,20825,20826,20827,20828,20829,20830,20831,20832,20833,20834,20835,20836,20837,20838,20839,20840,20841,20842,20843,20844,20845,20846,20847,20848,20849,20850,20851,20852,20853,20854,20855,20856,20857,20858,20859,20860,20861,20862,20863,20864,20865,25626,25627,25628,25629,25630,25631,25632,25633,25634,25635,25636,25637,25638,25639,25640,25641,25642,25643,25644,25645,25646,25647,25648,25649,25650,25651,25652,25653,25654,25655,25656,25657,25658,25659]);
+], [330,331,332,333,334,976,977,978,979,980,981,6116,6117,6118,6119,6120,6121,6122,6123,6124,6125,6126,6127,6128,6129,6130,6131,6132,6133,6134,6135,6136,6428,6429,6430,6431,6432,6433,6434,6435,6436,6437,14304,14305,14306,14307,14308,14309,14310,14311,14312,14313,14314,14315,14316,14317,14318,14319,14320,14321,14322,14323,14324,14325,14326,14327,14328,14329,14330,14331,14332,14333,14334,14335,14336,14337,14338,19103,19104,19105,19106,19107,19108,19109,19110,19111,19112,19113,19114,19115,19116,19117,19118,19119,19120,19121,19122,19123,19124,19125,19126,19127,19128,19129,19130,19131,19132,19133,19134,19135,19136,19137,19138,19139,19140,19141,19142,19143,19144,20824,20825,20826,20827,20828,20829,20830,20831,20832,20833,20834,20835,20836,20837,20838,20839,20840,20841,20842,20843,20844,20845,20846,20847,20848,20849,20850,20851,20852,20853,20854,20855,20856,20857,20858,20859,20860,20861,20862,20863,20864,20865,25626,25627,25628,25629,25630,25631,25632,25633,25634,25635,25636,25637,25638,25639,25640,25641,25642,25643,25644,25645,25646,25647,25648,25649,25650,25651,25652,25653,25654,25655,25656,25657,25658,25659,52312,52313,52314,52315,52316,52317,52318,52319,52320,52321,52322,52323,52324,52325,52326,52327,52328,52329,52330,52331,52332,52333,52334,52335,52336,52337,52338,52339,52340,52341,52342,52343,52344,52345,52346,52347,52348,52349,52350,52351,52352,52353,52354,52355,52356,52357,52358,52359,52360,52361,52362,52363,52364,52365,52366,52367,52368,52369,52370,52371,52372,52373,52374,52375,52376,52377,52378,52379,52380,52381,52382,52383,52384,52385,52386,52387,52388,52389,52390,52391,52392,52393,52394,52395,52396,52397,52398,52399,52400,52401,52402,52403,52404,52405,52406,52407,52408,52409,52410,52411,52412,52413,52414,52415,52416,52417,52418,52419,52420,52421,52422,52423,52424,52425,52426,52427,52428,52429,52430,52431,52432,52433,52434,52435,52436,52437,52438,52439,52440,52441,52442,52443,52444,52445,52446,52447,52448,52449,52450,52451,52452,52453,52454,52455,52456,52457,52458,52459,52460,52461,52462,52463,52464,52465,52466,52467,52468,52469,52470,52471,52472,52473,52474,52475,52476,52477,52478,52479,52480,52481,52482,52483,52484,52485,52486,52487,52488,52489,52490,52491,52492,52493,52494,52495,52496,52497,52498,52499,52500,52501,52502,52503,52504,52505,52506,52507,52508,52509,52510,52511,52512,52513,52514,52515,52516,52517,52518,52519,52520,52521,52522,52523,52524,52525,52526,52527,52528,52529,52530,52531,52532,52533,52534,52535,52536,52537,52538,52539,52540,52541,52542,52543,52544,52545,52546,52547,52548,52549,52550,52551,52552,52553,52554,52555,52556,52557,52558,52559,52560,52561,52562,52563,52564,52565,52566,52567,52568,52569,52570,52571,52572,52573,52574,52575,52576,52577,52578,52579,52580,52581,52582,52583,52584,52585,52586,52587,52588,52589,52590,52591,52592,52593,52594,52595,52596,52597,52598,52599,52600,52601,52602,52603,52604,52605,52606,52607,52608,52609,52610,52611,52612,52613,52614,52615,52616,52617,52618,52619,52620,52621,52622,52623,52624,52625,52626,52627,52628,52629,52630,52631]);

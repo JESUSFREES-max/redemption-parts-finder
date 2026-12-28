@@ -212,7 +212,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — engine airbox element, Audi <b>4M0133843D</b> (the <b>D/E/G suffix family; exact suffix by VIN</b>), verified FOR THE RS Q8 BY NAME there — MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DHUB</b>, this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (the plain Q8 car) and does NOT fit the V8. Grey rows.'
 }
 ], [24149,24179]);
-RPF_REGISTER("g|2139", [
+RPF_REGISTER("g|2138", [
 {
 partId: 'dipstick-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Dipstick Tube O-Ring — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -234,7 +234,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has no engine oil - there is no dipstick tube o-ring (drive-unit oil is catalogued as reduction-gear fluid). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36163,38998]);
-RPF_REGISTER("g|2186", [
+RPF_REGISTER("g|2185", [
 {
 partId: "rear-door-glass-right", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
 title: "Rear Door Glass — Right (Passenger) — 2017–2022 Hyundai Ioniq Hybrid (HELD)",
@@ -295,5 +295,15 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Sportage 2017-2022 research, batches 2486-2490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L GDI / 2.0L Turbo GDI), drivetrain (FWD vs AWD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door-glass-right', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Rear Door Glass \u2014 Right (Passenger) \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Door Glass \u2014 Right (Passenger) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50685,50954,51271,51591,51920,52247]);
+], [50685,50954,51271,51591,51920,52247,52567]);

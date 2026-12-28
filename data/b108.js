@@ -438,7 +438,7 @@ rows: [
 companion: '<b>Held honestly:</b> front strut mounts ARE fitted on every form in this range; no mount number was verified in this build, so none is printed - a mount is condemned on proven bearing roughness, cracking or separation evidence, renewed with the strut when it is apart. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1877-1879). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26160,26424,29682,29907,31066,31290]);
-RPF_REGISTER("g|2016", [
+RPF_REGISTER("g|2015", [
 {
 partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Cooling Fan - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -828,9 +828,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Sportage is not a hybrid for this generation in the US - there is no hybrid battery cooling fan. (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Hybrid Battery Cooling Fan \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon is not a hybrid for this generation in the US - there is no hybrid battery cooling fan. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34237,34424,34724,38244,38556,38864,39476,39784,40082,40694,40993,41294,41896,42195,42768,43341,45104,45422,46081,46400,46716,47032,47341,47648,47947,48247,48836,49269,49571,49957,50260,50568,50907,51224,51543,51869,52196]);
-RPF_REGISTER("g|2109", [
+], [31118,31396,34237,34424,34724,38244,38556,38864,39476,39784,40082,40694,40993,41294,41896,42195,42768,43341,45104,45422,46081,46400,46716,47032,47341,47648,47947,48247,48836,49269,49571,49957,50260,50568,50907,51224,51543,51869,52196,52518]);
+RPF_REGISTER("g|2108", [
 {
 partId: 'rear-differential-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Rear Differential Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',

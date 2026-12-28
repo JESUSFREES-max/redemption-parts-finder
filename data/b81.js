@@ -1229,7 +1229,7 @@ rows: [
 companion: 'Disclosure first: the number <b>12120057704</b> rests on this catalog\'s live <b>2023-2024 X7 M60i verification</b> — ETK-derived catalog data lists the plug FOR THE X7 M60i BY NAME (X7 M60iX S68T / G07N M60iX rows), and that verified scope <b>includes model year 2024 itself</b>, so the number is not carried in from 2023 or 2025: its own scope covers this car. It is counted CARRIED in this batch\'s disclosure because no 2024 primary source was re-read for the plug this run (the 2024 book prints no plug number). The job quantity on any hunt is a <b>set of 8</b> — a single plug is never the job. Buy genuine — counterfeit plugs are judged on seller and listing evidence at hunt time, never on price alone. <b>Fences:</b> the B58 six takes a different plug (held in its own entry below — the pre-LCI 12122455258 never scopes onto the LCI six, and neither six-cylinder number scopes onto this V8). Grey rows are placeholders only — hunts owed with dated value records before any live row.'
 }
 ], [15485,15706,25022]);
-RPF_REGISTER("g|2062", [
+RPF_REGISTER("g|2061", [
 {
 partId: 'glow-plugs', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Glow Plugs - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (HELD)',
@@ -1368,5 +1368,16 @@ rows: [
 { brand: 'Chevrolet (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Chevrolet/GM source read in this build (2026-12-28 Colorado 2015-2022 research, batches 2476-2480). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L I4 / 3.6L V6 / 2.8L Duramax diesel), drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Diesel, turbo, 4WD-driveline, leaf-spring and tailgate types are REAL/scoped on the catalogued trucks, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2022 Chevrolet Colorado (US second-generation midsize pickup truck) as catalogued for this range; the US engines are the 2.5L I4 GAS, the 3.6L V6 GAS and the 2.8L Duramax turbo-diesel I4, all timing-chain driven, with a 6-speed or 8-speed automatic (a manual was offered on early base trucks), RWD or 4WD, electric power steering, pickup bed with tailgate, rear leaf springs and four-wheel disc brakes; no US hybrid or EV variant was offered for 2015-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2491: GMC Yukon 2021-2024 whole-car build - 2026-12-28
+{
+partId: 'glow-plugs', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Glow Plugs \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glow Plugs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [32964,34557,35583,37080,37227,37360,37446,38032,39265,39883,43160,48648,51336]);
+], [32964,34557,35583,37080,37227,37360,37446,38032,39265,39883,43160,48648,51336,52312]);

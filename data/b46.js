@@ -776,7 +776,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Fuel Quality (printed pp.210-213) and Diesel Exhaust Fluid Capacity and Specification (p.228): <b>GASOLINE — regular unleaded, minimum pump octane 87; premium 91 or higher recommended for best performance and towing; do NOT use diesel, kerosene/paraffin fuels, methanol, metallic additives, leaded fuel, or fuel over 15 percent ethanol (E15) or E85.</b> <b>2026 CHANGE FLAG: the 2024 book\'s 6.8L flex-fuel E85 provision does NOT appear in the 2026 book — its single gasoline section lists E85 in the do-not-use list for gasoline trucks, so no E85 claim is made at 2026 scope; the fuel cap and filler identifiers on the individual truck govern.</b> <b>DIESEL — ultra-low sulfur 1-D or 2-D, 15 ppm sulfur maximum, up to 20 percent biodiesel (B20) meeting ASTM D975 or ASTM D7467; never blend used oil or gasoline into diesel.</b> <b>DEF (diesel only): Motorcraft Diesel Exhaust Fluid PM-27-GAL/PM-27-JUG to WSS-M99C130-A; complete-vehicle tank 7.5 gal (28.4 L)</b> (incomplete vehicle 7.2 gal). Gas trucks have no DEF system. Grey rows.'
 }
 ], [19692,19734]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Coolant Hoses - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1139,9 +1139,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Sportage has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Inverter Coolant Hoses \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Yukon has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,31462,34136,34300,34610,38092,38404,38715,39325,39635,39941,40549,40853,41152,41753,42051,44990,45264,45926,46249,46565,46884,47197,47505,47809,48110,48704,49812,50120,50425,50770,51079,51396,51716,52045]);
-RPF_REGISTER("g|2021", [
+], [31114,31251,31462,34136,34300,34610,38092,38404,38715,39325,39635,39941,40549,40853,41152,41753,42051,44990,45264,45926,46249,46565,46884,47197,47505,47809,48110,48704,49812,50120,50425,50770,51079,51396,51716,52045,52372]);
+RPF_REGISTER("g|2020", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1521,9 +1531,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> US Sportages for this generation are automatic only - there is no clutch kit. (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Clutch Kit \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> US Yukons for this generation are automatic only - there is no clutch kit. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36264,36550,36826,38182,38495,38805,39104,39411,39725,40024,40324,40636,40935,41236,41539,41835,42135,42428,42714,43001,43287,43558,43857,44163,44771,45686,46336,46970,47282,47589,47886,48191,48778,49895,50199,51162,52127]);
-RPF_REGISTER("g|2136", [
+], [31142,36264,36550,36826,38182,38495,38805,39104,39411,39725,40024,40324,40636,40935,41236,41539,41835,42135,42428,42714,43001,43287,43558,43857,44163,44771,45686,46336,46970,47282,47589,47886,48191,48778,49895,50199,51162,52127,52455]);
+RPF_REGISTER("g|2135", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oil Filter Bracket Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

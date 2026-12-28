@@ -553,7 +553,7 @@ rows: [
 companion: 'HELD honestly for 2026: no Toyota primary source read this run prints a 2026 filter number, so none is headlined. The earlier-year number is named here only as do-not-carry context: <b>90915-YZZN1</b> is a SPIN-ON filter verified in this catalog for the Crown Hybrid MAX at 2023-2025 — the SAME filter as the 2.5L Hybrid, unlike the air filter and plugs, which split — with WIX WL10332 recorded there as the correct cross. It is not asserted for 2026 until a 2026 Toyota source is read. <b>Warnings carried from the live layer:</b> the 04152-YZZA1 cartridge does NOT fit this engine, and WIX 51394 is the WRONG WIX. Oil for this car is SAE 0W-20, 5.6 qt with filter (own entry, carried). Match the filter removed or confirm by VIN at a Toyota parts counter. Grey rows are placeholders only.'
 }
 ], [23587,23617,24273]);
-RPF_REGISTER("g|1994", [
+RPF_REGISTER("g|1993", [
 {
 partId: 'differential-fluid', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
 title: 'Differential Fluid (general view) - 2018-2024 Toyota Camry (HELD)',
@@ -575,7 +575,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the differential fluids on this car are covered in the front-differential-fluid and rear-differential-fluid entries - order from those entries. This general view exists so the fluids are findable under either tree name; nothing separate is bought. The fluid specification for the actual drivetrain is the referee. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1757-1761). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29710,30158]);
-RPF_REGISTER("g|2035", [
+RPF_REGISTER("g|2034", [
 {
 partId: 'intercooler-coolant', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Coolant - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1015,9 +1015,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued turbo Sportage engine uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler coolant. (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Intercooler Coolant \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued diesel Yukon uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler coolant. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31311,31455,34135,34522,34603,35254,35849,36179,38396,38707,39015,39317,39627,39934,40232,40541,40845,41144,43206,43486,44374,44984,45256,45592,45918,46241,46557,46876,47189,47497,47801,48103,48400,48697,48988,49279,49582,49804,50113,50417,51071,51388,51708,52037]);
-RPF_REGISTER("g|2108", [
+], [31311,31455,34135,34522,34603,35254,35849,36179,38396,38707,39015,39317,39627,39934,40232,40541,40845,41144,43206,43486,44374,44984,45256,45592,45918,46241,46557,46876,47189,47497,47801,48103,48400,48697,48988,49279,49582,49804,50113,50417,51071,51388,51708,52037,52364]);
+RPF_REGISTER("g|2107", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Rear Axle Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
@@ -1079,7 +1089,7 @@ rows: [
 companion: '<b>Verified negative:</b> the catalogued Jetta is front-wheel drive only - there is no rear axle fluid. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [35954,49074,49327,49635,50525,51811]);
-RPF_REGISTER("g|2157", [
+RPF_REGISTER("g|2156", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Pump Flange Seal — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

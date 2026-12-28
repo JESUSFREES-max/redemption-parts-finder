@@ -1188,9 +1188,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Jetta 2019-2024 research, batches 2481-2485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.4L TSI / 1.5L TSI / GLI 2.0L TSI), transmission (automatic vs manual), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing (belt on the EA211 engines, chain on the GLI EA888), turbo, clutch/manual and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Wiper Blades \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Blades - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26251,26491,26916,27133,27360,27570,28216,28458,29233,29425,30428,31595,34164,34412,35995,37445,38544,39463,43331,45408,45744,46067,51531,51855]);
-RPF_REGISTER("g|1979", [
+], [26251,26491,26916,27133,27360,27570,28216,28458,29233,29425,30428,31595,34164,34412,35995,37445,38544,39463,43331,45408,45744,46067,51531,51855,52506]);
+RPF_REGISTER("g|1978", [
 {
 partId: 'transmission-fluid', make: 'Subaru', model: 'Forester', y0: 2017, y1: 2017,
 title: 'Transmission Fluid - 2017 Subaru Forester 2.5L FB25 (HELD)',
@@ -1362,7 +1372,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Sportage 2017-2022 research, batches 2486-2490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L GDI / 2.0L Turbo GDI), drivetrain (FWD vs AWD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26889,27043,27265,27474,27718,27931,28402,29753,30180,30401,31568,34538,37429,39132,45379,45715,52156]);
-RPF_REGISTER("g|2190", [
+RPF_REGISTER("g|2189", [
 {
 partId: 'front-door-quarter-glass-left', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
 title: 'Front Door Fixed Glass \u2014 Left \u2014 2022\u20132025 Volkswagen Taos',
@@ -1412,5 +1422,15 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Front Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Sportage 2017-2022 research, batches 2486-2490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L GDI / 2.0L Turbo GDI), drivetrain (FWD vs AWD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-quarter-glass-left', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Front Door Fixed Glass \u2014 Left \u2014 2021\u20132024 GMC Yukon',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Door Fixed Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-28 Yukon 2021-2024 research, batches 2491-2495). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (5.3L V8 / 6.2L V8 / 3.0L Duramax diesel), drivetrain (RWD vs 4WD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger and glow-plug types are REAL on the 3.0L diesel and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50957,51274,51594,51923,52250]);
+], [50957,51274,51594,51923,52250,52570]);

@@ -767,7 +767,7 @@ sizeNote: '<b>Level plug (verified):</b> 45286-3B010 is a black <b>nylon</b> lev
 companion: '<b>Honest position:</b> the one plug on this gearbox that is fully verified is the nylon level plug — and a magnet does not belong in a nylon plug. The drain-plug verification is owed; until it lands, this entry sells nothing and says so.'
 }
 ], [26114,27641]);
-RPF_REGISTER("g|2050", [
+RPF_REGISTER("g|2049", [
 {
 partId: 'leaf-spring', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Leaf Spring - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1367,9 +1367,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Sportage uses coil springs - there is no leaf spring. (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'leaf-spring', make: 'GMC', model: 'Yukon', y0: 2021, y1: 2024,
+title: 'Leaf Spring \u2014 2021\u20132024 GMC Yukon (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Yukon uses coil springs - there is no leaf spring. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32357,32459,32567,32669,32771,32873,33069,33182,33290,34829,34935,35122,35157,35271,35379,35487,35880,36208,36499,36782,37527,37828,38122,38434,38745,39043,39350,39665,39967,40266,40577,40876,41178,43239,43511,43797,44104,44410,44711,45006,45289,45625,45951,46274,46589,46909,47222,47529,47830,48131,48428,48725,49592,49835,50142,50452,50791,51102,51737,52066]);
-RPF_REGISTER("g|2166", [
+], [32357,32459,32567,32669,32771,32873,33069,33182,33290,34829,34935,35122,35157,35271,35379,35487,35880,36208,36499,36782,37527,37828,38122,38434,38745,39043,39350,39665,39967,40266,40577,40876,41178,43239,43511,43797,44104,44410,44711,45006,45289,45625,45951,46274,46589,46909,47222,47529,47830,48131,48428,48725,49592,49835,50142,50452,50791,51102,51737,52066,52395]);
+RPF_REGISTER("g|2165", [
 {
 partId: 'flywheel-flexplate', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Flywheel / Flexplate — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

@@ -460,7 +460,7 @@ rows: [
 companion: 'This automatic has <b>no transmission dipstick</b> — level is set at the level/overflow plug. B&M and Lokar were checked by application: neither makes a dipstick kit for this gearbox, so there is no verified retrofit to sell you.'
 }
 ], [26113,27640]);
-RPF_REGISTER("g|2153", [
+RPF_REGISTER("g|2152", [
 {
 partId: 'maf-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Mass Air Flow (MAF) Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

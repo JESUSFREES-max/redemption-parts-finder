@@ -919,7 +919,7 @@ rows: [
 companion: '<b>Held honestly:</b> exhaust pipes ARE fitted; their numbers by section were not verified in this build - matched by section and VIN after inspection. Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-18 whole-car research for batches 1486-1490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26450,27532]);
-RPF_REGISTER("g|2074", [
+RPF_REGISTER("g|2073", [
 {
 partId: 'tpms-sensor', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'TPMS Sensor — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -942,7 +942,7 @@ rows: [
 companion: 'Direct TPMS was not fitted to GMT800 Silverado 1500 1999-2006 in this form (TPMS arrives on the GMT900 generation) - verified negative for a direct in-wheel sensor entry. Confirm by VIN/trim. Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33720,33839]);
-RPF_REGISTER("g|2151", [
+RPF_REGISTER("g|2150", [
 {
 partId: 'fuel-pressure-regulator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Pressure Regulator — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
