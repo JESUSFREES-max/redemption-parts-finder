@@ -515,7 +515,7 @@ rows: [
 companion: 'Spec entry — a 2025 US car is on the <b>R1234yf</b> side of the industry change (R134a and R1234yf systems use different components and service ports and are NOT interchangeable or convertible). <b>Held:</b> the charge amount — no Porsche 2025 source read this run prints one, so none is published. The underhood refrigerant label on YOUR car states both the refrigerant type and the charge and governs over any general guide: match it exactly, and never charge an R134a system with R1234yf or the reverse. Grey rows.'
 }
 ], [15467,15539]);
-RPF_REGISTER("g|2081", [
+RPF_REGISTER("g|2079", [
 {
 partId: 'turbo-oil-feed-o-ring', make: 'Toyota', model: 'Tacoma', y0: 1995, y1: 2004,
 title: 'Turbo Oil Feed O-Ring — 1995–2004 Toyota Tacoma (NOT EQUIPPED)',
@@ -655,5 +655,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no turbocharged version was offered on this US Impreza generation - there is no turbo oil feed o-ring. (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'Mitsubishi', model: 'Outlander', y0: 2022, y1: 2025,
+title: 'Turbo Oil Feed O-Ring \u2014 2022\u20132025 Mitsubishi Outlander (NOT EQUIPPED)',
+oemBrand: 'Mitsubishi (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Mitsubishi (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi (OEM reference)', part: 'Turbo Oil Feed O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued 2022-2025 US Outlander engine is naturally aspirated with no turbocharger - there is no turbo oil feed o-ring. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [33449,34188,34602,35848,36178,38395,38707,39014,39627,41143,42632,43487,44373,46556]);
+], [33449,34188,34602,35848,36178,38395,38707,39014,39627,41143,42632,43487,44373,46556,49803]);

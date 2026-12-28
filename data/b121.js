@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22524,22564,22604]);
-RPF_REGISTER("g|2024", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -967,9 +967,19 @@ rows: [
 { brand: 'GMC (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid or EV version was offered on this US Terrain generation - there is no ev system coolant. (2018-2024 GMC Terrain (2nd-generation crossover SUV) as catalogued for this range; US engines are the 1.5L Turbo I4 GAS (LYX 2018-2022, LSD 2023-2024), 2.0L Turbo I4 GAS (LTG, 2018-2020) and 1.6L Turbo Diesel I4 DIESEL (LH7, 2018-2019), timing-chain driven, 9-speed automatic, front-wheel drive or all-wheel drive, electric power steering, liftgate SUV body, front and rear disc brakes on US trims, air-to-air intercooler on turbo engines; no US hybrid or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Mitsubishi', model: 'Outlander', y0: 2022, y1: 2025,
+title: 'EV System Coolant \u2014 2022\u20132025 Mitsubishi Outlander (NOT EQUIPPED)',
+oemBrand: 'Mitsubishi (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Mitsubishi (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Outlander has no hybrid inverter cooling circuit - there is no ev system coolant. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31253,34235,34400,34703,38216,38529,38839,39446,39759,40057,40669,40967,41269,41870,42169,42746,43319,45083,45388,46049,46372,46686,47006,47315,47622,47921,48223,48812]);
-RPF_REGISTER("g|2124", [
+], [31116,31253,34235,34400,34703,38216,38529,38839,39446,39759,40057,40669,40967,41269,41870,42169,42746,43319,45083,45388,46049,46372,46686,47006,47315,47622,47921,48223,48812,49929]);
+RPF_REGISTER("g|2122", [
 {
 partId: 'power-steering-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Power Steering Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

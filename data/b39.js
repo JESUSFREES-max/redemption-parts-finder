@@ -1522,7 +1522,7 @@ rows: [
 companion: 'HELD honestly for 2022: no primary source read this run prints a 2022 RG3 G80 cartridge number, so none is headlined and none is carried as a headline — the same hold this catalog\'s live 2021, 2025 and 2026 G80 layers carry for this partId. <b>Do-not-carry warnings:</b> the live 2017-2020 DH numbers <b>26320-3CKB0</b> (3.8) and <b>26320-3LTA0</b> (3.3T) belong to the previous-generation car and are NOT carried to the RG3; GV70/GV80 cartridge numbers in this catalog are NOT borrowed across models. Order by VIN and match the cartridge removed. Grey rows are placeholders only.'
 }
 ], [24603,24623]);
-RPF_REGISTER("g|2107", [
+RPF_REGISTER("g|2105", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Turbo Outlet Pipe O-Ring — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1652,5 +1652,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no turbocharged version was offered on this US Impreza generation - there is no turbo outlet pipe o-ring. (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'Mitsubishi', model: 'Outlander', y0: 2022, y1: 2025,
+title: 'Turbo Outlet Pipe O-Ring \u2014 2022\u20132025 Mitsubishi Outlander (NOT EQUIPPED)',
+oemBrand: 'Mitsubishi (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED',
+rows: [
+{ brand: 'Mitsubishi (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued 2022-2025 US Outlander engine is naturally aspirated with no turbocharger - there is no turbo outlet pipe o-ring. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34192,34606,35852,36182,38399,38711,39018,39631,41147,42636,43491,44377,46560]);
+], [34192,34606,35852,36182,38399,38711,39018,39631,41147,42636,43491,44377,46560,49807]);

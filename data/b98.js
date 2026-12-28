@@ -737,7 +737,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Ram 1500 research, batches 2232-2236). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Quad Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 Ram 1500 (DT, new body style), 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 3.0L EcoDiesel V6 DIESEL (2019-2023) / 6.2L supercharged HEMI V8 GAS (TRX 2021-2024), RWD or 4WD, 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26144,33498,37214]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1962", [
 {
 partId: 'clutch-kit', make: 'Hyundai', model: 'Elantra', y0: 2013, y1: 2013,
 title: 'Clutch Kit — 2013 Hyundai Elantra Sedan 1.8L Nu MPI (HELD)',
@@ -989,7 +989,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Soul 2020-2025 research, batches 2445-2449). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L GAS vs 1.6L Turbo GAS), transmission (IVT vs 6MT vs 7-speed DCT), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, manual/clutch, sunroof and rear-brake types are REAL on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Kia Soul (SK3 generation, US hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) with IVT and the 1.6L Turbo I4 GAS (Gamma T-GDI, 2020-2022) with a 7-speed dual-clutch, timing-chain driven, front-wheel drive only, electric power steering, hatchback body with a liftgate, air-to-air intercooler on the turbo engine; no US diesel, hybrid or all-wheel-drive variant was offered (the Soul EV is a separate model)) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26205,26864,27018,27240,27449,28105,29313,29478,29945,31358,34224,34378,34685,35949,37592,37892,44480,45063,45360,46022,46660,48493,49075,49189,49487]);
-RPF_REGISTER("g|1982", [
+RPF_REGISTER("g|1980", [
 {
 partId: 'brake-fluid', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Brake Fluid - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',

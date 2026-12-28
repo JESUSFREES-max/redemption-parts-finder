@@ -910,7 +910,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (parts.lexus.com) — current number 15301-37010; the superseded number is 15301-37030. This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2042", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1272,9 +1272,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Soul turbo engine uses an air-to-air intercooler with no intercooler coolant circuit - there is no intercooler water pump. (2020-2025 Kia Soul (SK3 generation, US hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) with IVT and the 1.6L Turbo I4 GAS (Gamma T-GDI, 2020-2022) with a 7-speed dual-clutch, timing-chain driven, front-wheel drive only, electric power steering, hatchback body with a liftgate, air-to-air intercooler on the turbo engine; no US diesel, hybrid or all-wheel-drive variant was offered (the Soul EV is a separate model)) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Mitsubishi', model: 'Outlander', y0: 2022, y1: 2025,
+title: 'Intercooler Water Pump \u2014 2022\u20132025 Mitsubishi Outlander (NOT EQUIPPED)',
+oemBrand: 'Mitsubishi (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Mitsubishi (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Mitsubishi (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Outlander engine is naturally aspirated with no intercooler - there is no intercooler water pump. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153,43215,43495,44383,44993,45265,45601,45927,46250,46566,46885,47198,47506,47810,48112,48409,48706,48997,49290,49593]);
-RPF_REGISTER("g|2079", [
+], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153,43215,43495,44383,44993,45265,45601,45927,46250,46566,46885,47198,47506,47810,48112,48409,48706,48997,49290,49593,49813]);
+RPF_REGISTER("g|2077", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
 title: 'Timing Chain — 1995–2004 Toyota Tacoma (3.4L 5VZ-FE) (NOT EQUIPPED)',
@@ -1336,7 +1346,7 @@ rows: [
 companion: '<b>Verified negative:</b> the engine-specs entry states this engine stayed SOHC with a timing belt through 2025 (belt 14400-R9P-A01 catalogued) - there is no timing chain. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33402,36141,38669,38976,39589,41709]);
-RPF_REGISTER("g|2126", [
+RPF_REGISTER("g|2124", [
 {
 partId: 'ignition-coils', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Ignition Coils — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
