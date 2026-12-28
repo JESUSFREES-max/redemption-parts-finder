@@ -1212,8 +1212,19 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Civic engines are coil-on-plug with no distributor - there is no distributor cap & rotor. (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2441: Kia Forte 2019-2024 whole-car build - 2026-12-28
+{
+partId: 'distributor-cap-rotor', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+title: 'Distributor Cap & Rotor \u2014 2019\u20132024 Kia Forte (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Forte engines are coil-on-plug with no distributor - there is no distributor cap & rotor. (2019-2024 Kia Forte (BD generation, US sedan) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) and the 1.6L Turbo I4 GAS (Gamma T-GDI, Forte GT), timing-chain driven, IVT (CVT) or 6-speed manual on the 2.0L and a 7-speed dual-clutch or 6-speed manual on the GT, front-wheel drive only, electric power steering, sedan body only in the US (the Forte5 hatchback is Canada-only), air-to-air intercooler on the turbo engine; no US diesel, hybrid or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816,43271,43542,43837,44143,44450,44751,45038,45329,45665,45991,46315,46629,46949,47262,47569,47867,48171,48464,48758,49048]);
+], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816,43271,43542,43837,44143,44450,44751,45038,45329,45665,45991,46315,46629,46949,47262,47569,47867,48171,48464,48758,49048,49208]);
 RPF_REGISTER("g|2122", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
@@ -1284,5 +1295,15 @@ rows: [
 { brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Civic is front-wheel drive only with no separate rear drive unit - there is no transfer case fluid. (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Kia', model: 'Forte', y0: 2019, y1: 2024,
+title: 'Transfer Case Fluid \u2014 2019\u20132024 Kia Forte (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Transfer Case Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Forte is front-wheel drive only with no separate rear drive unit - there is no transfer case fluid. (2019-2024 Kia Forte (BD generation, US sedan) as catalogued for this range; US engines are the 2.0L I4 GAS (Nu MPI, Atkinson-cycle) and the 1.6L Turbo I4 GAS (Gamma T-GDI, Forte GT), timing-chain driven, IVT (CVT) or 6-speed manual on the 2.0L and a 7-speed dual-clutch or 6-speed manual on the GT, front-wheel drive only, electric power steering, sedan body only in the US (the Forte5 hatchback is Canada-only), air-to-air intercooler on the turbo engine; no US diesel, hybrid or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [35966,36288,39129,40957,41259,43581,49086]);
+], [35966,36288,39129,40957,41259,43581,49086,49400]);
