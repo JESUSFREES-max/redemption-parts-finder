@@ -1020,9 +1020,19 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Elantra 2021-2025 research, batches 2425-2429). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0 MPI vs hybrid vs 1.6T N Line vs 2.0T N), trim, transmission, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, clutch/manual and sunroof types are REAL on the catalogued cars, and trunk types are REAL, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Manual Transmission Fluid \u2014 2022\u20132025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Manual Transmission Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Manual Transmission Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-28 Civic 2022-2025 research, batches 2435-2439). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L GAS vs 1.5T GAS vs 2.0L hybrid GAS), body (sedan vs hatchback), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, manual/clutch and sunroof types are REAL on the catalogued cars, and trunk and liftgate types are each REAL on their body style, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26037,26890,27044,27266,27475,28191,29409,29548,29969,31377,34148,34401,34704,35979,37750,44504,45390,46050,46687,48519]);
-RPF_REGISTER("g|2031", [
+], [26037,26890,27044,27266,27475,28191,29409,29548,29969,31377,34148,34401,34704,35979,37750,44504,45390,46050,46687,48519,49096]);
+RPF_REGISTER("g|2030", [
 {
 partId: 'power-steering-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Power Steering Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1382,9 +1392,19 @@ rows: [
 { brand: 'GMC (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Terrain uses electric power steering - there is no hydraulic power steering pump. (2018-2024 GMC Terrain (2nd-generation crossover SUV) as catalogued for this range; US engines are the 1.5L Turbo I4 GAS (LYX 2018-2022, LSD 2023-2024), 2.0L Turbo I4 GAS (LTG, 2018-2020) and 1.6L Turbo Diesel I4 DIESEL (LH7, 2018-2019), timing-chain driven, 9-speed automatic, front-wheel drive or all-wheel drive, electric power steering, liftgate SUV body, front and rear disc brakes on US trims, air-to-air intercooler on turbo engines; no US hybrid or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Power Steering Pump \u2014 2022\u20132025 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Civic uses electric power steering - there is no hydraulic power steering pump. (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901,41203,41804,42102,42397,42684,42970,43259,43531,43822,44129,44435,44736,45026,45314,45650,45976,46299,46614,46934,47247,47554,47855,48156,48452,48747]);
-RPF_REGISTER("g|2106", [
+], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901,41203,41804,42102,42397,42684,42970,43259,43531,43822,44129,44435,44736,45026,45314,45650,45976,46299,46614,46934,47247,47554,47855,48156,48452,48747,49036]);
+RPF_REGISTER("g|2105", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rear Spoiler — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1416,7 +1436,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no factory rear spoiler on this vehicle - it is a pickup truck; a tailgate spoiler on a given truck is an aftermarket accessory, not a factory part for this slot. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34109,34512,34808]);
-RPF_REGISTER("g|2179", [
+RPF_REGISTER("g|2180", [
 // Batch 2209: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
 {
 partId: 'u-joint', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
@@ -1447,9 +1467,19 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no propeller shaft on this car - the catalogued CV-axle entry states the AWD rear is electric (front axles only), so there is no universal joint (u-joint). (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'u-joint', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Universal Joint (U-Joint) \u2014 2022\u20132025 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Universal Joint (U-Joint) - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Universal Joint (U-Joint) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the front-wheel-drive Civic has no propshaft - there is no universal joint (u-joint). (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36281,39121,43574]);
-RPF_REGISTER("g|2187", [
+], [36281,39121,43574,49079]);
+RPF_REGISTER("g|2188", [
 {
 partId: 'fuel-door', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Filler Door — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

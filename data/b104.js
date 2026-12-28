@@ -729,7 +729,7 @@ rows: [
 companion: 'HELD honestly for 2026 — and held in the live layer too: this catalog\'s live ZE1 cabin-air-filter entry verifies the item itself (Replace in-cabin microfilter is a standing item in the ZE1 Service and Maintenance Guide schedules, and Nissan USA maintains a dedicated in-cabin microfilter page for the car) but holds its Nissan part number, because no Nissan parts-catalog source retrieved for this catalog publishes it for the ZE1. The 2026 car has an all-new cabin, so there is no earlier Leaf number to carry even if one existed. This is the ONLY air filter this car has — there is no engine-air-filter on a Leaf in any year of this catalog, because there is no engine intake. <b>Traps:</b> the ZE0 and ZE1 filters are different generations\' parts and are NOT verified for the 2026 car by any source naming it; and in-cabin microfilter is Nissan\'s lineup-wide name, so a same-named listing for another Nissan proves nothing about 2026 Leaf fitment. Match the element removed or confirm by VIN at a Nissan parts counter. Grey rows are placeholders only.'
 }
 ], [23342,23632,23653]);
-RPF_REGISTER("g|1995", [
+RPF_REGISTER("g|1994", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
 title: 'Distributor Cap & Rotor - 1998 Toyota Corolla 1.8L (HELD)',
@@ -791,7 +791,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Tucson NX4 2022-2025 research, batches 2334-2338). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L gas vs 1.6T Hybrid/PHEV - oil filters, air filters, coolant circuits and ATF specs differ and never cross), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL and hybrid-scoped on this car, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Hyundai Tucson NX4 (2.5L Smartstream GDI gasoline naturally aspirated / 1.6L Turbo Hybrid and Plug-in Hybrid G1.6 T-GDI as catalogued - no diesel catalogued for this generation, automatic only: gas 8-speed ATF SP-IV / hybrid 6-speed ATF SP4M-1, never interchangeable, front-wheel drive or AWD, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes with electric parking brake, DOT-4 LV brake fluid (the prior TL generation DOT 3-or-4 allowance does NOT carry over), front lighting all LED, R-1234yf refrigerant) as catalogued for this range - never import TL 2016-2021 specs) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [28164,34216,42115,42409,42696,42982]);
-RPF_REGISTER("g|2033", [
+RPF_REGISTER("g|2032", [
 {
 partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Distributor Cap & Rotor - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1202,9 +1202,19 @@ rows: [
 { brand: 'GMC (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Terrain gasoline engines are coil-on-plug with no distributor - there is no distributor cap & rotor. (2018-2024 GMC Terrain (2nd-generation crossover SUV) as catalogued for this range; US engines are the 1.5L Turbo I4 GAS (LYX 2018-2022, LSD 2023-2024), 2.0L Turbo I4 GAS (LTG, 2018-2020) and 1.6L Turbo Diesel I4 DIESEL (LH7, 2018-2019), timing-chain driven, 9-speed automatic, front-wheel drive or all-wheel drive, electric power steering, liftgate SUV body, front and rear disc brakes on US trims, air-to-air intercooler on turbo engines; no US hybrid or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Distributor Cap & Rotor \u2014 2022\u20132025 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Civic engines are coil-on-plug with no distributor - there is no distributor cap & rotor. (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816,43271,43542,43837,44143,44450,44751,45038,45329,45665,45991,46315,46629,46949,47262,47569,47867,48171,48464,48758]);
-RPF_REGISTER("g|2121", [
+], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816,43271,43542,43837,44143,44450,44751,45038,45329,45665,45991,46315,46629,46949,47262,47569,47867,48171,48464,48758,49048]);
+RPF_REGISTER("g|2122", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
 title: 'Transfer Case Fluid — 2020–2024 Toyota Corolla (NOT EQUIPPED)',
@@ -1264,5 +1274,15 @@ rows: [
 { brand: 'Toyota (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> there is no transfer case - AWD drive to the rear is an electric motor unit with its own rear-transaxle-fluid type. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Transfer Case Fluid \u2014 2022\u20132025 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Transfer Case Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Transfer Case Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Civic is front-wheel drive only with no separate rear drive unit - there is no transfer case fluid. (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [35966,36288,39129,40957,41259,43581]);
+], [35966,36288,39129,40957,41259,43581,49086]);

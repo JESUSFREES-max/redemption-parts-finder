@@ -786,8 +786,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Clutch Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Elantra 2021-2025 research, batches 2425-2429). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0 MPI vs hybrid vs 1.6T N Line vs 2.0T N), trim, transmission, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, clutch/manual and sunroof types are REAL on the catalogued cars, and trunk types are REAL, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-fluid', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Clutch Fluid \u2014 2022\u20132025 Honda Civic',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Clutch Fluid - number HELD',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Clutch Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Clutch Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-28 Civic 2022-2025 research, batches 2435-2439). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L GAS vs 1.5T GAS vs 2.0L hybrid GAS), body (sedan vs hatchback), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, manual/clutch and sunroof types are REAL on the catalogued cars, and trunk and liftgate types are each REAL on their body style, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26038,26893,27047,27269,27478,28193,29550,29971,34149,34403,34706,35981,37616,37916,44506,45393,46052,46689,48521]);
+], [26038,26893,27047,27269,27478,28193,29550,29971,34149,34403,34706,35981,37616,37916,44506,45393,46052,46689,48521,49098]);
 RPF_REGISTER("g|1977", [
 {
 partId: 'ac-o-ring', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
@@ -830,7 +840,7 @@ rows: [
 companion: 'HNBR R-134a O-ring kit is universal-fit service material; no Tacoma-specific EPC kit number captured - held. Always replace O-rings when a joint is opened, lubricate with PAG oil. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26511,31032,31304,33721]);
-RPF_REGISTER("g|2023", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1240,5 +1250,16 @@ rows: [
 { brand: 'GMC (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Terrain engines are timing-chain driven - there is no timing belt. (2018-2024 GMC Terrain (2nd-generation crossover SUV) as catalogued for this range; US engines are the 1.5L Turbo I4 GAS (LYX 2018-2022, LSD 2023-2024), 2.0L Turbo I4 GAS (LTG, 2018-2020) and 1.6L Turbo Diesel I4 DIESEL (LH7, 2018-2019), timing-chain driven, 9-speed automatic, front-wheel drive or all-wheel drive, electric power steering, liftgate SUV body, front and rear disc brakes on US trims, air-to-air intercooler on turbo engines; no US hybrid or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2435: Honda Civic 2022-2025 whole-car build - 2026-12-28
+{
+partId: 'timing-belt-kit', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Timing Belt Kit \u2014 2022\u20132025 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Civic engines are timing-chain driven - there is no timing belt. (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641,44948,45216,45552,45878,46201,46517,46836,47149,47457,47764,48064,48363,48660]);
+], [31088,31210,31407,33397,33398,33844,33961,33982,35810,36140,36438,36728,37458,37760,38044,38356,38975,39277,39895,40193,40502,40805,41104,43172,43451,44029,44334,44641,44948,45216,45552,45878,46201,46517,46836,47149,47457,47764,48064,48363,48660,48951]);

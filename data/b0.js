@@ -910,7 +910,7 @@ rows: [
 companion: 'Factory engine oil dipstick for this car (parts.lexus.com) — current number 15301-37010; the superseded number is 15301-37030. This car shipped with a dipstick — no retrofit needed. Tracked buy rows are owed for this entry.'
 }
 ], [25287,29104]);
-RPF_REGISTER("g|2047", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'intercooler-water-pump', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Intercooler Water Pump - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1242,9 +1242,19 @@ rows: [
 { brand: 'GMC (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Terrain turbo engines use an air-to-air intercooler with no intercooler coolant circuit - there is no intercooler water pump. (2018-2024 GMC Terrain (2nd-generation crossover SUV) as catalogued for this range; US engines are the 1.5L Turbo I4 GAS (LYX 2018-2022, LSD 2023-2024), 2.0L Turbo I4 GAS (LTG, 2018-2020) and 1.6L Turbo Diesel I4 DIESEL (LH7, 2018-2019), timing-chain driven, 9-speed automatic, front-wheel drive or all-wheel drive, electric power steering, liftgate SUV body, front and rear disc brakes on US trims, air-to-air intercooler on turbo engines; no US hybrid or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Honda', model: 'Civic', y0: 2022, y1: 2025,
+title: 'Intercooler Water Pump \u2014 2022\u20132025 Honda Civic (NOT EQUIPPED)',
+oemBrand: 'Honda (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Honda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Honda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Civic turbo engine uses an air-to-air intercooler with no intercooler coolant circuit - there is no intercooler water pump. (2022-2025 Honda Civic (11th-generation FE sedan / FL hatchback) as catalogued for this range; US engines are the 2.0L I4 GAS (K20C2, naturally aspirated), 1.5L Turbo I4 GAS (L15, direct injection) and 2.0L I4 hybrid GAS (2025), timing-chain driven, CVT automatic (6-speed manual offered on the hatchback through 2024), front-wheel drive only, electric power steering, sedan and hatchback bodies, front and rear disc brakes on US trims, air-to-air intercooler on the turbo engine; Si and Type R are separate model entries and no US diesel or full-EV variant was offered) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153,43215,43495,44383,44993,45265,45601,45927,46250,46566,46885,47198,47506,47810,48112,48409,48706]);
-RPF_REGISTER("g|2082", [
+], [31310,31454,33843,34014,34301,34610,35263,35858,38405,38716,39326,39636,39943,40241,40550,40854,41153,43215,43495,44383,44993,45265,45601,45927,46250,46566,46885,47198,47506,47810,48112,48409,48706,48997]);
+RPF_REGISTER("g|2081", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
 title: 'Timing Chain — 1995–2004 Toyota Tacoma (3.4L 5VZ-FE) (NOT EQUIPPED)',
@@ -1306,7 +1316,7 @@ rows: [
 companion: '<b>Verified negative:</b> the engine-specs entry states this engine stayed SOHC with a timing belt through 2025 (belt 14400-R9P-A01 catalogued) - there is no timing chain. (2018-2025 Honda Odyssey minivan (3.5L SOHC i-VTEC V6 GAS, gasoline direct injection, timing-belt driven, coil-on-plug ignition, Honda 10-speed automatic 2020-2025 + 2018-2019 Touring/Elite / ZF 9-speed automatic 2018-2019 LX/EX/EX-L only, electric power steering, 4-wheel disc with electric parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [33402,36141,38669,38976,39589,41709]);
-RPF_REGISTER("g|2127", [
+RPF_REGISTER("g|2128", [
 {
 partId: 'ignition-coils', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Ignition Coils — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
