@@ -689,7 +689,7 @@ rows: [
 companion: '<b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1 bulb chart and DIY pages, OM0C085U, read first-hand): the one owner-serviceable exterior bulb is <b>front turn signal / parking 7444NA, 28/8 W, wedge base amber (bulb type only)</b>. Everything else — headlights, DRL, LED-type front turn, fog, side marker and turn, tail, stop, back-up, rear turn, high-mount stop / cargo, bed and trailering lamps — is on the book\'s <b>dealer-replacement LED list</b>. <b>Trap:</b> bulb-type vs LED-type front turn is a real split — confirm which your truck has before buying a 7444NA. Grey rows.'
 }
 ], [17347,17605]);
-RPF_REGISTER("g|2186", [
+RPF_REGISTER("g|2185", [
 {
 partId: "quarter-window-glass-left", make: "Hyundai", model: "Elantra", y0: 2011, y1: 2016,
 title: "Quarter Window Glass — Left — 2011–2016 Hyundai Elantra (HELD)",
@@ -766,5 +766,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Jetta 2019-2024 research, batches 2481-2485). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.4L TSI / 1.5L TSI / GLI 2.0L TSI), transmission (automatic vs manual), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing (belt on the EA211 engines, chain on the GLI EA888), turbo, clutch/manual and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass-left', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+title: 'Quarter Window Glass \u2014 Left \u2014 2017\u20132022 Kia Sportage',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Quarter Window Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-28 Sportage 2017-2022 research, batches 2486-2490). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.4L GDI / 2.0L Turbo GDI), drivetrain (FWD vs AWD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50676,50682,50694,50711,50955,51272,51592,51921]);
+], [50676,50682,50694,50711,50955,51272,51592,51921,52248]);

@@ -952,7 +952,7 @@ rows: [
 companion: 'HELD honestly for 2025: no primary source read this run prints a 2025 plug number, so none is headlined — the job quantity is the only headline (<b>set of 6</b>; the gasoline engine headlined in this layer is a V6, and a single plug is never the job). This entry is scoped to the 2.9L V6 only, mirroring Batch 1173 and the live layer\'s engine-split plug entries; the live 2026 (972) layer holds the number too, so there is no 972 number to carry. The earlier-year pairing is named here only as do-not-carry context: <b>9A790560150, paired in the live layer with NGK 93560 / SILKGR9A7ES, Porsche schedule 30,000 miles / 4 years, 14 mm bi-hex thin-wall socket required</b>, verified in this catalog for the 971 V6 cars at 2017-2023. It is not asserted for 2025. <b>Fences:</b> the live layer\'s 4.0L V8 plug (NGK 96220, set of 8) belongs to the 971 V8 variants and is not carried here either — the 2025 GTS is a real 2025 car (see engine-specs), but no 2025 V8 plug source was read this run, so no V8 plug entry is built in this batch; and gap figures were not printed in the live layer (single-source), so none is printed here either. Buy the genuine plug when the number is confirmed — counterfeit iridium plugs are judged on seller and listing evidence at hunt time, never on price alone. Order by VIN and match the number on a plug removed from the car. Grey rows are placeholders only.'
 }
 ], [24395,24426]);
-RPF_REGISTER("g|2013", [
+RPF_REGISTER("g|2012", [
 {
 partId: 'inverter-water-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Water Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1302,5 +1302,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Jetta has no hybrid inverter cooling circuit - there is no inverter water pump. (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+title: 'Inverter Water Pump \u2014 2017\u20132022 Kia Sportage (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Sportage has no hybrid inverter cooling circuit - there is no inverter water pump. (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31113,31312,31456,33833,34294,34604,38085,38397,38708,39318,39628,39935,40542,40846,41145,41747,42045,44985,45257,45919,46242,46558,46877,47190,47498,47802,48104,48698,49805,50114,50418,50763,51072,51389,51709]);
+], [31113,31312,31456,33833,34294,34604,38085,38397,38708,39318,39628,39935,40542,40846,41145,41747,42045,44985,45257,45919,46242,46558,46877,47190,47498,47802,48104,48698,49805,50114,50418,50763,51072,51389,51709,52038]);

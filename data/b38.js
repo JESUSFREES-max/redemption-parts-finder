@@ -1031,7 +1031,7 @@ rows: [
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
 ], [25290,29107]);
-RPF_REGISTER("g|2040", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'ICCU (Integrated Charging Control Unit) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1531,9 +1531,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Jetta has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2019-2024 Volkswagen Jetta (Mk7 US sedan) as catalogued for this range; the US engines are the 1.4L TSI turbo I4 GAS (2019-2021), the 1.5L TSI turbo I4 GAS (2022-2024) and the GLI 2.0L TSI turbo I4 GAS, with an 8-speed automatic or a manual transmission, front-wheel drive only, electric power steering, a trunk sedan body and four-wheel disc brakes; no US hybrid or EV variant was offered for 2019-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'iccu', make: 'Kia', model: 'Sportage', y0: 2017, y1: 2022,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2017\u20132022 Kia Sportage (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Sportage has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2017-2022 Kia Sportage (QL US fourth-generation compact SUV) as catalogued for this range; the US engines are the 2.4L GDI I4 GAS and the 2.0L Turbo GDI I4 GAS, with a 6-speed automatic transmission only, front-wheel drive or all-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no US hybrid, PHEV or EV variant was offered for 2017-2022) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565,50904,51221,51540,51866]);
-RPF_REGISTER("g|2046", [
+], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565,50904,51221,51540,51866,52193]);
+RPF_REGISTER("g|2045", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',
