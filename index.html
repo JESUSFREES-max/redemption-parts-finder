@@ -2023,7 +2023,7 @@ return '<span class="ebay-price" data-q="' + encodeURIComponent(q) + '" hidden><
 // builder produces, and the weekly liveness sweep audits for drift.
 var TEAL_HEX = '#0f766e';
 function tealCleanBrand(b) {
-return String(b || '').replace(/\s*\(OEM\)\s*/g, ' ').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+return String(b || '').replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
 }
 function tealCleanPart(p) {
 return String(p || '').replace(/\([^)]*\)/g, ' ').replace(/[\u2014\u2013]/g, ' ').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
@@ -2164,6 +2164,7 @@ h += '<p class="affiliate-disclosure"><strong>Affiliate disclosure:</strong> The
 h += '<div class="compare-wrap"><table class="compare"><thead><tr><th>Brand</th><th>Part #</th><th>Order</th></tr></thead><tbody>';
 for (var i = 0; i < rows.length; i++) {
 var r = rows[i];
+var dispPart = (r.part && /HELD/i.test(String(r.part))) ? 'Number not verified yet' : r.part;
 var teal = tealUrlFor(r, partName, vehStr, oePart);
 if (teal) {
 // SEARCH-BUTTON RULE (De, 2026-12-21; recolored 2026-12-23): no
@@ -2175,7 +2176,7 @@ if (teal) {
 // number + the part’s name. Never dressed as a listing.
 h += '<tr class="search-row"><td>' + esc(r.brand) +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
-'</td><td>' + esc(r.part) +
+'</td><td>' + esc(dispPart) +
 '</td><td class="where"><a class="order-btn search" href="' + teal + '" target="_blank" rel="noopener sponsored">' +
 'Search ' + esc(r.where) + ' for this part →</a>' +
 (r.where === 'eBay' ? ebayPriceSpan({ where: 'eBay', url: teal }) : '') + '</td></tr>';
@@ -2186,7 +2187,7 @@ h += '<tr class="search-row"><td>' + esc(r.brand) +
 // untracked link.
 h += '<tr class="nolisting"><td>' + esc(r.brand) +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
-'</td><td>' + esc(r.part) +
+'</td><td>' + esc(dispPart) +
 '</td><td class="where"><span>' + esc(r.where) + ' — No Listing Yet</span></td></tr>';
 } else {
 var gold = isGoldPick(r);
@@ -2203,7 +2204,7 @@ var trCls = (gold ? 'gold-pick' : '') + (pick ? (gold ? ' ' : '') + 'pick-row' :
 h += '<tr' + (trCls ? ' class="' + trCls + '"' : '') + '><td>' + esc(r.brand) +
 (gold ? '<br><span class="gold-badge">★ De\'s Personal Pick — I buy this one myself</span>' : '') +
 (r.dePick ? '<br><span class="pick-badge">\u2605 De\'s Pick</span>' : '') +
-'</td><td>' + esc(r.part) +
+'</td><td>' + esc(dispPart) +
 '</td><td class="where"><a class="' + cls + '" href="' + r.url + '" target="_blank" rel="noopener sponsored"' + rmsSaveAttrs(r, partName, oePart) + '>' +
 'Order on ' + esc(r.where) + ' →</a>' + ebayPriceSpan(r) + '</td></tr>';
 }
@@ -2358,6 +2359,9 @@ var CATALOG_BY_MAKE = {
 'Porsche': 'the Porsche PET factory parts catalog'
 };
 function verifyLineHtml(e) {
+if (e.oemPart && /HELD/i.test(String(e.oemPart))) {
+return '<p class="verify-line">\u{1F50E} This part\'s number has <b>not</b> been verified yet \u2014 that is why no number is printed for it. Every number on this page is checked against the manufacturer\'s catalog before it is published, and we never guess one.</p>';
+}
 var src = CATALOG_BY_MAKE[e.make];
 if (src) return '<p class="verify-line">\u{1F50E} Part number verified against <b>' + esc(src) + '</b>.</p>';
 return '<p class="verify-line">\u{1F50E} Part number verified against manufacturer catalog data.</p>';
