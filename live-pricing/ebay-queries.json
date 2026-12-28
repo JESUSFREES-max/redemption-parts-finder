@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T21:03:40.633214+00:00",
+ "generatedAt": "2026-12-28T07:28:01.871817+00:00",
  "source": "index.html + data/*.js ebay.com/sch/i.html _nkw values (510 files scanned)",
  "uniqueQueries": 238,
- "totalEbaySearchRowOccurrences": 646,
+ "totalEbaySearchRowOccurrences": 642,
  "queries": [
   {
    "query": "FRAM CF12157 Cabin Air Filter",
@@ -131,14 +131,6 @@
   {
    "query": "Motorcraft FP-71 Cabin Air Filter",
    "rows": 6
-  },
-  {
-   "query": "NGK 91578 Spark Plugs",
-   "rows": 4
-  },
-  {
-   "query": "Honda / Acura 12290-5A2-A01 Spark Plugs",
-   "rows": 4
   },
   {
    "query": "DENSO VFXUHC22FG Spark Plugs",
@@ -307,6 +299,14 @@
   {
    "query": "Motorcraft SP-580 Spark Plugs",
    "rows": 3
+  },
+  {
+   "query": "NGK 91578 Spark Plugs",
+   "rows": 2
+  },
+  {
+   "query": "Honda / Acura 12290-5A2-A01 Spark Plugs",
+   "rows": 2
   },
   {
    "query": "Acura 15400-PLM-A02 Oil Filter",
