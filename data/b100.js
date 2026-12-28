@@ -1093,5 +1093,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Elantra automatic/IVT/DCT is a sealed unit with no service dipstick - there is no transmission dipstick. (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
+title: 'Transmission Dipstick \u2014 2018\u20132024 GMC Terrain (NOT EQUIPPED)',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Terrain 9-speed automatic is a sealed unit with no service dipstick - there is no transmission dipstick. (2018-2024 GMC Terrain (2nd-generation crossover SUV) as catalogued for this range; US engines are the 1.5L Turbo I4 GAS (LYX 2018-2022, LSD 2023-2024), 2.0L Turbo I4 GAS (LTG, 2018-2020) and 1.6L Turbo Diesel I4 DIESEL (LH7, 2018-2019), timing-chain driven, 9-speed automatic, front-wheel drive or all-wheel drive, electric power steering, liftgate SUV body, front and rear disc brakes on US trims, air-to-air intercooler on turbo engines; no US hybrid or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066,45364,45700,46026,46350,46664,46984,47296,47603,47900,48205,48497]);
+], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066,45364,45700,46026,46350,46664,46984,47296,47603,47900,48205,48497,48792]);

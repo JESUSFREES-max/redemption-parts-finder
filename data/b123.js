@@ -1222,5 +1222,15 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US K5 generation - there is no inverter water pump. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
+title: 'Inverter Water Pump \u2014 2018\u20132024 GMC Terrain (NOT EQUIPPED)',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid or EV version was offered on this US Terrain generation - there is no inverter water pump. (2018-2024 GMC Terrain (2nd-generation crossover SUV) as catalogued for this range; US engines are the 1.5L Turbo I4 GAS (LYX 2018-2022, LSD 2023-2024), 2.0L Turbo I4 GAS (LTG, 2018-2020) and 1.6L Turbo Diesel I4 DIESEL (LH7, 2018-2019), timing-chain driven, 9-speed automatic, front-wheel drive or all-wheel drive, electric power steering, liftgate SUV body, front and rear disc brakes on US trims, air-to-air intercooler on turbo engines; no US hybrid or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31113,31312,31456,33841,34302,34612,38095,38407,38718,39328,39638,39945,40552,40856,41155,41757,42055,44995,45267,45929,46252,46568,46887,47200,47508,47812,48114]);
+], [31113,31312,31456,33841,34302,34612,38095,38407,38718,39328,39638,39945,40552,40856,41155,41757,42055,44995,45267,45929,46252,46568,46887,47200,47508,47812,48114,48708]);

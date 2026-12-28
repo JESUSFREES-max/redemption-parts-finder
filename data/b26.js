@@ -1571,8 +1571,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Edge is a liftgate SUV - there is no trunk lid. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'GMC', model: 'Terrain', y0: 2018, y1: 2024,
+title: 'Trunk Lid \u2014 2018\u20132024 GMC Terrain (NOT EQUIPPED)',
+oemBrand: 'GMC (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'GMC (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GMC (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Terrain is a liftgate SUV - there is no trunk lid. (2018-2024 GMC Terrain (2nd-generation crossover SUV) as catalogued for this range; US engines are the 1.5L Turbo I4 GAS (LYX 2018-2022, LSD 2023-2024), 2.0L Turbo I4 GAS (LTG, 2018-2020) and 1.6L Turbo Diesel I4 DIESEL (LH7, 2018-2019), timing-chain driven, 9-speed automatic, front-wheel drive or all-wheel drive, electric power steering, liftgate SUV body, front and rear disc brakes on US trims, air-to-air intercooler on turbo engines; no US hybrid or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135,37681,38291,38603,38910,39523,39830,40128,40432,41039,41340,41644,41942,42530,42813,43102,43386,43649,43964,44269,44576,45146,46447,47079,47387,47694]);
+], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135,37681,38291,38603,38910,39523,39830,40128,40432,41039,41340,41644,41942,42530,42813,43102,43386,43649,43964,44269,44576,45146,46447,47079,47387,47694,48883]);
 RPF_REGISTER("g|2089", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
