@@ -1018,8 +1018,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US Traverse generation - there is no inverter coolant hoses. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+title: 'Inverter Coolant Hoses \u2014 2015\u20132024 Ford Edge (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Edge generation - there is no inverter coolant hoses. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274,45936,46259,46575,46894,47207]);
+], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274,45936,46259,46575,46894,47207,47515]);
 RPF_REGISTER("g|2039", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1320,8 +1330,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Traverse was automatic only in the US market - there is no clutch kit. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+title: 'Clutch Kit \u2014 2015\u20132024 Ford Edge (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Edge was automatic only in the US market - there is no clutch kit. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781,45696,46346,46980,47292]);
+], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781,45696,46346,46980,47292,47599]);
 RPF_REGISTER("g|2152", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

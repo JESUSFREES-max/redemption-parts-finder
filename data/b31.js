@@ -1311,8 +1311,19 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Traverse engines are gasoline - there is no diesel and no glow plugs. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2410: Ford Edge 2015-2024 whole-car build - 2026-12-27
+{
+partId: 'glow-plugs', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+title: 'Glow Plugs \u2014 2015\u20132024 Ford Edge (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Edge engines are gasoline - there is no diesel and no glow plugs. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593,42881,43449,43717,44027,44332,44639,44946,45214,45550,45876,46199,46515,46834,47147]);
+], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593,42881,43449,43717,44027,44332,44639,44946,45214,45550,45876,46199,46515,46834,47147,47455]);
 RPF_REGISTER("g|2082", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,

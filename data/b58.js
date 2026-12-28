@@ -1073,8 +1073,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Traverse was automatic only in the US market - there is no clutch fluid. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+title: 'Clutch Fluid \u2014 2015\u20132024 Ford Edge (NOT EQUIPPED)',
+oemBrand: 'Ford (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Edge was automatic only in the US market - there is no clutch fluid. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574,41873,42172,42464,42749,43037,43322,43593,43893,44199,44809,45729,46374,47009,47318]);
+], [31145,36300,36586,36861,38219,38532,38842,39144,39449,39762,40060,40362,40672,40970,41272,41574,41873,42172,42464,42749,43037,43322,43593,43893,44199,44809,45729,46374,47009,47318,47625]);
 RPF_REGISTER("g|2075", [
 {
 partId: 'grille-shutter', make: 'Subaru', model: 'Forester', y0: 2014, y1: 2018,

@@ -567,8 +567,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Traverse 2018-2023 research, batches 2405-2409). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (3.6L V6 vs early 2.0L turbo), transmission (9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2018-2019 RS) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Ford', model: 'Edge', y0: 2015, y1: 2024,
+title: 'radiator-hose-seal \u2014 2015\u20132024 Ford Edge',
+oemBrand: 'Ford (OEM reference)', oemPart: 'radiator-hose-seal - number HELD',
+rows: [
+{ brand: 'Ford (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Ford (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Edge 2015-2024 research, batches 2410-2414). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0L EcoBoost vs 2.7L EcoBoost vs 3.5L V6), transmission (6-speed vs 8-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (EcoBoost engines) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26148,26413,29886,30916,31264,32050,33509,37270,44944,45212,45538,45874,46197,46513,46832,47145,47453]);
+], [26148,26413,29886,30916,31264,32050,33509,37270,44944,45212,45538,45874,46197,46513,46832,47145,47453,47760]);
 RPF_REGISTER("g|1968", [
 {
 partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
