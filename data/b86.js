@@ -880,7 +880,7 @@ rows: [
 companion: 'HNBR R-134a O-ring kit is universal-fit service material; no Tacoma-specific EPC kit number captured - held. Always replace O-rings when a joint is opened, lubricate with PAG oil. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-24 whole-car research for the 1995-2004 Tacoma, batches 2061-2069). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26511,31032,31304,33713]);
-RPF_REGISTER("g|2015", [
+RPF_REGISTER("g|2014", [
 {
 partId: 'timing-belt-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Timing Belt Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1351,5 +1351,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Venue engine is timing-chain driven - there is no timing belt. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Timing Belt Kit \u2014 2018\u20132024 Volkswagen Tiguan (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued EA888 engine is timing-chain driven - there is no timing belt kit. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33389,33390,33836,33953,33974,35800,36130,36428,36718,37448,37750,38034,38346,38965,39267,39885,40183,40492,40795,41094,43162,43441,44019,44324,44631,44938,45206,45542,45868,46191,46507,46826,47139,47447,47754,48054,48353,48650,48941,49381,49695,49754,50064,50367]);
+], [31088,31210,31407,33389,33390,33836,33953,33974,35800,36130,36428,36718,37448,37750,38034,38346,38965,39267,39885,40183,40492,40795,41094,43162,43441,44019,44324,44631,44938,45206,45542,45868,46191,46507,46826,47139,47447,47754,48054,48353,48650,48941,49381,49695,49754,50064,50367,51021]);

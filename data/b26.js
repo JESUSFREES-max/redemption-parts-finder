@@ -1139,7 +1139,7 @@ rows: [
 companion: '<b>Held honestly:</b> outer tie rod ends ARE fitted; their numbers were not verified in this build - an end is condemned on proven play or boot evidence by side, renewed with an alignment, and the inner joint is proven at the same time. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1752-1756). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26614,29150,29677,29902,30103]);
-RPF_REGISTER("g|2059", [
+RPF_REGISTER("g|2058", [
 {
 partId: 'trunk-lid', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Trunk Lid - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1631,9 +1631,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Taos is a hatchback SUV with a liftgate - there is no trunk lid. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Trunk Lid \u2014 2018\u20132024 Volkswagen Tiguan (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Tiguan is a hatchback SUV with a liftgate - there is no trunk lid. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602,50943]);
-RPF_REGISTER("g|2081", [
+], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602,50943,51260]);
+RPF_REGISTER("g|2080", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Coolant — 1999–2006 Chevrolet Silverado 1500 (VERIFIED SPEC)',

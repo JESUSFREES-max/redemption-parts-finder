@@ -866,7 +866,7 @@ rows: [
 companion: 'Held honestly: <b>no Toyota primary source read this run pins a rear rotor diameter, thickness or number to the 2025 Hybrid</b>, so none is printed. The live 2025 Gas layer holds its rear rotor the same way and flags the rear <b>electric parking brake</b> — its service mode stays held for Toyota service data before rear brake work, and front and rear rotors are never assumed shared. PRIOR-LAYER CONTEXT (labelled, NOT carried): the live 2020-2024 combined-engine row records rear rotor 42431-0E070; its carry to 2025 is <b>NEEDS CONFIRMATION by VIN</b>. Rotors are priced and replaced as a <b>pair</b> per axle. Grey rows are placeholders only.'
 }
 ], [25215,25241,25254]);
-RPF_REGISTER("g|2020", [
+RPF_REGISTER("g|2019", [
 {
 partId: 'hybrid-battery-pack', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Pack - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1227,9 +1227,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Taos is not a hybrid for this generation - there is no hybrid battery pack. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Hybrid Battery Pack \u2014 2018\u20132024 Volkswagen Tiguan (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Tiguan is not a hybrid for this generation in the US - there is no hybrid battery pack. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31117,31395,33698,34236,34423,34723,38243,38555,38863,39475,39783,40081,40693,40992,41293,41895,42194,42767,43340,45103,45421,46080,46399,46715,47031,47340,47647,47946,48246,48835,49271,49573,49956,50259,50567,50906]);
-RPF_REGISTER("g|2035", [
+], [31117,31395,33698,34236,34423,34723,38243,38555,38863,39475,39783,40081,40693,40992,41293,41895,42194,42767,43340,45103,45421,46080,46399,46715,47031,47340,47647,47946,48246,48835,49271,49573,49956,50259,50567,50906,51223]);
+RPF_REGISTER("g|2034", [
 {
 partId: 'turbocharger', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbocharger - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1411,7 +1421,7 @@ rows: [
 companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no turbocharger. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31227,33415,33832,34003,35817,36147,38363,38675,38982,39595,41111,42601,43457,44341,45885,46524,49771,50384]);
-RPF_REGISTER("g|2057", [
+RPF_REGISTER("g|2056", [
 {
 partId: 'parking-brake-cable', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Parking Brake Cable - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1433,7 +1443,7 @@ rows: [
 companion: '<b>Verified negative:</b> the B8 parking brake is electromechanical - electric motors on the rear calipers, switched from the console - so there is no parking brake cable to replace; a parking-brake fault is the caliper motors, their wiring and the switch proven first. When assembling any electrical connection, add dielectric grease to prevent corrosion. (2009-2016 Audi A4, B8/B8.5, 2.0L TFSI gasoline, quattro AWD or FWD, sedan or Avant wagon - the vehicle fitted is the referee) Verified negative: this vehicle does not take this part in this form, as fitted. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32361,32563]);
-RPF_REGISTER("g|2064", [
+RPF_REGISTER("g|2063", [
 {
 partId: 'liftgate', make: 'Honda', model: 'Accord', y0: 2013, y1: 2017,
 title: 'Liftgate / Hatch - 2013-2017 Honda Accord (2.4L) (NOT EQUIPPED)',

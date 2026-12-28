@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22524,22564,22604]);
-RPF_REGISTER("g|2019", [
+RPF_REGISTER("g|2018", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1007,9 +1007,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Taos has no hybrid inverter cooling circuit - there is no ev system coolant. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ev-system-coolant', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'EV System Coolant \u2014 2018\u20132024 Volkswagen Tiguan (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Tiguan has no hybrid inverter cooling circuit - there is no ev system coolant. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31116,31253,34227,34392,34695,38206,38519,38829,39436,39749,40047,40659,40957,41259,41860,42159,42736,43309,45073,45378,46039,46362,46676,46996,47305,47612,47911,48213,48802,49919,50224,50537,50871]);
-RPF_REGISTER("g|2119", [
+], [31116,31253,34227,34392,34695,38206,38519,38829,39436,39749,40047,40659,40957,41259,41860,42159,42736,43309,45073,45378,46039,46362,46676,46996,47305,47612,47911,48213,48802,49919,50224,50537,50871,51187]);
+RPF_REGISTER("g|2118", [
 {
 partId: 'power-steering-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Power Steering Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1069,5 +1079,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Taos uses electric power steering with no hydraulic circuit - there is no power steering fluid. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-fluid', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Power Steering Fluid \u2014 2018\u20132024 Volkswagen Tiguan (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Power Steering Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Power Steering Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Tiguan uses electric power steering with no hydraulic circuit - there is no power steering fluid. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36119,40962,44498,46366,46681,50876]);
+], [36119,40962,44498,46366,46681,50876,51192]);

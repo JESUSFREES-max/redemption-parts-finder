@@ -623,3 +623,25 @@ rows: [
 companion: '<b>Held honestly:</b> the AWD transfer case and rear differential have drain and fill plugs, but none of their numbers or threads were verified for the TX in a primary Lexus source in this build, so nothing prints and no magnetic plug is matched yet. Confirm by VIN before ordering.'
 }
 ], [27642,28496]);
+RPF_REGISTER("g|2196", [
+{
+partId: 'rear-door-quarter-glass-left', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
+title: 'Rear Door Fixed Glass \u2014 Left \u2014 2022\u20132025 Volkswagen Taos',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Rear Door Fixed Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Taos 2022-2025 research, batches 2466-2470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD 8-speed automatic vs AWD 7-speed DSG), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline, intercooler and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door-quarter-glass-left', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Rear Door Fixed Glass \u2014 Left \u2014 2018\u20132024 Volkswagen Tiguan',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Rear Door Fixed Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Door Fixed Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Tiguan 2018-2024 research, batches 2471-2475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD 4MOTION), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [50959,51276]);

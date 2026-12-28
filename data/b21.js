@@ -836,7 +836,7 @@ rows: [
 companion: '<b>HELD honestly:</b> the 2.0L-scoped restatement of this batch’s shared wiper entry — no 2026 sizes or numbers were primary-verified this run, and the entry was HELD at the 2024–2025 scope as well. Secondary size guides spanning earlier years are not verification and are not printed. Measure the fitted blades (length per side, connector type, and the rear blade on this hatch) before ordering. Grey rows are placeholders only.'
 }
 ], [22882,22945,22965]);
-RPF_REGISTER("g|2186", [
+RPF_REGISTER("g|2185", [
 {
 partId: 'trunk-lid', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Trunk Lid — 2019–2024 Ram 1500',
@@ -858,7 +858,7 @@ rows: [
 companion: 'Verified NOT EQUIPPED: the 2019-2024 GMC Sierra 1500 (T1XX) is a pickup with a tailgate - it has no trunk lid. This entry exists so the lookup answers honestly instead of dead-ending. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering.'
 }
 ], [37291,37430]);
-RPF_REGISTER("g|2189", [
+RPF_REGISTER("g|2188", [
 {
 partId: "quarter-window-glass-right", make: "Hyundai", model: "Elantra", y0: 2011, y1: 2016,
 title: "Quarter Window Glass — Right — 2011–2016 Hyundai Elantra (HELD)",
@@ -904,5 +904,16 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Taos 2022-2025 research, batches 2466-2470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD 8-speed automatic vs AWD 7-speed DSG), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline, intercooler and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2475: Volkswagen Tiguan 2018-2024 whole-car build - 2026-12-28
+{
+partId: 'quarter-window-glass-right', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Quarter Window Glass \u2014 Right \u2014 2018\u20132024 Volkswagen Tiguan',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Quarter Window Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Quarter Window Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Tiguan 2018-2024 research, batches 2471-2475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD 4MOTION), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50675,50681,50693,50710,50956]);
+], [50675,50681,50693,50710,50956,51273]);

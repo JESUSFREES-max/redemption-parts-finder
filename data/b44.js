@@ -1101,7 +1101,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Impreza 2017-2023 research, batches 2395-2399). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by body (GK sedan vs GT hatch), transmission (5-speed manual vs Lineartronic CVT) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, clutch/manual-transmission and sunroof types are REAL on the catalogued cars, and trunk-lid (sedan) and liftgate (hatch) types are REAL on their respective bodies, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26690,26924,27141,27368,27578,27796,28022,28225,28433,29241,29556,30216,30437,31603,33694,34233,34547,36003,37374,39471,45417,45753,46076,46711]);
-RPF_REGISTER("g|2149", [
+RPF_REGISTER("g|2148", [
 {
 partId: 'rear-brake-shoes', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Rear Brake Shoes — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1461,5 +1461,15 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Taos has four-wheel disc brakes - there is no rear brake shoes. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Rear Brake Shoes \u2014 2018\u20132024 Volkswagen Tiguan (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Tiguan has four-wheel disc brakes - there is no rear brake shoes. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36199,38111,39035,39958,40257,40566,40865,41169,41473,41770,42068,42365,42650,42941,43230,43503,43786,44093,44400,44700,45000,45278,45614,45940,46263,46578,46898,47211,47518,48122,48419,48716,49004,49824,50132,50782]);
+], [36199,38111,39035,39958,40257,40566,40865,41169,41473,41770,42068,42365,42650,42941,43230,43503,43786,44093,44400,44700,45000,45278,45614,45940,46263,46578,46898,47211,47518,48122,48419,48716,49004,49824,50132,50782,51092]);

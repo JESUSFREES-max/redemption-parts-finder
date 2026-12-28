@@ -1062,7 +1062,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Taos 2022-2025 research, batches 2466-2470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD 8-speed automatic vs AWD 7-speed DSG), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline, intercooler and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26037,26890,27044,27266,27475,28191,29409,29548,29969,31377,34140,34393,34696,35969,37740,44494,45380,46040,46677,48509,49086,49394,49710,50872]);
-RPF_REGISTER("g|2023", [
+RPF_REGISTER("g|2022", [
 {
 partId: 'power-steering-pump', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Power Steering Pump - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1492,9 +1492,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Taos uses electric power steering - there is no hydraulic power steering pump. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Power Steering Pump \u2014 2018\u20132024 Volkswagen Tiguan (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Tiguan uses electric power steering - there is no hydraulic power steering pump. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36220,36513,36792,38137,38760,39058,39680,39982,40592,40891,41193,41794,42092,42387,42674,42960,43249,43521,43812,44119,44425,44726,45016,45304,45640,45966,46289,46604,46924,47237,47544,47845,48146,48442,48737,49026,49318,49625,49850,50157,50467,50803]);
-RPF_REGISTER("g|2098", [
+], [31132,36220,36513,36792,38137,38760,39058,39680,39982,40592,40891,41193,41794,42092,42387,42674,42960,43249,43521,43812,44119,44425,44726,45016,45304,45640,45966,46289,46604,46924,47237,47544,47845,48146,48442,48737,49026,49318,49625,49850,50157,50467,50803,51117]);
+RPF_REGISTER("g|2097", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Rear Spoiler — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',
@@ -1526,7 +1536,7 @@ rows: [
 companion: '<b>Verified negative:</b> there is no factory rear spoiler on this vehicle - it is a pickup truck; a tailgate spoiler on a given truck is an aftermarket accessory, not a factory part for this slot. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [34101,34504,34800]);
-RPF_REGISTER("g|2173", [
+RPF_REGISTER("g|2172", [
 // Batch 2209: Tesla Model Y 2020-2024 whole-car build - 2026-12-26
 {
 partId: 'u-joint', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
@@ -1599,7 +1609,7 @@ rows: [
 companion: '<b>Verified negative:</b> the Venue is front-wheel drive only with no separate rear driveline - there is no universal joint (u-joint). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36271,39111,43564,49069,49408,49724,50519]);
-RPF_REGISTER("g|2181", [
+RPF_REGISTER("g|2180", [
 {
 partId: 'fuel-door', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Filler Door — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

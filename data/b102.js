@@ -1278,7 +1278,7 @@ rows: [
 companion: 'HELD honestly for 2024: no Audi primary source read first-hand this run prints an oil filter part number for the 8Y car, so none is headlined — the same hold the live 2022, 2023 and 2026 A3 layers carry for this partId. <b>CARRIED CONTEXT (labelled, not 2024 verification):</b> this catalog\'s live 2015-2020 A3 layer verifies the cartridge element <b>06L115562B</b> for the 8V 1.8T and 2.0T cars from Audi of America\'s 2015 service chart — the 2024 car is the later 8Y generation with a revised engine, so that number is named here only as context and is NOT carried across the generation change as a fitment. Order by VIN and match the element removed. Grey rows are placeholders only.'
 }
 ], [24493,24834]);
-RPF_REGISTER("g|2056", [
+RPF_REGISTER("g|2055", [
 {
 partId: 'brake-drum', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Brake Drum - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1828,9 +1828,19 @@ rows: [
 { brand: 'Volkswagen (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Taos has four-wheel disc brakes - there is no brake drum. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Brake Drum \u2014 2018\u20132024 Volkswagen Tiguan (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Tiguan has four-wheel disc brakes - there is no brake drum. (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32358,32460,32562,34824,34930,35117,35152,35266,35374,35482,35589,35697,36196,36773,37087,37515,37816,38106,38418,38729,39032,39334,39649,39955,40254,40563,40862,41166,41470,41767,42065,42362,42647,42938,43227,43500,43781,44090,44396,44697,44997,45273,45609,45935,46258,46574,46893,47206,47514,48119,48416,48713,49821,50129,50779]);
-RPF_REGISTER("g|2137", [
+], [32358,32460,32562,34824,34930,35117,35152,35266,35374,35482,35589,35697,36196,36773,37087,37515,37816,38106,38418,38729,39032,39334,39649,39955,40254,40563,40862,41166,41470,41767,42065,42362,42647,42938,43227,43500,43781,44090,44396,44697,44997,45273,45609,45935,46258,46574,46893,47206,47514,48119,48416,48713,49821,50129,50779,51088]);
+RPF_REGISTER("g|2136", [
 {
 partId: 'evap-canister', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'EVAP Canister — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1852,7 +1862,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no evap canister. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36151,38986]);
-RPF_REGISTER("g|2180", [
+RPF_REGISTER("g|2179", [
 {
 partId: 'grille', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Grille — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1874,3 +1884,25 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has a closed EV nose with no traditional grille. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36357,39201]);
+RPF_REGISTER("g|2193", [
+{
+partId: 'front-door-glass-right', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
+title: 'Front Door Glass \u2014 Right (Passenger) \u2014 2022\u20132025 Volkswagen Taos',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Front Door Glass \u2014 Right (Passenger) - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Taos 2022-2025 research, batches 2466-2470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD 8-speed automatic vs AWD 7-speed DSG), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline, intercooler and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-glass-right', make: 'Volkswagen', model: 'Tiguan', y0: 2018, y1: 2024,
+title: 'Front Door Glass \u2014 Right (Passenger) \u2014 2018\u20132024 Volkswagen Tiguan',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Front Door Glass \u2014 Right (Passenger) - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Front Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Tiguan 2018-2024 research, batches 2471-2475). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD vs AWD 4MOTION), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2024 Volkswagen Tiguan (US compact crossover SUV, MQB long-wheelbase) as catalogued for this range; the US engine is the 2.0L EA888 turbocharged I4 GAS, timing-chain driven, with an 8-speed automatic, FWD or AWD (4MOTION), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2018-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [50952,51269]);

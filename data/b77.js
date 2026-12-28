@@ -712,7 +712,7 @@ rows: [
 companion: 'HELD for 2026 sizes: no 2026 primary source read this run prints a tire size or pressure, so none is headlined. CARRIED (labelled, not 2026 verification) from this catalog\'s live GLE layer: <b>base fitment 255/50R19 front and rear</b>, with 20/21/22-inch and staggered options in that layer. <b>The tire placard on your driver\'s door jamb governs your car</b> — read size and pressures there before ordering. Grey rows are placeholders only.'
 }
 ], [23108,23109,23251]);
-RPF_REGISTER("g|2169", [
+RPF_REGISTER("g|2168", [
 {
 partId: 'egr-valve', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'EGR Valve — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

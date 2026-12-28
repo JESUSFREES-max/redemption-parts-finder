@@ -700,7 +700,7 @@ rows: [
 companion: '<b>Held honestly:</b> GENERAL VIEW caution: the camshaft position sensors on this car are covered in the camshaft-position-sensor entry - order from that entry. This general view exists so the sensors are findable under either tree name; nothing separate is bought. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1747-1751). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29474,29628,30045]);
-RPF_REGISTER("g|2187", [
+RPF_REGISTER("g|2186", [
 {
 partId: 'headlight-bulb', make: 'Jeep', model: 'Cherokee', y0: 2019, y1: 2023,
 title: 'Headlight Bulb \u2014 2019\u20132023 Jeep Cherokee (NOT EQUIPPED)',
