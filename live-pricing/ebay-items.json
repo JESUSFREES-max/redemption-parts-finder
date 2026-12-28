@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T07:28:02.054948+00:00",
+ "generatedAt": "2026-12-28T19:28:11.767377+00:00",
  "source": "index.html + data/*.js ebay.com/itm/<id> row URLs (510 files scanned)",
- "uniqueItems": 683,
- "totalEbayItemRowOccurrences": 3406,
+ "uniqueItems": 684,
+ "totalEbayItemRowOccurrences": 3407,
  "items": [
   {
    "itemId": "306776942129",
@@ -2306,6 +2306,10 @@
   },
   {
    "itemId": "305901970018",
+   "rows": 1
+  },
+  {
+   "itemId": "334886922138",
    "rows": 1
   },
   {
