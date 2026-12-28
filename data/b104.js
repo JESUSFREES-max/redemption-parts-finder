@@ -949,8 +949,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Kona 2018-2023 research, batches 2390-2394). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0 MPI vs 1.6T vs 2.0T N), drivetrain (FWD vs AWD), transmission and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain and turbocharger types are REAL on the catalogued turbo/chain engines, and sunroof types are REAL on the trims equipped with a sunroof, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'Subaru', model: 'Impreza', y0: 2017, y1: 2023,
+title: 'Transfer Case Fluid \u2014 2017\u20132023 Subaru Impreza',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Impreza 2017-2023 research, batches 2395-2399). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by body (GK sedan vs GT hatch), transmission (5-speed manual vs Lineartronic CVT) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, clutch/manual-transmission and sunroof types are REAL on the catalogued cars, and trunk-lid (sedan) and liftgate (hatch) types are REAL on their respective bodies, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745,40348,41860,44493,44796,45375,45711,46037,46361]);
+], [27690,27903,28543,28995,29488,29717,30165,30386,31551,31874,34054,34543,37437,37745,40348,41860,44493,44796,45375,45711,46037,46361,46675]);
 RPF_REGISTER("g|2000", [
 {
 partId: 'distributor-cap-rotor', make: 'Toyota', model: 'Corolla', y0: 1998, y1: 1998,
@@ -1344,8 +1354,18 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Kona engines are coil-on-plug with no distributor - there is no distributor cap & rotor. (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Subaru', model: 'Impreza', y0: 2017, y1: 2023,
+title: 'Distributor Cap & Rotor \u2014 2017\u20132023 Subaru Impreza (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Impreza engine is coil-on-plug with no distributor - there is no distributor cap & rotor. (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816,43271,43542,43837,44143,44450,44751,45038,45329,45665,45991,46315]);
+], [31137,34353,34664,35919,36244,36534,36813,37563,37864,38162,38474,38785,39083,39390,39705,40004,40305,40616,40915,41217,41519,41816,43271,43542,43837,44143,44450,44751,45038,45329,45665,45991,46315,46629]);
 RPF_REGISTER("g|2127", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,

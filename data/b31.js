@@ -1278,8 +1278,19 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Kona engines are gasoline - there is no diesel and no glow plugs. (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2395: Subaru Impreza 2017-2023 whole-car build - 2026-12-27
+{
+partId: 'glow-plugs', make: 'Subaru', model: 'Impreza', y0: 2017, y1: 2023,
+title: 'Glow Plugs \u2014 2017\u20132023 Subaru Impreza (NOT EQUIPPED)',
+oemBrand: 'Subaru (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Subaru (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Subaru (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Impreza engine is gasoline - there is no diesel and no glow plugs. (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593,42881,43449,43717,44027,44332,44639,44946,45214,45550,45876,46199]);
+], [32360,32462,32564,32666,32768,32870,33075,33178,33286,33394,33839,34826,34933,35118,35157,35269,35377,35485,35700,35808,36138,36436,36726,36983,37758,38354,38666,38973,39586,40191,40500,40803,41102,41408,41707,42005,42303,42593,42881,43449,43717,44027,44332,44639,44946,45214,45550,45876,46199,46515]);
 RPF_REGISTER("g|2083", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
