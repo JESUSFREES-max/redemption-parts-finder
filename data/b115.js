@@ -579,7 +579,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26384,27199,31662]);
-RPF_REGISTER("g|2036", [
+RPF_REGISTER("g|2035", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Fan Filter - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -820,5 +820,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US Impreza generation - there is no hybrid battery fan filter. (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hybrid Battery Fan Filter \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no hybrid battery fan filter. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093,40705,41004,41305,41907,42206,42779,43352,45115,45433,46092,46411,46727]);
+], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093,40705,41004,41305,41907,42206,42779,43352,45115,45433,46092,46411,46727,47043]);

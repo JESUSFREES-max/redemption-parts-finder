@@ -776,7 +776,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual, Fuel Quality (printed pp.210-213) and Diesel Exhaust Fluid Capacity and Specification (p.228): <b>GASOLINE — regular unleaded, minimum pump octane 87; premium 91 or higher recommended for best performance and towing; do NOT use diesel, kerosene/paraffin fuels, methanol, metallic additives, leaded fuel, or fuel over 15 percent ethanol (E15) or E85.</b> <b>2026 CHANGE FLAG: the 2024 book\'s 6.8L flex-fuel E85 provision does NOT appear in the 2026 book — its single gasoline section lists E85 in the do-not-use list for gasoline trucks, so no E85 claim is made at 2026 scope; the fuel cap and filler identifiers on the individual truck govern.</b> <b>DIESEL — ultra-low sulfur 1-D or 2-D, 15 ppm sulfur maximum, up to 20 percent biodiesel (B20) meeting ASTM D975 or ASTM D7467; never blend used oil or gasoline into diesel.</b> <b>DEF (diesel only): Motorcraft Diesel Exhaust Fluid PM-27-GAL/PM-27-JUG to WSS-M99C130-A; complete-vehicle tank 7.5 gal (28.4 L)</b> (incomplete vehicle 7.2 gal). Gas trucks have no DEF system. Grey rows.'
 }
 ], [19692,19734]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2031", [
 {
 partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Inverter Coolant Hoses - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -998,9 +998,19 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US Impreza generation - there is no inverter coolant hoses. (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Inverter Coolant Hoses \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no inverter coolant hoses. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274,45936,46259,46575]);
-RPF_REGISTER("g|2040", [
+], [31114,31251,31462,34144,34308,34618,38102,38414,38725,39335,39645,39951,40559,40863,41162,41763,42061,45000,45274,45936,46259,46575,46894]);
+RPF_REGISTER("g|2039", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Clutch Kit - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1280,9 +1290,19 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no manual transmission was offered on this US Kona generation - there is no clutch kit. (2018-2023 Hyundai Kona first generation (OS subcompact crossover as catalogued for this range; 2.0L MPI GAS, 1.6L Turbo GDI GAS and 2.0L Turbo N GAS (2022-2023) in the US market, all timing-chain driven, 6-speed automatic / IVT CVT / 7-speed dual-clutch / 8-speed dual-clutch (N) only - no US manual, front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate hatch body; no US diesel and no US hybrid - the Kona Electric is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Clutch Kit \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia was automatic only in the US market - there is no clutch kit. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781,45696,46346]);
-RPF_REGISTER("g|2153", [
+], [31142,36274,36560,36836,38192,38505,38815,39114,39421,39735,40034,40334,40646,40945,41246,41549,41845,42145,42438,42724,43011,43297,43568,43867,44173,44781,45696,46346,46980]);
+RPF_REGISTER("g|2152", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Oil Filter Bracket Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

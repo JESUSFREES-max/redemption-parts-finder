@@ -1783,5 +1783,3140 @@ rows: [
 { brand: 'ACDelco', part: 'HELD — see companion', price: '—', where: 'eBay', nolisting: true },
 ],
 companion: 'Held-spec entry — <b>no bulb number is printed for this car yet, on purpose:</b> no primary source read this run prints a bulb table or a lamp part number for the 2024 Acadia. <b>The rule is carried, labelled:</b> the live 2025 Acadia entry records the 2025 Owner Manual (GMNA-18281917) verifying only the rule for this generation — the vehicle has several LED lamps and LED lighting assemblies are dealer-replacement items — and it prints no bulb table; that rule is carried across to the same-generation 2024 car. Retail-catalog numbers circulating for the new-generation Acadia were not confirmed against an ACDelco/GM catalog naming the 2024 car in this pass, so none is headlined. Match the lamp coming out and confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2400: GMC Acadia 2017-2023 whole-car build - 2026-12-27
+{
+partId: 'glow-plugs', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Glow Plugs \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia engines are gasoline - there is no diesel and no glow plugs. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'oil-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Pump \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-belt-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Timing Belt Kit \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia engines are timing-chain driven - there is no timing belt. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-chain', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Timing Chain \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Chain - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Chain - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Chain - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Timing Chain Kit \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Chain Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Chain Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Chain Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-chain-tensioner', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Timing Chain Tensioner \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Chain Tensioner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Chain Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Chain Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-mount', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Engine Mount \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'valve-cover-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Valve Cover Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Valve Cover Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Valve Cover Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Valve Cover Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-valve-springs', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Engine Valve Springs \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Valve Springs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Valve Springs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Valve Springs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'camshaft-position-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Camshaft Position Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-position-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Crankshaft Position Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temperature-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Coolant Temperature Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coolant Temperature Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coolant Temperature Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'knock-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Knock Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Knock Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Knock Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Knock Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mass-air-flow-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Mass Air Flow Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Mass Air Flow Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Mass Air Flow Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Mass Air Flow Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'timing-cover-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Timing Cover Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Timing Cover Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Timing Cover Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Timing Cover Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-gallery-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Gallery Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Gallery Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Gallery Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Pan Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Pan Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Pan Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Pan Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'head-gasket-set', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Head Gasket Set \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Head Gasket Set - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Head Gasket Set - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Head Gasket Set - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intake-manifold-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Intake Manifold Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intake Manifold Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intake Manifold Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intake Manifold Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbocharger', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Turbocharger \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbocharger - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbocharger - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'diverter-valve', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Diverter Valve (Turbo Bypass) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-valve', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'PCV Valve \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'PCV Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'PCV Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'PCV Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'purge-control-valve', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Purge Control Valve \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Purge Control Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Purge Control Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Purge Control Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'evap-canister', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'EVAP Canister \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'EVAP Canister - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'EVAP Canister - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'EVAP Canister - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'canister-close-valve', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Canister Close Valve \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Canister Close Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Canister Close Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Canister Close Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pcv-hose', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'PCV Hose \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'PCV Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'PCV Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'PCV Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crank-position-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Crankshaft Position Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Crankshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-position-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Camshaft Position Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Camshaft Position Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Camshaft Position Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Throttle Body Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Throttle Body Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Throttle Body Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Throttle Body Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-filter-housing-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Filter Bracket Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Filter Bracket Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Filter Bracket Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Filter Bracket Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-cooler-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Cooler Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Cooler Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Cooler Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'crankshaft-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Crankshaft Front Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Crankshaft Front Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Front Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Crankshaft Front Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-main-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Main Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Main Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Main Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Main Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-adjuster-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Cam Adjuster Magnet Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cam Adjuster Magnet Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cam Adjuster Magnet Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-pump-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Vacuum Pump Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Vacuum Pump Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Vacuum Pump Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Vacuum Pump Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick-o-ring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Dipstick Tube O-Ring \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Dipstick Tube O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Dipstick Tube O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Dipstick Tube O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dipstick', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Engine Oil Dipstick \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Oil Dipstick - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Oil Dipstick - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Drain Plug & Washer \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Drain Plug & Washer - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug & Washer - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug & Washer - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-oil-drain-plug', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Magnetic Oil Drain Plug \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Oil Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Oil Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drain-plug-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Drain Plug Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-pan-sealant', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Pan Sealant \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Pan Sealant - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Pan Sealant - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Pan Sealant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-feed-o-ring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Turbo Oil Feed O-Ring \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Oil Feed O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Oil Feed O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-feed-washer', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Turbo Banjo Washer (12 mm) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Banjo Washer (12 mm) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Banjo Washer (12 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-coolant-washer', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Turbo Coolant Banjo Washer (14 mm) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Coolant Banjo Washer (14 mm) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Coolant Banjo Washer (14 mm) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-oil-return-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Turbo Oil Return Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Oil Return Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Oil Return Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-o-ring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Turbo Outlet Pipe O-Ring \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo Outlet Pipe O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo Outlet Pipe O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'breather-flange-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Breather Tube Flange Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Breather Tube Flange Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Breather Tube Flange Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Breather Tube Flange Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Radiator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Radiator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-radiator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hybrid Inverter Radiator \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no hybrid inverter radiator. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'water-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Water Pump \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'auxiliary-water-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Auxiliary Water Pump \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Auxiliary Water Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Auxiliary Water Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'intercooler-water-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Intercooler Water Pump \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this vehicle does not have a intercooler water pump. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Intercooler Coolant \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this vehicle does not have a intercooler coolant. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Inverter Water Pump \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no inverter water pump. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'thermostat', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Thermostat \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Thermostat - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Thermostat - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Thermostat - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'upper-radiator-hose', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Upper Radiator Hose \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Upper Radiator Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Upper Radiator Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hoses', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Radiator Hoses \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Radiator Hoses - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Radiator Hoses - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Radiator Hoses - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'lower-radiator-hose', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Lower Radiator Hose \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Lower Radiator Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Lower Radiator Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cooling-fan', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Cooling Fan \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cooling Fan - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cooling Fan - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cooling Fan - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille-shutter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Grille Shutter (Active Air Flap) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Grille Shutter (Active Air Flap) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Grille Shutter (Active Air Flap) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Inverter Coolant Hoses \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no inverter coolant hoses. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'radiator-core-support', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Radiator Core Support \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Radiator Core Support - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Radiator Core Support - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Radiator Core Support - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-cap', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Radiator Cap \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Radiator Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Radiator Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Radiator Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2401: GMC Acadia 2017-2023 whole-car build - 2026-12-27
+{
+partId: 'coolant-reservoir', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Coolant Reservoir \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coolant Reservoir - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coolant Reservoir - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Coolant Flange \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coolant Flange - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coolant Flange - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coolant Flange - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-temp-sensor-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Coolant Temp Sensor Seal & Clip \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coolant Temp Sensor Seal & Clip - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coolant Temp Sensor Seal & Clip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'thermostat-o-ring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Thermostat O-Ring \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Thermostat O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Thermostat O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-union-o-ring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Water Pump Union O-Ring \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump Union O-Ring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump Union O-Ring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pump-mounting-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Water Pump Mounting Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump Mounting Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump Mounting Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-drum', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Brake Drum \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Acadia is 4-wheel disc - there is no brake drum. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'parking-brake-cable', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Parking Brake Cable \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Parking Brake Cable - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Parking Brake Cable - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-lines', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Steel Brake Line / Line Kit \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steel Brake Line / Line Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steel Brake Line / Line Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-brake-pads', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Brake Pads \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Brake Pads - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Brake Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-pads', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Brake Pads \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Brake Pads - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-shoes', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Brake Shoes \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Acadia is 4-wheel disc - there is no rear brake shoes. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'front-brake-rotors', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Brake Rotors \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Brake Rotors - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Brake Rotors - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-brake-rotors', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Brake Rotors \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Brake Rotors - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Brake Rotors - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-caliper', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Brake Caliper \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Caliper - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Caliper - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Caliper - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-hose', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Brake Hose \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-master-cylinder', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Brake Master Cylinder \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Master Cylinder - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Master Cylinder - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-booster', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Brake Booster \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Booster - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Booster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Booster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'abs-wheel-speed-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'ABS Wheel Speed Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'ABS Wheel Speed Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'ABS Wheel Speed Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electric-parking-brake-actuator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Electric Parking Brake Actuator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Electric Parking Brake Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Electric Parking Brake Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-shaft', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Intermediate Steering Shaft \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intermediate Steering Shaft - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intermediate Steering Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coil-spring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Coil Spring \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Coil Spring - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Coil Spring - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'leaf-spring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Leaf Spring \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Leaf Spring - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Leaf Spring - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Acadia uses coil springs - there are no leaf springs. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'shock-absorber', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Shock Absorber \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Shock Absorber - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Shock Absorber - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Shock Absorber - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-assembly', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Strut Assembly \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Strut Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Strut Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Strut Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'control-arm', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Control Arm \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Control Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Control Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Control Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ball-joint', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Ball Joint \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ball Joint - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ball Joint - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ball Joint - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-end', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Tie Rod End \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tie Rod End - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tie Rod End - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tie Rod End - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tie-rod-inner', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Inner Tie Rod \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Inner Tie Rod - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Inner Tie Rod - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-link', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Sway Bar Link \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sway Bar Link - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sway Bar Link - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sway Bar Link - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sway-bar-bushing', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Sway Bar Bushing \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sway Bar Bushing - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sway Bar Bushing - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-hub-assembly', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Wheel Bearing & Hub Assembly \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wheel Bearing & Hub Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wheel Bearing & Hub Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'strut-mount', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Strut / Shock Mount \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Strut / Shock Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Strut / Shock Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-control-arm', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Control Arm \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Control Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Control Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Control Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-suspension-strut', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Suspension Strut \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Suspension Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Suspension Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-absorber', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Shock Absorber \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Shock Absorber - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Shock Absorber - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-shock-mount', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Shock Mount \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Shock Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Shock Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Power Steering Pump \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Acadia uses electric power steering - there is no hydraulic power steering pump. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'steering-rack', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rack & Pinion Steering Gear \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rack & Pinion Steering Gear - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rack & Pinion Steering Gear - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'horn', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Horn \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Horn - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Horn - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Horn - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'backup-camera', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear View Camera \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear View Camera - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear View Camera - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear View Camera - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'park-assist-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Park Assist Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Park Assist Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Park Assist Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'alternator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Alternator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Alternator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Alternator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Alternator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'starter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Starter Motor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Starter Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Starter Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Starter Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'battery-cable-set', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Battery Cables \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Battery Cables - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Battery Cables - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Battery Cables - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-switch', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Ignition Switch \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ignition Switch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ignition Switch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ignition Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-lock-actuator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Door Lock Actuator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Lock Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Lock Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuses-relays', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuses & Relays \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuses & Relays - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuses & Relays - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuses & Relays - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'electrical-connector', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Electrical Connector / Housing \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Electrical Connector / Housing - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Electrical Connector / Housing - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ground-strap', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Ground Strap \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ground Strap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ground Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ground Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ignition-coils', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Ignition Coils \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ignition Coils - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ignition Coils - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ignition Coils - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spark-plug-wires', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Spark Plug Wire Set \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia engines are coil-on-plug with no distributor - there is no spark plug wire set. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Distributor Cap & Rotor \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia engines are coil-on-plug with no distributor - there is no distributor cap & rotor. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Ignition Control Module \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia engines are coil-on-plug with no distributor - there is no ignition control module. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'fuel', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel (Spec) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel (Spec) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel (Spec) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel (Spec) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Pump \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Filter \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Filter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-injector', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Injector \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Injector - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Injector - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Injector - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pressure-regulator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Pressure Regulator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Pressure Regulator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Pressure Regulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Pressure Regulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'throttle-body', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Throttle Body \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Throttle Body - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Throttle Body - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Throttle Body - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'maf-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Mass Air Flow (MAF) Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Mass Air Flow (MAF) Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Mass Air Flow (MAF) Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-level-sending-unit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Level Sending Unit \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Level Sending Unit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Level Sending Unit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Level Sending Unit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-tank', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Tank \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Tank - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Tank - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Tank - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2402: GMC Acadia 2017-2023 whole-car build - 2026-12-27
+{
+partId: 'high-pressure-fuel-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'High-Pressure Fuel Pump \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'High-Pressure Fuel Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'High-Pressure Fuel Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cam-follower', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'HPFP Cam Follower \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'HPFP Cam Follower - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'HPFP Cam Follower - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'injector-seal-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Injector Seal Kit \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Injector Seal Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Injector Seal Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Injector Seal Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hpfp-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'HPFP Mounting Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'HPFP Mounting Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'HPFP Mounting Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'HPFP Mounting Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-pump-flange-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Pump Flange Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Pump Flange Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Pump Flange Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Pump Flange Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-hanger', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Exhaust Hanger / Insulator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Hanger / Insulator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Hanger / Insulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'catalytic-converter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Catalytic Converter \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Catalytic Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Catalytic Converter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Catalytic Converter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oxygen (O2) Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oxygen (O2) Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oxygen (O2) Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-upstream', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oxygen Sensor — Upstream (Air/Fuel) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oxygen Sensor — Upstream (Air/Fuel) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oxygen-sensor-downstream', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oxygen Sensor — Downstream \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oxygen Sensor — Downstream - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oxygen Sensor — Downstream - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oxygen Sensor — Downstream - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'muffler', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Muffler \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Muffler - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Muffler - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Muffler - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Exhaust Manifold \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Manifold - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Manifold - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Manifold - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-pipe', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Exhaust Pipe / Resonator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Pipe / Resonator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Pipe / Resonator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Pipe / Resonator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'egr-valve', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'EGR Valve \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'EGR Valve - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'EGR Valve - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'EGR Valve - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'exhaust-manifold-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Exhaust Manifold Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exhaust Manifold Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exhaust Manifold Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exhaust Manifold Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Turbo-to-Catalyst Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turbo-to-Catalyst Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'flywheel-flexplate', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Flywheel / Flexplate \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Flywheel / Flexplate - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Flywheel / Flexplate - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'driveshaft', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Driveshaft / Prop Shaft \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Driveshaft / Prop Shaft - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Driveshaft / Prop Shaft - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cv-axle', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'CV Axle \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'CV Axle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'CV Axle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'CV Axle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'half-shaft-drive-axle', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Half Shaft / Drive Axle \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Half Shaft / Drive Axle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Half Shaft / Drive Axle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clutch-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Clutch Kit \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia was automatic only in the US market - there is no clutch kit. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-filter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Transmission Filter \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Filter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-transmission-drain-plug', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Magnetic Transmission Drain Plug \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Transmission Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Transmission Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'magnetic-differential-drain-plug', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Magnetic Differential Drain Plug \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Magnetic Differential Drain Plug - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Magnetic Differential Drain Plug - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-dipstick', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Transmission Dipstick \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia automatics are sealed units with no service dipstick - there is no transmission dipstick. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'torque-converter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Torque Converter \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Torque Converter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Torque Converter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Torque Converter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'complete-transmission', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Complete Transmission \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Complete Transmission - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Complete Transmission - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Complete Transmission - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'u-joint', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Universal Joint (U-Joint) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Universal Joint (U-Joint) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Universal Joint (U-Joint) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Universal Joint (U-Joint) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'differential-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Differential Fluid \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-differential-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Differential Fluid \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid-lsd', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Differential Fluid — LSD \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Differential Fluid — LSD - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Differential Fluid — LSD - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-transaxle-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Transaxle / e-Motor Fluid \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Transaxle / e-Motor Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Transaxle / e-Motor Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-axle-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Axle Fluid \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Axle Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Axle Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-axle-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Axle Fluid \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Axle Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Axle Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-differential-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Differential Fluid \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Differential Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Differential Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transfer-case-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Transfer Case Fluid \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transfer Case Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transfer Case Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'e-lsd-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'e-LSD Fluid \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'e-LSD Fluid - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'e-LSD Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'e-LSD Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-mount', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Transmission Mount \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-cable', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Shift Cable \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Shift Cable - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Shift Cable - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Shift Cable - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-axle-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Transmission Axle Seal (Front Diff) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Axle Seal (Front Diff) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Axle Seal (Front Diff) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-output-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Transmission Output Shaft Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Output Shaft Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Output Shaft Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'transmission-pump-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Transmission Front Pump Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Front Pump Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Front Pump Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-support-strut', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hood Support Strut \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Support Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'oil-drain-plug-gasket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Oil Drain Plug Gasket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Oil Drain Plug Gasket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Oil Drain Plug Gasket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-cabin-air-filter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Cabin Air Filter \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Cabin Air Filter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Cabin Air Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'engine-specs', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Engine Specifications \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Engine Specifications - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Engine Specifications - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Engine Specifications - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'EV System Coolant \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'EV System Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'EV System Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no ev system coolant. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-fluid-manual', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Manual Transmission Fluid \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Manual Transmission Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Manual Transmission Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia was automatic only in the US market - there is no manual transmission fluid. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Reduction Gear Fluid \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no EV version was offered on this US Acadia generation - there is no reduction gear fluid. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-fluid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Clutch Fluid \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clutch Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clutch Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Acadia was automatic only in the US market - there is no clutch fluid. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'chassis-lubrication', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Chassis Lubrication (Spec) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Chassis Lubrication (Spec) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Chassis Lubrication (Spec) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-reservoir', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Washer Reservoir \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Washer Reservoir - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Washer Reservoir - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Washer Reservoir - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-filler-cap', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Filler Cap \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Filler Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'liftgate-support-strut', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Liftgate Support Strut \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Liftgate Support Strut - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Liftgate Support Strut - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'serpentine-belt', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Serpentine Belt \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Serpentine Belt - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Serpentine Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Drive Belt \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Drive Belt - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Drive Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Drive Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-drive-belt', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Water Pump Drive Belt \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Water Pump Drive Belt - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Water Pump Drive Belt - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'belt-tensioner', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Belt Tensioner \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Belt Tensioner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Belt Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Belt Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'drive-belt-tensioner', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Drive Belt Tensioner \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Drive Belt Tensioner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Drive Belt Tensioner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'idler-pulley', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Idler Pulley \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Idler Pulley - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Idler Pulley - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Idler Pulley - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Heater Hose \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Heater Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Heater Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Heater Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'vacuum-hose', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Vacuum Hose \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Vacuum Hose - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Vacuum Hose - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Vacuum Hose - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'interior-light-bulb', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Interior Light Bulbs \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Light Bulbs - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Light Bulbs - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2403: GMC Acadia 2017-2023 whole-car build - 2026-12-27
+{
+partId: 'headlight-bulb', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Headlight Bulb \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headlight Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headlight Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headlight Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headlight-assembly', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Headlight Assembly \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headlight Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headlight Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headlight Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tail-light-assembly', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Tail Light Assembly \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tail Light Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tail Light Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'turn-signal-bulb', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Turn Signal Bulb \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Turn Signal Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Turn Signal Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'brake-light-bulb', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Brake Light Bulb \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Brake Light Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Brake Light Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fog-light', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fog Light \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fog Light - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fog Light - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fog Light - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bulb', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'License Plate Bulb \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'License Plate Bulb - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'License Plate Bulb - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'License Plate Bulb - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-arm', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Wiper Arm \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Arm - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Arm - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Arm - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-front', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Wiper Blades \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Wiper Blades - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Wiper Blades - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Wiper Blades - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-blades-rear', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Wiper Blade \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Wiper Blade - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Wiper Blade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-motor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Wiper Motor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wiper-linkage', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Wiper Linkage \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wiper Linkage - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wiper Linkage - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wiper Linkage - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-pump', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Windshield Washer Pump \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Washer Pump - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Pump - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Windshield \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Side Mirror \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Side Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Side Mirror - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Side Mirror - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Key Fob / Smart Key \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Key Fob / Smart Key - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Key Fob / Smart Key - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'iccu', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the ICCU is the 800V unit on separate E-GMP cars - the Acadia has no iccu (integrated charging control unit). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-terminal-ends', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Battery Terminal Ends \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Battery Terminal Ends - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Battery Terminal Ends - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-pack', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hybrid Battery Pack \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Pack - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Pack - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no hybrid battery pack. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hybrid Battery Cooling Fan \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no hybrid battery cooling fan. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hybrid Battery Fan Filter \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no hybrid battery fan filter. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'battery-charger', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Battery Charger / Maintainer \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Battery Charger / Maintainer - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Battery Charger / Maintainer - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-evaporator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'A/C Evaporator Core \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Evaporator Core - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Evaporator Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-expansion-valve', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'A/C Expansion Valve / Orifice Tube \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Expansion Valve / Orifice Tube - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Expansion Valve / Orifice Tube - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'A/C Compressor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Compressor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Compressor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Compressor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-condenser', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'A/C Condenser \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Condenser - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Condenser - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Condenser - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-desiccant', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'A/C Desiccant / Receiver-Drier \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Desiccant / Receiver-Drier - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Desiccant / Receiver-Drier - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blower-motor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Blower Motor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Blower Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Blower Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Blower Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-core', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Heater Core \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Heater Core - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Heater Core - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Heater Core - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'blend-door-actuator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Blend Door Actuator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Blend Door Actuator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Blend Door Actuator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-compressor-oil', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'A/C Compressor Oil \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C Compressor Oil - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C Compressor Oil - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ac-o-ring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'A/C O-Ring (by Size) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'A/C O-Ring (by Size) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'A/C O-Ring (by Size) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-center-cap', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Wheel Center Cap \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wheel Center Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wheel Center Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-rim', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Wheel / Rim \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Wheel / Rim - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Wheel / Rim - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Wheel / Rim - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tpms-sensor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'TPMS Sensor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'TPMS Sensor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'TPMS Sensor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Spare Tire & Jack Kit \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Spare Tire & Jack Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Spare Tire & Jack Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Spare Tire & Jack Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spare-tire', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Spare Tire \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Spare Tire - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Spare Tire - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Spare Tire - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-repair-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Tire Repair Kit \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tire Repair Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tire Repair Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-mobility-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Tire Mobility Kit \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tire Mobility Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tire Mobility Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hood \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-hinges', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hood Hinges \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Hinges - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Hinges - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Hinges - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-latch', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hood Latch \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Latch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-cover', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Bumper Cover \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-cover', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Bumper Cover \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Bumper Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-reinforcement', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Bumper Reinforcement \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-bumper-bracket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Bumper Bracket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Bumper Bracket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Bumper Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-bumper-reinforcement', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Bumper Reinforcement \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Bumper Reinforcement - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Bumper Reinforcement - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-fender', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Fender \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Fender - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Fender - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Fender - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-quarter-panel', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Quarter Panel \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Quarter Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Quarter Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Front Door Shell \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Front Door Shell - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Front Door Shell - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Front Door Shell - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-door', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Door Shell \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Door Shell - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Door Shell - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Door Shell - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-handle-exterior', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Exterior Door Handle \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Exterior Door Handle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Exterior Door Handle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-latch', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Door Latch \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Latch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Latch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-hinge', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Door Hinge \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Hinge - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Hinge - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-check', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Door Check Strap \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Check Strap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Check Strap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'grille', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Grille \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Grille - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Grille - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Grille - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-lid', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Trunk Lid \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Acadia is a liftgate SUV - there is no trunk lid. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'liftgate', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Liftgate / Hatch \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Liftgate / Hatch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Liftgate / Hatch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tailgate', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Tailgate (Truck) \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Tailgate (Truck) - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Tailgate (Truck) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Acadia is a liftgate SUV - there is no tailgate (truck). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rocker-panel', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rocker Panel \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rocker Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rocker Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'emblems', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Emblems & Nameplates \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Emblems & Nameplates - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Emblems & Nameplates - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'fuel-door', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fuel Filler Door \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fuel Filler Door - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fuel Filler Door - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+// Batch 2404: GMC Acadia 2017-2023 whole-car build - 2026-12-27
+{
+partId: 'cowl-panel', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Cowl Panel \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cowl Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cowl Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cowl Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rear-window-glass', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Window Glass (Backlite) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Window Glass (Backlite) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Window Glass (Backlite) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-glass', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Door Window Glass \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Window Glass - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Window Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Window Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'quarter-window-glass', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Quarter Window Glass \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Quarter Window Glass - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Quarter Window Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-regulator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Window Regulator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Regulator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Regulator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Regulator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-motor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Window Motor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-switch', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Power Window Switch \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Window Switch - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Window Switch - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-mirror-glass', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Side Mirror Glass \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Side Mirror Glass - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Glass - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'rearview-mirror', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Interior Rearview Mirror \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Rearview Mirror - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Rearview Mirror - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-glass', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Sunroof Glass Panel \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Glass Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Glass Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-motor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Sunroof Motor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'washer-nozzles', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Windshield Washer Nozzles \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Washer Nozzles - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Washer Nozzles - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Seat Belt Assembly \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Belt Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-belt-buckle', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Seat Belt Buckle \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Belt Buckle - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Belt Buckle - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-track', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Seat Track / Adjuster \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Track / Adjuster - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Track / Adjuster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-motor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Power Seat Motor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Seat Motor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Seat Motor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headrest', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Headrest \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headrest - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headrest - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headrest - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'dashboard', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Dashboard / Instrument Panel \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Dashboard / Instrument Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Dashboard / Instrument Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'instrument-cluster', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Instrument Cluster \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Instrument Cluster - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Instrument Cluster - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'center-console', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Center Console \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Center Console - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Center Console - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Center Console - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-panel', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Interior Door Panel \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Interior Door Panel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Interior Door Panel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'carpet', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Carpet / Floor Liner \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Carpet / Floor Liner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Carpet / Floor Liner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'headliner', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Headliner \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Headliner - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Headliner - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Headliner - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sun-visor', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Sun Visor \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sun Visor - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sun Visor - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'glove-box', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Glove Box Door / Assembly \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Glove Box Door / Assembly - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Glove Box Door / Assembly - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Steering Wheel \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steering Wheel - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'airbag-module', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Airbag Module \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Airbag Module - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Airbag Module - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'clock-spring', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Clock Spring (SRS) \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Clock Spring (SRS) - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Clock Spring (SRS) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'shift-knob', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Shift Knob \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Shift Knob - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Shift Knob - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Shift Knob - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'pedal-pads', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Pedal Pads \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Pedal Pads - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Pedal Pads - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'body-side-molding', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Body Side Molding \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Body Side Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Body Side Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Body Side Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-trim-molding', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Window Surround / Belt Molding \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Surround / Belt Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Surround / Belt Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'wheel-arch-molding', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Fender / Wheel Arch Molding \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Fender / Wheel Arch Molding - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Fender / Wheel Arch Molding - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mud-guards', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Mud Guards / Splash Guards \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Mud Guards / Splash Guards - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Mud Guards / Splash Guards - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'side-step', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Running Boards / Side Steps \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Running Boards / Side Steps - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Running Boards / Side Steps - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roof-rack', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Roof Rails & Cross Bars \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Roof Rails & Cross Bars - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Roof Rails & Cross Bars - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'license-plate-bracket', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'License Plate Bracket \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'License Plate Bracket - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'License Plate Bracket - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'License Plate Bracket - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'antenna', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Antenna Mast \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Antenna Mast - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Antenna Mast - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'mirror-cap', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Side Mirror Cover / Cap \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Side Mirror Cover / Cap - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Side Mirror Cover / Cap - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'spoiler', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Rear Spoiler \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Rear Spoiler - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Rear Spoiler - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Rear Spoiler - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'door-weatherstrip', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Door Weatherstrip Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Door Weatherstrip Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Door Weatherstrip Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'trunk-weatherstrip', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Trunk / Liftgate / Tailgate Weatherstrip \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Trunk / Liftgate / Tailgate Weatherstrip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'window-channel-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Window Run Channel Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Window Run Channel Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Window Run Channel Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'windshield-weatherstrip', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Windshield Seal / Weatherstrip \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Seal / Weatherstrip - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Seal / Weatherstrip - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hood-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Hood Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hood Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hood Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunroof-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Sunroof Seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Sunroof Seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Sunroof Seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'floor-mats', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Floor Mats \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Floor Mats - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Floor Mats - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'seat-covers', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Seat Covers \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Seat Covers - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Seat Covers - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Seat Covers - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'sunshade', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Windshield Sunshade \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Windshield Sunshade - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Windshield Sunshade - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'phone-mount', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Phone Mount \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Phone Mount - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Phone Mount - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'jump-starter', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Portable Jump Starter \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Portable Jump Starter - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Portable Jump Starter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'tire-inflator', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Portable Tire Inflator \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Portable Tire Inflator - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Portable Tire Inflator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'cargo-organizer', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Cargo Organizer / Net \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Cargo Organizer / Net - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Cargo Organizer / Net - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'steering-wheel-cover', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Steering Wheel Cover \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Steering Wheel Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Steering Wheel Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'key-fob-cover', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Key Fob Cover / Case \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Key Fob Cover / Case - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Key Fob Cover / Case - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'roadside-kit', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Roadside Emergency Kit \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Roadside Emergency Kit - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Roadside Emergency Kit - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'car-cover', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'Car Cover \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'Car Cover - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Car Cover - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-flange-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'coolant-flange-seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'coolant-flange-seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'coolant-flange-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'coolant-pipe', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'coolant-pipe \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'coolant-pipe - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'coolant-pipe - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'coolant-pipe - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'water-pump-union \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'water-pump-union - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'radiator-hose-seal \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'radiator-hose-seal - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'heater-hose-connector', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'heater-hose-connector \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'heater-hose-connector - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'heater-hose-connector - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'heater-hose-connector - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [277,278,279,280,281,828,829,1759,1760,1761,1762,1763,1764,1765,1766,1767,1768,1804,1805,1806,1807,1808,4700,4701,4702,4703,4704,4705,4706,4707,4708,4709,6333,6334,6335,6336,6337,6338,6339,6340,6341,6342,6343,6344,6345,6346,6347,6348,6349,6350,6351,6352,12139,12140,12141,12142,12143,12144,12145,12146,12147,12148,12149,12150,12151,12152,12153,12154,12155,12156,12157,12158,12159,12160,12161,12162,12163,12164,12165,12166,12167,12168,20152,20153,20154,20155,20156,20157,20158,20159,20160,20161,20162,20163,20164,20165,20166,20167,20168,20169,20170,20171,20172,20173,20174,20175,20176,20177,20178,20179,20180,20181,20182,20183,20184,20185,20186,20187,20188,20189,20190,20191,20192,20193,25508,25509,25510,25511,25512,25513,25514,25515,25516,25517,25518,25519,25520,25521,25522,25523,25524,25525,25526,25527,25528,25529,25530,25531,25532,25533,25534,25535,25536,25537,25538,25539,25540,25541,25542,25543,25544,25545,25546,25547,25548,25549,25550,25551,25552,25553,25554,25555,25556,25557]);
+], [277,278,279,280,281,828,829,1759,1760,1761,1762,1763,1764,1765,1766,1767,1768,1804,1805,1806,1807,1808,4700,4701,4702,4703,4704,4705,4706,4707,4708,4709,6333,6334,6335,6336,6337,6338,6339,6340,6341,6342,6343,6344,6345,6346,6347,6348,6349,6350,6351,6352,12139,12140,12141,12142,12143,12144,12145,12146,12147,12148,12149,12150,12151,12152,12153,12154,12155,12156,12157,12158,12159,12160,12161,12162,12163,12164,12165,12166,12167,12168,20152,20153,20154,20155,20156,20157,20158,20159,20160,20161,20162,20163,20164,20165,20166,20167,20168,20169,20170,20171,20172,20173,20174,20175,20176,20177,20178,20179,20180,20181,20182,20183,20184,20185,20186,20187,20188,20189,20190,20191,20192,20193,25508,25509,25510,25511,25512,25513,25514,25515,25516,25517,25518,25519,25520,25521,25522,25523,25524,25525,25526,25527,25528,25529,25530,25531,25532,25533,25534,25535,25536,25537,25538,25539,25540,25541,25542,25543,25544,25545,25546,25547,25548,25549,25550,25551,25552,25553,25554,25555,25556,25557,46834,46835,46836,46837,46838,46839,46840,46841,46842,46843,46844,46845,46846,46847,46848,46849,46850,46851,46852,46853,46854,46855,46856,46857,46858,46859,46860,46861,46862,46863,46864,46865,46866,46867,46868,46869,46870,46871,46872,46873,46874,46875,46876,46877,46878,46879,46880,46881,46882,46883,46884,46885,46886,46887,46888,46889,46890,46891,46892,46893,46894,46895,46896,46897,46898,46899,46900,46901,46902,46903,46904,46905,46906,46907,46908,46909,46910,46911,46912,46913,46914,46915,46916,46917,46918,46919,46920,46921,46922,46923,46924,46925,46926,46927,46928,46929,46930,46931,46932,46933,46934,46935,46936,46937,46938,46939,46940,46941,46942,46943,46944,46945,46946,46947,46948,46949,46950,46951,46952,46953,46954,46955,46956,46957,46958,46959,46960,46961,46962,46963,46964,46965,46966,46967,46968,46969,46970,46971,46972,46973,46974,46975,46976,46977,46978,46979,46980,46981,46982,46983,46984,46985,46986,46987,46988,46989,46990,46991,46992,46993,46994,46995,46996,46997,46998,46999,47000,47001,47002,47003,47004,47005,47006,47007,47008,47009,47010,47011,47012,47013,47014,47015,47016,47017,47018,47019,47020,47021,47022,47023,47024,47025,47026,47027,47028,47029,47030,47031,47032,47033,47034,47035,47036,47037,47038,47039,47040,47041,47042,47043,47044,47045,47046,47047,47048,47049,47050,47051,47052,47053,47054,47055,47056,47057,47058,47059,47060,47061,47062,47063,47064,47065,47066,47067,47068,47069,47070,47071,47072,47073,47074,47075,47076,47077,47078,47079,47080,47081,47082,47083,47084,47085,47086,47087,47088,47089,47090,47091,47092,47093,47094,47095,47096,47097,47098,47099,47100,47101,47102,47103,47104,47105,47106,47107,47108,47109,47110,47111,47112,47113,47114,47115,47116,47117,47118,47119,47120,47121,47122,47123,47124,47125,47126,47127,47128,47129,47130,47131,47132,47133,47134,47135,47136,47137,47138,47139,47140,47141,47142,47143,47144,47145,47146]);

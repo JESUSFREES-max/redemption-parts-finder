@@ -680,7 +680,7 @@ rows: [
 companion: '<b>Held honestly:</b> no cooling fan or fan clutch part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed; hold by VIN and engine (gas vs Duramax fitments are not assumed to share a fan or clutch). <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer records, from both 2026 books, that the truck has a <b>clutched engine cooling fan</b> whose clutch engages under heavy loading, towing or high outside temperatures — carried as corroboration of fan type only, never as a 2025 source or number, and not a basis for an electric-fan conversion. Grey rows are placeholders only.'
 }
 ], [25767,25786]);
-RPF_REGISTER("g|2096", [
+RPF_REGISTER("g|2095", [
 {
 partId: 'drive-belt', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'Drive Belt (Serpentine) — 1999–2006 Chevrolet Silverado 1500 (HELD)',
@@ -712,7 +712,7 @@ rows: [
 companion: 'When assembling any electrical connection, add dielectric grease to prevent corrosion. Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-24 GMT800 research, batches 2074-2077). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [33877,33949,33970]);
-RPF_REGISTER("g|2200", [
+RPF_REGISTER("g|2199", [
 {
 partId: 'water-pump-union', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
 title: 'water-pump-union \u2014 2018\u20132023 Subaru Crosstrek',
@@ -782,5 +782,15 @@ rows: [
 { brand: 'Subaru (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Impreza 2017-2023 research, batches 2395-2399). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by body (GK sedan vs GT hatch), transmission (5-speed manual vs Lineartronic CVT) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, clutch/manual-transmission and sunroof types are REAL on the catalogued cars, and trunk-lid (sedan) and liftgate (hatch) types are REAL on their respective bodies, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'water-pump-union', make: 'GMC', model: 'Acadia', y0: 2017, y1: 2023,
+title: 'water-pump-union \u2014 2017\u20132023 GMC Acadia',
+oemBrand: 'GM (OEM reference)', oemPart: 'water-pump-union - number HELD',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'water-pump-union - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Acadia 2017-2023 research, batches 2400-2404). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L vs 3.6L vs 2.0L turbo), transmission (6-speed vs 9-speed), drivetrain (FWD vs AWD) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo (2.0L 2020-2023) and sunroof types are REAL on the catalogued cars, and liftgate types are REAL, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [44943,45211,45537,45873,46196,46512,46831]);
+], [44943,45211,45537,45873,46196,46512,46831,47144]);
