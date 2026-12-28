@@ -989,7 +989,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2010-2024 4Runner uses a cable-operated drum-in-hat parking brake - there is no electric parking brake actuator. (2010-2024 Toyota 4Runner body-on-frame SUV (N280), 4.0L V6 GAS (1GR-FE) as catalogued for this range (a rare 2010-only 2.7L I4 GAS was dropped after 2010), 5-speed automatic only, rear-wheel drive or part-time/full-time 4WD) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [26150,31325,33519,33838,34318,34635,38431]);
-RPF_REGISTER("g|2017", [
+RPF_REGISTER("g|2016", [
 {
 partId: 'inverter-radiator', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Inverter Radiator - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1299,5 +1299,15 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Venue has no hybrid inverter cooling circuit - there is no hybrid inverter radiator. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-radiator', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
+title: 'Hybrid Inverter Radiator \u2014 2022\u20132025 Volkswagen Taos (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Hybrid Inverter Radiator - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Hybrid Inverter Radiator - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Taos has no hybrid inverter cooling circuit - there is no hybrid inverter radiator. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31112,31309,31451,33834,34291,34600,38080,38392,38704,39313,39624,39931,40538,40841,41140,41743,42041,44981,45252,45914,46237,46553,46872,47185,47493,47798,48100,48694,49800,50110,50413]);
+], [31112,31309,31451,33834,34291,34600,38080,38392,38704,39313,39624,39931,40538,40841,41140,41743,42041,44981,45252,45914,46237,46553,46872,47185,47493,47798,48100,48694,49800,50110,50413,50758]);

@@ -1031,7 +1031,7 @@ rows: [
 companion: 'No separate differential hardware exists on this car — the final drive drains with the transaxle. The magnetic-plug upgrade for the final drive is the Magnetic Transaxle Drain Plug entry in this catalog (90341-18016 / Gold Plug AP-05).'
 }
 ], [25290,29107]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'iccu', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'ICCU (Integrated Charging Control Unit) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1491,9 +1491,19 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued gasoline Venue has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'iccu', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
+title: 'ICCU (Integrated Charging Control Unit) \u2014 2022\u20132025 Volkswagen Taos (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'ICCU (Integrated Charging Control Unit) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued gasoline Taos has no EV integrated charging control unit - there is no iccu (integrated charging control unit). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565]);
-RPF_REGISTER("g|2051", [
+], [31394,34234,34421,34721,36005,36320,36604,36878,37632,37931,38241,38553,38861,39164,39473,39781,40079,40381,40691,40990,41291,41594,41893,42192,42765,43338,43607,45101,45419,45755,46078,46397,46713,47029,47338,47645,47944,48244,48541,48833,49116,49272,49574,49954,50257,50565,50904]);
+RPF_REGISTER("g|2050", [
 {
 partId: 'brake-lines', make: 'Toyota', model: 'Prius', y0: 2010, y1: 2015,
 title: 'Steel Brake Lines / Line Kit - 2010-2015 Toyota Prius (HELD)',

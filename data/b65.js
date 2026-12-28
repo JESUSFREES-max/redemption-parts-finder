@@ -212,7 +212,7 @@ rows: [
 companion: 'CARRIED — labelled honestly, not 2026 verification. No 2026 Audi RS Q8 filter source was read this run, so this number is carried from the live 2025 Audi RS Q8 entry, where the record states: V8 cars only — engine airbox element, Audi <b>4M0133843D</b> (the <b>D/E/G suffix family; exact suffix by VIN</b>), verified FOR THE RS Q8 BY NAME there — MAHLE cross data for <b>LX 3295/8</b> carries engine code <b>DHUB</b>, this car\'s own V8 code. One element, not two. No MANN row is printed — no MANN number for the V8 element was verified by name. <b>Trap:</b> <b>4M0133843C / MANN C 38 011 is the V6-only element</b> (the plain Q8 car) and does NOT fit the V8. Grey rows.'
 }
 ], [24149,24179]);
-RPF_REGISTER("g|2145", [
+RPF_REGISTER("g|2144", [
 {
 partId: 'dipstick-o-ring', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Dipstick Tube O-Ring — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -234,3 +234,24 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 has no engine oil - there is no dipstick tube o-ring (drive-unit oil is catalogued as reduction-gear fluid). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36163,38998]);
+RPF_REGISTER("g|2191", [
+{
+partId: "rear-door-glass-right", make: "Hyundai", model: "Ioniq Hybrid", y0: 2017, y1: 2022,
+title: "Rear Door Glass — Right (Passenger) — 2017–2022 Hyundai Ioniq Hybrid (HELD)",
+oemBrand: "Hyundai", oemPart: "Rear Door Glass — Right (Passenger) - number HELD",
+rows: [
+{ brand: "Hyundai OEM (used)", part: "Rear Door Glass — Right (Passenger) - number HELD", price: '\u2014', where: "eBay", nolisting: true }
+],
+companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: VIN-level Hyundai dealer lookup for the US 2018 Ioniq Hybrid movable rear door glass. This is exactly the trap the verified-only rule exists for: three plausible suffixes, no primary US source — the entry stays HELD until one is read. ⚠️ HELD: US OE number unverified — do not order from the non-US leads in the status field. ⚠️ SIDE: RIGHT — LEFT is a different part, own entry. HELD — the MOVABLE rear door glass does not appear on the US dealer catalog 'Glass – Rear Door' page read 2026-12-27 (the page runs clips/channels/division channels and the FIXED glass only). File under NEW partId rear-door-glass-right as grey HELD. Conflicting non-US leads exist (83420-G2010 tinted / 83420-G2020 solar-control in PartSouq factory data for other markets; 83420-G2070 on used AE donors) — NONE is a US-catalog verification and NONE is printed as the number. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: 'rear-door-glass-right', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
+title: 'Rear Door Glass \u2014 Right (Passenger) \u2014 2022\u20132025 Volkswagen Taos',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Rear Door Glass \u2014 Right (Passenger) - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Rear Door Glass \u2014 Right (Passenger) - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Taos 2022-2025 research, batches 2466-2470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD 8-speed automatic vs AWD 7-speed DSG), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline, intercooler and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+}
+], [50685,50954]);

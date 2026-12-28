@@ -754,7 +754,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-26 GMC Sierra 1500 research, batches 2237-2241). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, cab and drivetrain in this range - GAS and DIESEL take different parts for many types, Crew Cab vs Double Cab vs Regular Cab and RWD vs 4WD likewise, and the vehicle fitted is the referee, proven before ordering. (2019-2024 GMC Sierra 1500 (T1XX), 2.7L Turbo GAS / 4.3L V6 GAS (2019-2021) / 5.3L V8 GAS / 6.2L V8 GAS / 3.0L Duramax DIESEL (2020-2024), RWD or 4WD, automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26475,37322]);
-RPF_REGISTER("g|2055", [
+RPF_REGISTER("g|2054", [
 {
 partId: 'glow-plugs', make: 'Lexus', model: 'TX 350', engine: '2.4L Turbo', y0: 2024, y1: 2026,
 title: 'Glow Plugs - 2024-2026 Lexus TX 350 (NOT EQUIPPED)',
@@ -1408,9 +1408,20 @@ rows: [
 { brand: 'Hyundai (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no diesel Venue was sold in the US for this generation - there are no glow plugs. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+// Batch 2466: Volkswagen Taos 2022-2025 whole-car build - 2026-12-28
+{
+partId: 'glow-plugs', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
+title: 'Glow Plugs \u2014 2022\u20132025 Volkswagen Taos (NOT EQUIPPED)',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Glow Plugs - NOT EQUIPPED',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Glow Plugs - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no diesel Taos was sold in the US for this generation - there are no glow plugs. (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32356,32458,32558,32660,32762,32864,33067,33170,33278,33386,33831,34818,34925,35108,35147,35259,35367,35475,35690,35798,36128,36426,36716,36973,37748,38344,38656,38963,39576,40181,40490,40793,41092,41398,41697,41995,42293,42583,42871,43439,43707,44017,44322,44629,44936,45204,45540,45866,46189,46505,46824,47137,47445,47752,48052,48351,49248,49550,49752,50062,50365]);
-RPF_REGISTER("g|2070", [
+], [32356,32458,32558,32660,32762,32864,33067,33170,33278,33386,33831,34818,34925,35108,35147,35259,35367,35475,35690,35798,36128,36426,36716,36973,37748,38344,38656,38963,39576,40181,40490,40793,41092,41398,41697,41995,42293,42583,42871,43439,43707,44017,44322,44629,44936,45204,45540,45866,46189,46505,46824,47137,47445,47752,48052,48351,49248,49550,49752,50062,50365,50713]);
+RPF_REGISTER("g|2069", [
 {
 partId: 'backup-camera', make: 'Ford', model: 'F-250 Super Duty', y0: 2000, y1: 2000,
 title: 'Rear View Camera - 2000 Ford F-250 Super Duty (7.3L Power Stroke) (NOT EQUIPPED)',
@@ -1462,7 +1473,7 @@ rows: [
 companion: '<b>Verified negative:</b> no factory rear view camera was offered on this 2001-2006 range - any camera on a given truck is an aftermarket accessory form, not a factory part for this slot. (2001-2006 Chevrolet Silverado 3500HD, GMT800 generation, 6.0L / 8.1L gasoline V8 GAS or 6.6L Duramax DIESEL, automatic or manual, 2WD or 4WD, regular/extended/crew cab pickup, including dual-rear-wheel - the vehicle fitted is the referee) Verified negative - counts as covered: this part type is not fitted to this truck, so there is nothing to buy for it. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [32975,33078,33292,34335,34648]);
-RPF_REGISTER("g|2155", [
+RPF_REGISTER("g|2154", [
 {
 partId: 'fuel-filter', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Filter — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

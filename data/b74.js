@@ -689,7 +689,7 @@ rows: [
 companion: '<b>Verified for 2026</b> from the 2026 Hybrid owner\'s manual (§8-1 bulb chart and DIY pages, OM0C085U, read first-hand): the one owner-serviceable exterior bulb is <b>front turn signal / parking 7444NA, 28/8 W, wedge base amber (bulb type only)</b>. Everything else — headlights, DRL, LED-type front turn, fog, side marker and turn, tail, stop, back-up, rear turn, high-mount stop / cargo, bed and trailering lamps — is on the book\'s <b>dealer-replacement LED list</b>. <b>Trap:</b> bulb-type vs LED-type front turn is a real split — confirm which your truck has before buying a 7444NA. Grey rows.'
 }
 ], [17347,17605]);
-RPF_REGISTER("g|2191", [
+RPF_REGISTER("g|2190", [
 {
 partId: "quarter-window-glass-left", make: "Hyundai", model: "Elantra", y0: 2011, y1: 2016,
 title: "Quarter Window Glass — Left — 2011–2016 Hyundai Elantra (HELD)",
@@ -725,5 +725,15 @@ rows: [
 { brand: "Hyundai OEM (used)", part: "Quarter Window Glass — Left - number HELD", price: '\u2014', where: "eBay", nolisting: true }
 ],
 companion: "<b>Held honestly:</b> this glass IS fitted to this car, but its factory number was not verified in a primary catalog read for the 2026-12-27 glass-expansion build — no number is printed rather than guessed. Confirm by VIN at a dealer or glass shop (glass is ordered by NAGS number there) before ordering. Hunt owed: Hyundai OEM Parts Direct body/quarter glass group for the TL. ⚠️ HELD: no OE or NAGS number verified yet. ⚠️ SIDE: LEFT — the RIGHT quarter is a different part and takes its own entry. HELD — TL quarter glass OE number not read in the 2026-12-27 session. File under NEW partId quarter-window-glass-left as grey HELD. Glass entries carry no painted-to-match option — glass is tint/variant matched, never painted. Local glass shops are context only; buy rows here follow the normal verified-listing + best-value gate, and listing hunts for this entry are owed."
+},
+{
+partId: 'quarter-window-glass-left', make: 'Volkswagen', model: 'Taos', y0: 2022, y1: 2025,
+title: 'Quarter Window Glass \u2014 Left \u2014 2022\u20132025 Volkswagen Taos',
+oemBrand: 'Volkswagen (OEM reference)', oemPart: 'Quarter Window Glass \u2014 Left - number HELD',
+rows: [
+{ brand: 'Volkswagen (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Volkswagen (OEM reference)', part: 'Quarter Window Glass \u2014 Left - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Volkswagen source read in this build (2026-12-28 Taos 2022-2025 research, batches 2466-2470). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (FWD 8-speed automatic vs AWD 7-speed DSG), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, AWD-driveline, intercooler and sunroof types are REAL/scoped on the catalogued cars, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Volkswagen Taos (US compact crossover SUV) as catalogued for this range; the US engine is the 1.5L EA211 evo2 turbocharged I4 GAS (DNKA), timing-chain driven, with an 8-speed automatic on FWD cars and a 7-speed DSG on AWD cars for 2022-2024 (2025 refresh: 8-speed automatic across the range), electric power steering, liftgate hatch body, four-wheel disc brakes; no US diesel, manual, hybrid or EV variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50676,50682,50694,50711]);
+], [50676,50682,50694,50711,50955]);

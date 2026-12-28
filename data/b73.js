@@ -1096,7 +1096,7 @@ rows: [
 companion: '<b>HELD honestly for 2026:</b> no Porsche primary source read this run prints the 2026 wheel-bolt torque or bolt number, so neither is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2025 layer reports <b>160 Nm (118 ft-lbf)</b> from handbook-based torque tables — labelled carried; if your car\'s manual prints a different figure, the manual wins. The Macan uses wheel BOLTS, not nuts. Tighten in a star pattern with a torque wrench and re-check after fitting. Grey rows are placeholders only.'
 }
 ], [22990,23033,23111]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2129", [
 {
 partId: 'knock-sensor', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Knock Sensor — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1118,7 +1118,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no knock sensor. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36140,38975]);
-RPF_REGISTER("g|2132", [
+RPF_REGISTER("g|2131", [
 {
 partId: 'timing-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Timing Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1140,7 +1140,7 @@ rows: [
 companion: '<b>Verified negative:</b> the 2017-2023 Model 3 is a battery-electric car with no internal-combustion engine - there is no timing cover gasket. (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [36142,38977]);
-RPF_REGISTER("g|2184", [
+RPF_REGISTER("g|2183", [
 {
 partId: 'brake-drum', make: 'Ram', model: '1500', y0: 2019, y1: 2024,
 title: 'Brake Drum — 2019–2024 Ram 1500',
