@@ -829,7 +829,7 @@ rows: [
 companion: 'BMW Group U.S. press release (June 18, 2024, read first-hand this run): <b>DSC including ABS, DTC, Cornering Brake Control and Dynamic Brake Control</b> is standard on both models, networked with xDrive — every one of those systems reads wheel speed, so one sensor fault surfaces across several systems at once. <b>HELD:</b> no source read this run prints a sensor number; diagnose the corner before selling parts, and buy by corner and VIN. Grey rows.'
 }
 ], [22509,22549,22589,22632]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2044", [
 {
 partId: 'turbo-outlet-gasket', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Turbo-to-Catalyst Gasket - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -969,5 +969,15 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued 2022-2025 US Outlander engine is naturally aspirated with no turbocharger - there is no turbo-to-catalyst gasket. (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'turbo-outlet-gasket', make: 'Hyundai', model: 'Venue', y0: 2020, y1: 2025,
+title: 'Turbo-to-Catalyst Gasket \u2014 2020\u20132025 Hyundai Venue (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Turbo-to-Catalyst Gasket - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no turbo-to-catalyst gasket. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31356,34194,35944,36269,38500,38810,39109,39730,41241,42719,43564,44475,46655,49900]);
+], [31356,34194,35944,36269,38500,38810,39109,39730,41241,42719,43564,44475,46655,49900,50517]);

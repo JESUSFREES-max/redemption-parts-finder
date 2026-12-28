@@ -880,7 +880,7 @@ rows: [
 companion: 'System <b>verified for 2026, number held</b>: the genuine 2026 Owner\'s Manual (86595931 C, read first-hand this run) (Cooling System, pp.286-287) states the system is filled with <b>DEX-COOL coolant meeting GM Standard GMW3420, 50/50 with clean drinkable water, good for 5 years or 150,000 mi</b>, and warns anything else can damage the system. Capacities split by engine: <b>15.4 qt gas (L8T) vs 29.0 qt Duramax (L5P)</b> plus the diesel\'s separate low-temperature circuit (supplement p.64) — radiator fitment follows that split and cab/cooling package, held by VIN. No radiator number is printed. Grey rows.'
 }
 ], [20204,20239]);
-RPF_REGISTER("g|2039", [
+RPF_REGISTER("g|2038", [
 {
 partId: 'diverter-valve', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Diverter Valve (Turbo Bypass) - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -1040,9 +1040,19 @@ rows: [
 { brand: 'Mitsubishi (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued 2022-2025 US Outlander engine is naturally aspirated with no turbocharger - there is no diverter valve (turbo bypass). (2022-2025 Mitsubishi Outlander (fourth generation, US crossover SUV) as catalogued for this range; the US engine is the 2.5L I4 GAS (PR25DD, naturally aspirated, direct injection, timing-chain driven) with a CVT only, front-wheel drive or S-AWC all-wheel drive, electric power steering, liftgate SUV body; the Outlander PHEV is a separate model in this catalog, and no US diesel, manual-transmission or turbocharged variant was offered for 2022-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'diverter-valve', make: 'Hyundai', model: 'Venue', y0: 2020, y1: 2025,
+title: 'Diverter Valve (Turbo Bypass) \u2014 2020\u20132025 Hyundai Venue (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Diverter Valve (Turbo Bypass) - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Venue engine is naturally aspirated with no turbocharger - there is no diverter valve (turbo bypass). (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31228,33845,34012,34273,34581,35828,36158,38374,38686,38993,39606,41122,42612,43468,44352,49782]);
-RPF_REGISTER("g|2049", [
+], [31228,33845,34012,34273,34581,35828,36158,38374,38686,38993,39606,41122,42612,43468,44352,49782,50395]);
+RPF_REGISTER("g|2048", [
 {
 partId: 'tire-mobility-kit', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Tire Mobility Kit - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',

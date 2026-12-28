@@ -535,7 +535,7 @@ rows: [
 companion: '<b>Held honestly:</b> a dipstick tube O-ring IS fitted on both engines in this range; no O-ring number was verified in this build, so none is printed - a tube-base oil weep is proven to the O-ring joint before the tube itself is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26110,29857,31104]);
-RPF_REGISTER("g|1964", [
+RPF_REGISTER("g|1963", [
 {
 partId: 'magnetic-oil-drain-plug', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
 title: 'Magnetic Oil Drain Plug — 2016 Honda CR-V (2.4L K24W9)',
@@ -579,7 +579,7 @@ sizeNote: '<b>Thread:</b> M14 x 1.5, 17 mm hex — factory plug <b>90009-R70-A00
 companion: 'The magnetic upgrade for this engine oil drain plug. House pattern: stainless body, strong magnet, fresh washer at every change. The magnet collects the fine ferrous wear metal the filter passes — read what it caught at each oil change and you have a wear trend for the engine. Both listed plugs are M14x1.5 stainless magnetic plugs cross-verified to the factory plug number.'
 }
 ], [26384,27199,31662]);
-RPF_REGISTER("g|2025", [
+RPF_REGISTER("g|2024", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Hybrid Battery Fan Filter - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -920,5 +920,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Bronco Sport is not a hybrid for this generation - there is no hybrid battery fan filter. (2021-2025 Ford Bronco Sport (CX430, US crossover SUV) as catalogued for this range; the US engines are the 1.5L EcoBoost I3 GAS turbo and the 2.0L EcoBoost I4 GAS turbo (Badlands), both timing-chain driven, with an 8-speed automatic only, all-wheel drive standard, electric power steering, liftgate SUV body; no US diesel, manual-transmission, hybrid or EV variant was offered for 2021-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Hyundai', model: 'Venue', y0: 2020, y1: 2025,
+title: 'Hybrid Battery Fan Filter \u2014 2020\u20132025 Hyundai Venue (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Venue is not a hybrid for this generation - there is no hybrid battery fan filter. (2020-2025 Hyundai Venue (QX, US subcompact crossover SUV) as catalogued for this range; the US engine is the 1.6L Smartstream DPI I4 GAS, naturally aspirated and timing-chain driven, with an IVT (CVT) automatic (a 6-speed manual was offered on the 2020 base trim), front-wheel drive only, electric power steering, liftgate hatch body; no US diesel, turbo, hybrid or EV variant was offered for 2020-2025) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093,40705,41004,41305,41907,42206,42779,43352,45115,45433,46092,46411,46727,47043,47352,47659,47958,48258,48847,49280,49582,49968,50271]);
+], [31119,31397,33708,34246,34433,34733,38255,38567,38875,39487,39795,40093,40705,41004,41305,41907,42206,42779,43352,45115,45433,46092,46411,46727,47043,47352,47659,47958,48258,48847,49280,49582,49968,50271,50579]);
