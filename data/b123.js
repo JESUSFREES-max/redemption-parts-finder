@@ -1332,5 +1332,15 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued CX-30 has no hybrid inverter cooling circuit - there is no inverter water pump. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-water-pump', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Inverter Water Pump \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Inverter Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Inverter Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Frontier has no hybrid inverter cooling circuit - there is no inverter water pump. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31113,31312,31456,33833,34294,34604,38085,38397,38708,39318,39628,39935,40542,40846,41145,41747,42045,44985,45257,45919,46242,46558,46877,47190,47498,47802,48104,48698,49805,50114,50418,50763,51072,51389,51709,52038,52365,52684]);
+], [31113,31312,31456,33833,34294,34604,38085,38397,38708,39318,39628,39935,40542,40846,41145,41747,42045,44985,45257,45919,46242,46558,46877,47190,47498,47802,48104,48698,49805,50114,50418,50763,51072,51389,51709,52038,52365,52684,52998]);

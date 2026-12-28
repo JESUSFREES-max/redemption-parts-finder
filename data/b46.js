@@ -1159,8 +1159,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued CX-30 has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'inverter-coolant-hoses', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Inverter Coolant Hoses \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Inverter Coolant Hoses - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Inverter Coolant Hoses - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Frontier has no hybrid inverter cooling circuit - there is no inverter coolant hoses. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31114,31251,31462,34136,34300,34610,38092,38404,38715,39325,39635,39941,40549,40853,41152,41753,42051,44990,45264,45926,46249,46565,46884,47197,47505,47809,48110,48704,49812,50120,50425,50770,51079,51396,51716,52045,52372,52691]);
+], [31114,31251,31462,34136,34300,34610,38092,38404,38715,39325,39635,39941,40549,40853,41152,41753,42051,44990,45264,45926,46249,46565,46884,47197,47505,47809,48110,48704,49812,50120,50425,50770,51079,51396,51716,52045,52372,52691,53005]);
 RPF_REGISTER("g|2020", [
 {
 partId: 'clutch-kit', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
@@ -1561,8 +1571,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> US CX-30s for this generation are automatic only - there is no clutch kit. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'clutch-kit', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Clutch Kit \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Clutch Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Clutch Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> US Frontiers for this generation are automatic only - there is no clutch kit. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31142,36264,36550,36826,38182,38495,38805,39104,39411,39725,40024,40324,40636,40935,41236,41539,41835,42135,42428,42714,43001,43287,43558,43857,44163,44771,45686,46336,46970,47282,47589,47886,48191,48778,49895,50199,51162,52127,52455,52773]);
+], [31142,36264,36550,36826,38182,38495,38805,39104,39411,39725,40024,40324,40636,40935,41236,41539,41835,42135,42428,42714,43001,43287,43558,43857,44163,44771,45686,46336,46970,47282,47589,47886,48191,48778,49895,50199,51162,52127,52455,52773,53086]);
 RPF_REGISTER("g|2135", [
 {
 partId: 'oil-filter-housing-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

@@ -1025,8 +1025,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued diesel Yukon uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler coolant. (2021-2024 GMC Yukon (T1XX full-size SUV) as catalogued for this range; the engines are the 5.3L V8 GAS, the 6.2L V8 GAS and the 3.0L Duramax Turbo Diesel I6 DIESEL, with a 10-speed automatic transmission only, rear-wheel drive or four-wheel drive, electric power steering, a liftgate SUV body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was offered for 2021-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Intercooler Coolant \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Frontier is naturally aspirated with no intercooler circuit - there is no intercooler coolant. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31311,31455,34135,34522,34603,35254,35849,36179,38396,38707,39015,39317,39627,39934,40232,40541,40845,41144,43206,43486,44374,44984,45256,45592,45918,46241,46557,46876,47189,47497,47801,48103,48400,48697,48988,49279,49582,49804,50113,50417,51071,51388,51708,52037,52364]);
+], [31311,31455,34135,34522,34603,35254,35849,36179,38396,38707,39015,39317,39627,39934,40232,40541,40845,41144,43206,43486,44374,44984,45256,45592,45918,46241,46557,46876,47189,47497,47801,48103,48400,48697,48988,49279,49582,49804,50113,50417,51071,51388,51708,52037,52364,52997]);
 RPF_REGISTER("g|2107", [
 {
 partId: 'rear-axle-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,

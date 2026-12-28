@@ -1681,8 +1681,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the CX-30 is a hatchback with a liftgate - there is no trunk lid. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Trunk Lid \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Frontier is a pickup with a tailgate - there is no trunk lid. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602,50943,51260,51580,52236,52556,52869]);
+], [32395,32497,32801,33004,33215,33749,34059,34459,34755,34966,35190,35412,35627,35735,36640,36910,37017,37125,37671,38281,38593,38900,39513,39820,40118,40422,41029,41330,41634,41932,42520,42803,43092,43376,43639,43954,44259,44566,45136,46437,47069,47377,47684,48873,49714,49994,50297,50602,50943,51260,51580,52236,52556,52869,53181]);
 RPF_REGISTER("g|2075", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

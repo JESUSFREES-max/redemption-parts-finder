@@ -1333,8 +1333,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued CX-30 engines are coil-on-plug - there is no distributor cap & rotor. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'distributor-cap-rotor', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Distributor Cap & Rotor \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Distributor Cap & Rotor - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Distributor Cap & Rotor - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Frontier engine is coil-on-plug - there is no distributor cap & rotor. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31137,34345,34656,35909,36234,36524,36803,37553,37854,38152,38464,38775,39073,39380,39695,39994,40295,40606,40905,41207,41509,41806,43261,43532,43827,44133,44440,44741,45028,45319,45655,45981,46305,46619,46939,47252,47559,47857,48161,48454,48748,49038,49198,49497,49865,50171,50482,50817,51132,51767,52096,52425,52743]);
+], [31137,34345,34656,35909,36234,36524,36803,37553,37854,38152,38464,38775,39073,39380,39695,39994,40295,40606,40905,41207,41509,41806,43261,43532,43827,44133,44440,44741,45028,45319,45655,45981,46305,46619,46939,47252,47559,47857,48161,48454,48748,49038,49198,49497,49865,50171,50482,50817,51132,51767,52096,52425,52743,53056]);
 RPF_REGISTER("g|2109", [
 {
 partId: 'transfer-case-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,

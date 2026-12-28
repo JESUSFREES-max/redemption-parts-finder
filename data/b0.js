@@ -1362,8 +1362,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued turbo CX-30 uses an air-to-air intercooler with no liquid intercooler circuit - there is no intercooler water pump. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-water-pump', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Intercooler Water Pump \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Intercooler Water Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Intercooler Water Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Frontier is naturally aspirated with no intercooler circuit - there is no intercooler water pump. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31310,31454,33835,34006,34293,34602,35253,35848,38395,38706,39316,39626,39933,40231,40540,40844,41143,43205,43485,44373,44983,45255,45591,45917,46240,46556,46875,47188,47496,47800,48102,48399,48696,48987,49280,49583,49803,50112,50416,51070,51387,51707,52036,52363,52683]);
+], [31310,31454,33835,34006,34293,34602,35253,35848,38395,38706,39316,39626,39933,40231,40540,40844,41143,43205,43485,44373,44983,45255,45591,45917,46240,46556,46875,47188,47496,47800,48102,48399,48696,48987,49280,49583,49803,50112,50416,51070,51387,51707,52036,52363,52683,52996]);
 RPF_REGISTER("g|2068", [
 {
 partId: 'timing-chain', make: 'Toyota', model: 'Tacoma', engine: '3.4L 5VZ-FE', y0: 1995, y1: 2004,
@@ -1519,5 +1529,15 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Mazda source read in this build (2026-12-28 CX-30 2020-2024 research, batches 2496-2500). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.5L / 2.5L Turbo), drivetrain (FWD vs AWD), trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The turbocharger type is REAL on the 2.5 Turbo and stays HELD, never a blanket negative. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'front-door-quarter-glass-right', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Front Door Fixed Glass \u2014 Right \u2014 2022\u20132024 Nissan Frontier',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Front Door Fixed Glass \u2014 Right - number HELD',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Front Door Fixed Glass \u2014 Right - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-28 Frontier 2022-2024 research, batches 2501-2505). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drivetrain (RWD vs 4WD), cab/bed, trim, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. The power-steering pump, leaf spring and tailgate types are REAL on this truck and stay HELD, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [50958,51275,51595,51924,52251,52571,52884]);
+], [50958,51275,51595,51924,52251,52571,52884,53196]);

@@ -1193,5 +1193,15 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued CX-30 automatic transmission is sealed with no service transmission dipstick. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Transmission Dipstick \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Frontier automatic transmission is sealed with no service transmission dipstick. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34838,34944,35116,35166,35280,35388,35496,35711,36268,36829,37586,37886,38186,39108,39415,42139,43561,45056,45354,45690,46016,46340,46654,46974,47286,47593,47890,48195,48487,48782,49899,50203,50516,50851,51166,51802,52131,52459,52777]);
+], [34838,34944,35116,35166,35280,35388,35496,35711,36268,36829,37586,37886,38186,39108,39415,42139,43561,45056,45354,45690,46016,46340,46654,46974,47286,47593,47890,48195,48487,48782,49899,50203,50516,50851,51166,51802,52131,52459,52777,53090]);

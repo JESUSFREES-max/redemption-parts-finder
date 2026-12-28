@@ -848,8 +848,18 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the CX-30 is not a hybrid for this generation in the US - there is no hybrid battery cooling fan. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Hybrid Battery Cooling Fan \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Frontier is not a hybrid for this generation in the US - there is no hybrid battery cooling fan. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34237,34424,34724,38244,38556,38864,39476,39784,40082,40694,40993,41294,41896,42195,42768,43341,45104,45422,46081,46400,46716,47032,47341,47648,47947,48247,48836,49269,49571,49957,50260,50568,50907,51224,51543,51869,52196,52518,52832]);
+], [31118,31396,34237,34424,34724,38244,38556,38864,39476,39784,40082,40694,40993,41294,41896,42195,42768,43341,45104,45422,46081,46400,46716,47032,47341,47648,47947,48247,48836,49269,49571,49957,50260,50568,50907,51224,51543,51869,52196,52518,52832,53145]);
 RPF_REGISTER("g|2108", [
 {
 partId: 'rear-differential-fluid', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,

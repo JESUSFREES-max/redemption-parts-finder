@@ -1000,5 +1000,15 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the CX-30 is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Hybrid Battery Fan Filter \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Hybrid Battery Fan Filter - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Frontier is not a hybrid for this generation in the US - there is no hybrid battery fan filter. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31119,31397,33700,34238,34425,34725,38245,38557,38865,39477,39785,40083,40695,40994,41295,41897,42196,42769,43342,45105,45423,46082,46401,46717,47033,47342,47649,47948,48248,48837,49270,49572,49958,50261,50569,50908,51225,51544,51870,52197,52519,52833]);
+], [31119,31397,33700,34238,34425,34725,38245,38557,38865,39477,39785,40083,40695,40994,41295,41897,42196,42769,43342,45105,45423,46082,46401,46717,47033,47342,47649,47948,48248,48837,49270,49572,49958,50261,50569,50908,51225,51544,51870,52197,52519,52833,53146]);

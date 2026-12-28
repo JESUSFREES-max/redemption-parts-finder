@@ -1149,5 +1149,15 @@ rows: [
 { brand: 'Mazda (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> all catalogued CX-30 engines are timing-chain driven - there is no timing belt kit. (2020-2024 Mazda CX-30 (DM subcompact crossover SUV) as catalogued for this range; the engines are the 2.5L Skyactiv-G I4 GAS and the 2.5L Skyactiv-G Turbo I4 GAS (2021 and later), with a 6-speed automatic transmission only in the US, front-wheel drive or all-wheel drive, electric power steering, a liftgate hatch body, coil springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2020-2024) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'timing-belt-kit', make: 'Nissan', model: 'Frontier', y0: 2022, y1: 2024,
+title: 'Timing Belt Kit \u2014 2022\u20132024 Nissan Frontier (NOT EQUIPPED)',
+oemBrand: 'Nissan (OEM reference)', oemPart: 'Timing Belt Kit - NOT EQUIPPED',
+rows: [
+{ brand: 'Nissan (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Nissan (OEM reference)', part: 'Timing Belt Kit - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Frontier engine is timing-chain driven - there is no timing belt kit. (2022-2024 Nissan Frontier (D41 third-generation midsize pickup) as catalogued for this range; the engine is the 3.8L VQ38DD V6 GAS, with a 9-speed automatic transmission only in the US, rear-wheel drive or four-wheel drive, hydraulic power steering, a tailgate pickup body, rear leaf springs and four-wheel disc brakes; no hybrid, PHEV or EV variant was sold in the US for 2022-2024, and the engine is naturally aspirated) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31088,31210,31407,33389,33390,33836,33953,33974,35800,36130,36428,36718,37448,37750,38034,38346,38965,39267,39885,40183,40492,40795,41094,43162,43441,44019,44324,44631,44938,45206,45542,45868,46191,46507,46826,47139,47447,47754,48054,48353,48650,48941,49381,49695,49754,50064,50367,51021,51338,52314,52634]);
+], [31088,31210,31407,33389,33390,33836,33953,33974,35800,36130,36428,36718,37448,37750,38034,38346,38965,39267,39885,40183,40492,40795,41094,43162,43441,44019,44324,44631,44938,45206,45542,45868,46191,46507,46826,47139,47447,47754,48054,48353,48650,48941,49381,49695,49754,50064,50367,51021,51338,52314,52634,52947]);
