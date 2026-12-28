@@ -899,7 +899,7 @@ rows: [
 companion: 'Spec entry — <b>verified for 2026</b> in the genuine 2026 owner\'s manual\'s bulb chart (printed p.480): <b>low-series headlamp H11L/9005LL, 62/69 W; fog lamp H11 62 W or LED; mid/high-series headlamps are LED assemblies, not a bulb swap</b>. Headlamp bulbs must carry an authorized D.O.T. marking per the book. Confirm your truck\'s series first — most higher-trim 2026 trucks have no replaceable headlight bulb at all. Grey rows.'
 }
 ], [19707,19749,19917]);
-RPF_REGISTER("g|2051", [
+RPF_REGISTER("g|2046", [
 {
 partId: 'wiper-blades-rear', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
 title: 'Rear Wiper Blade - 2016-2023 Toyota Tacoma (NOT EQUIPPED)',
@@ -949,9 +949,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Rear Wiper Blade - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the K5 is a sedan with no rear wiper - there are no rear wiper blade. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'wiper-blades-rear', make: 'Hyundai', model: 'Elantra', y0: 2021, y1: 2025,
+title: 'Rear Wiper Blade \u2014 2021\u20132025 Hyundai Elantra (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Rear Wiper Blade - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Rear Wiper Blade - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Rear Wiper Blade - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Elantra is a sedan with no rear wiper - there are no rear wiper blade. (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31268,34174,34422,40694,48247]);
-RPF_REGISTER("g|2118", [
+], [31268,34174,34422,40694,48247,48544]);
+RPF_REGISTER("g|2113", [
 {
 partId: 'cam-follower', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
 title: 'HPFP Cam Follower — 1999–2006 Chevrolet Silverado 1500 (NOT EQUIPPED)',

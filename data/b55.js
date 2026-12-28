@@ -1036,7 +1036,7 @@ rows: [
 companion: '<b>Interval verified for 2026, number held:</b> the genuine 2026 Duramax supplement\'s Maintenance Schedule (p.60) reads <b>Replace fuel filter every 36,000 km (22,500 mi), or every two years, or when the CHANGE FUEL FILTER message comes on, whichever comes first</b> — sooner with biodiesel use, excessive dust, off-road or extended towing (towing is this truck\'s home ground — do not stretch it). The supplement carries a full Fuel Filter Replacement procedure (p.24) and a fuel filter life display. <b>No filter part number is printed in the 2026 books read</b>, so none is headlined — confirm by VIN. Grey rows are placeholders only.'
 }
 ], [19615,19783]);
-RPF_REGISTER("g|1985", [
+RPF_REGISTER("g|1982", [
 {
 partId: 'ev-system-coolant', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'EV System Coolant - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1256,9 +1256,19 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'EV System Coolant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Malibu 2016-2022 research, batches 2380-2384). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L Turbo / 2.0L Turbo / 1.8L Hybrid 2016-2019), transmission (automatic vs CVT), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger types are REAL on the 1.5L and 2.0L turbo engines, timing-chain types are REAL on every catalogued Malibu engine, and hybrid/inverter types are REAL on the 1.8L Hybrid cars only, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'ev-system-coolant', make: 'Hyundai', model: 'Elantra', y0: 2021, y1: 2025,
+title: 'EV System Coolant \u2014 2021\u20132025 Hyundai Elantra',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'EV System Coolant - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'EV System Coolant - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'EV System Coolant - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Elantra 2021-2025 research, batches 2425-2429). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0 MPI vs hybrid vs 1.6T N Line vs 2.0T N), trim, transmission, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, clutch/manual and sunroof types are REAL on the catalogued cars, and trunk types are REAL, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26679,29217,29408,30179,30400,31883,35978,36298,36583,36858,37614,37914,40359,41571,42461,43034,43590,43890,44196,44503,44806,45724]);
-RPF_REGISTER("g|1998", [
+], [26679,29217,29408,30179,30400,31883,35978,36298,36583,36858,37614,37914,40359,41571,42461,43034,43590,43890,44196,44503,44806,45724,48518]);
+RPF_REGISTER("g|1993", [
 {
 partId: 'power-steering-fluid', make: 'Kia', model: 'Sorento', y0: 2018, y1: 2018,
 title: 'Power Steering Fluid - 2018 Kia Sorento 2.4L GDI (HELD)',
@@ -1458,9 +1468,19 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-27 Sentra 2020-2025 research, batches 2415-2419). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim (S vs SV vs SR), model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain and sunroof types are REAL on the catalogued cars, trunk types are REAL, and rear brake drum/shoe types are trim-split HELD (base S listings report rear drums, most trims rear disc), never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'power-steering-fluid', make: 'Hyundai', model: 'Elantra', y0: 2021, y1: 2025,
+title: 'Power Steering Fluid \u2014 2021\u20132025 Hyundai Elantra',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Power Steering Fluid - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Power Steering Fluid - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Elantra 2021-2025 research, batches 2425-2429). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0 MPI vs hybrid vs 1.6T N Line vs 2.0T N), trim, transmission, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, clutch/manual and sunroof types are REAL on the catalogued cars, and trunk types are REAL, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [27724,27937,28195,28408,29009,29412,29596,30407,34147,34549,37748,38221,40364,41576,43895,45395,45731,46054,47627,47926]);
-RPF_REGISTER("g|2017", [
+], [27724,27937,28195,28408,29009,29412,29596,30407,34147,34549,37748,38221,40364,41576,43895,45395,45731,46054,47627,47926,48523]);
+RPF_REGISTER("g|2012", [
 {
 partId: 'turbo-outlet-o-ring', make: 'Honda', model: 'Civic', y0: 2016, y1: 2021,
 title: 'Turbo Outlet O-Ring - 2016-2021 Honda Civic (HELD)',
@@ -1502,7 +1522,7 @@ rows: [
 companion: '<b>Held honestly:</b> turbo outlet sealing IS fitted on the KR15DDT (2022-2025) and does not exist on the PR25DD (2021); no O-ring number was verified in this build, so none is printed - an outlet leak is proven by boost / soot / whistle evidence at the joint before the turbo is condemned. (engines differ - 2.5L PR25DD for 2021, and 1.5L VC-Turbo KR15DDT for 2022-2025 in the US range catalogued here; AWD/FWD and trim differ - the engine and driveline fitted to the actual vehicle are the referee) Held honestly: no number for this part was verified in a primary Nissan source read in this build (the 2026-12-22 whole-car research for batches 1852-1854). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [29851,30513,30894,31110]);
-RPF_REGISTER("g|2185", [
+RPF_REGISTER("g|2180", [
 {
 partId: 'transmission-fluid-manual', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Manual Transmission Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

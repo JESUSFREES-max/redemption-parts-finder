@@ -822,7 +822,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Audi primary source read this run prints the 2026 cabin element number, so none is headlined. CARRIED CONTEXT (labelled, not 2026 verification): this catalog\'s live 2015-2020 A3 layer verifies <b>5Q0819644A</b> (upgraded 5Q0819653) for the 8V car — confirm by VIN or match the filter removed, including plain vs activated-carbon type. Grey rows are placeholders only.'
 }
 ], [22851,22929,22951,23189]);
-RPF_REGISTER("g|2044", [
+RPF_REGISTER("g|2039", [
 {
 partId: 'e-lsd-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'e-LSD Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1024,7 +1024,7 @@ rows: [
 companion: '<b>Verified negative:</b> the catalogued AWD system has no e-LSD - the rear electric motor unit takes its own rear-transaxle-fluid type. (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31181,31368,34157,34391,34695,35967,37605,37905,38206,38519,38829,39435,39749,40048,40349,40660,40958,41260,43311,43582]);
-RPF_REGISTER("g|2045", [
+RPF_REGISTER("g|2040", [
 {
 partId: 'reduction-gear-fluid', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Reduction Gear Fluid - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -1234,9 +1234,19 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no EV version was offered on this US K5 generation - there is no reduction gear fluid. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'reduction-gear-fluid', make: 'Hyundai', model: 'Elantra', y0: 2021, y1: 2025,
+title: 'Reduction Gear Fluid \u2014 2021\u20132025 Hyundai Elantra (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Reduction Gear Fluid - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Reduction Gear Fluid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no EV version was offered on this US Elantra generation - there is no reduction gear fluid. (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448,39761,40059,40671,40969,41271,47008,47317,47624,47923,48225]);
-RPF_REGISTER("g|2136", [
+], [31187,31378,34158,34402,34705,37615,37915,38218,38531,38841,39448,39761,40059,40671,40969,41271,47008,47317,47624,47923,48225,48520]);
+RPF_REGISTER("g|2131", [
 {
 partId: 'valve-cover-gasket', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Valve Cover Gasket — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

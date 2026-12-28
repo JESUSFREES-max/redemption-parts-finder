@@ -772,7 +772,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no BMW primary source read this run prints this for the 2026 car, and the 2026 Owner\'s Manual was not publicly accessible this run (BMW manuals are served by VIN / the My BMW app; only the 2019 G07 book surfaced in search and was NOT used), so no 2026 filter number is printed. Carried context: this catalog held the LCI B58 filter number at the 2025 scope too and orders it by VIN — a secondary database number for this engine was NOT used, as that source itself flags the figure as the 2025 one. Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [22649,22892]);
-RPF_REGISTER("g|1990", [
+RPF_REGISTER("g|1986", [
 {
 partId: 'hybrid-battery-fan-filter', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Hybrid Battery Fan Filter - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1012,5 +1012,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Hybrid Battery Fan Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Malibu 2016-2022 research, batches 2380-2384). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L Turbo / 2.0L Turbo / 1.8L Hybrid 2016-2019), transmission (automatic vs CVT), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger types are REAL on the 1.5L and 2.0L turbo engines, timing-chain types are REAL on every catalogued Malibu engine, and hybrid/inverter types are REAL on the 1.8L Hybrid cars only, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'hybrid-battery-fan-filter', make: 'Hyundai', model: 'Elantra', y0: 2021, y1: 2025,
+title: 'Hybrid Battery Fan Filter \u2014 2021\u20132025 Hyundai Elantra',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hybrid Battery Fan Filter - number HELD',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Battery Fan Filter - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Battery Fan Filter - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Elantra 2021-2025 research, batches 2425-2429). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (2.0 MPI vs hybrid vs 1.6T N Line vs 2.0T N), trim, transmission, model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo, hybrid, clutch/manual and sunroof types are REAL on the catalogued cars, and trunk types are REAL, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26696,29247,29438,29797,30222,30443,30837,31923,36019,36334,36618,36892,37646,37945,39178,40395,41608,42496,43068,43929,44233,44541,44843,45769]);
+], [26696,29247,29438,29797,30222,30443,30837,31923,36019,36334,36618,36892,37646,37945,39178,40395,41608,42496,43068,43929,44233,44541,44843,45769,48555]);

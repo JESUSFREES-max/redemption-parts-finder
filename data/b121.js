@@ -676,7 +676,7 @@ rows: [
 companion: '<b>HELD honestly:</b> no Volkswagen primary source read this run prints a wiper motor number for the 2026 car. Numbers HELD by position and VIN — diagnose before selling parts, as a rain-sensor or linkage fault can present as a motor complaint. Grey rows are placeholders only.'
 }
 ], [22524,22564,22604]);
-RPF_REGISTER("g|2032", [
+RPF_REGISTER("g|2027", [
 {
 partId: 'ev-system-coolant', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'EV System Coolant - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -959,7 +959,7 @@ rows: [
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US K5 generation - there is no ev system coolant. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31116,31253,34235,34400,34703,38216,38529,38839,39446,39759,40057,40669,40967,41269,41870,42169,42746,43319,45083,45388,46049,46372,46686,47006,47315,47622,47921,48223]);
-RPF_REGISTER("g|2130", [
+RPF_REGISTER("g|2125", [
 {
 partId: 'power-steering-fluid', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Power Steering Fluid — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

@@ -858,260 +858,7 @@ rows: [
 companion: 'Verified for 2024 from the car\'s own book, read first-hand this run: the <b>2024 X5 Owner\'s Manual (part no. 01405A7D5F9 - II/23), washer fluid, pp.369-370</b> — <b>all spray nozzles are supplied from one tank</b>; use a <b>mixture of tap water and windshield washer concentrate</b>, and if desired a concentrate containing antifreeze can be used; <b>use of BMW\'s Windshield Washer Concentrate or the equivalent is recommended</b>; <b>recommended minimum fill quantity 0.4 US gal / 2 liters</b>; and the book warns that undiluted concentrate or alcohol-based antifreeze can cause incorrect level readings below +5 °F / -15 °C. <b>HELD inside this entry — total reservoir capacity:</b> the pages read print a minimum fill quantity, NOT a total capacity, so no gallon total is headlined. <b>Not carried, disclosed:</b> the live 2024 X7 layer headlines the same minimum-fill figure from the X7\'s own book — the figure here rests on the X5 book itself, and this entry replaces the live 2026 layer\'s held washer record for the 2024 car only. US mixture ratios are EPA/state regulated — follow the container. Grey rows by design — this entry exists so the spec is on the record.'
 }
 ], [25087,25116]);
-RPF_REGISTER("g|1978", [
-{
-partId: 'inverter-radiator', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
-title: 'Hybrid Inverter Radiator - 2011 Lexus RX 450h 3.5L V6 Hybrid (HELD)',
-oemBrand: 'Lexus', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Lexus', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a hybrid inverter radiator IS fitted - Lexus calls it the power control unit coolant radiator. It belongs to the INVERTER cooling loop, which is completely separate from the engine cooling loop: the 2011 RX 450h Service Manual (Operation CHARM, DTC P0A93-346, for this exact car - 2011 RX 450h AWD V6-3.5L 2GR-FXE Hybrid) states the inverter is cooled by a special cooling system consisting of an electric inverter water pump assembly, the cooling fan, and a radiator, and that this cooling system is independent of the engine cooling system; the Owners Manual engine-compartment list likewise names the Power control unit coolant radiator separately from the engine Radiator, and the Toyota EPC carries a dedicated Inverter Cooling group (8432) for this car. Trap, stated so it is not misread: the one Toyota Genuine product page read in full in this build for an inverter Radiator Assembly describes the part generically as an inverter-cooling heat exchanger but shows no fitment tying it to the 2011 RX 450h - that does NOT verify a number for this car, so its number is not printed here, and inverter-radiator numbers in aftermarket/secondary listings are not printed either. Confirm by VIN before ordering; never substitute the engine radiator for this part. Held honestly: no number for this part was verified in a primary Lexus/Toyota source read in this build (the 2026-12-18 whole-car research for this batch: Toyota EPC US catalogue 521430 group index, the 2011 RX 450h 2GR-FXE Service Manual via Operation CHARM, the Lexus RX 450h Owners Manual, parts.lexus.com, and autoparts.toyota.com) - no primary source read tied a number to the 2011 RX 450h, so no number is printed rather than guessed. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Lexus', model: 'CT 200h', motor: 'Hybrid', y0: 2011, y1: 2017,
-title: 'Hybrid Inverter Radiator — 2011–2017 Lexus CT 200h (1.8L Hybrid) (HELD)',
-oemBrand: 'Lexus (OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Lexus (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Lexus (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> the hybrid inverter cooling radiator / sub-radiator arrangement for this car was not verified in this build - which core the specific car carries for the inverter loop is confirmed by VIN before ordering; the inverter loop is bled and filled to the hybrid procedure after any opening. Held honestly: no number for this part was verified in a primary Toyota/Lexus source read in this build (the 2026-12-20 whole-car research for batches 1649-1653, CT 200h 2ZR-FXE engine and cooling). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Toyota', model: 'Camry', y0: 2018, y1: 2024,
-title: 'Hybrid Inverter Radiator - 2018-2024 Toyota Camry (HELD)',
-oemBrand: 'Toyota (OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Toyota (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> HYBRID ONLY: an inverter radiator IS fitted on Hybrid models only - gas models have no inverter cooling circuit and nothing to buy here. Its number was not verified in this build - a radiator is condemned on proven leak evidence in the inverter loop, which is bled separately from the engine loop. Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-21 whole-car research for batches 1706-1710). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Ford', model: 'F-150', y0: 2021, y1: 2024,
-title: 'Hybrid Inverter Radiator - 2021-2024 Ford F-150 (HELD)',
-oemBrand: 'Ford (OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Ford (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> power-electronics cooling IS fitted on the electrified forms only - the PowerBoost hybrid and the Lightning carry a separate low-temperature cooling circuit for the inverter / power electronics (the gasoline-only forms have no inverter and nothing to buy here); no radiator number was verified in this build, so none is printed. (engines differ - 3.3L V6, 2.7L / 3.5L EcoBoost V6, 5.0L V8, 3.5L PowerBoost hybrid, Raptor and Lightning forms - the engine fitted to the actual truck is the referee) Held honestly: no number for this part was verified in a primary Ford source read in this build (the 2026-12-21 whole-car research for batches 1774-1778). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Honda', model: 'CR-V', y0: 2017, y1: 2022,
-title: 'Hybrid Inverter Radiator - 2017-2022 Honda CR-V (HELD)',
-oemBrand: 'Honda (OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Honda (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true },
-],
-companion: '<b>Held honestly:</b> a separate inverter radiator IS fitted on the 2020-2022 Hybrid forms only in this range, cooling the two-motor hybrid inverter circuit; the gasoline forms have no inverter and no such radiator; no number was verified in this build, so none is printed - whether one exists follows the powertrain fitted to the actual vehicle, which is the referee. (engines differ - 2.4L naturally aspirated I4 on the 2017-2019 LX, 1.5L turbocharged I4 on most 2017-2022 forms, and the 2.0L two-motor hybrid on 2020-2022 Hybrid forms in the US range catalogued here; the turbocharger applies to the 1.5L forms only; FWD and AWD differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Honda source read in this build (the 2026-12-23 whole-car research for batches 1920-1923). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,
-title: 'Hybrid Inverter Radiator — 1999–2006 Chevrolet Silverado 1500',
-oemBrand: 'ACDelco (GM OEM)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'ACDelco (GM OEM)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'SPLIT: NOT EQUIPPED on non-hybrid trucks. The 2004-2006 Parallel Hybrid Truck (RPO HP2) has an SGCM radiator / SGCM coolant circuit (GM Hybrid Manual). Held as hybrid-only under SGCM naming: no number verified in a primary GM source in this build (2026-12-25, batches 2078-2081). Confirm by VIN / RPO HP2 before ordering. Grey rows - live rows owed.'
-},
-{
-partId: 'inverter-radiator', make: 'Toyota', model: 'Corolla', y0: 2020, y1: 2024,
-title: 'Hybrid Inverter Radiator — 2020–2024 Toyota Corolla',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Corolla research, batches 2193-2198). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. HYBRID SPLIT: this radiator serves the hybrid inverter cooling circuit on Hybrid models only; gasoline-only Corollas have no inverter radiator. (2020-2024 Toyota Corolla, E210, engines as catalogued in this range - 1.8L 2ZR-FAE GAS, 2.0L M20A-FKS GAS and 1.8L 2ZR-FXE Hybrid GAS, CVT or 6-speed manual on 2020-2022 SE, FWD, sedan and hatchback) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
-title: 'Hybrid Inverter Radiator — 2020–2024 Tesla Model Y',
-oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Tesla (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Tesla (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model Y research, batches 2206-2211). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, trim, motor configuration and build date in this range - the vehicle fitted is the referee, proven before ordering. (2020-2024 Tesla Model Y, battery-electric, single-motor RWD or dual-motor AWD as catalogued in this range, single-speed drive units, liftback crossover) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Toyota', model: 'Highlander', y0: 2020, y1: 2024,
-title: 'Hybrid Inverter Radiator — 2020–2024 Toyota Highlander',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-26 Highlander research, batches 2212-2216). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year and engine in this range - 2020-2022 V6, 2023-2024 turbo, and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2020-2024 Toyota Highlander (XU70), 3.5L 2GR-FKS V6 GAS (2020-2022), 2.4L T24A-FTS turbo GAS (2023-2024) or 2.5L A25A-FXS Hybrid GAS, FWD or AWD, 8-speed automatic (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Honda', model: 'CR-V', y0: 2023, y1: 2025,
-title: 'Hybrid Inverter Radiator — 2023–2025 Honda CR-V',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '—', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 CR-V research, batches 2217-2221). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and drivetrain in this range - 1.5L turbo gas and 2.0L Hybrid take different parts for many types, FWD vs AWD likewise, and the vehicle fitted is the referee, proven before ordering. (2023-2025 Honda CR-V (6th generation), 1.5L L15BE turbo GAS or 2.0L Hybrid GAS (e:HEV), FWD or AWD, CVT (gas) / eCVT (hybrid) as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Jeep', model: 'Wrangler', y0: 2018, y1: 2024,
-title: 'Hybrid Inverter Radiator \u2014 2018\u20132024 Jeep Wrangler JL',
-oemBrand: 'Mopar (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Mopar (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Mopar (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-26 Wrangler JL research, batches 2242-2246). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine, doors and drivetrain in this range - GAS, DIESEL and 4xe take different parts for many types, 2-door vs 4-door Unlimited likewise, and the vehicle fitted is the referee, proven before ordering. (2018-2024 Jeep Wrangler (JL), 3.6L Pentastar V6 GAS / 2.0L Turbo GAS (incl. 4xe plug-in hybrid 2021-2024) / 3.0L EcoDiesel V6 DIESEL (2020-2023) / 6.4L HEMI V8 GAS Rubicon 392 (2021-2024), 2-door or 4-door Unlimited, 4WD, 6-speed manual or 8-speed automatic as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-// Batch 2248: Honda Accord 2018-2022 (10th gen) whole-car build - 2026-12-26
-{
-partId: 'inverter-radiator', make: 'Honda', model: 'Accord', y0: 2018, y1: 2022,
-title: 'Hybrid Inverter Radiator \u2014 2018\u20132022 Honda Accord',
-oemBrand: 'Honda (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Honda (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Honda (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Honda source read in this build (2026-12-26 Accord 10th-generation research, batches 2247-2251). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, engine and trim in this range - 1.5T, 2.0T and Hybrid take different parts for many types, and the vehicle fitted is the referee, proven before ordering. (2018-2022 Honda Accord sedan (10th generation), 1.5L Turbo GAS (CVT or 6-speed manual 2018-2020) / 2.0L Turbo GAS (10-speed automatic or 6-speed manual 2018-2020) / 2.0L Hybrid GAS-electric (e-CVT, 2018-2022), front-wheel drive as catalogued in this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Tesla', model: 'Model 3', y0: 2017, y1: 2023,
-title: 'Hybrid Inverter Radiator \u2014 2017\u20132023 Tesla Model 3',
-oemBrand: 'Tesla (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Tesla (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Tesla (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Tesla source read in this build (2026-12-26 Model 3 2017-2023 research, batches 2267-2271). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by year, motor (RWD vs dual-motor AWD), trim (Standard / Long Range / Performance) and the 2021 facelift take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Tesla Model 3 battery-electric sedan (single-motor RWD or dual-motor AWD, single-speed reduction gear, fixed glass roof, trunk - no liftgate or tailgate) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Ford', model: 'Escape', y0: 2020, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2020\u20132025 Ford Escape',
-oemBrand: 'Ford (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-26 Escape 2020-2025 research, batches 2287-2291). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. POWERTRAIN SCOPING: the inverter cooling circuit is REAL on the 2.5L Hybrid and Plug-In Hybrid cars (their coolant system is a two-circuit system per the catalogued coolant entries); gasoline-only cars have no inverter - HELD, not a generation negative. Fitment splits by powertrain (1.5L EcoBoost / 2.0L EcoBoost 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid), transmission (8F24 vs 8F35 vs eCVT), drivetrain (FWD vs AWD - AWD-only hardware such as the power transfer unit and rear drive unit does not exist on FWD cars), year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Escape compact SUV (1.5L EcoBoost GAS / 2.0L EcoBoost GAS 2020-2022 / 2.5L Hybrid / 2.5L Plug-In Hybrid (PHEV, 2021-2025), 8-speed automatic (8F24 / 8F35) on gasoline cars / eCVT on hybrid and PHEV cars, FWD / AWD (AWD via power transfer unit + disconnect rear drive unit), electric power steering as catalogued) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Ford', model: 'Explorer', y0: 2020, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2020\u20132025 Ford Explorer',
-oemBrand: 'Ford (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Ford (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Ford source read in this build (2026-12-27 Explorer 2020-2025 research, batches 2309-2313). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. HYBRID SCOPING: the 3.3L gasoline and 3.3L HEV powertrains exist in the catalogued material only as Police/fleet units explicitly not built as retail here - no retail hybrid entry is catalogued for this generation, so this type is HELD with that scoping, never closed as a generation negative in this build. Fitment splits by engine (2.3L EcoBoost / 3.0L EcoBoost ST-Platinum), the 2025 facelift, model year (2020 vs 2021+ oil spec) and drive (RWD / 4WD) take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Ford Explorer mid-size SUV (2.3L EcoBoost GAS turbo I4 / 3.0L EcoBoost GAS twin-turbo V6 (ST/Platinum) as catalogued retail powertrains, 10-speed automatic only, rear-wheel drive base with 4WD variant, 4-wheel disc with electronic parking brake) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Hyundai', model: 'Santa Fe', y0: 2021, y1: 2023,
-title: 'Hybrid Inverter Radiator \u2014 2021\u20132023 Hyundai Santa Fe',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Santa Fe 2021-2023 research, batches 2324-2328). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L GAS 2021-2023 / 2.5L Turbo GAS with DCT / 1.6L Turbo Hybrid and Plug-in Hybrid), drive (FWD vs HTRAC AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types - hybrid-system types are hybrid/PHEV-scoped only, turbo hardware is 2.5T/1.6T-scoped, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2023 Hyundai Santa Fe (TM facelift) (gasoline and hybrid powertrains as catalogued: 2.5L Smartstream GDI GAS / 2.5L Turbo GAS with 8-speed wet DCT / 1.6L Turbo Hybrid and Plug-in Hybrid with 6-speed automatic, no diesel and no manual transmission catalogued, front-wheel drive or HTRAC all-wheel drive with transfer case and rear differential on AWD only, electric power steering MDPS - no fluid, 4-wheel disc brakes with electric parking brake, DOT 4 brake fluid specified, R-1234yf refrigerant, LED headlamps) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Kia', model: 'Telluride', y0: 2020, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2020\u20132025 Kia Telluride',
-oemBrand: 'Kia (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Kia (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Telluride 2020-2025 research, batches 2329-2333). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Kia Telluride (3.8L V6 GDI gasoline only as catalogued - no diesel, no turbocharged and no hybrid or electric variant in this range, 8-speed automatic only, front-wheel drive or all-wheel drive, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes, DOT 4 brake fluid preferred where the year split allows (2020-2021 cars specify DOT 3 or DOT 4; 2022-2025 specify DOT 4 LV - see the brake-fluid entries), R-1234yf refrigerant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Hyundai', model: 'Tucson', y0: 2022, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2022\u20132025 Hyundai Tucson',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Tucson NX4 2022-2025 research, batches 2334-2338). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L gas vs 1.6T Hybrid/PHEV - oil filters, air filters, coolant circuits and ATF specs differ and never cross), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL and hybrid-scoped on this car, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2022-2025 Hyundai Tucson NX4 (2.5L Smartstream GDI gasoline naturally aspirated / 1.6L Turbo Hybrid and Plug-in Hybrid G1.6 T-GDI as catalogued - no diesel catalogued for this generation, automatic only: gas 8-speed ATF SP-IV / hybrid 6-speed ATF SP4M-1, never interchangeable, front-wheel drive or AWD, motor-driven electric power steering MDPS - no hydraulic fluid, 4-wheel disc brakes with electric parking brake, DOT-4 LV brake fluid (the prior TL generation DOT 3-or-4 allowance does NOT carry over), front lighting all LED, R-1234yf refrigerant) as catalogued for this range - never import TL 2016-2021 specs) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Mazda', model: 'CX-5', y0: 2017, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2017\u20132025 Mazda CX-5',
-oemBrand: 'Mazda (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Mazda (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Mazda (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Mazda source read in this build (2026-12-27 CX-5 KF 2017-2025 research, batches 2339-2343). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L naturally aspirated vs 2.5L Turbo - oil filters, air filters, plugs and coolant circuits differ and never cross; the cylinder-deactivation plug split is real), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo types are REAL on the 2.5T, never negatives. Glow plugs stay HELD: a 2019-only US diesel sat outside the catalogued entries. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2025 Mazda CX-5 KF (SKYACTIV-G 2.5L naturally aspirated GAS / 2.5L Turbo GAS 2019-2025 as catalogued, chain-driven, coil-on-plug, 6-speed automatic only, front-wheel drive or AWD, electric power steering - no hydraulic pump, 4-wheel disc brakes with electric parking brake) as catalogued for this range - a 2019-only US diesel sat outside the catalogued entries, so diesel-only types stay HELD, never whole-range negatives) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Toyota', model: 'Sienna', y0: 2021, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2021\u20132025 Toyota Sienna',
-oemBrand: 'Toyota (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Toyota (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Toyota (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Toyota source read in this build (2026-12-27 Sienna XL40 2021-2025 research, batches 2344-2348). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by drive (FWD vs AWD - the rear electric motor types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid and inverter types are REAL on this car, never negatives. The high-pressure fuel pump types are REAL (A25A-FXS D-4S direct injection), never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Toyota Sienna XL40 (2.5L A25A-FXS GAS hybrid only as catalogued, chain-driven, coil-on-plug, D-4S, eCVT hybrid transaxle, front-wheel drive or AWD with an electric rear motor - no propeller shaft, electric power steering, no accessory drive belt - electric water pump, 4-wheel disc brakes with electric parking brake, minivan liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Kia', model: 'Sorento', y0: 2021, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2021\u20132025 Kia Sorento',
-oemBrand: 'Kia (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Kia (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Kia (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 Sorento MQ4 2021-2025 research, batches 2349-2353). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L / 2.5L Turbo DCT / 1.6L Turbo Hybrid-PHEV), drive (FWD vs AWD - transfer-case and rear-differential types are AWD only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on this car, never negatives. Timing types stay HELD on this evidence (chain-driven Smartstream, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Kia Sorento MQ4 (2.5L Smartstream GDI GAS / 2.5L Turbo GDI GAS 8-speed wet DCT / 1.6L Turbo Hybrid + Plug-in Hybrid 6-speed automatic as catalogued, front-wheel drive or AWD, MDPS electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Jeep', model: 'Grand Cherokee', y0: 2021, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2021\u20132025 Jeep Grand Cherokee',
-oemBrand: 'Jeep (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Jeep (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Jeep (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Mopar source read in this build (2026-12-27 Grand Cherokee WL 2021-2025 research, batches 2354-2358). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (3.6L V6 / 5.7L V8 / 2.0L Turbo 4xe plug-in hybrid), drive (RWD vs 4x4 - transfer-case and differential types are 4x4 only), body (two-row WL74 vs three-row L WL75), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbo and hybrid/inverter types are REAL on the 4xe, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Jeep Grand Cherokee WL (three-row Grand Cherokee L WL75 from 2021 and two-row WL74 from 2022, as catalogued for this range; 3.6L Pentastar V6 GAS / 5.7L HEMI V8 GAS / 2.0L Turbo 4xe plug-in hybrid GAS, 8-speed automatic only, rear-wheel drive or 4x4, electric power steering, 4-wheel disc brakes with electric parking brake, SUV liftgate body) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Subaru', model: 'Crosstrek', y0: 2018, y1: 2023,
-title: 'Hybrid Inverter Radiator \u2014 2018\u20132023 Subaru Crosstrek',
-oemBrand: 'Subaru (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Subaru (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Subaru (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Crosstrek GT 2018-2023 research, batches 2359-2363). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.0L FB20 / 2.5L FB25 / Hybrid plug-in hybrid), transmission (CVT vs 6-speed manual - clutch and manual-fluid types are manual only), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid/inverter types are REAL on the 2019-2023 Crosstrek Hybrid, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2018-2023 Subaru Crosstrek GT (second generation, as catalogued for this range; FB20 2.0L GAS / FB25 2.5L GAS from 2021, both naturally aspirated and timing-chain driven, Lineartronic CVT or 6-speed manual, all-wheel drive only, electric power steering, 4-wheel disc brakes, SUV liftgate body; Crosstrek Hybrid plug-in hybrid 2019-2023 is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Hyundai', model: 'Sonata', y0: 2020, y1: 2025,
-title: 'Hybrid Inverter Radiator \u2014 2018\u20132023 Subaru Crosstrek',
-oemBrand: 'Hyundai (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'Hyundai (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary Hyundai source read in this build (2026-12-27 Sonata DN8 2020-2025 research, batches 2364-2368). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by powertrain (2.5L NA / 1.6L Turbo / 2.5L Turbo N Line / 2.0L Hybrid), transmission (8-speed automatic vs 8-speed wet DCT vs 6-speed Hybrid automatic), drive (FWD vs AWD from 2024 on the 2.5L NA), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Hybrid/inverter and turbo types are REAL on this generation, never negatives. Timing types stay HELD on this evidence (all catalogued engines are chain-driven, no primary number verified first-hand). Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Hyundai Sonata DN8 (eighth generation, as catalogued for this range; 2.5L Smartstream naturally aspirated GAS / 1.6L Turbo GAS / 2.5L Turbo GAS N Line / 2.0L Hybrid GAS, all timing-chain driven, 8-speed automatic or 8-speed wet DCT (N Line) or 6-speed automatic (Hybrid), front-wheel drive with all-wheel drive available on the 2.5L NA from 2024, electric power steering, 4-wheel disc brakes, sedan trunk body; Sonata Hybrid is real on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-},
-{
-partId: 'inverter-radiator', make: 'Chevrolet', model: 'Malibu', y0: 2016, y1: 2022,
-title: 'Hybrid Inverter Radiator \u2014 2016\u20132022 Chevrolet Malibu',
-oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Inverter Radiator - number HELD',
-rows: [
-{ brand: 'GM (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
-{ brand: 'GM (OEM reference)', part: 'Hybrid Inverter Radiator - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
-],
-companion: 'Held honestly: no number for this part was verified in a primary GM source read in this build (2026-12-27 Malibu 2016-2022 research, batches 2380-2384). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.5L Turbo / 2.0L Turbo / 1.8L Hybrid 2016-2019), transmission (automatic vs CVT), model year and trim take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Turbocharger types are REAL on the 1.5L and 2.0L turbo engines, timing-chain types are REAL on every catalogued Malibu engine, and hybrid/inverter types are REAL on the 1.8L Hybrid cars only, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2016-2022 Chevrolet Malibu ninth generation (sedan as catalogued for this range; 1.5L Turbo I4 GAS / 2.0L Turbo I4 GAS / 1.8L Hybrid I4 GAS 2016-2019, all timing-chain gasoline engines, automatic or CVT only with no manual transmission offered, front-wheel drive, electric power-assisted steering, 4-wheel disc brakes, trunk body; no diesel on this generation) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
-}
-], [26523,29118,29646,30284,31677,34016,35855,36185,36474,36761,37503,37804,39021,40239,41456,42348,42639,42928,43213,43493,43765,44075,44380,44687,45598]);
-RPF_REGISTER("g|1987", [
+RPF_REGISTER("g|1984", [
 {
 partId: 'key-fob-battery', make: 'Lexus', model: 'RX 450h', y0: 2011, y1: 2011,
 title: 'Key Fob Battery - 2011 Lexus RX 450h 3.5L V6 2GR-FXE Hybrid (HELD)',
@@ -1354,7 +1101,7 @@ rows: [
 companion: 'Held honestly: no number for this part was verified in a primary Subaru source read in this build (2026-12-27 Impreza 2017-2023 research, batches 2395-2399). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by body (GK sedan vs GT hatch), transmission (5-speed manual vs Lineartronic CVT) and model year take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, clutch/manual-transmission and sunroof types are REAL on the catalogued cars, and trunk-lid (sedan) and liftgate (hatch) types are REAL on their respective bodies, never negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2017-2023 Subaru Impreza fifth generation (GK sedan / GT hatchback as catalogued for this range; 2.0L FB20D GAS only in the US market, timing-chain driven, direct injection, 5-speed manual or Lineartronic CVT only, all-wheel drive only, electric power steering, 4-wheel disc brakes, sedan trunk or hatch liftgate body; no US turbo, diesel, hybrid or EV variant - the WRX is catalogued as its own model) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26690,26924,27141,27368,27578,27796,28022,28225,28433,29241,29556,30216,30437,31603,33702,34241,34555,36013,37384,39481,45427,45763,46086,46721]);
-RPF_REGISTER("g|2160", [
+RPF_REGISTER("g|2155", [
 {
 partId: 'rear-brake-shoes', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Rear Brake Shoes — 2020–2024 Tesla Model Y (NOT EQUIPPED)',
@@ -1654,5 +1401,15 @@ rows: [
 { brand: 'Kia (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> all US K5 trims use rear disc brakes - there is no rear brake shoes. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Hyundai', model: 'Elantra', y0: 2021, y1: 2025,
+title: 'Rear Brake Shoes \u2014 2021\u20132025 Hyundai Elantra (NOT EQUIPPED)',
+oemBrand: 'Hyundai (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Hyundai (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Hyundai (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> US Elantra trims use rear disc brakes - there is no rear brake shoes. (2021-2025 Hyundai Elantra (CN7) as catalogued for this range; US engines are the 2.0L MPI I4 GAS, 1.6L GDI hybrid I4 GAS, 1.6L Turbo I4 GAS (N Line) and 2.0L Turbo I4 GAS (N), timing-chain driven, IVT/CVT, 6-speed manual (N), 7-speed DCT (N Line) or 8-speed DCT/automatic (N) by trim, front-wheel drive only, electric power steering, sedan body with a trunk, front and rear disc brakes on US trims, air-to-air intercooler on turbo trims; no US diesel or EV variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36209,38121,39045,39968,40267,40576,40875,41179,41483,41780,42078,42375,42660,42951,43240,43513,43796,44103,44410,44710,45010,45288,45624,45950,46273,46588,46908,47221,47528,48132]);
+], [36209,38121,39045,39968,40267,40576,40875,41179,41483,41780,42078,42375,42660,42951,43240,43513,43796,44103,44410,44710,45010,45288,45624,45950,46273,46588,46908,47221,47528,48132,48429]);

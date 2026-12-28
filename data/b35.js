@@ -727,7 +727,7 @@ rows: [
 companion: '<b>Held honestly:</b> no belt tensioner part number naming the 2025 Sierra 3500HD was verified in a primary GM source read first-hand this run, so none is printed. The tensioner follows the belt routing: gas vs Duramax diesel and single- vs dual-generator fitments are separate applications. <b>Carried, labelled:</b> the live 2026 Sierra 3500HD layer holds this same part on this same basis and records that the 2026 books print belt routings only, with no tensioner specification — carried as corroboration only, never as a 2025 source. Confirm by engine, generator fitment and VIN. Grey rows are placeholders only.'
 }
 ], [25757,25777]);
-RPF_REGISTER("g|2166", [
+RPF_REGISTER("g|2161", [
 {
 partId: 'fuel-injector', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
 title: 'Fuel Injector — 2020–2024 Tesla Model Y (NOT EQUIPPED)',

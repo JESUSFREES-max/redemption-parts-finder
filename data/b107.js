@@ -591,7 +591,7 @@ rows: [
 companion: '<b>Held honestly:</b> a windshield washer reservoir IS fitted on every form in this range; no reservoir number was verified in this build, so none is printed - a reservoir is condemned on proven cracking or leakage, and the pump grommet seal is renewed with it. (engines differ - 2.7L 2TR-FE four-cylinder and 3.5L 2GR-FKS V6 in the US range catalogued here; both are chain-driven and naturally aspirated; 2WD/4WD and trim differ - the engine fitted to the actual vehicle is the referee) Held honestly: no number for this part was verified in a primary Toyota source read in this build (the 2026-12-23 whole-car research for batches 1874-1876). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
 ], [26478,31273]);
-RPF_REGISTER("g|2046", [
+RPF_REGISTER("g|2041", [
 {
 partId: 'fuel-filler-cap', make: 'Nissan', model: 'Rogue', y0: 2021, y1: 2025,
 title: 'Fuel Filler Cap - 2021-2025 Nissan Rogue (NOT EQUIPPED)',
@@ -633,7 +633,7 @@ rows: [
 companion: '<b>Verified negative:</b> the fuel entry states the filler is capless - there is no filler cap to buy (the emergency funnel lives in the spare-tire storage area). (2019-2023 Jeep Cherokee (KL) (three gasoline engines: 2.4L Tigershark GAS 2019-2023 / 3.2L V6 GAS 2019-2022 only / 2.0L Turbo Hurricane GAS direct injection 2019-2023, ZF 948TE 9-speed automatic on every KL - Mopar ZF ATF 68218925AB, ATF+4 prohibited, no dipstick, FWD or 4WD with PTU and disconnecting rear drive module on 4WD only, electric power steering, 4-wheel disc with electric parking brake, DOT 3 specified, capless fuel filler, LED exterior lighting) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
 ], [31191,36303,39147,42176]);
-RPF_REGISTER("g|2108", [
+RPF_REGISTER("g|2103", [
 {
 partId: 'battery', make: 'Chevrolet', model: 'Silverado 2500HD', y0: 1999, y1: 2006,
 title: 'Battery (12V) — 1999–2006 Chevrolet Silverado 2500HD (HELD)',
