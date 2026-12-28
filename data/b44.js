@@ -1644,5 +1644,15 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Edge is 4-wheel disc - there is no rear brake shoes. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'rear-brake-shoes', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+title: 'Rear Brake Shoes \u2014 2021\u20132025 Kia K5 (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Rear Brake Shoes - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Rear Brake Shoes - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> all US K5 trims use rear disc brakes - there is no rear brake shoes. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [36209,38121,39045,39968,40267,40576,40875,41179,41483,41780,42078,42375,42660,42951,43240,43513,43796,44103,44410,44710,45010,45288,45624,45950,46273,46588,46908,47221,47528]);
+], [36209,38121,39045,39968,40267,40576,40875,41179,41483,41780,42078,42375,42660,42951,43240,43513,43796,44103,44410,44710,45010,45288,45624,45950,46273,46588,46908,47221,47528,48132]);

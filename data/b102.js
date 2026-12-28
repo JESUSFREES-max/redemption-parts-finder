@@ -1768,8 +1768,18 @@ rows: [
 { brand: 'Ford (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Edge is 4-wheel disc - there is no brake drum. (2015-2024 Ford Edge second generation (CD539) as catalogued for this range; 2.0L EcoBoost I4 GAS, 2.7L EcoBoost V6 GAS and 3.5L V6 GAS (2015-2018) in the US market, timing-chain driven, automatic only (6-speed 2015-2018, 8-speed 2019-2024), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'brake-drum', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+title: 'Brake Drum \u2014 2021\u20132025 Kia K5 (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Brake Drum - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Brake Drum - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> all US K5 trims use rear disc brakes - there is no brake drum. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32362,32464,32568,34832,34938,35127,35162,35276,35384,35492,35599,35707,36206,36783,37097,37525,37826,38116,38428,38739,39042,39344,39659,39965,40264,40573,40872,41176,41480,41777,42075,42372,42657,42948,43237,43510,43791,44100,44406,44707,45007,45283,45619,45945,46268,46584,46903,47216,47524]);
+], [32362,32464,32568,34832,34938,35127,35162,35276,35384,35492,35599,35707,36206,36783,37097,37525,37826,38116,38428,38739,39042,39344,39659,39965,40264,40573,40872,41176,41480,41777,42075,42372,42657,42948,43237,43510,43791,44100,44406,44707,45007,45283,45619,45945,46268,46584,46903,47216,47524,48129]);
 RPF_REGISTER("g|2148", [
 {
 partId: 'evap-canister', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

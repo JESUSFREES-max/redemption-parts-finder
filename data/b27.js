@@ -911,8 +911,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Sentra engine is coil-on-plug with no distributor - there is no spark plug wire set. (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'spark-plug-wires', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+title: 'Spark Plug Wire Set \u2014 2021\u20132025 Kia K5 (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Spark Plug Wire Set - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Spark Plug Wire Set - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued K5 engines are coil-on-plug with no distributor - there is no spark plug wire set. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473,38784,39082,39389,39704,40003,40304,40615,40914,41216,41518,41815,43270,43541,43836,44142,44449,44750,45037,45328,45664,45990,46314,46628,46948,47261,47568,47866]);
+], [31135,31338,35918,36243,36533,36812,37562,37863,38161,38473,38784,39082,39389,39704,40003,40304,40615,40914,41216,41518,41815,43270,43541,43836,44142,44449,44750,45037,45328,45664,45990,46314,46628,46948,47261,47568,47866,48170]);
 RPF_REGISTER("g|2054", [
 {
 partId: 'ignition-control-module', make: 'Toyota', model: 'Tacoma', y0: 2016, y1: 2023,
@@ -1283,8 +1293,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Sentra engine is coil-on-plug with no distributor - there is no ignition control module. (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'ignition-control-module', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+title: 'Ignition Control Module \u2014 2021\u20132025 Kia K5 (NOT EQUIPPED)',
+oemBrand: 'Kia (OEM reference)', oemPart: 'Ignition Control Module - NOT EQUIPPED',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'Ignition Control Module - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued K5 engines are coil-on-plug with no distributor - there is no ignition control module. (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475,38786,39084,39391,39706,40005,40306,40617,40916,41218,41520,41817,43272,43543,43838,44144,44451,44752,45039,45330,45666,45992,46316,46630,46950,47263,47570,47868]);
+], [31339,34354,35920,36245,36535,36814,37564,37865,38163,38475,38786,39084,39391,39706,40005,40306,40617,40916,41218,41520,41817,43272,43543,43838,44144,44451,44752,45039,45330,45666,45992,46316,46630,46950,47263,47570,47868,48172]);
 RPF_REGISTER("g|2150", [
 {
 partId: 'pcv-hose', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,

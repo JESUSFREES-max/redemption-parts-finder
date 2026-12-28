@@ -587,8 +587,18 @@ rows: [
 { brand: 'Nissan (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: 'Held honestly: no number for this part was verified in a primary Nissan source read in this build (2026-12-27 Sentra 2020-2025 research, batches 2415-2419). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by trim (S vs SV vs SR), model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain and sunroof types are REAL on the catalogued cars, trunk types are REAL, and rear brake drum/shoe types are trim-split HELD (base S listings report rear drums, most trims rear disc), never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2020-2025 Nissan Sentra (B18) as catalogued for this range; 2.0L MR20DD I4 GAS only in the US market, timing-chain driven, Xtronic CVT only, front-wheel drive only, electric power steering, sedan body with a trunk; front disc brakes, rear disc on most trims with rear drum reported on base S trim listings (trim split - drum/shoe types HELD, not negatives); no US diesel, hybrid, EV, turbo or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
+},
+{
+partId: 'radiator-hose-seal', make: 'Kia', model: 'K5', y0: 2021, y1: 2025,
+title: 'radiator-hose-seal \u2014 2021\u20132025 Kia K5',
+oemBrand: 'Kia (OEM reference)', oemPart: 'radiator-hose-seal - number HELD',
+rows: [
+{ brand: 'Kia (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'Kia (OEM reference)', part: 'radiator-hose-seal - number HELD', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: 'Held honestly: no number for this part was verified in a primary Kia source read in this build (2026-12-27 K5 2021-2025 research, batches 2420-2424). Numbers in secondary/aftermarket sources are discovery only and are NOT printed. Fitment splits by engine (1.6T vs 2.5T GT), trim, drivetrain (FWD vs AWD), model year and equipment take different parts for many types, and the vehicle fitted is the referee, proven before ordering. Timing-chain, turbo and sunroof types are REAL on the catalogued cars, and trunk types are REAL, never blanket negatives. Bulb entries carry the LED-pick standard - the LED upgrade row is owed with the live listing hunt. Paintable body entries carry the Paint A Part standard - both the best-price row and a painted-to-match row are owed with the live listing hunts (paint code from your door-jamb label, picked at order). (2021-2025 Kia K5 (DL3) as catalogued for this range; US engines are the 1.6L T-GDI I4 GAS turbo (most trims) and the 2.5L T-GDI I4 GAS turbo (GT), timing-chain driven, 8-speed automatic (1.6T) or 8-speed wet DCT (2.5T GT), front-wheel drive standard with all-wheel drive available on 1.6T trims, electric power steering, sedan body with a trunk, front and rear disc brakes on all US trims, air-to-air intercooler; no US diesel, hybrid, EV or manual variant) Confirm by VIN before ordering. Grey rows are placeholders only - live rows owed behind the best-value gate with dated value records.'
 }
-], [26148,26413,29886,30916,31264,32050,33509,37270,44944,45212,45538,45874,46197,46513,46832,47145,47453,47760,48060]);
+], [26148,26413,29886,30916,31264,32050,33509,37270,44944,45212,45538,45874,46197,46513,46832,47145,47453,47760,48060,48359]);
 RPF_REGISTER("g|1968", [
 {
 partId: 'transmission-dipstick', make: 'Honda', model: 'CR-V', y0: 2016, y1: 2016,
