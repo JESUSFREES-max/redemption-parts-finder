@@ -1312,8 +1312,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Acadia uses electric power steering - there is no hydraulic power steering pump. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'power-steering-pump', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
+title: 'Power Steering Pump \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Power Steering Pump - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Power Steering Pump - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Traverse uses electric power steering - there is no hydraulic power steering pump. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901,41203,41804,42102,42397,42684,42970,43259,43531,43822,44129,44435,44736,45026,45314,45650,45976,46299,46614,46934]);
+], [31132,36230,36523,36802,38147,38770,39068,39690,39992,40602,40901,41203,41804,42102,42397,42684,42970,43259,43531,43822,44129,44435,44736,45026,45314,45650,45976,46299,46614,46934,47247]);
 RPF_REGISTER("g|2111", [
 {
 partId: 'spoiler', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

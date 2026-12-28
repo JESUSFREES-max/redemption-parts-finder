@@ -678,5 +678,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> no hybrid version was offered on this US Acadia generation - there is no hybrid battery cooling fan. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'hybrid-battery-fan', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
+title: 'Hybrid Battery Cooling Fan \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Hybrid Battery Cooling Fan - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Hybrid Battery Cooling Fan - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> no hybrid version was offered on this US Traverse generation - there is no hybrid battery cooling fan. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778,43351,45114,45432,46091,46410,46726,47042]);
+], [31118,31396,34245,34432,34732,38254,38566,38874,39486,39794,40092,40704,41003,41304,41906,42205,42778,43351,45114,45432,46091,46410,46726,47042,47351]);

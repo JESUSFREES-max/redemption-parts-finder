@@ -1296,5 +1296,15 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the catalogued Acadia automatics are sealed units with no service dipstick - there is no transmission dipstick. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'transmission-dipstick', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
+title: 'Transmission Dipstick \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Transmission Dipstick - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Transmission Dipstick - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the catalogued Traverse automatics are sealed units with no service dipstick - there is no transmission dipstick. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066,45364,45700,46026,46350,46664,46984]);
+], [34846,34952,35126,35176,35290,35398,35506,35721,36278,36839,37596,37896,38196,39118,39425,42149,43571,45066,45364,45700,46026,46350,46664,46984,47296]);

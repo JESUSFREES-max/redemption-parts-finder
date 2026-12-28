@@ -1551,8 +1551,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> the Acadia is a liftgate SUV - there is no trunk lid. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'trunk-lid', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
+title: 'Trunk Lid \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Trunk Lid - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Trunk Lid - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> the Traverse is a liftgate SUV - there is no trunk lid. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135,37681,38291,38603,38910,39523,39830,40128,40432,41039,41340,41644,41942,42530,42813,43102,43386,43649,43964,44269,44576,45146,46447,47079]);
+], [32399,32501,32807,33012,33223,33757,34067,34467,34763,34974,35200,35422,35637,35745,36650,36920,37027,37135,37681,38291,38603,38910,39523,39830,40128,40432,41039,41340,41644,41942,42530,42813,43102,43386,43649,43964,44269,44576,45146,46447,47079,47387]);
 RPF_REGISTER("g|2094", [
 {
 partId: 'coolant-antifreeze', make: 'Chevrolet', model: 'Silverado 1500', y0: 1999, y1: 2006,

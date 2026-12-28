@@ -855,8 +855,18 @@ rows: [
 { brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
 ],
 companion: '<b>Verified negative:</b> this vehicle does not have a intercooler coolant. (2017-2023 GMC Acadia second generation (C1XX as catalogued for this range; 2.5L LCV GAS, 3.6L LGX V6 GAS and 2.0L LSY turbo GAS (2020-2023) in the US market, timing-chain driven, automatic only (6-speed or 9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
+},
+{
+partId: 'intercooler-coolant', make: 'Chevrolet', model: 'Traverse', y0: 2018, y1: 2023,
+title: 'Intercooler Coolant \u2014 2017\u20132023 GMC Acadia (NOT EQUIPPED)',
+oemBrand: 'GM (OEM reference)', oemPart: 'Intercooler Coolant - NOT EQUIPPED',
+rows: [
+{ brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'Amazon', nolisting: true },
+{ brand: 'GM (OEM reference)', part: 'Intercooler Coolant - NOT EQUIPPED', price: '\u2014', where: 'eBay', nolisting: true }
+],
+companion: '<b>Verified negative:</b> this vehicle does not have a intercooler coolant. (2018-2023 Chevrolet Traverse second generation as catalogued for this range; 3.6L LFY V6 GAS (310 hp) as catalogued for a 2022 pick, with the early 2.0L turbo GAS variant (2018-2019 RS) noted where a type is turbo-scoped, in the US market, timing-chain driven, automatic only (9-speed), front-wheel drive or all-wheel drive, electric power steering, 4-wheel disc brakes, liftgate SUV body; no US diesel, hybrid, EV or manual variant) as catalogued for this range) Confirm by VIN before ordering. Grey rows are placeholders only.'
 }
-], [31311,31455,34143,34530,34611,35264,35859,36189,38406,38717,39025,39327,39637,39944,40242,40551,40855,41154,43216,43496,44384,44994,45266,45602,45928,46251,46567,46886]);
+], [31311,31455,34143,34530,34611,35264,35859,36189,38406,38717,39025,39327,39637,39944,40242,40551,40855,41154,43216,43496,44384,44994,45266,45602,45928,46251,46567,46886,47199]);
 RPF_REGISTER("g|2173", [
 {
 partId: 'fuel-pump-flange-seal', make: 'Tesla', model: 'Model Y', y0: 2020, y1: 2024,
